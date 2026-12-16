@@ -14,8 +14,52 @@
   "source_tier": "primary",
   "source_quote": "Our analysis also revealed a downregulation of the expression of genes in the MAP kinase (mitogen-activated protein kinase) signaling pathway, including Spry2, Spry4, Myc, Foxo1, and Lyn (Fig. 6e–g). Signaling by BMP and growth factors activating the MAPK pathway are two signaling pathways known to be critical in NCCs for cardiac development. The increase in expression of Msx2 (downstream in the BMP pathway), as well as reduced expression of Spry1 (MAPK pathway) in scRNA-seq data of Tbx1 null embryos, was observed in feature plots (Fig. 7a). We confirmed reduced MAPK signaling in pharyngeal NCCs of Tbx1 null embryos at E9.5 by performing wholemount immunostaining for P-ERK (phospho-ERK; Fig. 7b).",
   "status": "pending",
-  "semantic_triple": null,
-  "related_nodes": [],
+  "semantic_triple": {
+    "subject": "TBX1",
+    "subject_id": "UniProtKB:P70323",
+    "predicate": "ACTIVATES",
+    "object": "MAPK cascade",
+    "object_id": "GO:0000165",
+    "result_polarity": "positive"
+  },
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P70323"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0000165"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:24063"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:24064"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:24066"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17869"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:56458"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17096"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -24,14 +68,23 @@
       "event": "extracted",
       "date": "2026-12-16",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-16",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Mus musculus",
+  "organism_id": "NCBITaxon:10090",
   "cell_type": "pharyngeal neural crest cell",
+  "cell_type_id": "CL:0011012",
   "tissue": "pharyngeal arches PA2 and PA3",
+  "tissue_id": "UBERON:0002539",
   "genotype": "Tbx1-/-",
   "assay": "single-cell RNA-sequencing and wholemount phospho-ERK immunofluorescence at E9.5",
+  "assay_id": "OBI:0002631",
   "notes": "P-ERK reduction validated in Wnt1-Cre;ROSA-EGFP control (n=7) versus Tbx1 null (n=5) embryos at E9.5."
 }
