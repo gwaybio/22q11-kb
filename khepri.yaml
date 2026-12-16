@@ -1,0 +1,141 @@
+# Khepri-KB configuration — single source of truth for this disease knowledge base.
+# Rename any agent under `agents:` and re-run `khepri init --refresh` to propagate.
+
+version: 1
+project:
+  slug: 22q11-kb
+  github_repo: gwaybio/22q11-kb
+  bot_domain: 22q11-kb.bot
+  pi_name: Gregory Way
+  pi_email: gregory.way@gmail.com
+  pi_github: gwaybio
+  neo4j_uri: bolt://localhost:7687
+  neo4j_user: neo4j
+  default_concurrency: 4
+  oa_only: true
+  include_verifier: true
+  khepri_spec: khepri-kb @ git+https://github.com/gwaybio/khepri-kb.git
+disease:
+  name: 22q11.2 deletion syndrome
+  short_name: 22q11.2DS
+  mondo_id: MONDO:0018923
+  omim_id: OMIM:188400
+  summary: "An agentic AI knowledge base compiling the primary biomedical literature\
+    \ of 22q11.2 deletion syndrome (DiGeorge / velocardiofacial syndrome) \u2014 spanning\
+    \ conotruncal cardiac development, thymic/immune and parathyroid biology, craniofacial\
+    \ morphogenesis, and neurodevelopmental/psychiatric mechanisms \u2014 into an\
+    \ evidence-graded, Biolink-compatible knowledge graph."
+  core_genes:
+  - TBX1
+  - DGCR8
+  - COMT
+  - CRKL
+  - HIRA
+  - PRODH
+  - RANBP1
+  - SNAP29
+  - TXNRD2
+  - ZDHHC8
+  seed_pmids:
+  - '27189754'
+  - '30380194'
+  - '32989314'
+  - '36941249'
+  - '39638997'
+  - '40138719'
+  - '40073125'
+  - '28742080'
+  milestones:
+  - year: 1965
+    label: DiGeorge syndrome described
+  - year: 1978
+    label: Velocardiofacial syndrome defined
+  - year: 1992
+    label: 22q11.2 microdeletion mapped
+  - year: 2001
+    label: TBX1 identified as key driver
+  - year: 2023
+    label: Updated clinical guidelines
+  scope_drift:
+    threshold_pct: 15.0
+    bin_size: 100
+    core_mesh:
+    - digeorge syndrome
+    - 22q11 deletion syndrome
+    - velocardiofacial syndrome
+    - t-box domain proteins
+    - chromosomes, human, pair 22
+    core_keywords:
+    - 22q11.2
+    - 22q11
+    - DiGeorge
+    - velocardiofacial
+    - VCFS
+    - TBX1
+    - DGCR8
+    - Shprintzen
+    overlap_terms:
+    - conotruncal
+    - tetralogy of Fallot
+    - velopharyngeal
+    - thymic hypoplasia
+    - hypoparathyroidism
+    - CRKL
+    - COMT
+    - HIRA
+    - PRODH
+    - schizophrenia
+agents:
+  orchestrator:
+    name: Orchestrator
+    handle: orchestrator
+    tag: ORCHESTRATOR
+    description: Owns the GitHub issue board, routes work across stages, and audits
+      pipeline state
+  extractor:
+    name: Extractor
+    handle: extractor
+    tag: EXTRACTOR
+    description: Reads primary literature and extracts falsifiable claims with verbatim
+      quotes (FETA Stage 1)
+  grounder:
+    name: Grounder
+    handle: grounder
+    tag: GROUNDER
+    description: Grounds extracted entities and triples to canonical ontology CURIEs
+      via RTX-KG2/OLS4/SRI (FETA Stage 2)
+  verifier:
+    name: Verifier
+    handle: verifier
+    tag: VERIFIER
+    description: Independently fact-checks flagged claims against tables, figures,
+      scans, and errata (read-only)
+  curator:
+    name: Curator
+    handle: curator
+    tag: CURATOR
+    description: Performs PI-level accept/reject curation (C####+ / R####+) and schema
+      rulings
+  statistician:
+    name: Statistician
+    handle: statistician
+    tag: STATISTICIAN
+    description: Scores publication bias and independent-DOI confidence (PET-PEESE
+      / RoBMA-PSMA)
+  graph_builder:
+    name: Graph Builder
+    handle: graph-builder
+    tag: GRAPH
+    description: Deterministically rebuilds and validates the Neo4j knowledge graph
+      from accepted claims and seeds
+  infra_engineer:
+    name: Infra Engineer
+    handle: infra-engineer
+    tag: INFRA
+    description: Maintains claim validators, lookup utilities, seeds, and local databases
+  devops:
+    name: DevOps
+    handle: devops
+    tag: DEVOPS
+    description: Maintains GitHub Actions workflows, hooks, stats/Pages automation,
+      and agent harness PRs

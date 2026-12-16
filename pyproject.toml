@@ -1,0 +1,26 @@
+[project]
+name = "22q11-kb"
+version = "0.1.0"
+description = "Evidence-graded biomedical knowledge graph for 22q11.2 deletion syndrome (22q11.2DS), powered by Khepri-KB."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "khepri-kb @ git+https://github.com/gwaybio/khepri-kb.git",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+docs = [
+    "matplotlib>=3.9",
+    "numpy>=2.0",
+]
+literature = [
+    "matplotlib>=3.9",
+    "numpy>=2.0",
+    "jupyter>=1.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "scientific-governance/claim-validation-harness"]

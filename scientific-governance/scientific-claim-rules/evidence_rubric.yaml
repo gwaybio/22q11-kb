@@ -1,0 +1,53 @@
+# TRUSTED SPECIFICATION — HUMAN-OWNED
+# Only Gregory Way or Curator may modify this file (PR required).
+# Five-level evidence strength scale mapped to ECO terms in claim_contract.yaml.
+
+version: "2.0"
+authority: "Gregory Way + Curator"
+enforcement: WARN
+
+evidence_strength:
+  5:
+    label: "Definitive"
+    description: >
+      Two or more independent studies showing the same result (independent replication), or
+      foundational biochemical/clinical proof accepted as scientific consensus.
+    examples:
+      - "Pathogenic loss-of-function variants in a causal disease gene disrupt its canonical pathway"
+    allowed_evidence_types: ["ECO:0000180", "ECO:0000181", "ECO:0000179", "ECO:0000178"]
+
+  4:
+    label: "Strong"
+    description: >
+      Single well-powered clinical trial, multiple independent cohort studies,
+      or replicated preclinical studies in validated disease models.
+    examples:
+      - "Targeted therapy achieves durable objective response in a Phase 2/3 clinical trial"
+    allowed_evidence_types: ["ECO:0000180", "ECO:0000181", "ECO:0000179"]
+
+  3:
+    label: "Moderate"
+    description: >
+      Preclinical evidence in validated models, small but well-designed clinical cohorts,
+      or cross-validated computational predictions.
+    allowed_evidence_types: ["ECO:0000179", "ECO:0000178", "ECO:0000181", "ECO:0000180", "ECO:0007672", "ECO:0000044"]
+
+  2:
+    label: "Preliminary"
+    description: >
+      Single small study, case reports, early-phase observations, or unvalidated predictions.
+    allowed_evidence_types: ["ECO:0000180", "ECO:0000178", "ECO:0000181", "ECO:0007672", "ECO:0000044", "ECO:0000034", "ECO:0000033"]
+
+  1:
+    label: "Speculative"
+    description: >
+      Expert opinion, theoretical framework, or hypothesis not yet tested experimentally.
+    allowed_evidence_types: ["ECO:0000034", "ECO:0000033", "ECO:0007672", "ECO:0000044"]
+
+consistency_rules:
+  - evidence_strength: 5
+    forbidden_evidence_types: ["ECO:0000034", "ECO:0000033"]
+  - evidence_strength: 4
+    forbidden_evidence_types: ["ECO:0000034", "ECO:0000033"]
+  - evidence_strength: 1
+    forbidden_evidence_types: ["ECO:0000180", "ECO:0000181"]

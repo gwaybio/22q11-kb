@@ -1,0 +1,57 @@
+name: Paper Reading Queue
+description: Queue a primary or review paper for Extractor to read and extract claims.
+title: "[EXTRACTOR] Read: "
+labels: ["paper", "extractor", "pending"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Paper title
+    validations:
+      required: true
+  - type: input
+    id: pmid
+    attributes:
+      label: PMID
+      placeholder: "12345678"
+    validations:
+      required: true
+  - type: input
+    id: doi
+    attributes:
+      label: DOI
+      placeholder: "10.xxxx/yyyy"
+  - type: dropdown
+    id: source
+    attributes:
+      label: Source
+      options:
+        - PubMed / PMC
+        - PDF upload
+        - Preprint
+  - type: dropdown
+    id: paper_type
+    attributes:
+      label: Paper type
+      options:
+        - "Primary research: extract claims"
+        - "Review / guideline: queue cited primary papers"
+  - type: textarea
+    id: focus
+    attributes:
+      label: Focus (optional)
+      placeholder: "Provenance, full-text PMC link, or specific questions."
+  - type: input
+    id: directed_by
+    attributes:
+      label: Directed by
+      value: "Orchestrator"
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: "Extractor checklist"
+      options:
+        - label: "Check `literature/processed.md` — paper not already read"
+        - label: "Extract falsifiable 22q11.2DS claims with verbatim `source_quote` (`semantic_triple` null for Grounder)"
+        - label: "Run `uv run khepri validate` — all PASS"
+        - label: "Post `[Extractor] STATUS:` comment with extracted pending IDs"

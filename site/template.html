@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{PAGE_TITLE}}</title>
+  <meta name="description" content="{{META_DESCRIPTION}}" />
+  <meta name="theme-color" content="#0d1117" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="{{PAGE_TITLE}}" />
+  <meta property="og:description" content="{{META_DESCRIPTION}}" />
+  <meta property="og:url" content="{{SITE_URL}}" />
+  <meta property="og:image" content="{{OG_IMAGE_URL}}" />
+  <link rel="icon" type="image/svg+xml" href="{{FAVICON_DATA_URI}}" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("khepri-kb-theme");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (_) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="{{TITLE_PLAIN}} home">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="docs/logo.png" alt="" width="28" height="28" style="border-radius:50%;display:block;" />
+        </span>
+        <span class="brand-name">{{TITLE_PLAIN}}</span>
+      </a>
+      <nav class="top-nav" aria-label="Primary navigation">
+        <a href="{{REPO_URL}}" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="{{REPO_URL}}/tree/main/claims/accepted" target="_blank" rel="noopener noreferrer">Claims</a>
+        <a href="{{REPO_URL}}/blob/main/METHODS.md" target="_blank" rel="noopener noreferrer">Methods</a>
+        <a href="{{REPO_URL}}/tree/main/scientific-governance" target="_blank" rel="noopener noreferrer">Governance</a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch theme" title="Toggle light / dark theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2m-7.07-17.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2m-15.66 5.66-1.41 1.41m12.73-12.73-1.41 1.41" />
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div class="hero-badge">
+        <span class="badge-dot" aria-hidden="true"></span>
+        <span>Open {{DISEASE_SHORT}} Knowledge Graph &middot; Powered by Khepri-KB</span>
+      </div>
+      <h1 id="hero-title" class="hero-title">{{HERO_TITLE_HTML}}</h1>
+      {{HERO_LEAD_HTML}}
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="{{REPO_URL}}" target="_blank" rel="noopener noreferrer"><span>Explore on GitHub</span></a>
+        <a class="btn btn-secondary" href="{{REPO_URL}}/tree/main/claims/accepted" target="_blank" rel="noopener noreferrer"><span>Browse Accepted Claims</span></a>
+        <a class="btn btn-ghost" href="{{REPO_URL}}/blob/main/METHODS.md" target="_blank" rel="noopener noreferrer"><span>Read Methods</span></a>
+      </div>
+      {{HERO_STATS}}
+    </div>
+  </section>
+
+  <main id="main-content" class="page-layout">
+    <div class="content-column">
+      {{MOBILE_TOC}}
+      <article class="prose">
+        {{CONTENT}}
+      </article>
+    </div>
+    {{DESKTOP_TOC}}
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-meta">
+        <span class="footer-dot" aria-hidden="true"></span>
+        <span>Rendered automatically from <code>README.md</code> &middot; Built with Khepri-KB</span>
+      </div>
+      <div class="footer-links">
+        <a href="{{REPO_URL}}" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="{{REPO_URL}}/blob/main/README.md" target="_blank" rel="noopener noreferrer">README.md</a>
+        <a href="{{REPO_URL}}/blob/main/CITATION.cff" target="_blank" rel="noopener noreferrer">CITATION.cff</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged figure preview" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog">
+      <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close enlarged figure">&times;</button>
+      <img class="lightbox-img" id="lightbox-img" src="" alt="" />
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+# TRUSTED SPECIFICATION — HUMAN-OWNED
+# Only Gregory Way or Curator may modify this file (PR required).
+# Formal scientific contract defining a valid claim in 22q11-kb.
+
+version: "3.0"
+authority: "Gregory Way + Curator"
+last_reviewed: "2026-12-16"
+
+claim_types:
+  molecular_function:
+    description: "What a molecule does (enzyme activity, binding, localization)"
+    min_evidence_strength: 2
+    allowed_evidence_types:
+      - ECO:0000181
+      - ECO:0000178
+      - ECO:0000179
+      - ECO:0007672
+      - ECO:0000044
+      - ECO:0000033
+    required_related_node_labels: [Gene, Protein]
+
+  pathway_interaction:
+    description: "How molecules interact in a signaling pathway"
+    min_evidence_strength: 2
+    allowed_evidence_types:
+      - ECO:0000181
+      - ECO:0000178
+      - ECO:0000179
+      - ECO:0000033
+    required_related_node_labels: [Pathway]
+
+  clinical_outcome:
+    description: "Treatment outcome, prognosis, or clinical phenotype"
+    min_evidence_strength: 2
+    required_fields: [source_year]
+    allowed_evidence_types:
+      - ECO:0000180
+      - ECO:0000033
+    required_related_node_labels: [Disease]
+
+  genetic_association:
+    description: "Genotype-phenotype association or mutation effect"
+    min_evidence_strength: 2
+    allowed_evidence_types:
+      - ECO:0000180
+      - ECO:0000181
+      - ECO:0000179
+      - ECO:0000033
+    required_related_node_labels: [Phenotype]
+
+  drug_response:
+    description: "Drug efficacy, mechanism, or resistance"
+    min_evidence_strength: 2
+    required_fields: [source_year]
+    allowed_evidence_types:
+      - ECO:0000180
+      - ECO:0000179
+      - ECO:0000178
+      - ECO:0000181
+      - ECO:0000033
+    required_related_node_labels: [Drug]
+
+  phenotype_association:
+    description: "Clinical features, frequency, or severity"
+    min_evidence_strength: 1
+    allowed_evidence_types:
+      - ECO:0000180
+      - ECO:0000034
+      - ECO:0000033
+    required_related_node_labels: [Phenotype, Disease]
+
+  model_validation:
+    description: "Validity or utility of a 22q11.2DS model (cell line, animal model)"
+    min_evidence_strength: 2
+    allowed_evidence_types:
+      - ECO:0000179
+      - ECO:0000178
+      - ECO:0000181
+      - ECO:0000033
+    required_related_node_labels: [CellLine]
+
+global_rules:
+  - claim_text must be a declarative, falsifiable statement (<= 500 characters)
+  - at least one of source_pmid or source_doi must be present
+  - curation_history must start with an extracted event and carry date and agent on every event
+  - evidence_strength must be consistent with evidence_type (see evidence_rubric.yaml)
+  - semantic_triple.predicate must be a key in edge_constraints.yaml predicate_mapping
+  - rejected claims must carry rejection_class ('structural' -> route to Grounder, 'biological' -> record via Graph Builder)
+  - pending claims must have pending_id (8-char hex) and claim_id null
+  - accepted claims must have claim_id C####+; rejected claims R####+
+  - every claim extracted on or after source_quote.required_from must include a verbatim source_quote
+  - source_date (YYYY-MM-DD) is required on every claim
+
+source_quote:
+  required_from: "2020-01-01"
+  min_length: 20
+  must_differ_from_claim_text: true
+
+source_tier:
+  field: source_tier
+  type: string
+  enum: [primary, secondary]
+  optional: true
+  default: primary
+  cited_pmids:
+    type: array
+    items: string
+    required_when: "source_tier == secondary"
+    forbidden_when: "source_tier == primary or source_tier absent"
+  acceptance_rule: >
+    A claim with source_tier: secondary cannot be accepted.
+  strength_cap: 2
+  secondary_evidence_type: ECO:0000033
+
+evidence_types:
+  "ECO:0000180": clinical study evidence
+  "ECO:0000179": animal model system study evidence
+  "ECO:0000178": in vivo assay evidence
+  "ECO:0000181": in vitro assay evidence
+  "ECO:0007672": computational evidence
+  "ECO:0000044": sequence similarity evidence
+  "ECO:0000034": author statement without traceable support
+  "ECO:0000033": author statement supported by traceable reference
+
+curation_history:
+  events: [extracted, grounded, verified, accepted, rejected, resurrected]
+  status_after:
+    extracted: [pending]
+    grounded: [pending, under_verification]
+    verified: [verified]
+    accepted: [accepted]
+    rejected: [rejected]
+    resurrected: [pending]
+  accepted_by: [curator, human]
+  reason_required_for: [resurrected]
+
+agent_type:
+  default: text_mining_agent
+  human_checked: manual_validation_of_automated_agent
+  human_written: manual_agent
+
+context_pairs:
+  organism: organism_id
+  cell_line: cell_line_id
+  cell_type: cell_type_id
+  tissue: tissue_id
+  genotype: genotype_id
+  assay: assay_id
+
+variant_normalization:
+  requires_when_normalized: [tool, tool_version, normalized_date]
+
+domain_range_check:
+  source: edge_constraints.yaml edge_types (from/to lists)
+  node_type_source: related_nodes labels (matched by identifier to subject_id/object_id)
+  enforcement: FAIL
+  applies_to: [accepted, pending]
+  missing_related_node: FAIL
+
+related_nodes_unique_identifier:
+  rule: >
+    Within a single claim's related_nodes array, each identifier value must appear at most once.
+  enforcement: FAIL

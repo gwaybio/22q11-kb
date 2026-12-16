@@ -1,0 +1,179 @@
+# TRUSTED SPECIFICATION — HUMAN-OWNED
+# Only Gregory Way or Curator may modify this file (PR required).
+# Typed edge vocabulary for the Biolink-compatible dual-encoding knowledge graph.
+
+version: "2.2"
+authority: "Gregory Way + Curator"
+
+edge_types:
+  ENCODES:
+    from: [Gene]
+    to: [Protein]
+    biolink_predicate: "biolink:has_gene_product"
+
+  ACTIVATES:
+    from: [Protein]
+    to: [Protein, Pathway]
+    biolink_predicate: "biolink:affects"
+    qualifier_slots:
+      qualified_predicate: "biolink:causes"
+      object_aspect_qualifier: "activity"
+      object_direction_qualifier: "increased"
+
+  INHIBITS:
+    from: [Drug, Protein]
+    to: [Protein, Pathway]
+    biolink_predicate: "biolink:affects"
+    qualifier_slots:
+      qualified_predicate: "biolink:causes"
+      object_aspect_qualifier: "activity"
+      object_direction_qualifier: "decreased"
+
+  TREATS:
+    from: [Drug]
+    to: [Disease, Phenotype]
+    biolink_predicate: "biolink:treats"
+
+  BENEFICIAL_IN_MODELS_OF:
+    from: [Drug]
+    to: [Disease, Phenotype]
+    biolink_predicate: "biolink:beneficial_in_models_for"
+
+  TARGETS:
+    from: [Drug]
+    to: [Gene, Protein]
+    biolink_predicate: "biolink:physically_interacts_with"
+
+  CAUSES:
+    from: [Mutation]
+    to: [Disease, Phenotype]
+    biolink_predicate: "biolink:causes"
+
+  GENE_ASSOCIATED_WITH_CONDITION:
+    from: [Gene, Mutation]
+    to: [Phenotype, Disease]
+    biolink_predicate: "biolink:gene_associated_with_condition"
+
+  HAS_PHENOTYPE:
+    from: [Disease]
+    to: [Phenotype]
+    biolink_predicate: "biolink:has_phenotype"
+
+  PART_OF:
+    from: [Gene, Protein]
+    to: [Pathway]
+    biolink_predicate: "biolink:part_of"
+
+  HOMOLOGOUS_TO:
+    from: [Protein, Gene]
+    to: [Protein, Gene]
+    biolink_predicate: "biolink:homologous_to"
+
+  FOUND_IN:
+    from: [Gene, Dataset]
+    to: [Dataset, Gene]
+    biolink_predicate: "biolink:has_sequence_location"
+
+  HAS_ADVERSE_EVENT:
+    from: [Drug]
+    to: [Phenotype, Disease]
+    biolink_predicate: "biolink:has_adverse_event"
+
+  HAS_SUBJECT:
+    from: [Claim]
+    to: [Gene, Protein, Pathway, Mutation, Phenotype, Disease, Drug,
+         ClinicalTrial, CellLine, AnimalModel, Dataset]
+    biolink_predicate: null
+
+  HAS_OBJECT:
+    from: [Claim]
+    to: [Gene, Protein, Pathway, Mutation, Phenotype, Disease, Drug,
+         ClinicalTrial, CellLine, AnimalModel, Dataset]
+    biolink_predicate: null
+
+  EXTRACTED_FROM:
+    from: [Claim]
+    to: [Publication]
+    biolink_predicate: null
+
+  SUPPORTS:
+    from: [Claim]
+    to: [Claim]
+    biolink_predicate: null
+
+  CONTRADICTS:
+    from: [Claim]
+    to: [Claim]
+    biolink_predicate: null
+
+  VALIDATED_IN:
+    from: [Claim]
+    to: [CellLine, AnimalModel]
+    biolink_predicate: null
+
+retired_edges:
+  ABOUT:
+    reason: "Replaced by typed HAS_SUBJECT/HAS_OBJECT + direct entity edges"
+    retired_in: "v2.0"
+
+  ASSOCIATED_WITH:
+    reason: >
+      Split into GENE_ASSOCIATED_WITH_CONDITION and HAS_PHENOTYPE for Biolink compliance.
+    retired_in: "v2.0"
+    transitional: false
+    validator_behaviour:
+      accepted: FAIL
+      pending: FAIL
+      rejected: EXEMPT
+
+edge_properties:
+  result_polarity:
+    description: '"positive" (default) or "negative". Part of the coalescing key.'
+    type: string
+    enum: [positive, negative]
+    default: positive
+
+  biolink_predicate:
+    description: 'Canonical Biolink Model predicate CURIE (e.g. "biolink:treats").'
+    type: string
+
+  claim_ids:
+    description: "Array of C#### claim IDs supporting this edge with matching polarity."
+    type: array
+    items: string
+
+  opposing_claim_count:
+    description: "Count of opposing-polarity claims on the same triple; maintained by Statistician."
+    type: integer
+    default: 0
+    maintained_by: statistician
+
+# Qualifiers live here; Graph Builder writes them onto Neo4j edges during deterministic builds.
+predicate_mapping:
+  ENCODES: "biolink:has_gene_product"
+  ACTIVATES:
+    biolink_predicate: "biolink:affects"
+    qualified_predicate: "biolink:causes"
+    object_aspect_qualifier: "activity"
+    object_direction_qualifier: "increased"
+  INHIBITS:
+    biolink_predicate: "biolink:affects"
+    qualified_predicate: "biolink:causes"
+    object_aspect_qualifier: "activity"
+    object_direction_qualifier: "decreased"
+  TREATS: "biolink:treats"
+  BENEFICIAL_IN_MODELS_OF: "biolink:beneficial_in_models_for"
+  TARGETS: "biolink:physically_interacts_with"
+  CAUSES: "biolink:causes"
+  GENE_ASSOCIATED_WITH_CONDITION: "biolink:gene_associated_with_condition"
+  HAS_PHENOTYPE: "biolink:has_phenotype"
+  PART_OF: "biolink:part_of"
+  HOMOLOGOUS_TO: "biolink:homologous_to"
+  FOUND_IN: "biolink:has_sequence_location"
+  HAS_ADVERSE_EVENT: "biolink:has_adverse_event"
+
+forbidden_patterns:
+  - description: "Circular SUPPORTS edges not permitted"
+    pattern: "(a:Claim)-[:SUPPORTS]->(b:Claim)-[:SUPPORTS]->(a)"
+  - description: "Self-referential edges not permitted"
+    pattern: "(a)-[r]->(a) WHERE type(r) <> 'PART_OF'"

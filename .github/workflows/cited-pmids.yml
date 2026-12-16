@@ -1,0 +1,16 @@
+name: Check Cited PMIDs
+
+on:
+  pull_request:
+    paths:
+      - "claims/**"
+  workflow_dispatch:
+
+jobs:
+  cited-pmids:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - run: uv run python scientific-governance/claim-validation-harness/check_cited_pmids.py

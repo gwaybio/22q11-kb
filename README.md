@@ -1,0 +1,92 @@
+<p align="center">
+  <img src="docs/logo.png" alt="22q11-kb logo" width="160" />
+</p>
+
+# 22q11-kb
+
+An agentic AI knowledge base compiling the primary biomedical literature of 22q11.2 deletion syndrome (DiGeorge / velocardiofacial syndrome) — spanning conotruncal cardiac development, thymic/immune and parathyroid biology, craniofacial morphogenesis, and neurodevelopmental/psychiatric mechanisms — into an evidence-graded, Biolink-compatible knowledge graph.
+
+<!-- STATS_START -->
+| 🧬 Accepted claims | 🔗 Unique triples | ⏳ Pending claims | 📄 Papers processed | 🕐 Updated |
+|:-----------------:|:-----------------:|:-----------------:|:-------------------:|:----------:|
+| 0 | 0 | 0 | 0 | TBD |
+<!-- STATS_END -->
+
+> **What is a claim vs. a triple?**
+> - A **claim** is a single falsifiable scientific finding extracted from one paper — complete with a verbatim quote, publication date, ECO evidence type, experimental context, and strength grade (`claims/accepted/C####.json`).
+> - A **triple** is a standardized `(subject, predicate, object, polarity)` relationship grounded to canonical ontology CURIEs (e.g., `NCBIGene`, `UniProtKB`, `MONDO`, `HP`, `CHEBI`) so multiple independent claims coalesce onto one traversable knowledge graph edge.
+
+## Mission: Compiling 22q11.2DS Biology into a Traversable Knowledge Graph
+
+Biomedical knowledge about **22q11.2 deletion syndrome** is scattered across decades of clinical reports,
+molecular assays, model-organism studies, and therapeutic trials. Core genes in scope include `TBX1`, `DGCR8`, `COMT`, `CRKL`, `HIRA`, `PRODH`, `RANBP1`, `SNAP29`, `TXNRD2`, `ZDHHC8`. `22q11-kb`
+compiles those primary findings into a version-controlled, evidence-graded, queryable knowledge
+graph where every edge traces back to verbatim published evidence.
+
+## Why Now
+
+Manual literature curation cannot keep pace with biomedical publishing, while naive LLM summaries
+hallucinate citations and flatten experimental context. Agentic AI — paired with strict schema
+contracts, deterministic ontology grounding, adversarial verification, and Git-backed provenance —
+makes continuous, auditable compilation of an entire disease literature tractable for the first time.
+
+## How the Harness Works
+
+`22q11-kb` is powered by **[Khepri-KB](https://github.com/gwaybio/khepri-kb)** and uses
+GitHub issues, isolated git worktrees, and CI validators as a formal engineering harness:
+
+1. **FETA two-stage extraction & grounding:** **Extractor** extracts falsifiable claims with
+   verbatim `source_quote`s; **Grounder** grounds entities to Biolink / [RTX-KG2](https://doi.org/10.1186/s12859-022-04932-3)
+   ontology CURIEs.
+2. **Adversarial verification & curation:** **Verifier** audits flagged claims read-only against
+   primary sources; **Curator** assigns permanent `C####` (accepted) or `R####` (rejected) IDs.
+3. **Deterministic graph construction:** **Graph Builder** rebuilds [Neo4j](https://neo4j.com/)
+   transactionally from `claims/accepted/` so claim JSON files remain the sole source of truth,
+   while **Statistician** scores publication bias and independent replication.
+
+## Agent Roster
+
+All agent roles are configured declaratively in [`khepri.yaml`](khepri.yaml) (and can be renamed at
+any time via `khepri init . --refresh`):
+
+| Agent | Role | Responsibility |
+|---|---|---|
+| **Orchestrator** (`orchestrator`) | `orchestrator` | Owns the GitHub issue board, routes work across stages, and audits pipeline state |
+| **Extractor** (`extractor`) | `extractor` | Reads primary literature and extracts falsifiable claims with verbatim quotes (FETA Stage 1) |
+| **Grounder** (`grounder`) | `grounder` | Grounds extracted entities and triples to canonical ontology CURIEs via RTX-KG2/OLS4/SRI (FETA Stage 2) |
+| **Verifier** (`verifier`) | `verifier` | Independently fact-checks flagged claims against tables, figures, scans, and errata (read-only) |
+| **Curator** (`curator`) | `curator` | Performs PI-level accept/reject curation (C####+ / R####+) and schema rulings |
+| **Statistician** (`statistician`) | `statistician` | Scores publication bias and independent-DOI confidence (PET-PEESE / RoBMA-PSMA) |
+| **Graph Builder** (`graph-builder`) | `graph_builder` | Deterministically rebuilds and validates the Neo4j knowledge graph from accepted claims and seeds |
+| **Infra Engineer** (`infra-engineer`) | `infra_engineer` | Maintains claim validators, lookup utilities, seeds, and local databases |
+| **DevOps** (`devops`) | `devops` | Maintains GitHub Actions workflows, hooks, stats/Pages automation, and agent harness PRs |
+
+## Literature Coverage
+
+Once papers are processed, `uv run khepri plots` (and `.github/workflows/update-stats.yml`)
+automatically regenerates three live corpus figures in `literature/`:
+
+- `literature/papers_by_year_cdf.png` — Cumulative publication history across time and disease milestones.
+- `literature/papers_by_field_cdf.png` — Two-panel breakdown by NIH iCite translational domain and OpenAlex primary subfield.
+- `literature/papers_by_access_stacked.png` — 5-year Open Access (PMC) vs. paywalled literature coverage.
+
+## Quickstart
+
+```bash
+# Install dependencies (including Khepri-KB runtime)
+uv sync --extra dev --extra docs
+
+# Verify harness health
+uv run khepri doctor
+
+# Seed initial PubMed IDs into the GitHub issue queue
+uv run khepri seed --pmids 12345678 --dry-run
+
+# Validate claims, refresh README stats, regenerate plots, and build GitHub Pages
+uv run khepri validate
+uv run khepri stats
+uv run khepri plots
+uv run khepri pages
+```
+
+Coordinated by **Orchestrator** under the scientific governance of **Gregory Way** (`@gwaybio`).

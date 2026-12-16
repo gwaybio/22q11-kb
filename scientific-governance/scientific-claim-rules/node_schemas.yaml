@@ -1,0 +1,86 @@
+# TRUSTED SPECIFICATION — HUMAN-OWNED
+# Only Gregory Way or Curator may modify this file (PR required).
+# Every entity node is keyed by its canonical CURIE in `id` (Biolink / RTX-KG2 compatible).
+
+version: "2.1"
+authority: "Gregory Way + Curator"
+
+node_schemas:
+  Gene:
+    required: [id, symbol]
+    optional: [hgnc_id, chromosome, locus, description, ncbi_gene_id]
+    unique_on: [id]
+    allowed_id_prefixes: ["NCBIGene:", "HGNC:"]
+
+  Protein:
+    required: [id, name]
+    optional: [uniprot_id, function_summary, molecular_weight_kda]
+    unique_on: [id]
+    allowed_id_prefixes: ["UniProtKB:", "UMLS:"]
+
+  Pathway:
+    required: [id, name]
+    optional: [kegg_id, reactome_id, description]
+    unique_on: [id]
+    allowed_id_prefixes: ["REACT:", "GO:"]
+
+  Mutation:
+    required: [id]
+    optional: [hgvs_cdna, hgvs_protein, clinvar_id, variant_class, clinical_significance]
+    unique_on: [id]
+    allowed_id_prefixes: ["NC_"]
+
+  Phenotype:
+    required: [id, name]
+    optional: [hpo_id, onset, frequency_in_disease, severity]
+    unique_on: [id]
+    allowed_id_prefixes: ["HP:", "MP:", "ZP:", "FBcv:", "WBPhenotype:", "APO:", "FYPO:", "UPHENO:", "EFO:", "NCIT:"]
+
+  Disease:
+    required: [id, name]
+    optional: [omim_id, mondo_id, orpha_id, icd10, prevalence]
+    unique_on: [id]
+    allowed_id_prefixes: ["MONDO:", "UMLS:"]
+
+  Drug:
+    required: [id, name]
+    optional: [mechanism, approval_status, fda_indication, chembl_id, chebi_id, brand_name]
+    unique_on: [id]
+    allowed_id_prefixes: ["CHEBI:", "UNII:", "PUBCHEM.COMPOUND:", "UMLS:"]
+
+  ClinicalTrial:
+    required: [id, phase]
+    optional: [nct_id, title, status, outcome_summary, enrollment, year_start]
+    unique_on: [id]
+    allowed_id_prefixes: ["CLINICALTRIALS:"]
+
+  Publication:
+    required: []
+    optional: [pmid, doi, title, year, journal, first_author]
+    unique_on: [pmid, doi]
+    at_least_one_of: [pmid, doi]
+
+  Claim:
+    required: [claim_id, claim_text, evidence_strength, evidence_type, claim_type, status, source_date, knowledge_level, agent_type]
+    optional: [source_year,
+               organism, organism_id, cell_line, cell_line_id, cell_type, cell_type_id, tissue, tissue_id,
+               genotype, genotype_id, construct, assay, assay_id,
+               reinforced_by, contradicted_by, notes]
+    unique_on: [claim_id]
+
+  CellLine:
+    required: [id, name]
+    optional: [cellosaurus_id, disease_gene_status, tissue_origin, species]
+    unique_on: [id]
+    allowed_id_prefixes: ["CVCL_"]
+
+  AnimalModel:
+    required: [id, name, genotype_summary]
+    optional: [background_strain, species, source]
+    unique_on: [id]
+    allowed_id_prefixes: ["MGI:"]
+
+  Dataset:
+    required: [id, name, source_url]
+    optional: [description, version, access_type]
+    unique_on: [id]
