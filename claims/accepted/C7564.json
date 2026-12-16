@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "cc7cc1cd",
+  "claim_id": "C7564",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Df(16)1/+ 22q11.2DS model mice and Tbx1+/- mice display context-dependent cerebellar motor-learning deficits, showing impaired vestibulo-ocular reflex (VOR) gain-increase adaptation during opposite-direction visual-vestibular mismatch training while maintaining normal baseline VOR and gain-decrease adaptation.",
+  "claim_text": "Tbx1 haploinsufficiency and the Df(16)1/+ 22q11.2 microdeletion selectively abolish climbing fiber-dependent long-term depression (LTD) at parallel fiber-to-Purkinje cell synapses in the mouse paraflocculus/flocculus while sparing long-term potentiation (LTP).",
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
@@ -12,14 +12,14 @@
   "source_year": 2024,
   "source_date": "2024-12-05",
   "source_tier": "primary",
-  "source_quote": "We also tested VOR after opposite- and same-direction mismatch training in Tbx1+/– mice and found a deficit of VOR gain for the opposite-direction training context, though to a lesser extent than that in Df(16)1/+ mice (Fig. 3e), but normal VOR adaptation in the same-direction training context (Fig. 3g).",
-  "status": "pending",
+  "source_quote": "Tbx1+/– mice also showed no difference in LTP compared to their matched littermates (Fig. 4i, j). These data suggest that Tbx1 haploinsufficiency compromises Pf–PC LTD but not LTP in the PF/F of 22q11DS mice, aligning with the context dependence of VOR learning deficits in these mouse models.",
+  "status": "accepted",
   "semantic_triple": {
     "subject": "Tbx1",
     "subject_id": "NCBIGene:21380",
     "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
-    "object": "abnormal vestibuloocular reflex",
-    "object_id": "MP:0004844",
+    "object": "absent long-term depression",
+    "object_id": "MP:0001899",
     "result_polarity": "positive"
   },
   "related_nodes": [
@@ -30,12 +30,8 @@
     },
     {
       "label": "Phenotype",
-      "identifier": "MP:0004844",
+      "identifier": "MP:0001899",
       "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "MP:0002804"
     },
     {
       "label": "Disease",
@@ -58,13 +54,21 @@
       "event": "grounded",
       "date": "2026-12-16",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-16",
+      "agent": "curator"
     }
   ],
   "organism": "Mus musculus",
   "organism_id": "NCBITaxon:10090",
+  "cell_type": "Purkinje cell",
+  "cell_type_id": "CL:0000121",
   "tissue": "cerebellum",
   "tissue_id": "UBERON:0002037",
   "genotype": "Df(16)1/+; Tbx1+/-",
-  "assay": "video-oculography vestibulo-ocular reflex adaptation",
-  "notes": "Assessed in mice older than P160; Df(16)1/+ mice aberrantly decreased VOR gain during 1.5x opposite-direction mismatch training, and Tbx1+/- mice showed a similar but milder deficit."
+  "assay": "acute brain slice electrophysiology",
+  "assay_id": "OBI:0002176",
+  "notes": "Conjunctive parallel fiber and climbing fiber stimulation reduced EPSPs by ~50% in WT slices but potentiated EPSPs in Df(16)1/+ slices and failed to induce LTD in Tbx1+/- slices; baseline synaptic responses and Pf-PC LTP were unchanged."
 }

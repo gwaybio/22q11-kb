@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "5ed4b9a1",
+  "claim_id": "C7562",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Tbx1 haploinsufficiency and the Df(16)1/+ 22q11.2 microdeletion selectively abolish climbing fiber-dependent long-term depression (LTD) at parallel fiber-to-Purkinje cell synapses in the mouse paraflocculus/flocculus while sparing long-term potentiation (LTP).",
+  "claim_text": "Tbx1 haploinsufficiency in mice causes a 56.6% reduction in cerebellar paraflocculus and flocculus volume without altering total brain or overall cerebellar volume, accounting for the major genetic effect of 22q11.2 deletion on paraflocculus/flocculus dysplasia.",
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
@@ -12,14 +12,14 @@
   "source_year": 2024,
   "source_date": "2024-12-05",
   "source_tier": "primary",
-  "source_quote": "Tbx1+/– mice also showed no difference in LTP compared to their matched littermates (Fig. 4i, j). These data suggest that Tbx1 haploinsufficiency compromises Pf–PC LTD but not LTP in the PF/F of 22q11DS mice, aligning with the context dependence of VOR learning deficits in these mouse models.",
-  "status": "pending",
+  "source_quote": "Among those tested, only Tbx1+/– mice showed PF/F reduction compared to WT mice (Fig. 2b). This PF/F dysplasia was robust (56.6% ± 17.4% reduction) and comparable to that observed in Df(16)3/+ mice (56.4% ± 13.9% reduction) and Df(16)1/+ mice (72.4% ± 13.5% reduction).",
+  "status": "accepted",
   "semantic_triple": {
     "subject": "Tbx1",
     "subject_id": "NCBIGene:21380",
     "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
-    "object": "absent long-term depression",
-    "object_id": "MP:0001899",
+    "object": "abnormal paraflocculus morphology",
+    "object_id": "MP:0010007",
     "result_polarity": "positive"
   },
   "related_nodes": [
@@ -30,8 +30,12 @@
     },
     {
       "label": "Phenotype",
-      "identifier": "MP:0001899",
+      "identifier": "MP:0010007",
       "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0010006"
     },
     {
       "label": "Disease",
@@ -54,16 +58,19 @@
       "event": "grounded",
       "date": "2026-12-16",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-16",
+      "agent": "curator"
     }
   ],
   "organism": "Mus musculus",
   "organism_id": "NCBITaxon:10090",
-  "cell_type": "Purkinje cell",
-  "cell_type_id": "CL:0000121",
   "tissue": "cerebellum",
   "tissue_id": "UBERON:0002037",
-  "genotype": "Df(16)1/+; Tbx1+/-",
-  "assay": "acute brain slice electrophysiology",
-  "assay_id": "OBI:0002176",
-  "notes": "Conjunctive parallel fiber and climbing fiber stimulation reduced EPSPs by ~50% in WT slices but potentiated EPSPs in Df(16)1/+ slices and failed to induce LTD in Tbx1+/- slices; baseline synaptic responses and Pf-PC LTP were unchanged."
+  "genotype": "Tbx1+/-",
+  "assay": "high-resolution ex vivo magnetic resonance imaging",
+  "assay_id": "OBI:0002985",
+  "notes": "Systematic dissection across Df(16)1/+, Del(3.0 Mb)/+, LgDel/+, subregional deletions, and single-gene knockouts identified Tbx1 as the major driver; Dgcr8+/- mice also showed a milder 19.1% reduction without an additive effect in Tbx1+/-;Dgcr8+/- mice."
 }

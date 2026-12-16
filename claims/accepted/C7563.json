@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "1fdada0a",
+  "claim_id": "C7563",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Tbx1 haploinsufficiency in mice causes a 56.6% reduction in cerebellar paraflocculus and flocculus volume without altering total brain or overall cerebellar volume, accounting for the major genetic effect of 22q11.2 deletion on paraflocculus/flocculus dysplasia.",
+  "claim_text": "Df(16)1/+ 22q11.2DS model mice and Tbx1+/- mice display context-dependent cerebellar motor-learning deficits, showing impaired vestibulo-ocular reflex (VOR) gain-increase adaptation during opposite-direction visual-vestibular mismatch training while maintaining normal baseline VOR and gain-decrease adaptation.",
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
@@ -12,14 +12,14 @@
   "source_year": 2024,
   "source_date": "2024-12-05",
   "source_tier": "primary",
-  "source_quote": "Among those tested, only Tbx1+/– mice showed PF/F reduction compared to WT mice (Fig. 2b). This PF/F dysplasia was robust (56.6% ± 17.4% reduction) and comparable to that observed in Df(16)3/+ mice (56.4% ± 13.9% reduction) and Df(16)1/+ mice (72.4% ± 13.5% reduction).",
-  "status": "pending",
+  "source_quote": "We also tested VOR after opposite- and same-direction mismatch training in Tbx1+/– mice and found a deficit of VOR gain for the opposite-direction training context, though to a lesser extent than that in Df(16)1/+ mice (Fig. 3e), but normal VOR adaptation in the same-direction training context (Fig. 3g).",
+  "status": "accepted",
   "semantic_triple": {
     "subject": "Tbx1",
     "subject_id": "NCBIGene:21380",
     "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
-    "object": "abnormal paraflocculus morphology",
-    "object_id": "MP:0010007",
+    "object": "abnormal vestibuloocular reflex",
+    "object_id": "MP:0004844",
     "result_polarity": "positive"
   },
   "related_nodes": [
@@ -30,12 +30,12 @@
     },
     {
       "label": "Phenotype",
-      "identifier": "MP:0010007",
+      "identifier": "MP:0004844",
       "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Phenotype",
-      "identifier": "MP:0010006"
+      "identifier": "MP:0002804"
     },
     {
       "label": "Disease",
@@ -58,14 +58,18 @@
       "event": "grounded",
       "date": "2026-12-16",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-16",
+      "agent": "curator"
     }
   ],
   "organism": "Mus musculus",
   "organism_id": "NCBITaxon:10090",
   "tissue": "cerebellum",
   "tissue_id": "UBERON:0002037",
-  "genotype": "Tbx1+/-",
-  "assay": "high-resolution ex vivo magnetic resonance imaging",
-  "assay_id": "OBI:0002985",
-  "notes": "Systematic dissection across Df(16)1/+, Del(3.0 Mb)/+, LgDel/+, subregional deletions, and single-gene knockouts identified Tbx1 as the major driver; Dgcr8+/- mice also showed a milder 19.1% reduction without an additive effect in Tbx1+/-;Dgcr8+/- mice."
+  "genotype": "Df(16)1/+; Tbx1+/-",
+  "assay": "video-oculography vestibulo-ocular reflex adaptation",
+  "notes": "Assessed in mice older than P160; Df(16)1/+ mice aberrantly decreased VOR gain during 1.5x opposite-direction mismatch training, and Tbx1+/- mice showed a similar but milder deficit."
 }
