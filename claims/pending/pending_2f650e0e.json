@@ -14,8 +14,32 @@
   "source_tier": "primary",
   "source_quote": "The analysis of the breakpoints in copy-number variation that was based on SNP array data localized the critical region for the phenotype associated with congenital kidney and urinary tract anomalies to a locus of approximately 370 kb, which contains nine genes (Fig. 1, and Table S3 in the Supplementary Appendix). This region excluded the gene encoding T-box 1 (TBX1), a protein that is not expressed in the murine embryonic kidney, so Tbx1-null mice have normal early nephrogenesis (Fig. S2 in the Supplementary Appendix).",
   "status": "pending",
-  "semantic_triple": null,
-  "related_nodes": [],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of the urinary system",
+    "object_id": "HP:0000079",
+    "result_polarity": "positive"
+  },
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000079"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000077"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -24,6 +48,11 @@
       "event": "extracted",
       "date": "2026-12-16",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-16",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +60,6 @@
   "organism": "Homo sapiens",
   "organism_id": "NCBITaxon:9606",
   "assay": "SNP microarray copy-number variation breakpoint mapping",
+  "assay_id": "OBI:0000537",
   "notes": "Smallest region of overlap across 14 patients with 22q11.2 deletions and CAKUT lies between LCR22 C and D (~370 kb, 9 genes, excluding TBX1)."
 }
