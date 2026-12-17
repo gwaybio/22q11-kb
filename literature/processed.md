@@ -13,3 +13,4 @@
 | Paylor R et al. (2006) Proc Natl Acad Sci U S A | 16684884 | 6 | 2026-12-16 | pending_6750e590, pending_c3e73055, pending_dd3f77ef, pending_e1966005, pending_1843d815, pending_f0bb429a |
 | Sellier C et al. (2014) PLoS One | 25084529 | 7 | 2026-12-16 | pending_3554867c, pending_c9ea223b, pending_15ffa0b6, pending_a9e7925a, pending_857cf54c, pending_a97ea57e, pending_af5cda38 |
 | Xu B et al. (2013) Cell | 23332760 | 7 | 2026-12-16 | pending_0f689b7c, pending_85a5f00a, pending_bbeb4890, pending_57b7d7bd, pending_24210b7e, pending_ad594510, pending_69244d70 |
+| Mukai J et al. (2015) Neuron | 25913858 | 7 | 2026-12-16 | pending_a8a529c6, pending_964beabf, pending_43445fd7, pending_5792a5cc, pending_ed05ea71, pending_7501b112, pending_5687f528 |
