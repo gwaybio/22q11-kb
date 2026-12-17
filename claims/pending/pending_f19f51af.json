@@ -14,8 +14,30 @@
   "source_tier": "primary",
   "source_quote": "There was no interactive effect of COMT158 allele status×proline level for PPI; in both COMT158 allele subgroups the mean PPI performance was not significantly different between those with high proline levels and those with low proline levels (COMTmet: p = 0.748, COMTval: p = 0.296).",
   "status": "pending",
-  "semantic_triple": null,
-  "related_nodes": [],
+  "semantic_triple": {
+    "subject": "COMT",
+    "subject_id": "NCBIGene:1312",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "decreased prepulse inhibition",
+    "object_id": "MP:0009142",
+    "result_polarity": "negative"
+  },
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009142",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -24,6 +46,11 @@
       "event": "extracted",
       "date": "2026-12-16",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-16",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +58,6 @@
   "organism": "Homo sapiens",
   "organism_id": "NCBITaxon:9606",
   "assay": "orbicularis oculi electromyography acoustic startle prepulse inhibition (PPI), TaqMan COMT Val158Met genotyping, and plasma proline chromatography",
+  "assay_id": "OBI:0000435",
   "notes": "Negative result (polarity: negative) for COMT158 x plasma proline interaction on PPI, contrasting with the significant interaction observed for SPEM. PPI subsample had n=40 22q11DS children overall."
 }

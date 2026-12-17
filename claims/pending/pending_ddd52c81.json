@@ -14,8 +14,26 @@
   "source_tier": "primary",
   "source_quote": "Of the three physiological measures, only SPEM and PPI were abnormal in the patient sample.",
   "status": "pending",
-  "semantic_triple": null,
-  "related_nodes": [],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal auditory evoked potentials",
+    "object_id": "HP:0006958",
+    "result_polarity": "negative"
+  },
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0006958",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -24,6 +42,11 @@
       "event": "extracted",
       "date": "2026-12-16",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-16",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +54,6 @@
   "organism": "Homo sapiens",
   "organism_id": "NCBITaxon:9606",
   "assay": "scalp EEG auditory P50 evoked potential click2/click1 gating ratio at Cz",
+  "assay_id": "OBI:0002186",
   "notes": "Negative result (polarity: negative). Table 1 and Table 2: 22q11DS n=49 vs controls n=59 after excluding 1 case and 1 control outlier; F=0.257, p=0.613 with FSIQ covariate (unadjusted Student's t-test p=0.033)."
 }
