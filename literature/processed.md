@@ -14,3 +14,4 @@
 | Sellier C et al. (2014) PLoS One | 25084529 | 7 | 2026-12-16 | pending_3554867c, pending_c9ea223b, pending_15ffa0b6, pending_a9e7925a, pending_857cf54c, pending_a97ea57e, pending_af5cda38 |
 | Xu B et al. (2013) Cell | 23332760 | 7 | 2026-12-16 | pending_0f689b7c, pending_85a5f00a, pending_bbeb4890, pending_57b7d7bd, pending_24210b7e, pending_ad594510, pending_69244d70 |
 | Mukai J et al. (2015) Neuron | 25913858 | 7 | 2026-12-16 | pending_a8a529c6, pending_964beabf, pending_43445fd7, pending_5792a5cc, pending_ed05ea71, pending_7501b112, pending_5687f528 |
+| Vorstman JA et al. (2009) Neuropsychopharmacology | 18769474 | 7 | 2026-12-16 | pending_71317390, pending_23919d23, pending_d65c167b, pending_ddd52c81, pending_4851d683, pending_f19f51af, pending_4cfc80c2 |
