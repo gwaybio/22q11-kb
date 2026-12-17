@@ -16,3 +16,4 @@
 | Mukai J et al. (2015) Neuron | 25913858 | 7 | 2026-12-16 | pending_a8a529c6, pending_964beabf, pending_43445fd7, pending_5792a5cc, pending_ed05ea71, pending_7501b112, pending_5687f528 |
 | Vorstman JA et al. (2009) Neuropsychopharmacology | 18769474 | 7 | 2026-12-16 | pending_71317390, pending_23919d23, pending_d65c167b, pending_ddd52c81, pending_4851d683, pending_f19f51af, pending_4cfc80c2 |
 | Moon AM et al. (2006) Dev Cell | 16399079 | 7 | 2026-12-16 | pending_167be37d, pending_bbce0737, pending_642594cd, pending_9567d21b, pending_1d764492, pending_f7be7027, pending_e3194ea4 |
+| Lopez-Rivera E et al. (2017) N Engl J Med | 28121514 | 6 | 2026-12-16 | pending_e4556765, pending_2f650e0e, pending_3209ffa6, pending_4cdc2387, pending_70f2c18a, pending_d0bb1a70 |
