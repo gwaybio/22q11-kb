@@ -17,3 +17,4 @@
 | Vorstman JA et al. (2009) Neuropsychopharmacology | 18769474 | 7 | 2026-12-16 | pending_71317390, pending_23919d23, pending_d65c167b, pending_ddd52c81, pending_4851d683, pending_f19f51af, pending_4cfc80c2 |
 | Moon AM et al. (2006) Dev Cell | 16399079 | 7 | 2026-12-16 | pending_167be37d, pending_bbce0737, pending_642594cd, pending_9567d21b, pending_1d764492, pending_f7be7027, pending_e3194ea4 |
 | Lopez-Rivera E et al. (2017) N Engl J Med | 28121514 | 6 | 2026-12-16 | pending_e4556765, pending_2f650e0e, pending_3209ffa6, pending_4cdc2387, pending_70f2c18a, pending_d0bb1a70 |
+| Devaraju P et al. (2017) Mol Psychiatry | 27184122 | 6 | 2026-12-16 | pending_3c6e4b5e, pending_d8349e0f, pending_9d2df52e, pending_8a91aded, pending_8162773d, pending_e7a1cab2 |
