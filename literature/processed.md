@@ -18,3 +18,4 @@
 | Moon AM et al. (2006) Dev Cell | 16399079 | 7 | 2026-12-16 | pending_167be37d, pending_bbce0737, pending_642594cd, pending_9567d21b, pending_1d764492, pending_f7be7027, pending_e3194ea4 |
 | Lopez-Rivera E et al. (2017) N Engl J Med | 28121514 | 6 | 2026-12-16 | pending_e4556765, pending_2f650e0e, pending_3209ffa6, pending_4cdc2387, pending_70f2c18a, pending_d0bb1a70 |
 | Devaraju P et al. (2017) Mol Psychiatry | 27184122 | 6 | 2026-12-16 | pending_3c6e4b5e, pending_d8349e0f, pending_9d2df52e, pending_8a91aded, pending_8162773d, pending_e7a1cab2 |
+| Marshall CR et al. (2017) Nat Genet | 27869829 | 6 | 2026-12-16 | pending_4d3efee7, pending_8bc5f553, pending_f441540e, pending_e9a6763b, pending_6b5ce523, pending_9682e8ec |
