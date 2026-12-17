@@ -14,8 +14,44 @@
   "source_tier": "primary",
   "source_quote": "Screening of the TBX1 coding sequence identified a 23-bp frameshift deletion (1320–1342del23bp) in patient V39/02 and in both her sons. The deceased daughter of V39/02 also carried the diagnosis of VCFS, but no DNA was available for analysis. The mutation occurred at the 3′ end of the TBX1 transcript (counting A of the initiation codon as 1; Fig. 4B). This mutation was not detected in 716 controls.",
   "status": "pending",
-  "semantic_triple": null,
-  "related_nodes": [],
+  "semantic_triple": {
+    "subject": "TBX1 1320-1342del23bp",
+    "subject_id": "NC_000022.11:g.19766700_19766722del",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "velocardiofacial syndrome",
+    "object_id": "MONDO:0008644",
+    "result_polarity": "positive"
+  },
+  "related_nodes": [
+    {
+      "label": "Mutation",
+      "identifier": "NC_000022.11:g.19766700_19766722del"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008644"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001642"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000729"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001611"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -24,6 +60,11 @@
       "event": "extracted",
       "date": "2026-12-16",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-16",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,9 +72,16 @@
   "organism": "Homo sapiens",
   "organism_id": "NCBITaxon:9606",
   "assay": "denaturing high-performance liquid chromatography and Sanger sequencing",
+  "assay_id": "OBI:0000626",
   "variant": {
     "text": "1320-1342del23bp",
-    "reference_sequence": "NM_080647"
+    "reference_sequence": "NM_080647",
+    "genomic_hgvs": "NC_000022.11:g.19766700_19766722del",
+    "mane_c_hgvs": "NM_001379200.1:c.1348_1370del",
+    "mane_p_hgvs": "NP_001366129.1:p.(Leu450AlafsTer168)",
+    "tool": "VariantValidator",
+    "tool_version": "4.0.1.dev7+gbdab9c72f",
+    "normalized_date": "2026-12-16"
   },
   "notes": "Single family pedigree (3 genotyped affected individuals: mother V39/02 with VCFS facies and hypernasal speech, son V39/04 aged 17 with VCFS and pulmonary stenosis, son V39/03 aged 13 with VCFS, tetralogy of Fallot, and Asperger syndrome; 716 unrelated British Caucasian blood-donor controls: 482 males, 234 females). Frameshift starts at codon 440, extending TBX1C from 504 to 616 amino acids."
 }

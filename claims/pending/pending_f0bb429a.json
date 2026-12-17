@@ -14,8 +14,36 @@
   "source_tier": "primary",
   "source_quote": "Using the same experimental system, we found that wild-type TBX1 activated the CAT reporter, confirming our previous finding (Fig. 4D), whereas the mutant constructs G145R, 1250delC, and 1320–1342del23bp did not. Overall, these data suggest that the mutation identified in V39/02 and her children is a null mutation and that their disease phenotype results from TBX1 haploinsufficiency.",
   "status": "pending",
-  "semantic_triple": null,
-  "related_nodes": [],
+  "semantic_triple": {
+    "subject": "TBX1",
+    "subject_id": "UniProtKB:O43435",
+    "predicate": "ACTIVATES",
+    "object": "positive regulation of transcription by RNA polymerase II",
+    "object_id": "GO:0045944",
+    "result_polarity": "positive"
+  },
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O43435"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0045944"
+    },
+    {
+      "label": "Mutation",
+      "identifier": "NC_000022.11:g.19766700_19766722del"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0042"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -24,6 +52,11 @@
       "event": "extracted",
       "date": "2026-12-16",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-16",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,10 +64,18 @@
   "organism": "Homo sapiens",
   "organism_id": "NCBITaxon:9606",
   "cell_line": "U2-OS",
+  "cell_line_id": "CVCL_0042",
   "assay": "1T-CAT reporter transactivation ELISA and immunocytochemistry",
+  "assay_id": "OBI:0002082",
   "variant": {
     "text": "1320-1342del23bp",
-    "reference_sequence": "NM_080647"
+    "reference_sequence": "NM_080647",
+    "genomic_hgvs": "NC_000022.11:g.19766700_19766722del",
+    "mane_c_hgvs": "NM_001379200.1:c.1348_1370del",
+    "mane_p_hgvs": "NP_001366129.1:p.(Leu450AlafsTer168)",
+    "tool": "VariantValidator",
+    "tool_version": "4.0.1.dev7+gbdab9c72f",
+    "normalized_date": "2026-12-16"
   },
   "notes": "Transfections performed in quadruplicate in U2-OS cells normalized to beta-gal (pCH110). Although 1320-1342del23bp disrupts the native TBX1 NLS (aa 439-448, PYP->WPR), the frameshifted C-terminus introduces a cryptic NLS (RGRRRRCR at aa 465-472) that restores nuclear localization without restoring transcriptional activation."
 }
