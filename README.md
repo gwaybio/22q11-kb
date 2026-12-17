@@ -9,7 +9,7 @@ An agentic AI knowledge base compiling the primary biomedical literature of 22q1
 <!-- STATS_START -->
 | 🧬 Accepted claims | 🔗 Unique triples | ⏳ Pending claims | 📄 Papers processed | 🕐 Updated |
 |:-----------------:|:-----------------:|:-----------------:|:-------------------:|:----------:|
-| 58 | 56 | 8 | 10 | 2026-12-17 UTC |
+| 58 | 56 | 15 | 11 | 2026-12-17 UTC |
 <!-- STATS_END -->
 
 > **What is a claim vs. a triple?**
