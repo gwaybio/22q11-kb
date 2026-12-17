@@ -11,3 +11,4 @@
 | Newbern J et al. (2008) Proc Natl Acad Sci U S A | 18952847 | 7 | 2026-12-16 | pending_95dd96a2, pending_c93b4035, pending_0b405bb9, pending_2e5abbe0, pending_5daf5810, pending_80c5aa80, pending_36c78a30 |
 | Racedo SE et al. (2015) Am J Hum Genet | 25658046 | 6 | 2026-12-16 | pending_d0bd02e8, pending_c1ba73b1, pending_0969ca57, pending_64533176, pending_01affe86, pending_9b4b2025 |
 | Paylor R et al. (2006) Proc Natl Acad Sci U S A | 16684884 | 6 | 2026-12-16 | pending_6750e590, pending_c3e73055, pending_dd3f77ef, pending_e1966005, pending_1843d815, pending_f0bb429a |
+| Sellier C et al. (2014) PLoS One | 25084529 | 7 | 2026-12-16 | pending_3554867c, pending_c9ea223b, pending_15ffa0b6, pending_a9e7925a, pending_857cf54c, pending_a97ea57e, pending_af5cda38 |
