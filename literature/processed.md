@@ -8,3 +8,4 @@
 | Colomer-Boronat A et al. (2025) Nucleic Acids Res | 40138719 | 6 | 2026-12-16 | pending_2b76717a, pending_1c90ec1d, pending_a7cd68b0, pending_eb838a97, pending_33a21f02, pending_b632aaa5 |
 | Alvino FG et al. (2025) Sci Adv | 40073125 | 7 | 2026-12-16 | pending_f96f6cd8, pending_fb0512ca, pending_32d92785, pending_6bd1c696, pending_b477d289, pending_2dad635c, pending_14062e11 |
 | Tang SX et al. (2017) Transl Psychiatry | 28742080 | 7 | 2026-12-16 | pending_134e9870, pending_deb00c56, pending_8d9072cb, pending_087abc03, pending_03007368, pending_9bc680a5, pending_a695ef52 |
+| Newbern J et al. (2008) Proc Natl Acad Sci U S A | 18952847 | 7 | 2026-12-16 | pending_95dd96a2, pending_c93b4035, pending_0b405bb9, pending_2e5abbe0, pending_5daf5810, pending_80c5aa80, pending_36c78a30 |
