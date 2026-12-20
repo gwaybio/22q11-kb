@@ -20,7 +20,7 @@
    `unresolved_ids`.
 4. **Curation (Curator):** Assigns permanent `C####` (accepted) or `R####` (rejected) IDs and
    enforces scientific governance contracts.
-5. **Deterministic Graph Build (Graph Builder):** Rebuilds Neo4j transactionally from `claims/accepted/`
-   and `knowledge_graph/seeds/` via `khepri build-graph`.
+5. **Deterministic Graph Build (Graph Builder):** Rebuilds the graph (Neo4j or LadybugDB) from `claims/accepted/`
+   and `knowledge-graph/seeds/` via `khepri build-graph`.
 6. **Confidence Scoring (Statistician):** Evaluates independent-DOI replication and publication bias
    (PET-PEESE / RoBMA-PSMA) across accumulated evidence.

@@ -1,0 +1,41 @@
+name: "Curation: Curator Review Session"
+description: "Batch curation request for Curator to review pending claims."
+title: "[CURATOR] Curate: "
+labels: ["curation", "curator", "pending"]
+body:
+  - type: textarea
+    id: claim_ids
+    attributes:
+      label: Pending claim IDs to review
+      placeholder: "pending_1a2b3c4d, pending_5e6f7a8b"
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: "Any background Orchestrator wants Curator to consider"
+      placeholder: "These claims all come from one trial paper. Focus on whether the evidence strength assignments are correct."
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - High — blocking graph insertion
+        - Normal
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: "Curator checklist"
+      options:
+        - label: Review each claim JSON in claims/pending/
+        - label: Check evidence_strength against scientific-governance/scientific-claim-rules/evidence_rubric.yaml
+        - label: "Accept: `uv run khepri ids accept <pending_id>` (assigns C####, moves to claims/accepted/), hand off to Graph Builder, close the claim issue"
+        - label: "Reject: `uv run khepri ids reject <pending_id>` records the rejected event with its rejection_class and reason; close with an explanation"
+        - label: Spot-check 1 accepted claim at random for audit
+        - label: Comment on this issue with an accept/reject summary

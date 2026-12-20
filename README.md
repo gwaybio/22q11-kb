@@ -9,8 +9,10 @@ An agentic AI knowledge base compiling the primary biomedical literature of 22q1
 <!-- STATS_START -->
 | 🧬 Accepted claims | 🔗 Unique triples | ⏳ Pending claims | 📄 Papers processed | 🕐 Updated |
 |:-----------------:|:-----------------:|:-----------------:|:-------------------:|:----------:|
-| 111 | 102 | 1 | 17 | 2026-12-20 UTC |
+| 111 | 102 | 1 | 17 (~0.9%) | 2026-12-20 UTC |
 <!-- STATS_END -->
+
+Papers processed is also shown as an approximate share of the PubMed literature for this disease (the NCBI count for `disease.pubmed_query` in `khepri.yaml`, cached in `literature/pubmed_total.json` and refreshed every 30 days).
 
 > **What is a claim vs. a triple?**
 > - A **claim** is a single falsifiable scientific finding extracted from one paper — complete with a verbatim quote, publication date, ECO evidence type, experimental context, and strength grade (`claims/accepted/C####.json`).
@@ -40,9 +42,28 @@ GitHub issues, isolated git worktrees, and CI validators as a formal engineering
    ontology CURIEs.
 2. **Adversarial verification & curation:** **Verifier** audits flagged claims read-only against
    primary sources; **Curator** assigns permanent `C####` (accepted) or `R####` (rejected) IDs.
-3. **Deterministic graph construction:** **Graph Builder** rebuilds [Neo4j](https://neo4j.com/)
-   transactionally from `claims/accepted/` so claim JSON files remain the sole source of truth,
+3. **Deterministic graph construction:** **Graph Builder** rebuilds the LadybugDB (embedded, single-file) graph
+   from `claims/accepted/` so claim JSON files remain the sole source of truth,
    while **Statistician** scores publication bias and independent replication.
+
+## Knowledge Graph
+
+### Graph stats
+
+<!-- GRAPH_STATS_START -->
+| 🕸️ Total nodes | 🧪 Biological entities | 🔀 Total edges | 🧭 Typed biological edges | 🔖 Entity links |
+|:--------------:|:----------------------:|:--------------:|:-------------------------:|:---------------:|
+| 0 | 0 | 0 | 0 | 0 |
+<!-- GRAPH_STATS_END -->
+
+- **Nodes** are claims, publications and biological entities; **entities** are the grounded genes, variants, phenotypes, diseases, chemicals, cell types and so on.
+- **Typed biological edges** are the entity-to-entity relationships that claims support; **entity links** connect each claim to the entities it mentions.
+
+![22q11-kb Biological Entity Network](docs/graph_hairball.png)
+
+![22q11-kb Knowledge Graph Composition](docs/graph_composition.png)
+
+Computed from the deterministic graph plan (accepted claims plus seeds), so the figures match either graph backend.
 
 ## Agent Roster
 
@@ -69,6 +90,12 @@ automatically regenerates three live corpus figures in `literature/`:
 - `literature/papers_by_year_cdf.png` — Cumulative publication history across time and disease milestones.
 - `literature/papers_by_field_cdf.png` — Two-panel breakdown by NIH iCite translational domain and OpenAlex primary subfield.
 - `literature/papers_by_access_stacked.png` — 5-year Open Access (PMC) vs. paywalled literature coverage.
+
+### Corpus health and scope drift
+
+![22q11-kb Scope Drift Health Check](docs/scope_drift.png)
+
+Each processed paper is classified as core 22q11.2DS, overlap, or drift using the `disease.scope_drift` vocabulary in `khepri.yaml`. The figure flags any 100-paper window where drift exceeds 15.0%.
 
 ## Quickstart
 

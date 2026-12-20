@@ -2,62 +2,70 @@
 
 ## Mission
 
-Compile the known history of **22q11.2 deletion syndrome** (`22q11.2DS`) biology and clinical
-outcomes into a rigorous, traversable, evidence-graded knowledge graph. Every claim is falsifiable,
-traceable to a verbatim source quote, and graded by the strength of its evidence.
+Compile the known history of 22q11.2 deletion syndrome (22q11.2DS) biology and clinical outcomes into a rigorous, traversable, evidence-graded knowledge graph. Every claim is falsifiable, traceable to a verbatim source quote, and graded by the strength of its evidence.
 
-Your role, rules, and skills live in `.hermes/profiles/<handle>/SOUL.md`.
+Your role, rules and skills are in your `SOUL.md` (`.hermes/profiles/<handle>/SOUL.md`). This file holds only what every agent shares.
 
-## The Claim Path
+## The claim path
 
-A claim moves from paper to graph: **Extractor** extracts it, **Grounder** grounds it to ontology
-CURIEs, **Verifier** audits it when needed, **Curator** accepts or rejects it, **Graph Builder**
-builds the Neo4j graph deterministically, and **Statistician** scores confidence as independent
-evidence accumulates. **Orchestrator** coordinates routing; **Gregory Way** is the human PI.
+A claim moves from paper to graph. Extractor extracts it, Grounder grounds it to ontology identifiers, Verifier verifies it when needed, Curator accepts or rejects it, Graph Builder writes it to the graph, and Statistician scores confidence as evidence accumulates. Papers, claims and infrastructure work move concurrently. Orchestrator routes between agents; Gregory Way is the human PI.
 
-Claims live in `claims/pending/`, `claims/accepted/`, and `claims/rejected/`. `claims/schema.json`
-and `scientific-governance/claim-validation-harness/claim_validator.py` define a valid claim.
+Claims live in `claims/pending/` (primary work in progress), `claims/secondary/` (review-sourced secondary leads; not counted in README/graph stats), `claims/accepted/` and `claims/rejected/`. `claims/schema.json` and the validator define a valid claim. `khepri.yaml` defines the project, the disease scope and the agent roster.
 
-## Worktrees & Shared Checkout
+## Worktrees and the shared checkout
 
-Work in a dedicated git worktree, one per task:
+Work in a git worktree, one per task:
 
 ```bash
-scripts/new_worktree.sh <handle> <branch> [suffix]
+scripts/new_worktree.sh <handle> <branch> [suffix]   # -> ../22q11-kb-<handle>[-<suffix>]; sets your commit identity and installs the hooks
+git worktree remove ../22q11-kb-<handle>             # after the work merges, from the shared checkout
 ```
 
-Never switch branches, pull, or edit files directly in the shared checkout.
+The shared checkout (the main clone of `gwaybio/22q11-kb`) is where every agent loads its soul, skills and this file from. A cron job runs `scripts/sync_shared_checkout.sh` (every few minutes) to fast-forward it to `origin/main`. It leaves the checkout alone if a tracked file is modified or it is not on `main`.
 
-## Pushing & Protected Paths
+Agents never switch branches, pull or edit files in the shared checkout: an edit there is invisible to git, and the role skills are read-only. Only the cron job and the PI update it. Edit skills and souls in your worktree and open a PR. The PI may switch branches there to read or change things; agents then load whatever is checked out, so the PI returns it to `main` when done.
 
-- Push branches with a full refspec: `git push origin <branch>:<branch>`.
-- Changes to the **agent harness** (`khepri.yaml`, `AGENTS.md`, `.agents/`, `.hermes/`) and
-  **scientific governance** (`scientific-governance/scientific-claim-rules/`,
-  `scientific-governance/claim-validation-harness/`, `scientific-governance/approved-graph-snapshots/`,
-  `claims/schema.json`, `DESIGN.md`, `.github/CODEOWNERS`) MUST reach `main` through a pull request.
-- Claims, literature logs, stats, and non-governance tooling may be pushed via
-  `uv run khepri queue push-worktree --worktree <path> --remove`.
-- Never force-push and never use `--no-verify` on a bot commit.
+## Pushing and branches
 
-## Commits & Identity
+- Push with a full refspec: `git push origin <branch>:<branch>`. The short form can update `main` when a branch's upstream is `origin/main` and `push.default=upstream`. `scripts/new_worktree.sh` avoids this.
+- You may push to `main` directly, except for the two categories that need a PR (see Pull requests). `uv run khepri queue push-worktree --worktree <path> --remove` serializes concurrent pushes (fetch, rebase, push, retry). The pre-push hook (`scripts/refuse_main_push.sh`) refuses a push to `main` that touches either PR category, and any deletion of `main`. `KHEPRI_ALLOW_MAIN_PUSH=1` for one push needs the PI's approval.
+- On a push conflict, stop and message Orchestrator. Do not force-push.
+- Whoever merges a PR deletes its branch. If a worktree holds the branch, do not use `gh pr merge --delete-branch`: it force-deletes the local branch and can lose unpushed commits. Check that the local head equals `gh pr view N --json headRefOid`, merge, confirm the state is `MERGED`, then delete the remote branch, remove the worktree and run `git branch -d`.
 
-Every bot commit uses your per-worktree identity (`<Name> (22q11-kb) <handle@22q11-kb.bot>`)
-and includes the trailer:
+## Commits and identity
 
-```text
-Co-authored-by: Gregory Way <gregory.way@gmail.com>
-```
+Every bot commit has your own identity as author and committer (`<Name> (22q11-kb)`, `<handle>@22q11-kb.bot`; set in `.hermes/profiles/<handle>/gitconfig`) and the trailer `Co-authored-by: Gregory Way <gregory.way@gmail.com>`.
 
-Never run plain `git config user.name` or `git config user.email` — all worktrees share `.git/config`.
+Never run `git config user.name` or `user.email`. All worktrees share one `.git/config`, so the last writer wins and your commit is attributed to another agent. `scripts/new_worktree.sh` sets your identity per worktree; fix an existing one with `scripts/new_worktree.sh --identity-only <handle> [worktree-path]`. The commit-msg hook (`scripts/enforce_coauthor.sh`) refuses a wrong identity or a missing trailer; when the runtime sets `KHEPRI_AGENT=<handle>` in your environment it also refuses a commit attributed to another agent. Never use `--no-verify` on a bot commit.
 
-## Issues & Comments
+## Skills
 
-- Comment on the originating paper issue at each stage starting with `[AgentName]` and using
-  `STATUS:`, `BLOCKER:`, or `QUESTION:`.
-- Never `@`-tag people or agents in issues or PRs.
+Skills live in the repo under `.hermes/agentic_harness/skills/` (layout in its `README.md`), one live copy, no local duplicates. Any agent runtime reads them from there (`.agents/` bridges other runtimes to the same files).
 
-## Neo4j & Python Environment
+- **Role skills** (`role_skills/<handle>/`) say what your role requires; your soul names yours and you load it first. They are read-only for agents; a change goes through a PR. They are generated from `khepri.yaml` by `khepri init --refresh`. Read another role's skill whenever you need to see how that role works.
+- **Generated files.** Every file listed in `.khepri/manifest.json` with `"owner": "khepri"` (this file, souls, role skills, the claim schema and contract, the validator, workflows, `scripts/`) is generated by khepri-kb: a local edit is overwritten or blocks the next `khepri init --refresh`. Propose the change to khepri-kb instead, or put it in a file khepri does not generate.
+- **Agent skills** (`agent_skills/<handle>/`) are yours: put what you learn that goes beyond the role skill here, and it reaches `main` through a PR. `khepri init --refresh` never touches them.
 
-- Neo4j URI `bolt://localhost:7687`, user `neo4j`. Password comes strictly from
-  `NEO4J_PASSWORD` (never hardcoded, no fallback).
-- Always run Python through `uv run ...` (never bare `python3`).
+## Pull requests
+
+Changes fall into three categories:
+
+1. **Agent harness** needs a PR: `khepri.yaml`, `AGENTS.md`, `.agents/` (rules and skill mappings for other runtimes), and `.hermes/` (souls, skills, profile files). Skills (`.hermes/agentic_harness/skills/`) have no CODEOWNERS owner, so whoever has the PR ready can merge it.
+2. **Scientific governance** needs a PR: what defines a correct claim and graph. That is `scientific-governance/scientific-claim-rules/`, `scientific-governance/claim-validation-harness/`, `scientific-governance/approved-graph-snapshots/`, `claims/schema.json`, `DESIGN.md` (Architecture Decision Record), and `.github/CODEOWNERS`. (`scientific-governance/required-graph-assertions/` is test data agents add to, and is not in this category.)
+3. **Everything else** may be pushed directly to `main`: claims, the graph, tooling, CI, docs, seeds, scripts. The engineering harness is there to catch problems.
+
+For a PR, describe what changed and why; the PI dispatches review and approves. Keep a rule, the code that enforces it, its tests and any data it would fail in one commit or PR, so `main` does not go red.
+
+## Issues and messages
+
+- **GitHub issues** are the durable record of a paper or claim: what was done, the IDs, decisions, and questions whose answers belong on the record. Comment on the originating paper issue at each stage. Every comment begins with `[AgentName]`, because bot comments may post under the PI's account. Use the prefixes `STATUS:`, `BLOCKER:` and `QUESTION:`.
+- **Agent messages** (your agent runtime's dispatch and handoff) are for dispatch, handoffs and quick questions between agents. Agents message Orchestrator, who routes. When your stage is done, message Orchestrator as well as commenting: say what was done, any blockers, and whether the next stage is ready.
+- **Never tag anyone** in an issue or PR: no `@` handles of agents or people. Tags send email.
+
+## Graph database: LadybugDB
+
+The graph is an embedded single-file LadybugDB database, `knowledge-graph/22q11-kb.lbug`, built by `uv run khepri build-graph` (install with `uv sync --extra ladybug`). There is no server and no password. The `.lbug` file is a build artifact (gitignored): rebuild it from the claim files, never edit it. Claim IDs (`uv run khepri ids accept|reject`) do not need the database.
+
+## Python environment
+
+Use the shared project venv: `uv run khepri <command>` or `uv run python <script>` from the repository root. Never use bare `python3`, create a private venv, or `pip install` in the repo or your profile directory. If an import fails you are on the wrong interpreter; the package is not missing.

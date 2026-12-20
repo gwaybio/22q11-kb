@@ -8,7 +8,7 @@ under human-owned scientific governance.
 
 1. **Claim files are the source of truth:** Accepted claims live in `claims/accepted/C####.json`,
    pending claims in `claims/pending/pending_<hex>.json`, and rejected claims in
-   `claims/rejected/R####.json`. The Neo4j graph is deterministically rebuilt from these files.
+   `claims/rejected/R####.json`. The knowledge graph is deterministically rebuilt from these files.
 2. **FETA two-stage separation:** Extraction of falsifiable claims with verbatim `source_quote`s
    (Extractor) is strictly separated from ontology CURIE grounding
    (Grounder) so ontology lookup noise never contaminates literature reading.
