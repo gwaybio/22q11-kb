@@ -1,0 +1,94 @@
+# Extractor's literature guide (reference)
+
+The workflow is in `SKILL.md`; this file holds the detail behind it.
+
+## Full-text availability
+
+| Source | Access | Method |
+|--------|--------|--------|
+| PubMed Central (PMC) | Free for OA papers | NCBI `efetch db=pmc` or Europe PMC `fullTextXML` |
+| bioRxiv / arXiv | Always free | resolve the DOI / arXiv id |
+| Paywalled journals | Abstract only | PubMed `efetch rettype=abstract` |
+
+When full text is unavailable:
+1. Use the abstract (and any methods detail it gives)
+2. Note in claim JSON: `"notes": "Full text unavailable, extracted from abstract"`
+3. Assign evidence_strength conservatively (max 3 from abstract alone)
+4. Say `[PAYWALL]` in your STATUS comment so the PDF can be requested; supplied PDFs go under `literature/paywalled_pdfs/` (gitignored)
+
+## Paper types: primary research vs review articles
+
+Every `[EXTRACTOR] Read:` issue says which type the paper is. They are handled differently.
+
+| Type | What Extractor does | What Extractor does NOT do |
+|------|----------------|-----------------------|
+| **Primary research** (trial, cohort, case series, lab study, original data) | Extract falsifiable claims (workflow in `SKILL.md`) | |
+| **Review / guideline / meta-analysis of other studies** | Extract claims as leads: `source_tier: secondary`, `evidence_type: ECO:0000033`, strength at most 2, `cited_pmids` naming the primary paper (`PMID:...`), saved in `claims/secondary/`, to be fact-checked against that paper later. Also list the primary papers it cites, with resolved PMIDs and DOIs, in a STATUS comment so they can be queued (`uv run khepri queue queue-cited`). | Accept or ground them: acceptance refuses a secondary claim, and Grounder does not ground it. |
+
+Why: a review restates other people's findings. A claim extracted from it is second-hand and must not count as independent support, so it is held as a lead and Curator confirms it once the primary paper is read. The primary papers the review cites are where accepted claims come from. If a primary paper is paywalled, say so in the catalogue; do not fall back to the review's summary of it.
+
+If you cannot tell which type a paper is, ask Orchestrator before extracting.
+
+## What counts as a claim
+
+**Yes:** a declarative, standalone, falsifiable statement with a measured or stated result, e.g. "Drug X reduces tumor volume by ≥20% in pediatric patients with 22q11.2DS" (clinical_outcome) or "Gene-deficient cells show elevated pathway activity compared to controls" (molecular_function).
+
+**No:**
+- "22q11.2DS is an interesting disease" (not falsifiable)
+- "Drug X may help some patients" (too vague)
+- "See Figure 3" (not standalone)
+- How a consensus was reached rather than what it concluded: Delphi participation rates, agreement percentages, panel sizes, survey response counts. These describe the process, not biology, and the graph has no node or edge type for them; they get rejected as `structural`. Extract what the panel adopted, not how it voted. If a "not adopted" outcome matters biologically, note it in the claim about the adopted criterion.
+
+## Evidence strength quick guide
+
+| Strength | Assign when |
+|----------|-------------|
+| 5 | Independent replication (two or more independent studies show the same result); not decided by evidence type |
+| 4 | Phase 3 RCT, replicated across labs |
+| 3 | Phase 2, validated animal model |
+| 2 | Phase 1, single study, in vitro only |
+| 1 | Expert opinion, hypothesis, your inference |
+
+When in doubt, go lower. Curator will upgrade if warranted.
+
+## Context fields
+
+The claim records the context in which it was demonstrated. Extractor fills the text fields at extraction, **as the paper gives them**; Grounder grounds the identifier fields at Stage 2 and Verifier checks them at verification.
+
+| Field | Who fills | Format |
+|-------|-----------|--------|
+| `organism` | Extractor | free text as in the paper: `"human"`, `"mouse"`, `"Saccharomyces cerevisiae"` (not `in_vitro`: that is the system, not an organism) |
+| `cell_line` | Extractor | free text: the line name as written |
+| `cell_type` | Extractor | free text: `"astrocyte"`, `"mast cell"` |
+| `tissue` | Extractor | free text: `"peripheral nerve"`, `"skin"` |
+| `genotype` | Extractor | free text, animal models: the genotype string as written |
+| `construct` | Extractor | free text: the mutant or engineered construct as written |
+| `assay` | Extractor | free text: the assay as written |
+| `variant` | Extractor (`text`, `reference_sequence`), Grounder (the rest) | the variant exactly as written; the reference sequence as written with its version, or `not stated` (never filled in) |
+| `organism_id`, `cell_line_id`, `cell_type_id`, `tissue_id`, `genotype_id`, `assay_id` | Grounder | NCBITaxon, Cellosaurus `CVCL_`, Cell Ontology `CL:`, UBERON, MGI allele, OBI |
+
+Fill what you can from the abstract and methods. One value per field and one context per claim: split a sentence that covers two contexts into two claims that share the verbatim quote. Leave the identifier fields and the variant's normalized parts empty: Grounder fills them.
+
+## source_quote — the paper's own words (REQUIRED)
+
+The validator **enforces** it: a claim extracted on or after the date in `claim_contract.yaml` (`source_quote.required_from`) **fails** if `source_quote` is missing, null or empty.
+
+What else the validator checks, and what it cannot:
+- At least 20 characters (at most 1000, from the schema).
+- It must **differ from `claim_text`**. `claim_text` is your cleaned-up statement; the quote is the paper's wording. Identical text (ignoring case, spacing and a final period) fails.
+- Two sentences are fine only if they are adjacent in the paper. No `...` or `[...]`, and do not drop words from inside a sentence.
+- Abstract-only papers: quote the abstract sentence.
+- If you cannot find a sentence that supports the claim, the claim is your inference rather than the paper's: do not write it.
+- The validator **cannot see the paper**, so it does not check that the quote really occurs in it. Check that yourself before writing the file:
+
+```python
+import re
+norm = lambda s: re.sub(r"\s+", " ", s).strip()
+assert norm(claim["source_quote"]) in norm(paper_text), "source_quote is not verbatim"
+```
+
+If this fails on text that looks identical, the PDF extraction changed a ligature, hyphen or line break: copy from the cleaned text, not from the PDF viewer.
+
+## source_date — ISO publication date
+
+Populate `source_date` (YYYY-MM-DD, required) from the PubMed record alongside `source_year`; the source is written as `PMID:`. `source_date` enables point-in-time graph queries ("knowledge graph as of 1995"). If PubMed gives only a year with no month/day, `source_year` is sufficient.

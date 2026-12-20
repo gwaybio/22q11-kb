@@ -1,0 +1,78 @@
+name: "Claim: Lifecycle Tracking"
+description: "Track a single claim from extraction through graph insertion."
+title: "[CLAIM] "
+labels: ["claim", "pending"]
+body:
+  - type: input
+    id: claim_id
+    attributes:
+      label: Claim ID
+      description: "The pending ID (from `uv run khepri ids pending`), or the C#### ID once accepted."
+      placeholder: "e.g. pending_1a2b3c4d or C0042"
+    validations:
+      required: true
+
+  - type: textarea
+    id: claim_text
+    attributes:
+      label: Claim text
+      description: "Declarative, falsifiable statement. Max 500 chars."
+      placeholder: "e.g. Loss of the disease gene increases downstream pathway activity in patient-derived cells"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: claim_type
+    attributes:
+      label: Claim type
+      options:
+        - molecular_function
+        - pathway_interaction
+        - clinical_outcome
+        - genetic_association
+        - drug_response
+        - phenotype_association
+        - model_validation
+    validations:
+      required: true
+
+  - type: dropdown
+    id: evidence_strength
+    attributes:
+      label: Evidence strength
+      options:
+        - "5 — Definitive (independent replication, or foundational proof accepted as consensus)"
+        - "4 — Strong (well-powered clinical study, replicated cohort)"
+        - "3 — Moderate (validated preclinical, small clinical)"
+        - "2 — Preliminary (single study, case report)"
+        - "1 — Speculative (expert opinion, hypothesis)"
+    validations:
+      required: true
+
+  - type: input
+    id: source
+    attributes:
+      label: Source (PMID or DOI)
+      placeholder: "PMID:12345678 or DOI:10.xxxx/yyyy"
+    validations:
+      required: true
+
+  - type: input
+    id: extracting_agent
+    attributes:
+      label: Extracted by
+      placeholder: "extractor"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: status
+    attributes:
+      label: Lifecycle status
+      options:
+        - label: "Extracted — JSON in claims/pending/ (Extractor)"
+        - label: "Grounded — semantic_triple set (Grounder)"
+        - label: "Validated — passes `uv run khepri validate`"
+        - label: "Verified — Verifier confirmed (if requested)"
+        - label: "Curated — Curator accepted (C#### assigned)"
+        - label: "In graph — Graph Builder rebuilt the graph"
