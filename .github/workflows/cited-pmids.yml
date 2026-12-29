@@ -10,7 +10,7 @@ jobs:
   cited-pmids:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v5
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
       - run: uv sync
       - run: uv run python scientific-governance/claim-validation-harness/check_cited_pmids.py
