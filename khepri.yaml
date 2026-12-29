@@ -6,6 +6,7 @@ project:
   slug: 22q11-kb
   github_repo: gwaybio/22q11-kb
   bot_domain: 22q11-kb.bot
+  graph_backend: ladybug
   pi_name: Gregory Way
   pi_email: gregory.way@gmail.com
   pi_github: gwaybio
@@ -120,14 +121,20 @@ agents:
     name: Statistician
     handle: statistician
     tag: STATISTICIAN
-    description: Scores publication bias and independent-DOI confidence (PET-PEESE
-      / RoBMA-PSMA)
+    description: Derives evidence-graded Assertions with scope and categorical verdicts
+      from accepted claims
+  assertion_curator:
+    name: Assertion Curator
+    handle: assertion-curator
+    tag: ASSERTION_CURATOR
+    description: Independently curates derived Assertions (accept, return, reject,
+      deduplicate)
   graph_builder:
     name: Graph Builder
     handle: graph-builder
     tag: GRAPH
-    description: Deterministically rebuilds and validates the Neo4j knowledge graph
-      from accepted claims and seeds
+    description: Deterministically rebuilds and validates the LadybugDB knowledge
+      graph from accepted claims, assertions, and seeds
   infra_engineer:
     name: Infra Engineer
     handle: infra-engineer
