@@ -1,10 +1,12 @@
 # TRUSTED SPECIFICATION — HUMAN-OWNED
 # Only Gregory Way or Curator may modify this file (PR required).
-# Formal scientific contract defining a valid claim in 22q11-kb.
+# This is the formal contract that defines a valid claim in 22q11-kb.
+# Corresponds to AlphaProof Code's "trusted specification" role.
+# Any claim failing these rules is rejected regardless of who wrote it.
 
 version: "3.0"
 authority: "Gregory Way + Curator"
-last_reviewed: "2026-12-16"
+last_reviewed: "2026-12-29"
 
 claim_types:
   molecular_function:
@@ -47,6 +49,12 @@ claim_types:
       - ECO:0000179
       - ECO:0000033
     required_related_node_labels: [Phenotype]
+    notes: >
+      Gene nodes are sufficient for gene-level epidemiological claims
+      (e.g. 'pathogenic variants in the gene occur in X% of patients').
+      Mutation nodes (requiring hgvs_cdna) are reserved for specific
+      variant-level claims. When ClinVar-derived claims arrive, revisit
+      adding a GeneticVariantClass node type.
 
   drug_response:
     description: "Drug efficacy, mechanism, or resistance"
@@ -80,48 +88,102 @@ claim_types:
     required_related_node_labels: [CellLine]
 
 global_rules:
-  - claim_text must be a declarative, falsifiable statement (<= 500 characters)
+  - claim_text must be a declarative, falsifiable statement
+  - claim_text must not exceed 500 characters
   - at least one of source_pmid or source_doi must be present
-  - curation_history must start with an extracted event and carry date and agent on every event
+  - curation_history must be present, start with an `extracted` event by a registered agent or "human", and every event carries a date and an agent (see curation_history)
   - evidence_strength must be consistent with evidence_type (see evidence_rubric.yaml)
-  - semantic_triple.predicate must be a key in edge_constraints.yaml predicate_mapping
-  - rejected claims must carry rejection_class ('structural' -> route to Grounder, 'biological' -> record via Graph Builder)
-  - pending claims must have pending_id (8-char hex) and claim_id null
-  - accepted claims must have claim_id C####+; rejected claims R####+
-  - every claim extracted on or after source_quote.required_from must include a verbatim source_quote
-  - source_date (YYYY-MM-DD) is required on every claim
+  - semantic_triple.predicate must be a key in edge_constraints.yaml predicate_mapping (Biolink-validated)
+  - if status is 'rejected', the latest `rejected` event in curation_history must carry rejection_class 'structural' or 'biological' (the only home of the rejection fields)
+  - rejection_class structural = encoding problem, route back to Grounder for re-grounding
+  - rejection_class biological = biology wrong or unsupported, Graph Builder writes to graph as a rejected claim
+  - pending claims must have pending_id set (8-char hex); claim_id must be null
+  - accepted claims must have claim_id set (C####+ pattern, 4 or more digits, zero-padded to at least 4); pending_id should be null
+  - rejected claims must have claim_id set (R####+ pattern, 4 or more digits, zero-padded to at least 4); pending_id should be null
+  - claims whose `extracted` event is dated on or after source_quote.required_from must have a non-empty source_quote (see source_quote section)
+  - evidence_type is one of the eight ECO terms in `evidence_types`; ECO:0000033 only on a secondary claim, and a secondary claim must have ECO:0000033 (see source_tier)
+  - source_date (the paper's publication date) is required on every claim
+  - status must equal the state the latest curation_history event leads to (see curation_history)
+  - agent_type must follow the agent_type rule
 
+# source_quote: the paper's own words, so a reviewer can check the claim against the source.
+# Required only for claims EXTRACTED on or after `required_from` (compared against the date of the claim's
+# first `extracted` curation_history event, ISO YYYY-MM-DD). Claims extracted earlier are not required to have one: the
+# validator WARNs (never FAILs) and they are NOT backfilled (that needs Extractor to re-read the papers). A quote that is present must pass
+# the sanity checks below whatever the date. Whether the quote really occurs in the paper text
+# is NOT checked: the validator has no paper text (see the Extractor role skill, references/guide.md, for a self-check).
 source_quote:
   required_from: "2020-01-01"
-  min_length: 20
-  must_differ_from_claim_text: true
+  min_length: 20            # characters after stripping whitespace
+  must_differ_from_claim_text: true   # compared ignoring case, whitespace and a final period
 
+# result_polarity rules:
+# - Optional field on semantic_triple. Values: "positive" (default), "negative".
+# - Existing claims without result_polarity are treated as positive.
+# - Negative claims describe absence of effect (e.g. "does NOT stimulate").
+# - The predicate stays the same (ACTIVATES, INHIBITS, etc.); polarity inverts meaning.
+# - Coalescing key: (subject_id, predicate, object_id, result_polarity).
+#   Two edges when both polarities exist for the same triple.
+# - result_polarity lives on:
+#     1. semantic_triple in claim JSON (optional, default positive)
+#     2. Claim node property in the graph (string, default "positive")
+#     3. Layer 1 coalesced direct edge property (part of MERGE key)
+
+# source_tier: distinguishes primary (extracted from the original study) from secondary
+# (extracted from a review article restating another study's findings).
+# ECO rule from DESIGN.md A6.
 source_tier:
   field: source_tier
   type: string
   enum: [primary, secondary]
-  optional: true
+  optional: true          # absent = primary (all existing claims)
   default: primary
+
+  # cited_pmids: the primary paper(s) the review cites for this claim.
+  # Required and non-empty when source_tier is secondary.
+  # Must be absent or empty when source_tier is primary (or absent).
+  # Do NOT reuse supporting_dois: Statistician reads that for independent evidence,
+  # and a cited paper is the thing the review restates, not independent support.
   cited_pmids:
     type: array
-    items: string
+    items: string          # PMID:12345678 (prefix, 6-8 digits)
     required_when: "source_tier == secondary"
     forbidden_when: "source_tier == primary or source_tier absent"
+
+  # Hard gate: a secondary claim cannot be accepted.
+  # `khepri ids accept` must refuse any claim with source_tier == secondary.
+  # This is the safety net that prevents accidental acceptance regardless
+  # of whether agents follow the guide rules.
   acceptance_rule: >
     A claim with source_tier: secondary cannot be accepted.
+    `khepri ids accept` must raise an error if source_tier == secondary.
+
+  # Strength cap: unconfirmed secondary claims are capped at evidence_strength 2.
   strength_cap: 2
+
+  # Two-way rule (DESIGN.md A6): a secondary claim must have evidence_type ECO:0000033
+  # (author statement supported by traceable reference: the review restates a cited paper),
+  # and ECO:0000033 is only allowed on a secondary claim. A claim with source_tier absent is primary.
   secondary_evidence_type: ECO:0000033
 
+# Evidence types: a closed list of eight ECO (Evidence and Conclusion Ontology) terms, DESIGN.md A6.
+# evidence_type is one string. These ids and labels are exact. The validator checks that evidence_type is one of
+# these ids (and that the claim type allows it); `khepri lookup-ids` checks each id's label against ECO.
 evidence_types:
   "ECO:0000180": clinical study evidence
   "ECO:0000179": animal model system study evidence
-  "ECO:0000178": in vivo assay evidence
-  "ECO:0000181": in vitro assay evidence
+  "ECO:0000178": in vivo assay evidence          # living cells in culture, including yeast (not an animal study)
+  "ECO:0000181": in vitro assay evidence         # cell-free assays on purified components
   "ECO:0007672": computational evidence
-  "ECO:0000044": sequence similarity evidence
+  "ECO:0000044": sequence similarity evidence    # homology claims; a descendant of ECO:0007672
   "ECO:0000034": author statement without traceable support
-  "ECO:0000033": author statement supported by traceable reference
+  "ECO:0000033": author statement supported by traceable reference   # secondary claims only
 
+# Claim history (DESIGN.md A4). curation_history is what our agents did, in a closed vocabulary; the
+# date is the date we acted. `status` is the state the latest event leads to: status_after lists the
+# statuses each event allows. A rejected event carries rejection_class (and its reason); there are no
+# top-level rejection fields. A `resurrected` event needs a reason (it cites the new paper). The agent of an
+# accepted event is curator or human. The first event is `extracted`, and dates never go backwards.
 curation_history:
   events: [extracted, grounded, verified, accepted, rejected, resurrected]
   status_after:
@@ -133,12 +195,17 @@ curation_history:
     resurrected: [pending]
   accepted_by: [curator, human]
   reason_required_for: [resurrected]
+  # literature_history (reinforced_by, contradicted_by) is checked by claims/schema.json alone.
 
+# agent_type (Biolink, DESIGN.md A6): manual_agent if a person extracted the claim; else
+# manual_validation_of_automated_agent when a `human` verified or accepted event is in curation_history;
+# else text_mining_agent. The stored value must equal the result.
 agent_type:
   default: text_mining_agent
   human_checked: manual_validation_of_automated_agent
   human_written: manual_agent
 
+# Context fields (DESIGN.md A5). Each identifier needs its text; `in_vitro` is not an organism.
 context_pairs:
   organism: organism_id
   cell_line: cell_line_id
@@ -146,18 +213,43 @@ context_pairs:
   tissue: tissue_id
   genotype: genotype_id
   assay: assay_id
-
 variant_normalization:
+  # a normalized form (genomic or MANE) needs the tool, its version and the date
   requires_when_normalized: [tool, tool_version, normalized_date]
 
+# Allowed predicates for semantic_triple.predicate.
+# AUTHORITATIVE LIST: edge_constraints.yaml predicate_mapping keys.
+# The validator checks against predicate_mapping in edge_constraints.yaml,
+# not this file. Do not duplicate the list here, to prevent drift between
+# two copies. See edge_constraints.yaml predicate_mapping for the current set.
+
+# Domain and range check:
+# The validator checks that semantic_triple subject and object node types
+# match the predicate's from/to lists in edge_constraints.yaml.
+# Node types are read from related_nodes: the entry whose identifier matches
+# subject_id or object_id provides the label. If no matching entry exists,
+# that is itself a FAIL (broken grounding).
 domain_range_check:
   source: edge_constraints.yaml edge_types (from/to lists)
   node_type_source: related_nodes labels (matched by identifier to subject_id/object_id)
   enforcement: FAIL
-  applies_to: [accepted, pending]
-  missing_related_node: FAIL
+  applies_to: [accepted, pending]  # rejected claims exempt
+  missing_related_node: FAIL       # no related_node matching a triple CURIE is always FAIL
+  note: >
+    The validator reads each predicate's from and to lists from
+    edge_constraints.yaml edge_types. For the claim's subject_id, it finds
+    the related_nodes entry with matching identifier and reads its label;
+    same for object_id. If the subject label is not in from, or the object
+    label is not in to, the check fires at the enforcement level above.
 
+# related_nodes identifier uniqueness:
+# Each CURIE in related_nodes must appear at most once, with one label.
+# A CURIE labelled both Gene and Mutation makes domain/range ambiguous.
+# The validator FAILs any claim where the same identifier appears in
+# related_nodes with different labels.
 related_nodes_unique_identifier:
   rule: >
-    Within a single claim's related_nodes array, each identifier value must appear at most once.
-  enforcement: FAIL
+    Within a single claim's related_nodes array, each identifier value
+    must appear at most once. If the same identifier appears with
+    different labels, the validator FAILs the claim.
+  enforcement: FAIL       # always FAIL — this is a data integrity rule, not phased

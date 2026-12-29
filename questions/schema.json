@@ -1,0 +1,246 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/gwaybio/22q11-kb/blob/main/questions/schema.json",
+  "title": "22q11-kb Mined Scientific Question Record",
+  "description": "Candidate 22q11.2DS scientific question mined from a paper Discussion/Conclusion, corpus disagreement, or user/PI prompt for the Assertion queue.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "question_id",
+    "question",
+    "source_pmid",
+    "source_year",
+    "discussion_quote",
+    "trigger",
+    "status",
+    "github_issue",
+    "created_date"
+  ],
+  "properties": {
+    "question_id": {
+      "type": "string",
+      "pattern": "^(?:[Qq]_[0-9a-f]{8}|Q\\d{4,})$",
+      "description": "Deterministic candidate question ID (Q_<8hex>, q_<8hex>, or canonical Q0001)."
+    },
+    "question": {
+      "type": "string",
+      "minLength": 10,
+      "description": "Specific, well-formed 22q11.2DS scientific question."
+    },
+    "source_pmid": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^(PMID:)?\\d{5,9}$",
+      "description": "PubMed ID of the originating paper (null for non-paper triggers)."
+    },
+    "source_year": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1900,
+      "maximum": 2100,
+      "description": "Publication year of the originating paper (null if unavailable)."
+    },
+    "source_issue": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "description": "Originating [EXTRACTOR] paper GitHub issue number, or null if not from an issue."
+    },
+    "discussion_quote": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Verbatim quote from the paper Discussion or Conclusion motivating the question."
+    },
+    "trigger": {
+      "type": "string",
+      "enum": [
+        "paper_discussion",
+        "corpus_disagreement",
+        "asked_pi",
+        "asked_user",
+        "asked_orchestrator"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "raw",
+        "ready",
+        "merged",
+        "dropped",
+        "candidate",
+        "pending",
+        "queued",
+        "duplicate",
+        "rejected"
+      ]
+    },
+    "github_issue": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "description": "GitHub [QUESTION] issue number once queued, or null while unqueued."
+    },
+    "created_date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "ISO-8601 date (YYYY-MM-DD) when the candidate was recorded."
+    },
+    "target_entities": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "description": "Ontology-grounded target entities referenced by the question.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "curie",
+          "label"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "curie": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "label": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "merged_into": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^(?:[Qq]_[0-9a-f]{8}|Q\\d{4,})$"
+    },
+    "merged_sources": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "source_pmid": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^(PMID:)?\\d{5,9}$"
+          },
+          "source_issue": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1
+          },
+          "discussion_quote": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_year": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1900,
+            "maximum": 2100
+          }
+        }
+      }
+    },
+    "split_from": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^(?:[Qq]_[0-9a-f]{8}|Q\\d{4,})$"
+    },
+    "drop_reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "corpus_claim_count": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "corpus_pmid_count": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "curated_by": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Agent or person who performed QC/grounding/dedup (e.g. 'grounder')."
+    },
+    "curated_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "assertion_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "contributor_name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "contributor_credentials": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "context": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}
