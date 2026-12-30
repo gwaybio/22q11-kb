@@ -25,3 +25,4 @@
 | Grinde D et al. (2020) J Clin Immunol | 32152940 | 10 | 2026-12-30 | pending_82c2f59e, pending_43ba8149, pending_82642768, pending_28cca029, pending_c9ac3904, pending_3c34822c, pending_1583373c, pending_738f6965, pending_f0ad2007, pending_81898b5c |
 | Vong 2024 | 38696583 | 13 | 2026-12-30 | b0d0ee5e,5d44b597,967bd6a2,44c52769,63cc69e7,92166255,ed5913c9,0441be62,0fd33b78,78c332e2,7407e1f4,392cb1d1,424920ba |
 | Markert 2022 | 34362576 | 11 | 2026-12-30 | 7832d04a, 91afabf0, b2602bf6, 9a1900d1, 8e908f2d, 1c6f4997, d56f771d, 39763445, 0e40c675, f4d61fe8, ea03a20c |
+| Boot E et al. (2020) Mov Disord | 32386091 | 7 | 2026-12-30 | pending_3c7acb61, pending_132c4f62, pending_0ca7e7fb, pending_c2b6b882, pending_f76eba5d, pending_4b9275f1, pending_b9ddf382 |
