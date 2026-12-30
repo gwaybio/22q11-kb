@@ -8,9 +8,57 @@
   "source_date": "2018-07-15",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "TBX2",
+    "subject_id": "NCBIGene:6909",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "vertebral anomalies and variable endocrine and T-cell dysfunction",
+    "object_id": "MONDO:0032607",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6909",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0032607",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000152",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000924",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002721",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000818",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012759",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +67,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,9 +83,10 @@
   "evidence_type": "ECO:0000180",
   "source_quote": "We report four individuals with an overlapping spectrum of craniofacial dysmorphisms, cardiac anomalies, skeletal malformations, immune deficiency, endocrine abnormalities and developmental impairments, reminiscent of DiGeorge syndrome, who are heterozygotes for TBX2 variants. The p.R20Q variant is shared by three affected family members in an autosomal dominant manner; the fourth unrelated individual has a de novo p.R305H mutation.",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "variant": {
     "text": "p.R20Q",
     "reference_sequence": "not stated"
   },
-  "notes": "Full text unavailable, extracted from abstract. Autosomal dominant segregation in 3 affected family members; phenotypes reminiscent of DiGeorge syndrome (22q11.2DS)."
+  "notes": "Full text unavailable, extracted from abstract. Autosomal dominant segregation in 3 affected family members; phenotypes reminiscent of DiGeorge syndrome (22q11.2DS). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and OLS4 (MONDO 2026-12-01, HPO 2026-12-09): NCBIGene:6909 (TBX2), MONDO:0032607 (vertebral anomalies and variable endocrine and T-cell dysfunction, OMIM:618223, VETD — the TBX2 syndromic disorder defined by this study), HP:0000152 (Abnormality of head or neck), HP:0001627 (Abnormal heart morphology), HP:0000924 (Abnormality of the skeletal system), HP:0002721 (Immunodeficiency), HP:0000818 (Abnormality of the endocrine system), HP:0012759 (Neurodevelopmental abnormality), NCBITaxon:9606 (Homo sapiens). Variant normalization skipped (protein-only p.R20Q without reference sequence). RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 module absent)."
 }
