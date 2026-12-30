@@ -53,3 +53,4 @@
 | Liu 2019 | 31232956 | 4 | 2026-12-30 | 5205a2ee, 62d8bf60, 871994c9, 3422dcd0 |
 | Wenger 2016 | 27158440 | 10 | 2026-12-30 | 5fd213e1, bca97526, 27a57e1f, d1212ab5, 1a291b9a, 6951848e, b1e3510e, 5aed4ca3, 44a0f4be, 382931f4 |
 | Mercer-Rosa 2013 | 23312975 | 9 | 2026-12-30 | da21fb02, ddecc9cd, b9debb9b, c3a7664d, bf6cb674, 6b018243, 93c72191, 907299c3, eba364a2 |
+| Gross SJ et al. (2016) Ultrasound Obstet Gynecol | 26396068 | 8 | 2026-12-30 | pending_21250e73, pending_2db6a355, pending_2f028676, pending_f64318cc, pending_d27d27b0, pending_ff94715f, pending_74199748, pending_b7197982 |
