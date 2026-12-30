@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006310",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +30,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "cec59f04",
   "claim_text": "Comparison of t(11;22) derivative chromosome breakpoint sequences with deduced normal parental sequences indicates that palindromic AT-rich repeats at 11q23 and 22q11 can form near-perfect hairpin structures via intrastrand base-pairing on the parental chromosomes.",
   "claim_type": "molecular_function",
@@ -31,5 +48,6 @@
   "source_quote": "To understand the mechanism, we examined the sequence of the breakpoint intervals in the derivative chromosomes and compared this with the deduced normal chromosomal sequence. A palindromic AT-rich sequence with a near-perfect hairpin could form, by intrastrand base-pairing, on the parental chromosomes.",
   "knowledge_level": "prediction",
   "assay": "sequence comparison of derivative chromosome breakpoint intervals with deduced normal parental sequence",
-  "notes": "Full text unavailable, extracted from abstract (PMC1234939 XML omits body text and web HTML is gated by reCAPTCHA). Structural hairpin formation is inferred from parental sequence analysis; strength set to 2."
+  "assay_id": "OBI:0002567",
+  "notes": "Full text unavailable, extracted from abstract (PMC1234939 XML omits body text and web HTML is gated by reCAPTCHA). Structural hairpin formation is inferred from parental sequence analysis; strength set to 2. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4: HP:0031411 (Abnormal chromosome morphology), GO:0006310 (DNA recombination), NCBITaxon:9606 (Homo sapiens), OBI:0002567 (sequence alignment). Claim-only (DESIGN.md A7): computational structural prediction of DNA hairpin formation by AT-rich palindromic repeats at 11q23 and 22q11 with no named Gene/Protein/HGVS Mutation, so no edge_constraints.yaml predicate applies; RTX-KG2 triple query N/A."
 }
