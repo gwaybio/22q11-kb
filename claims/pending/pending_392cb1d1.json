@@ -2,7 +2,7 @@
   "claim_id": null,
   "pending_id": "392cb1d1",
   "resurrected_from": null,
-  "claim_text": "Loss of Crkl in mouse embryos significantly depletes ERK phosphorylation in the developing neural tube—especially in ventricular zone progenitors (P = 0.0062)—without impairing neural tube cell proliferation.",
+  "claim_text": "Loss of Crkl in mouse embryos significantly depletes ERK phosphorylation in the developing neural tube\u2014especially in ventricular zone progenitors (P = 0.0062)\u2014without impairing neural tube cell proliferation.",
   "claim_type": "pathway_interaction",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
@@ -14,24 +14,49 @@
   "source_tier": "primary",
   "source_quote": "ERK phosphorylation was significantly depleted in the neural tube of all Crkl mutants, especially in the progenitors at the ventricular zone (Fig. 3; P = 0.0062). However, Crkl mutants showed no impairment of cell proliferation in the neural tube (fig. S10), suggesting that ERK function during neural tube closure was independent of cell proliferation and instead regulated other cellular process like cytoskeletal remodeling, as described previously in other contexts (28, 29).",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Crk-like protein",
+    "subject_id": "UniProtKB:P47941",
+    "predicate": "ACTIVATES",
+    "object": "ERK1 and ERK2 cascade",
+    "object_id": "GO:0070371"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P47941",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0070371",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
-  "notes": "CRKL protein was most abundant along apically located cells in the neural tube ventricular zone in both mouse and human embryos.",
+  "notes": "CRKL protein was most abundant along apically located cells in the neural tube ventricular zone in both mouse and human embryos. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, OLS4 (HPO/MP/UBERON/CL/OBI), and UniProtKB (mouse reviewed); RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404.",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Mus musculus",
   "tissue": "neural tube",
   "cell_type": "neural progenitor cell",
-  "genotype": "Crkl-/-"
+  "genotype": "Crkl-/-",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001049",
+  "cell_type_id": "CL:0011020"
 }
