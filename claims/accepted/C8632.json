@@ -1,11 +1,11 @@
 {
-  "claim_id": null,
+  "claim_id": "C8632",
   "source_pmid": "PMID:24797903",
   "source_doi": "DOI:10.1371/journal.pone.0095151",
   "source_title": "Mammalian TBX1 preferentially binds and regulates downstream targets via a tandem T-site repeat.",
   "source_year": 2014,
   "source_date": "2014-05-05",
-  "status": "pending",
+  "status": "accepted",
   "source_tier": "primary",
   "related_nodes": [
     {
@@ -26,6 +26,11 @@
     {
       "label": "Gene",
       "identifier": "NCBIGene:14179",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0363",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -48,21 +53,27 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
-  "pending_id": "ee356e08",
-  "claim_text": "In E10.5 Tbx1-/- mouse embryos, Fgf8 mRNA expression is decreased in the pharyngeal arch endoderm compared to Tbx1+/+ littermates, whereas Fgf8 expression in the somites and tail bud is unchanged.",
+  "pending_id": null,
+  "claim_text": "Full-length mouse TBX1 significantly activates transcription (5-fold increase, p < 0.002, n >= 3) of a luciferase reporter driven by the 400 bp conserved element containing the TBX1-1/2SPS motif 4 kb downstream of Fgf8 in Jeg3 cells.",
   "claim_type": "molecular_function",
   "evidence_strength": 3,
-  "evidence_type": "ECO:0000179",
-  "knowledge_level": "observation",
-  "organism": "mouse",
-  "tissue": "pharyngeal arch endoderm",
-  "genotype": "Tbx1-/-",
-  "assay": "whole-mount RNA in situ hybridization",
-  "source_quote": "Whole mount RNA in situ hybridization comparing Tbx1+/+ and Tbx1 -/- embryos at E10.5 shows a decrease in expression of Fgf8 in the pharyngeal arch endoderm (Fig. 6D) as previously reported [29], [50]. We did not detect a change in somite or tail bud expression, suggesting possible functional redundancy with other T-box genes with similar expression patterns.",
-  "notes": "Whole-mount RNA in situ hybridization at E10.5 (Fig. 6D). Note: Fig. 6D legend contains an apparent typo writing 'Expression of Tbx1 is reduced' when describing Fgf8 antisense mRNA in situ hybridization. [Grounder 2026-12-30: SRI Name Resolver / Node Normalizer, UniProtKB, Cellosaurus, OLS UBERON/OBI; RTX-KG2 TRAPI v1.4 returned HTTP 404.]",
-  "organism_id": "NCBITaxon:10090",
-  "tissue_id": "UBERON:0009722"
+  "evidence_type": "ECO:0000178",
+  "knowledge_level": "statistical_association",
+  "organism": "human",
+  "cell_line": "Jeg3",
+  "construct": "Tbx1-pCDNA3.1; 400 bp Fgf8 downstream 1/2SPS luciferase reporter",
+  "assay": "dual luciferase reporter assay",
+  "source_quote": "The 400 bp element within Fgf8 locus was subjected to luciferase assays in cell culture and was activated in the presence of Tbx1-pCDNA3.1 (5-fold; Students t- test *p<0.002; data are presented as means \u00b1SD; n\u22653).",
+  "notes": "Tested in Jeg3 cells (Fig. 6C). [Grounder 2026-12-30: SRI Name Resolver / Node Normalizer, UniProtKB, Cellosaurus, OLS UBERON/OBI; RTX-KG2 TRAPI v1.4 returned HTTP 404.]",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_0363",
+  "assay_id": "OBI:0002082"
 }
