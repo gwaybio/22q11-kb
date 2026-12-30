@@ -10,7 +10,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0034349",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5583",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9590",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:27242",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +45,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +64,9 @@
   "cell_type": "astrocyte",
   "assay": "single-cell RNA sequencing and NeuroPainting",
   "source_quote": "We identified two pathways that were significantly enriched in our list (FDR-adjusted p < 0.05). The pathway glial cell apoptotic process (GO:0034349) was enriched, driven by three key genes: PRKCH, AKAP12, and TNFRSF21.",
-  "notes": "Pre-ranked GSEA on genes from 530 gene-feature pairs with significantly altered correlations between control (n=6) and 22q11.2 deletion (n=6) astrocytes."
+  "notes": "Pre-ranked GSEA on genes from 530 gene-feature pairs with significantly altered correlations between control (n=6) and 22q11.2 deletion (n=6) astrocytes. Grounded 2026-12-30 via SRI Name Resolver (taxon NCBITaxon:9606), SRI Node Normalizer, and EBI OLS4 (MONDO/GO/CL). Claim-only (semantic_triple: null): pathway enrichment of altered gene-morphology correlations (GO:0034349 glial cell apoptotic process; PRKCH, AKAP12, TNFRSF21) has no matching predicate in edge_constraints.yaml. assay_id left null (compound scRNA-seq + NeuroPainting assay); genotype_id left null (human deletion, not MGI).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000127",
+  "assay_id": null,
+  "genotype_id": null
 }

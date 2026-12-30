@@ -10,7 +10,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +25,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +44,9 @@
   "cell_type": "neuronal progenitor cell",
   "assay": "NeuroPainting",
   "source_quote": "Neuronal progenitor cells carrying a 22q11.2 deletion showed altered cell size (Fig. S2d, p = 0.000268), consistent with neuroimaging studies linking the mutation to changes in brain size37,38.",
-  "notes": "Profiled across 44 human iPSC-derived NPC lines (22 22q11.2 deletion carriers and 22 matched controls)."
+  "notes": "Profiled across 44 human iPSC-derived NPC lines (22 22q11.2 deletion carriers and 22 matched controls). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/CL/OBI). Claim-only (semantic_triple: null): cellular size morphological profiling outcome in iPSC-derived NPCs has no matching edge_constraints.yaml predicate. assay_id left null (OBI lacks NeuroPainting); genotype_id left null (human deletion, not MGI).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0011020",
+  "assay_id": null,
+  "genotype_id": null
 }

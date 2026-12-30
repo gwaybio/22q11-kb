@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0031012",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +49,9 @@
   "cell_type": "astrocyte",
   "assay": "single-cell RNA sequencing and NeuroPainting",
   "source_quote": "When we examined the features associated with the extracellular matrix pathway, we observed a strong enrichment of mitochondrial-associated features. (Fig. 5d, chi-square test, χ² = 28.655, df = 6, p-value = 7.069e-05), suggesting that changes in the expression of these nine genes elicited a specific disruption of mitochondrial function and organization relative to all other feature types.",
-  "notes": "Chi-square test across feature categories for gene-feature pairs involving the nine GO:0062023 extracellular matrix/cell-adhesion genes."
+  "notes": "Chi-square test across feature categories for gene-feature pairs involving the nine GO:0062023 extracellular matrix/cell-adhesion genes. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/GO/CL). Note: GO:0062023 cited in paper was obsoleted in GO and replaced by GO:0031012 (extracellular matrix), which is recorded in related_nodes. Claim-only (semantic_triple: null): chi-square enrichment of mitochondrial morphological features among ECM gene-morphology correlations has no matching predicate in edge_constraints.yaml. assay_id left null (compound scRNA-seq + NeuroPainting assay); genotype_id left null (human deletion, not MGI).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000127",
+  "assay_id": null,
+  "genotype_id": null
 }

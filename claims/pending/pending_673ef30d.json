@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0048666",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007409",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007411",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +59,9 @@
   "cell_type": "astrocyte",
   "assay": "single-cell RNA sequencing",
   "source_quote": "However, we observed downregulation of 10 pathways in our data (padj. < 0.01). Among these, several pathways related to neuronal development as well as axon generation and guidance were identified (Fig. 4d). We observed a strong decrease in the expression of genes in these pathways by applying a metagene approach (Fig. 4e, Two-sample T-test, t = 6.5022, df = 23.712, p = 1.065e-06).",
-  "notes": "Pseudo-bulked scRNA-seq from pooled cell village of 12 donor lines (6 22q11.2 deletion, 6 control; n = 48 sequencing replicates)."
+  "notes": "Pseudo-bulked scRNA-seq from pooled cell village of 12 donor lines (6 22q11.2 deletion, 6 control; n = 48 sequencing replicates). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/GO/CL/OBI). Claim-only (semantic_triple: null): multi-pathway GSEA metagene downregulation in 22q11.2 deletion astrocytes has no Disease->Pathway predicate in edge_constraints.yaml. genotype_id left null (human deletion, not MGI).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000127",
+  "assay_id": "OBI:0002631",
+  "genotype_id": null
 }

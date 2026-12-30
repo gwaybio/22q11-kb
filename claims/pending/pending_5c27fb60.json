@@ -10,7 +10,63 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0031012",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4053",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:3910",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:157869",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:89797",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:81035",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:59277",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8510",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1955",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6423",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +75,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +94,9 @@
   "cell_type": "astrocyte",
   "assay": "single-cell RNA sequencing and NeuroPainting",
   "source_quote": "Additionally, the collagen-containing extracellular matrix pathway (GO:0062023) included nine genes (LTBP2, LAMA4, SBSPON, NAV2, COLEC12, NTN4, MMP23B, MEGF9, and SFRP2), many of which are implicated in cell adhesion processes51–54.",
-  "notes": "Pre-ranked GSEA on genes from 530 gene-feature pairs with significantly altered correlations between control (n=6) and 22q11.2 deletion (n=6) astrocytes."
+  "notes": "Pre-ranked GSEA on genes from 530 gene-feature pairs with significantly altered correlations between control (n=6) and 22q11.2 deletion (n=6) astrocytes. Grounded 2026-12-30 via SRI Name Resolver (taxon NCBITaxon:9606), SRI Node Normalizer, and EBI OLS4 (MONDO/GO/CL). Note: GO:0062023 cited in paper was obsoleted in GO and replaced by GO:0031012 (extracellular matrix), which is recorded in related_nodes. Claim-only (semantic_triple: null): multi-gene pathway enrichment of altered gene-morphology correlations (LTBP2, LAMA4, SBSPON, NAV2, COLEC12, NTN4, MMP23B, MEGF9, SFRP2) has no matching predicate in edge_constraints.yaml. assay_id left null (compound scRNA-seq + NeuroPainting assay); genotype_id left null (human deletion, not MGI).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000127",
+  "assay_id": null,
+  "genotype_id": null
 }

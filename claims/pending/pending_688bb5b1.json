@@ -10,7 +10,48 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:214",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1000",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2335",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4684",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5797",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5649",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9723",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +60,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +79,9 @@
   "cell_type": "astrocyte",
   "assay": "single-cell RNA sequencing",
   "source_quote": "We observed a strong decrease in the expression of genes in these pathways by applying a metagene approach (Fig. 4e, Two-sample T-test, t = 6.5022, df = 23.712, p = 1.065e-06). Notably, many of the genes that comprise the leading edge for our significant pathways (ALCAM, CDH2, FN1, NCAM1, PTPRM, RELN, SEMA3E) behave as cell-adhesion molecules and have been linked to schizophrenia and other psychiatric conditions (Fig. 4f)43–49.",
-  "notes": "Leading-edge cell-adhesion genes from GSEA of downregulated DEGs (908 downregulated of 1358 total DEGs at Log2FC > 0.5, padj < 0.05) in 12-donor pooled astrocyte scRNA-seq."
+  "notes": "Leading-edge cell-adhesion genes from GSEA of downregulated DEGs (908 downregulated of 1358 total DEGs at Log2FC > 0.5, padj < 0.05) in 12-donor pooled astrocyte scRNA-seq. Grounded 2026-12-30 via SRI Name Resolver (taxon NCBITaxon:9606), SRI Node Normalizer, and EBI OLS4 (MONDO/CL/OBI). Claim-only (semantic_triple: null): multi-gene GSEA leading-edge observation across 7 cell-adhesion genes (ALCAM, CDH2, FN1, NCAM1, PTPRM, RELN, SEMA3E) in 22q11.2 deletion astrocytes. genotype_id left null (human deletion, not MGI).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000127",
+  "assay_id": "OBI:0002631",
+  "genotype_id": null
 }
