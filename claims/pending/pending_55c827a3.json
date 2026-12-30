@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001328",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,9 +36,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "55c827a3",
   "claim_text": "In an ethnically diverse cohort of 106 individuals with molecularly confirmed 22q11.2 deletion syndrome from 11 countries (African, Asian, and Latin American descent), congenital heart disease and learning problems were the only two clinical findings present in more than 60% of participants.",
   "claim_type": "phenotype_association",
@@ -30,5 +52,6 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "In both this study and the medical literature, clinical findings are varied. Only two findings in the present study, congenital heart disease and learning problems, were found in greater than 60% of participants.",
-  "assay": "clinical geneticist physical examination"
+  "assay": "clinical geneticist physical examination",
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer and OLS4 HPO. Claim-only (semantic_triple: null) per DESIGN.md A7: multi-object cohort prevalence summary (congenital heart disease HP:0001627 and specific learning disability HP:0001328 as the only findings >60%)."
 }

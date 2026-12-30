@@ -8,9 +8,27 @@
   "source_date": "2017-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of the nose",
+    "object_id": "HP:0000366",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000366",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,9 +38,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "b11f7bd3",
   "claim_text": "On clinical examination of diverse individuals with 22q11.2 deletion syndrome, characteristic nasal anomalies are significantly less frequent in individuals of African descent (30%) than in Asian (89%) and Latin American (80%) individuals (P < 0.001).",
   "claim_type": "phenotype_association",
@@ -30,5 +54,6 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Nasal anomalies in the present study were found in 89% of Asian individuals and 80% of Latin Americans, but only in 30% of individuals of African descent (P<0.001).",
-  "assay": "clinical geneticist physical examination"
+  "assay": "clinical geneticist physical examination",
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer and OLS4 HPO (RTX-KG2 TRAPI endpoint unavailable). MONDO:0018923 HAS_PHENOTYPE HP:0000366 (Abnormality of the nose); frequency varies significantly by ancestry (30% African vs 89% Asian and 80% Latin American, P < 0.001)."
 }
