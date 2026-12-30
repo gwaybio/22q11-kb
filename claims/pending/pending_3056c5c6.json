@@ -8,9 +8,27 @@
   "source_date": "2022-11-10",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal heart morphology",
+    "object_id": "HP:0001627",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +39,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "3056c5c6",
@@ -30,5 +53,6 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Out of the total of 59 patients, 41 (71%) presented heart defects: 27 males (23.6%) and 14 females (17.3%). Chi-square statistic with Yates correction is 2.72 and p value is 0.1 and is not statistically significant.",
-  "notes": "Note: 41/59 is arithmetically 69.5% (paper reports 71% in Results and 71.1% in Discussion); parenthetical sex percentages (23.6% and 17.3%) are preserved verbatim in the quote."
+  "notes": "Note: 41/59 is arithmetically 69.5% (paper reports 71% in Results and 71.1% in Discussion); parenthetical sex percentages (23.6% and 17.3%) are preserved verbatim in the quote. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OLS4 HPO/MONDO; RTX-KG2 TRAPI v1.4 returned HTTP 404 (unavailable).",
+  "organism_id": "NCBITaxon:9606"
 }

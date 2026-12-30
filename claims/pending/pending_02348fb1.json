@@ -8,9 +8,42 @@
   "source_date": "2022-11-10",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of the kidney",
+    "object_id": "HP:0000077",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000077",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000028",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000047",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000119",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +54,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "02348fb1",
@@ -30,5 +68,6 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Renal anomalies were present in 23.7% of our patients (14 cases), a slightly higher percentage than in the literature [4,47]; three cases of cryptorchidism and one of hypospadias were also identified. It is considered that boys are more likely to present a genitourinary anomaly than girls, which was not true in our cases, genitourinary anomaly being observed in an almost equal percentage in both sexes (10 boys/8 girls).",
-  "notes": "Results also specifies hydronephrosis, renal hypoplasia, renal agenesis, polycystic kidney, chronic kidney disease, and hypospadias."
+  "notes": "Results also specifies hydronephrosis, renal hypoplasia, renal agenesis, polycystic kidney, chronic kidney disease, and hypospadias. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OLS4 HPO/MONDO; RTX-KG2 TRAPI v1.4 returned HTTP 404 (unavailable).",
+  "organism_id": "NCBITaxon:9606"
 }

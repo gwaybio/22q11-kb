@@ -8,9 +8,27 @@
   "source_date": "2022-11-10",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Immunodeficiency",
+    "object_id": "HP:0002721",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002721",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +39,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "ac3910bc",
@@ -31,5 +54,6 @@
   "knowledge_level": "observation",
   "assay": "MLPA (SALSA MLPA P245 and P250)",
   "source_quote": "Regarding immune deficiency, present in the literature in 67% of cases [50,51], in our study it was observed in 35.59% of cases, all with haploinsufficiency of LCR A–B [13].",
-  "notes": "21/59 = 35.59%. All immune-deficient patients carried deletions spanning LCR A-B."
+  "notes": "21/59 = 35.59%. All immune-deficient patients carried deletions spanning LCR A-B. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OLS4 HPO/MONDO; RTX-KG2 TRAPI v1.4 returned HTTP 404 (unavailable).",
+  "organism_id": "NCBITaxon:9606"
 }

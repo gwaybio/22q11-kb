@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:54487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8940",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +37,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "18de9d0e",
@@ -31,5 +52,6 @@
   "knowledge_level": "observation",
   "assay": "MLPA (SALSA MLPA P245 and P250)",
   "source_quote": "Of the 59 patients studied, 45 (76%) have a classic deletion from LCR A–D (Figure 1a). A total of 14 atypical deletions were also identified: LCR A–B—2 cases (Figure 1b), CES (Cat Eye syndrome region) to LCR B—1 case (Figure 1c), LCR B–D—4 cases (Figure 1d). LCR C–D—1 case, LCR A-E 3 cases, LCR D–E—1 case, and 2 small single gene deletions: delDGCR8 and delTOP3B (Figure 2).",
-  "notes": "Retrospective single-center cohort (n=59, Iasi Medical Genetics Center, average 9-year clinical follow-up). Verbatim quote preserves the paper's punctuation after '(Figure 1d).'."
+  "notes": "Retrospective single-center cohort (n=59, Iasi Medical Genetics Center, average 9-year clinical follow-up). Verbatim quote preserves the paper's punctuation after '(Figure 1d).'. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OLS4 HPO/MONDO; RTX-KG2 TRAPI v1.4 returned HTTP 404 (unavailable).",
+  "organism_id": "NCBITaxon:9606"
 }

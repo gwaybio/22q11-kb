@@ -8,9 +8,42 @@
   "source_date": "2022-11-10",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "TOP3B",
+    "subject_id": "NCBIGene:8940",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Velopharyngeal insufficiency",
+    "object_id": "HP:0000220",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8940",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000220",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002015",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001611",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +54,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "d80b024b",
@@ -31,5 +69,6 @@
   "knowledge_level": "observation",
   "assay": "MLPA (SALSA MLPA P245 and P250)",
   "source_quote": "However, the presence of velopalatine insufficiency (dysphagia and nasal voice) was found in the distal deletion (LCR D–E), as well as in the small distal deletion including the TOP3B gene.",
-  "notes": "Two individual cases (1 LCR D-E, 1 single-gene TOP3B deletion) within the 59-patient cohort; authors highlight TOP3B involvement in palatal defects."
+  "notes": "Two individual cases (1 LCR D-E, 1 single-gene TOP3B deletion) within the 59-patient cohort; authors highlight TOP3B involvement in palatal defects. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OLS4 HPO/MONDO; RTX-KG2 TRAPI v1.4 returned HTTP 404 (unavailable).",
+  "organism_id": "NCBITaxon:9606"
 }

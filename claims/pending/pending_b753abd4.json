@@ -8,9 +8,37 @@
   "source_date": "2022-11-10",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal palate morphology",
+    "object_id": "HP:0000174",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000174",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000220",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000175",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +49,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "b753abd4",
@@ -30,5 +63,6 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Typical dysmorphia (hooded eyelids, ear anomalies, prominent nasal bridge, bulbous nose, micrognathia, asymmetric crying facies, craniosynostosis) was noted in 64% of cases, and defects of the palate in 60% of cases, in most cases velopalatine insufficiency (difficult feeding in infants or hyper nasal voice); cleft palate was observed in six patients. A statistically significant difference was not observed between male and female patients with velopalatine defects (Chi-square statistic with Yates correction is 0.0176 and p value is 0.084).",
-  "notes": "Discussion reports exact count as 35/59 (59.3%). Note: paper prints chi-square = 0.0176 with p = 0.084 (likely a typographical error in the source)."
+  "notes": "Discussion reports exact count as 35/59 (59.3%). Note: paper prints chi-square = 0.0176 with p = 0.084 (likely a typographical error in the source). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OLS4 HPO/MONDO; RTX-KG2 TRAPI v1.4 returned HTTP 404 (unavailable).",
+  "organism_id": "NCBITaxon:9606"
 }
