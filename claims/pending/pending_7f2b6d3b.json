@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0032406",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +32,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -35,7 +51,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "3T brain MRI (3D T1-weighted MPRAGE and T2*-weighted imaging)",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "7f2b6d3b",
   "claim_text": "In individuals with 22q11.2 deletion syndrome presenting with polymicrogyria on 3T brain MRI (3/75, 4.0% vs 0/53 controls, P = 0.30), the cortical malformation is consistently unilateral, right-sided, and localized to the peri-Sylvian region.",
@@ -45,5 +61,5 @@
   "knowledge_level": "observation",
   "tissue": "peri-Sylvian cerebral cortex",
   "source_quote": "Polymicrogyria was unilateral, right-sided, and located in the peri-Sylvian area in all 3 individuals (Fig 1).",
-  "notes": "Strength 2 due to small affected subgroup (n = 3/75; between-group prevalence vs 0/53 controls was not statistically significant, FDR-adjusted P = 0.30). Unilateral right peri-Sylvian localization aligns with Robin et al. (PMID:17036343)."
+  "notes": "Strength 2 due to small affected subgroup (n = 3/75; between-group prevalence vs 0/53 controls was not statistically significant, FDR-adjusted P = 0.30). Unilateral right peri-Sylvian localization aligns with Robin et al. (PMID:17036343). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/OBI); claim-only (semantic_triple: null) per DESIGN.md A7 as an anatomical laterality/localization observation in a small non-significant subgroup; tissue_id left null as UBERON lacks a peri-Sylvian cortex term."
 }

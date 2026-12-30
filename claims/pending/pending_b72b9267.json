@@ -8,9 +8,27 @@
   "source_date": "2021-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal brain morphology",
+    "object_id": "HP:0012443",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012443",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,21 +39,26 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000955",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "3T brain MRI (3D T1-weighted MPRAGE and T2*-weighted imaging)",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "b72b9267",
   "claim_text": "Morphologic brain abnormalities on 3T structural MRI occur significantly more frequently in individuals with molecularly confirmed 22q11.2 deletion syndrome (48/75, 64%) than in typically developing controls (0/53, 0%; FDR-adjusted P < 0.001).",
@@ -45,5 +68,5 @@
   "knowledge_level": "statistical_association",
   "tissue": "brain",
   "source_quote": "Of the 75 individuals with 22q11.2 DS, 48 (64%) had morphologic findings versus none of the 53 controls (0%; P < .001) (Table 2).",
-  "notes": "Blinded 3-rater neuroradiologist consensus evaluation of 75 individuals with 22q11.2DS (37 females, 38 males; mean age 15.5 [SD 7.4] years) and 53 controls (24 females, 29 males; mean age 12.6 [SD 4.7] years). Fisher exact test with FDR adjustment."
+  "notes": "Blinded 3-rater neuroradiologist consensus evaluation of 75 individuals with 22q11.2DS (37 females, 38 males; mean age 15.5 [SD 7.4] years) and 53 controls (24 females, 29 males; mean age 12.6 [SD 4.7] years). Fisher exact test with FDR adjustment. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON/OBI)."
 }
