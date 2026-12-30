@@ -8,7 +8,23 @@
   "source_date": "2020-07-22",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:653203",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:642633",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,14 +35,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
+  "cell_type_id": "CL:0017005",
   "tissue": null,
   "tissue_id": null,
   "genotype": null,
@@ -43,5 +64,5 @@
   "cell_type": "lymphoblast",
   "assay": "DLE-1 optical mapping",
   "source_quote": "The estimated ambiguous NAHR sites, however, reveal that all NAHR events in Fig. 5 contain or overlap with either the FAM230A (18,422,244–18,500,594) or FAM230B (21,169,946–21,182,974) lncRNAs, as annotated by NCBI RefSeq in hg38. Thus, the preferred site of recombination among all of the NAHR events contained FAM230 lncRNAs.",
-  "notes": "Confirms across 30 families (31 deletion-containing haplotypes) the prior hypothesis from 7 families that FAM230-containing segmental duplications are shared across all typical LCR22A-LCR22D NAHR loci, including the 7 events outside 160 kbp modules and 6 events lacking BCRPs."
+  "notes": "Confirms across 30 families (31 deletion-containing haplotypes) the prior hypothesis from 7 families that FAM230-containing segmental duplications are shared across all typical LCR22A-LCR22D NAHR loci, including the 7 events outside 160 kbp modules and 6 events lacking BCRPs. Claim-only (semantic_triple: null): disjunctive multi-gene NAHR breakpoint overlap observation (FAM230A = NCBIGene:653203, FAM230B = NCBIGene:642633). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer + OLS4 (MONDO/HP/CL/OBI)."
 }

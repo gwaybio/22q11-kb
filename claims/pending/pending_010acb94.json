@@ -8,7 +8,18 @@
   "source_date": "2020-07-22",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,14 +30,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
+  "cell_type_id": "CL:0017005",
   "tissue": null,
   "tissue_id": null,
   "genotype": null,
@@ -43,5 +59,5 @@
   "cell_type": "lymphoblast",
   "assay": "DLE-1 optical mapping",
   "source_quote": "However, our study contained a family with identical twins (11280). One proband, 11280A, contained a congenital heart defect, while the other, 11280D, did not. As expected, the probands contained identical optical maps.",
-  "notes": "Single monozygotic twin pair (n=1 family, quad 11280) with de novo ~3 Mbp 22q11.2 deletion and identical LCR22 optical maps yet discordant for congenital heart defect, supporting contributions from stochastic or environmental factors in addition to genomic structure."
+  "notes": "Single monozygotic twin pair (n=1 family, quad 11280) with de novo ~3 Mbp 22q11.2 deletion and identical LCR22 optical maps yet discordant for congenital heart defect, supporting contributions from stochastic or environmental factors in addition to genomic structure. Claim-only (semantic_triple: null): monozygotic twin discordance / incomplete penetrance observation (congenital heart defect = HP:0001627). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer + OLS4 (MONDO/HP/CL/OBI)."
 }

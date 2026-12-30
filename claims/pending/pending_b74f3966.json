@@ -8,7 +8,28 @@
   "source_date": "2020-07-22",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:400892",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:728468",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:100133163",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,14 +40,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
+  "cell_type_id": "CL:0017005",
   "tissue": null,
   "tissue_id": null,
   "genotype": null,
@@ -43,5 +69,5 @@
   "cell_type": "lymphoblast",
   "assay": "DLE-1 optical mapping",
   "source_quote": "In the deletion loci here, BCRPs 2, 6, and 7 were within recombination regions from LCR22D (21,103,016–21,122,286 or 21,290,760–21,294,586) and LCR22A (18,855,621–18,858,640). Given this, it was found that BCRPs at the site of recombination was not required for a NAHR event to take place, since 6 families had recombinations without BCRP.",
-  "notes": "BCRP2, BCRP6, and BCRP7 (hg38 LCR22D 21,103,016-21,122,286 or 21,290,760-21,294,586; LCR22A 18,855,621-18,858,640) were present in the unambiguous NAHR loci of 24/30 families, but absent in 6/30 families, refuting the hypothesis that BCRPs are a universal prerequisite for typical 22q11.2DS NAHR."
+  "notes": "BCRP2, BCRP6, and BCRP7 (hg38 LCR22D 21,103,016-21,122,286 or 21,290,760-21,294,586; LCR22A 18,855,621-18,858,640) were present in the unambiguous NAHR loci of 24/30 families, but absent in 6/30 families, refuting the hypothesis that BCRPs are a universal prerequisite for typical 22q11.2DS NAHR. Claim-only (semantic_triple: null): multi-gene mechanistic non-requirement observation (BCRP2 = NCBIGene:400892, BCRP6 = NCBIGene:728468, BCRP7 = NCBIGene:100133163). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer + OLS4 (MONDO/HP/CL/OBI)."
 }

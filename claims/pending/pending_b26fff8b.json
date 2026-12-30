@@ -8,7 +8,13 @@
   "source_date": "2020-07-22",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +25,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
@@ -32,7 +43,7 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0000435",
   "variant": null,
   "pending_id": "b26fff8b",
   "claim_text": "Among 30 22q11.2 deletion syndrome families with de novo ~3 Mbp LCR22A-LCR22D deletions, parent-of-deletion-origin genotyping identified 19 maternal-origin and 11 paternal-origin deletions (~1.7-fold higher maternal origin).",
@@ -43,5 +54,5 @@
   "cell_type": null,
   "assay": "short tandem repeat polymorphism (STRP) genotyping",
   "source_quote": "Across all families, there were 19 female parents-of-deletion-origin and 11 male parents-of-deletion-origin. This gender discrepancy has been noted previously, where an enhanced maternal origin of 22q11.2DS was observed12.",
-  "notes": "Parent-of-deletion-origin determined using 18 STRP/microsatellite markers within the deleted 22q11.2 region (minimum 3 informative markers per trio). Replicates previously reported ~1.6-1.7-fold female-to-male parent-of-origin ratio in 22q11.2DS."
+  "notes": "Parent-of-deletion-origin determined using 18 STRP/microsatellite markers within the deleted 22q11.2 region (minimum 3 informative markers per trio). Replicates previously reported ~1.6-1.7-fold female-to-male parent-of-origin ratio in 22q11.2DS. Claim-only (semantic_triple: null): parent-of-deletion-origin ratio observation. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer + OLS4 (MONDO/HP/CL/OBI)."
 }
