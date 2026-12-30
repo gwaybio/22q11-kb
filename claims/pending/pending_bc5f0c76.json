@@ -8,7 +8,23 @@
   "source_date": "2018-09-30",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0975905",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,15 +35,20 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
+  "cell_type_id": "CL:4030030",
   "tissue": null,
   "tissue_id": null,
   "genotype": null,
@@ -43,5 +64,5 @@
   "source_quote": "All six patients without 22q11.2 deletion and tested for a 10p loss were negative.",
   "cell_type": "peripheral blood lymphocyte",
   "assay": "fluorescence in situ hybridization (FISH) with locus-specific 10p13p14 dual probe DiGeorge II (10p14/D10Z1)",
-  "notes": "6/17 non-22q11.2-deleted patients in the 39-patient Mexican cohort were arbitrarily selected for 10p13p14 FISH testing."
+  "notes": "6/17 non-22q11.2-deleted patients in the 39-patient Mexican cohort were arbitrarily selected for 10p13p14 FISH testing. Grounding (2026-12-30, SRI Name Resolver/Node Normalizer & OLS4): claim-only negative screening finding (0/6); MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0975905 (10p13-p14 deletion syndrome / DiGeorge II), HP:0001999 (Abnormal facial shape), NCBITaxon:9606, CL:4030030."
 }

@@ -8,7 +8,43 @@
   "source_date": "2018-09-30",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001629",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004935",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001719",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +55,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
@@ -43,5 +84,5 @@
   "source_quote": "The conotruncal defects observed in 14/19 patients were TOF (10/14), ventricular septal defect+pulmonary atresia (3/14), and double-outlet right ventricle (1/14). The remaining five patients had a non-conotruncal defect each: atrial septal defect+aortic valve insufficiency, mitral valve prolapse, patent ductus arteriosus, ventricular septal defect+atrial septal defect+overriding aorta, and isolate ventricular septal defect.",
   "cell_type": null,
   "assay": "pediatric cardiology evaluation; fluorescence in situ hybridization (FISH)",
-  "notes": "Single-center Mexican cohort of 22 FISH-confirmed 22q11.2DS patients (19 with congenital heart disease). Note typo in Table 1 ('VSP + PA') vs text ('ventricular septal defect+pulmonary atresia')."
+  "notes": "Single-center Mexican cohort of 22 FISH-confirmed 22q11.2DS patients (19 with congenital heart disease). Note typo in Table 1 ('VSP + PA') vs text ('ventricular septal defect+pulmonary atresia'). Grounding (2026-12-30, SRI Name Resolver/Node Normalizer & OLS4): claim-only multi-phenotype cardiac defect breakdown; MONDO:0018923, HP:0001627, HP:0001710 (Conotruncal defect), HP:0001636 (Tetralogy of Fallot), HP:0001629 (Ventricular septal defect), HP:0004935 (Pulmonary artery atresia), HP:0001719 (Double outlet right ventricle), NCBITaxon:9606."
 }
