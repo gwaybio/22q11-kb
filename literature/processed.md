@@ -31,3 +31,4 @@
 | Liu N et al. (2018) Hum Mol Genet | 29726930 | 8 | 2026-12-30 | pending_1246a6ba, pending_18e07e38, pending_888b064a, pending_a73d99b8, pending_80bfe719, pending_0ece0218, pending_72634734, pending_3b27be2d |
 | Neuhaus 2021 | 34620586 | 10 | 2026-12-30 | b72b9267, d4b26ec9, 4656b96b, 4a165ead, 5982c379, 5a1d2fa3, 9ed6644a, 7f2b6d3b, 812c584d, c800cec6 |
 | Tegtmeyer 2025 | 40634302 | 13 | 2026-12-30 | fdbd44a6,cc44d900,7d04f138,1a874056,5b145466,82be2e34,79cc0ae6,673ef30d,688bb5b1,29d0cac2,de0812dd,5c27fb60,17a213c6 |
+| Abraitytė 2020 | 32107256 | 3 | 2026-12-30 | 679d387d,eccec5fd,6f72104f |
