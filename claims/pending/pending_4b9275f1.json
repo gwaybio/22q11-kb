@@ -16,20 +16,47 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001300",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002067",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "MDS-UPDRS part III",
-  "notes": "General linear models including age, cognitive function (MoCA), history of psychotic illness, and sex in 82 adults with 22q11.2DS; total score model explained 30.8% of variance (P = 0.000; age B = 0.22, P = 0.000; MoCA B = -0.41, P = 0.009) and bradykinesia subscore model explained 17.6% of variance (P = 0.005; age B = 0.06, P = 0.01).",
+  "notes": "General linear models including age, cognitive function (MoCA), history of psychotic illness, and sex in 82 adults with 22q11.2DS; total score model explained 30.8% of variance (P = 0.000; age B = 0.22, P = 0.000; MoCA B = -0.41, P = 0.009) and bradykinesia subscore model explained 17.6% of variance (P = 0.005; age B = 0.06, P = 0.01). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and OLS4 (MONDO 2026-12-01, HPO 2026-12-09): MONDO:0018923 (22q11.2 deletion syndrome), HP:0001300 (Parkinsonism; normalizes to MONDO:0021095, kept as HP Phenotype), HP:0002067 (Bradykinesia), HP:0100543 (Cognitive impairment; consistent with C7584), NCBITaxon:9606. Claim-only (semantic_triple: null): multivariable regression predicting continuous MDS-UPDRS clinical rating scale scores. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }
