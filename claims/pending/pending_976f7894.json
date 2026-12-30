@@ -11,17 +11,39 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005268",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0003826",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "976f7894",
@@ -30,5 +52,5 @@
   "evidence_strength": 3,
   "knowledge_level": "observation",
   "source_quote": "There were 157 outcomes of these 156 pregnancies (one twin pregnancy resulted in one live birth and one spontaneous abortion): 94 (60.3%) live births, 34 (21.2%) spontaneous abortions, 22 (14.1%) therapeutic abortions including two late-term terminations for nonviable fetuses, and 7 (4.5%) stillbirths.",
-  "notes": "156 pregnancies occurred between 1955 and 2022 (99 in the molecular era from 1994 onward); 154 natural conceptions and 2 IVF conceptions. Percentages are as reported by the authors."
+  "notes": "156 pregnancies occurred between 1955 and 2022 (99 in the molecular era from 1994 onward); 154 natural conceptions and 2 IVF conceptions. Percentages are as reported by the authors. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and OLS HPO (MONDO:0018923, HP:0005268 Miscarriage, HP:0003826 Stillbirth, NCBITaxon:9606); claim-only (multi-outcome descriptive pregnancy distribution, DESIGN.md A7)."
 }
