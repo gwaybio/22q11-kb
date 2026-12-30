@@ -27,3 +27,4 @@
 | Markert 2022 | 34362576 | 11 | 2026-12-30 | 7832d04a, 91afabf0, b2602bf6, 9a1900d1, 8e908f2d, 1c6f4997, d56f771d, 39763445, 0e40c675, f4d61fe8, ea03a20c |
 | Boot E et al. (2020) Mov Disord | 32386091 | 7 | 2026-12-30 | pending_3c7acb61, pending_132c4f62, pending_0ca7e7fb, pending_c2b6b882, pending_f76eba5d, pending_4b9275f1, pending_b9ddf382 |
 | Fernandez 2019 | 31079872 | 17 | 2026-12-30 | 03acc405,ca7ab905,f9117e0f,1a9cab87,543ad769,f60aa25e,b4735fc8,34149cbb,3d0f3d58,f3473658,c4c4d60c,bd456385,a0482643,95ee4020,071dda48,75d955ae,0af4e252 |
+| Kruszka P et al. (2017) Am J Med Genet A | 28328118 | 9 | 2026-12-30 | pending_55c827a3, pending_faa3f2f6, pending_b11f7bd3, pending_dc449564, pending_34e0e9dc, pending_29108a43, pending_897ddf7d, pending_8222219c, pending_4d2ba729 |
