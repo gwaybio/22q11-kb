@@ -6,6 +6,12 @@ on:
   schedule:
     - cron: '0 3 * * *'   # 03:00 UTC daily
   workflow_dispatch:
+    inputs:
+      fast_stats_only:
+        description: "Skip slow plots/API refreshes and only update README tables + claims/provenance.csv"
+        required: false
+        default: false
+        type: boolean
 
 concurrency:
   group: update-stats
@@ -28,7 +34,12 @@ jobs:
           enable-cache: true
 
       - name: Install dependencies
-        run: uv sync --extra docs
+        run: |
+          if [ "${{ inputs.fast_stats_only }}" = "true" ]; then
+            uv sync
+          else
+            uv sync --extra docs
+          fi
 
       - name: Update stats and push with retry
         env:
@@ -44,11 +55,15 @@ jobs:
               git reset --hard origin/main
             fi
 
-            uv run khepri refresh-entity-names --apply | tee /tmp/update_stats.out \
-              || echo "::warning::refresh-entity-names failed transiently; keeping the existing entity_names.csv."
+            if [ "${{ inputs.fast_stats_only }}" != "true" ]; then
+              uv run khepri refresh-entity-names --apply | tee /tmp/update_stats.out \
+                || echo "::warning::refresh-entity-names failed transiently; keeping the existing entity_names.csv."
+            fi
             uv run khepri stats | tee -a /tmp/update_stats.out
-            uv run --extra docs khepri plots | tee -a /tmp/update_stats.out \
-              || echo "::warning::khepri plots failed transiently (e.g. an NCBI E-utilities outage); committing the stats update only."
+            if [ "${{ inputs.fast_stats_only }}" != "true" ]; then
+              uv run --extra docs khepri plots | tee -a /tmp/update_stats.out \
+                || echo "::warning::khepri plots failed transiently (e.g. an NCBI E-utilities outage); committing the stats update only."
+            fi
 
             for p in README.md claims/provenance.csv literature/pubmed_total.json knowledge-graph/seeds/entity_names.csv docs/graph_hairball.png docs/graph_composition.png docs/scope_drift.png literature/papers_by_year_cdf.png literature/papers_by_field_cdf.png literature/papers_by_access_stacked.png literature/paper_access.csv literature/paper_fields.csv; do
               if [ -e "$p" ]; then git add -- "$p"; fi
@@ -60,7 +75,7 @@ jobs:
             fi
 
             git commit \
-              -m "chore(stats): update knowledge base progress $(date -u +%Y-%m-%d)"
+              -m "chore(stats): update knowledge base progress $(date -u +%Y-%m-%d)" \
               -m "Co-authored-by: Gregory Way <gregory.way@gmail.com>"
 
             if git push origin HEAD:main; then
