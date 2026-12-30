@@ -8,7 +8,28 @@
   "source_date": "2022-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "UMLS:C5558533",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005359",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,22 +40,27 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "naive T cell",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000898",
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "flow cytometry",
-  "assay_id": null,
+  "assay_id": "OBI:0000916",
   "variant": null,
   "pending_id": "9a1900d1",
   "claim_text": "In children with congenital athymia treated with cultured thymus tissue, naive T-cell counts start at zero in all patients and increase to peak levels in year 2, with atypical complete DiGeorge anomaly patients tending to have lower T-cell counts immediately after treatment before increasing into year 2.",
@@ -43,5 +69,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "The patients with atypical cDGA phenotypes tended to have lower numbers of T cells immediately after receiving CTT and increased into year 2. The naïve T cell numbers start at 0 in all patients and increase, reaching the highest numbers in year 2.",
-  "notes": "Naive T cells were defined as CD3+CD4+CD45RA+CD62L+ or CD3+CD8+CD45RA+CD62L+ by flow cytometry. Immune reconstitution sufficient to prevent infections typically developed 6 to 12 months post-CTT."
+  "notes": "Naive T cells were defined as CD3+CD4+CD45RA+CD62L+ or CD3+CD8+CD45RA+CD62L+ by flow cytometry. Immune reconstitution sufficient to prevent infections typically developed 6 to 12 months post-CTT. [Grounder 2026-12-30: grounded via SRI Name Resolver/Node Normalizer & EBI OLS4 (MONDO/HP/UBERON/CL/OBI/DrugBank); RTX-KG2 endpoint unavailable.]"
 }

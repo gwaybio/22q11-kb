@@ -8,7 +8,28 @@
   "source_date": "2022-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "UMLS:C5558533",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005359",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +40,22 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "quadriceps muscle",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001377",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +69,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Ninety-five treatment-naïve congenital athymia patients were included in the efficacy analysis set (EAS). The Kaplan-Meier estimated survival rates at year 1 and year 2 after administration of CTT in the EAS were 77% (95% CI, 0.670–0.844) and 76% (95% CI, 0.657–0.834), respectively.",
-  "notes": "Efficacy analysis set (N=95; median follow-up 7.6 years, range 0-25.5 years) comprised 93 patients with protocol-defined complete DiGeorge anomaly (cDGA), including 36 (37.9%) with 22q11.2 deletion syndrome (Table I), and 2 with FOXN1 deficiency."
+  "notes": "Efficacy analysis set (N=95; median follow-up 7.6 years, range 0-25.5 years) comprised 93 patients with protocol-defined complete DiGeorge anomaly (cDGA), including 36 (37.9%) with 22q11.2 deletion syndrome (Table I), and 2 with FOXN1 deficiency. [Grounder 2026-12-30: grounded via SRI Name Resolver/Node Normalizer & EBI OLS4 (MONDO/HP/UBERON/CL/OBI/DrugBank); RTX-KG2 endpoint unavailable.]"
 }

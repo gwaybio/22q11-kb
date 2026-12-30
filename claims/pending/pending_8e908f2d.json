@@ -8,7 +8,33 @@
   "source_date": "2022-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "UMLS:C5558533",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005359",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005403",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,22 +45,27 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "T cell",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000084",
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "flow cytometry",
-  "assay_id": null,
+  "assay_id": "OBI:0000916",
   "variant": null,
   "pending_id": "8e908f2d",
   "claim_text": "Following cultured thymus tissue administration in children with congenital athymia, peripheral CD3+, CD4+, and CD8+ T-cell counts increased but remained below the 10th percentile for age, and gamma-delta T-cell counts remained low.",
@@ -43,5 +74,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "The CD3, CD4, and CD8 T cells increased but remained below the 10th percentile for age. The γδ cell counts remained low.",
-  "notes": "Median T-cell counts peaked at approximately 1 to 2 years after CTT administration; CD8+ T-cell counts remained low through year 2."
+  "notes": "Median T-cell counts peaked at approximately 1 to 2 years after CTT administration; CD8+ T-cell counts remained low through year 2. [Grounder 2026-12-30: grounded via SRI Name Resolver/Node Normalizer & EBI OLS4 (MONDO/HP/UBERON/CL/OBI/DrugBank); RTX-KG2 endpoint unavailable.]"
 }

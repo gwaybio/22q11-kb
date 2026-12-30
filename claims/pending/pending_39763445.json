@@ -8,7 +8,33 @@
   "source_date": "2022-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "UMLS:C5558533",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005359",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002719",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +45,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +74,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "There was a significant decrease in the number of infections when comparing the infections occurring within the first 6 months after receiving CTT to the number of infections occurring 6 to 12 months after receiving CTT (P < .001; Table III). Infections also decreased when comparing the infections occurring within the first 12 months after receiving CTT to infections in months 12 to 24 (P < .001).",
-  "notes": "Paired comparisons in FAS patients alive at the end of year 1 (N=72; median 3.0 vs 1.5 events/patient) and year 2 (N=69; median 3.0 vs 2.0 events/patient), respectively (Table III)."
+  "notes": "Paired comparisons in FAS patients alive at the end of year 1 (N=72; median 3.0 vs 1.5 events/patient) and year 2 (N=69; median 3.0 vs 2.0 events/patient), respectively (Table III). [Grounder 2026-12-30: grounded via SRI Name Resolver/Node Normalizer & EBI OLS4 (MONDO/HP/UBERON/CL/OBI/DrugBank); RTX-KG2 endpoint unavailable.]"
 }
