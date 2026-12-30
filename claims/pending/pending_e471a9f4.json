@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001263",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005260",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0700092",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,6 +51,8 @@
   "knowledge_level": "statistical_association",
   "source_quote": "The LCR22A-A+ deletion CNV occurred in 0.3% of 15 579 normal individuals from the general population and 0.3% of 20 987 individuals with developmental delay, autism or other developmental disorders. Since the frequencies for the occurrence of the deletion were the same in normal individuals versus individuals with phenotypic abnormalities, it is possible that the deletion is benign.",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "microarray copy number analysis",
-  "notes": "Table 2 exact counts: 49/15,579 controls (0.0034) and 98/20,987 cases (0.0028)."
+  "assay_id": "OBI:0000537",
+  "notes": "Table 2 exact counts: 49/15,579 controls (0.0034) and 98/20,987 cases (0.0028). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4: HP:0001263 (Global developmental delay), MONDO:0005260 (autism), MONDO:0700092 (neurodevelopmental disorder), NCBITaxon:9606, OBI:0000537 (copy number variation profiling assay). Claim-only (semantic_triple: null; null statistical association for an ungrounded structural CNV across multiple phenotypes/disorders)."
 }

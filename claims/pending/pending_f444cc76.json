@@ -10,7 +10,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:26220",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +25,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,7 +41,10 @@
   "knowledge_level": "observation",
   "source_quote": "Upon examination of GTEx (Genotype-Tissue Expression project; https://www.gtexportal.org/home/ ; data not shown) and lincRNA RNA-seq data from adult human tissues ( 36 ), DGCR5 , DGCR9 and DGCR10 ( AC000095 ) are highly specifically expressed in the brain ( Fig. 4A ).",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "brain",
+  "tissue_id": "UBERON:0000955",
   "assay": "GTEx and adult human tissue lincRNA RNA-seq analysis",
-  "notes": "A splice variant of DGCR5 extends into LCR22A+; DGCR9 and DGCR10 map just proximal to LCR22A+ and appear to be alternative splice forms of DGCR5."
+  "assay_id": "OBI:0001271",
+  "notes": "A splice variant of DGCR5 extends into LCR22A+; DGCR9 and DGCR10 map just proximal to LCR22A+ and appear to be alternative splice forms of DGCR5. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, HGNC, and EBI OLS4: NCBIGene:26220 (DGCR5, HGNC:16757; DGCR9 and DGCR10 are HGNC previous symbols merged into DGCR5), NCBITaxon:9606, UBERON:0000955 (brain), OBI:0001271 (transcription profiling by RNA sequencing assay). Claim-only (semantic_triple: null; tissue-specific expression has no predicate in edge_constraints.yaml)."
 }

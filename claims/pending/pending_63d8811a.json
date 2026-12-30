@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:26220",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9993",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,6 +51,8 @@
   "knowledge_level": "observation",
   "source_quote": "The breakpoints in all 22 subjects mapped between DGCR10–1 and DGCR2–1 qPCR products ( Supplementary Material , Fig. S3). The two qPCR products flank a 12 kb LCR that we termed LCR22A+ ( Fig. 1A ).",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "quantitative PCR (SYBR Green)",
-  "notes": "Tested 19/38 microarray-identified subjects with available DNA plus 3 additional 22q11.2DS subjects with microsatellite evidence of the 1.3 or 2.8 Mb nested deletion."
+  "assay_id": "OBI:0000893",
+  "notes": "Tested 19/38 microarray-identified subjects with available DNA plus 3 additional 22q11.2DS subjects with microsatellite evidence of the 1.3 or 2.8 Mb nested deletion. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, HGNC, and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:26220 (DGCR5, HGNC:16757; DGCR10 is an HGNC previous symbol merged into DGCR5), NCBIGene:9993 (DGCR2, HGNC:2845), NCBITaxon:9606, OBI:0000893 (real time polymerase chain reaction assay). Claim-only (semantic_triple: null; breakpoint fine-mapping between qPCR amplicon landmarks flanking LCR22A+)."
 }
