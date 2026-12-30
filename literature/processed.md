@@ -48,3 +48,4 @@
 | Castellanos 2014 | 24797903 | 19 | 2026-12-30 | ddc5906d,85311d0f,b447a55d,2a9a1a2f,a4068cc5,a1e04968,194f3673,396098d3,fc70385e,fe629cae,e70ae3d7,9dc2d561,ee356e08,6a64e543,8c2a082e,95c53e99,ea6388d5,f1e94eba,b23045fd |
 | Ayoub 2025 | 39787142 | 0 | 2026-12-30 | 0 claims |
 | Barry 2017 | 28540525 | 7 | 2026-12-30 | pending_adc770de, pending_744976b2, pending_1fbc940d, pending_7c7e15db, pending_6dda319c, pending_3a8d559a, pending_45d137bd |
+| Guo 2018 | 29361080 | 11 | 2026-12-30 | befc4d43, 3699fc1c, 63d8811a, dfda7bfa, 004aebb0, e31ce461, ef919c64, e471a9f4, b98cdd87, f444cc76, e33ad8dc |
