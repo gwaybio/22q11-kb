@@ -8,9 +8,32 @@
   "source_date": "2016-06-03",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "tranylcypromine",
+    "subject_id": "CHEBI:131512",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "athymia",
+    "object_id": "MP:0000705",
+    "result_polarity": "negative"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:131512",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000705",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +42,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +61,7 @@
   "genotype": "Tbx1Neo2/LacZ",
   "tissue": "thymus",
   "assay": "morphological phenotyping",
-  "notes": "Negative therapeutic boundary: TCP rescues cardiovascular defects (PAA/OFT) but not thymic aplasia in Tbx1Neo2/LacZ embryos."
+  "notes": "Negative therapeutic boundary: TCP rescues cardiovascular defects (PAA/OFT) but not thymic aplasia in Tbx1Neo2/LacZ embryos. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP/UBERON/OBI/GO/ChEBI), and Cellosaurus; RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002370"
 }
