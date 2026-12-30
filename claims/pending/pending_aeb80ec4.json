@@ -12,7 +12,18 @@
   "source_date": "2017-02-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000365",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "In 104 ears, at least two audiograms were available with an interval of at least 1 year (Fig. 3). 31 of these 104 ears showed worsening of the AC threshold at 1 kHz [median decrease 10 dB (range 5–50 dB)], 18 ears had exactly the same PTA over time, and 55 of 104 ears showed improvement [median improvement 10 dB (range 5–35 dB)].",
@@ -21,12 +32,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "ear",
+  "tissue_id": "UBERON:0001690",
   "assay": "pure tone audiometry",
-  "notes": "Longitudinal pure tone audiometry subgroup (interval >= 1 year); 23 of 104 ears showed a >= 20 dB change at 1 kHz (9 worsened, 14 improved)."
+  "notes": "Longitudinal pure tone audiometry subgroup (interval >= 1 year); 23 of 104 ears showed a >= 20 dB change at 1 kHz (9 worsened, 14 improved). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4 (HPO/MONDO/UBERON/NCBITaxon): claim-only (semantic_triple: null, DESIGN.md A7) because claim reports longitudinal audiometric threshold trajectories; related_nodes MONDO:0018923, HP:0000365 (Hearing impairment); context NCBITaxon:9606, UBERON:0001690 (ear); no exact OBI term for pure tone audiometry. RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }

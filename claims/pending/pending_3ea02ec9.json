@@ -12,8 +12,26 @@
   "source_date": "2017-02-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000410",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "mixed hearing impairment",
+    "object_id": "HP:0000410",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "In four ears (three patients), a sensorineural component in combination with a conductive hearing loss (mixed hearing loss) was observed. In all of these ears, the severity of hearing loss was moderate with a median of PTA AC threshold of 50.6 dB HL (range 46.3–56.3 dB HL) and a median of PTA BC threshold of 37.5 dB HL (range 33.8–46.3 dB HL).",
   "curation_history": [
@@ -21,12 +39,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "ear",
+  "tissue_id": "UBERON:0001690",
   "assay": "pure tone audiometry",
-  "notes": "Small subgroup (4 ears, 3 patients) within the 163-ear cohort; frequencies >4 kHz were not assessed."
+  "notes": "Small subgroup (4 ears, 3 patients) within the 163-ear cohort; frequencies >4 kHz were not assessed. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4 (HPO/MONDO/UBERON/NCBITaxon): MONDO:0018923 HAS_PHENOTYPE HP:0000410 (Mixed hearing impairment), NCBITaxon:9606, UBERON:0001690 (ear); no exact OBI term for pure tone audiometry. RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }

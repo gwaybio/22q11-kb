@@ -12,7 +12,23 @@
   "source_date": "2017-02-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012712",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012716",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "Frequently, hearing loss was mild, but seven ears belonging to seven patients had a moderate conductive hearing loss.",
@@ -21,12 +37,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "ear",
+  "tissue_id": "UBERON:0001690",
   "assay": "pure tone audiometry",
-  "notes": "Mild hearing loss was defined as PTA 21-40 dB HL and moderate as 41-60 dB HL (0.5, 1, 2, and 4 kHz)."
+  "notes": "Mild hearing loss was defined as PTA 21-40 dB HL and moderate as 41-60 dB HL (0.5, 1, 2, and 4 kHz). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4 (HPO/MONDO/UBERON/NCBITaxon): claim-only (semantic_triple: null) because claim reports a severity distribution spanning two distinct phenotypes (HP:0012712 Mild hearing impairment and HP:0012716 Moderate conductive hearing impairment) in MONDO:0018923; context NCBITaxon:9606, UBERON:0001690 (ear); no exact OBI term for pure tone audiometry. RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }

@@ -12,7 +12,23 @@
   "source_date": "2017-02-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031353",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "UMLS:C0206504",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "Considering otoscopic reports at time of the most recent audiograms, a tympanic membrane perforation was present in 31 of 196 ears (15.8%). Grommets were present and patent in 29 of 185 ears (15.7%), otitis media with effusion (OME) was present in 32 of 142 ears (22.5%), and 22 of these 32 ears had a history of grommet insertion.",
@@ -21,12 +37,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "middle ear",
+  "tissue_id": "UBERON:0001756",
   "assay": "otoscopy",
-  "notes": "Authors note potential selection bias in tertiary referral center audiogram subgroup (51% of cohort had audiograms)."
+  "notes": "Authors note potential selection bias in tertiary referral center audiogram subgroup (51% of cohort had audiograms). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4 (HPO/MONDO/UMLS/UBERON/NCBITaxon): claim-only (semantic_triple: null) because claim summarizes multiple distinct otoscopic findings (UMLS:C0206504 Tympanic Membrane Perforation [SRI equivalent of EFO:0009472], patent grommets, HP:0031353 Otitis media with effusion) in MONDO:0018923; context NCBITaxon:9606, UBERON:0001756 (middle ear); no exact OBI term for otoscopy. RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }

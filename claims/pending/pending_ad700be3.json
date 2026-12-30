@@ -12,21 +12,56 @@
   "source_date": "2017-02-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000365",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000405",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000410",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "hearing impairment",
+    "object_id": "HP:0000365",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "source_quote": "In 62 out of 163 ears (38%), hearing loss was present. Most ears had conductive hearing loss (n = 58) and 4 ears had mixed hearing loss.",
+  "source_quote": "In 62 out of 163 ears (38%), hearing loss was present. Most ears had conductive hearing loss (n\u00a0=\u00a058) and 4 ears had mixed hearing loss.",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "ear",
+  "tissue_id": "UBERON:0001690",
   "assay": "pure tone audiometry",
-  "notes": "Single Dutch tertiary referral center retrospective cohort (102/199 patients with audiograms, median age 7 years, range 3-29 years). After multiple imputation for missing frequencies, 77/204 ears (38%) had hearing loss; no patients had pure sensorineural hearing loss at 0.5-4 kHz (frequencies >4 kHz were not tested)."
+  "notes": "Single Dutch tertiary referral center retrospective cohort (102/199 patients with audiograms, median age 7 years, range 3-29 years). After multiple imputation for missing frequencies, 77/204 ears (38%) had hearing loss; no patients had pure sensorineural hearing loss at 0.5-4 kHz (frequencies >4 kHz were not tested). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4 (HPO/MONDO/UBERON/NCBITaxon): MONDO:0018923 HAS_PHENOTYPE HP:0000365 (Hearing impairment; subtypes HP:0000405 Conductive hearing impairment, HP:0000410 Mixed hearing impairment), NCBITaxon:9606, UBERON:0001690 (ear); no exact OBI term for pure tone audiometry. RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }
