@@ -30,3 +30,4 @@
 | Kruszka P et al. (2017) Am J Med Genet A | 28328118 | 9 | 2026-12-30 | pending_55c827a3, pending_faa3f2f6, pending_b11f7bd3, pending_dc449564, pending_34e0e9dc, pending_29108a43, pending_897ddf7d, pending_8222219c, pending_4d2ba729 |
 | Liu N et al. (2018) Hum Mol Genet | 29726930 | 8 | 2026-12-30 | pending_1246a6ba, pending_18e07e38, pending_888b064a, pending_a73d99b8, pending_80bfe719, pending_0ece0218, pending_72634734, pending_3b27be2d |
 | Neuhaus 2021 | 34620586 | 10 | 2026-12-30 | b72b9267, d4b26ec9, 4656b96b, 4a165ead, 5982c379, 5a1d2fa3, 9ed6644a, 7f2b6d3b, 812c584d, c800cec6 |
+| Tegtmeyer 2025 | 40634302 | 13 | 2026-12-30 | fdbd44a6,cc44d900,7d04f138,1a874056,5b145466,82be2e34,79cc0ae6,673ef30d,688bb5b1,29d0cac2,de0812dd,5c27fb60,17a213c6 |
