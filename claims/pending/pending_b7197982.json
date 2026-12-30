@@ -11,7 +11,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,10 +28,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Single-nucleotide polymorphism (SNP)-based non-invasive prenatal testing (NIPT) targeting 672 SNPs across the 2.91-Mb 22q11.2 deletion region (hg19: 18,835,221-21,592,477)",
   "pending_id": "b7197982",
   "claim_text": "SNP-based non-invasive prenatal screening for 22q11.2 deletion syndrome can detect previously undiagnosed maternal 22q11.2 deletions, accounting for 2 of 97 high-risk calls in this cohort (1 confirmed diagnostically with an unaffected fetus).",
@@ -33,5 +45,5 @@
   "evidence_strength": 2,
   "knowledge_level": "observation",
   "source_quote": "Two of the 97 high‐risk cases had a suspected deletion in the mother. For one of these cases, diagnostic testing confirmed the presence of the deletion in the mother.",
-  "notes": "In the diagnostically confirmed maternal case, the mother had a history of VSD repair, high arched palate, learning disabilities, and dysmorphic craniofacial features, while amniocentesis showed the fetus was negative. In the second case, neither mother nor fetus had diagnostic testing, but the mother had previously lost a child with 22q11.2DS."
+  "notes": "In the diagnostically confirmed maternal case, the mother had a history of VSD repair, high arched palate, learning disabilities, and dysmorphic craniofacial features, while amniocentesis showed the fetus was negative. In the second case, neither mother nor fetus had diagnostic testing, but the mother had previously lost a child with 22q11.2DS. Grounding (2026-12-30): MONDO:0018923 and NCBITaxon:9606 verified via SRI Name Resolver/Node Normalizer; claim-only (incidental maternal detection screening observation)."
 }

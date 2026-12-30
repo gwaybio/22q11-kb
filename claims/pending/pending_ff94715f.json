@@ -11,7 +11,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,10 +28,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Single-nucleotide polymorphism (SNP)-based non-invasive prenatal testing (NIPT) targeting 672 SNPs across the 2.91-Mb 22q11.2 deletion region (hg19: 18,835,221-21,592,477)",
   "pending_id": "ff94715f",
   "claim_text": "Among 84 pregnant patients with a high-risk SNP-based NIPT result for fetal 22q11.2 microdeletion and known follow-up decision, 57.1% (48/84) underwent invasive prenatal diagnostic testing and 42.9% (36/84) did not.",
@@ -33,5 +45,5 @@
   "evidence_strength": 3,
   "knowledge_level": "observation",
   "source_quote": "Of the 95 cases that received a high‐risk result for fetal 22q11.2 microdeletion, information about the provision of invasive testing was available for 84 (88.4%): 57.1% (48/84) had invasive testing and 42.9% (36/84) did not.",
-  "notes": "Of the 36 patients who did not undergo invasive prenatal testing, at least 31 (86.1%) were known to have been offered invasive testing and 11 underwent postnatal confirmatory testing. Five of 95 high-risk fetal pregnancies were terminated (2 confirmed true positives, 2 false positives with other anomalies/trisomy 21, 1 without confirmatory testing)."
+  "notes": "Of the 36 patients who did not undergo invasive prenatal testing, at least 31 (86.1%) were known to have been offered invasive testing and 11 underwent postnatal confirmatory testing. Five of 95 high-risk fetal pregnancies were terminated (2 confirmed true positives, 2 false positives with other anomalies/trisomy 21, 1 without confirmatory testing). Grounding (2026-12-30): MONDO:0018923 and NCBITaxon:9606 verified via SRI Name Resolver/Node Normalizer; claim-only (clinical diagnostic follow-up uptake outcome)."
 }

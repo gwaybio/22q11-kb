@@ -11,7 +11,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,10 +28,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Single-nucleotide polymorphism (SNP)-based non-invasive prenatal testing (NIPT) targeting 672 SNPs across the 2.91-Mb 22q11.2 deletion region (hg19: 18,835,221-21,592,477)",
   "pending_id": "74199748",
   "claim_text": "Reflex higher-depth resequencing applied to 89 high-risk 22q11.2 deletion NIPT samples is estimated to preserve the detection rate while reducing the false-positive rate to 0.12% and increasing the overall positive predictive value to 42.3%.",
@@ -33,5 +45,5 @@
   "evidence_strength": 3,
   "knowledge_level": "prediction",
   "source_quote": "This analysis was also applied to 89 available high‐risk samples identified in this current study (Table S6). Based on these findings, we estimate that a protocol that includes reflex higher depth of sequencing will exhibit the same detection rate and will reduce the false‐positive rate to 0.12%, yielding an overall PPV of 42.3%.",
-  "notes": "Estimated performance of reflex high-depth resequencing protocol compared to baseline low-depth sequencing (estimated FP rate 0.38%, PPV 18.0%)."
+  "notes": "Estimated performance of reflex high-depth resequencing protocol compared to baseline low-depth sequencing (estimated FP rate 0.38%, PPV 18.0%). Grounding (2026-12-30): MONDO:0018923 and NCBITaxon:9606 verified via SRI Name Resolver/Node Normalizer; claim-only (modeled assay performance estimate)."
 }

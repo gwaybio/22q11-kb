@@ -11,7 +11,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0034058",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,10 +33,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Single-nucleotide polymorphism (SNP)-based non-invasive prenatal testing (NIPT) targeting 672 SNPs across the 2.91-Mb 22q11.2 deletion region (hg19: 18,835,221-21,592,477)",
   "pending_id": "2f028676",
   "claim_text": "The positive predictive value of SNP-based NIPT for fetal 22q11.2 deletion syndrome is 88.9% (8/9) among referrals with 22q11.2DS-associated ultrasound anomalies observed prior to testing, compared with 4.9% (2/41) among referrals without pre-NIPT ultrasound anomalies.",
@@ -33,5 +50,5 @@
   "evidence_strength": 3,
   "knowledge_level": "observation",
   "source_quote": "When considering only true‐positive cases with ultrasound findings associated directly with 22q11.2 deletion syndrome, observed prior to NIPT (‘high‐risk’ referrals), the PPV was 88.9% (8/9). For cases with no ultrasound anomalies identified prior to NIPT (‘low‐risk’ referrals) the PPV was 4.9% (2/41).",
-  "notes": "Minor internal discrepancy in paper: Results text and Discussion report low-risk referral PPV as 4.9% (2/41), whereas Table 2 lists 5.1% (2/39)."
+  "notes": "Minor internal discrepancy in paper: Results text and Discussion report low-risk referral PPV as 4.9% (2/41), whereas Table 2 lists 5.1% (2/39). Grounding (2026-12-30): MONDO:0018923, HP:0034058 (Abnormal fetal morphology), and NCBITaxon:9606 verified via SRI Name Resolver/Node Normalizer and OLS4; claim-only (stratified screening PPV clinical outcome)."
 }

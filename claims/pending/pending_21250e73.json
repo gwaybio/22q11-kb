@@ -11,7 +11,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,10 +28,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Single-nucleotide polymorphism (SNP)-based non-invasive prenatal testing (NIPT) targeting 672 SNPs across the 2.91-Mb 22q11.2 deletion region (hg19: 18,835,221-21,592,477)",
   "pending_id": "21250e73",
   "claim_text": "In clinical SNP-based non-invasive prenatal screening for 22q11.2 microdeletion across 20,776 evaluated pregnancies, 97 cases (0.47%) were classified as high risk, 19,140 (92.1%) as low risk, and 1,539 (7.4%) as risk unchanged.",
@@ -33,5 +45,5 @@
   "evidence_strength": 3,
   "knowledge_level": "observation",
   "source_quote": "Ninety‐seven (0.5%) cases were determined to be high risk, 19 140 (92.1%) low risk, and 1539 (7.4%) risk unchanged (i.e. risk was equivalent to population risk). The screen‐positive rate was 97/20 776 (0.47%).",
-  "notes": "Retrospective 6-month clinical cohort (21,948 referrals submitted; 1,172 excluded; 20,776 evaluated for 22q11.2 microdeletion). High-risk group comprises 95 fetal and 2 suspected maternal 22q11.2 deletion calls."
+  "notes": "Retrospective 6-month clinical cohort (21,948 referrals submitted; 1,172 excluded; 20,776 evaluated for 22q11.2 microdeletion). High-risk group comprises 95 fetal and 2 suspected maternal 22q11.2 deletion calls. Grounding (2026-12-30): MONDO:0018923 and NCBITaxon:9606 verified via SRI Name Resolver/Node Normalizer; claim-only (screening cohort outcome, no valid semantic_triple)."
 }
