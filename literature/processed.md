@@ -33,3 +33,4 @@
 | Tegtmeyer 2025 | 40634302 | 13 | 2026-12-30 | fdbd44a6,cc44d900,7d04f138,1a874056,5b145466,82be2e34,79cc0ae6,673ef30d,688bb5b1,29d0cac2,de0812dd,5c27fb60,17a213c6 |
 | Abraitytė 2020 | 32107256 | 3 | 2026-12-30 | 679d387d,eccec5fd,6f72104f |
 | Arganbright 2022 | 36553454 | 8 | 2026-12-30 | pending_b00f480b, pending_8f80a6cc, pending_68ef3190, pending_db61c6b4, pending_83881131, pending_4ff1b84b, pending_4d6ff669, pending_ece35690 |
+| Cohen 2018 | 30244528 | 7 | 2026-12-30 | b47301cd, 25c1ce1a, 948f157f, 7809047f, c54cdfcd, d7e6a199, f76bdb6d |
