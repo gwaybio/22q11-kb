@@ -10,17 +10,29 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "7d28d058",
@@ -32,5 +44,5 @@
   "cell_line": "EBV-transformed lymphoblastoid cell lines",
   "assay": "whole genome sequencing and fiber-FISH",
   "source_quote": "In summary, fiber-FISH allowed us to validate six atypical deletions detected by whole genome sequencing, and map the rearrangements within the LCR22s. In two cases, the rearrangements are not merely deletions but are complex rearrangements characterized by the presence of a deletion, duplication and an inversion.",
-  "notes": "In LEUV-2 and TOR-2, proximal coverage drops mapped to HIRA (chr22:19,427,384) and ESS2 (chr22:19,140,370), respectively, and distal trisomic-to-disomic coverage drops (duplication distal to LCR22-D) mapped to chr22:21,625,347 (intergenic) and chr22:21,674,345 (PPIL2), respectively (hg38)."
+  "notes": "In LEUV-2 and TOR-2, proximal coverage drops mapped to HIRA (chr22:19,427,384) and ESS2 (chr22:19,140,370), respectively, and distal trisomic-to-disomic coverage drops (duplication distal to LCR22-D) mapped to chr22:21,625,347 (intergenic) and chr22:21,674,345 (PPIL2), respectively (hg38). Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (MONDO:0018923 = 22q11.2 deletion syndrome, NCBITaxon:9606 = Homo sapiens). Claim-only (semantic_triple: null, DESIGN.md A7): complex structural rearrangement architecture (deletion-duplication-inversion) has no applicable predicate in edge_constraints.yaml; cell_line_id left null (patient-derived LCLs lack a Cellosaurus accession); assay_id left null (combined WGS and fiber-FISH)."
 }

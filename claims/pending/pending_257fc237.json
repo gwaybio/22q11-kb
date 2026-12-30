@@ -10,17 +10,29 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "257fc237",
@@ -31,5 +43,5 @@
   "knowledge_level": "observation",
   "assay": "breakpoint-spanning PCR and Sanger sequencing",
   "source_quote": "Microhomology of up to 132 bp was detected in TOR-1 and 17 nucleotides in LEUV-1 between the two breakpoint regions.",
-  "notes": "In TOR-1, the unique sequence near the breakpoint also carried a known 18 bp deletion polymorphism (rs530634277) inherited from the father (parent-of-origin). Microhomology is below the >=300 bp perfect identity threshold required for NAHR/AHR and supports replication-based (FoSTeS/MMBIR) mechanisms."
+  "notes": "In TOR-1, the unique sequence near the breakpoint also carried a known 18 bp deletion polymorphism (rs530634277) inherited from the father (parent-of-origin). Microhomology is below the >=300 bp perfect identity threshold required for NAHR/AHR and supports replication-based (FoSTeS/MMBIR) mechanisms. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (MONDO:0018923 = 22q11.2 deletion syndrome, NCBITaxon:9606 = Homo sapiens). Claim-only (semantic_triple: null, DESIGN.md A7): breakpoint junction microhomology length measurement has no applicable predicate in edge_constraints.yaml; assay_id left null (combined PCR and Sanger sequencing)."
 }

@@ -10,17 +10,29 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "3669ee0a",
@@ -32,5 +44,5 @@
   "cell_line": "EBV-transformed lymphoblastoid cell lines",
   "assay": "fiber-FISH with LCR22 and D8 probes and paired-end whole genome sequencing",
   "source_quote": "This SD22-4 orientation in LCR22-D has been observed in 6% of the population ( 29 ). However, no fused BAC signals were present, nor was SD22-4 found to be inverted in the LCR22-D alleles of the parent-of-origin, suggesting that the inversion and deletion event occurred de novo ( Supplementary Material, Fig. S2A and B ).",
-  "notes": "Fiber-FISH with BAC CH17-203M7 and LCR22-D probe D8 confirmed indirect orientation of SD22-4 (probe order D2, A2, A1, D8) in the rearranged LCR22-D allele of LEUV-1, concordant with forward-forward paired-end WGS reads."
+  "notes": "Fiber-FISH with BAC CH17-203M7 and LCR22-D probe D8 confirmed indirect orientation of SD22-4 (probe order D2, A2, A1, D8) in the rearranged LCR22-D allele of LEUV-1, concordant with forward-forward paired-end WGS reads. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (MONDO:0018923 = 22q11.2 deletion syndrome, NCBITaxon:9606 = Homo sapiens). Claim-only (semantic_triple: null, DESIGN.md A7): de novo SD22-4 duplicon inversion accompanying atypical 22q11.2 deletion has no applicable predicate in edge_constraints.yaml; cell_line_id left null (patient-derived LCLs lack a Cellosaurus accession); assay_id left null (combined fiber-FISH and WGS)."
 }
