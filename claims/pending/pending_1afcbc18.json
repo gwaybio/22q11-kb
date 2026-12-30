@@ -8,7 +8,23 @@
   "source_date": "2024-07-30",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:729461",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:101927859",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,22 +35,27 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "lymphoblast",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0017005",
   "tissue": null,
   "tissue_id": null,
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "whole-genome nanopore ultra-long read sequencing",
-  "assay_id": null,
+  "assay_id": "OBI:0002117",
   "variant": null,
   "pending_id": "1afcbc18",
   "claim_text": "In two patients with atypical 22q11.2 LCR22A-B deletions (04C25909 and 07C62864), ultra-long-read whole-genome nanopore sequencing localizes the breakpoints to the gene paralogues FAM230J in LCR22A and FAM230G in LCR22B, overlapping AluSz elements in 04C25909 and L1PA12 elements in 07C62864.",
@@ -43,5 +64,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "The breakpoints for the two A–B deletion patients (04C25909 and 07C62864) occur in FAM230J and FAM230G gene paralogues, where the breakpoints for 04C25909 overlap AluSz sequences within FAM230J (LCR22A) and FAM230G (LCR22B) and the breakpoints for 07C62864 overlap L1PA12 sequences within FAM230J (LCR22A) and FAM230G (LCR22B) (Fig. 5, Table 1, and SI Appendix, Fig. S5 A and B).",
-  "notes": "Two unrelated atypical A-B deletion LCLs (04C25909: 0.6 kb BP interval; 07C62864: 1 kb BP interval) mapped using pangenome-guided split-read alignment of ultra-long nanopore WGS."
+  "notes": "Two unrelated atypical A-B deletion LCLs (04C25909: 0.6 kb BP interval; 07C62864: 1 kb BP interval) mapped using pangenome-guided split-read alignment of ultra-long nanopore WGS. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and OLS4 (MONDO:0018923, FAM230J=NCBIGene:729461, FAM230G=NCBIGene:101927859, NCBITaxon:9606, CL:0017005, OBI:0002117); claim-only (multi-locus breakpoint localization)."
 }

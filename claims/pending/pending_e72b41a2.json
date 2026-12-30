@@ -8,7 +8,13 @@
   "source_date": "2024-07-30",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +25,22 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "cortical neuron",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0010012",
   "tissue": "cortical organoid",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000956",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +54,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "We then extracted HiChIP loops at 100 kb resolution (51) and identified, first for neurons in 1728 and 2172, 137 versus 86 loops were respectively identified for those that are between the recombination subunit and other regions along chromosome 22 (intrachromosomal) (Fig. 6 B and C and Datasets S4 and S5).",
-  "notes": "Day 150 iPSC-derived cortical organoids sorted with anti-Thy1 antibody for neurons (n=2 patients). Patient 1728 carries 12 total copies (4 on deletion haplotype, 8 on nondeletion haplotype) of the 160 kb recombination subunit versus 5 total copies (2 on deletion haplotype, 3 on nondeletion haplotype) in patient 2172."
+  "notes": "Day 150 iPSC-derived cortical organoids sorted with anti-Thy1 antibody for neurons (n=2 patients). Patient 1728 carries 12 total copies (4 on deletion haplotype, 8 on nondeletion haplotype) of the 160 kb recombination subunit versus 5 total copies (2 on deletion haplotype, 3 on nondeletion haplotype) in patient 2172. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and OLS4 (MONDO:0018923, NCBITaxon:9606, CL:0010012, UBERON:0000956); claim-only (quantitative 3D chromatin loop comparison between two patients)."
 }

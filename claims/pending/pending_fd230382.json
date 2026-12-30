@@ -8,7 +8,23 @@
   "source_date": "2024-07-30",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2679",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:728441",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,22 +35,27 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "lymphoblast",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0017005",
   "tissue": null,
   "tissue_id": null,
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "CRISPR/Cas9-targeted long-read sequencing (CTLR-Seq)",
-  "assay_id": null,
+  "assay_id": "OBI:0000626",
   "variant": null,
   "pending_id": "fd230382",
   "claim_text": "Base-pair-resolution k-mer mapping of CTLR-Seq assemblies against transmitting parental haplotypes localizes the typical 22q11.2 A-D deletion breakpoints in patients BM1452.001 and BM1453.001 within GGT3P (LCR22A) and GGT2P (LCR22D), overlapping a LINE2 element in BM1452.001 and AluSx and L1MA4A retrotransposons in BM1453.001.",
@@ -43,5 +64,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "The positions of these k-mers were then plotted relative to the BM1452.001 or BM1453.001 LCR22AD assembly and relative to LCRs 22A and 22D where the breakpoints were identified, at base-pair resolution, to reside within GGT3P in LCR22A and within GGT2P in LCR22D, overlapping retrotransposon sequences composed of an Alu (AluSx) and a LINE1 (L1MA4A) for BM1453.001 and a LINE2 for BM1452.001 (Fig. 4 A and B and Table 1).",
-  "notes": "Direct comparison against CTLR-Seq assemblies of transmitting parent-of-origin LCR22A and LCR22D haplotypes (BM1452.100 and BM1453.200). Breakpoint intervals (hg38): BM1452.001 0.9 kb (chr22:18784549-18785448 / 21218886-21219785); BM1453.001 0.8 kb (chr22:18783720-18784518 / 21218056-21218855)."
+  "notes": "Direct comparison against CTLR-Seq assemblies of transmitting parent-of-origin LCR22A and LCR22D haplotypes (BM1452.100 and BM1453.200). Breakpoint intervals (hg38): BM1452.001 0.9 kb (chr22:18784549-18785448 / 21218886-21219785); BM1453.001 0.8 kb (chr22:18783720-18784518 / 21218056-21218855). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and OLS4 (MONDO:0018923, GGT3P=NCBIGene:2679, GGT2P=NCBIGene:728441, NCBITaxon:9606, CL:0017005, OBI:0000626); claim-only (multi-locus breakpoint localization)."
 }

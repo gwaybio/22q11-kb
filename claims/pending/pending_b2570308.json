@@ -8,7 +8,13 @@
   "source_date": "2024-07-30",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +25,22 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "astrocyte",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000127",
   "tissue": "cortical organoid",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000956",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +54,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "In astrocytes, we found similar patterns where 145 versus 127 intrachromosomal loops were identified for patients 1728 and 2172 respectively (Fig. 6 D and E and Datasets S4 and S5).",
-  "notes": "Day 150 iPSC-derived cortical organoids sorted with anti-HepaCAM antibody for astrocytes (n=2 patients). Patient 1728 carries 12 total copies (4 on deletion haplotype) of the 160 kb recombination subunit versus 5 total copies (2 on deletion haplotype) in patient 2172."
+  "notes": "Day 150 iPSC-derived cortical organoids sorted with anti-HepaCAM antibody for astrocytes (n=2 patients). Patient 1728 carries 12 total copies (4 on deletion haplotype) of the 160 kb recombination subunit versus 5 total copies (2 on deletion haplotype) in patient 2172. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and OLS4 (MONDO:0018923, NCBITaxon:9606, CL:0000127, UBERON:0000956); claim-only (quantitative 3D chromatin loop comparison between two patients)."
 }
