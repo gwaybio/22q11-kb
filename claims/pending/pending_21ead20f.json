@@ -12,7 +12,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031058",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +37,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +52,6 @@
   "claim_text": "Youths with 22q11.2 deletion syndrome have lower overall Global Assessment of Function (GAF) scores than matched non-deleted controls (mean 62.8 vs 70.0, p<0.001, Cohen's d=-0.50), with a significant group-by-total-SOPS interaction (p<0.001) whereby lower functioning in 22q11DS occurs only at low total SOPS scores.",
   "source_quote": "GAF scores were overall lower in 22q11DS at a mean of 62.8 compared to 70.0 in ND (Table 1: p<0.001; d=−0.50), but regression of GAF on total SOPS score showed a significant group × total SOPS score interaction (p<0.001; Figure 4). The difference in GAF between 22q11DS and ND occurs only for those with low total SOPS scores.",
   "assay": "Global Assessment of Function (GAF) and Scale of Prodromal Symptoms (SOPS)",
-  "notes": "A similar interaction relationship existed in Caucasian subsamples with equivalent SES."
+  "notes": "A similar interaction relationship existed in Caucasian subsamples with equivalent SES. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBITaxon:9606). Claim-only (measured GAF clinical outcome and group-by-SOPS statistical interaction).",
+  "organism_id": "NCBITaxon:9606"
 }

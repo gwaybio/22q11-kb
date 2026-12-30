@@ -12,7 +12,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +37,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +52,6 @@
   "claim_text": "Youths with 22q11.2 deletion syndrome (n=150) have significantly lower mean reading proficiency (WRAT-4, p<0.001, Cohen's d=-0.78) and fewer years of completed education (p<0.05, d=-0.38) than age-, sex-, and psychosis-spectrum-matched non-deleted controls (n=150), without a significant difference in maternal education level (p=0.11).",
   "source_quote": "Mean reading proficiency (p<0.001; d=−0.78) and years of completed education (p<0.05; d=−0.38) were significantly lower in 22q11DS compared to ND, without a corresponding difference in maternal education level (p=0.11, d=−0.21).",
   "assay": "Wide Range Achievement Test 4 (WRAT-4) reading subtest",
-  "notes": "In Caucasian subsamples with equivalent socioeconomic status, reading proficiency remained significantly lower in 22q11DS, whereas mean years of completed education no longer differed."
+  "notes": "In Caucasian subsamples with equivalent socioeconomic status, reading proficiency remained significantly lower in 22q11DS, whereas mean years of completed education no longer differed. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBITaxon:9606). Claim-only (multi-part measured psychometric/educational outcome: WRAT-4 reading score, years of education, null maternal education).",
+  "organism_id": "NCBITaxon:9606"
 }

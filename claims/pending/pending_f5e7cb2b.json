@@ -12,7 +12,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +37,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +52,6 @@
   "claim_text": "After covarying for 22q11.2 deletion status, deficit in ideational richness (SOPS N5) is significantly predicted by executive function (p=0.04), complex cognition (p=0.01), and overall composite cognition (p=0.002), whereas SOPS P1, P2, N2, D2, and G4 do not significantly correlate with any neurocognitive domain.",
   "source_quote": "After covarying for group, five of the six SOPS items showing DIF (P1, P2, N2, D2, G4) were not significantly correlated to any domain of cognition (Supplemental Table S5). N5 (ideational richness) was significantly predicted by executive function (p=0.04), complex cognition (p=0.01), and the overall composite score (p=0.002).",
   "assay": "Penn Computerized Neurocognitive Battery (CNB) and Scale of Prodromal Symptoms (SOPS)",
-  "notes": null
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBITaxon:9606). Claim-only (multi-item psychometric regression/correlation between SOPS items and cognitive domains).",
+  "organism_id": "NCBITaxon:9606"
 }
