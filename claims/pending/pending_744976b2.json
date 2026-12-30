@@ -16,19 +16,41 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0015974",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005403",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "notes": "Cytogenomic deletion sizing in the CHOP cohort of 11 TREC-positive 22q11.2DS newborns.",
+  "organism_id": "NCBITaxon:9606",
+  "notes": "Cytogenomic deletion sizing in the CHOP cohort of 11 TREC-positive 22q11.2DS newborns. Claim-only (semantic_triple: null per DESIGN.md A7) because it reports cohort deletion-breakpoint distribution (LCR22A-LCR22D vs LCR22A-LCR22C) without a gene/variant CURIE. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (MONDO:0018923, MONDO:0015974, HP:0005403; organism_id NCBITaxon:9606). RTX-KG2 TRAPI endpoint unavailable during grounding.",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "assay": "FISH, MLPA, array CGH, or SNP microarray"

@@ -14,21 +14,50 @@
   "source_tier": "primary",
   "source_quote": "Eleven patients (six male, five female) had an abnormal TREC NBS result for SCID due to T cell lymphopenia. A diagnosis of SCID was ruled out via flow cytometry testing in all 11 patients (Table 1), which demonstrated T cell deficits, but not the profound lymphocytopenia expected to be seen with SCID (<2000 cells/μL) [27].",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Decreased total T cell count",
+    "object_id": "HP:0005403",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005403",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0015974",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "notes": "Retrospective chart review of 1350 patients with 22q11.2DS evaluated at CHOP since 1992 (born after 2008 for NBS); 11 newborns (6 male, 5 female) had positive TREC NBS for SCID.",
+  "organism_id": "NCBITaxon:9606",
+  "notes": "Retrospective chart review of 1350 patients with 22q11.2DS evaluated at CHOP since 1992 (born after 2008 for NBS); 11 newborns (6 male, 5 female) had positive TREC NBS for SCID. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (MONDO:0018923, HP:0005403, MONDO:0015974; organism_id NCBITaxon:9606). RTX-KG2 TRAPI endpoint unavailable during grounding.",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "assay": "TREC RT-qPCR newborn screening and flow cytometry"
