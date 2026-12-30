@@ -16,7 +16,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000649",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007601",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,12 +41,20 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "cerebral cortex",
+  "tissue_id": "UBERON:0000956",
   "assay": "high-density 256-channel EEG with LAURA/TESS source imaging",
-  "notes": "Geneva 22q11.2DS cohort: N=25 22q11.2DS participants (ages 14-25 years, mean 19.62 +/- 3.38) and N=26 healthy controls (ages 14-28 years, mean 17.88 +/- 3.31); 22q11.2 deletion confirmed by QF-PCR."
+  "assay_id": "OBI:0002186",
+  "notes": "Geneva 22q11.2DS cohort: N=25 22q11.2DS participants (ages 14-25 years, mean 19.62 +/- 3.38) and N=26 healthy controls (ages 14-28 years, mean 17.88 +/- 3.31); 22q11.2 deletion confirmed by QF-PCR. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000649 (Abnormality of visual evoked potentials), GO:0007601 (visual perception), NCBITaxon:9606, UBERON:0000956 (cerebral cortex), OBI:0002186 (electroencephalography). Claim-only (DESIGN.md A7): preserved cortical differentiation between illusory contours and non-contours during Ncl with slightly smaller fusiform activation extent. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
