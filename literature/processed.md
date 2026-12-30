@@ -55,3 +55,4 @@
 | Mercer-Rosa 2013 | 23312975 | 9 | 2026-12-30 | da21fb02, ddecc9cd, b9debb9b, c3a7664d, bf6cb674, 6b018243, 93c72191, 907299c3, eba364a2 |
 | Gross SJ et al. (2016) Ultrasound Obstet Gynecol | 26396068 | 8 | 2026-12-30 | pending_21250e73, pending_2db6a355, pending_2f028676, pending_f64318cc, pending_d27d27b0, pending_ff94715f, pending_74199748, pending_b7197982 |
 | Tang 2017 | 27832840 | 12 | 2026-12-30 | d922e097,07ce06f9,7eb5e437,c49de839,ac9bf0f5,10b512ca,eb7d9ca1,f5e7cb2b,4a461ef7,c1ceae77,21ead20f,73d9c691 |
+| Wallin 2025 | 40525315 | 8 | 2026-12-30 | a8bcca94, 74d98328, ae05d923, 52be9351, 46947ba9, ad08f047, dafb2aeb, ede7c1ad |
