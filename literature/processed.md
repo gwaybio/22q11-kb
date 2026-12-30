@@ -22,3 +22,4 @@
 | Edelmann 1999 | 10090893 | 4 | 2026-12-30 | e1c3db64, 757a3fc1, 89874956, 4553206a |
 | Altshuler 2022 | 35110278 | 2 | 2026-12-30 | 515bdb52, b1e5b1f3 |
 | Shin 2024 | 38382530 | 16 | 2026-12-30 | 877c95bd,ee4a00eb,f18e0ee9,e33840bd,a6d11da2,d92b48c3,464d7099,5a6b0b4e,81dac43d,b285cc6c,b9b6fb15,cb71c4f4,9ef671a5,d3eac92a,9a572d31,9e17f40b |
+| Grinde D et al. (2020) J Clin Immunol | 32152940 | 10 | 2026-12-30 | pending_82c2f59e, pending_43ba8149, pending_82642768, pending_28cca029, pending_c9ac3904, pending_3c34822c, pending_1583373c, pending_738f6965, pending_f0ad2007, pending_81898b5c |
