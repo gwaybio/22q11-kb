@@ -7,14 +7,47 @@
   "source_date": "2014-05-05",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P70323",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P10085",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17927",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "TBX1",
+    "subject_id": "UniProtKB:P70323",
+    "predicate": "ACTIVATES",
+    "object": "MYOD1",
+    "object_id": "UniProtKB:P10085",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,5 +62,7 @@
   "genotype": "Tbx1-/-",
   "assay": "whole-mount RNA in situ hybridization",
   "source_quote": "Expression of MyoD is lost in the 1st pharyngeal arch core mesoderm in Tbx1 -/- embryos at E10.5 (arrow) but it remains in the somites.",
-  "notes": "Whole-mount RNA in situ hybridization at E10.5 (Fig. 8D), corroborating prior report [52] (Kelly et al., 2004)."
+  "notes": "Whole-mount RNA in situ hybridization at E10.5 (Fig. 8D), corroborating prior report [52] (Kelly et al., 2004). [Grounder 2026-12-30: SRI Name Resolver / Node Normalizer, UniProtKB, Cellosaurus, OLS UBERON/OBI; RTX-KG2 TRAPI v1.4 returned HTTP 404.]",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0004362"
 }

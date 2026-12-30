@@ -7,14 +7,47 @@
   "source_date": "2014-05-05",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P70323",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q8CJ69",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:73230",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "TBX1",
+    "subject_id": "UniProtKB:P70323",
+    "predicate": "ACTIVATES",
+    "object": "BMPER",
+    "object_id": "UniProtKB:Q8CJ69",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,5 +62,7 @@
   "genotype": "Tbx1-/-",
   "assay": "whole-mount RNA in situ hybridization",
   "source_quote": "Bmper expression is lost in part of the first pharyngeal arch in Tbx1 -/- embryos at E10.5, and expression in the inner ear is altered as well (Fig. 7D) suggesting that it could be a direct downstream transcriptional target.",
-  "notes": "Whole-mount RNA in situ hybridization at E10.5 (Fig. 7D). Note: Fig. 7D legend contains an apparent typo writing 'Expression of Tbx1 is reduced in the core mesoderm of the pharyngeal apparatus (long arrow) and otic vesicle (short arrow), but remains in the somites' while describing Bmper antisense mRNA in situ hybridization."
+  "notes": "Whole-mount RNA in situ hybridization at E10.5 (Fig. 7D). Note: Fig. 7D legend contains an apparent typo writing 'Expression of Tbx1 is reduced in the core mesoderm of the pharyngeal apparatus (long arrow) and otic vesicle (short arrow), but remains in the somites' while describing Bmper antisense mRNA in situ hybridization. [Grounder 2026-12-30: SRI Name Resolver / Node Normalizer, UniProtKB, Cellosaurus, OLS UBERON/OBI; RTX-KG2 TRAPI v1.4 returned HTTP 404.]",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0004362"
 }

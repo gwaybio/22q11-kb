@@ -7,14 +7,52 @@
   "source_date": "2014-05-05",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P70323",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q8CJ69",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:73230",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0363",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "TBX1",
+    "subject_id": "UniProtKB:P70323",
+    "predicate": "ACTIVATES",
+    "object": "BMPER",
+    "object_id": "UniProtKB:Q8CJ69",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,5 +67,8 @@
   "construct": "Tbx1-pCDNA3.1; 400 bp Bmper intron 13 TR luciferase reporter",
   "assay": "dual luciferase reporter assay",
   "source_quote": "Luciferase assay results demonstrate a 1.8 fold increase (Students t-test *p<0.003; ±SD; n≥3) in activation when Tbx1pCDNA3.1 was cotransfected with the 400 bp element.",
-  "notes": "Tested in Jeg3 cells (Fig. 7C)."
+  "notes": "Tested in Jeg3 cells (Fig. 7C). [Grounder 2026-12-30: SRI Name Resolver / Node Normalizer, UniProtKB, Cellosaurus, OLS UBERON/OBI; RTX-KG2 TRAPI v1.4 returned HTTP 404.]",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_0363",
+  "assay_id": "OBI:0002082"
 }
