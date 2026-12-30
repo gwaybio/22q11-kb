@@ -47,3 +47,4 @@
 | Niarchou 2019 | 30093352 | 10 | 2026-12-30 | b998acc0,814c2859,cfb2ffcf,e32a9a98,df60334f,708fa570,c2642394,2a9552e4,231c3bec,93515417 |
 | Castellanos 2014 | 24797903 | 19 | 2026-12-30 | ddc5906d,85311d0f,b447a55d,2a9a1a2f,a4068cc5,a1e04968,194f3673,396098d3,fc70385e,fe629cae,e70ae3d7,9dc2d561,ee356e08,6a64e543,8c2a082e,95c53e99,ea6388d5,f1e94eba,b23045fd |
 | Ayoub 2025 | 39787142 | 0 | 2026-12-30 | 0 claims |
+| Barry 2017 | 28540525 | 7 | 2026-12-30 | pending_adc770de, pending_744976b2, pending_1fbc940d, pending_7c7e15db, pending_6dda319c, pending_3a8d559a, pending_45d137bd |
