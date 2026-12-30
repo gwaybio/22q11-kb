@@ -10,13 +10,50 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0019992",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5625",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001250",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002905",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002135",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "curation_history": [
@@ -24,6 +61,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "5205a2ee",
@@ -31,5 +73,5 @@
   "claim_text": "In a 14-year-old boy with 22q11.2 deletion syndrome confirmed by multiplex ligation-dependent probe amplification (PRODH-FLJ42953 deletion range), pseudohypoparathyroidism co-occurred with convulsions, hypocalcemia, hyperphosphatemia, normal parathyroid hormone levels, and basal ganglia calcifications.",
   "source_quote": "Finally, 22q11.2 deletion syndrome was confirmed (range, PR0DH-FLJ42953) (Fig. 3) at our hospital. The patient was diagnosed with pseudohypoparathyroidism because of his convulsions, hypocalcemia, hyperphosphatemia, normal PTH levels, and basal ganglia calcifications.",
   "assay": "multiplex ligation-dependent probe amplification",
-  "notes": "Single case report (14-year-old boy, PMC6636977). Source text prints 'PR0DH-FLJ42953' with a zero instead of 'O' in PRODH."
+  "notes": "Single case report (14-year-old boy, PMC6636977). Source text prints 'PR0DH-FLJ42953' with a zero instead of 'O' in PRODH. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and OLS4 (HPO); claim-only (semantic_triple: null) because the claim reports co-occurrence of two diseases (22q11.2DS and pseudohypoparathyroidism) with multiple phenotypes in one patient; FLJ42953 has no canonical NCBIGene CURIE and MLPA has no OBI term."
 }

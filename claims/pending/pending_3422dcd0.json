@@ -10,13 +10,40 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001626",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000175",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "curation_history": [
@@ -24,11 +51,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "3422dcd0",
   "claim_type": "clinical_outcome",
   "claim_text": "Diagnosis of 22q11.2 deletion syndrome was delayed until age 14 years in a patient who lacked congenital cardiovascular abnormalities, cleft palate, regurgitation, early-infancy hypocalcemia symptoms, and overt hypoparathyroidism.",
   "source_quote": "In our case, the diagnosis of 22q11.2 deletion syndrome was delayed because he did not present cardiovascular abnormalities, the typical facial appearance associated with the disorder, cleft palate, regurgitation, or symptoms of hypocalcemia during early infancy. Furthermore, hypoparathyroidism could not be observed.",
-  "notes": "Single case report (14-year-old boy, PMC6636977). Note: Discussion paragraph 1 inadvertently lists 'congenital cardiovascular anomalies' among the patient's phenotypes, contradicting both the Case Report ('No cardiovascular abnormalities... had been detected') and Discussion paragraph 2."
+  "notes": "Single case report (14-year-old boy, PMC6636977). Note: Discussion paragraph 1 inadvertently lists 'congenital cardiovascular anomalies' among the patient's phenotypes, contradicting both the Case Report ('No cardiovascular abnormalities... had been detected') and Discussion paragraph 2. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and OLS4 (HPO); claim-only (semantic_triple: null) because this is a diagnostic-delay clinical_outcome observation listing absent classic features; no exact HPO term for non-cardiac regurgitation."
 }
