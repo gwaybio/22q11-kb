@@ -9,12 +9,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -27,5 +38,8 @@
   "source_quote": "We identified 5835 and 4292 differentially expressed genes (DEGs) in thalamic and cortical organoids, respectively, in at least one cell type (Figure 2C, Figure S2A and S2B, and Table S3) [STAR Methods]. DEGs included protein-coding genes within the 22q11.2 deletion, many of which were shared across regional identities (thalamic: 19/43, cortical: 20/43, shared: 15) (Figure S2C and S2D).",
   "organism": "Homo sapiens",
   "tissue": "thalamic and cortical organoids",
-  "assay": "single-cell RNA sequencing (10X Genomics Chromium 3' v3)"
+  "assay": "single-cell RNA sequencing (10X Genomics Chromium 3' v3)",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0002631",
+  "notes": "Claim-only (DESIGN.md A7): summary differential expression counts across thalamic and cortical organoids cannot be reduced to a single typed edge. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer, UniProtKB (Swiss-Prot), and EBI OLS4; RTX-KG2 TRAPI unavailable (non-JSON response)."
 }

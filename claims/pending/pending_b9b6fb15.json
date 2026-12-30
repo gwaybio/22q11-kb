@@ -9,12 +9,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0048675",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -27,5 +43,7 @@
   "source_quote": "Consistent with this hypothesis, fusion of control thalamus organoids with 22q11DS cortical organoids did not result in overgrowth of thalamic or cortical axons, whereas fusion of 22q11DS thalamus organoids with control cortical organoids did result in both thalamic and cortical axon overgrowth (Figure S3M–S3P).",
   "organism": "Homo sapiens",
   "tissue": "chimeric thalamocortical organoid co-culture",
-  "assay": "chimeric organoid co-culture axon outgrowth quantification"
+  "assay": "chimeric organoid co-culture axon outgrowth quantification",
+  "organism_id": "NCBITaxon:9606",
+  "notes": "Claim-only (DESIGN.md A7): comparative chimeric organoid co-culture demonstrating thalamic-autonomous origin of axon overgrowth. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer, UniProtKB (Swiss-Prot), and EBI OLS4; RTX-KG2 TRAPI unavailable (non-JSON response)."
 }

@@ -9,12 +9,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18753",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0048675",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -28,5 +49,9 @@
   "organism": "Mus musculus",
   "tissue": "striatum",
   "genotype": "df(h22q11)/+",
-  "assay": "immunostaining for PKCδ"
+  "assay": "immunostaining for PKCδ",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002435",
+  "assay_id": "OBI:0001986",
+  "notes": "Claim-only (DESIGN.md A7): striatal overgrowth of PKCdelta (Prkcd, NCBIGene:18753)-positive thalamocortical axons in df(h22q11)/+ mice; no exact HPO/MP phenotype term. genotype_id left null (no verified MGI allele ID for df(h22q11)). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer, UniProtKB (Swiss-Prot), and EBI OLS4; RTX-KG2 TRAPI unavailable (non-JSON response)."
 }

@@ -7,14 +7,37 @@
   "source_date": "2024-03-07",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "FOXP2",
+    "subject_id": "UniProtKB:O15409",
+    "predicate": "ACTIVATES",
+    "object": "axon extension",
+    "object_id": "GO:0048675",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O15409",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0048675",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -22,11 +45,13 @@
   "claim_text": "Lentiviral overexpression of FOXP2 in control human iPSC-derived thalamic organoids significantly increases thalamocortical axon outgrowth into fused cortical organoids at both 1 and 5 weeks post-fusion compared to mock-transduced controls.",
   "claim_type": "molecular_function",
   "evidence_strength": 3,
-  "evidence_type": "ECO:0000178",
+  "evidence_type": "ECO:0000181",
   "knowledge_level": "observation",
   "source_quote": "FOXP2 overexpression led to a significant increase in thalamocortical axon outgrowth compared to mock transduced control co-cultures at both one and five weeks post-fusion (Figure 3C and 3D, Figure S3E–S3H).",
   "organism": "Homo sapiens",
   "tissue": "thalamocortical organoid co-culture",
   "construct": "CAG::GFP-2A-FOXP2-WPRE lentivirus",
-  "assay": "organoid co-culture axon outgrowth quantification"
+  "assay": "organoid co-culture axon outgrowth quantification",
+  "organism_id": "NCBITaxon:9606",
+  "notes": "FOXP2 protein (UniProtKB:O15409, Swiss-Prot reviewed; normalizes to NCBIGene:93986) used for Protein->Pathway ACTIVATES edge on axon extension (GO:0048675). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer, UniProtKB (Swiss-Prot), and EBI OLS4; RTX-KG2 TRAPI unavailable (non-JSON response). Fixed evidence_type ECO:0000178 (in vivo) -> ECO:0000181 (in vitro) for human iPSC-derived organoid assay."
 }

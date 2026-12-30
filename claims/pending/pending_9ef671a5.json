@@ -7,14 +7,42 @@
   "source_date": "2024-03-07",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "FOXP2",
+    "subject_id": "UniProtKB:O15409",
+    "predicate": "ACTIVATES",
+    "object": "axon extension",
+    "object_id": "GO:0048675",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O15409",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0048675",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -22,11 +50,13 @@
   "claim_text": "CRISPRi-mediated knockdown of FOXP2 in 22q11.2 deletion syndrome patient-derived and CRISPR-engineered isogenic thalamic organoids restores thalamocortical axon outgrowth to control levels, demonstrating that elevated FOXP2 expression is necessary for the axon overgrowth phenotype.",
   "claim_type": "molecular_function",
   "evidence_strength": 3,
-  "evidence_type": "ECO:0000178",
+  "evidence_type": "ECO:0000181",
   "knowledge_level": "observation",
   "source_quote": "Consistent with our model that upregulated FOXP2 expression is necessary for axon overgrowth, FOXP2 knockdown in 22q11DS patient and CRISPR-derived co-cultures restored axon outgrowth to control levels (Figure 4B–4F and Figure S3R–S3X).",
   "organism": "Homo sapiens",
   "tissue": "thalamocortical organoid co-culture",
   "construct": "CRISPRi dCas9-KRAB FOXP2 sgRNA lentivirus",
-  "assay": "organoid co-culture axon outgrowth quantification"
+  "assay": "organoid co-culture axon outgrowth quantification",
+  "organism_id": "NCBITaxon:9606",
+  "notes": "CRISPRi knockdown of FOXP2 rescues 22q11.2DS axon overgrowth, confirming FOXP2 (UniProtKB:O15409) promotes/activates axon extension (GO:0048675). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer, UniProtKB (Swiss-Prot), and EBI OLS4; RTX-KG2 TRAPI unavailable (non-JSON response). Fixed evidence_type ECO:0000178 (in vivo) -> ECO:0000181 (in vitro) for human iPSC-derived organoid assay."
 }

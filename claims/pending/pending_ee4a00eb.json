@@ -9,12 +9,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -27,5 +43,8 @@
   "source_quote": "Of the 32 genes identified, 15 and 14 genes were dysregulated in at least one cell type in thalamic and cortical organoids, respectively, seven of which were shared (Figure S2E–S2G). Notably, the directionality of differential expression was often the opposite: primarily upregulated in thalamic organoids and downregulated in cortical organoids (Figure S2G).",
   "organism": "Homo sapiens",
   "tissue": "thalamic and cortical organoids",
-  "assay": "single-cell RNA sequencing differential expression and SCHEMA gene overlap"
+  "assay": "single-cell RNA sequencing differential expression and SCHEMA gene overlap",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0002631",
+  "notes": "Claim-only (DESIGN.md A7): transcriptional DEG overlap with SCHEMA schizophrenia risk gene set; no Disease->Disease predicate in edge_constraints.yaml. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer, UniProtKB (Swiss-Prot), and EBI OLS4; RTX-KG2 TRAPI unavailable (non-JSON response)."
 }

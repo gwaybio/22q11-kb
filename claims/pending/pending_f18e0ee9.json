@@ -9,12 +9,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005258",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -27,5 +43,8 @@
   "source_quote": "We also considered ASD high-confidence risk genes (SFARI, risk score = 1, 326 genes) and identified 130 and 100 genes that overlapped with thalamic and cortical DEGs, of which 64 were shared (Figure 2D and S2E).",
   "organism": "Homo sapiens",
   "tissue": "thalamic and cortical organoids",
-  "assay": "single-cell RNA sequencing differential expression and SFARI gene overlap"
+  "assay": "single-cell RNA sequencing differential expression and SFARI gene overlap",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0002631",
+  "notes": "Claim-only (DESIGN.md A7): transcriptional DEG overlap with SFARI autism spectrum disorder risk gene set; no Disease->Disease predicate in edge_constraints.yaml. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer, UniProtKB (Swiss-Prot), and EBI OLS4; RTX-KG2 TRAPI unavailable (non-JSON response)."
 }

@@ -9,12 +9,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0048675",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -27,5 +43,7 @@
   "source_quote": "We examined whether this phenotype is consistent with the 22q11.2 microdeletion by comparing control and patient co-cultures, as well as co-cultures generated using isogenic iPS lines engineered to carry the 22q11.2 microdeletion using CRISPR49 (Figure S3L). We confirmed that co-cultures carrying the 22q11.2 microdeletion also displayed overgrowth of thalamocortical axons (Figure 3C and 3D, Figure S3E–S3H).",
   "organism": "Homo sapiens",
   "tissue": "thalamocortical organoid co-culture",
-  "assay": "organoid co-culture axon outgrowth quantification"
+  "assay": "organoid co-culture axon outgrowth quantification",
+  "organism_id": "NCBITaxon:9606",
+  "notes": "Claim-only (DESIGN.md A7): in vitro thalamocortical organoid axon overgrowth has no Disease->Pathway edge in edge_constraints.yaml and no exact HPO term. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer, UniProtKB (Swiss-Prot), and EBI OLS4; RTX-KG2 TRAPI unavailable (non-JSON response)."
 }
