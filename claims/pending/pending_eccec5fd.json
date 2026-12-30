@@ -13,9 +13,32 @@
   "source_date": "2020-02-26",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "MPO",
+    "subject_id": "NCBIGene:4353",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "myeloperoxidase deficiency",
+    "object_id": "MONDO:0009694",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4353",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0009694",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -24,16 +47,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "neutrophil",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000775",
   "tissue": null,
   "tissue_id": null,
   "genotype": null,
@@ -46,5 +74,5 @@
     "reference_sequence": "not stated"
   },
   "source_quote": "Subsequent protein analysis failed to identify any abnormality of the NADPH oxidase system, therefore a deficiency of MPO was suspected. A homozygous mutation in the MPO gene (c.2031-2A>C) was identified in the patient.",
-  "notes": "Single case report (n=1). Neutrophil respiratory oxidative burst assay showed reduced dihydrorhodamine oxidation signal on several samples. Both parents were heterozygous for MPO c.2031-2A>C, and one male sibling was homozygous for MPO c.2031-2A>C (without 22q11.2 deletion) yet remained clinically well without frequent or severe infections."
+  "notes": "Single case report (n=1). Neutrophil respiratory oxidative burst assay showed reduced dihydrorhodamine oxidation signal on several samples. Both parents were heterozygous for MPO c.2031-2A>C, and one male sibling was homozygous for MPO c.2031-2A>C (without 22q11.2 deletion) yet remained clinically well without frequent or severe infections. Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer and OLS4 CL: NCBIGene:4353 (MPO, human) GENE_ASSOCIATED_WITH_CONDITION MONDO:0009694 (myeloperoxidase deficiency); co-occurring MONDO:0018923 (22q11.2 deletion syndrome); context NCBITaxon:9606, CL:0000775 (neutrophil). Variant c.2031-2A>C not normalized by VariantValidator because paper did not state a reference transcript sequence. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
