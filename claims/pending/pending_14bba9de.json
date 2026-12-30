@@ -7,16 +7,40 @@
   "source_date": "2018-02-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0006958",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal auditory evoked potentials",
+    "object_id": "HP:0006958",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "14bba9de",
@@ -26,6 +50,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "assay": "128-channel EEG 40 Hz auditory steady-state response (electrode Cz, 36-44 Hz, 300-700 ms)",
+  "assay_id": "OBI:0002186",
   "source_quote": "Repeated-measures-ANCOVA also showed a significant group difference in power (F1,38 = 7.6, P = .009) which reflected a relative reduction of the ASSR power in deletion carriers (figure 3B). There was also a main effect for condition (F1,38 = 4.6, P = .038) and a significant interaction between group and condition (F1,38 = 6.1, P = .018) which was due to a stronger decrease in power for the regular condition in deletion carriers relative to noncarriers (figure 3B). Post hoc pair-wise comparisons confirmed that 22q11.2 deletion carriers had a lower power for the regular condition as compared to healthy noncarriers (t40 = 2.4, P = .022, α = 0.025), while power did not differ from healthy non-carriers in the irregular condition (t40 = 2.9, P = .770). Overall the mean value of power in the regular condition was reduced by 24% in the deletion carriers compared to the noncarriers, but only by 4% in the irregular condition.",
-  "notes": "n = 16 22q11.2 deletion carriers and n = 26 healthy noncarriers in rm-ANCOVA (covarying for age and sex). Note minor typo in source text for irregular t-value (reported as t40 = 2.9, P = .770)."
+  "notes": "n = 16 22q11.2 deletion carriers and n = 26 healthy noncarriers in rm-ANCOVA (covarying for age and sex). Note minor typo in source text for irregular t-value (reported as t40 = 2.9, P = .770). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0006958 (Abnormal auditory evoked potentials), NCBITaxon:9606 (Homo sapiens), OBI:0002186 (electroencephalography assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

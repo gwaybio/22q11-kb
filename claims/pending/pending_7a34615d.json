@@ -7,16 +7,38 @@
   "source_date": "2018-02-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0006958",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "7a34615d",
@@ -26,6 +48,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "assay": "128-channel EEG 40 Hz auditory steady-state response (electrode Cz) and Structured Interview for Prodromal Syndromes (SIPS)",
+  "assay_id": "OBI:0002186",
   "source_quote": "In carriers with a 22q11.2 deletion, individual ITPC for the regular condition showed a negative correlation with the individual SIPS scores of negative symptoms (Spearman: ρ = −0.487, P = .041). The correlation remained significant after including age as covariate (ρ = −0.493 P = .045). For comparison, we also calculated the correlation between ITPC for the irregular condition and negative symptom scores and found no correlation (ρ = −0.146, P = .591). No correlation was found between ASSR power and negative symptom scores (Spearman: ρ = −0.245 P = .326).",
-  "notes": "Authors explicitly note this exploratory correlational finding in n = 18 deletion carriers is preliminary and requires replication in larger cohorts."
+  "notes": "Authors explicitly note this exploratory correlational finding in n = 18 deletion carriers is preliminary and requires replication in larger cohorts. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0006958 (Abnormal auditory evoked potentials), HP:0000709 (Psychosis; normalizes to MONDO:0005485, kept as HP Phenotype consistent with C7582/C7585/C8529), NCBITaxon:9606 (Homo sapiens), OBI:0002186 (electroencephalography assay). Claim-only (DESIGN.md A7): within-cohort quantitative correlation between EEG 40 Hz ASSR ITPC and SIPS negative symptom scores (with null irregular ITPC and ASSR power correlations); no Phenotype->Phenotype edge in edge_constraints.yaml. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

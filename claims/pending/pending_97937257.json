@@ -7,16 +7,40 @@
   "source_date": "2018-02-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Cognitive impairment",
+    "object_id": "HP:0100543",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "97937257",
@@ -26,5 +50,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "The 22q11.2DS group had an IQ (median = 82.0, 90th percentile = 94.8, 10th percentile = 63.6) that was significantly lower than the IQ in the control group (median = 108.0, 90th percentile = 127, 10th percentile = 95.2, t43 = −7.05, P < .001).",
-  "notes": "Case-control comparison from the Danish 22q11 research initiative cohort (ages 12-25 years)."
+  "notes": "Case-control comparison from the Danish 22q11 research initiative cohort (ages 12-25 years). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment; chosen over Intellectual disability HP:0001249 as median IQ is 82.0), NCBITaxon:9606 (Homo sapiens). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
