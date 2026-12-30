@@ -14,22 +14,51 @@
   "source_tier": "primary",
   "source_quote": "A survey of 1,695 UK self-reported individuals with 22q11.2DS and their families through the family support organization, Max Appeal, did not identify any cases of schwannoma or nerve sheath tumor, although several likely schwannomas were identified in siblings and parents without known 22q11.2DS.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Schwannoma",
+    "object_id": "HP:0100008",
+    "result_polarity": "negative"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100008",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002547",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "patient and family self-report survey",
-  "notes": "Survey conducted via Twitter, Facebook, and email through the UK Max Appeal charity between 1 and 30 October 2020; genetic confirmation of 22q11.2 deletion and LZTR1 deletion status was not available (Table 1). Age distribution: 60% aged 0-18, 17% aged 19-29, 13% aged 30-49, 10% aged 50+.",
+  "notes": "Survey conducted via Twitter, Facebook, and email through the UK Max Appeal charity between 1 and 30 October 2020; genetic confirmation of 22q11.2 deletion and LZTR1 deletion status was not available (Table 1). Age distribution: 60% aged 0-18, 17% aged 19-29, 13% aged 30-49, 10% aged 50+. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer + EBI OLS4 HPO/MONDO): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0100008 (Schwannoma, result_polarity=negative; SRI Node Normalizer maps HP:0100008 to MONDO:0002546), MONDO:0002547 (nerve sheath neoplasm), organism_id=NCBITaxon:9606. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }

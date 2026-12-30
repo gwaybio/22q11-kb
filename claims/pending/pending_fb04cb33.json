@@ -14,22 +14,46 @@
   "source_tier": "primary",
   "source_quote": "This included 4/110 patients who presented with sporadic vestibular schwannoma who were screened for LZTR1 variants. In this group, one of the four LZTR1 pathogenic variant positive cases had a germline whole-gene deletion.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "LZTR1",
+    "subject_id": "NCBIGene:8216",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Vestibular schwannoma",
+    "object_id": "HP:0009588",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8216",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0009588",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "next-generation panel sequencing, MLPA, and chromosomal microarray",
-  "notes": "Microarray analysis showed the constitutional deletion spanned 942 kb between LCR22B and LCR22D; the patient (in her early 20s) had no clinical features of 22q11.2DS, and tumor tissue was not available because the small vestibular schwannoma had not been resected.",
+  "notes": "Microarray analysis showed the constitutional deletion spanned 942 kb between LCR22B and LCR22D; the patient (in her early 20s) had no clinical features of 22q11.2DS, and tumor tissue was not available because the small vestibular schwannoma had not been resected. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer + EBI OLS4 HPO): NCBIGene:8216 (LZTR1, NCBITaxon:9606) GENE_ASSOCIATED_WITH_CONDITION HP:0009588 (Vestibular schwannoma, result_polarity=positive; SRI Node Normalizer maps HP:0009588 to MONDO:0001569), organism_id=NCBITaxon:9606; assay_id left null (composite multi-modality assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }

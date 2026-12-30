@@ -14,22 +14,51 @@
   "source_tier": "primary",
   "source_quote": "In our review of 1,556 people with proven 22q11.2DS (89% with LZTR1 deletion) none had a schwannoma. This finding was confirmed by brain MRI in 418 people, and by spine MRI in 94 people, in this group.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Schwannoma",
+    "object_id": "HP:0100008",
+    "result_polarity": "negative"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100008",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8216",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "chromosomal microarray, fluorescence in situ hybridization (FISH), clinical record review, brain MRI, and spine MRI",
-  "notes": "22q and You Center cohort at the Children's Hospital of Philadelphia (n=1,556; >51% adults; 1,151 assessed by microarray and 405 by FISH only). Note paper prose/table typo: Results text states 1,046/1,151 (89%) had an LZTR1 deletion whereas Table 1 sums to 1,026/1,151 (89.1%) LZTR1-deleted and 125/1,151 (10.9%) LZTR1-nondeleted. PubMed literature searches on 2020-09-22 likewise found 0 schwannoma cases across 3,054 DiGeorge syndrome and 3,031 22q11.2DS reports.",
+  "notes": "22q and You Center cohort at the Children's Hospital of Philadelphia (n=1,556; >51% adults; 1,151 assessed by microarray and 405 by FISH only). Note paper prose/table typo: Results text states 1,046/1,151 (89%) had an LZTR1 deletion whereas Table 1 sums to 1,026/1,151 (89.1%) LZTR1-deleted and 125/1,151 (10.9%) LZTR1-nondeleted. PubMed literature searches on 2020-09-22 likewise found 0 schwannoma cases across 3,054 DiGeorge syndrome and 3,031 22q11.2DS reports. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer + EBI OLS4 HPO/MONDO): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0100008 (Schwannoma, result_polarity=negative; SRI Node Normalizer maps HP:0100008 to MONDO:0002546), NCBIGene:8216 (LZTR1, NCBITaxon:9606), organism_id=NCBITaxon:9606; assay_id left null (composite multi-modality assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }
