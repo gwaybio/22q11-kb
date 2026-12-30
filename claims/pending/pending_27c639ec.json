@@ -12,17 +12,39 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001762",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001776",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "27c639ec",
@@ -30,5 +52,5 @@
   "claim_type": "phenotype_association",
   "knowledge_level": "observation",
   "source_quote": "Twenty‐two patients (46%, 95% CI: 31–61%) had bilateral club feet (ratio: 1:0.8) and the remainder had either a left (n = 12) or right (n = 14) club foot (left:right ratio of 1:1.2).",
-  "notes": "Two-center retrospective cohort (CHOP + UMCU, N=1,466; n=48 with confirmed treated club foot). Bilateral-to-unilateral ratio was 1:0.8, comparable to general-population isolated club foot."
+  "notes": "Two-center retrospective cohort (CHOP + UMCU, N=1,466; n=48 with confirmed treated club foot). Bilateral-to-unilateral ratio was 1:0.8, comparable to general-population isolated club foot. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO); RTX-KG2 TRAPI endpoint unavailable (HTTP 404). Claim-only (semantic_triple: null, DESIGN.md A7): laterality distribution (bilateral vs unilateral, left vs right) among affected 22q11.2DS patients. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001762 (Talipes equinovarus), HP:0001776 (Bilateral talipes equinovarus), NCBITaxon:9606."
 }
