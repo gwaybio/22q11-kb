@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C8460",
   "resurrected_from": null,
   "source_pmid": "PMID:31079872",
   "source_doi": "DOI:10.1016/j.neuron.2019.04.013",
@@ -7,11 +7,11 @@
   "source_year": 2019,
   "source_date": "2019-06-19",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "semantic_triple": {
-    "subject": "sodium pyruvate",
-    "subject_id": "CHEBI:50144",
-    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "subject": "Txnrd2",
+    "subject_id": "NCBIGene:26462",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
     "object": "oxidative stress",
     "object_id": "MP:0003674",
     "result_polarity": "positive"
@@ -19,8 +19,8 @@
   "bel_notation": null,
   "related_nodes": [
     {
-      "label": "Drug",
-      "identifier": "CHEBI:50144",
+      "label": "Gene",
+      "identifier": "NCBIGene:26462",
       "edge_type": "HAS_SUBJECT"
     },
     {
@@ -63,20 +63,26 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
-  "pending_id": "34149cbb",
-  "claim_text": "In cultured LgDel mouse layer 2/3 projection neurons, 1 mM sodium pyruvate reduces mitochondrial ROS by 29.51% (p <= 0.046) and restores both axon length (p < 0.0004) and dendrite length (p < 0.0001) to wild-type levels.",
-  "claim_type": "drug_response",
+  "pending_id": null,
+  "claim_text": "Re-expression of Txnrd2 in cultured LgDel mouse layer 2/3 projection neurons restores axon growth (p <= 0.022) and dendrite growth (p <= 0.028) to wild-type levels and reduces mitochondrial ROS (p < 0.0001) and cytosolic ROS (p < 0.0001) to wild-type levels.",
+  "claim_type": "molecular_function",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000178",
   "knowledge_level": "observation",
-  "source_quote": "Pyr treatment reduces LgDel mitoSOX levels by 29.51% (Pyr: n=20 LgDel cells, and 24 LgDel+Pyr cells/4 brains/genotype/2 litters, p\u22640.046; Student\u2019s T-test; Figure 5E) and by 27.57% in LgDel- NAC treated cells (NAC: n=23 LgDel cells + 24 LgDel +NAC cells/4 brains/genotype/2 litters, p\u22640.0001; Student\u2019s T-test; Figure 5F). In parallel, Pyr and NAC restore LgDel layer 2/3 PNivt axon and dendrite growth to WT levels (Pyr, axons: LgDel+Pyr>LgDel, p<0.0004; dendrites: LgDel+Pyr>LgDel, p<0.0001, n=33 cells /3 brains/condition/3 litters, 1-way ANOVA+Holm-Sidak; NAC, axons: LgDel+NAC>LgDel, p<0.0047; dendrites: LgDel+NAC>LgDel, p<0.0048, n=50 cells/5 brains/condition/5 litters, 1-way ANOVA+Holm-Sidak; Figure 5G\u2013I, and SD3).",
+  "source_quote": "Txnrd2 re-expression returns LgDel layer 2/3 PNivt axon and dendrite growth to WT levels (axons: LgDel+Txnrd2>LgDel, p\u22640.022; n=50 cells/5 animals/5 litters; dendrites: LgDel+Txnrd2>LgDel, p\u22640.028; n=50 cells/5 brains/condition/5 litters; Figure 6G, and SD3). It also decreases mitochondrial and cytosolic ROS to WT levels (LgDel+Txnrd2<LgDel: mito p<0.0001, LgDel+Txnrd2<LgDel: cyto p<0.0001; 1-way ANOVA+Holm-Sidak n=50 cells/4 brains/condition/4 litters; Figure 6H,I, and SD6).",
   "organism": "Mus musculus",
   "cell_type": "layer 2/3 cortical projection neuron",
   "tissue": "embryonic cerebral cortex (E16.5 primary culture)",
   "genotype": "LgDel/+ (C57BL/6N)",
-  "assay": "mitoSOX fluorescence imaging and neuronal morphometry (1 mM sodium pyruvate, 5 DIV)",
+  "construct": "pCIG-Txnrd2 overexpression vector",
+  "assay": "ex vivo electroporation rescue, morphometry, and mitoSOX/cellROX ROS imaging",
   "organism_id": "NCBITaxon:10090",
   "cell_type_id": "CL:0000598",
   "tissue_id": "UBERON:0000956",
