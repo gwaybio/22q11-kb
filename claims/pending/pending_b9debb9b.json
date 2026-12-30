@@ -12,7 +12,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,14 +32,20 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "b9debb9b",
   "claim_text": "Following complete surgical repair of tetralogy of Fallot, patients with 22q11.2 deletion syndrome (n = 44) had a significantly longer postoperative intensive care stay than non-deleted patients (n = 164; median 6 days [IQR 4-12] vs. 4 days [IQR 3-8], p = 0.007), with cardiopulmonary bypass duration acting as a confounder rather than an independent predictor.",
   "claim_type": "clinical_outcome",
   "source_quote": "Overall length of intensive care was longer for the 22q11.2DS group (6 days [4; 12], compared to 4 days [3; 8] in the ND group, p=0.007) (Table 2). CPB was a confounder of the association of deletion status and length of intensive care, although CPB was not an independent predictor of length of intensive care.",
-  "notes": "Retrospective single-center cohort at CHOP (1995-2006; n=208). Intensive care defined as time from postoperative CICU admission to discontinuation of mechanical ventilation, chest tubes, intracardiac lines, and vasopressors."
+  "notes": "Retrospective single-center cohort at CHOP (1995-2006; n=208). Intensive care defined as time from postoperative CICU admission to discontinuation of mechanical ventilation, chest tubes, intracardiac lines, and vasopressors. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0001636, NCBITaxon:9606). Claim-only (semantic_triple: null, DESIGN.md A7): measured postoperative clinical outcome (ICU length of stay); RTX-KG2 local client unavailable (no single-triple edge applicable)."
 }
