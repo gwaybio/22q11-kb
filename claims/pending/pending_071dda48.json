@@ -8,9 +8,32 @@
   "source_date": "2019-06-19",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Acetylcysteine",
+    "subject_id": "CHEBI:28939",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "abnormal dendrite morphology",
+    "object_id": "MP:0008143",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:28939",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008143",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:26462",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "071dda48",
@@ -28,10 +56,15 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "NAC from birth through P21 restores dendrite growth, branching, and branch order in individual Txnrd2+/− layer 2/3 PNs or LgDel layer 2/3 PNs to WT levels (Figure 7A,B, SD4, and SD5). All apical dendrite measures in Txnrd2+/−+NAC and LgDel+NAC layer 2/3 PNs are significantly increased from those in untreated Txnrd2+/− and LgDel (dendrite length: Txnrd2+/−+NAC>Txnrd2+/−, p<0.034; branching: p<0.0001; branch order: p<0.0001; dendrite length: LgDel+NAC>LgDel, p<0.0001; branching: p<0.0001; branch order: p<0.0001; Figure 7B).",
+  "source_quote": "NAC from birth through P21 restores dendrite growth, branching, and branch order in individual Txnrd2+/\u2212 layer 2/3 PNs or LgDel layer 2/3 PNs to WT levels (Figure 7A,B, SD4, and SD5). All apical dendrite measures in Txnrd2+/\u2212+NAC and LgDel+NAC layer 2/3 PNs are significantly increased from those in untreated Txnrd2+/\u2212 and LgDel (dendrite length: Txnrd2+/\u2212+NAC>Txnrd2+/\u2212, p<0.034; branching: p<0.0001; branch order: p<0.0001; dendrite length: LgDel+NAC>LgDel, p<0.0001; branching: p<0.0001; branch order: p<0.0001; Figure 7B).",
   "organism": "Mus musculus",
   "cell_type": "layer 2/3 cortical projection neuron",
   "tissue": "cerebral cortex",
   "genotype": "Cux2:CreERT;eYFP;Txnrd2fl/+",
-  "assay": "postnatal oral NAC treatment (900 mg/L) and P21 confocal dendritic morphometry"
+  "assay": "postnatal oral NAC treatment (900 mg/L) and P21 confocal dendritic morphometry",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000598",
+  "tissue_id": "UBERON:0000956",
+  "assay_id": "OBI:0003857",
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer, OLS4 (MP/CL/UBERON/OBI), and UniProtKB (reviewed Mus musculus); RTX-KG2 TRAPI endpoint unavailable."
 }

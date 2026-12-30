@@ -8,9 +8,27 @@
   "source_date": "2019-06-19",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Txnrd2",
+    "subject_id": "NCBIGene:26462",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal dendrite morphology",
+    "object_id": "MP:0008143",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:26462",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008143",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +38,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "a0482643",
@@ -28,10 +51,15 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "Txnrd2+/− layer 2/3 PN dendrite length declines by 21% (Txnrd2+/− < WT, p≤0.0077; n=20 neurons/4 brains/genotype; Figure 6L, and SD4) apical and basal arbors decrease by 53% and 35% (Txnrd2+/− apical< WT, p<0.0007 and Txnrd2+/− basal< WT, p<0.0673 - NS trend; Figure 6L, and SD5), and maximum branch order decreases by 34% and 28% (order, Txnrd2+/− < WT, p≤0.0225, p≤0.020; n=20 neurons/4 brains/genotype/4 litters, 1-way ANOVA+Holm-Sidak; Figure 6L, and SD5). Apical dendrite retraction, seen in LgDel (see Figure 4C) is not seen in Txnrd2fl/+ layer 2/3 PNs (Figure 6L, arrows).",
+  "source_quote": "Txnrd2+/\u2212 layer 2/3 PN dendrite length declines by 21% (Txnrd2+/\u2212 < WT, p\u22640.0077; n=20 neurons/4 brains/genotype; Figure 6L, and SD4) apical and basal arbors decrease by 53% and 35% (Txnrd2+/\u2212 apical< WT, p<0.0007 and Txnrd2+/\u2212 basal< WT, p<0.0673 - NS trend; Figure 6L, and SD5), and maximum branch order decreases by 34% and 28% (order, Txnrd2+/\u2212 < WT, p\u22640.0225, p\u22640.020; n=20 neurons/4 brains/genotype/4 litters, 1-way ANOVA+Holm-Sidak; Figure 6L, and SD5). Apical dendrite retraction, seen in LgDel (see Figure 4C) is not seen in Txnrd2fl/+ layer 2/3 PNs (Figure 6L, arrows).",
   "organism": "Mus musculus",
   "cell_type": "layer 2/3 cortical projection neuron",
   "tissue": "cerebral cortex",
   "genotype": "Cux2:CreERT;eYFP;Txnrd2fl/+",
-  "assay": "conditional CreERT recombination and P21 confocal dendritic morphometry"
+  "assay": "conditional CreERT recombination and P21 confocal dendritic morphometry",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000598",
+  "tissue_id": "UBERON:0000956",
+  "assay_id": "OBI:0003857",
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer, OLS4 (MP/CL/UBERON/OBI), and UniProtKB (reviewed Mus musculus); RTX-KG2 TRAPI endpoint unavailable."
 }

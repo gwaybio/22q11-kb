@@ -8,9 +8,37 @@
   "source_date": "2019-06-19",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Txnrd2",
+    "subject_id": "NCBIGene:26462",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "oxidative stress",
+    "object_id": "MP:0003674",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:26462",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003674",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0005404",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008143",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +48,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "3d0f3d58",
@@ -28,11 +61,16 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000178",
   "knowledge_level": "observation",
-  "source_quote": "Following Txnrd2 depletion by shRNA, axon length declines by 29% and dendrite length by 23% (axons: p≤0.0084; dendrites: p≤0.0095; n=50 cells/6 animals/6 litters 1-way ANOVA+Holm-Sidak; Figure 6A,C, and SD7). In parallel, Txnrd2 depletion increases mitochondrial ROS by 27±7.01% and cytosolic ROS by 26.1±10% over NS-WT controls (mito: n=51 cells/4 brains/condition/4 litters, p<0.0058, cyto: n=41 cells/4 brains/condition/4 litters, p<0.042, Student’s T-test; Figure 6D,E).",
+  "source_quote": "Following Txnrd2 depletion by shRNA, axon length declines by 29% and dendrite length by 23% (axons: p\u22640.0084; dendrites: p\u22640.0095; n=50 cells/6 animals/6 litters 1-way ANOVA+Holm-Sidak; Figure 6A,C, and SD7). In parallel, Txnrd2 depletion increases mitochondrial ROS by 27\u00b17.01% and cytosolic ROS by 26.1\u00b110% over NS-WT controls (mito: n=51 cells/4 brains/condition/4 litters, p<0.0058, cyto: n=41 cells/4 brains/condition/4 litters, p<0.042, Student\u2019s T-test; Figure 6D,E).",
   "organism": "Mus musculus",
   "cell_type": "layer 2/3 cortical projection neuron",
   "tissue": "embryonic cerebral cortex (E16.5 primary culture)",
   "genotype": "wild-type (C57BL/6N)",
   "construct": "pSh-MitoGFP/Cherry shRNA targeting Txnrd2",
-  "assay": "ex vivo electroporation shRNA knockdown, morphometry, and mitoSOX/cellROX ROS imaging"
+  "assay": "ex vivo electroporation shRNA knockdown, morphometry, and mitoSOX/cellROX ROS imaging",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000598",
+  "tissue_id": "UBERON:0000956",
+  "assay_id": "OBI:0003855",
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer, OLS4 (MP/CL/UBERON/OBI), and UniProtKB (reviewed Mus musculus); RTX-KG2 TRAPI endpoint unavailable."
 }

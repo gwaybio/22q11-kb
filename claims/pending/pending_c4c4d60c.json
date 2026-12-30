@@ -8,9 +8,47 @@
   "source_date": "2019-06-19",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Txnrd2",
+    "subject_id": "NCBIGene:26462",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "oxidative stress",
+    "object_id": "MP:0003674",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:26462",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003674",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0005404",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008143",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +58,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "c4c4d60c",
@@ -28,11 +71,17 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000178",
   "knowledge_level": "observation",
-  "source_quote": "Txnrd2 re-expression returns LgDel layer 2/3 PNivt axon and dendrite growth to WT levels (axons: LgDel+Txnrd2>LgDel, p≤0.022; n=50 cells/5 animals/5 litters; dendrites: LgDel+Txnrd2>LgDel, p≤0.028; n=50 cells/5 brains/condition/5 litters; Figure 6G, and SD3). It also decreases mitochondrial and cytosolic ROS to WT levels (LgDel+Txnrd2<LgDel: mito p<0.0001, LgDel+Txnrd2<LgDel: cyto p<0.0001; 1-way ANOVA+Holm-Sidak n=50 cells/4 brains/condition/4 litters; Figure 6H,I, and SD6).",
+  "source_quote": "Txnrd2 re-expression returns LgDel layer 2/3 PNivt axon and dendrite growth to WT levels (axons: LgDel+Txnrd2>LgDel, p\u22640.022; n=50 cells/5 animals/5 litters; dendrites: LgDel+Txnrd2>LgDel, p\u22640.028; n=50 cells/5 brains/condition/5 litters; Figure 6G, and SD3). It also decreases mitochondrial and cytosolic ROS to WT levels (LgDel+Txnrd2<LgDel: mito p<0.0001, LgDel+Txnrd2<LgDel: cyto p<0.0001; 1-way ANOVA+Holm-Sidak n=50 cells/4 brains/condition/4 litters; Figure 6H,I, and SD6).",
   "organism": "Mus musculus",
   "cell_type": "layer 2/3 cortical projection neuron",
   "tissue": "embryonic cerebral cortex (E16.5 primary culture)",
   "genotype": "LgDel/+ (C57BL/6N)",
   "construct": "pCIG-Txnrd2 overexpression vector",
-  "assay": "ex vivo electroporation rescue, morphometry, and mitoSOX/cellROX ROS imaging"
+  "assay": "ex vivo electroporation rescue, morphometry, and mitoSOX/cellROX ROS imaging",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000598",
+  "tissue_id": "UBERON:0000956",
+  "genotype_id": "MGI:3702642",
+  "assay_id": "OBI:0003855",
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer, OLS4 (MP/CL/UBERON/OBI), and UniProtKB (reviewed Mus musculus); RTX-KG2 TRAPI endpoint unavailable."
 }

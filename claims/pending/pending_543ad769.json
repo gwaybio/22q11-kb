@@ -8,9 +8,32 @@
   "source_date": "2019-06-19",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal dendrite morphology",
+    "object_id": "MP:0008143",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008143",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "543ad769",
@@ -28,10 +56,16 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "P21 LgDel layer 2/3 PN apical dendrite lengths are 50% of WT (LgDel<WT, n=20 neurons/4 brains/genotype/4 litters, p<0.0001, 1-way ANOVA+Holm-Sidak; Figure 4B–D, and SD4). LgDel layer 2/3 PN apical dendrite branching is also diminished; branch points decline by 70% (LgDel<WT: p<0.0002, 1-way ANOVA+Holm-Sidak; Figure 4D, and SD5), and branch order declines by 56% (LgDel<WT: p<0.0042, 1-way ANOVA+Holm-Sidak; Figure 4D, and SD5). Basal dendrite length and branching points also decline; however, these changes do not reach statistical significance (Figure 4D, SD4, and SD5). Nevertheless, basal dendrite branch order is significantly reduced (LgDel<WT: p<0.026, 1-way ANOVA+Holm-Sidak; Figure 4D, and SD5). Finally, apical dendrite retraction, an indicator of neuronal metabolic stress (Shimada et al., 2006), is seen in 70% of LgDel versus 0% WT layer 2/3 PNs (Figure 4C, arrows).",
+  "source_quote": "P21 LgDel layer 2/3 PN apical dendrite lengths are 50% of WT (LgDel<WT, n=20 neurons/4 brains/genotype/4 litters, p<0.0001, 1-way ANOVA+Holm-Sidak; Figure 4B\u2013D, and SD4). LgDel layer 2/3 PN apical dendrite branching is also diminished; branch points decline by 70% (LgDel<WT: p<0.0002, 1-way ANOVA+Holm-Sidak; Figure 4D, and SD5), and branch order declines by 56% (LgDel<WT: p<0.0042, 1-way ANOVA+Holm-Sidak; Figure 4D, and SD5). Basal dendrite length and branching points also decline; however, these changes do not reach statistical significance (Figure 4D, SD4, and SD5). Nevertheless, basal dendrite branch order is significantly reduced (LgDel<WT: p<0.026, 1-way ANOVA+Holm-Sidak; Figure 4D, and SD5). Finally, apical dendrite retraction, an indicator of neuronal metabolic stress (Shimada et al., 2006), is seen in 70% of LgDel versus 0% WT layer 2/3 PNs (Figure 4C, arrows).",
   "organism": "Mus musculus",
   "cell_type": "layer 2/3 cortical projection neuron",
   "tissue": "cerebral cortex",
   "genotype": "Cux2:CreERT;eYFP;LgDel/+",
-  "assay": "sparse Cux2:CreERT eYFP labeling and confocal morphometry at P21"
+  "assay": "sparse Cux2:CreERT eYFP labeling and confocal morphometry at P21",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000598",
+  "tissue_id": "UBERON:0000956",
+  "genotype_id": "MGI:3702642",
+  "assay_id": "OBI:0003857",
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer, OLS4 (MP/CL/UBERON/OBI), and UniProtKB (reviewed Mus musculus); RTX-KG2 TRAPI endpoint unavailable."
 }
