@@ -12,18 +12,35 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001442",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "62b0f7bb",
@@ -31,7 +48,8 @@
   "claim_type": "genetic_association",
   "source_quote": "FISH was performed on this family and showed that the asymptomatic mother had somatic mosaicism of the 22q11.2 microdeletion, which was de novo. The presence of the deleted form of the chromosome 22 hemizygote in the offspring confirmed that the germ cells of the female were involved in the 22q11.2 microdeletion, which suggests that she had a somatic and suspected gonadal mosaicism.",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "cell_type": "nucleated blood cell; metaphase lymphocyte",
   "assay": "interphase and metaphase fluorescence in situ hybridization (FISH) with Vysis TUPLE1/ARSA probes",
-  "notes": "Single-family clinical case report. Maternal interphase FISH showed 36/200 (18%) deleted nucleated blood cell nuclei, confirmed in >10% of metaphase lymphocytes; both maternal grandparents had normal FISH signals, supporting de novo origin."
+  "notes": "Single-family clinical case report. Maternal interphase FISH showed 36/200 (18%) deleted nucleated blood cell nuclei, confirmed in >10% of metaphase lymphocytes; both maternal grandparents had normal FISH signals, supporting de novo origin. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and OLS4 (MONDO:0018923, HP:0001442, UBERON:0000178, NCBITaxon:9606); claim-only (semantic_triple: null) because vertical transmission of maternal somatic/gonadal mosaicism has no direct Biolink predicate in edge_constraints.yaml."
 }
