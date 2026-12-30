@@ -12,7 +12,43 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005084",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000174",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,15 +57,22 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "966341c4",
   "claim_type": "phenotype_association",
   "claim_text": "22q11.2 deletion syndrome (arr 22q11.21 (18 651 614-21 464 119)x1 confirmed by 180K array-CGH) presented in a 58-year-old man with hypoparathyroidism, concomitant hypocalcaemia, intellectual disability, psychiatric disorder, facial dysmorphism, and a palatal defect without congenital cardiac anomaly.",
   "source_quote": "The major findings (hypoparathyroidism with concomitant hypocalcaemia, mental retardation, psychiatric disorder, facial dysmorphism and palate defect) guided our suspicion towards the 22q.11.2 DS, despite there was no evidence of other classical clinical characteristics (eg, congenital cardiac anomaly). A blood sample was then submitted to an array-CGH 180K analysis, which identified a deletion in the long arm of chromosome 22 involving several genes, arr 22q11.21 (18 651 614–21 464 119)x1, confirming the diagnosis of 22q11.2 DS.",
   "assay": "array-CGH 180K",
-  "notes": "Single adult case report (58-year-old male, Setubal, Portugal; PMC5893976). Reference genome build for the 22q11.21 array-CGH coordinates (18,651,614-21,464,119) was not stated in the paper. Note minor typo '22q.11.2 DS' in original text."
+  "assay_id": "OBI:0001393",
+  "notes": "Single adult case report (58-year-old male, Setubal, Portugal; PMC5893976). Reference genome build for the 22q11.21 array-CGH coordinates (18,651,614-21,464,119) was not stated in the paper. Note minor typo '22q.11.2 DS' in original text. Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer + EBI OLS4 (HP/MONDO/OBI) and verified with khepri lookup-ids; claim-only (DESIGN.md A7) because claim bundles six co-occurring presenting phenotypes plus absence of congenital cardiac anomaly."
 }

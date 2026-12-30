@@ -12,7 +12,43 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:3309",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17823",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001657",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001281",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002098",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,14 +57,20 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "3333fb1b",
   "claim_type": "drug_response",
   "claim_text": "In a 58-year-old male patient with 22q11.2 deletion syndrome and severe hypocalcaemia (ionised calcium 0.52 mmol/L, corrected serum calcium 5.12 mg/dL) with prolonged QT interval (QTc 583 ms), treatment with intravenous calcium gluconate and oral calcitriol resolved tetany, relieved respiratory distress, and normalised the QT interval.",
   "source_quote": "Correction with intravenous calcium gluconate and oral calcitriol were started, with significant clinical improvement, mainly with cessation of tetanism and respiratory relief. QT normalisation was also observed.",
-  "notes": "Single adult case report (58-year-old male with 22q11.2DS, PMC5893976). Admission arterial ionised calcium was 0.52 mmol/L, day 3 albumin-corrected serum calcium was 5.12 mg/dL, and admission ECG showed QTc 583 ms with inverted T waves in V3-V6, I, and aVL."
+  "notes": "Single adult case report (58-year-old male with 22q11.2DS, PMC5893976). Admission arterial ionised calcium was 0.52 mmol/L, day 3 albumin-corrected serum calcium was 5.12 mg/dL, and admission ECG showed QTc 583 ms with inverted T waves in V3-V6, I, and aVL. Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer + EBI OLS4 (HP/MONDO/CHEBI) and verified with khepri lookup-ids; claim-only (DESIGN.md A7) because claim reports a two-drug combination (IV calcium gluconate + oral calcitriol) resolving multiple acute clinical endpoints."
 }
