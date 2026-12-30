@@ -11,7 +11,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001268",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +36,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "a8bcca94",
   "claim_type": "clinical_outcome",
   "evidence_strength": 3,
@@ -31,5 +53,5 @@
   "claim_text": "In a longitudinal 22q11.2 deletion syndrome cohort assessed 15-17 years apart from childhood/adolescence (T1) to adulthood (T2; n=55 tested at both timepoints), median Full-Scale IQ (FSIQ) remained stable overall and in males, whereas females showed a significant median FSIQ decline from 75.0 to 68.00 (z=-3.039, p=0.002, r=0.36; Bonferroni-adjusted alpha=0.005).",
   "source_quote": "Regarding the group tested on both occasions (n = 55), FSIQ was stable for the total group (Figure 1) and for males, while females showed a significant decrease in median (Md) FSIQ over time (Md = 75.0 vs. 68.00, z = −3.039, p = 0.002), with a medium effect size (r = 0.36).",
   "assay": "Wechsler Intelligence Scales (WPPSI-R, WISC-III, WAIS at T1; WAIS-IV at T2) and Griffiths Mental Development Scales at T1",
-  "notes": "Mean adult T2 FSIQ was 68.2 (SD=11.6, range 40-98, n=56) with no significant sex difference at T2. Females also showed a nominal decrease in VIQ/VFI (Md 84.0 to 75.0, z=-2.553, p=0.011, r=0.33) that did not survive Bonferroni correction (alpha=0.005)."
+  "notes": "Mean adult T2 FSIQ was 68.2 (SD=11.6, range 40-98, n=56) with no significant sex difference at T2. Females also showed a nominal decrease in VIQ/VFI (Md 84.0 to 75.0, z=-2.553, p=0.011, r=0.33) that did not survive Bonferroni correction (alpha=0.005). Grounding (2026-12-30, SRI Name Resolver + Node Normalizer): claim-only (DESIGN.md A7 longitudinal natural-history clinical outcome with sex-specific FSIQ trajectory); MONDO:0018923, HP:0001268, HP:0100543, NCBITaxon:9606. RTX-KG2 TRAPI endpoint unavailable."
 }

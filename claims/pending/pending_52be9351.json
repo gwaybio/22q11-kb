@@ -11,7 +11,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +31,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "52be9351",
   "claim_type": "clinical_outcome",
   "evidence_strength": 3,
@@ -31,5 +48,5 @@
   "claim_text": "In individuals with 22q11.2 deletion syndrome assessed with Wechsler scales at both childhood/adolescence (T1) and adulthood (T2; n=49), an uneven IQ profile (VCI >=15 points higher than PRI) is longitudinally unstable: only 5 of 10 (50%) participants with this profile at T1 retained it at T2, while 9 of 39 (23%) with an even profile at T1 developed it by T2.",
   "source_quote": "At T1, 10 participants (20%) had had an “uneven IQ profile,” defined as having a higher VFI than PFI (VCI ≥15 IQ points higher than PRI), with five retaining this profile at follow‐up (Table 3). AT T2, nine of 39 participants who had an “even IQ profile” at T1 showed an “uneven IQ profile.”",
   "assay": "Wechsler Intelligence Scales (WPPSI-R, WISC-III, WAIS at T1; WAIS-IV at T2)",
-  "notes": "Table 3 reports n=49 participants with complete longitudinal Wechsler profile data (10/49 = 20% uneven at T1; 14/49 = 29% uneven at T2)."
+  "notes": "Table 3 reports n=49 participants with complete longitudinal Wechsler profile data (10/49 = 20% uneven at T1; 14/49 = 29% uneven at T2). Grounding (2026-12-30, SRI Name Resolver + Node Normalizer): claim-only (DESIGN.md A7 longitudinal natural-history observation of IQ profile stability); MONDO:0018923, HP:0100543, NCBITaxon:9606. RTX-KG2 TRAPI endpoint unavailable."
 }

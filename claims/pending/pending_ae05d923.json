@@ -11,7 +11,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +31,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "ae05d923",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
@@ -31,5 +48,5 @@
   "claim_text": "At adult follow-up (T2), 27% (15/56) of individuals with 22q11.2 deletion syndrome exhibit an uneven WAIS-IV IQ profile with Verbal Comprehension Index exceeding Perceptual Reasoning Index by >=15 points, significantly higher than the 13.5% prevalence in the IQ-matched normative group (FSIQ <79; chi-square(1, n=55)=8.934, p=0.003; Bonferroni-adjusted alpha=0.005).",
   "source_quote": "At T2, 19 of 56 participants (34%) had an uneven WAIS profile, primarily with a higher VFI (n = 15, 27%). Four participants had a PIQ > VIQ by 15 IQ points or more. The prevalence of this VCI > PRI profile in the IQ corresponding norm group (FSIQ <79) is 13.5% per the WAIS technical manual (Wechsler 2008b). A chi‐square goodness of fit test indicated a significant difference in the proportion of “uneven IQ profiles” in the 22q11.2DS group (27%) compared to this norm group (13.5%, χ 2(1, n = 55) = 8.934, p = 0.003).",
   "assay": "Wechsler Adult Intelligence Scale-Fourth Edition (WAIS-IV)",
-  "notes": "Overall, 19/56 (34%) had an uneven WAIS-IV profile (>=15-point discrepancy in either direction), including 15/56 (27%) with VCI >=15 points higher than PRI and 4/56 (7%) with PIQ > VIQ by >=15 points."
+  "notes": "Overall, 19/56 (34%) had an uneven WAIS-IV profile (>=15-point discrepancy in either direction), including 15/56 (27%) with VCI >=15 points higher than PRI and 4/56 (7%) with PIQ > VIQ by >=15 points. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer): claim-only (DESIGN.md A7 specific psychometric VCI>PRI discrepancy lacks exact HPO term); MONDO:0018923, HP:0100543, NCBITaxon:9606. RTX-KG2 TRAPI endpoint unavailable."
 }
