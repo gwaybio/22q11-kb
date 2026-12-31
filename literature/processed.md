@@ -668,3 +668,4 @@
 | Caldas 2015 | 26581576 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Vidal 2010 | 20841381 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Luftman 2009 | 19159614 | 0 | 2026-12-30 | out of scope (0 claims) |
+| Proux-Gillardeaux 2005 | 15851685 | 0 | 2026-12-30 | out of scope (0 claims) |
