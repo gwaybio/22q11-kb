@@ -15,7 +15,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q01959",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -27,10 +43,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "notes": "Extracted from PMC5993183 full text (n = 18 with DAT SPECT imaging in n = 45 international 22q11.2DS-PD cohort; 1 additional patient showed marked loss in ipsilateral putamen and slight reduction in contralateral caudate; issue #160).",
+  "notes": "Extracted from PMC5993183 full text (n = 18 with DAT SPECT imaging in n = 45 international 22q11.2DS-PD cohort; 1 additional patient showed marked loss in ipsilateral putamen and slight reduction in contralateral caudate; issue #160). Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (RTX-KG2 TRAPI unavailable). Claim-only (DAT SPECT neuroimaging biomarker observation; tissue UBERON:0002435 striatum).",
   "tissue": "striatum",
-  "assay": "dopamine transporter (DAT) SPECT imaging"
+  "assay": "dopamine transporter (DAT) SPECT imaging",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0002435"
 }

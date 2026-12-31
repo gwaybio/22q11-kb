@@ -13,9 +13,32 @@
   "source_date": "2018-06-05",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Dystonia",
+    "object_id": "HP:0001332",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001332",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -27,8 +50,14 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "notes": "Extracted from PMC5993183 full text (Abstract summary of Table 1 motor features in n = 36 with onset-year motor data; note Abstract prints 24.5% vs Results 24.4% [11/45] for preexisting psychotic disorders; issue #160)."
+  "notes": "Extracted from PMC5993183 full text (Abstract summary of Table 1 motor features in n = 36 with onset-year motor data; note Abstract prints 24.5% vs Results 24.4% [11/45] for preexisting psychotic disorders; issue #160). Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (RTX-KG2 TRAPI unavailable).",
+  "organism_id": "NCBITaxon:9606"
 }
