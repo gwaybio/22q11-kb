@@ -8,7 +8,13 @@
   "source_date": "2019-06-03",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +25,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +54,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "Among the confirmed cases for 22q11.2DS in the Group II, the analysis of the proposed criteria, positive (42/99–42.42%) or negative (11/80–13.75%), revealed that the criteria were significant (p < .0001) and represents an increased diagnosis of 3.82 times.",
   "assay": "FISH (TUPLE1 probe) and/or MLPA (P250 kit); CranFlow clinical criteria scoring",
-  "notes": "Group II comprised 179 individuals (98 females, 81 males) evaluated across 12 Brazilian centers after training health professionals in the Monteiro et al. (2013) criteria via CranFlow; 53/179 (29.61%) were confirmed positive for 22q11.2DS (42/53 [79.25%] fulfilled criteria vs 11/53 [20.75%] did not). In Group I (n=168, before criteria training), the difference was not significant (31/96 [32.29%] vs 14/72 [19.44%], p = 0.0628)."
+  "notes": "Group II comprised 179 individuals (98 females, 81 males) evaluated across 12 Brazilian centers after training health professionals in the Monteiro et al. (2013) criteria via CranFlow; 53/179 (29.61%) were confirmed positive for 22q11.2DS (42/53 [79.25%] fulfilled criteria vs 11/53 [20.75%] did not). In Group I (n=168, before criteria training), the difference was not significant (31/96 [32.29%] vs 14/72 [19.44%], p = 0.0628). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OLS4 MONDO; claim-only per DESIGN.md A7 (diagnostic screening criteria performance outcome); RTX-KG2 TRAPI v1.4 returned HTTP 404 (unavailable)."
 }

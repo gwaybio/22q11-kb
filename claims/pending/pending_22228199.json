@@ -8,7 +8,13 @@
   "source_date": "2019-06-03",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +25,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +54,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "Among the individuals who were positive for 22q11.2DS in Groups I and II, the mean age at diagnosis was 12.7 against 8.8 years old (p = 0.0344), respectively.",
   "assay": "FISH (TUPLE1 probe) and/or MLPA (P250 kit); retrospective vs prospective clinical registry comparison",
-  "notes": "Internal discrepancy caveat: Results report mean age at diagnosis of 12.7 years in Group I vs 8.8 years in Group II (p = 0.0344), whereas Discussion states that mean age at inclusion decreased significantly (11.6 vs 7.9 years, p < 0.0001) but 'still did not affected the mean age at 22q11.2DS diagnosis' and notes the sample was not large enough to verify the repercussion on age at diagnosis. Evidence strength graded 2 (preliminary) accordingly."
+  "notes": "Internal discrepancy caveat: Results report mean age at diagnosis of 12.7 years in Group I vs 8.8 years in Group II (p = 0.0344), whereas Discussion states that mean age at inclusion decreased significantly (11.6 vs 7.9 years, p < 0.0001) but 'still did not affected the mean age at 22q11.2DS diagnosis' and notes the sample was not large enough to verify the repercussion on age at diagnosis. Evidence strength graded 2 (preliminary) accordingly. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OLS4 MONDO; claim-only per DESIGN.md A7 (measured clinical outcome: mean age at diagnosis); RTX-KG2 TRAPI v1.4 returned HTTP 404 (unavailable)."
 }
