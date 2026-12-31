@@ -15,7 +15,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0003189",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000446",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012809",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005274",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -24,12 +50,20 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "nose and philtrum",
+  "tissue_id": null,
   "assay": "3D laser surface imaging and geometric morphometrics",
-  "notes": "21 genetically confirmed 22q11.2DS–unaffected sibling control pairs (patients: 8M/13F, mean age 11.0 SD 3.8 y, range 6-19 y; controls: 10M/11F, mean age 11.1 SD 3.6 y, range 6-22 y; sub-sample of IBBC cohort, no florid psychotic symptoms). Polhemus FastScan 3D laser scanner; 30 anatomical landmarks + 480 curve + 1,720 surface semi-landmarks; generalized Procrustes analysis adjusted for age and sex with 999-permutation paired t-tests. Elements of Morphology terminology applied to PC2 visualizations."
+  "assay_id": null,
+  "notes": "21 genetically confirmed 22q11.2DS–unaffected sibling control pairs (patients: 8M/13F, mean age 11.0 SD 3.8 y, range 6-19 y; controls: 10M/11F, mean age 11.1 SD 3.6 y, range 6-22 y; sub-sample of IBBC cohort, no florid psychotic symptoms). Polhemus FastScan 3D laser scanner; 30 anatomical landmarks + 480 curve + 1,720 surface semi-landmarks; generalized Procrustes analysis adjusted for age and sex with 999-permutation paired t-tests. Elements of Morphology terminology applied to PC2 visualizations. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HP/UBERON/NCBITaxon); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 because the claim bundles multiple nasal phenotypes from PC2 (nasal displacement, long nose, narrow nasal root/bridge, narrow nasal base, prominent rounded nasal tip); tissue_id left null for composite 'nose and philtrum'. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0003189 (Long nose), HP:0000446 (Narrow nasal bridge), HP:0012809 (Narrow nasal base), HP:0005274 (Prominent nasal tip), NCBITaxon:9606 (Homo sapiens)."
 }

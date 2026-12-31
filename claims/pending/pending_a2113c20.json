@@ -13,9 +13,27 @@
   "source_tier": "primary",
   "source_quote": "Among the 21 patient‐control pairs, PCA identified PCs 1–6 as explaining 75.2% of variance in overall shape space. Among these, PC2 distinguished patients and controls [P < 0.001] (Table I).",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal facial shape",
+    "object_id": "HP:0001999",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -24,12 +42,20 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "face",
+  "tissue_id": "UBERON:0001456",
   "assay": "3D laser surface imaging and geometric morphometrics",
-  "notes": "21 genetically confirmed 22q11.2DS–unaffected sibling control pairs (patients: 8M/13F, mean age 11.0 SD 3.8 y, range 6-19 y; controls: 10M/11F, mean age 11.1 SD 3.6 y, range 6-22 y; sub-sample of IBBC cohort, no florid psychotic symptoms). Polhemus FastScan 3D laser scanner; 30 anatomical landmarks + 480 curve + 1,720 surface semi-landmarks; generalized Procrustes analysis adjusted for age and sex with 999-permutation paired t-tests. Table I: PC1 (25.3%, P=0.340), PC2 (16.2%, P<0.001), PC3 (11.1%, P=0.065), PC4 (8.1%, P=0.740), PC5 (8.0%, P=0.870), PC6 (6.5%, P=0.990)."
+  "assay_id": null,
+  "notes": "21 genetically confirmed 22q11.2DS–unaffected sibling control pairs (patients: 8M/13F, mean age 11.0 SD 3.8 y, range 6-19 y; controls: 10M/11F, mean age 11.1 SD 3.6 y, range 6-22 y; sub-sample of IBBC cohort, no florid psychotic symptoms). Polhemus FastScan 3D laser scanner; 30 anatomical landmarks + 480 curve + 1,720 surface semi-landmarks; generalized Procrustes analysis adjusted for age and sex with 999-permutation paired t-tests. Table I: PC1 (25.3%, P=0.340), PC2 (16.2%, P<0.001), PC3 (11.1%, P=0.065), PC4 (8.1%, P=0.740), PC5 (8.0%, P=0.870), PC6 (6.5%, P=0.990). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HP/UBERON/NCBITaxon); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001999 (Abnormal facial shape), NCBITaxon:9606 (Homo sapiens), UBERON:0001456 (face)."
 }
