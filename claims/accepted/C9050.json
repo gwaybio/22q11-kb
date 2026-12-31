@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "a4b41d58",
+  "claim_id": "C9050",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "In a cohort of 30 evaluated patients with 22q11.2 deletion syndrome, 10 (33%) had autoimmune phenomena and 6 (20%) were symptomatic.",
+  "claim_text": "Among patients with 22q11.2 deletion syndrome aged 4 years or older with severe or recurrent infections evaluated for specific vaccine responses, 11 of 20 (55%) had an abnormal antibody response to pneumococcal polysaccharide.",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
@@ -12,14 +12,14 @@
   "source_year": 2002,
   "source_date": "2002-06-01",
   "source_tier": "primary",
-  "source_quote": "Ten of 30 patients (33%) had autoimmune phenomena; six (20%) were symptomatic.",
-  "status": "pending",
+  "source_quote": "Of 32 patients identified, 26 (81%) had severe or recurrent infection, of which 13 (50%) had abnormal serum immunoglobulin measurements and 11/20 \u22654 years old (55%) had an abnormal response to pneumococcal polysaccharide.",
+  "status": "accepted",
   "semantic_triple": {
     "subject": "22q11.2 deletion syndrome",
     "subject_id": "MONDO:0018923",
     "predicate": "HAS_PHENOTYPE",
-    "object": "Autoimmunity",
-    "object_id": "HP:0002960",
+    "object": "Decreased specific antibody response to unconjugated polysaccharide vaccine",
+    "object_id": "HP:0410299",
     "result_polarity": "positive"
   },
   "bel_notation": null,
@@ -31,7 +31,12 @@
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0002960",
+      "identifier": "HP:0410299",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002719",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -48,6 +53,11 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -58,13 +68,13 @@
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue": null,
-  "tissue_id": null,
+  "tissue": "serum",
+  "tissue_id": "UBERON:0001977",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay": "autoantibody measurement and clinical assessment of autoimmune symptoms",
+  "assay": "specific vaccine antibody measurement after pneumococcal polysaccharide vaccination",
   "assay_id": null,
   "variant": null,
-  "notes": "Full text unavailable, extracted from abstract. PMC1763000 is PDF-only and automated PDF download is gated. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and OLS4 HPO (MONDO:0018923 HAS_PHENOTYPE HP:0002960; SRI Node Normalizer maps HP:0002960 to MONDO:0007179 autoimmune disease, kept HP:0002960 as Phenotype to capture asymptomatic autoimmune phenomena as well as symptomatic disease; NCBITaxon:9606)."
+  "notes": "Full text unavailable, extracted from abstract. PMC1763000 is PDF-only and automated PDF download is gated. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and OLS4 HPO (MONDO:0018923 HAS_PHENOTYPE HP:0410299; co-occurring HP:0002719; NCBITaxon:9606; UBERON:0001977)."
 }
