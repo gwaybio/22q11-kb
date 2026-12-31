@@ -8,17 +8,40 @@
   "source_date": "2012-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:22418",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006126",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Wnt5a",
+    "subject_id": "NCBIGene:22418",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal cardiac outflow tract development",
+    "object_id": "MP:0006126",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,6 +55,8 @@
   "tissue": "cardiac outflow tract",
   "genotype": "Wnt5a-/-",
   "assay": "stereomicroscopy morphometric OFT length measurement (two-tailed Student's t-test)",
-  "notes": "Figure 3D, 3I; neural tube closure and axial rotation are normal in Wnt5a-/- embryos; context split from multi-genotype sentence.",
-  "source_quote": "When we measured the OFT length along the inner curvature (from the distal end of the OFT to the border between the OFT and the right ventricle) at E9.5 (24-26 somites), we found significant shortening of the OFT in each mutant, with Wnt5a mutants more severe than Dvl1/2 and Vangl2 mutants (Fig. 3I; wild-type: 1.01 ± 0.04 mm, Dvl1−/−; Dvl2−/−: 0.76 ± 0.07 mm, Vangl2Lp/Lp: 0.77± 0.03 mm, Wnt5a−/−: 0.70± 0.07, p<0.01 between wild-type and each mutant). Therefore, our morphometric analyses indicate that the cardiac looping defect in mouse PCP mutants is correlated with OFT shortening."
+  "notes": "Figure 3D, 3I; neural tube closure and axial rotation are normal in Wnt5a-/- embryos; context split from multi-genotype sentence. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (NCBITaxon:10090) and EBI OLS4 (UBERON/CL/MP/GO/OBI).",
+  "source_quote": "When we measured the OFT length along the inner curvature (from the distal end of the OFT to the border between the OFT and the right ventricle) at E9.5 (24-26 somites), we found significant shortening of the OFT in each mutant, with Wnt5a mutants more severe than Dvl1/2 and Vangl2 mutants (Fig. 3I; wild-type: 1.01 ± 0.04 mm, Dvl1−/−; Dvl2−/−: 0.76 ± 0.07 mm, Vangl2Lp/Lp: 0.77± 0.03 mm, Wnt5a−/−: 0.70± 0.07, p<0.01 between wild-type and each mutant). Therefore, our morphometric analyses indicate that the cardiac looping defect in mouse PCP mutants is correlated with OFT shortening.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0004145"
 }
