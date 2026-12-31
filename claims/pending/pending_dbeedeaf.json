@@ -13,12 +13,30 @@
   "source_date": "2005-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Full text unavailable, extracted from abstract.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001263",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Full text unavailable, extracted from abstract. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0001263, NCBITaxon:9606, OBI:0003094); RTX-KG2 TRAPI unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Global developmental delay",
+    "object_id": "HP:0001263",
+    "result_polarity": "positive"
+  },
   "source_quote": "Further phenotype-genotype analysis disclosed association of significant developmental delay with the distal part of the common deletion region, and choanal atresia and atypical CHDs with the adjacent distal deletion region.",
   "bel_notation": null,
   "curation_history": [
@@ -26,12 +44,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -42,6 +65,6 @@
   "genotype_id": null,
   "construct": null,
   "assay": "fluorescent in situ hybridisation (FISH)",
-  "assay_id": null,
+  "assay_id": "OBI:0003094",
   "variant": null
 }

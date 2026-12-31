@@ -13,8 +13,24 @@
   "source_date": "2005-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Full text unavailable, extracted from abstract. Strength 2 due to small number of atypical distal deletion cases (3/63) and abstract-only extraction.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012740",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Full text unavailable, extracted from abstract. Strength 2 due to small number of atypical distal deletion cases (3/63) and abstract-only extraction. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0012740, HP:0001249, MONDO:0018923, NCBITaxon:9606); assay_id left null (composite FISH + qPCR); claim-only (cohort detection yield with non-specific atypical phenotype and null finding in intellectual disability of unknown origin); RTX-KG2 TRAPI unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +42,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,

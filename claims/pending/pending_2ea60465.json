@@ -3,7 +3,7 @@
   "pending_id": "2ea60465",
   "resurrected_from": null,
   "claim_text": "In a cohort of 350 patients assessed with 10 22q11.2 LCR22-spanning FISH probes, common 3 Mb or nested 1.5 Mb 22q11.2 deletions were detected in 78.6% of patients with a typical velocardiofacial syndrome (VCFS) phenotype, with no atypical 22q11.2 deletions observed.",
-  "claim_type": "genetic_association",
+  "claim_type": "clinical_outcome",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "source_pmid": "PMID:15831592",
@@ -13,8 +13,19 @@
   "source_date": "2005-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Full text unavailable, extracted from abstract. Cohort total n=350 assessed with 10 LCR22-spanning FISH probes.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008644",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Full text unavailable, extracted from abstract. Cohort total n=350 assessed with 10 LCR22-spanning FISH probes. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, MONDO:0008644, NCBITaxon:9606, OBI:0003094); claim-only (diagnostic yield observation; no Disease->Disease predicate); mechanical fix claim_type genetic_association->clinical_outcome since only Disease nodes apply; RTX-KG2 TRAPI unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +37,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -42,6 +58,6 @@
   "genotype_id": null,
   "construct": null,
   "assay": "fluorescent in situ hybridisation (FISH)",
-  "assay_id": null,
+  "assay_id": "OBI:0003094",
   "variant": null
 }

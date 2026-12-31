@@ -13,12 +13,35 @@
   "source_date": "2005-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Full text unavailable, extracted from abstract. Strength 2 due to small number of atypical distal deletion cases (n=3) and abstract-only extraction.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012740",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000453",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Full text unavailable, extracted from abstract. Strength 2 due to small number of atypical distal deletion cases (n=3) and abstract-only extraction. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0012740, HP:0000453, MONDO:0018923, NCBITaxon:9606, OBI:0003094); RTX-KG2 TRAPI unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "chromosome 22q11.2 deletion syndrome, distal",
+    "subject_id": "MONDO:0012740",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Choanal atresia",
+    "object_id": "HP:0000453",
+    "result_polarity": "positive"
+  },
   "source_quote": "Further phenotype-genotype analysis disclosed association of significant developmental delay with the distal part of the common deletion region, and choanal atresia and atypical CHDs with the adjacent distal deletion region.",
   "bel_notation": null,
   "curation_history": [
@@ -26,12 +49,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -42,6 +70,6 @@
   "genotype_id": null,
   "construct": null,
   "assay": "fluorescent in situ hybridisation (FISH)",
-  "assay_id": null,
+  "assay_id": "OBI:0003094",
   "variant": null
 }
