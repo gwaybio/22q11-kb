@@ -8,7 +8,18 @@
   "source_date": "2010-06-23",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +30,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "pending_id": "1e6388f5",
   "claim_text": "No patient with an isolated congenital cardiac malformation (without extra-cardiac features) in the North Indian tertiary-care cohort carried a 22q11.2 microdeletion detectable by interphase and metaphase FISH.",
   "claim_type": "phenotype_association",
@@ -31,6 +49,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "assay": "interphase and metaphase fluorescence in situ hybridization (FISH) with BAC/PAC probes RP5-882J5, RP11-22M5, and CTA-154H4",
+  "assay_id": "OBI:0003094",
   "source_quote": "No patient with isolated cardiac malformation was found to have a 22q11.2 microdeletion.",
-  "notes": "Zero of 59 isolated CHD cases (18 isolated TOF, 1 isolated non-TOF conotruncal, 15 isolated VSD, 7 isolated ASD, 18 isolated multiple anomalies) were positive for 22q11.2 microdeletion, contrasting with reports of 6.6% in isolated ASD and 12% in isolated VSD from western India."
+  "notes": "Zero of 59 isolated CHD cases (18 isolated TOF, 1 isolated non-TOF conotruncal, 15 isolated VSD, 7 isolated ASD, 18 isolated multiple anomalies) were positive for 22q11.2 microdeletion, contrasting with reports of 6.6% in isolated ASD and 12% in isolated VSD from western India. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer + JAX HPO API): MONDO:0018923 (22q11.2 deletion syndrome), HP:0001627 (Abnormal heart morphology); organism_id=NCBITaxon:9606, tissue_id=UBERON:0000178 (blood), assay_id=OBI:0003094 (fluorescence in situ hybridization assay). Claim-only (semantic_triple: null, DESIGN.md A7): null cohort prevalence finding restricted to isolated (non-syndromic) cardiac malformations; a negative HAS_PHENOTYPE triple would lose the isolated-subgroup qualifier. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
