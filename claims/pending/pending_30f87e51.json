@@ -10,29 +10,60 @@
   "source_date": "2010-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012430",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002079",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Subset of UK 22q11DS pediatric cohort previously reported in Campbell et al. 2006 (PMID:16569671)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Cerebral white matter hypoplasia",
+    "object_id": "HP:0012430",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "30f87e51",
   "claim_text": "Without controlling for IQ, children and adolescents with 22q11.2 deletion syndrome (n=11) show significantly reduced regional white matter volume relative to controls (n=12) bilaterally in the middle cerebellar peduncle/brainstem, occipital gyri and optic radiation, cuneus and precuneus, posterior thalamic radiation, corpus callosum (body, genu, tapetum), hippocampus, and paracentral lobule (cluster p=0.006).",
   "claim_type": "phenotype_association",
   "source_quote": "Young people with 22q11DS, compared to controls, had a significant reduction bilaterally in the 1) middle cerebellar peduncle of the cerebellum and brainstem; 2) optic radiation and lingual, middle and inferior occipital gyri; 3) cuneus and precuneus; 4) posterior thalamic radiation; 5) body, genu and tapetum of the corpus callosum; 6) hippocampus; and 7) paracentral lobule.",
-  "notes": "Table 4 and Fig. 4 (unadjusted for IQ; cluster significance threshold p=0.006). These regional WM volume reductions did not remain significant when IQ was included as a covariate.",
+  "notes": "Table 4 and Fig. 4 (unadjusted for IQ; cluster significance threshold p=0.006). These regional WM volume reductions did not remain significant when IQ was included as a covariate. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0012430 (Cerebral white matter hypoplasia), with HP:0002079 (Hypoplasia of the corpus callosum); context NCBITaxon:9606 (Homo sapiens), UBERON:0003544 (brain white matter), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable locally (literature.rtx_kg2 absent).",
   "tissue": "brain white matter",
-  "assay": "1.5 T structural MRI (IR-SPGR) voxel-based morphometry (VBM)"
+  "tissue_id": "UBERON:0003544",
+  "assay": "1.5 T structural MRI (IR-SPGR) voxel-based morphometry (VBM)",
+  "assay_id": "OBI:0002985"
 }

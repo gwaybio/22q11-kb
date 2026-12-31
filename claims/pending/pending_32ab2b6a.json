@@ -10,7 +10,28 @@
   "source_date": "2010-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0001087",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001273",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -23,16 +44,22 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "32ab2b6a",
   "claim_text": "Within children and adolescents with 22q11.2 deletion syndrome (n=11), higher schizotypy scores correlate significantly and negatively with white matter fractional anisotropy in the right posterior limb of the internal capsule (r=-0.822, p=0.023), right body of the corpus callosum (r=-0.827, p=0.022), and left splenium of the corpus callosum (r=-0.851, p=0.015).",
   "claim_type": "phenotype_association",
   "source_quote": "There was a significant negative correlation between high schizotypy scores and decreased WM FA in the right posterior limb of internal capsule (r = −0.822, p = 0.023), right body of corpus callosum (r = −0.827, p = 0.022) and left splenium of corpus callosum (r = −0.851, p = 0.015).",
-  "notes": "Post hoc Pearson correlation analysis within 22q11DS (n=11) using mean FA from clusters differing from controls; Bonferroni-adjusted alpha=0.025.",
+  "notes": "Post hoc Pearson correlation analysis within 22q11DS (n=11) using mean FA from clusters differing from controls; Bonferroni-adjusted alpha=0.025. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0001087 (schizotypal personality disorder), HP:0002500 (Abnormal cerebral white matter morphology), HP:0001273 (Abnormal corpus callosum morphology); context NCBITaxon:9606 (Homo sapiens); composite tissue (corpus callosum + internal capsule) and composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7: within-disease quantitative phenotype-to-phenotype correlation; RTX-KG2 check N/A).",
   "tissue": "corpus callosum and internal capsule white matter",
   "assay": "1.5 T diffusion tensor MRI (DT-MRI) and 22q11DS schizotypy scale"
 }

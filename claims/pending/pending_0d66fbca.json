@@ -10,29 +10,55 @@
   "source_date": "2010-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Subset of UK 22q11DS pediatric cohort previously reported in Campbell et al. 2006 (PMID:16569671)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral white matter morphology",
+    "object_id": "HP:0002500",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "0d66fbca",
   "claim_text": "Without controlling for IQ, children and adolescents with 22q11.2 deletion syndrome (n=11) show significantly reduced white matter fractional anisotropy relative to controls (n=12) in left frontal, parietal, and temporal regions encompassing the superior and posterior thalamic radiations, posterior limb of internal capsule, superior corona radiata, tapetum, and fronto-parietal arcuate fasciculus (378 voxels, cluster p=0.0005).",
   "claim_type": "phenotype_association",
   "source_quote": "Relative to controls, WM FA in 22q11DS subjects was significantly reduced in the frontal, parietal and temporal lobes of the left hemisphere. The centre of the most significant cluster was localised to the WM of the superior thalamic radiation and the cluster encompassed the: 1) projections from the thalamus to the parietal lobe via the posterior limb of the internal capsule; 2) projections from the motor cortex of the frontal lobe to the posterior limb of the internal capsule via the superior region of the corona radiata; 3) tapetum (Dejerine 1895; Crosby et al. 1962) lateral to the posterior horn of the lateral ventricle; 4) posterior thalamic radiation; and 5) the fronto-parietal course of the arcuate fasciculus (AF) (Fig. 1, Table 2).",
-  "notes": "Table 2 and Fig. 1 (unadjusted for IQ; cluster significance threshold p=0.0005, Talairach center -23, -22, 23). Small pilot sample (n=11 vs n=12).",
+  "notes": "Table 2 and Fig. 1 (unadjusted for IQ; cluster significance threshold p=0.0005, Talairach center -23, -22, 23). Small pilot sample (n=11 vs n=12). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002500 (Abnormal cerebral white matter morphology); context NCBITaxon:9606 (Homo sapiens), UBERON:0003544 (brain white matter), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable locally (literature.rtx_kg2 absent).",
   "tissue": "brain white matter",
-  "assay": "1.5 T diffusion tensor MRI (DT-MRI) voxel-based group mapping (XBAM)"
+  "tissue_id": "UBERON:0003544",
+  "assay": "1.5 T diffusion tensor MRI (DT-MRI) voxel-based group mapping (XBAM)",
+  "assay_id": "OBI:0002985"
 }

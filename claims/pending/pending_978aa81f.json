@@ -10,29 +10,64 @@
   "source_date": "2010-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001273",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Subset of UK 22q11DS pediatric cohort previously reported in Campbell et al. 2006 (PMID:16569671)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "COMT",
+    "subject_id": "NCBIGene:1312",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Abnormal cerebral white matter morphology",
+    "object_id": "HP:0002500",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "978aa81f",
   "claim_text": "Within children and adolescents with 22q11.2 deletion syndrome, hemizygous COMT Val158 allele carriers (VCOMT, n=7) have significantly lower white matter fractional anisotropy than Met158 allele carriers (MCOMT, n=4) bilaterally in the anterior cingulum, frontal lobe, and corpus callosum, and unilaterally in the right forceps minor, inferior fronto-occipital and uncinate fasciculi, and anterior/superior corona radiata (2721 voxels, cluster p=0.00175).",
   "claim_type": "genetic_association",
   "source_quote": "22q11DS individuals with VCOMT had significantly lower FA than their counterparts with MCOMT. The most significant differences were found bilaterally in the: 1) anterior cingulum; 2) frontal lobe; and 3) corpus callosum. However, 22q11DS people with VCOMT also had a unilateral FA reduction in right hemisphere regions incorporating the: 1) forceps minor; 2) inferior fronto-occipital and uncinate fasciculi; and 3) anterior/superior corona radiata (Fig. 3, Table 3).",
-  "notes": "Post hoc within-22q11DS comparison (7 VCOMT vs 4 MCOMT; Table 3 and Fig. 3, cluster significance threshold p=0.00175, Talairach center -7, -6, 26). Preliminary small-sample finding.",
+  "notes": "Post hoc within-22q11DS comparison (7 VCOMT vs 4 MCOMT; Table 3 and Fig. 3, cluster significance threshold p=0.00175, Talairach center -7, -6, 26). Preliminary small-sample finding. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground): NCBIGene:1312 (COMT) GENE_ASSOCIATED_WITH_CONDITION HP:0002500 (Abnormal cerebral white matter morphology), with MONDO:0018923 (22q11.2 deletion syndrome) and HP:0001273 (Abnormal corpus callosum morphology); context NCBITaxon:9606 (Homo sapiens), UBERON:0003544 (brain white matter); composite MRI + genotyping assay left ungrounded. RTX-KG2 check unavailable locally (literature.rtx_kg2 absent).",
   "tissue": "brain white matter",
+  "tissue_id": "UBERON:0003544",
   "assay": "1.5 T diffusion tensor MRI (DT-MRI) and SNaPshot COMT Val158Met genotyping"
 }
