@@ -6,7 +6,18 @@
   "source_year": 2009,
   "source_date": "2009-06-04",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14463",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:66993",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "curation_history": [
@@ -14,6 +25,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -28,5 +44,7 @@
   "tissue": "embryonic mesoderm",
   "construct": "Gata4, Baf60c expression constructs",
   "assay": "live embryo culture observation of contractile activity",
-  "notes": "Shows Tbx5 is additionally required to complete differentiation into beating cardiomyocytes."
+  "notes": "Shows Tbx5 is additionally required to complete differentiation into beating cardiomyocytes. Grounded 2026-12-30 via SRI Name Resolver (taxon NCBITaxon:10090), SRI Node Normalizer, and EBI OLS4 (UBERON/CL/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7: combinatorial 2-factor negative contractile phenotype finding (Gata4+Baf60c insufficient for beating tissue). Entities: NCBIGene:14463 (Gata4), NCBIGene:66993 (Smarcd3). Context: NCBITaxon:10090 (Mus musculus), UBERON:0000926 (mesoderm).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000926"
 }
