@@ -7,7 +7,38 @@
   "source_year": 2011,
   "source_date": "2011-04-05",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14463",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18091",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21388",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20807",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17258",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0303",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +50,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
-  "cell_line_id": null,
-  "cell_type_id": null,
+  "organism_id": "NCBITaxon:10090",
+  "cell_line_id": "CVCL_0303",
+  "cell_type_id": "CL:0000746",
   "tissue_id": null,
   "genotype": null,
   "genotype_id": null,
@@ -43,5 +79,5 @@
   "tissue": null,
   "assay": "ChIP-seq co-occupancy analysis",
   "source_quote": "Chromatin co-occupancy occurred with surprising frequency, with 21% of peaks co-occurring with the peak of at least one other cardiac TF (Fisher's exact test; P < 10 −16 ) ( Table 2 ). Four or five TFs co-occupied 1,715 regions, which were defined as MTL ( Dataset S6 ). The co-occurrence of four or five factors at this frequency was very unlikely to occur by chance (permutation test; P < 10 −6 ).",
-  "notes": "All 1,715 MTLs included GATA4; MTL-associated genes showed higher expression in HL1 cells/heart than randomly selected genes (one-sided Wilcoxon P < 10^-35) and 1.6-fold enrichment among GATA4-depletion DEGs (chi-square P < 0.006)."
+  "notes": "All 1,715 MTLs included GATA4; MTL-associated genes showed higher expression in HL1 cells/heart than randomly selected genes (one-sided Wilcoxon P < 10^-35) and 1.6-fold enrichment among GATA4-depletion DEGs (chi-square P < 0.006). Grounded via SRI Name Resolver/Node Normalizer (NCBITaxon:10090), Cellosaurus (CVCL_0303), CL (CL:0000746) on 2026-12-30. Claim-only (semantic_triple: null): genome-wide multi-TF chromatin co-occupancy and expression enrichment."
 }

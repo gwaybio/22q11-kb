@@ -7,7 +7,23 @@
   "source_year": 2011,
   "source_date": "2011-04-05",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14463",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17258",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0303",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +35,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
-  "cell_line_id": null,
-  "cell_type_id": null,
+  "organism_id": "NCBITaxon:10090",
+  "cell_line_id": "CVCL_0303",
+  "cell_type_id": "CL:0000746",
   "tissue_id": null,
   "genotype": null,
   "genotype_id": null,
@@ -43,5 +64,5 @@
   "tissue": null,
   "assay": "shRNA double knockdown and microarray expression profiling",
   "source_quote": "Of 587 genes that were differentially expressed, 50 (8.5%) were associated with regulatory elements co-occupied by GATA4 and MEF2A ( Dataset S4 ). GATA4, MEF2A, and GATA4–MEF2A chromatin co-occupancy increased the likelihood that genes were differentially regulated by GATA4 plus MEF2A knock down by 2.6, 3.3, and 4.6-fold, respectively (χ 2 test; P < 0.0001).",
-  "notes": "The 50 GATA4-MEF2A co-occupied differentially expressed genes were significantly enriched for GO terms related to heart development and function; GATA4-MEF2 co-occupied genes were also 2.1-fold more likely to be down-regulated upon GATA4 depletion alone (P = 0.0004)."
+  "notes": "The 50 GATA4-MEF2A co-occupied differentially expressed genes were significantly enriched for GO terms related to heart development and function; GATA4-MEF2 co-occupied genes were also 2.1-fold more likely to be down-regulated upon GATA4 depletion alone (P = 0.0004). Grounded via SRI Name Resolver/Node Normalizer (NCBITaxon:10090), Cellosaurus (CVCL_0303), CL (CL:0000746) on 2026-12-30. Claim-only (semantic_triple: null): double-knockdown differential expression enrichment."
 }

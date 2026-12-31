@@ -7,7 +7,23 @@
   "source_year": 2011,
   "source_date": "2011-04-05",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:328572",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14463",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0303",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +35,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
-  "cell_line_id": null,
-  "cell_type_id": null,
+  "organism_id": "NCBITaxon:10090",
+  "cell_line_id": "CVCL_0303",
+  "cell_type_id": "CL:0000746",
   "tissue_id": null,
   "genotype": null,
   "genotype_id": null,
@@ -43,5 +64,5 @@
   "tissue": null,
   "assay": "antibody-mediated ChIP-seq and ChIP-qPCR",
   "source_quote": "We mapped p300-bound cardiac enhancers in HL1 cells by antibody-mediated ChIP-seq and identified 1,504 p300 peaks ( Table 1 and Dataset S1 ). ChIP-qPCR validated 16 of 16 p300 peaks ( SI Appendix , Fig. S1 E ), indicating that a high fraction of the called peaks were enriched for p300 chromatin occupancy. p300 was recruited to genomic regions by association with cardiac TFs, because 89.7% of p300-bound regions were co-occupied by at least one of the cardiac TF ( Fig. 5 A ). GATA4, the most frequent co-occupying TF, was found at 76% of the p300-bound regions, consistent with a physical interaction between p300 and GATA4 ( 36 ).",
-  "notes": "p300-associated genes were also more highly expressed in HL1 cells or heart than randomly selected genes (one-sided Wilcoxon test P < 10^-11)."
+  "notes": "p300-associated genes were also more highly expressed in HL1 cells or heart than randomly selected genes (one-sided Wilcoxon test P < 10^-11). Grounded via SRI Name Resolver/Node Normalizer (NCBITaxon:10090), Cellosaurus (CVCL_0303), CL (CL:0000746) on 2026-12-30. Claim-only (semantic_triple: null): genome-wide p300 ChIP-seq peak co-occupancy statistics."
 }
