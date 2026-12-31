@@ -14,23 +14,49 @@
   "source_tier": "primary",
   "source_quote": "In comparing induced γ-band activity for controls vs. schizophrenia subjects, two electrodes, both in frontal areas ( Fig. 3 ), were significantly higher for high- vs. low-control trials (both at P < 0.05), one in a right frontal region (electrode 2 or AF8 in the 10/10 system; for conversion table, see ref. 24 ) and the other in a left frontal region (electrode 21 or FC1 in the 10/10 system).",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "schizophrenia",
+    "subject_id": "MONDO:0005090",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "EEG abnormality",
+    "object_id": "HP:0002353",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002353",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "129-channel scalp electroencephalography (EEG) with complex Morlet wavelet time-frequency analysis during Preparing to Overcome Prepotency (POP) task",
-  "notes": "Group differences centered in lower gamma (~45 Hz right AF8, ~37 Hz left FC1) and remained significant (P<0.05) after subtracting per-subject evoked gamma averages and when reanalyzed in a 38-48 Hz sub-band (43 Hz center). Idiopathic medicated schizophrenia/schizoaffective cohort (n=15) vs healthy controls (n=18); queued from issue #286.",
+  "assay_id": "OBI:0002186",
+  "notes": "Group differences centered in lower gamma (~45 Hz right AF8, ~37 Hz left FC1) and remained significant (P<0.05) after subtracting per-subject evoked gamma averages and when reanalyzed in a 38-48 Hz sub-band (43 Hz center). Idiopathic medicated schizophrenia/schizoaffective cohort (n=15) vs healthy controls (n=18); queued from issue #286. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer and EBI OLS4 (MONDO:0005090 schizophrenia, HP:0002353 EEG abnormality, NCBITaxon:9606 Homo sapiens, UBERON:0000451 prefrontal cortex, OBI:0002186 electroencephalography). RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "tissue": "prefrontal cortex"
+  "tissue": "prefrontal cortex",
+  "tissue_id": "UBERON:0000451"
 }
