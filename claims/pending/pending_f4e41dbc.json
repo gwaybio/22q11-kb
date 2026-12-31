@@ -8,7 +8,18 @@
   "source_date": "2006-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012176",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,8 +46,11 @@
   "knowledge_level": "statistical_association",
   "source_quote": "The average distance (±SD) between 22q11 and 11q23 was 14.5±9.4 μm, whereas that between 21 and 11q23 was 26.2±12.1 μm. This difference is significant ( P <.001 ), although less striking than that observed for the distances between 11 and 22 versus between 6 and 22.",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "pachytene oocyte",
+  "cell_type_id": "CL:0000023",
   "tissue": "fetal ovary",
+  "tissue_id": "UBERON:0000992",
   "assay": "dual-color FISH (3:1 methanol:acetic acid fixation)",
-  "notes": "Table 2 Experiment 5 (Female 3, n = 50 oocytes): 11q23+22q11 range 0-35.2 um vs 11q23+21p11 range 7.1-52.2 um."
+  "notes": "Table 2 Experiment 5 (Female 3, n = 50 oocytes): 11q23+22q11 range 0-35.2 um vs 11q23+21p11 range 7.1-52.2 um. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0012176 (Emanuel syndrome), HP:0031411 (Abnormal chromosome morphology), NCBITaxon:9606 (Homo sapiens), CL:0000023 (oocyte), UBERON:0000992 (ovary); assay ungrounded (no exact OBI term for dual-color FISH). Claim-only (semantic_triple: null, DESIGN.md A7 — cytogenetic inter-locus spatial proximity measurement; no edge_constraints.yaml predicate applies)."
 }

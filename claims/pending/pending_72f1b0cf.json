@@ -8,7 +8,28 @@
   "source_date": "2006-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012176",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4292",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007131",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,8 +56,11 @@
   "knowledge_level": "observation",
   "source_quote": "As seen in figure 7 , the location of the BAC 442e11 does not coincide with a cytological region of high recombination activity but with a trough of MLH1 on 11q. On the basis of the combined MLH1 and probe map, the exchange event that leads to the t(11;22) cannot be attributed to a hotspot of normal meiotic recombinational activity.",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "pachytene spermatocyte",
+  "cell_type_id": "CL:0000017",
   "tissue": "testis",
+  "tissue_id": "UBERON:0000473",
   "assay": "combined FAL (MLH1, SCP3, CREST) and FISH",
-  "notes": "Figures 5 and 7: chromosome 11 MLH1 foci ranged 1-4 (16% one focus, 52% two foci, 31% three foci, one bivalent with four foci; mean 2.17, SD 0.70, n = 101); BAC 442e11 mapped 11.2 um from 11qter."
+  "notes": "Figures 5 and 7: chromosome 11 MLH1 foci ranged 1-4 (16% one focus, 52% two foci, 31% three foci, one bivalent with four foci; mean 2.17, SD 0.70, n = 101); BAC 442e11 mapped 11.2 um from 11qter. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0012176 (Emanuel syndrome), HP:0031411 (Abnormal chromosome morphology), NCBIGene:4292 (MLH1), GO:0007131 (reciprocal meiotic recombination), NCBITaxon:9606 (Homo sapiens), CL:0000017 (spermatocyte), UBERON:0000473 (testis); assay ungrounded. Claim-only (semantic_triple: null, DESIGN.md A7 — cytogenetic localization of 11q23 breakpoint to an MLH1 recombination trough; no edge_constraints.yaml predicate applies)."
 }

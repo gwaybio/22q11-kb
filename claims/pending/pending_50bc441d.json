@@ -8,7 +8,18 @@
   "source_date": "2006-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012176",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,8 +46,11 @@
   "knowledge_level": "statistical_association",
   "source_quote": "The average distances between either the 11q23 and 22q11 probes or 11q23 and 21q11 probes were not significantly different from those observed using 3:1 fixation ( table 2 [experiment 9]). Unlike the 3:1 fixation in spermatocytes, the distances between chromosomes 11 and 22 and between chromosomes 11 and 21 were different for the microspread spermatocytes ( P =.04 ).",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "pachytene spermatocyte",
+  "cell_type_id": "CL:0000017",
   "tissue": "testis",
+  "tissue_id": "UBERON:0000473",
   "assay": "FISH (microspread paraformaldehyde fixation)",
-  "notes": "Table 2 Experiment 9 (Male 3): 11q23+22q11 mean 21.1 (SD 9.3, range 1.1-44.9) um (n = 145) vs 11q23+21q11 mean 23.4 (SD 9.8, range 3.8-43.0) um (n = 144; P = 0.04); CREST antibody marked chromosome 21."
+  "notes": "Table 2 Experiment 9 (Male 3): 11q23+22q11 mean 21.1 (SD 9.3, range 1.1-44.9) um (n = 145) vs 11q23+21q11 mean 23.4 (SD 9.8, range 3.8-43.0) um (n = 144; P = 0.04); CREST antibody marked chromosome 21. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0012176 (Emanuel syndrome), HP:0031411 (Abnormal chromosome morphology), NCBITaxon:9606 (Homo sapiens), CL:0000017 (spermatocyte), UBERON:0000473 (testis); assay ungrounded (no exact OBI term for FISH). Claim-only (semantic_triple: null, DESIGN.md A7 — cytogenetic inter-locus spatial proximity measurement and fixation comparison; no edge_constraints.yaml predicate applies)."
 }
