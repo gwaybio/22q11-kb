@@ -118,3 +118,4 @@
 | Kim 2023 | 37824646 | 0 | 2026-12-30 | 0 claims |
 | Oskarsdóttir 2004 | 14736631 | 5 | 2026-12-30 | pending_44bf152d, pending_d4297690, pending_786fd31e, pending_23fe9f26, pending_e460df86 |
 | Sekar 2016 | 26814963 | 0 | 2026-12-30 | 0 claims |
+| López-Bendito 2007 | 17392456 | 11 | 2026-12-30 | ca6d6c1f,8bb302f1,2584a38d,979b8129,f10bf70e,22c07f5b,80dd0cca,2061124a,458831fe,fbf5146b,e0a30163 |
