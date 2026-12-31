@@ -12,12 +12,40 @@
   "source_year": 2009,
   "source_date": "2009-09-01",
   "status": "pending",
-  "related_nodes": [],
-  "notes": null,
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14472",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002950",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21418",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20665",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, NCBITaxon:10090 for mouse genes) and EBI OLS4 (MP/UBERON/CL/OBI); RTX-KG2 helper unavailable locally (literature.rtx_kg2 absent). Triple: NCBIGene:14472 (Gbx2) GENE_ASSOCIATED_WITH_CONDITION MP:0002950 (abnormal neural crest cell migration); Tfap2a (NCBIGene:21418, AP2alpha-Cre driver) and Sox10 (NCBIGene:20665, cNCC marker) in related_nodes. genotype_id left null.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Gbx2",
+    "subject_id": "NCBIGene:14472",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal neural crest cell migration",
+    "object_id": "MP:0002950",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "source_quote": "Analysis of Sox10 expression at E10.5, which marks migrating NCCs (Kuhlbrodt et al., 1998), revealed migration defects in 50% of embryos (n =8) (Fig. 4B). Whereas two discrete streams of cells were observed in wt embryos, these streams were partially or completely fused in Gbx2-PSE embryos [compare yellow (normal) with red (abnormal) arrows in Fig. 4A,B ].",
   "bel_notation": null,
@@ -26,6 +54,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +67,9 @@
   "tissue": "fourth pharyngeal arch",
   "genotype": "AP2α Cre/+;Gbx2 flox/-",
   "assay": "Sox10 whole-mount RNA in situ hybridisation",
-  "cell_type": "cardiac neural crest cell"
+  "cell_type": "cardiac neural crest cell",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0003115",
+  "cell_type_id": "CL:2000073",
+  "assay_id": "OBI:0001686"
 }

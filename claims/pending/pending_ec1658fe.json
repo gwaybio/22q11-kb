@@ -12,12 +12,35 @@
   "source_year": 2009,
   "source_date": "2009-09-01",
   "status": "pending",
-  "related_nodes": [],
-  "notes": null,
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14472",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006354",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21418",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, NCBITaxon:10090 for mouse genes) and EBI OLS4 (MP/UBERON/CL/OBI); RTX-KG2 helper unavailable locally (literature.rtx_kg2 absent). Triple: NCBIGene:14472 (Gbx2) GENE_ASSOCIATED_WITH_CONDITION MP:0006354 (abnormal fourth pharyngeal arch artery morphology); Tfap2a (NCBIGene:21418) included as AP2alpha-Cre driver. genotype_id and assay_id left null.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Gbx2",
+    "subject_id": "NCBIGene:14472",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal fourth pharyngeal arch artery morphology",
+    "object_id": "MP:0006354",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "source_quote": "We found that the incidence of defects attributable to abnormal fourth PAA development was the same in Gbx2 -/- and Gbx2-PSE embryos, with 47% of Gbx2-PSE embryos displaying abnormal fourth PAA as compared with 50% for Gbx2 -/- (Fig. 3A-E; Table 2).",
   "bel_notation": null,
@@ -26,6 +49,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +61,7 @@
   "organism": "mouse",
   "tissue": "fourth pharyngeal arch artery",
   "genotype": "AP2α Cre/+;Gbx2 flox/-",
-  "assay": "intracardiac ink injection"
+  "assay": "intracardiac ink injection",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0003121"
 }

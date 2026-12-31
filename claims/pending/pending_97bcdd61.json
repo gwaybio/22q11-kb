@@ -12,12 +12,40 @@
   "source_year": 2009,
   "source_date": "2009-09-01",
   "status": "pending",
-  "related_nodes": [],
-  "notes": null,
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002950",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006354",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20665",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, NCBITaxon:10090 for mouse genes) and EBI OLS4 (MP/UBERON/CL/OBI); RTX-KG2 helper unavailable locally (literature.rtx_kg2 absent). Triple: NCBIGene:21380 (Tbx1) GENE_ASSOCIATED_WITH_CONDITION MP:0002950 (abnormal neural crest cell migration); additional phenotype MP:0006354 (fourth PAA deficiency) and Sox10 (NCBIGene:20665) in related_nodes. genotype_id left null.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal neural crest cell migration",
+    "object_id": "MP:0002950",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "source_quote": "Surprisingly, we found that 100% of Tbx1 +/- embryos (n =6) displayed cNCC migration abnormalities (Fig. 4F,G; Fig. 5C) in a c57Bl/6 background, a defect that has not been documented previously and is contrary to studies suggesting that cNCC migration occurs normally in Tbx1 +/- embryos (Kochilas et al., 2002; Lindsay and Baldini, 2001).",
   "bel_notation": null,
@@ -26,6 +54,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +67,9 @@
   "tissue": "fourth pharyngeal arch",
   "genotype": "Tbx1+/- (C57Bl/6)",
   "assay": "Sox10 whole-mount RNA in situ hybridisation",
-  "cell_type": "cardiac neural crest cell"
+  "cell_type": "cardiac neural crest cell",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0003115",
+  "cell_type_id": "CL:2000073",
+  "assay_id": "OBI:0001686"
 }
