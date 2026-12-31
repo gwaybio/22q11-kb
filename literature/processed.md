@@ -526,3 +526,4 @@
 | Xu 2002 | 12070080 | 15 | 2026-12-30 | 5023f738, 9151a9f0, 13dd4607, 316e7156, 39cba7ee, edc262aa, e135f1f7, 95698191, 04d460b8, 27a58d7a, 1abdd469, 54ff93e7, 64287e0f, 31f80e38, 56439344 |
 | Creyghton 2010 | 21106759 | 11 | 2026-12-30 | pending_366eb8ca, pending_7ae3e982, pending_c688239f, pending_81d97837, pending_99275d07, pending_d765c61d, pending_76a23665, pending_3a822a4a, pending_94ce52e1, pending_0196129d, pending_41f63cfa |
 | Delgado-Olguín 2012 | 22267199 | 16 | 2026-12-30 | 07461afe, d84e8db7, 4706308f, fbd78a0a, 50c44435, be7ddb27, 76c52ef9, 8882af1b, 14372ecd, 998732cb, 56fd64e1, 4f00fb06, 626bfd7d, f911ae1c, ccc4c179, d32cdcf7 |
+| Hsiao 2008 | 18596956 | 6 | 2026-12-30 | c8a7504c,9ad74656,222075b4,1c6ce649,c01ff3d5,4efda768 |
