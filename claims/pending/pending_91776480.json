@@ -8,7 +8,18 @@
   "source_date": "2004-09-27",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:22152",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +49,7 @@
   "tissue": "cochlear duct",
   "assay": "immunofluorescence (Isl1, Tuj1) and in situ hybridization (Isl1 mRNA)",
   "source_quote": "In the cochlear epithelium, the expression of both the Isl1 protein ( Fig. 6A ) and mRNA ( Fig. 6B ) demarcates distinctly the ventral portion of the cochlear epithelium ( Fig. 6A,B , between the two arrowheads). By this stage, the cochlear and vestibular ganglion neurons have segregated into their corresponding discrete regions in the developing inner ear. The expression of Isl1 still persists in the neuronal lineage as shown in Figure 6 in the cochlear ganglion neurons ( Fig. 6A,B, SG ), which also express neuronal β-tubulin ( Fig. 6C, SG ).",
-  "notes": "Fig. 6A-C; adjacent E12.5 cochlear sections."
+  "notes": "Fig. 6A-C; adjacent E12.5 cochlear sections. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090); RTX-KG2 triple check N/A. Claim-only (semantic_triple: null per DESIGN.md A7 and edge_constraints.yaml: developmental gene/protein expression pattern with no applicable Biolink predicate). Entities: NCBIGene:16392 (Isl1), NCBIGene:22152 (Tubb3/Tuj1); context: NCBITaxon:10090 (Mus musculus), UBERON:0001855 (cochlear duct of membranous labyrinth); composite cell_type and composite assay left ungrounded.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001855"
 }

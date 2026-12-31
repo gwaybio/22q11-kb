@@ -8,7 +8,23 @@
   "source_date": "2004-09-27",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18012",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:11921",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -35,5 +56,7 @@
   "construct": "Math1 enhancer-driven GFP",
   "assay": "immunofluorescence (Isl1, NeuroD, Pax2) and Math1/GFP fluorescence",
   "source_quote": "At E11.5, Isl1 is detected in cells that do not express NeuroD in the ventral region of the otic epithelium ( Fig. 4E,F , red cells between two arrows). The earliest expression of Math1/GFP ( Fig. 4A,C , arrowheads indicating Math1/GFP expressing cells), whose expression is limited to the sensory lineage in the inner ear, is also detected within the Isl1 + ventral region of the otocyst ( Fig. 4A,C , the region bracketed by arrows), suggesting that at least some of the Isl1 + ventral epithelial cells represent the epithelial cells for the sensory lineage of the inner ear.",
-  "notes": "Fig. 4A,C,E,F; earliest Math1/GFP+ cells at E11.5 are likely earliest-born saccule hair cell precursors."
+  "notes": "Fig. 4A,C,E,F; earliest Math1/GFP+ cells at E11.5 are likely earliest-born saccule hair cell precursors. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090); RTX-KG2 triple check N/A. Claim-only (semantic_triple: null per DESIGN.md A7 and edge_constraints.yaml: developmental gene/protein expression pattern with no applicable Biolink predicate). Entities: NCBIGene:16392 (Isl1), NCBIGene:18012 (Neurod1/NeuroD), NCBIGene:11921 (Atoh1/Math1); context: NCBITaxon:10090 (Mus musculus), UBERON:0003051 (ear vesicle/otocyst); composite cell_type and transgenic genotype_id left null.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0003051"
 }

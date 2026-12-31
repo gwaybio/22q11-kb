@@ -8,7 +8,18 @@
   "source_date": "2004-09-27",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12576",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +49,7 @@
   "tissue": "primordial organ of Corti (cochlear duct)",
   "assay": "immunofluorescence (Isl1, p27Kip1) and in situ hybridization (Isl1 mRNA)",
   "source_quote": "In the cochlear duct, the expression of Isl1 at E13.5 is down-regulated at the medial region of the ventral portion, while relatively higher expression of Isl1 protein and mRNA was seen in a distinct zone of cells ( Fig. 6D,E , bracket). This zone of cells with relative high expression of Isl1 ( Fig. 6D,E , bracket) coincides with the expression domain of p27 Kip1 ( Fig. 6F , bracket) that marks the primordial organ of Corti before terminal differentiation ( Chen and Segil, 1999 ).",
-  "notes": "Fig. 6D-F; Isl1 expression in SG neurons is concurrently maintained at E13.5."
+  "notes": "Fig. 6D-F; Isl1 expression in SG neurons is concurrently maintained at E13.5. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090); RTX-KG2 triple check N/A. Claim-only (semantic_triple: null per DESIGN.md A7 and edge_constraints.yaml: developmental gene/protein expression pattern with no applicable Biolink predicate). Entities: NCBIGene:16392 (Isl1), NCBIGene:12576 (Cdkn1b/p27Kip1); context: NCBITaxon:10090 (Mus musculus), UBERON:0001855 (cochlear duct of membranous labyrinth); composite assay left ungrounded.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001855"
 }

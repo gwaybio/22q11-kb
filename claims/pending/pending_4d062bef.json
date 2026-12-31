@@ -8,7 +8,28 @@
   "source_date": "2004-09-27",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21333",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:11819",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20378",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +58,7 @@
   "tissue": "ventral cochlear epithelium",
   "assay": "gene expression profiling / in situ hybridization (data not shown)",
   "source_quote": "Interestingly, we have found that several other genes, such as Tac1 ( Bilkei-Gorzo et al., 2002 ), Nr2f2 ( Jonk et al., 1994 ), and Frzb ( Hoang et al., 1996 ; Leyns et al., 1997 ; Wang et al., 1997 ), have a similar initial expression pattern in the cochlea epithelium, distinctively in the entire ventral portion of the cochlear epithelium at E12.5 (data not shown). At later stages, the expression of these genes becomes more restricted and is limited to different regions of the cochlear epithelium (data not shown).",
-  "notes": "Discussion primary observation; strength 2 because reported as data not shown."
+  "notes": "Discussion primary observation; strength 2 because reported as data not shown. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090); RTX-KG2 triple check N/A. Claim-only (semantic_triple: null per DESIGN.md A7 and edge_constraints.yaml: developmental gene/protein expression pattern with no applicable Biolink predicate). Entities: NCBIGene:21333 (Tac1), NCBIGene:11819 (Nr2f2), NCBIGene:20378 (Frzb), NCBIGene:16392 (Isl1); context: NCBITaxon:10090 (Mus musculus), UBERON:0003243 (epithelium of cochlear duct); composite assay left ungrounded.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0003243"
 }

@@ -8,7 +8,18 @@
   "source_date": "2004-09-27",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18012",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +49,7 @@
   "tissue": "otic vesicle",
   "assay": "triple immunofluorescence (Pax2, NeuroD, Isl1)",
   "source_quote": "The expression of NeuroD marks the delaminated vestibular–cochlear ganglion neurons ( Fig. 2F,H,J,L , VCG) and a few neuroblast precursor cells within the otic epithelium ( Fig. 2J , indicated by arrows). Isl1 is also expressed in the delaminated VCG neurons ( Fig. 2G,H,K,L ) and in the neuroblast precursor cells within the otic epithelium ( Fig. 2K,L , arrows).",
-  "notes": "Fig. 2E-L; transverse ventral sections of E9.5 mouse embryos."
+  "notes": "Fig. 2E-L; transverse ventral sections of E9.5 mouse embryos. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090); RTX-KG2 triple check N/A. Claim-only (semantic_triple: null per DESIGN.md A7 and edge_constraints.yaml: developmental gene/protein expression pattern with no applicable Biolink predicate). Entities: NCBIGene:16392 (Isl1), NCBIGene:18012 (Neurod1/NeuroD); context: NCBITaxon:10090 (Mus musculus), UBERON:0003051 (ear vesicle/otic vesicle); composite cell_type left ungrounded.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0003051"
 }
