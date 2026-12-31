@@ -8,7 +8,33 @@
   "source_date": "2025-10-30",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012303",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0033108",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0015980",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:12777",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +45,22 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
-  "genotype_id": null,
+  "tissue_id": "UBERON:0000948",
+  "genotype_id": "MGI:3623881",
   "construct": null,
   "assay_id": null,
   "variant": null,
@@ -43,5 +74,5 @@
   "genotype": "Df1/+ (C57BL/6)",
   "assay": "Affymetrix Clariom D mouse microarray and clusterProfiler GSEA",
   "source_quote": "Interestingly, despite these differences, both HRGs (HRG1-AAD and HRG2-AAD) exhibited downregulation of energy metabolic processes such as mitochondrial respiratory chain complex assembly (GO:0033108) and energy derivation through oxidation of organic compounds (GO:0015980) compared to their pseudo-controls (non-HRG and non-HRG).",
-  "notes": "Comparisons C3 (HRG1-AAD vs non-HRG2 on VitA-Sup) and C4 (HRG2-AAD vs non-HRG1 on VitA-Def); n = 3 E18.5 hearts (including ascending aorta) per group; GSEA filter p < 0.1 and BH-adjusted q < 0.2. Preclinical validated Df1/+ mouse model (small microarray cohort)."
+  "notes": "Comparisons C3 (HRG1-AAD vs non-HRG2 on VitA-Sup) and C4 (HRG2-AAD vs non-HRG1 on VitA-Def); n = 3 E18.5 hearts (including ascending aorta) per group; GSEA filter p < 0.1 and BH-adjusted q < 0.2. Preclinical validated Df1/+ mouse model (small microarray cohort). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and OLS4 (MGI:3623881 verified via khepri lookup-ids; RTX-KG2 TRAPI unavailable 503). Entities: MONDO:0018923, HP:0012303, GO:0033108, GO:0015980, CHEBI:12777; context: NCBITaxon:10090, UBERON:0000948, MGI:3623881; claim-only (GSEA biological process downregulation across maternal genotype-by-diet groups)."
 }

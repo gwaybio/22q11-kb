@@ -8,28 +8,61 @@
   "source_date": "2025-10-30",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:225010",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012303",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:12777",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Lclat1",
+    "subject_id": "NCBIGene:225010",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Abnormal aortic arch morphology",
+    "object_id": "HP:0012303",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
-  "genotype_id": null,
+  "tissue_id": "UBERON:0000948",
+  "genotype_id": "MGI:3623881",
   "construct": null,
   "assay_id": null,
   "variant": null,
@@ -43,5 +76,5 @@
   "genotype": "Df1/+ (C57BL/6)",
   "assay": "Affymetrix Clariom D mouse microarray and TAC LIMMA differential expression analysis",
   "source_quote": "In these, we observed differential gene expression of Sirt5, Pfkm, and Lclat1 in both the diet-based and maternal genotype-based comparisons (Figure 5). Similar to Hdac3 and Ptgds, all of these genes displayed a consistently downregulated expression profile across all comparisons (see Figure 4).",
-  "notes": "n = 3 E18.5 hearts (including ascending aorta) per group; LIMMA DEG threshold p < 0.1 and |FC| > 1.2. Preclinical validated Df1/+ mouse model (exploratory microarray screen)."
+  "notes": "n = 3 E18.5 hearts (including ascending aorta) per group; LIMMA DEG threshold p < 0.1 and |FC| > 1.2. Preclinical validated Df1/+ mouse model (exploratory microarray screen). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and OLS4 (MGI:3623881 verified via khepri lookup-ids; RTX-KG2 TRAPI unavailable 503). Entities: Lclat1=NCBIGene:225010 (Mus musculus), HP:0012303, MONDO:0018923, CHEBI:12777; context: NCBITaxon:10090, UBERON:0000948, MGI:3623881."
 }
