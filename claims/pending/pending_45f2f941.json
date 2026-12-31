@@ -7,7 +7,18 @@
   "source_date": "2016-10-17",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:57082",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "agent_type": "text_mining_agent",
@@ -16,6 +27,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "45f2f941",
@@ -28,5 +44,8 @@
   "cell_line": "HeLa",
   "construct": "GFP-SNAP29",
   "assay": "immunofluorescence and coimmunoprecipitation",
-  "source_quote": "However, we find that KNL1 and SNAP29 colocalize in the cytoplasm of cells overexpressing GFP‐SNAP29 in interphase and they can be coprecipitated (Appendix Fig S6H and I). Overall, recruitment to KTs of KNL1, but not its association to SNAP29, depends on release of SNAP29 from SNARE complexes."
+  "source_quote": "However, we find that KNL1 and SNAP29 colocalize in the cytoplasm of cells overexpressing GFP‐SNAP29 in interphase and they can be coprecipitated (Appendix Fig S6H and I). Overall, recruitment to KTs of KNL1, but not its association to SNAP29, depends on release of SNAP29 from SNARE complexes.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_0030",
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground), Cellosaurus, and EBI OLS4 (UBERON/FBcv). RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Entities: NCBIGene:9342 (SNAP29), NCBIGene:57082 (KNL1); context NCBITaxon:9606, CVCL_0030 (HeLa). Claim-only (semantic_triple: null, DESIGN.md A7): protein-protein colocalization and coimmunoprecipitation has no Protein-Protein interaction predicate in edge_constraints.yaml."
 }
