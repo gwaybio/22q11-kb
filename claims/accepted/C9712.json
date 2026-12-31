@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C9712",
   "resurrected_from": null,
   "source_pmid": "PMID:29886042",
   "source_doi": "DOI:10.1016/S2215-0366(18)30168-8",
@@ -7,28 +7,35 @@
   "source_year": 2018,
   "source_date": "2018-07-01",
   "source_tier": "primary",
-  "status": "pending",
-  "semantic_triple": null,
+  "status": "accepted",
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Seizure",
+    "object_id": "HP:0001250",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001250",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005027",
       "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Disease",
       "identifier": "MONDO:0012020",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0001518",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0001622",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -47,6 +54,11 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -65,11 +77,11 @@
   "assay_id": "OBI:0001274",
   "variant": null,
   "evidence_type": "ECO:0000180",
-  "pending_id": "516c1410",
-  "claim_text": "In the Danish iPSYCH case-cohort, 22q11.2 deletion carriers have lower average gestational age and lower birthweight than the general population, whereas 22q11.2 duplication carriers have gestational age and birthweight at general population levels.",
+  "pending_id": null,
+  "claim_text": "In the Danish iPSYCH population-based cohort, 22q11.2 deletions are strongly associated with epilepsy, whereas reciprocal 22q11.2 duplications are not associated with epilepsy.",
   "claim_type": "phenotype_association",
-  "evidence_strength": 3,
-  "knowledge_level": "observation",
-  "source_quote": "In addition, deletion carriers had lower average gestational age and birthweight, whereas duplication carriers were at population levels (eTable2).",
-  "notes": "Perinatal anthropometric comparison from Danish nationwide register linkage (eTable 2). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO, HPO, NCBITaxon) and OLS4 (OBI:0001274). Claim-only (multi-outcome comparative perinatal claim across deletion and duplication carriers, DESIGN.md A7)."
+  "evidence_strength": 4,
+  "knowledge_level": "statistical_association",
+  "source_quote": "Moreover, the deletion, but not the duplication, was strongly associated with epilepsy (Table 2).",
+  "notes": "Table 2 (population-based cohort univariate Cox regression stratified by sex, ICD-10 G40): 22q11.2 deletion HR = 28.41 (95% CI 10.82-74.58, p = 1.06e-11; 9/2,529 epilepsy cases in Table 1); no duplication carriers in the population cohort had epilepsy (analysis omitted). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO, HPO, NCBITaxon) and OLS4 (OBI:0001274). HP:0001250 (Seizure) normalizes to MONDO:0005027 (epilepsy) via SRI Node Normalizer; RTX-KG2 v1.4 endpoint returned HTTP 404."
 }
