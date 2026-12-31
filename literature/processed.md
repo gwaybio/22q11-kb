@@ -565,3 +565,4 @@
 | Szatkiewicz 2014 | 24776740 | 5 | 2026-12-30 | 5661e812, 40f2bd2e, 12744c6c, e3b80e07, bd8edaac |
 | Rousseau 2011 | 21255467 | 8 | 2026-12-30 | 8efb8aec, 18088677, bd7a0f42, 440d5bfd, 3ac81870, b6b64ec9, 7c359391, c1a51a0b |
 | Canning 2013 | 23349464 | 0 | 2026-12-30 | out of scope (0 claims) |
+| Bennett 2010 | 21145461 | 0 | 2026-12-30 | out of scope (0 claims) |
