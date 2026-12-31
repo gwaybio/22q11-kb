@@ -10,7 +10,38 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005485",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002009",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,21 +52,26 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002437",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "3T brain MRI (T1-weighted MPRAGE)",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "ef72f63b",
   "claim_text": "In individuals with 22q11.2 deletion syndrome, incidental cerebral white matter abnormalities on 3T brain MRI are significantly associated with severe psychotic disorders (schizophrenia, schizoaffective disorder, or major depression with psychotic features), occurring in 3/6 (50%) of subjects with white matter abnormalities versus 6% of those without (P = 0.01).",
@@ -45,5 +81,5 @@
   "knowledge_level": "statistical_association",
   "tissue": "cerebral white matter",
   "source_quote": "Similarly, of the 6 individuals with incidental white matter abnormalities, 3 had diagnoses with psychotic features (50%), significantly greater than those without these abnormalities (6%, P value = .01).",
-  "notes": "There was no overlap (comorbidity) between CSP and white matter abnormalities in the sample, and all 6 subjects with severe psychosis had either CSP (n=3) or white matter abnormalities (n=3). Small psychotic subgroup (n=6), so evidence_strength is graded 2."
+  "notes": "There was no overlap (comorbidity) between CSP and white matter abnormalities in the sample, and all 6 subjects with severe psychosis had either CSP (n=3) or white matter abnormalities (n=3). Small psychotic subgroup (n=6), so evidence_strength is graded 2. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002500 (Abnormal cerebral white matter morphology), MONDO:0005485 (psychotic disorder), MONDO:0005090 (schizophrenia), MONDO:0005487 (schizoaffective disorder), MONDO:0002009 (major depressive disorder), NCBITaxon:9606 (Homo sapiens), UBERON:0002437 (cerebral hemisphere white matter), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null, DESIGN.md A7): within-22q11.2DS subgroup association between cerebral white matter abnormalities and a composite group of severe psychotic disorders (no Phenotype->Disease predicate in edge_constraints.yaml). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

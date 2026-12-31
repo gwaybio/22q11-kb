@@ -10,7 +10,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012443",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007743",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005618",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,21 +47,26 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000955",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "3T brain MRI (T1-weighted MPRAGE)",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "e781f04d",
   "claim_text": "In individuals with 22q11.2 deletion syndrome (N = 58), incidental brain MRI findings show no statistically significant association with non-psychotic psychiatric diagnoses (ADHD, anxiety disorders, or prodromal psychosis) in post hoc multivariate logistic regression.",
@@ -45,5 +76,5 @@
   "knowledge_level": "statistical_association",
   "tissue": "brain",
   "source_quote": "There were no statistically significant associations between other psychiatric diagnoses and incidental findings as determined by post hoc multivariate logistic regression.",
-  "notes": "Negative finding: post hoc multivariate generalized linear models in R tested attention deficit/hyperactivity disorder, anxiety disorders, and prodromal psychosis in addition to severe psychosis (N=58 22q11DS subjects with IQ > 70)."
+  "notes": "Negative finding: post hoc multivariate generalized linear models in R tested attention deficit/hyperactivity disorder, anxiety disorders, and prodromal psychosis in addition to severe psychosis (N=58 22q11DS subjects with IQ > 70). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0012443 (Abnormal brain morphology), MONDO:0007743 (attention deficit-hyperactivity disorder), MONDO:0005618 (anxiety disorder), HP:0000709 (Psychosis), NCBITaxon:9606 (Homo sapiens), UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null, DESIGN.md A7): null statistical association between incidental brain MRI findings and non-psychotic psychiatric diagnoses within 22q11.2DS. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

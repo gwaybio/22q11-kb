@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012443",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,21 +32,26 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000955",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "3T brain MRI (T1-weighted MPRAGE)",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "8a880673",
   "claim_text": "Incidental intracranial findings on 3T brain MRI are over four times more prevalent in individuals with 22q11.2 deletion syndrome (27/58, 46.6%) than in typically developing youths from the Philadelphia Neurodevelopmental Cohort (10.72%; logistic regression adjusted for age, sex, and race, P < 0.0001).",
@@ -45,5 +61,5 @@
   "knowledge_level": "statistical_association",
   "tissue": "brain",
   "source_quote": "Of the 58 subjects with 22q11DS imaged, 27 had incidental findings (47%).",
-  "notes": "Table 2 reports 27/58 (46.6%) and Table 3 reports 46.55% in 22q11DS vs 10.72% in typically developing PNC controls (N=1445, age 8-21, P < 0.0001 after controlling for linear and nonlinear effects of age, sex, and race). 22q11DS cohort included 53 with 3 Mb deletion, 4 with 1.5 Mb deletion, and 1 FISH-confirmed deletion; individuals with IQ < 70 or pervasive developmental disorder were excluded. No significant differences in age (P = 0.8512), sex (P = 0.5990), or race (P = 0.9999) between 22q11DS subjects with and without incidental findings."
+  "notes": "Table 2 reports 27/58 (46.6%) and Table 3 reports 46.55% in 22q11DS vs 10.72% in typically developing PNC controls (N=1445, age 8-21, P < 0.0001 after controlling for linear and nonlinear effects of age, sex, and race). 22q11DS cohort included 53 with 3 Mb deletion, 4 with 1.5 Mb deletion, and 1 FISH-confirmed deletion; individuals with IQ < 70 or pervasive developmental disorder were excluded. No significant differences in age (P = 0.8512), sex (P = 0.5990), or race (P = 0.9999) between 22q11DS subjects with and without incidental findings. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0012443 (Abnormal brain morphology), NCBITaxon:9606 (Homo sapiens), UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null, DESIGN.md A7): composite aggregate prevalence across heterogeneous incidental intracranial MRI findings. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
