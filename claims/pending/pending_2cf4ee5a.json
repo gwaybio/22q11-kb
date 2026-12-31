@@ -9,7 +9,18 @@
   "source_year": 2020,
   "source_date": "2020-01-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17823",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +32,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +47,6 @@
   "claim_type": "clinical_outcome",
   "knowledge_level": "statistical_association",
   "source_quote": "Antipsychotics, antiepileptics, antidepressants, thyroid disease medications (e.g., thyroxine), and calcitriol were significantly more prevalent in 22q11.2DS, across all age groups (Table 1).",
-  "notes": "ATC level 3 comparisons (Table 1; 22q11.2DS n=99, 127, 36 for ages 17-24, 25-44, 45-64 respectively vs CHMS). In the printed PDF, this sentence spans a page break interrupted by Fig. 1."
+  "notes": "ATC level 3 comparisons (Table 1; 22q11.2DS n=99, 127, 36 for ages 17-24, 25-44, 45-64 respectively vs CHMS). In the printed PDF, this sentence spans a page break interrupted by Fig. 1. Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer (MONDO/HP/CHEBI/NCBITaxon); claim-only (semantic_triple: null per DESIGN.md A7).",
+  "organism_id": "NCBITaxon:9606"
 }
