@@ -8,7 +8,43 @@
   "source_date": "2011-02-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4838",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8320",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7044",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2019",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007369",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0001841",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_9773",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +55,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +74,8 @@
   "cell_type": "human embryonic stem cell",
   "assay": "GREAT genomic region ontology enrichment analysis",
   "source_quote": "Class I elements showed association with genes expressed in the epiblast, whose mouse homologues exhibit knockout phenotypes with defects in pre- and periimplantation development (Fig. 2d). In contrast, class II elements are linked to genes expressed at, and essential for, gastrulation, germlayer formation, neurulation and early somitogenesis (including NODAL, EOMES, LEFTY2, EN1, as well as FOX, SOX and WNT family members) (Fig. 2e).",
-  "notes": "Source text spelling 'periimplantation' and 'germlayer' preserved verbatim in quote."
+  "notes": "Source text spelling 'periimplantation' and 'germlayer' preserved verbatim in quote. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground), Cellosaurus API, and EBI OLS4 (CL/OBI/GO); RTX-KG2 check N/A (claim-only, semantic_triple: null per DESIGN.md A7). Entities: NCBIGene:4838 (NODAL), NCBIGene:8320 (EOMES), NCBIGene:7044 (LEFTY2), NCBIGene:2019 (EN1), GO:0007369 (gastrulation), GO:0001841 (neural tube formation), CVCL_9773 (WA09/H9); context: NCBITaxon:9606, CVCL_9773, CL:0002322; assay_id left null (GREAT enrichment analysis). Claim-only: ontology enrichment association.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_9773",
+  "cell_type_id": "CL:0002322"
 }

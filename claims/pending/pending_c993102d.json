@@ -8,7 +8,18 @@
   "source_date": "2011-02-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007399",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_9773",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +49,9 @@
   "cell_type": "neuroectodermal sphere cell",
   "assay": "RNA-seq",
   "source_quote": "GREAT annotation of class II→I elements showed association with genes expressed in neuroectoderm and related to abnormalities in nervous system development (Supplementary Fig. 11 and Supplementary Data 4). In agreement, hNEC RNA-seq transcriptome analysis revealed significant upregulation of class-II→I-associated genes upon differentiation, whereas expression of the remaining class-II-associated genes was persistently low (Fig. 3f).",
-  "notes": "Accompanied by diminished H3K27me3 and induced H3K4me3 at class-II→I-associated TSS in hNECs (Supplementary Fig. 8b, d)."
+  "notes": "Accompanied by diminished H3K27me3 and induced H3K4me3 at class-II→I-associated TSS in hNECs (Supplementary Fig. 8b, d). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground), Cellosaurus API, and EBI OLS4 (CL/OBI/GO); RTX-KG2 check N/A (claim-only, semantic_triple: null per DESIGN.md A7). Entities: GO:0007399 (nervous system development), CVCL_9773 (WA09/H9); context: NCBITaxon:9606, CVCL_9773, CL:0000133 (neurectodermal cell), OBI:0001271 (transcription profiling by RNA sequencing assay). Claim-only: genome-wide expression and ontology enrichment comparison.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_9773",
+  "cell_type_id": "CL:0000133",
+  "assay_id": "OBI:0001271"
 }

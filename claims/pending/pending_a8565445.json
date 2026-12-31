@@ -8,7 +8,18 @@
   "source_date": "2011-02-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_9773",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006357",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +49,8 @@
   "cell_type": "human embryonic stem cell",
   "assay": "RNA-seq and ChIP-seq",
   "source_quote": "Class-I-associated gene expression was significantly higher than expression of all genes, or of class-II-associated genes, which were poorly expressed (Fig. 2c). In agreement, class-II-associated TSS were enriched for both H3K27me3 and H3K4me3, whereas class-I-associated TSS were marked by high H3K4me3 levels (Supplementary Fig. 8a, c).",
-  "notes": "Each enhancer was assigned to its closest Ensembl TSS within 100 kb; significance assessed by two-sample one-sided Wilcoxon test."
+  "notes": "Each enhancer was assigned to its closest Ensembl TSS within 100 kb; significance assessed by two-sample one-sided Wilcoxon test. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground), Cellosaurus API, and EBI OLS4 (CL/OBI/GO); RTX-KG2 check N/A (claim-only, semantic_triple: null per DESIGN.md A7). Entities: CVCL_9773 (WA09/H9), GO:0006357 (regulation of transcription by RNA polymerase II); context: NCBITaxon:9606, CVCL_9773, CL:0002322; assay_id left null (combined RNA-seq and ChIP-seq). Claim-only: genome-wide statistical comparison of enhancer-associated gene expression and TSS chromatin marks.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_9773",
+  "cell_type_id": "CL:0002322"
 }

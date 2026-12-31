@@ -8,7 +8,33 @@
   "source_date": "2011-02-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6657",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:3280",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:928",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:3720",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_9773",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +45,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +64,8 @@
   "cell_type": "neuroectodermal sphere cell",
   "assay": "lentiviral GFP enhancer reporter assay",
   "source_quote": "To examine if upon differentiation class II→I elements acquire the ability to drive gene expression, we infected hESCs with lentiviruses encoding a green fluorescent protein (GFP) reporter under the control of select class II→I (for example, SOX2, HES1), class I (for example, CD9, JARID2) and class II elements (for example, EOMES, MYF5) and monitored GFP fluorescence at day 1, 5 and 7 of differentiation to hNECs (Supplementary Table 1 and Supplementary Fig. 12). Class II→I reporters showed low, if any, fluorescence levels in hESCs, but were induced at day 5 of differentiation, whereas class I reporters displayed a reverse pattern.",
-  "notes": "Enhancers were cloned into the Sin-minTK-eGFP lentiviral reporter vector upstream of a minimal TK promoter."
+  "notes": "Enhancers were cloned into the Sin-minTK-eGFP lentiviral reporter vector upstream of a minimal TK promoter. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground), Cellosaurus API, and EBI OLS4 (CL/OBI/GO); RTX-KG2 check N/A (claim-only, semantic_triple: null per DESIGN.md A7). Entities: NCBIGene:6657 (SOX2), NCBIGene:3280 (HES1), NCBIGene:928 (CD9), NCBIGene:3720 (JARID2), CVCL_9773 (WA09/H9); context: NCBITaxon:9606, CVCL_9773, CL:0000133; assay_id left null (lentiviral GFP enhancer reporter assay). Claim-only: enhancer reporter kinetics across differentiation.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_9773",
+  "cell_type_id": "CL:0000133"
 }

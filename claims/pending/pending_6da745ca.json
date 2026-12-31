@@ -8,7 +8,33 @@
   "source_date": "2011-02-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5430",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:79923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5460",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006357",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_9773",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +45,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +64,8 @@
   "cell_type": "neuroectodermal sphere cell",
   "assay": "ChIP-qPCR and RT-qPCR",
   "source_quote": "We further showed that class II→I elements acquired RNA POL2 enrichment in hNECs, whereas hESC-specific active enhancers showed diminished RNA POL2 binding (Supplementary Fig. 10a). In agreement with a report documenting short bidirectional transcripts originating from enhancers20, we detected an increased level of bidirectional transcription from class II→I elements upon differentiation to hNECs, whereas transcripts originating from NANOG and OCT4 enhancers were downregulated (Supplementary Fig. 10b, c).",
-  "notes": "Inline citation '20' preserved verbatim from PMC4445674 text."
+  "notes": "Inline citation '20' preserved verbatim from PMC4445674 text. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground), Cellosaurus API, and EBI OLS4 (CL/OBI/GO); RTX-KG2 check N/A (claim-only, semantic_triple: null per DESIGN.md A7). Entities: NCBIGene:5430 (POLR2A), NCBIGene:79923 (NANOG), NCBIGene:5460 (POU5F1/OCT4), GO:0006357 (regulation of transcription by RNA polymerase II), CVCL_9773 (WA09/H9); context: NCBITaxon:9606, CVCL_9773, CL:0000133; assay_id left null (combined ChIP-qPCR and RT-qPCR). Claim-only: differentiation-associated Pol II binding and eRNA transcription.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_9773",
+  "cell_type_id": "CL:0000133"
 }
