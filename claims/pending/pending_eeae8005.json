@@ -13,7 +13,28 @@
   "source_date": "2017-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:291",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:292",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:293",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0022904",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,6 +46,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +58,7 @@
   "organism": "human",
   "cell_line": "HEK293 Flp-In",
   "assay": "SILAC-based quantitative affinity purification mass spectrometry (LC-MS/MS)",
-  "notes": "CNAP-ANT1 and CNAP-ANT2 SILAC proteomics (Figure 3B-E, Supplemental Figure S1, Supplemental Table S1). Direct heavy/light comparison showed neither isoform had overtly unique interactors in HEK293 Flp-In cells, though ANT1 had modestly higher affinity for OXPHOS proteins."
+  "notes": "CNAP-ANT1 and CNAP-ANT2 SILAC proteomics (Figure 3B-E, Supplemental Figure S1, Supplemental Table S1). Direct heavy/light comparison showed neither isoform had overtly unique interactors in HEK293 Flp-In cells, though ANT1 had modestly higher affinity for OXPHOS proteins. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:9606) and Cellosaurus (CVCL_U421, Flp-In-293); RTX-KG2 check N/A (claim-only, semantic_triple: null). Claim-only (DESIGN.md A7): comparative SILAC interactome overlap across ANT isoforms and respiratory complexes I-IV; no matching predicate in edge_constraints.yaml.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_U421"
 }

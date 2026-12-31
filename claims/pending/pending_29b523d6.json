@@ -13,7 +13,23 @@
   "source_date": "2017-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:292",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1327",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:189512",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,6 +41,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +53,7 @@
   "organism": "human",
   "cell_line": "HEK293 Flp-In",
   "assay": "coimmunoprecipitation and immunoblotting",
-  "notes": "Endogenous COX4 IP (150 ug mitochondrial extract in 1.25% digitonin) also pulled down NDUFB6 (complex I) and UQCRC2 (complex III) but not SDHA (complex II) or GRP75 (Figure 5F)."
+  "notes": "Endogenous COX4 IP (150 ug mitochondrial extract in 1.25% digitonin) also pulled down NDUFB6 (complex I) and UQCRC2 (complex III) but not SDHA (complex II) or GRP75 (Figure 5F). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:9606) and Cellosaurus (CVCL_U421, Flp-In-293); RTX-KG2 check N/A (claim-only, semantic_triple: null). Claim-only (DESIGN.md A7): endogenous ANT2-COX4 coimmunoprecipitation preserved with carboxyatractyloside; no Protein-Protein physical interaction predicate in edge_constraints.yaml.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_U421"
 }
