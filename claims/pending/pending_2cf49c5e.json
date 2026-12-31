@@ -16,7 +16,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O95721",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q9Y2V7",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:57511",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,12 +46,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Saccharomyces cerevisiae",
+  "organism_id": "NCBITaxon:4932",
   "construct": "Gal4 AD-human COG6 and Gal4 BD-human SNAP29 cytoplasmic domain",
   "assay": "directed yeast two-hybrid screen",
-  "notes": "In Table 1, SNAP29 showed positive growth on -HIS selection (H+) specifically with COG6 and was negative with COG1-5, COG7, and COG8; interaction was validated by native co-immunoprecipitation (Supplementary Figure S2)."
+  "assay_id": "OBI:0001679",
+  "notes": "In Table 1, SNAP29 showed positive growth on -HIS selection (H+) specifically with COG6 and was negative with COG1-5, COG7, and COG8; interaction was validated by native co-immunoprecipitation (Supplementary Figure S2). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606), UniProtKB (reviewed Swiss-Prot), and EBI OLS4: UniProtKB:O95721 / NCBIGene:9342 (SNAP29), UniProtKB:Q9Y2V7 / NCBIGene:57511 (COG6); context NCBITaxon:4932 (Saccharomyces cerevisiae), OBI:0001679 (yeast 2-hybrid assay). Claim-only (semantic_triple: null, DESIGN.md A7): physical protein-protein interaction has no Protein-Protein predicate in edge_constraints.yaml. RTX-KG2 check unavailable (literature.rtx_kg2 module absent; TRAPI endpoint returned HTTP 404)."
 }
