@@ -1,10 +1,10 @@
 {
-  "claim_id": null,
-  "pending_id": "dbeedeaf",
+  "claim_id": "C11904",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Phenotype-genotype analysis in 22q11.2 deletion patients shows an association between significant developmental delay and deletion of the distal part of the common 22q11.2 deletion region.",
+  "claim_text": "Phenotype-genotype analysis in 22q11.2 deletion patients shows an association between choanal atresia and deletion of the distal 22q11.2 region adjacent to the common deletion region.",
   "claim_type": "genetic_association",
-  "evidence_strength": 3,
+  "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "source_pmid": "PMID:15831592",
   "source_doi": "DOI:10.1136/jmg.2004.030619",
@@ -12,29 +12,34 @@
   "source_year": 2005,
   "source_date": "2005-11-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
-      "identifier": "MONDO:0018923",
+      "identifier": "MONDO:0012740",
       "edge_type": "HAS_SUBJECT"
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0001263",
+      "identifier": "HP:0000453",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
       "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "Full text unavailable, extracted from abstract. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0001263, NCBITaxon:9606, OBI:0003094); RTX-KG2 TRAPI unavailable (HTTP 404).",
+  "notes": "Full text unavailable, extracted from abstract. Strength 2 due to small number of atypical distal deletion cases (n=3) and abstract-only extraction. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0012740, HP:0000453, MONDO:0018923, NCBITaxon:9606, OBI:0003094); RTX-KG2 TRAPI unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "semantic_triple": {
-    "subject": "22q11.2 deletion syndrome",
-    "subject_id": "MONDO:0018923",
+    "subject": "chromosome 22q11.2 deletion syndrome, distal",
+    "subject_id": "MONDO:0012740",
     "predicate": "HAS_PHENOTYPE",
-    "object": "Global developmental delay",
-    "object_id": "HP:0001263",
+    "object": "Choanal atresia",
+    "object_id": "HP:0000453",
     "result_polarity": "positive"
   },
   "source_quote": "Further phenotype-genotype analysis disclosed association of significant developmental delay with the distal part of the common deletion region, and choanal atresia and atypical CHDs with the adjacent distal deletion region.",
@@ -49,6 +54,11 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",

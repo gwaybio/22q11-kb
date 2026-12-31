@@ -1,10 +1,10 @@
 {
-  "claim_id": null,
-  "pending_id": "2d59479d",
+  "claim_id": "C11897",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Atypical distal 22q11.2 deletions were detected in 5% (3/63) of patients with a mildly suggestive, atypical phenotype, whereas none were detected in patients with mental retardation of unknown origin or in healthy controls.",
-  "claim_type": "genetic_association",
-  "evidence_strength": 2,
+  "claim_text": "In a cohort of 350 patients assessed with 10 22q11.2 LCR22-spanning FISH probes, common 3 Mb or nested 1.5 Mb 22q11.2 deletions were detected in 78.6% of patients with a typical velocardiofacial syndrome (VCFS) phenotype, with no atypical 22q11.2 deletions observed.",
+  "claim_type": "clinical_outcome",
+  "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "source_pmid": "PMID:15831592",
   "source_doi": "DOI:10.1136/jmg.2004.030619",
@@ -12,25 +12,20 @@
   "source_year": 2005,
   "source_date": "2005-11-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
-    {
-      "label": "Disease",
-      "identifier": "MONDO:0012740",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0001249",
-      "edge_type": "HAS_OBJECT"
-    },
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
       "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008644",
+      "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "Full text unavailable, extracted from abstract. Strength 2 due to small number of atypical distal deletion cases (3/63) and abstract-only extraction. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0012740, HP:0001249, MONDO:0018923, NCBITaxon:9606); assay_id left null (composite FISH + qPCR); claim-only (cohort detection yield with non-specific atypical phenotype and null finding in intellectual disability of unknown origin); RTX-KG2 TRAPI unavailable (HTTP 404).",
+  "notes": "Full text unavailable, extracted from abstract. Cohort total n=350 assessed with 10 LCR22-spanning FISH probes. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, MONDO:0008644, NCBITaxon:9606, OBI:0003094); claim-only (diagnostic yield observation; no Disease->Disease predicate); mechanical fix claim_type genetic_association->clinical_outcome since only Disease nodes apply; RTX-KG2 TRAPI unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -47,6 +42,11 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -62,7 +62,7 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay": "fluorescent in situ hybridisation (FISH) and quantitative PCR",
-  "assay_id": null,
+  "assay": "fluorescent in situ hybridisation (FISH)",
+  "assay_id": "OBI:0003094",
   "variant": null
 }
