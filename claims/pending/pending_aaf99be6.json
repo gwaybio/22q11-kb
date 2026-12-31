@@ -8,11 +8,28 @@
   "source_date": "2010-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6336",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "EFO:0004462",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "SCN10A",
+    "subject_id": "NCBIGene:6336",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "PR interval",
+    "object_id": "EFO:0004462"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
@@ -23,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "aaf99be6",
@@ -31,5 +53,6 @@
   "evidence_strength": 4,
   "evidence_type": "ECO:0000180",
   "source_quote": "In this region we detected two association signals, one covering SCN10A (rs6800541, P = 2.1×10-74) and the other SCN5A (rs11708996, P = 6.0×10-26) (Figure 2 and Table 2).",
-  "notes": "CHARGE Consortium 7-cohort GWAS meta-analysis (N = 28,517 European-ancestry participants; no heterogeneity I2 p > 0.05). Nonsynonymous SCN10A variants rs6795970 (V1073A, r2 = 0.933) and rs12632942 (L1092P, r2 = 0.220) are in LD with rs6800541."
+  "notes": "CHARGE Consortium 7-cohort GWAS meta-analysis (N = 28,517 European-ancestry participants; no heterogeneity I2 p > 0.05). Nonsynonymous SCN10A variants rs6795970 (V1073A, r2 = 0.933) and rs12632942 (L1092P, r2 = 0.220) are in LD with rs6800541. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBITaxon:9606).",
+  "organism_id": "NCBITaxon:9606"
 }
