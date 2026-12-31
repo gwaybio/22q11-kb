@@ -10,7 +10,18 @@
   "source_date": "2014-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005084",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +32,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +47,6 @@
   "claim_text": "More than half (54%) of children with 22q11.2 deletion syndrome meet diagnostic criteria for one or more DSM-IV-TR psychiatric disorders, compared with 10% of their sibling controls (P < 0.001).",
   "source_quote": "More than half (54%) of the children with 22q11.2DS met diagnostic criteria for one or more DSM-IV-TR psychiatric disorders, compared with 10% of the siblings, P<0.001 (Table 2).",
   "assay": "Child and Adolescent Psychiatric Assessment (CAPA) with DSM-IV-TR diagnosis",
-  "notes": "UK ECHO study cohort: n = 80 children with 22q11.2DS (aged 6.6-14.1 years, mean 10.2, s.d. = 2.1) vs n = 39 sibling controls (aged 6.3-14.3 years, mean 10.9, s.d. = 2.0)."
+  "notes": "UK ECHO study cohort: n = 80 children with 22q11.2DS (aged 6.6-14.1 years, mean 10.2, s.d. = 2.1) vs n = 39 sibling controls (aged 6.3-14.3 years, mean 10.9, s.d. = 2.0). Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as an aggregate composite DSM-IV-TR psychiatric disorder prevalence outcome (Disease-level umbrella). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005084 (mental disorder), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }
