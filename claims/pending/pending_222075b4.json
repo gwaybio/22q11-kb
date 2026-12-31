@@ -8,7 +8,23 @@
   "source_date": "2008-07-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1482",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18091",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_Y481",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,10 +50,14 @@
   "evidence_strength": 2,
   "evidence_type": "ECO:0000178",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "cell_line": "E14Tg2A.4",
+  "cell_line_id": "CVCL_Y481",
   "cell_type": "cardiomyocyte",
+  "cell_type_id": "CL:0000746",
   "construct": "RP11-88L12 NKX2-5-EmGFP",
   "assay": "quantitative PCR",
+  "assay_id": "OBI:0000893",
   "source_quote": "Quantitative PCR analysis of the E14-NKX2-5-EmGFP cells and wild type E14 cells for NKX2-5 RNA levels during cardiomyocyte formation showed that the reporter does not affect NKX2-5 RNA levels. NKX2-5 mRNA levels started to increase at day 4 and were highest at days 5\u20136.",
-  "notes": "Fig. 2C; differentiation timecourse and qPCR analysis (normalized to beta actin) were performed in duplicate with technical triplicates from pooled embryoid body samples."
+  "notes": "Fig. 2C; differentiation timecourse and qPCR analysis (normalized to beta actin) were performed in duplicate with technical triplicates from pooled embryoid body samples. Grounding (2026-12-30): SRI Name Resolver/Node Normalizer NCBIGene:1482 (human NKX2-5 BAC), NCBIGene:18091 (mouse Nkx2-5), Cellosaurus CVCL_Y481 (ES-E14TG2a.4), OLS4 CL:0000746 (cardiac muscle cell), OBI:0000893 (real time PCR assay), NCBITaxon:10090 (mouse); claim-only model_validation (semantic_triple: null); RTX-KG2 N/A (no triple)."
 }

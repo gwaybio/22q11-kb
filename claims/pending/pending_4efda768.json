@@ -8,7 +8,28 @@
   "source_date": "2008-07-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1482",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18091",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P42212",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_Y481",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,10 +55,14 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "cell_line": "E14Tg2A.4",
+  "cell_line_id": "CVCL_Y481",
   "tissue": "heart and foregut",
+  "tissue_id": null,
   "construct": "RP11-88L12 NKX2-5-EmGFP",
   "assay": "whole-embryo fluorescence microscopy",
+  "assay_id": "OBI:0003855",
   "source_quote": "Representative chimeric embryos (Fig. 4) show that EmGFP is strongly localized to the developing heart tube in e9.5\u201310 embryos and is present in the heart and foregut by e13.5\u201314, consistent with reported expression patterns of NKX2-5 [22]\u2013[24]. In addition, we observed very weak EmGFP signals within the nasal placodes.",
-  "notes": "3/14 chimeric embryos recovered at E9.5-10 and 2/3 at E12.5-13 were positive for cardiac EmGFP expression (note minor internal text discrepancy: Results states e13.5-14 whereas Fig. 4 legend and Methods state e12.5-13)."
+  "notes": "3/14 chimeric embryos recovered at E9.5-10 and 2/3 at E12.5-13 were positive for cardiac EmGFP expression (note minor internal text discrepancy: Results states e13.5-14 whereas Fig. 4 legend and Methods state e12.5-13). Grounding (2026-12-30): SRI Name Resolver/Node Normalizer NCBIGene:1482 (human NKX2-5 BAC), NCBIGene:18091 (mouse Nkx2-5), UniProtKB:P42212 (GFP/EmGFP), Cellosaurus CVCL_Y481 (ES-E14TG2a.4), OBI:0003855 (fluorescence microscopy assay), NCBITaxon:10090 (mouse); tissue_id left null for multi-tissue string 'heart and foregut' (UBERON:0000948 heart, UBERON:0001041 foregut); claim-only model_validation (semantic_triple: null); RTX-KG2 N/A (no triple)."
 }
