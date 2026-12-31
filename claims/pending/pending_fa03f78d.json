@@ -8,28 +8,71 @@
   "source_date": "2020-09-28",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012740",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001643",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8216",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8940",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:27156",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Patent ductus arteriosus",
+    "object_id": "HP:0001643",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +86,5 @@
   "knowledge_level": "observation",
   "assay": "echocardiography; MLPA (SALSA MLPA P250-A1 DiGeorge Kit)",
   "source_quote": "When the patients' data was further analysed, the first patient (S1) was a 3-week-old baby girl diagnosed with patent ductus arteriosus. The MLPA assay showed deletions in the typically deleted regions (TDR): LZTR1 (LCR C-D) and TOP3B (LCR D-E) and RTDR1 (LCR D-E).",
-  "notes": "Single case (S1) from n = 42 Malaysian CHD cohort; Discussion clarifies that classical proximal TDR candidate genes were not deleted in S1."
+  "notes": "Single case (S1) from n = 42 Malaysian CHD cohort; Discussion clarifies that classical proximal TDR candidate genes were not deleted in S1. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and OLS4 (MONDO:0018923, MONDO:0012740, HP:0001643, NCBIGene:8216 [LZTR1], NCBIGene:8940 [TOP3B], NCBIGene:27156 [RSPH14/RTDR1], NCBITaxon:9606, UBERON:0000178); RTX-KG2 TRAPI check unavailable (no literature.rtx_kg2 module)."
 }
