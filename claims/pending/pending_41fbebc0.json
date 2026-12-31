@@ -14,9 +14,31 @@
   "source_tier": "primary",
   "source_quote": "Our sequence analysis unambiguously demonstrates that our gene 6 represents the gene encoding the ubiquitously expressed GGT. This demonstration confirms our previous observations that this gene is located on chromosome 22, distal to the BCR gene and is physically linked to a non-functional BCR gene segment (Heisterkamp and Groffen, 1988).",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "GGT1",
+    "subject_id": "NCBIGene:2678",
+    "predicate": "ENCODES",
+    "object": "Glutathione hydrolase 1 proenzyme",
+    "object_id": "UniProtKB:P19440"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2678",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P19440",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:613",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,11 +47,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "knowledge_assertion",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "double-stranded DNA sequencing",
-  "notes": "Confirms Heisterkamp and Groffen (1988, PMID:2901712) mapping of the active human GGT gene (gene 6 / GGT1) on chromosome 22 distal to BCR."
+  "assay_id": "OBI:0000626",
+  "notes": "Confirms Heisterkamp and Groffen (1988, PMID:2901712) mapping of the active human GGT gene (gene 6 / GGT1) on chromosome 22 distal to BCR. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer, UniProtKB (P19440), and OLS4 (OBI): NCBIGene:2678 (GGT1) ENCODES UniProtKB:P19440; linked locus BCR = NCBIGene:613; RTX-KG2 TRAPI v1.4/v1.5 returned HTTP 404."
 }
