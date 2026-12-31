@@ -8,9 +8,27 @@
   "source_date": "2011-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "snap29",
+    "subject_id": "NCBIGene:553460",
+    "predicate": "HOMOLOGOUS_TO",
+    "object": "SNAP29",
+    "object_id": "NCBIGene:9342",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:553460",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +37,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-31",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Danio rerio",
+  "organism_id": "NCBITaxon:7955",
   "pending_id": "d812d906",
   "claim_text": "Zebrafish (Danio rerio) carries a single ortholog of human SNAP29 (snap29) on chromosome 8, sharing 52% amino acid sequence identity with human SNAP29 and conserved chromosomal synteny.",
   "claim_type": "molecular_function",
@@ -31,5 +55,5 @@
   "evidence_type": "ECO:0000044",
   "source_quote": "Surveying the zebrafish genome database revealed the presence of one SNAP29-related gene, snap29, on chromosome 8. This gene product had 52% identity with the human gene product at the protein level, and cladogram and syntenic analyses suggested that zebrafish snap29 is the ortholog of human SNAP29 (Fig. 1C).",
   "assay": "Ensembl genomic survey, ClustalW protein sequence alignment, Neighbor-Joining phylogenetic cladogram, and syntenic analysis",
-  "notes": "Cross-validated by sequence alignment (52% protein identity between D. rerio XP_700124.3 and H. sapiens NP_004773.1), Neighbor-Joining cladogram (1000 bootstraps), and Ensembl Zv9/GRCh37 synteny."
+  "notes": "Cross-validated by sequence alignment (52% protein identity between D. rerio XP_700124.3 and H. sapiens NP_004773.1), Neighbor-Joining cladogram (1000 bootstraps), and Ensembl Zv9/GRCh37 synteny. Grounded 2026-12-31 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxa NCBITaxon:7955 and NCBITaxon:9606): NCBIGene:553460 (snap29, Danio rerio) HOMOLOGOUS_TO NCBIGene:9342 (SNAP29, Homo sapiens); context NCBITaxon:7955 (Danio rerio), assay_id null (compound genomic/phylogenetic/syntenic analysis). RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }
