@@ -471,3 +471,4 @@
 | Furuta 1998 | 9851982 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Habets 2002 | 12023302 | 12 | 2026-12-30 | 08ee57dd, bd3fdd1c, 9e0a1e4d, de217bd0, a3d629e4, 9fa5e7c9, c642efc5, cd608727, e603fc3b, 06fe28db, 20ccd3d7, 369c256a |
 | Bakrania 2008 | 18252212 | 10 | 2026-12-30 | pending_48df87f1,pending_e7b9a888,pending_ba85ed47,pending_15773371,pending_e9f68ac9,pending_0526afd9,pending_8784fc80,pending_28c49f7e,pending_cb66878c,pending_526baaa0 |
+| Gross 2005 | 15755805 | 10 | 2026-12-30 | pending_a818945c, pending_9052836e, pending_6aebb449, pending_b9e072f6, pending_f4ab297a, pending_bcc161bb, pending_cc015d59, pending_8d315be4, pending_b2e0899b, pending_ab4f4540 |
