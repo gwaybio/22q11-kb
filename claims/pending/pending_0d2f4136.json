@@ -8,9 +8,27 @@
   "source_date": "2017-05-09",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Crkl",
+    "subject_id": "NCBIGene:12929",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "embryonic growth retardation",
+    "object_id": "MP:0003984",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12929",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003984",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +37,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,6 +53,7 @@
   "knowledge_level": "observation",
   "source_quote": "Here we show that Crkl mutant embryos exhibit gene dosage-dependent growth restriction, and homozygous mutants exhibit upper GU defects at a microdissection-detectable rate of 23%.",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "Crkl mutant",
-  "notes": "Full text unavailable, extracted from abstract. PMC5441740 XML is publisher-restricted, Europe PMC fullTextXML returned HTTP 500, and PMC/Europe PMC web endpoints are gated by anti-bot/reCAPTCHA challenges; no local PDF available. Evidence strength capped at 3."
+  "notes": "Full text unavailable, extracted from abstract. PMC5441740 XML is publisher-restricted, Europe PMC fullTextXML returned HTTP 500, and PMC/Europe PMC web endpoints are gated by anti-bot/reCAPTCHA challenges; no local PDF available. Evidence strength capped at 3. [Grounder 2026-12-30: SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090), EBI OLS4 (MP); genotype_id left null (exact MGI allele not specified in abstract); RTX-KG2 helper unavailable.]"
 }
