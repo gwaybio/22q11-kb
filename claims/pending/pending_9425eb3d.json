@@ -8,27 +8,65 @@
   "source_date": "2017-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "haloperidol",
+    "subject_id": "CHEBI:5613",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:5613",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002910",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002206",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "agent_type": "text_mining_agent",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "9425eb3d",
-  "claim_text": "In Df(16)1/+ 22q11.2 deletion syndrome model mice, auditory thalamocortical projections exhibit abnormal sensitivity to haloperidol (1 µM) beginning at 3 months of age, and haloperidol rescues the evoked TC EPSC deficit in older mutant mice, whereas younger mutant mice are insensitive to haloperidol.",
+  "claim_text": "In Df(16)1/+ 22q11.2 deletion syndrome model mice, auditory thalamocortical projections exhibit abnormal sensitivity to haloperidol (1 \u00b5M) beginning at 3 months of age, and haloperidol rescues the evoked TC EPSC deficit in older mutant mice, whereas younger mutant mice are insensitive to haloperidol.",
   "claim_type": "drug_response",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "We determined that ΔH was significantly higher in Df(16)1/+ mice than in WT littermates but only beginning at 3 months of age (Fig. 1f–h). In older mice, a similar intensity of thalamic stimulation (see Online Methods) evoked substantially smaller TC EPSCs in Df(16)1/+ mice compared to WT controls, and haloperidol rescued that deficit (Fig. 1g).",
+  "source_quote": "We determined that \u0394H was significantly higher in Df(16)1/+ mice than in WT littermates but only beginning at 3 months of age (Fig. 1f\u2013h). In older mice, a similar intensity of thalamic stimulation (see Online Methods) evoked substantially smaller TC EPSCs in Df(16)1/+ mice compared to WT controls, and haloperidol rescued that deficit (Fig. 1g).",
   "organism": "mouse",
   "genotype": "Df(16)1/+",
   "tissue": "auditory cortex",
   "cell_type": "layer 3/4 pyramidal neuron",
-  "assay": "whole-cell voltage-clamp electrophysiology"
+  "assay": "whole-cell voltage-clamp electrophysiology",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001393",
+  "cell_type_id": "CL:0000598",
+  "assay_id": "OBI:0002178",
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090/NCBITaxon:9606), Cellosaurus, and 22q11-kb CURIE conventions."
 }

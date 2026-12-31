@@ -10,13 +10,34 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:723844",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13489",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P61168",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "agent_type": "text_mining_agent",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "c1d89759",
@@ -25,9 +46,12 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "Their Drd2 RNA levels were inversely correlated with miR-338-3p levels in the auditory thalamus (Fig. 4e). Moreover, Drd2 protein levels were elevated in the MGv but not in the cortex or hippocampus of miR-338+/− or miR-338−/− mice (Fig. 4f), further indicating that miR-338-3p regulates Drd2 expression in the auditory thalamus.",
+  "source_quote": "Their Drd2 RNA levels were inversely correlated with miR-338-3p levels in the auditory thalamus (Fig. 4e). Moreover, Drd2 protein levels were elevated in the MGv but not in the cortex or hippocampus of miR-338+/\u2212 or miR-338\u2212/\u2212 mice (Fig. 4f), further indicating that miR-338-3p regulates Drd2 expression in the auditory thalamus.",
   "organism": "mouse",
   "genotype": "miR-338+/-; miR-338-/-",
   "tissue": "ventral medial geniculate nucleus",
-  "assay": "quantitative RT-PCR; Western blotting"
+  "assay": "quantitative RT-PCR; Western blotting",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002985",
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090/NCBITaxon:9606), Cellosaurus, and 22q11-kb CURIE conventions."
 }

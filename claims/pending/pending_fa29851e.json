@@ -8,15 +8,48 @@
   "source_date": "2017-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Dgcr8",
+    "subject_id": "NCBIGene:94223",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "decreased prepulse inhibition",
+    "object_id": "MP:0009142",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:94223",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009142",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13489",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "agent_type": "text_mining_agent",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "fa29851e",
@@ -25,9 +58,12 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "Drd2 mRNA levels were also elevated in the thalamus of only the older Dgcr8+/− mice (Fig. 1l). Furthermore, PPI, a measure of sensorimotor gating that is typically reduced in schizophrenic patients37, 38, was deficient in older but not younger Dgcr8+/− mice (Fig. 1m,n).",
+  "source_quote": "Drd2 mRNA levels were also elevated in the thalamus of only the older Dgcr8+/\u2212 mice (Fig. 1l). Furthermore, PPI, a measure of sensorimotor gating that is typically reduced in schizophrenic patients37, 38, was deficient in older but not younger Dgcr8+/\u2212 mice (Fig. 1m,n).",
   "organism": "mouse",
   "genotype": "Dgcr8+/-",
   "tissue": "auditory thalamus",
-  "assay": "quantitative RT-PCR; prepulse inhibition"
+  "assay": "quantitative RT-PCR; prepulse inhibition",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001927",
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090/NCBITaxon:9606), Cellosaurus, and 22q11-kb CURIE conventions."
 }

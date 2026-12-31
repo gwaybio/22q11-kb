@@ -8,15 +8,43 @@
   "source_date": "2017-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal CNS synaptic transmission",
+    "object_id": "MP:0002206",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002206",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002910",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "agent_type": "text_mining_agent",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "ab0f971c",
@@ -25,10 +53,15 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "The input–output relationship between stimulation intensity and TC EPSC, a measure of basal synaptic transmission at TC projections, was deficient in older but not younger mutant mice compared to WT controls (Fig. 1c,d).",
+  "source_quote": "The input\u2013output relationship between stimulation intensity and TC EPSC, a measure of basal synaptic transmission at TC projections, was deficient in older but not younger mutant mice compared to WT controls (Fig. 1c,d).",
   "organism": "mouse",
   "genotype": "Df(16)1/+",
   "tissue": "auditory cortex",
   "cell_type": "layer 3/4 pyramidal neuron",
-  "assay": "whole-cell voltage-clamp electrophysiology"
+  "assay": "whole-cell voltage-clamp electrophysiology",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001393",
+  "cell_type_id": "CL:0000598",
+  "assay_id": "OBI:0002178",
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090/NCBITaxon:9606), Cellosaurus, and 22q11-kb CURIE conventions."
 }

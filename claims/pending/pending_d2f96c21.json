@@ -10,13 +10,39 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:5613",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:94223",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002910",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "agent_type": "text_mining_agent",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "d2f96c21",
@@ -25,10 +51,15 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "Consistent with the notion that Dgcr8 underlies the TC deficiency in 22q11DS5, TC projections in Dgcr8+/− mice older than 3 months were sensitive to haloperidol, while those in WT mice were not. TC projections in younger mice were not sensitive to haloperidol (Fig. 1i–k).",
+  "source_quote": "Consistent with the notion that Dgcr8 underlies the TC deficiency in 22q11DS5, TC projections in Dgcr8+/\u2212 mice older than 3 months were sensitive to haloperidol, while those in WT mice were not. TC projections in younger mice were not sensitive to haloperidol (Fig. 1i\u2013k).",
   "organism": "mouse",
   "genotype": "Dgcr8+/-",
   "tissue": "auditory cortex",
   "cell_type": "layer 3/4 pyramidal neuron",
-  "assay": "whole-cell voltage-clamp electrophysiology"
+  "assay": "whole-cell voltage-clamp electrophysiology",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001393",
+  "cell_type_id": "CL:0000598",
+  "assay_id": "OBI:0002178",
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090/NCBITaxon:9606), Cellosaurus, and 22q11-kb CURIE conventions."
 }

@@ -10,13 +10,34 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:723844",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:723843",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:723930",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "agent_type": "text_mining_agent",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "644405f3",
@@ -29,5 +50,8 @@
   "organism": "mouse",
   "tissue": "thalamus",
   "assay": "quantitative RT-PCR",
-  "notes": "Note: the source quote contains a minor paper typo listing miR-337-3p twice instead of miR-337-5p."
+  "notes": "Note: the source quote contains a minor paper typo listing miR-337-3p twice instead of miR-337-5p. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090/NCBITaxon:9606), Cellosaurus, and 22q11-kb CURIE conventions.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001897",
+  "assay_id": "OBI:0001361"
 }
