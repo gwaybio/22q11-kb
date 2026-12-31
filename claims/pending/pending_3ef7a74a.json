@@ -10,7 +10,13 @@
   "source_date": "2010-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,15 +27,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "3ef7a74a",
   "claim_text": "Compared with children who have other chronic health conditions, children aged 2 to 18 years with 22q11.2 deletion syndrome (velocardiofacial syndrome) exhibit significantly lower parent-reported emotional, social, and school functioning on the PedsQL 4.0 Generic Core Scales, whereas physical health does not differ significantly.",
   "claim_type": "clinical_outcome",
   "knowledge_level": "statistical_association",
   "assay": "PedsQL 4.0 Generic Core Scales (parent proxy report)",
   "source_quote": "Compared with a sample of children with chronic conditions, the children in this sample scored significantly lower in emotional, social, and school functioning, but not in physical health (Table 4, Figure 1).",
-  "notes": "VCFS sample (n=45; n=43 social, n=34 school) vs published chronic conditions sample (n=683; Varni et al., 2001): Emotional 62.93 vs 73.05 (p<0.01), Social 65.07 vs 79.77 (p<0.01), School 44.55 vs 71.08 (p<0.001), Physical Health 66.61 vs 73.28 (NS)."
+  "notes": "VCFS sample (n=45; n=43 social, n=34 school) vs published chronic conditions sample (n=683; Varni et al., 2001): Emotional 62.93 vs 73.05 (p<0.01), Social 65.07 vs 79.77 (p<0.01), School 44.55 vs 71.08 (p<0.001), Physical Health 66.61 vs 73.28 (NS). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer: MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null) per A7: measured QoL clinical outcome vs chronic conditions comparator."
 }

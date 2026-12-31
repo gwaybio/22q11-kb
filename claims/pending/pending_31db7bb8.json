@@ -10,7 +10,28 @@
   "source_date": "2010-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012378",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0030148",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,15 +42,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "31db7bb8",
   "claim_text": "Among children with 22q11.2 deletion syndrome (velocardiofacial syndrome), parent-reported quality of life and fatigue scores do not differ significantly between children with and without a parent-reported cardiac condition (heart murmur and/or cardiac anomaly).",
   "claim_type": "clinical_outcome",
   "knowledge_level": "statistical_association",
   "assay": "PedsQL 4.0 Generic Core Scales and PedsQL Multidimensional Fatigue Scale (parent proxy report)",
   "source_quote": "QoL and fatigue scores for children whose parents reported a heart condition (murmur and/or anomaly) did not significantly differ from those without a heart condition.",
-  "notes": "Post-hoc exploratory analysis in cross-sectional parent-proxy sample of n=45 children aged 2-18 years with FISH-confirmed VCFS."
+  "notes": "Post-hoc exploratory analysis in cross-sectional parent-proxy sample of n=45 children aged 2-18 years with FISH-confirmed VCFS. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer + repo convention: MONDO:0018923 (22q11.2 deletion syndrome), HP:0012378 (Fatigue), HP:0030148 (Heart murmur), HP:0001627 (Abnormal heart morphology; normalizes to MONDO:0005453), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null) per A7: null statistical finding on measured QoL/fatigue outcomes."
 }

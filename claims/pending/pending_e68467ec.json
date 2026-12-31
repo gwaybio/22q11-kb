@@ -10,7 +10,18 @@
   "source_date": "2010-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012378",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,15 +32,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "e68467ec",
   "claim_text": "Among children aged 2 to 18 years with 22q11.2 deletion syndrome (velocardiofacial syndrome), parent-reported fatigue is most severe in the cognitive fatigue domain (PedsQL score mean 44.23, SD 24.48) and least severe in the sleep/rest fatigue domain (mean 77.75, SD 16.69), where lower scores indicate worse fatigue.",
   "claim_type": "phenotype_association",
   "knowledge_level": "observation",
   "assay": "PedsQL Multidimensional Fatigue Scale (parent proxy report)",
   "source_quote": "Among the scores on the Fatigue Scales, where higher scores indicate less fatigue, scores for cognitive fatigue (M = 44.23, SD = 24.48) were lowest and scores for sleep/rest fatigue (M = 77.75, SD = 16.69) were highest.",
-  "notes": "Cross-sectional parent-proxy survey of children with FISH-confirmed VCFS (n=42 for cognitive fatigue, n=44 for sleep/rest and general fatigue; general fatigue M=64.92, SD=18.37)."
+  "notes": "Cross-sectional parent-proxy survey of children with FISH-confirmed VCFS (n=42 for cognitive fatigue, n=44 for sleep/rest and general fatigue; general fatigue M=64.92, SD=18.37). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer: MONDO:0018923 (22q11.2 deletion syndrome), HP:0012378 (Fatigue), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null) per A7: within-cohort natural-history comparison of fatigue subdomains."
 }

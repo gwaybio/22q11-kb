@@ -10,7 +10,23 @@
   "source_date": "2010-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001328",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012378",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,15 +37,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "770acd69",
   "claim_text": "Among children with 22q11.2 deletion syndrome (velocardiofacial syndrome), those with a parent-reported learning disability have significantly greater general fatigue (lower PedsQL General Fatigue scores) than those without a learning disability, without significant differences on other quality of life or fatigue scales.",
   "claim_type": "phenotype_association",
   "knowledge_level": "statistical_association",
   "assay": "PedsQL 4.0 Generic Core Scales and PedsQL Multidimensional Fatigue Scale (parent proxy report)",
   "source_quote": "Children with a learning disability differed only on the general fatigue scale, with significantly lower scores than children whose parents did not indicate a learning disability was present.",
-  "notes": "Post-hoc exploratory analysis in cross-sectional parent-proxy sample of n=45 children aged 2-18 years with FISH-confirmed VCFS."
+  "notes": "Post-hoc exploratory analysis in cross-sectional parent-proxy sample of n=45 children aged 2-18 years with FISH-confirmed VCFS. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer + repo convention: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001328 (Specific learning disability; normalizes to MONDO:0016225), HP:0012378 (Fatigue), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null) per A7: within-cohort subgroup comparison on measured fatigue/QoL scales."
 }
