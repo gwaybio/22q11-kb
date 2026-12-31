@@ -8,11 +8,39 @@
   "source_date": "2015-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000790",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19293",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal cerebral cortex lamination",
+    "object_id": "MP:0000790",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +48,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Mus musculus",
@@ -34,5 +67,9 @@
   "cell_type": "parvalbumin-labeled GABAergic interneuron",
   "assay": "parvalbumin immunofluorescence histology and laminar bin counting",
   "source_quote": "The distribution of these cells in the LgDel mAFC is significantly altered. Their frequency in deeper layers (bin 4) is significantly increased compared with WT (Fig. 2E).",
-  "notes": "Analyzed blind to genotype in 10/11 behaviorally tested LgDel and 6/11 WT mice across 5 equal-area cortical bins from layer 2 (bin 1) to white matter (bin 5); Fig. 2E indicates *P < 0.05 in bin 4 (layer 5)."
+  "notes": "Analyzed blind to genotype in 10/11 behaviorally tested LgDel and 6/11 WT mice across 5 equal-area cortical bins from layer 2 (bin 1) to white matter (bin 5); Fig. 2E indicates *P < 0.05 in bin 4 (layer 5). Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (taxon NCBITaxon:10090) and OLS4 (MP/CL/UBERON); RTX-KG2 TRAPI module unavailable in environment.",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:3702642",
+  "tissue_id": "UBERON:0001870",
+  "cell_type_id": "CL:4023018"
 }

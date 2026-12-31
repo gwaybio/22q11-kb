@@ -8,11 +8,34 @@
   "source_date": "2015-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0012296",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "impaired discrimination learning",
+    "object_id": "MP:0012296",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Mus musculus",
@@ -32,5 +60,7 @@
   "knowledge_level": "statistical_association",
   "assay": "touchscreen visual discrimination task (initial acquisition)",
   "source_quote": "LgDel mice have a modest, but statistically significant impairment in initial acquisition of this task: 8.09 ± 0.54 (SEM) sessions for LgDel versus 6.45 ± 0.60 for WT, F1,20 = 4.49, P = 0.047 (Fig. 1B). Nevertheless, the 2 genotypes did not differ significantly in total number of errors committed when acquiring the initial discrimination task: LgDel, 116.91 ± 10.05 errors versus WT 105.45 ± 10.11 errors, P = 0.6",
-  "notes": "11 LgDel and 11 WT male littermates from 6 litters tested blind to genotype. Time spent per session at criterion also did not differ (12.64 ± 3.98 vs 11.71 ± 2.39 min, P = 0.515)."
+  "notes": "11 LgDel and 11 WT male littermates from 6 litters tested blind to genotype. Time spent per session at criterion also did not differ (12.64 ± 3.98 vs 11.71 ± 2.39 min, P = 0.515). Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (taxon NCBITaxon:10090) and OLS4 (MP/CL/UBERON); RTX-KG2 TRAPI module unavailable in environment.",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:3702642"
 }
