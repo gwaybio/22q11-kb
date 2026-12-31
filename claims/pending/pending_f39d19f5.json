@@ -7,11 +7,34 @@
   "source_year": 2009,
   "source_date": "2009-11-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:320790",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006354",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Chd7",
+    "subject_id": "NCBIGene:320790",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal fourth pharyngeal arch artery morphology",
+    "object_id": "MP:0006354",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "bel_notation": null,
   "curation_history": [
@@ -19,6 +42,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,6 +60,8 @@
   "genotype": "Chd7+/xk; Chd7+/rrr",
   "tissue": "fourth pharyngeal arch artery",
   "assay": "intracardiac India ink injection",
-  "source_quote": "At E10.5, we detected defects of PAA development in 54% of Chd7+/xk embryos, with the fourth PAA particularly affected (Figure 1, A–H, and Table 1), and in 33% of Chd7+/rrr embryos.",
-  "notes": "Confirmed in two independent Baygenomics Chd7 gene-trap lines (XK403 and RRR134) and in the Whi Chd7 missense mutant."
+  "source_quote": "At E10.5, we detected defects of PAA development in 54% of Chd7+/xk embryos, with the fourth PAA particularly affected (Figure 1, A\u2013H, and Table 1), and in 33% of Chd7+/rrr embryos.",
+  "notes": "Confirmed in two independent Baygenomics Chd7 gene-trap lines (XK403 and RRR134) and in the Whi Chd7 missense mutant. Grounded via SRI Name Resolver + SRI Node Normalizer on 2026-12-30.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0003121"
 }

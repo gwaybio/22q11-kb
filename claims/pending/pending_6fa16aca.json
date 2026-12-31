@@ -7,11 +7,29 @@
   "source_year": 2009,
   "source_date": "2009-11-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000037",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal lateral semicircular canal morphology",
+    "object_id": "MP:0000037",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "bel_notation": null,
   "curation_history": [
@@ -19,6 +37,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,6 +55,8 @@
   "genotype": "Tbx1+/-",
   "tissue": "inner ear",
   "assay": "inner ear paint filling",
-  "source_quote": "Tbx1+/– mice had normal anterior and posterior canals, but showed a lateral canal defect in 56% of the ears (Table 3 and Figure 2).",
-  "notes": "Authors note this is the first report of a structural inner-ear malformation in Tbx1+/- heterozygotes."
+  "source_quote": "Tbx1+/\u2013 mice had normal anterior and posterior canals, but showed a lateral canal defect in 56% of the ears (Table 3 and Figure 2).",
+  "notes": "Authors note this is the first report of a structural inner-ear malformation in Tbx1+/- heterozygotes. Grounded via SRI Name Resolver + SRI Node Normalizer on 2026-12-30.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001846"
 }
