@@ -14,9 +14,47 @@
   "source_tier": "primary",
   "status": "pending",
   "source_quote": "However, co-transfection of Tbx1 and Gata4 showed that Tbx1 inhibited the ability of Gata4 to transactivate the reporter (Fig. 5C).",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "UniProtKB:P70323",
+    "predicate": "INHIBITS",
+    "object": "Gata4",
+    "object_id": "UniProtKB:Q08369",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P70323",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q08369",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14463",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17260",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0188",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,14 +63,22 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "mouse",
-  "notes": "Fig. 5A, 5C and Supplementary Material, Fig. S3; luciferase normalized to beta-galactosidase, means +/- SE, n = 3, *P < 0.05. Tbx1 alone did not repress desMEF2-luc (Fig. 5A), and Tbx1 did not alter Mef2a or Mef2d expression (Fig. S2) or transfected Gata4 protein abundance (Fig. S3).",
+  "notes": "Fig. 5A, 5C and Supplementary Material, Fig. S3; luciferase normalized to beta-galactosidase, means +/- SE, n = 3, *P < 0.05. Tbx1 alone did not repress desMEF2-luc (Fig. 5A), and Tbx1 did not alter Mef2a or Mef2d expression (Fig. S2) or transfected Gata4 protein abundance (Fig. S3). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (NCBITaxon:10090), UniProtKB (reviewed mouse), Cellosaurus, CL, and UBERON; RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404.",
   "cell_line": "C2C12",
   "cell_type": "myoblast",
   "construct": "desMEF2-luc; pCDNA-Tbx1-c-myc; pCDNA3.1-Gata4-c-myc-His",
-  "assay": "luciferase reporter assay"
+  "assay": "luciferase reporter assay",
+  "organism_id": "NCBITaxon:10090",
+  "cell_line_id": "CVCL_0188",
+  "cell_type_id": "CL:0000056"
 }
