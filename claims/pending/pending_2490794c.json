@@ -9,7 +9,28 @@
   "source_date": "2011-06-09",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005258",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000717",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,16 +41,23 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "genome-wide CNV genotyping array analysis with qPCR confirmation",
+  "assay_id": null,
   "claim_text": "Recurrent rare de novo copy number variants in the 22q11.2 region (3 deletions and 2 duplications) exceed the genome-wide significance threshold for association with autism spectrum disorder when deletions and duplications are combined in a multi-study proband sample (p = 0.002).",
   "claim_type": "genetic_association",
   "evidence_strength": 4,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Recurrent de novo CNVs exceeding the significance threshold in the combined sample were also present at 7q11.23 (4 duplications; 0.003), 22q11.2 region (3 deletions and 2 duplications; 0.002 combined; 0.11 for deletions; 0.88 for duplications), and at the locus coding for the gene NRXN1.",
-  "notes": "Combined analysis of 228 confirmed rare de novo CNVs across 3,816 idiopathic ASD probands from 5 genome-wide studies (Sanders 2011/SSC, Itsara 2010, Pinto 2010, Marshall 2008, Sebat 2007). Table 4 details the combined 22q11.21 overlap interval as chr22:17,265,500-19,786,200 (NCBI 36/hg18; 2,521 kb; 56 RefSeq genes; 5 events [3 deletions, 2 duplications], frequency 0.13%, p = 0.002 under C = 232 eCNVRs). In the Simons Simplex Collection (SSC) cohort alone (Table 3), 1 de novo typical 22q11.21 deletion (chr22:17,412,646-19,797,314) and 1 transmitted distal 22q11.21 duplication (chr22:22,028,923-23,368,015) were observed in probands vs 0 in unaffected siblings."
+  "notes": "Combined analysis of 228 confirmed rare de novo CNVs across 3,816 idiopathic ASD probands from 5 genome-wide studies (Sanders 2011/SSC, Itsara 2010, Pinto 2010, Marshall 2008, Sebat 2007). Table 4 details the combined 22q11.21 overlap interval as chr22:17,265,500-19,786,200 (NCBI 36/hg18; 2,521 kb; 56 RefSeq genes; 5 events [3 deletions, 2 duplications], frequency 0.13%, p = 0.002 under C = 232 eCNVRs). In the Simons Simplex Collection (SSC) cohort alone (Table 3), 1 de novo typical 22q11.21 deletion (chr22:17,412,646-19,797,314) and 1 transmitted distal 22q11.21 duplication (chr22:22,028,923-23,368,015) were observed in probands vs 0 in unaffected siblings. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer + EBI OLS4): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), MONDO:0005258 (autism spectrum disorder), HP:0000717 (Autism), NCBITaxon:9606 (Homo sapiens); assay_id left null (composite array + qPCR assay). semantic_triple set to null (claim-only per DESIGN.md A7) because the genome-wide significant test pools both 22q11.2 deletions and duplications across the locus and does not map to a single Disease->Phenotype or Gene->Disease edge. RTX-KG2 TRAPI query unavailable."
 }
