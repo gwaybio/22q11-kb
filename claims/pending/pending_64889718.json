@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:29801",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q9ULC8",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +48,7 @@
   "tissue": "brain",
   "assay": "RT-PCR and EST database analysis",
   "source_quote": "It should be noted that analysis of EST databases as well as RT-PCR experiments on RNA from human and mouse brains identified two major alternatively spliced variants of KIAA1292 involving exons 4 and 5 (Fig. 3 b ), which encode for protein forms with truncated DHHC-CDR domains and, most likely, reduced or altered function.",
-  "notes": "Note paper typo 'DHHC-CDR' in quote (spelled 'DHHC-CRD' elsewhere in paper). Human brain context; SNP V26 lies in intron 4 between exons 4 and 5. KIAA1292 is ZDHHC8."
+  "notes": "Note paper typo 'DHHC-CDR' in quote (spelled 'DHHC-CRD' elsewhere in paper). Human brain context; SNP V26 lies in intron 4 between exons 4 and 5. KIAA1292 is ZDHHC8. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (RTX-KG2 TRAPI unavailable in this environment).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000955"
 }
