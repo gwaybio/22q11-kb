@@ -8,7 +8,23 @@
   "source_date": "2015-04-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P70323",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O43435",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:723886",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -38,5 +59,8 @@
     "reference_sequence": "not stated"
   },
   "source_quote": "The miR-96 promoter was cloned (∼5 kb) into the luciferase vector to test for Tbx1 functional regulation. Murine Tbx1, human TBX1 VC and TBX1 G-S all repressed the miR-96 promoter (4-fold or greater, P < 0.05), while TBX1 H-Q had no effect (Fig. 4 B).",
-  "notes": "Three independent luciferase experiments (N=3) normalized to beta-galactosidase in LS-8 cells (Fig. 4B). Split from TBX1 H194Q loss-of-repression claim to isolate variant context."
+  "notes": "Three independent luciferase experiments (N=3) normalized to beta-galactosidase in LS-8 cells (Fig. 4B). Split from TBX1 H194Q loss-of-repression claim to isolate variant context. Grounded via SRI Name Resolver/Node Normalizer, UniProt, OLS4 (UBERON/CL/HP), and Cellosaurus on 2026-12-30 (RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404).",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000066",
+  "cell_line_id": "CVCL_RW38"
 }

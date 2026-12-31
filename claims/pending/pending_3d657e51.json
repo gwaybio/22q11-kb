@@ -8,17 +8,39 @@
   "source_date": "2015-04-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000175",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Cleft palate",
+    "object_id": "HP:0000175"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +55,7 @@
   "genotype": "K14Cre; Tbx1flox/flox (Tbx1K14cKO)",
   "assay": "histology (H&E staining)",
   "source_quote": "The E16.5 Tbx1 K14cKO embryos exhibited a cleft palate. In our Tbx1 conditional deletion mice the palatal shelves have elevated but do not fuse (Fig. 11 A and B).",
-  "notes": "Repeated N > 3 per embryonic stage and genotype (Fig. 11A-B)."
+  "notes": "Repeated N > 3 per embryonic stage and genotype (Fig. 11A-B). Grounded via SRI Name Resolver/Node Normalizer, UniProt, OLS4 (UBERON/CL/HP), and Cellosaurus on 2026-12-30 (RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001716"
 }

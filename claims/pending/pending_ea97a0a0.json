@@ -8,17 +8,39 @@
   "source_date": "2015-04-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P70323",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P97474",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "UniProtKB:P70323",
+    "predicate": "INHIBITS",
+    "object": "Pitx2",
+    "object_id": "UniProtKB:P97474"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +56,8 @@
   "construct": "Tbx1 FL, Tbx1 ΔC, Tbx1 ΔN",
   "assay": "luciferase reporter assay",
   "source_quote": "Tbx1 FL, Tbx1 ΔC and Tbx1 ΔN proteins do not activate the Pitx2c promoter; however, both Tbx1 FL and Tbx1 ΔC repress PITX2 activation of the Pitx2c promoter (Fig. 2 C). Deletion of Tbx1 N-terminus (Tbx1 ΔN) does not activate the Pitx2c promoter and does not repress PITX2 transcriptional activity, as would be expected as the Tbx1 N-terminus interacts with PITX2 (Fig. 2 C).",
-  "notes": "Five independent luciferase experiments in LS-8 cells (N=5), normalized to beta-galactosidase; expression of all truncated constructs verified by anti-Myc western blot (Fig. 2C-D). Full-length Tbx1 also decreased endogenous Pitx2 mRNA (Fig. 2E, N=3)."
+  "notes": "Five independent luciferase experiments in LS-8 cells (N=5), normalized to beta-galactosidase; expression of all truncated constructs verified by anti-Myc western blot (Fig. 2C-D). Full-length Tbx1 also decreased endogenous Pitx2 mRNA (Fig. 2E, N=3). Grounded via SRI Name Resolver/Node Normalizer, UniProt, OLS4 (UBERON/CL/HP), and Cellosaurus on 2026-12-30 (RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404).",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000066",
+  "cell_line_id": "CVCL_RW38"
 }
