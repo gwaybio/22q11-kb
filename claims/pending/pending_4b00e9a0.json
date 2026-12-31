@@ -7,8 +7,31 @@
   "source_date": "2005-07-08",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q9Z2P6",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0036465",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:116500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "Snap29",
+    "subject_id": "UniProtKB:Q9Z2P6",
+    "predicate": "INHIBITS",
+    "object": "synaptic vesicle recycling",
+    "object_id": "GO:0036465",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -16,6 +39,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "claim_type": "molecular_function",
@@ -23,12 +51,15 @@
   "evidence_type": "ECO:0000178",
   "knowledge_level": "observation",
   "organism": "Rattus norvegicus",
+  "organism_id": "NCBITaxon:10116",
   "cell_type": "hippocampal neuron",
+  "cell_type_id": "CL:0002608",
   "tissue": "hippocampus",
+  "tissue_id": "UBERON:0002421",
   "pending_id": "4b00e9a0",
   "claim_text": "siRNA-mediated knockdown of endogenous SNAP-29 in presynaptic cultured rat hippocampal neurons significantly slows synaptic depression during 10 Hz repetitive stimulation, reducing the initial-to-late PSC amplitude ratio to 2.0 ± 0.25 compared with 4.6 ± 0.98 in control siRNA (p < 0.05) and 4.3 ± 1.1 in vector controls (p < 0.05).",
   "construct": "SNAP-29-siRNA-3",
   "assay": "siRNA knockdown and dual whole-cell patch-clamp recording",
   "source_quote": "As shown in Fig. 7 E , the ratio of PSC change for the knockdown group (siRNA, 2.0 ± 0.25) is significantly smaller than that of other groups (control siRNA, 4.6 ± 0.98, p < 0.05; vector, 4.3 ± 1.1, p < 0.05), implicating an up-regulated vesicle turnover mechanism in neurons deficient in SNAP-29.",
-  "notes": "SNAP-29-siRNA-3 targets rat SNAP-29 nt 719-739 (aa 240-246) and did not reduce syntaxin-1, SNAP-25, or synaptophysin immunostaining (Fig. 7A-E)."
+  "notes": "SNAP-29-siRNA-3 targets rat SNAP-29 nt 719-739 (aa 240-246) and did not reduce syntaxin-1, SNAP-25, or synaptophysin immunostaining (Fig. 7A-E). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and UniProtKB (endogenous rat Snap29 UniProtKB:Q9Z2P6 / NCBIGene:116500 INHIBITS GO:0036465 synaptic vesicle recycling, inferred from loss-of-function knockdown slowing synaptic depression and up-regulating vesicle turnover; context NCBITaxon:10116, CL:0002608, UBERON:0002421); RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

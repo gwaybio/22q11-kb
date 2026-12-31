@@ -7,7 +7,23 @@
   "source_date": "2005-07-08",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O95721",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007268",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "agent_type": "text_mining_agent",
@@ -16,6 +32,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "claim_type": "molecular_function",
@@ -23,12 +44,15 @@
   "evidence_type": "ECO:0000178",
   "knowledge_level": "observation",
   "organism": "Rattus norvegicus",
+  "organism_id": "NCBITaxon:10116",
   "cell_type": "hippocampal neuron",
+  "cell_type_id": "CL:0002608",
   "tissue": "hippocampus",
+  "tissue_id": "UBERON:0002421",
   "pending_id": "f5249c6e",
   "claim_text": "Presynaptic overexpression of SNAP-29-EGFP in cultured rat hippocampal neurons does not significantly alter basal postsynaptic current amplitudes compared with EGFP vector controls (p > 0.05).",
   "construct": "SNAP-29-EGFP",
   "assay": "dual whole-cell patch-clamp recording",
   "source_quote": "To assess the possibility that SNAP-29 inhibited basal synaptic transmission, we averaged postsynaptic currents recorded from 16 pairs of neurons trans-fected with SNAP-29-EGFP and 12 pairs of neurons transfected with EGFP vector at the same developmental age ( Fig. 2 E ). There was no significant difference in PSC amplitudes ( p > 0.05, Wilcoxon rank-sum test) ( Fig. 2 F ), suggesting that overexpression of SNAP-29-EGFP in neurons does not affect the function of the basic release machinery.",
-  "notes": "Fig. 2F reports mean basal PSC amplitudes of 105 ± 29 pA (SNAP-29-EGFP) vs. 89 ± 22 pA (EGFP control). Note PMC HTML hyphenation 'trans-fected' preserved verbatim in source_quote."
+  "notes": "Fig. 2F reports mean basal PSC amplitudes of 105 ± 29 pA (SNAP-29-EGFP) vs. 89 ± 22 pA (EGFP control). Note PMC HTML hyphenation 'trans-fected' preserved verbatim in source_quote. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and UniProtKB (human SNAP29 UniProtKB:O95721 / NCBIGene:9342, GO:0007268; context NCBITaxon:10116, CL:0002608, UBERON:0002421); claim-only (semantic_triple: null per DESIGN.md A7: null statistical finding on basal PSC amplitude); RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

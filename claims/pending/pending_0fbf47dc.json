@@ -7,7 +7,23 @@
   "source_date": "2005-07-08",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O95721",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0016079",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "agent_type": "text_mining_agent",
@@ -16,6 +32,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "claim_type": "molecular_function",
@@ -23,12 +44,15 @@
   "evidence_type": "ECO:0000178",
   "knowledge_level": "observation",
   "organism": "Rattus norvegicus",
+  "organism_id": "NCBITaxon:10116",
   "cell_type": "hippocampal neuron",
+  "cell_type_id": "CL:0002608",
   "tissue": "hippocampus",
+  "tissue_id": "UBERON:0002421",
   "pending_id": "0fbf47dc",
   "claim_text": "Presynaptic overexpression of SNAP-29-EGFP in cultured rat hippocampal neurons does not alter synaptic vesicle release kinetics during 10 Hz repetitive stimulation (p > 0.05 for inverted half-decay time) or paired-pulse depression across 5, 10, and 50 Hz.",
   "construct": "SNAP-29-EGFP",
   "assay": "dual whole-cell patch-clamp recording",
   "source_quote": "No significant difference was observed in the inverted half-decay time between the two groups ( p > 0.05, Fig. 6 C ), suggesting that the kinetics of vesicle release under intense synaptic activity were not affected by overexpression of SNAP-29. Furthermore, paired pulse test ( 36 ) at different frequencies (5, 10, and 50 Hz) also showed similar depression tendency curves in synapses formed by neurons transfected with SNAP-29-EGFP or EGFP control ( Fig. 6 D ).",
-  "notes": "Consistent with unchanged high-K+ FM4-64 destaining kinetics across 101 SNAP-29-EGFP vs. 63 EGFP presynaptic terminals (Fig. 6E)."
+  "notes": "Consistent with unchanged high-K+ FM4-64 destaining kinetics across 101 SNAP-29-EGFP vs. 63 EGFP presynaptic terminals (Fig. 6E). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and UniProtKB (human SNAP29 UniProtKB:O95721 / NCBIGene:9342, GO:0016079 synaptic vesicle exocytosis; context NCBITaxon:10116, CL:0002608, UBERON:0002421); claim-only (semantic_triple: null per DESIGN.md A7: null statistical finding on release kinetics and paired-pulse depression); RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

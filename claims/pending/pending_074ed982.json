@@ -7,8 +7,31 @@
   "source_date": "2005-07-08",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q9Z2P6",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0036465",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:116500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "Snap29",
+    "subject_id": "UniProtKB:Q9Z2P6",
+    "predicate": "INHIBITS",
+    "object": "synaptic vesicle recycling",
+    "object_id": "GO:0036465",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -16,6 +39,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "claim_type": "molecular_function",
@@ -23,12 +51,15 @@
   "evidence_type": "ECO:0000178",
   "knowledge_level": "observation",
   "organism": "Rattus norvegicus",
+  "organism_id": "NCBITaxon:10116",
   "cell_type": "hippocampal neuron",
+  "cell_type_id": "CL:0002608",
   "tissue": "hippocampus",
+  "tissue_id": "UBERON:0002421",
   "pending_id": "074ed982",
   "claim_text": "siRNA-mediated knockdown of endogenous SNAP-29 in presynaptic cultured rat hippocampal neurons significantly increases synaptic recovery 500 ms after 20 Hz depletion compared with control siRNA (p < 0.05) and vector controls (42 ± 7.0%, p < 0.05), indicating enhanced synaptic vesicle turnover.",
   "construct": "SNAP-29-siRNA-3",
   "assay": "siRNA knockdown and dual whole-cell patch-clamp recording",
   "source_quote": "The recovered PSC as normalized to the initial PSC in SNAP-29 knockdown group (67 3 8.7%) was significantly higher than that in the control siRNA group (43 3 6.4%, p < 0.05) and the vector control (42 ± 7.0%, p < 0.05) ( Fig. 7 F ), indicating a more efficient nature of vesicle turnover in SNAP-29 knockdown neurons.",
-  "notes": "Note PMC HTML typesetting artifact: '±' is rendered as '3' in '(67 3 8.7%)' and '(43 3 6.4%, p < 0.05)' in the source HTML (preserved verbatim in source_quote; intended values are 67 ± 8.7% and 43 ± 6.4%)."
+  "notes": "Note PMC HTML typesetting artifact: '±' is rendered as '3' in '(67 3 8.7%)' and '(43 3 6.4%, p < 0.05)' in the source HTML (preserved verbatim in source_quote; intended values are 67 ± 8.7% and 43 ± 6.4%). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and UniProtKB (endogenous rat Snap29 UniProtKB:Q9Z2P6 / NCBIGene:116500 INHIBITS GO:0036465 synaptic vesicle recycling, inferred from loss-of-function knockdown enhancing post-depletion recovery; context NCBITaxon:10116, CL:0002608, UBERON:0002421); RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

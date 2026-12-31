@@ -7,8 +7,31 @@
   "source_date": "2005-07-08",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O95721",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007268",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "SNAP29",
+    "subject_id": "UniProtKB:O95721",
+    "predicate": "INHIBITS",
+    "object": "chemical synaptic transmission",
+    "object_id": "GO:0007268",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -16,6 +39,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "claim_type": "molecular_function",
@@ -23,12 +51,15 @@
   "evidence_type": "ECO:0000178",
   "knowledge_level": "observation",
   "organism": "Rattus norvegicus",
+  "organism_id": "NCBITaxon:10116",
   "cell_type": "hippocampal neuron",
+  "cell_type_id": "CL:0002608",
   "tissue": "hippocampus",
+  "tissue_id": "UBERON:0002421",
   "pending_id": "96348194",
   "claim_text": "Presynaptic overexpression of SNAP-29-EGFP in cultured rat hippocampal neurons significantly reduces synaptic transmission during 0.1 Hz repetitive stimulation, lowering normalized mean postsynaptic current amplitude to 62 ± 4.3% during 120-240 s compared with 94 ± 4.1% in EGFP controls and 108 ± 10.0% in untransfected controls (p < 0.01).",
   "construct": "SNAP-29-EGFP",
   "assay": "dual whole-cell patch-clamp recording",
   "source_quote": "The reduced normalized mean PSC measured from the synapses of the SNAP-29-EGFP group (62 ± 4.3%) was significantly smaller than that of the EGFP group (94 ± 4.1%) and untransfected group (108 ± 10.0%) ( p < 0.01, Wilcoxon rank-sum test, SAS version 8.0) during the stimulation period from 120 to 240 s and remained significant until the end of the 15-min recording ( Fig. 2 D ).",
-  "notes": "Recorded from n = 9 SNAP-29-EGFP-transfected presynaptic neuron pairs under 15 min of 0.1 Hz stimulation (Fig. 2B-D)."
+  "notes": "Recorded from n = 9 SNAP-29-EGFP-transfected presynaptic neuron pairs under 15 min of 0.1 Hz stimulation (Fig. 2B-D). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and UniProtKB (human SNAP29 UniProtKB:O95721 / NCBIGene:9342 INHIBITS GO:0007268 chemical synaptic transmission; context NCBITaxon:10116, CL:0002608, UBERON:0002421); RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

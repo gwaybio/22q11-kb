@@ -7,7 +7,28 @@
   "source_date": "2005-07-08",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O95721",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P07825",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:24804",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "agent_type": "text_mining_agent",
@@ -16,6 +37,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "claim_type": "molecular_function",
@@ -23,12 +49,15 @@
   "evidence_type": "ECO:0000178",
   "knowledge_level": "observation",
   "organism": "Rattus norvegicus",
+  "organism_id": "NCBITaxon:10116",
   "cell_type": "hippocampal neuron",
+  "cell_type_id": "CL:0002608",
   "tissue": "hippocampus",
+  "tissue_id": "UBERON:0002421",
   "pending_id": "6a04b51c",
   "claim_text": "Overexpression of SNAP-29-EGFP in cultured rat hippocampal neurons has no significant effect on the axonal density of either FM4-64 dye-loaded functional release sites or synaptophysin-positive synapses.",
   "construct": "SNAP-29-EGFP",
   "assay": "FM4-64 styryl dye imaging and synaptophysin immunocytochemistry",
   "source_quote": "Our statistical analysis indicates that expression of SNAP-29-EGFP has no significant effect on the density of either FM dye-loaded or synaptophysin-positive synapses along axons.",
-  "notes": "FM4-64 release-site density: 0.12 ± 0.018/um (SNAP-29-EGFP, n = 17 neurons) vs. 0.11 ± 0.019/um (EGFP, n = 17 neurons), p > 0.05; synaptophysin puncta density: 0.10 ± 0.020/um (n = 10) vs. 0.096 ± 0.0062/um (n = 13), p > 0.05 (Fig. 3)."
+  "notes": "FM4-64 release-site density: 0.12 ± 0.018/um (SNAP-29-EGFP, n = 17 neurons) vs. 0.11 ± 0.019/um (EGFP, n = 17 neurons), p > 0.05; synaptophysin puncta density: 0.10 ± 0.020/um (n = 10) vs. 0.096 ± 0.0062/um (n = 13), p > 0.05 (Fig. 3). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and UniProtKB (human SNAP29 UniProtKB:O95721 / NCBIGene:9342; rat Syp UniProtKB:P07825 / NCBIGene:24804; context NCBITaxon:10116, CL:0002608, UBERON:0002421); claim-only (semantic_triple: null per DESIGN.md A7: null statistical finding on synapse density); RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

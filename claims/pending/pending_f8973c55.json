@@ -7,8 +7,31 @@
   "source_date": "2005-07-08",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O95721",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0036465",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "SNAP29",
+    "subject_id": "UniProtKB:O95721",
+    "predicate": "INHIBITS",
+    "object": "synaptic vesicle recycling",
+    "object_id": "GO:0036465",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -16,6 +39,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "claim_type": "molecular_function",
@@ -23,12 +51,15 @@
   "evidence_type": "ECO:0000178",
   "knowledge_level": "observation",
   "organism": "Rattus norvegicus",
+  "organism_id": "NCBITaxon:10116",
   "cell_type": "hippocampal neuron",
+  "cell_type_id": "CL:0002608",
   "tissue": "hippocampus",
+  "tissue_id": "UBERON:0002421",
   "pending_id": "f8973c55",
   "claim_text": "Presynaptic overexpression of SNAP-29-EGFP in cultured rat hippocampal neurons significantly impairs recovery from 20 Hz synaptic depression at 0.5, 1, 3 s (p < 0.05) and 5 s intervals (89 ± 1.3% vs. 104 ± 3.4% in EGFP controls and 99 ± 2.2% in untransfected controls, p < 0.01), indicating slowed synaptic vesicle turnover.",
   "construct": "SNAP-29-EGFP",
   "assay": "dual whole-cell patch-clamp recording",
   "source_quote": "In the case of 5-s interval, both untransfected and EGFP-transfected synapses showed a complete recovery (99 ± 2.2% ( n = 8) and 104 ± 3.4% ( n = 7), respectively), whereas the recovery ratio for the SNAP-29-EGFP group was significantly lower (89 ± 1.3% ( n = 9); p < 0.01). For all time intervals (0.5, 1, and 3 s, p < 0.05; 5 s, p < 0.01) tested for recovery, neurons transfected with SNAP-29-EGFP exhibited significantly impaired ability, as compared with the EGFP group, to retrieve synaptic vesicles after depletion ( Fig. 4 C ).",
-  "notes": "Recovery was nearly complete when the interval was extended to 8 s (98 ± 7.7%, n = 12) (Fig. 4C)."
+  "notes": "Recovery was nearly complete when the interval was extended to 8 s (98 ± 7.7%, n = 12) (Fig. 4C). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and UniProtKB (human SNAP29 UniProtKB:O95721 / NCBIGene:9342 INHIBITS GO:0036465 synaptic vesicle recycling; context NCBITaxon:10116, CL:0002608, UBERON:0002421); RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
