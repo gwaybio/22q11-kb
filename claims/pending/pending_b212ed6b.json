@@ -11,17 +11,45 @@
   "source_date": "2011-03-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:94223",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008948",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Dgcr8",
+    "subject_id": "NCBIGene:94223",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "decreased neuron number",
+    "object_id": "MP:0008948",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +62,8 @@
   "tissue": "frontal cortex (layers 2/4)",
   "cell_type": "layer 2/4 cortical neuron",
   "assay": "NeuN and Cux1 immunohistochemistry and laminar cell density quantification",
-  "notes": "6-week-old mice; n = 18 per genotype; Cux1 staining independently confirmed decreased L2/4 neuron frequency across medial, dorsal, and lateral frontal cortex."
+  "notes": "6-week-old mice; n = 18 per genotype; Cux1 staining independently confirmed decreased L2/4 neuron frequency across medial, dorsal, and lateral frontal cortex. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:10090) and EBI OLS4 (MP/UBERON/CL/OBI); RTX-KG2 TRAPI check unavailable locally (literature.rtx_kg2 absent). Triple: NCBIGene:94223 (Dgcr8, mouse) GENE_ASSOCIATED_WITH_CONDITION MP:0008948 (decreased neuron number); context: NCBITaxon:10090, UBERON:0001870 (frontal cortex), CL:0010012 (cerebral cortex neuron); genotype_id and assay_id left null.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001870",
+  "cell_type_id": "CL:0010012"
 }

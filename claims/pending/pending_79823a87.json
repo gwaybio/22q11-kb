@@ -11,17 +11,45 @@
   "source_date": "2011-03-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:94223",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002912",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Dgcr8",
+    "subject_id": "NCBIGene:94223",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal excitatory postsynaptic potential",
+    "object_id": "MP:0002912",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +62,8 @@
   "tissue": "medial prefrontal cortex (layer 5)",
   "cell_type": "layer 5 pyramidal neuron",
   "assay": "whole-cell current-clamp recording in acute mPFC slices",
-  "notes": "WT N = 10, n = 12; Dgcr8+/- N = 10, n = 15; after 20 pulses mutant EPSP area dropped toward baseline while WT remained 40% above baseline."
+  "notes": "WT N = 10, n = 12; Dgcr8+/- N = 10, n = 15; after 20 pulses mutant EPSP area dropped toward baseline while WT remained 40% above baseline. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:10090) and EBI OLS4 (MP/UBERON/CL/OBI); RTX-KG2 TRAPI check unavailable locally (literature.rtx_kg2 absent). Triple: NCBIGene:94223 (Dgcr8, mouse) GENE_ASSOCIATED_WITH_CONDITION MP:0002912 (abnormal excitatory postsynaptic potential); context: NCBITaxon:10090, UBERON:4450000, CL:0000598; genotype_id and assay_id left null.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:4450000",
+  "cell_type_id": "CL:0000598"
 }

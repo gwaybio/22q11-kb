@@ -11,17 +11,45 @@
   "source_date": "2011-03-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:94223",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000352",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Dgcr8",
+    "subject_id": "NCBIGene:94223",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "decreased cell proliferation",
+    "object_id": "MP:0000352",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +62,8 @@
   "tissue": "embryonic cerebral cortex (subventricular zone and ventricular zone)",
   "cell_type": "cortical basal progenitor cell",
   "assay": "phosphohistone 3 (PH3) and Tbr-2 immunohistochemistry",
-  "notes": "E13.5 n = 17 per genotype; E16.5 n = 16 per genotype; Tbr-2 used to distinguish SVZ basal progenitors from VZ apical progenitors."
+  "notes": "E13.5 n = 17 per genotype; E16.5 n = 16 per genotype; Tbr-2 used to distinguish SVZ basal progenitors from VZ apical progenitors. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:10090) and EBI OLS4 (MP/UBERON/CL/OBI); RTX-KG2 TRAPI check unavailable locally (literature.rtx_kg2 absent). Triple: NCBIGene:94223 (Dgcr8, mouse) GENE_ASSOCIATED_WITH_CONDITION MP:0000352 (decreased cell proliferation); context: NCBITaxon:10090, UBERON:0000956 (cerebral cortex), CL:0011020 (neural progenitor cell); genotype_id and assay_id left null.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000956",
+  "cell_type_id": "CL:0011020"
 }
