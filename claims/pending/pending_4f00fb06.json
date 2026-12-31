@@ -8,9 +8,37 @@
   "source_date": "2012-01-22",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Six1",
+    "subject_id": "NCBIGene:20471",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "cardiac hypertrophy",
+    "object_id": "MP:0001625",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20471",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001625",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14048",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:80240",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +48,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "4f00fb06",
@@ -34,5 +67,8 @@
   "tissue": "heart",
   "construct": "Six1-encoding adenovirus; Eya1-encoding adenovirus",
   "assay": "adenoviral overexpression in cultured neonatal cardiomyocytes",
-  "notes": "At least 50 cardiomyocytes measured from three biological replicates; compared against 0.2 mM Endothelin-1 for 48 h."
+  "notes": "At least 50 cardiomyocytes measured from three biological replicates; compared against 0.2 mM Endothelin-1 for 48 h. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer + OLS4 (mouse NCBIGene/MP, UBERON, CL, ChEBI); RTX-KG2 helper unavailable in worktree.",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000746",
+  "tissue_id": "UBERON:0000948"
 }

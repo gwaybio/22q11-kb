@@ -8,9 +8,37 @@
   "source_date": "2012-01-22",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Ezh2",
+    "subject_id": "NCBIGene:14056",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "cardiac fibrosis",
+    "object_id": "MP:0003141",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14056",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003141",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0014519",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17260",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +48,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "4706308f",
@@ -33,5 +66,7 @@
   "tissue": "right ventricle",
   "genotype": "Ezh2fl/fl;Mef2cAHF::Cre",
   "assay": "histology and immunostaining",
-  "notes": "Adult Ezh2fl/fl;Mef2cAHF::Cre right ventricle pathology."
+  "notes": "Adult Ezh2fl/fl;Mef2cAHF::Cre right ventricle pathology. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer + OLS4 (mouse NCBIGene/MP, UBERON, CL, ChEBI); RTX-KG2 helper unavailable in worktree.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002080"
 }

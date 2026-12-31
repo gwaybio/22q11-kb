@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14056",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20471",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:64317",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001625",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +41,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "d32cdcf7",
@@ -32,5 +58,7 @@
   "organism": "mouse",
   "tissue": "heart",
   "assay": "isoproterenol osmotic minipump hypertrophy induction and gene expression analysis",
-  "notes": "Isoproterenol (60 mg/kg body weight) administered for 14 days in 9-week-old mice (n=5 per genotype) versus PBS control."
+  "notes": "Isoproterenol (60 mg/kg body weight) administered for 14 days in 9-week-old mice (n=5 per genotype) versus PBS control. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer + OLS4 (mouse NCBIGene/MP, UBERON, CL, ChEBI); RTX-KG2 helper unavailable in worktree.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000948"
 }
