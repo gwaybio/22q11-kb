@@ -8,7 +8,18 @@
   "source_date": "2010-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006310",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,7 +46,10 @@
   "knowledge_level": "observation",
   "source_quote": "The total translocation frequency for this male was also similar to that of others, but the translocations were exclusively derived from symmetric 539 bp PATRR22.",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "sperm",
+  "cell_type_id": "CL:0000019",
   "assay": "LCR-specific PCR screening, sequencing, and allele-specific translocation PCR on sperm DNA",
-  "notes": "Table 4 and Results text: Case 16 (accessions AB533276 [C2, 539 bp] and AB533277 [C3, 457 bp]); 0 translocations from 457 bp allele in 400 PCRs (<7.59 x 10^-8, data not shown). Single-individual observation (strength 2)."
+  "assay_id": "OBI:0000415",
+  "notes": "Table 4 and Results text: Case 16 (accessions AB533276 [C2, 539 bp] and AB533277 [C3, 457 bp]); 0 translocations from 457 bp allele in 400 PCRs (<7.59 x 10^-8, data not shown). Single-individual observation (strength 2). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (HPO, GO, CL, OBI): HP:0031411 (Abnormal chromosome morphology; de novo t(11;22) translocation), GO:0006310 (DNA recombination), NCBITaxon:9606 (Homo sapiens), CL:0000019 (sperm), OBI:0000415 (polymerase chain reaction). Claim-only (semantic_triple: null per DESIGN.md A7): single-individual comparison of symmetric 539 bp vs. asymmetric 457 bp non-coding PATRR22 variants on sperm t(11;22) translocation frequency; RTX-KG2 triple check N/A."
 }

@@ -8,7 +8,18 @@
   "source_date": "2010-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006310",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,7 +46,10 @@
   "knowledge_level": "statistical_association",
   "source_quote": "We identified three major genotypes, A/C, B/C and C/C. Although the total translocation frequency varies among individuals (Table 1), we found no statistical difference among the A/C, B/C and C/C groups (P = 0.14).",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "sperm",
+  "cell_type_id": "CL:0000019",
   "assay": "der(22)-specific translocation PCR on sperm DNA",
-  "notes": "Table 1 shows n = 9 L/L males (3 A/C, 3 B/C, 3 C/C); small group sizes (strength 2). Negative/null finding for total frequency across PATRR22 genotypes."
+  "assay_id": "OBI:0000415",
+  "notes": "Table 1 shows n = 9 L/L males (3 A/C, 3 B/C, 3 C/C); small group sizes (strength 2). Negative/null finding for total frequency across PATRR22 genotypes. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (HPO, GO, CL, OBI): HP:0031411 (Abnormal chromosome morphology; de novo t(11;22) translocation), GO:0006310 (DNA recombination), NCBITaxon:9606 (Homo sapiens), CL:0000019 (sperm), OBI:0000415 (polymerase chain reaction). Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding for total sperm t(11;22) translocation frequency across non-coding PATRR22 repeat genotypes; RTX-KG2 triple check N/A."
 }

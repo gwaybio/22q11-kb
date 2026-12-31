@@ -8,7 +8,18 @@
   "source_date": "2010-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006310",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,7 +46,10 @@
   "knowledge_level": "statistical_association",
   "source_quote": "In the case of A/C heterozygotes, the translocation was more frequently generated from the C allele than from the A allele (P = 0.0033; Table 2).",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "sperm",
+  "cell_type_id": "CL:0000019",
   "assay": "allele-specific nested der(22) translocation PCR on sperm DNA",
-  "notes": "Table 2: Cases 1, 2, 3, and 10 (total 81 positive PCRs: 9 A-allele vs. 72 C-allele). Paired within-individual comparison eliminates trans-acting genetic background variation."
+  "assay_id": "OBI:0002684",
+  "notes": "Table 2: Cases 1, 2, 3, and 10 (total 81 positive PCRs: 9 A-allele vs. 72 C-allele). Paired within-individual comparison eliminates trans-acting genetic background variation. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (HPO, GO, CL, OBI): HP:0031411 (Abnormal chromosome morphology; de novo t(11;22) translocation), GO:0006310 (DNA recombination), NCBITaxon:9606 (Homo sapiens), CL:0000019 (sperm), OBI:0002684 (nested polymerase chain reaction). Claim-only (semantic_triple: null per DESIGN.md A7): allelic preference between non-coding PATRR22 A and C repeat alleles for de novo t(11;22) translocation has no matching predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }

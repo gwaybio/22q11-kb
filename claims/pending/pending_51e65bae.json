@@ -8,7 +8,13 @@
   "source_date": "2010-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +25,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,6 +41,8 @@
   "knowledge_level": "observation",
   "source_quote": "The initial analyses of eight PATRR22 alleles from four individuals suggested that these polymorphisms appeared to be linked to the PATRR22 polymorphisms. This linkage disequilibrium was confirmed by further analyses of additional 16 alleles (3 A alleles, 6 B alleles and 7 C alleles; data not shown).",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "PCR genotyping and plasmid cloning/sequencing of PATRR22 alleles",
-  "notes": "Confirmed across 16 additional alleles (data not shown) in Japanese volunteers; strength 2 per data-not-shown rule."
+  "assay_id": "OBI:0000626",
+  "notes": "Confirmed across 16 additional alleles (data not shown) in Japanese volunteers; strength 2 per data-not-shown rule. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (HPO, OBI): HP:0031411 (Abnormal chromosome morphology; 22q11.2 PATRR22 breakpoint-region polymorphism), NCBITaxon:9606 (Homo sapiens), OBI:0000626 (DNA sequencing). Claim-only (semantic_triple: null per DESIGN.md A7): PATRR22 is a non-coding palindromic repeat (no Gene/Protein/HGVS Mutation CURIE) and linkage disequilibrium between flanking AT-rich size alleles and PATRR22 sequence alleles has no matching predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }
