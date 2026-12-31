@@ -10,7 +10,23 @@
   "source_date": "2015-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,11 +37,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -34,7 +55,7 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "32fa4a4c",
   "claim_text": "During successful response inhibition on the Stop-signal task (Stop Successful-Go contrast), adults with 22q11.2 deletion syndrome (n = 15) exhibit significant fMRI activation only in the bilateral middle temporal gyrus and right insula.",
@@ -43,5 +64,5 @@
   "tissue": "bilateral middle temporal gyrus and right insula",
   "assay": "event-related functional magnetic resonance imaging (fMRI) during Stop-signal task",
   "source_quote": "RI-related activation in 22q11DS patients (Stop Successful-Go contrast) was seen in the bilateral middle temporal gyrus and right insula.",
-  "notes": "Within-group whole-brain activation map for 22q11DS patients (n=15; z > 2.3, cluster P < 0.05 corrected); Table 3 also notes supramarginal/angular gyrus and frontal operculum/orbitofrontal/IFG pars triangularis within these clusters."
+  "notes": "Within-group whole-brain activation map for 22q11DS patients (n=15; z > 2.3, cluster P < 0.05 corrected); Table 3 also notes supramarginal/angular gyrus and frontal operculum/orbitofrontal/IFG pars triangularis within these clusters. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer + OLS4): claim-only (semantic_triple: null, DESIGN.md A7) for within-group fMRI activation map observation; MONDO:0018923, HP:0012638 (Abnormal nervous system physiology), HP:0033051 (Impaired executive functioning), NCBITaxon:9606, OBI:0002985 (magnetic resonance imaging assay); tissue_id left null (multiple brain regions)."
 }

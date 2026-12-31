@@ -10,22 +10,45 @@
   "source_date": "2015-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100710",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Impulsivity",
+    "object_id": "HP:0100710",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +66,5 @@
   "tissue": null,
   "assay": "Barratt Impulsiveness Scale Version 11 (revised 2-factor Cognitive Impulsivity subscore)",
   "source_quote": "As shown in Table 1 , there were significant differences in Cognitive Impulsivity between groups, with 22q11DS patients showing significantly elevated Cognitive Impulsivity scores relative to controls, even after controlling for age and years of education.",
-  "notes": "Table 1: BIS-11 Cognitive Impulsivity mean 8.00 (SD 2.19) in 22q11DS (n=15) vs 6.09 (SD 1.56) in controls (n=23/30 with available scores), P=0.03; remains significant after controlling for age and years of education."
+  "notes": "Table 1: BIS-11 Cognitive Impulsivity mean 8.00 (SD 2.19) in 22q11DS (n=15) vs 6.09 (SD 1.56) in controls (n=23/30 with available scores), P=0.03; remains significant after controlling for age and years of education. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0100710 (Impulsivity), NCBITaxon:9606; RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404."
 }
