@@ -8,24 +8,47 @@
   "source_date": "2011-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "same_cohort: Toronto Congenital Cardiac Centre for Adults (overlaps with Fung et al. 2008 PMID:18191243 and Bassett et al. 2005 PMID:16208694)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Tetralogy of Fallot",
+    "object_id": "HP:0001636",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +68,5 @@
   "knowledge_level": "observation",
   "assay": "prospective clinical genetic screening with FISH (TUPLE 1 or N25 probe) and standard karyotype",
   "source_quote": "Of the initial 447 subjects, 15% (n = 66) were classified as syndromic, 9% (n = 39) had 22q11DS, and the remainder (n = 342) formed the total nonsyndromic group, not meeting syndromic criteria on clinical genetic screening.",
-  "notes": "Cohort of 447 adults (>=18 y, mean age 39 +/- 13 y, 53% male; 88% TOF, 12% TOF-pulmonary atresia) screened at Toronto Congenital Cardiac Centre for Adults (1998-2008). Syndromic criteria: >=2 of 3 features (dysmorphic facies, cognitive impairment/learning difficulties, hypernasal speech). 22q11DS confirmed by FISH (TUPLE 1 or N25 probe)."
+  "notes": "Cohort of 447 adults (>=18 y, mean age 39 +/- 13 y, 53% male; 88% TOF, 12% TOF-pulmonary atresia) screened at Toronto Congenital Cardiac Centre for Adults (1998-2008). Syndromic criteria: >=2 of 3 features (dysmorphic facies, cognitive impairment/learning difficulties, hypernasal speech). 22q11DS confirmed by FISH (TUPLE 1 or N25 probe). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0001636 [normalizes to MONDO:0008542, kept as HP:0001636 Phenotype for HAS_PHENOTYPE and accepted TOF consistency], NCBITaxon:9606); RTX-KG2 local client unavailable."
 }

@@ -8,7 +8,23 @@
   "source_date": "2011-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +37,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +66,5 @@
   "knowledge_level": "statistical_association",
   "assay": "retrospective medical chart review and prospective clinical genetic screening",
   "source_quote": "The 22q11DS reference group was younger (P = .007) and had a higher proportion of subjects with a family history of CHD (P = .02) compared with the main study groups.",
-  "notes": "Table I values: 22q11DS reference group (n = 39) mean age 31 +/- 10 y, family history of CHD 12/39 (31%; 1st-degree 8 [21%], 2nd-degree 6 [15%]); syndromic non-22q11DS group (n = 56) mean age 37 +/- 11 y, family history of CHD 6/56 (11%); nonsyndromic group (n = 112) mean age 37 +/- 10 y, family history of CHD 15/112 (13%)."
+  "notes": "Table I values: 22q11DS reference group (n = 39) mean age 31 +/- 10 y, family history of CHD 12/39 (31%; 1st-degree 8 [21%], 2nd-degree 6 [15%]); syndromic non-22q11DS group (n = 56) mean age 37 +/- 11 y, family history of CHD 6/56 (11%); nonsyndromic group (n = 112) mean age 37 +/- 10 y, family history of CHD 15/112 (13%). Claim-only (semantic_triple: null, DESIGN.md A7): demographic/family-history subgroup comparison in TOF adults. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0001636, HP:0001627, NCBITaxon:9606); RTX-KG2 local client unavailable."
 }
