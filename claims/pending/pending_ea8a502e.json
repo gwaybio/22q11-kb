@@ -14,11 +14,34 @@
   "source_tier": "primary",
   "source_quote": "Regardless of the primary cardiac diagnosis, aortic arch anatomy was strongly associated with 22q11del status (OR 5.07, 95% CI: 3.66–7.04).",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal aortic arch morphology",
+    "object_id": "HP:0012303",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012303",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -33,7 +56,7 @@
   "variant": null,
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
-  "notes": "Logistic regression across all 1,610 conotruncal defect cases.",
+  "notes": "Logistic regression across all 1,610 conotruncal defect cases. Grounding (2026-12-30): SRI Name Resolver, SRI Node Normalizer, and JAX HPO API; RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -42,6 +65,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }

@@ -14,11 +14,34 @@
   "source_tier": "primary",
   "source_quote": "Seven of the 136 (5%) patients with a VSD, normal aortic arch anatomy (normal sidedness and branching pattern) and no aortic coarctation had a 22q11del, all of whom had a conoventricular VSD (Table 5). Of interest, those with normal aortic arch anatomy and a posterior malalignment type VSD did not have a 22q11del whether or not a coarctation of the aorta was present.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Ventricular septal defect",
+    "object_id": "HP:0001629",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001629",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001680",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -33,7 +56,7 @@
   "variant": null,
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "notes": "Patients with muscular or atrioventricular canal VSDs were excluded.",
+  "notes": "Patients with muscular or atrioventricular canal VSDs were excluded. Grounding (2026-12-30): SRI Name Resolver, SRI Node Normalizer, and JAX HPO API; RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -42,6 +65,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }

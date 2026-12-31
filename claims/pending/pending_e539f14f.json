@@ -16,9 +16,20 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -33,7 +44,7 @@
   "variant": null,
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "notes": "Cohort of 1,610 consecutive conotruncal defect cases (57% male, 68% non-Hispanic white).",
+  "notes": "Cohort of 1,610 consecutive conotruncal defect cases (57% male, 68% non-Hispanic white). Grounding (2026-12-30): SRI Name Resolver, SRI Node Normalizer, and JAX HPO API; RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -42,6 +53,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }

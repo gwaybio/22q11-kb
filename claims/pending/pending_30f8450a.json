@@ -14,11 +14,34 @@
   "source_tier": "primary",
   "source_quote": "In particular, a 22q11del was more likely with a concurrent aortic arch anomaly as compared to a normal aortic arch in TA (OR 10.4, 95% CI: 3.50–30.92), VSD (OR 3.51, 95% CI: 1.43–8.64), IAA-B (OR 3.02, 95% CI: 1.30–7.03), and TOF (OR 2.92, 95% CI: 1.81–4.71).",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal aortic arch morphology",
+    "object_id": "HP:0012303",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012303",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001629",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -33,7 +56,7 @@
   "variant": null,
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
-  "notes": "Lesion-stratified logistic regression for ventricular septal defect (VSD) subset.",
+  "notes": "Lesion-stratified logistic regression for ventricular septal defect (VSD) subset. Grounding (2026-12-30): SRI Name Resolver, SRI Node Normalizer, and JAX HPO API; RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -42,6 +65,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }

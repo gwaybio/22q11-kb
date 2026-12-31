@@ -14,11 +14,39 @@
   "source_tier": "primary",
   "source_quote": "Those with pulmonary atresia were also more likely to have a 22q11del (OR 2.03, 95% CI: 1.02–4.02) compared to those with pulmonary stenosis.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Pulmonary valve atresia",
+    "object_id": "HP:0010882",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010882",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001642",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -33,7 +61,7 @@
   "variant": null,
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
-  "notes": "Multivariable logistic regression in TOF subset adjusted for aortic arch anomaly, MAPCAs, and discontinuous branch pulmonary arteries (p=0.04 reported in Abstract).",
+  "notes": "Multivariable logistic regression in TOF subset adjusted for aortic arch anomaly, MAPCAs, and discontinuous branch pulmonary arteries (p=0.04 reported in Abstract). Grounding (2026-12-30): SRI Name Resolver, SRI Node Normalizer, and JAX HPO API; RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -42,6 +70,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }
