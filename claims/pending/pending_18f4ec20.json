@@ -13,7 +13,28 @@
   "source_date": "2009-02-06",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002721",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,11 +46,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "FISH (22q11.2), echocardiography, and B and T cell function testing",
-  "notes": "Single-patient case report (n=1, 11.9-year-old boy); patient also lacked palatal cleft and congenital asymmetric crying facies, illustrating phenotypic variability of 22q11.2DS."
+  "notes": "Single-patient case report (n=1, 11.9-year-old boy); patient also lacked palatal cleft and congenital asymmetric crying facies, illustrating phenotypic variability of 22q11.2DS. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0000829, MONDO:0005453, HP:0002721; NCBITaxon:9606). Claim-only (semantic_triple: null per DESIGN.md A7) because the assertion describes phenotypic variability (manifesting with hypoparathyroidism in the absence of congenital heart defects and immunodeficiency). RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }
