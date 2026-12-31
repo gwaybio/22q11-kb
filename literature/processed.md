@@ -597,3 +597,4 @@
 | Hanson 2015 | 25064419 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Hubbard 2016 | 26678674 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Toulopoulou 2019 | 30535067 | 0 | 2026-12-30 | out of scope (0 claims) |
+| Lewis 2007 | 17923685 | 16 | 2026-12-30 | 89f93c33,c00a48de,58fdce57,6782c848,460da7e4,fad92934,a7a7f094,fd533370,20d4d181,945d2fd3,71028311,5d4d6903,09478c1f,47843982,423f945c,67329384 |
