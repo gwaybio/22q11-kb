@@ -13,22 +13,46 @@
   "source_date": "2022-11-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004322",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Short stature",
+    "object_id": "HP:0004322",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "There were 90 (22.7% of 397) individuals with 22q11.2DS who met the criteria for short stature; these comprised 43 (47.8%) males and 47 (52.2%) females, indicating no sex differences (p = 0.8995). The overall proportion of the adult 22q11.2DS sample with short stature was 7.6-fold greater than population expectations (p < 0.0001).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "notes": "Short stature defined as <3rd percentile (2 SDs below population mean) of Canadian WHO norms.",
+  "notes": "Short stature defined as <3rd percentile (2 SDs below population mean) of Canadian WHO norms. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0004322, NCBITaxon:9606). RTX-KG2 (kg2cploverdb.transltr.io): 2 existing edges (biolink:manifestation_of, 2 sources each) between MONDO:0018923 and HP:0004322.",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
-  "organism": "human"
+  "organism": "human",
+  "organism_id": "NCBITaxon:9606"
 }

@@ -13,22 +13,44 @@
   "source_date": "2022-11-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004322",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "The logistic regression model was statistically significant (likelihood ratio χ2 = 24.5, df = 6, p = 0.0004). As hypothesized, moderate-to-severe ID and major CHD were significant independent predictors of short stature (Figure 3).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "notes": "Binomial logistic regression in the n = 314 subgroup with known 22q11.2 deletion extent, adjusted for sex, age, ethnicity, major CHD, moderate-to-severe ID, and deletion extent.",
+  "notes": "Binomial logistic regression in the n = 314 subgroup with known 22q11.2 deletion extent, adjusted for sex, age, ethnicity, major CHD, moderate-to-severe ID, and deletion extent. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0001249 [corpus convention for ID; moderate=HP:0002342, severe=HP:0010864], HP:0004322, NCBITaxon:9606); claim-only (within-cohort multivariable phenotype predictor, no Phenotype-to-Phenotype predicate in edge_constraints.yaml).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
-  "organism": "human"
+  "organism": "human",
+  "organism_id": "NCBITaxon:9606"
 }
