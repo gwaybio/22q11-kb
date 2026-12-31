@@ -9,11 +9,28 @@
   "source_tier": "primary",
   "status": "pending",
   "evidence_type": "ECO:0000179",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:58150",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005990",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "hand2",
+    "subject_id": "NCBIGene:58150",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Thyroid hypoplasia",
+    "object_id": "HP:0005990"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "organism": "zebrafish",
@@ -22,6 +39,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "a456d6b4",
@@ -33,5 +55,7 @@
   "genotype": "hanc99 (hand2 hypomorphic insertion homozygote)",
   "assay": "in situ hybridisation and T4 immunostaining",
   "source_quote": "The reduced size of the primordium persisted during development and resulted in a smaller differentiated gland at the larval stages (Fig. 1Q). The fact that thyroid development in hanc99 mutants followed a similar, albeit less-severe, phenotypic trend to that of hans6 mutants confirms that it is the han locus in the hans6 deletion that is involved in thyroid development.",
-  "notes": "Tests an independent hand2 insertion allele (hanc99) to exclude neighboring loci within the <=100 kb hans6 deletion."
+  "notes": "Tests an independent hand2 insertion allele (hanc99) to exclude neighboring loci within the <=100 kb hans6 deletion. [Grounder 2026-12-30: Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, NCBI Gene, EBI OLS4 (HPO/UBERON). Triple: NCBIGene:58150 (Danio rerio hand2) GENE_ASSOCIATED_WITH_CONDITION HP:0005990 (Thyroid hypoplasia). Context: NCBITaxon:7955 (Danio rerio), UBERON:0002046 (thyroid gland); ZFIN allele hanc99 kept in genotype text. RTX-KG2 TRAPI endpoint unavailable (HTTP 404).]",
+  "organism_id": "NCBITaxon:7955",
+  "tissue_id": "UBERON:0002046"
 }

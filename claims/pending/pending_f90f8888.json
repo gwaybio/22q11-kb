@@ -9,11 +9,28 @@
   "source_tier": "primary",
   "status": "pending",
   "evidence_type": "ECO:0000179",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:30538",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005990",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "fgf8a",
+    "subject_id": "NCBIGene:30538",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Thyroid hypoplasia",
+    "object_id": "HP:0005990"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "organism": "zebrafish",
@@ -22,6 +39,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "f90f8888",
@@ -33,5 +55,7 @@
   "genotype": "aceti282a (fgf8ti282a homozygote)",
   "assay": "in situ hybridisation for thyroid markers and T4 immunostaining",
   "source_quote": "In zebrafish ace mutant embryos, the fgf8 gene is disrupted (Reifers et al., 1998). In this mutant, a reduced size of the thyroid primordium at early stages (Fig. 6A-F) and a reduced number of follicles after differentiation (Fig. 6G,H) indicates that fgf8 is required for normal thyroid development.",
-  "notes": "Authors also note fgf8 is not visibly expressed in the thyroid primordium itself (data not shown), suggesting non-cell-autonomous action."
+  "notes": "Authors also note fgf8 is not visibly expressed in the thyroid primordium itself (data not shown), suggesting non-cell-autonomous action. [Grounder 2026-12-30: Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, NCBI Gene, EBI OLS4 (HPO/UBERON). Triple: NCBIGene:30538 (Danio rerio fgf8a/ace) GENE_ASSOCIATED_WITH_CONDITION HP:0005990 (Thyroid hypoplasia). Context: NCBITaxon:7955 (Danio rerio), UBERON:0002046 (thyroid gland); ZFIN allele fgf8ti282a kept in genotype text. RTX-KG2 TRAPI endpoint unavailable (HTTP 404).]",
+  "organism_id": "NCBITaxon:7955",
+  "tissue_id": "UBERON:0002046"
 }

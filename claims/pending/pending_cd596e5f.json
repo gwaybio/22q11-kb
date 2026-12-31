@@ -9,11 +9,28 @@
   "source_tier": "primary",
   "status": "pending",
   "evidence_type": "ECO:0000179",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:58150",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0008191",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "hand2",
+    "subject_id": "NCBIGene:58150",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Thyroid agenesis",
+    "object_id": "HP:0008191"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "organism": "zebrafish",
@@ -22,6 +39,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "cd596e5f",
@@ -33,5 +55,7 @@
   "genotype": "hans6 (hand2 null deletion homozygote)",
   "assay": "T4 immunostaining and endoderm marker in situ hybridisation",
   "source_quote": "We found that the hands off mutant hans6 lacks the differentiated thyroid gland completely at the larval stages (Fig. 1A,B). hans6 has been identified based on defective heart, pharynx and fin development, and so we wondered to what extent endoderm is affected. At 24 hpf, when the thyroid starts to develop, the endoderm appeared to be normal, based on marker expression, indicating that endoderm specification was normal in hans6 mutants (Fig. 1C,D).",
-  "notes": "Thyroid follicles assessed by anti-T4 immunostaining from ~60 hpf; homozygous hans6 embryos confirmed by MF20 myocardial immunostaining."
+  "notes": "Thyroid follicles assessed by anti-T4 immunostaining from ~60 hpf; homozygous hans6 embryos confirmed by MF20 myocardial immunostaining. [Grounder 2026-12-30: Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, NCBI Gene, EBI OLS4 (HPO/UBERON). Triple: NCBIGene:58150 (Danio rerio hand2) GENE_ASSOCIATED_WITH_CONDITION HP:0008191 (Thyroid agenesis). Context: NCBITaxon:7955 (Danio rerio), UBERON:0002046 (thyroid gland); ZFIN allele hans6 kept in genotype text (genotype_id requires MGI). RTX-KG2 TRAPI endpoint unavailable (HTTP 404).]",
+  "organism_id": "NCBITaxon:7955",
+  "tissue_id": "UBERON:0002046"
 }
