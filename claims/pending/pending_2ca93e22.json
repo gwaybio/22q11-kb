@@ -10,7 +10,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:27300",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17823",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +47,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "2ca93e22",
@@ -30,5 +61,6 @@
   "evidence_type": "ECO:0000034",
   "knowledge_level": "knowledge_assertion",
   "source_quote": "All patients should have vitamin D supplementation; patients with documented hypocalcemia, relative or absolute hypoparathyroidism, or both may have to have prescribed hormonal forms (eg, calcitriol) supervised by endocrinologist.",
-  "notes": "International 22q11.2 Deletion Syndrome Consortium consensus guideline recommendation (Table I footnote)."
+  "notes": "International 22q11.2 Deletion Syndrome Consortium consensus guideline recommendation (Table I footnote). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (HPO/ChEBI/MONDO), and RTX-KG2 (kg2cploverdb.transltr.io). Claim-only (multi-drug consensus guideline recommendation: vitamin D CHEBI:27300, calcitriol CHEBI:17823; hypocalcemia HP:0002901, hypoparathyroidism HP:0000829).",
+  "organism_id": "NCBITaxon:9606"
 }

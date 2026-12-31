@@ -8,9 +8,31 @@
   "source_date": "2011-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hypoparathyroidism",
+    "object_id": "HP:0000829"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +43,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "62fc699e",
@@ -31,5 +58,6 @@
   "knowledge_level": "observation",
   "assay": "fluorescence in situ hybridization (FISH); serum total calcium",
   "source_quote": "At 5 days of life, he had jerky movements. On presentation to the local emergency department, his total calcium level was 4.7 mg/dL, and later partial hypoparathyroidism was diagnosed.",
-  "notes": "Original illustrative case report (n=1, 12-year-old boy with de novo 22q11.2DS confirmed by FISH, negative parental deletion studies)."
+  "notes": "Original illustrative case report (n=1, 12-year-old boy with de novo 22q11.2DS confirmed by FISH, negative parental deletion studies). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (HPO/ChEBI/MONDO), and RTX-KG2 (kg2cploverdb.transltr.io). RTX-KG2 corroborates MONDO:0001220 (HP:0000829) coexists_with MONDO:0008564 (n_sources=2, PMID:11339371, PMID:15100156, PMID:19066739) and HP:0002901 manifestation_of MONDO:0008564 (n_sources=2). Composite assay field left without single assay_id.",
+  "organism_id": "NCBITaxon:9606"
 }

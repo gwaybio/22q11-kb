@@ -8,9 +8,26 @@
   "source_date": "2011-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Expressive language delay",
+    "object_id": "HP:0002474"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002474",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +38,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "1336b45c",
@@ -31,5 +53,6 @@
   "knowledge_level": "observation",
   "assay": "fluorescence in situ hybridization (FISH); developmental assessment",
   "source_quote": "However, he exhibited significant delays in the emergence of language: he never babbled, spoke his first words at age 3 years, and only achieved full conversational speech at 7 years. However, he had relative strengths in receptive language and communicated appropriately by the use of sign language.",
-  "notes": "Original illustrative case report (n=1, 12-year-old boy with de novo 22q11.2DS)."
+  "notes": "Original illustrative case report (n=1, 12-year-old boy with de novo 22q11.2DS). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (HPO/ChEBI/MONDO), and RTX-KG2 (kg2cploverdb.transltr.io). No direct RTX-KG2 edge found for MONDO:0018923 -> HP:0002474. Composite assay field left without single assay_id.",
+  "organism_id": "NCBITaxon:9606"
 }
