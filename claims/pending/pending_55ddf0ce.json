@@ -8,7 +8,23 @@
   "source_date": "2011-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20471",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0005385",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +54,7 @@
   "genotype": "Six1-/- Tbx1+/-",
   "assay": "gross cardiovascular morphological analysis (C57BL6/CD-1 mixed background)",
   "source_quote": "Similar to Eya1/Tbx1 compound mutants, 63% of Six1 –/– Tbx1 +/– mutants ( n = 8) had cardiovascular phenotypes, in contrast to less than 5% of Six1 –/– mutants ( n = 20) and 33% of Tbx1 +/– mutants ( n = 9).",
-  "notes": "Table 3."
+  "notes": "Table 3. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090): NCBIGene:20471 (Six1), NCBIGene:21380 (Tbx1), MP:0005385 (cardiovascular system phenotype); context NCBITaxon:10090, UBERON:0004535 (cardiovascular system). Claim-only (semantic_triple: null per DESIGN.md A7): epistatic two-gene genetic interaction penetrance comparison. RTX-KG2 N/A for claim-only.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0004535"
 }

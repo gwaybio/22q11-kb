@@ -8,7 +8,23 @@
   "source_date": "2011-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20471",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14048",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14179",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +54,8 @@
   "construct": "2.4-kb mouse Fgf8 enhancer luciferase reporter and Six1-binding site mutants",
   "assay": "luciferase reporter assay",
   "source_quote": "Cotransfection of either Six1 or Eya1 resulted in a 3-fold increase in reporter activity, and there was synergistic enhancement of the reporter activity to approximately 13-fold when both factors were present (Figure 4 M). Because truncation analyses indicated that the second conserved region (Fgf8-d) had relatively higher activity than the first and third regions (Figure 4 N), we focused on the 2 putative Six1-binding sites within the second conserved region. Mutation of these 2 sites significantly decreased reporter activity (Figure 4 O).",
-  "notes": "Figure 4L-O; 3 independent assays, each with 3 replicates; paired 2-tailed Student's t test (P < 0.05)."
+  "notes": "Figure 4L-O; 3 independent assays, each with 3 replicates; paired 2-tailed Student's t test (P < 0.05). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090 for mouse genes) and khepri lookup-ids: NCBIGene:20471 (Six1), NCBIGene:14048 (Eya1), NCBIGene:14179 (Fgf8); context NCBITaxon:9606 (human host cell line), CVCL_0045 (HEK293), OBI:0002082 (reporter gene assay). Claim-only (semantic_triple: null per DESIGN.md A7): synergistic two-factor transcriptional activation of an enhancer luciferase reporter (ACTIVATES requires Protein->Protein/Pathway activity). RTX-KG2 N/A for claim-only.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_0045",
+  "assay_id": "OBI:0002082"
 }

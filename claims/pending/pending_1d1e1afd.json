@@ -8,7 +8,28 @@
   "source_date": "2011-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20471",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14179",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011613",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011588",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +59,7 @@
   "genotype": "Six1Cre/hpAP/- Fgf8f/+",
   "assay": "gross cardiovascular morphological analysis",
   "source_quote": "Six1 –/– and Six1 Cre/hpAP/+ Fgf8 f/+ mutants had only rare great vessel defects (Table 2 ); however, 83% of Six1 Cre/hpAP/– Fgf8 f/+ mutants exhibited IAA-B or cervical aortic arch phenotypes.",
-  "notes": "Table 2 and Supplemental Figure 9. Demonstrates in vivo genetic interaction between Six1 and Fgf8 in cardiovascular morphogenesis."
+  "notes": "Table 2 and Supplemental Figure 9. Demonstrates in vivo genetic interaction between Six1 and Fgf8 in cardiovascular morphogenesis. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090): NCBIGene:20471 (Six1), NCBIGene:14179 (Fgf8), HP:0011613 (Interrupted aortic arch type B), HP:0011588 (Cervical aortic arch); context NCBITaxon:10090, UBERON:0001508 (arch of aorta). Claim-only (semantic_triple: null per DESIGN.md A7): two-gene conditional genetic interaction (Six1Cre/hpAP/- Fgf8f/+). RTX-KG2 N/A for claim-only.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001508"
 }
