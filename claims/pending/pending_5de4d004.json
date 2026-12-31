@@ -10,11 +10,39 @@
   "source_date": "2014-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002296",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001861",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "aspiration",
+    "object_id": "MP:0002296",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "organism": "mouse",
@@ -23,6 +51,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "5de4d004",
@@ -33,5 +66,9 @@
   "tissue": "nasal sinuses, Eustachian tubes, and lungs",
   "assay": "histology (H&E, PAS) and immunohistochemistry (anti-milk protein, anti-CD64)",
   "source_quote": "In the nasal sinuses, Eustachian tubes and lungs of LgDel but not WT littermate P7 pups, we found protein-rich aggregates that included murine milk protein, bacteria, red blood cells, macrophages and neutrophils (Fig. 2; P≤0.05, chi square; n=LgDel: 4/5, WT: 1/4). In the nasal sinuses, there were large accumulations of murine milk protein, frequently infiltrated with CD-64-positive neutrophils (Fig. 2, top right).",
-  "notes": "Eustachian tubes also showed mucus accumulations and increased PAS-positive goblet cells; lungs contained milk protein aggregates, red blood cells, and macrophages."
+  "notes": "Eustachian tubes also showed mucus accumulations and increased PAS-positive goblet cells; lungs contained milk protein aggregates, red blood cells, and macrophages. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, NCBITaxon:10090) and EBI OLS4 (MP/UBERON/OBI). RTX-KG2 helper unavailable (literature.rtx_kg2 module absent). Entities: MONDO:0018923, MP:0002296 (aspiration), MP:0001861 (lung inflammation), MGI:3702642 (LgDel). Composite tissue and assay left null.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": null,
+  "genotype_id": "MGI:3702642",
+  "assay_id": null
 }

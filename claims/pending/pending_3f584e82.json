@@ -10,11 +10,39 @@
   "source_date": "2014-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001065",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001071",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal trigeminal nerve morphology",
+    "object_id": "MP:0001065",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "organism": "mouse",
@@ -23,6 +51,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "3f584e82",
@@ -33,5 +66,9 @@
   "tissue": "E10.5 trigeminal nerve (CN V) and facial nerve (CN VII)",
   "assay": "whole-mount neurofilament (2H3) immunohistochemistry and blinded morphological scoring",
   "source_quote": "CN V anomalies occurred in a higher percentage of LgDel (42%) versus WT (16%, P<0.005; Fisher’s exact test) embryos. CN VII branching failure also occurred at a higher frequency in the LgDel (28%) versus WT (18%) mice; however, this difference did not reach significance (P≤0.1).",
-  "notes": "Scored blind to genotype by four independent observers across 24 LgDel and 23 WT E10.5 embryos."
+  "notes": "Scored blind to genotype by four independent observers across 24 LgDel and 23 WT E10.5 embryos. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, NCBITaxon:10090) and EBI OLS4 (MP/UBERON/OBI). RTX-KG2 helper unavailable (literature.rtx_kg2 module absent). Entities: MONDO:0018923, MP:0001065 (abnormal trigeminal nerve morphology), MP:0001071 (abnormal facial nerve morphology), MGI:3702642 (LgDel). Composite tissue left null.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": null,
+  "genotype_id": "MGI:3702642",
+  "assay_id": null
 }

@@ -10,11 +10,34 @@
   "source_date": "2014-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009885",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal palatal shelf elevation",
+    "object_id": "MP:0009885",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "organism": "mouse",
@@ -23,6 +46,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "62b1b6bf",
@@ -32,5 +60,10 @@
   "genotype": "LgDel",
   "tissue": "developing palate",
   "assay": "histological sectioning",
-  "source_quote": "In mid-gestation (E13.5) LgDel embryos, we found evidence of failed palatal shelf elevation (Fig. 3, middle), albeit at fairly low penetrance (2/7 LgDel versus 0/7 WT), parallel to low penetrance of similar phenotypes in 22q11DS patients (Kobrynski and Sullivan, 2007). We found no clear evidence of palatal cartilage thinning or other signs of palatal dysmorphogenesis in P7 LgDel pups (not shown), perhaps because severely affected pups are lost at or soon after birth."
+  "source_quote": "In mid-gestation (E13.5) LgDel embryos, we found evidence of failed palatal shelf elevation (Fig. 3, middle), albeit at fairly low penetrance (2/7 LgDel versus 0/7 WT), parallel to low penetrance of similar phenotypes in 22q11DS patients (Kobrynski and Sullivan, 2007). We found no clear evidence of palatal cartilage thinning or other signs of palatal dysmorphogenesis in P7 LgDel pups (not shown), perhaps because severely affected pups are lost at or soon after birth.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001716",
+  "genotype_id": "MGI:3702642",
+  "assay_id": null,
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, NCBITaxon:10090) and EBI OLS4 (MP/UBERON/OBI). RTX-KG2 helper unavailable (literature.rtx_kg2 module absent). Entities: MONDO:0018923, MP:0009885 (abnormal palatal shelf elevation), MGI:3702642 (LgDel); context UBERON:0001716 (secondary palate)."
 }
