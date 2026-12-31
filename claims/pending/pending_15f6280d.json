@@ -9,17 +9,34 @@
   "source_date": "2010-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001252",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "15f6280d",
@@ -27,5 +44,5 @@
   "evidence_strength": 3,
   "source_quote": "The two groups were not different (p=.705) in their tone however the group with 22q11.2 had decreased or very low tone in 37.5% compared with 20.8% in the community controls.",
   "assay": "Brief neurological tone examination (upper-arm and trunk range of motion, arm shaking, posterior scarf sign)",
-  "notes": "Negative finding for group difference in muscle tone vs IQ-comparable community controls (n=40 22q11.2DS, n=24 controls)."
+  "notes": "Negative finding for group difference in muscle tone vs IQ-comparable community controls (n=40 22q11.2DS, n=24 controls). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0001252 (Hypotonia); context NCBITaxon:9606 (Homo sapiens), neurological tone examination assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): null statistical group comparison for muscle tone vs IQ-comparable controls. RTX-KG2 check N/A (claim-only)."
 }

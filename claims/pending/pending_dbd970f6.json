@@ -9,17 +9,44 @@
   "source_date": "2010-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002172",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007010",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001252",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "dbd970f6",
@@ -27,5 +54,5 @@
   "evidence_strength": 2,
   "source_quote": "There were no differences in Visual Motor Integration and Motor Coordination Subscales of the VMI, Vineland Daily Living Skills, total WIAT score, and age of walking11 related to tone but there was an effect of normal and high axial stability vs low axial stability on the Motor Coordination scale of the VMI ( 85.6 ( SD 15.6) vs 77.4 (SD 14.6); p = .04).",
   "assay": "Blondis Motor Battery Axial Stability subtest and Beery-Buktenica VMI Motor Coordination subtest",
-  "notes": "Post hoc exploratory analysis across the entire study sample (strength 2). Borderline trends for axial stability were also noted for age of walking (13.7 vs 15.9 months, p=.06) and Vineland Daily Living Skills (77.30 vs 69.5, p=.06)."
+  "notes": "Post hoc exploratory analysis across the entire study sample (strength 2). Borderline trends for axial stability were also noted for age of walking (13.7 vs 15.9 months, p=.06) and Vineland Daily Living Skills (77.30 vs 69.5, p=.06). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0002172 (Postural instability), HP:0007010 (Poor fine motor coordination), HP:0001252 (Hypotonia); context NCBITaxon:9606 (Homo sapiens), composite motor/VMI assays left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): post hoc phenotype-to-phenotype association on measured quantitative scores across the combined sample. RTX-KG2 check N/A (claim-only)."
 }

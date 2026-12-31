@@ -9,17 +9,44 @@
   "source_date": "2010-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001337",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001324",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031826",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "abaeec24",
@@ -27,5 +54,5 @@
   "evidence_strength": 3,
   "source_quote": "On the neurological examination, there were no differences in the two groups (p=.906) with 82.5% of the children with 22q11.2 having a normal neurological examinatino.",
   "assay": "Brief general neurological examination (finger-to-nose tremor, arm/grip strength, deep tendon reflexes)",
-  "notes": "Negative finding in IQ-comparable school-aged cohort (n=40 22q11.2DS, n=24 controls). Note paper typo 'examinatino' preserved verbatim in source_quote."
+  "notes": "Negative finding in IQ-comparable school-aged cohort (n=40 22q11.2DS, n=24 controls). Note paper typo 'examinatino' preserved verbatim in source_quote. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0001337 (Tremor), HP:0001324 (Muscle weakness), HP:0031826 (Abnormal reflex); context NCBITaxon:9606 (Homo sapiens), composite neurological exam assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding on composite neurological exam vs IQ-comparable controls. RTX-KG2 check N/A (claim-only)."
 }

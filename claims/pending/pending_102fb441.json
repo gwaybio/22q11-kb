@@ -9,17 +9,34 @@
   "source_date": "2010-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007015",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "102fb441",
@@ -27,5 +44,5 @@
   "evidence_strength": 3,
   "source_quote": "On the Motor Battery Ball Skills test (Table II), there was no difference between the two groups (p=.387) with the majority (67.5%) of the children with 22q11.2 in the normal range.",
   "assay": "Blondis Motor Battery Ball Skills subtest",
-  "notes": "Negative finding in IQ-comparable school-aged cohort (n=40 22q11.2DS, n=24 community controls). Note: abstract prints p=.378 whereas Results prints p=.387."
+  "notes": "Negative finding in IQ-comparable school-aged cohort (n=40 22q11.2DS, n=24 community controls). Note: abstract prints p=.378 whereas Results prints p=.387. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0007015 (Poor gross motor coordination); context NCBITaxon:9606 (Homo sapiens), Blondis Motor Battery assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding on measured motor subtest vs IQ-comparable controls. RTX-KG2 check N/A (claim-only)."
 }

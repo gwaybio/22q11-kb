@@ -9,17 +9,41 @@
   "source_date": "2010-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002172",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Postural instability",
+    "object_id": "HP:0002172",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "21cc2649",
@@ -27,5 +51,5 @@
   "evidence_strength": 3,
   "source_quote": "But, on the Axial Stability test (Table II), the children with 22q.11.2 did less well (p=.026) with 52.6% functioning at ≤1.5 SD below the mean.",
   "assay": "Blondis Motor Battery Axial Stability subtest (tandem gait, single-leg stance, proprioceptive hand imitation, tandem stance with eyes closed)",
-  "notes": "IQ-comparable school-aged cohort (n=40 22q11.2DS, n=24 community controls). Note paper typo '22q.11.2' preserved verbatim in source_quote."
+  "notes": "IQ-comparable school-aged cohort (n=40 22q11.2DS, n=24 community controls). Note paper typo '22q.11.2' preserved verbatim in source_quote. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002172 (Postural instability), result_polarity=positive; context NCBITaxon:9606 (Homo sapiens), Blondis Motor Battery assay left ungrounded. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
