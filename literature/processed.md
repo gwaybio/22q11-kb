@@ -601,3 +601,4 @@
 | Tan 2008 | 18495928 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Kurahashi 2003 | 12557125 | 7 | 2026-12-30 | 5b813022,2e7fc824,8fe3e1e0,a7b7c3ab,40c15e05,4b0429f8,f3ffe453 |
 | Carter 2009 | 19606488 | 20 | 2026-12-30 | 58a4fd6c,5e14773f,c55d45ae,0f061d7c,916b523d,abb41a25,07596237,473b5ec1,140928f1,6114d1fc,9a7da1cb,0a408be9,129fe794,be450cdb,b550fe76,b660a11b,6f20c38f,3c4bb8a7,bdecf458,ae068c83 |
+| McKinnell 2008 | 18066051 | 13 | 2026-12-30 | pending_0f505012, pending_6a6a4b29, pending_4caa3f0e, pending_7174597f, pending_b8e78e86, pending_c00a5112, pending_95333030, pending_11b19402, pending_2b9875f3, pending_95eb364f, pending_6ca1b995, pending_e895af6c, pending_2911b6c1 |
