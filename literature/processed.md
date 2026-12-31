@@ -488,3 +488,4 @@
 | Lange 2015 | 26471271 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Johnston 2008 | 18956803 | 5 | 2026-12-30 | 9046c0b2, 667e9ab3, ec52f987, 5b704e4b, 11f7c611 |
 | Sobin 2005 | 15520831 | 8 | 2026-12-30 | 492c6909, 744f6db3, 7860007a, ca5b7627, 4fdb2c78, a5ea488e, 0ac6a901, a9b5d2ff |
+| Shaffer 1994 | 7977360 | 0 | 2026-12-30 | out of scope (0 claims) |
