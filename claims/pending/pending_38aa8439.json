@@ -7,7 +7,33 @@
   "source_year": 1998,
   "source_date": "1998-08-18",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12846",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0042420",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:545959",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:41941",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:2178542",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +45,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +64,8 @@
   "tissue": "frontal cortex",
   "assay": "HPLC with electrochemical detection",
   "source_quote": "The calculated HVA/DOPAC ratios for homozygous (Homo) versus wild-type (wt) animals are as follows: HVA/DOPAC striatum = 0.05 ± 0.009 vs. 0.94 ± 0.71 ( P = 0.0001); HVA/DOPAC frontal cortex/males = 0.13 ± 0.04 vs. 2.77 ± 0.59 ( P = 0.003); HVA/DOPAC frontal cortex/females = 0.25 ± 0.09 vs. 3.05 ± 0.37 ( P = 0.002); HVA/DOPAC amygdala = 0.09 ± 0.009 vs. 1.56 ± 0.17 ( P = 0.0002); HVA/DOPAC hypothalamus/males = 0 vs. 0.41 ± 0.05 ( P = 0.0006); and HVA/DOPAC hypothalamus/females = 0 vs. 0.04 ± 0.008 ( P = 0.002);",
-  "notes": "Tested by nonparametric Mann-Whitney U test (Fig. 2B). Frontal cortex micropunches covered medial/ventral orbital and pre-/infra-limbic cortex."
+  "notes": "Tested by nonparametric Mann-Whitney U test (Fig. 2B). Frontal cortex micropunches covered medial/ventral orbital and pre-/infra-limbic cortex. Grounded via SRI Name Resolver + Node Normalizer and AllianceGenome/MGI (2026-12-30); Comt<tm1Kara> (MGI:2178542), mouse Comt (NCBIGene:12846).",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:2178542",
+  "tissue_id": "UBERON:0001870"
 }

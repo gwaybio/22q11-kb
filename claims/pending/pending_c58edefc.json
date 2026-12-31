@@ -7,11 +7,34 @@
   "source_year": 1998,
   "source_date": "1998-08-18",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12846",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0005655",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:2178542",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Comt",
+    "subject_id": "NCBIGene:12846",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "increased aggression",
+    "object_id": "MP:0005655",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "bel_notation": null,
   "curation_history": [
@@ -19,6 +42,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +60,7 @@
   "genotype": "Comt+/- (heterozygous COMT-deficient, mixed 129/J/C57B6 background)",
   "assay": "homogeneous set aggression test",
   "source_quote": "As expected, and in contrast to the other behavioral traits described above, aggressive behavior was greatly increased in heterozygous mice compared with the other two genotypes. Heterozygous pairs showed significantly higher frequency of aggressive behavior with shorter latencies compared with the other two genotypes.",
-  "notes": "Nonmonotonic gene-dosage effect (Fig. 5): repeated-measures ANOVA showed overall genotype effect on latency F(2,9) = 5.057, P < 0.05 (heterozygotes shorter than both wild-type and homozygotes, P < 0.05) and total aggressive bouts F(2,9) = 8.708, P < 0.01 (heterozygotes higher than both wild-type and homozygotes, P < 0.05); wild-type and homozygous males did not differ. Also observed in a pilot resident-intruder test (2/2 heterozygous vs. 0/4 wild-type/homozygous pairs, data not shown)."
+  "notes": "Nonmonotonic gene-dosage effect (Fig. 5): repeated-measures ANOVA showed overall genotype effect on latency F(2,9) = 5.057, P < 0.05 (heterozygotes shorter than both wild-type and homozygotes, P < 0.05) and total aggressive bouts F(2,9) = 8.708, P < 0.01 (heterozygotes higher than both wild-type and homozygotes, P < 0.05); wild-type and homozygous males did not differ. Also observed in a pilot resident-intruder test (2/2 heterozygous vs. 0/4 wild-type/homozygous pairs, data not shown). Grounded via SRI Name Resolver + Node Normalizer and AllianceGenome/MGI (2026-12-30); Comt<tm1Kara> (MGI:2178542), mouse Comt (NCBIGene:12846).",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:2178542"
 }
