@@ -16,7 +16,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0016698",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:118427",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1901",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,11 +46,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "UCSC Genome Browser BLAT sequence mapping",
-  "notes": "Evaluated against the UCSC Genome Bioinformatics November 2002 freeze; the authors updated the chromosome 1 breakpoint band designation from 1p22 to 1p21.2."
+  "notes": "Evaluated against the UCSC Genome Bioinformatics November 2002 freeze; the authors updated the chromosome 1 breakpoint band designation from 1p22 to 1p21.2. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground): MONDO:0016698 (ependymoma), HP:0031411 (Abnormal chromosome morphology; constitutional t(1;22) translocation), NCBIGene:118427 (OLFM3, NCBITaxon:9606), NCBIGene:1901 (S1PR1, paper symbol EDG-1 / NM_001400, NCBITaxon:9606), NCBITaxon:9606 (Homo sapiens); UCSC BLAT mapping lacks an exact OBI term (assay_id left null). Claim-only (semantic_triple: null per DESIGN.md A7): negative gene-disruption / genomic distance mapping observation; RTX-KG2 triple check N/A."
 }
