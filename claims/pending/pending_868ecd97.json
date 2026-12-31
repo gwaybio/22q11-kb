@@ -8,17 +8,50 @@
   "source_date": "2010-05-03",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006042",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12367",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006915",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "increased apoptosis",
+    "object_id": "MP:0006042",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +66,8 @@
   "genotype": "Tbx1lacZ/lacZ",
   "assay": "anti-caspase 3 immunohistochemistry",
   "source_quote": "To determine whether this loss is caused by cell death, we performed anti–caspase 3 immunostaining on isolated GI tracts of Tbx1lacZ/+ and Tbx1lacZ/lacZ embryos at E14.5 and E16.5. Results showed a significant increase in the number of apoptotic cells adjacent to the mesenteric artery of Tbx1lacZ/lacZ embryos (P < 0.01) at E16.5 (Fig. S3, F–G) but not at E14.5 (Fig. S3, E, E′, and G).",
-  "notes": "Apoptosis coincides with the E15.5–E16.5 loss of abnormal mesenteric lymphatic vessels in Tbx1-null embryos."
+  "notes": "Apoptosis coincides with the E15.5–E16.5 loss of abnormal mesenteric lymphatic vessels in Tbx1-null embryos. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground), EBI OLS4 (MP/GO/CL/UBERON/OBI), Cellosaurus, and UniProtKB; RTX-KG2 helper unavailable locally. Triple: NCBIGene:21380 (Tbx1) GENE_ASSOCIATED_WITH_CONDITION MP:0006042 (increased apoptosis); also linked to NCBIGene:12367 (Casp3) and GO:0006915 (apoptotic process).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002095",
+  "assay_id": "OBI:0001986"
 }

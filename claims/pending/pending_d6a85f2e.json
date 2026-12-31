@@ -8,17 +8,45 @@
   "source_date": "2010-05-03",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O43435",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0001935",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "TBX1",
+    "subject_id": "UniProtKB:O43435",
+    "predicate": "ACTIVATES",
+    "object": "endothelial cell proliferation",
+    "object_id": "GO:0001935",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +60,7 @@
   "cell_type": "human umbilical vein endothelial cell (HUVEC)",
   "assay": "anti-phosphohistone H3 immunocytofluorescence",
   "source_quote": "We evaluated cell proliferation by immunocytofluorescence with anti–phosphohistone H3. In HUVECs transfected with 3 µg human TBX1 expression vector, cell proliferation increased >1.8-fold above that of control cultures (Fig. 4 G).",
-  "notes": "Increased TBX1 protein expression after transfection was confirmed by Western blotting."
+  "notes": "Increased TBX1 protein expression after transfection was confirmed by Western blotting. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground), EBI OLS4 (MP/GO/CL/UBERON/OBI), Cellosaurus, and UniProtKB; RTX-KG2 helper unavailable locally. Triple: UniProtKB:O43435 (TBX1) ACTIVATES GO:0001935 (endothelial cell proliferation). assay_id left null (no exact OBI term for anti-pHH3 immunocytofluorescence).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0002618"
 }

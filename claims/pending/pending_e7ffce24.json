@@ -8,17 +8,55 @@
   "source_date": "2010-05-03",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0011089",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0012080",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001732",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001429",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "perinatal lethality, complete penetrance",
+    "object_id": "MP:0011089",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +71,7 @@
   "genotype": "Tie2-Cre; Tbx1flox/lacz",
   "assay": "conditional knockout survival and gross phenotypic analysis",
   "source_quote": "In contrast, this genotype was recovered at the normal Mendelian ratio (10/39) on embryonic day (E) 18.5. We established that Tie2-Cre; Tbx1flox/lacz mutants died between postnatal day (P) 2 and 4, when they showed growth failure, dehydration, and abdominal chylous ascites (Fig. 1 A′), which are features that were not present in controls (Fig. 1 A).",
-  "notes": "Tie2-Cre; Tbx1flox/lacz mice are null for Tbx1 in endothelial cells and heterozygous in all other tissues; 0/114 offspring recovered at weaning."
+  "notes": "Tie2-Cre; Tbx1flox/lacz mice are null for Tbx1 in endothelial cells and heterozygous in all other tissues; 0/114 offspring recovered at weaning. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground), EBI OLS4 (MP/GO/CL/UBERON/OBI), Cellosaurus, and UniProtKB; RTX-KG2 helper unavailable locally. Triple: NCBIGene:21380 (Tbx1) GENE_ASSOCIATED_WITH_CONDITION MP:0011089 (perinatal lethality, complete penetrance); additional phenotypes MP:0012080 (chylous ascites), MP:0001732 (postnatal growth retardation), MP:0001429 (dehydration). genotype_id/assay_id left null (compound Cre-loxP genotype and composite assay).",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000115"
 }
