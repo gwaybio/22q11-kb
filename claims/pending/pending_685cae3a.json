@@ -8,9 +8,27 @@
   "source_date": "2020-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Sleep disturbance",
+    "object_id": "HP:0002360",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002360",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,13 +37,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "evidence_type": "ECO:0000180",
   "evidence_strength": 2,
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +66,5 @@
   "knowledge_level": "observation",
   "assay": "Children's Sleep Habits Questionnaire (CSHQ) parent-reported online survey",
   "source_quote": "The mean total CSHQ score was significantly elevated at 57.2, with all but one participant having a score >41.",
-  "notes": "Cross-sectional anonymous online parent survey (n=30, 53% female) via the 22q11.2 Foundation; Table 1 reports total CSHQ mean 57.2 (SD 9.9); all 13 children aged 4-10 years scored >41. Voluntary online recruitment introduces potential selection bias toward symptomatic responders."
+  "notes": "Cross-sectional anonymous online parent survey (n=30, 53% female) via the 22q11.2 Foundation; Table 1 reports total CSHQ mean 57.2 (SD 9.9); all 13 children aged 4-10 years scored >41. Voluntary online recruitment introduces potential selection bias toward symptomatic responders. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (RTX-KG2 TRAPI endpoint unavailable)."
 }
