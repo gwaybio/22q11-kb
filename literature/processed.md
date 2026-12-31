@@ -412,3 +412,4 @@
 | Karpinski BA et al. (2014) Dis Model Mech | 24357327 | 15 | 2026-12-30 | pending_36beead8, pending_5de4d004, pending_9b0f1d3b, pending_62b1b6bf, pending_b55eccea, pending_e1efef40, pending_b36277f2, pending_a6e6550c, pending_3f584e82, pending_1e7e3189, pending_3efe3a3c, pending_9b8513f2, pending_d395690d, pending_362219c7, pending_a0f522bc |
 | Maynard 2006 | 16897343 | 11 | 2026-12-30 | c883427d,ed12d884,c30af1a3,b46c8697,28af2c37,6a52083f,143c11c3,c603541b,05af89f3,e50c4230,0a6787e6 |
 | Maynard 2013 | 23077214 | 10 | 2026-12-30 | d7c4fc66, c78dad89, 291952e5, e073d1af, 0b74614f, 7ec35085, 89f3142f, 04a6bd50, bcb0d4a1, 822ef4d4 |
+| Mukai 2008 | 18836441 | 23 | 2026-12-30 | 54adb2c7, c6176b8c, a7c3c6d2, 7ec906df, 29152dc7, ecf2af63, 057fd22c, d5ada4da, 833eaa32, 1730e800, 792b6660, e2049521, f7bd65be, 12a676ef, 972cb001, 85fec48e, 87bb5a32, 44b7ccf8, 3c91360c, f60d1d5d, d51954c3, 01557697, c7e3795e |
