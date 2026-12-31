@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12741",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0020396",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001442",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "90d947f9",
@@ -33,5 +54,7 @@
   "tissue": "dorsal hippocampus",
   "construct": "AAV-2/9 doxycycline-inducible Cldn5 shRNA",
   "assay": "social novelty task and grooming behavior assay",
-  "notes": "Behavioral testing performed starting 2 weeks after doxycycline (2 mg/ml) supplementation in drinking water vs non-targeting AAV control."
+  "notes": "Behavioral testing performed starting 2 weeks after doxycycline (2 mg/ml) supplementation in drinking water vs non-targeting AAV control. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, UniProt, and Cellosaurus; RTX-KG2 check unavailable (literature.rtx_kg2 absent / TRAPI unreachable). Claim-only (semantic_triple: null) per DESIGN.md A7 (multi-object behavioral phenotype claim combining social novelty preference and grooming behavior). Entities: NCBIGene:12741 (Cldn5, mouse), MP:0020396 (abnormal social recognition), MP:0001442 (decreased grooming behavior), NCBITaxon:10090 (Mus musculus), UBERON:0002421 (hippocampal formation; closest UBERON term for dorsal hippocampus).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002421"
 }

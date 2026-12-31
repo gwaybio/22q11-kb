@@ -8,9 +8,32 @@
   "source_date": "2018-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Cldn5",
+    "subject_id": "NCBIGene:12741",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal blood-brain barrier function",
+    "object_id": "MP:0005167",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12741",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0005167",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003070",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "8c99cd98",
@@ -33,5 +61,7 @@
   "tissue": "dorsal hippocampus",
   "construct": "AAV-2/9 doxycycline-inducible Cldn5 shRNA",
   "assay": "immunohistochemistry for biotin and fibrinogen extravasation",
-  "notes": "Adult (8-12 week) C57BL/6J mice given doxycycline (2 mg/ml in drinking water); vascular length (isolectin-IB4) was also unchanged (Supplementary Figure 4c). Split from mPFC context (pending_0b04694e)."
+  "notes": "Adult (8-12 week) C57BL/6J mice given doxycycline (2 mg/ml in drinking water); vascular length (isolectin-IB4) was also unchanged (Supplementary Figure 4c). Split from mPFC context (pending_0b04694e). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, UniProt, and Cellosaurus; RTX-KG2 check unavailable (literature.rtx_kg2 absent / TRAPI unreachable). Entities: NCBIGene:12741 (Cldn5, mouse), MP:0005167 (abnormal blood-brain barrier function), MP:0003070 (increased vascular permeability), NCBITaxon:10090 (Mus musculus), UBERON:0002421 (hippocampal formation; closest UBERON term for dorsal hippocampus).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002421"
 }

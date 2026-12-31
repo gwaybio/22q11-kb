@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7122",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O00501",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +31,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "2eabbf88",
@@ -36,5 +52,7 @@
     "text": "rs10314",
     "reference_sequence": "not stated"
   },
-  "notes": "Independent cell-line replication of the rs10314-mediated claudin-5 protein reduction observed in HEK293 cells."
+  "notes": "Independent cell-line replication of the rs10314-mediated claudin-5 protein reduction observed in HEK293 cells. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, UniProt, and Cellosaurus; RTX-KG2 check unavailable (literature.rtx_kg2 absent / TRAPI unreachable). Claim-only (semantic_triple: null) per DESIGN.md A7 (variant-specific self-expression reduction; no valid predicate in edge_constraints.yaml). Variant rs10314 not normalized (reference_sequence: 'not stated'). Entities: NCBIGene:7122 (CLDN5), UniProtKB:O00501 (Claudin-5), NCBITaxon:9606 (Homo sapiens), CVCL_0025 (Caco-2).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_0025"
 }

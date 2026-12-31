@@ -10,7 +10,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:49713",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:5613",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:3647",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O54942",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12741",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +46,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "e7cd222e",
@@ -32,5 +63,7 @@
   "organism": "Mus musculus",
   "tissue": "brain microvasculature",
   "assay": "Western blot and real-time RT-PCR of brain capillary fractions",
-  "notes": "Wild-type C57BL/6J mice evaluated 24 h after tail-vein injection; chlorpromazine also increased ZO-1 (P<0.05) in vivo, whereas downstream Wnt signaling targets Axin-2 and Sox17 were unaffected."
+  "notes": "Wild-type C57BL/6J mice evaluated 24 h after tail-vein injection; chlorpromazine also increased ZO-1 (P<0.05) in vivo, whereas downstream Wnt signaling targets Axin-2 and Sox17 were unaffected. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, UniProt, and Cellosaurus; RTX-KG2 check unavailable (literature.rtx_kg2 absent / TRAPI unreachable). Claim-only (semantic_triple: null) per DESIGN.md A7 (multi-drug claim; no Drug->Protein expression-upregulation predicate in edge_constraints.yaml). Entities: CHEBI:49713 (lithium(1+)), CHEBI:5613 (haloperidol), CHEBI:3647 (chlorpromazine), UniProtKB:O54942 (Claudin-5, mouse), NCBIGene:12741 (Cldn5, mouse), NCBITaxon:10090 (Mus musculus), UBERON:0003499 (brain blood vessel; closest UBERON term for brain microvasculature).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0003499"
 }

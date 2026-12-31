@@ -8,9 +8,32 @@
   "source_date": "2018-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "CLDN5",
+    "subject_id": "NCBIGene:7122",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "schizophrenia",
+    "object_id": "MONDO:0005090",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7122",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "7d2557c6",
@@ -35,5 +63,6 @@
     "text": "rs10314",
     "reference_sequence": "not stated"
   },
-  "notes": "Single cohort of n=67 22q11DS patients; weak nominal association (*P=0.0388, two-sided chi-squared test)."
+  "notes": "Single cohort of n=67 22q11DS patients; weak nominal association (*P=0.0388, two-sided chi-squared test). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, UniProt, and Cellosaurus; RTX-KG2 check unavailable (literature.rtx_kg2 absent / TRAPI unreachable). Variant rs10314 not normalized (reference_sequence: 'not stated'). Entities: NCBIGene:7122 (CLDN5), MONDO:0005090 (schizophrenia), MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }

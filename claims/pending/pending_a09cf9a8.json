@@ -8,9 +8,27 @@
   "source_date": "2018-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Cldn5",
+    "subject_id": "NCBIGene:12741",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "decreased prepulse inhibition",
+    "object_id": "MP:0009142",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12741",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009142",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +38,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "a09cf9a8",
@@ -34,5 +57,8 @@
   "tissue": "brain",
   "genotype": "Tie-2-Cre; Col1a1-Cldn5-shRNA(160); Rosa26-CAG-LSL-rtTA3-IRES-mKate2",
   "assay": "acoustic prepulse inhibition of startle response",
-  "notes": "Tested 2-4 weeks after doxycycline (2 mg/ml) supplementation in drinking water."
+  "notes": "Tested 2-4 weeks after doxycycline (2 mg/ml) supplementation in drinking water. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, UniProt, and Cellosaurus; RTX-KG2 check unavailable (literature.rtx_kg2 absent / TRAPI unreachable). Complex multi-allele transgenic genotype_id left unset. Entities: NCBIGene:12741 (Cldn5, mouse), MP:0009142 (decreased prepulse inhibition), NCBITaxon:10090 (Mus musculus), CL:0000115 (endothelial cell), UBERON:0000955 (brain).",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000115",
+  "tissue_id": "UBERON:0000955"
 }
