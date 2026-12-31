@@ -8,7 +8,18 @@
   "source_date": "2007-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006310",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,24 +30,29 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "translocation junction sequence alignment against cloned normal PATRR22",
   "assay_id": null,
   "variant": null,
-  "notes": "Small number of non-t(11;22) constitutional translocation cases; strength 2.",
+  "notes": "Small number of non-t(11;22) constitutional translocation cases; strength 2. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground): HP:0031411 (Abnormal chromosome morphology; non-t(11;22) constitutional 22q11 translocations including t(17;22)), GO:0006310 (DNA recombination), NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); junction sequence alignment lacks an exact OBI term (assay_id left null). Claim-only (semantic_triple: null per DESIGN.md A7): breakpoint localization within non-coding PATRR22 repeat has no matching predicate in edge_constraints.yaml; RTX-KG2 triple check N/A.",
   "pending_id": "8054b7e7",
   "claim_text": "Constitutional translocations involving chromosome 22q11 with partner chromosomes other than chromosome 11, including t(17;22), exhibit breakpoints similarly localized near the center of PATRR22, with symmetrical central deletion also observed in t(17;22).",
   "claim_type": "genetic_association",

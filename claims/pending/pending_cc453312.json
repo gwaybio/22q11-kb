@@ -8,7 +8,23 @@
   "source_date": "2007-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012176",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006310",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,24 +35,29 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "translocation-specific PCR junction sequencing aligned to cloned normal PATRR22 reference (AB261999)",
-  "assay_id": null,
+  "assay_id": "OBI:0000626",
   "variant": null,
-  "notes": "Includes balanced t(11;22) carriers and supernumerary der(22) syndrome patients (Emanuel syndrome).",
+  "notes": "Includes balanced t(11;22) carriers and supernumerary der(22) syndrome patients (Emanuel syndrome). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground): HP:0031411 (Abnormal chromosome morphology; constitutional t(11;22) translocation), MONDO:0012176 (Emanuel syndrome), GO:0006310 (DNA recombination), NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), OBI:0000626 (DNA sequencing). Claim-only (semantic_triple: null per DESIGN.md A7): spatial breakpoint distribution within non-coding PATRR22 repeat has no matching predicate in edge_constraints.yaml; RTX-KG2 triple check N/A.",
   "pending_id": "cc453312",
   "claim_text": "In 43 unrelated constitutional t(11;22) translocation carriers and published cases, the majority of 22q11 breakpoints map near the center of PATRR22, while a substantial subset distribute symmetrically within the AT-rich arms of der(11) and der(22), indicating small symmetrical central deletions.",
   "claim_type": "genetic_association",
