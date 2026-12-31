@@ -10,38 +10,61 @@
   "source_date": "2012-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002536",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cortical gyration",
+    "object_id": "HP:0002536",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "cerebral cortex",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000956",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "3T T1-weighted structural MRI with FreeSurfer local gyrification index (lGI)",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "8c0debcf",
   "claim_text": "Within the right hemisphere, 6-15-year-old children with 22q11.2 deletion syndrome (n = 49) exhibit significantly reduced cortical local gyrification index (lGI) relative to typically developing controls (n = 37) after controlling for age and total cortical volume, overlapping the orbital and opercular parts of the inferior frontal gyrus, supramarginal inferior parietal gyrus, superior parietal gyrus, subparietal sulcus, and transverse temporal sulcus.",
   "evidence_strength": 3,
   "knowledge_level": "statistical_association",
   "source_quote": "In the right hemisphere, the areas that showed significant lGI reductions were the frontal inferior gyrus (orbital and opercular part, 39 and 55%, respectively), inferior parietal gyrus (supramarginal, 53%), superior parietal gyrus (29%), subparietal sulcus, and transverse temporal sulcus.",
-  "notes": "Right hemisphere clusters in Table I: midline peak MNI (0.14, 19.20, -1.18), t = 5.999, P = 5.27e-7; right parietal/prefrontal peak MNI (47.81, -28.31, 57.38), t = 4.076, P = 0.0013. Note: Table IV lists opercular part 39% and orbital part 55% (swapped order relative to text)."
+  "notes": "Right hemisphere clusters in Table I: midline peak MNI (0.14, 19.20, -1.18), t = 5.999, P = 5.27e-7; right parietal/prefrontal peak MNI (47.81, -28.31, 57.38), t = 4.076, P = 0.0013. Note: Table IV lists opercular part 39% and orbital part 55% (swapped order relative to text). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4: MONDO:0018923 HAS_PHENOTYPE HP:0002536 (Abnormal cortical gyration), NCBITaxon:9606, UBERON:0000956 (cerebral cortex), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
