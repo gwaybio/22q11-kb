@@ -8,7 +8,23 @@
   "source_year": 2004,
   "source_date": "2004-08-20",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Pathway",
+      "identifier": "GO:0071103",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006265",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_tier": "primary",
@@ -19,14 +35,20 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "fff377e4",
   "claim_text": "In standard agarose gel electrophoresis at physiological salt concentration (PBS/1 mM EDTA), the alkaline-lysis-prepared plasmid psPATRR11 carrying the 204-bp short polymorphic human 11q23 t(11;22) breakpoint PATRR forms a supercoiled topoisomer ladder indicating preference for a relaxed state, whereas the PATRR-deleted control plasmid pΔPATRR11 does not.",
   "evidence_strength": 3,
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "construct": "psPATRR11 (204-bp short polymorphic human 11q23 PATRR plasmid) vs. pΔPATRR11 (PATRR-deleted control plasmid)",
   "assay": "agarose gel electrophoresis",
   "source_quote": "In addition to the expected bands, the psPATRR11 showed a ladder migrating at the position for supercoiled DNA. The pΔPATRR11 did not yield such a ladder (Fig. 1C).",
-  "notes": "Alkaline lysis plasmid preparation dissolved in PBS/1 mM EDTA; reduced electrophoretic mobility of topoisomers is consistent with twist reduction from cruciform extrusion."
+  "notes": "Alkaline lysis plasmid preparation dissolved in PBS/1 mM EDTA; reduced electrophoretic mobility of topoisomers is consistent with twist reduction from cruciform extrusion. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): GO:0071103 (DNA conformation change), GO:0006265 (DNA topological change), HP:0031411 (Abnormal chromosome morphology, for 11q23 t(11;22) translocation breakpoint PATRR), NCBITaxon:9606 (Homo sapiens); assay_id omitted (no exact OBI assay term for standard agarose gel electrophoresis). Claim-only (semantic_triple: null per DESIGN.md A7): biophysical plasmid topoisomer/cruciform observation at a non-coding palindromic repeat (PATRR11) has no applicable predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }

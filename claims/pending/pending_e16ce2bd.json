@@ -8,7 +8,13 @@
   "source_year": 2004,
   "source_date": "2004-08-20",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Pathway",
+      "identifier": "GO:0071103",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_tier": "primary",
@@ -19,14 +25,20 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "e16ce2bd",
   "claim_text": "In cell-free nuclease sensitivity assays at room temperature, the four-way-junction-specific enzyme T7 endonuclease cleaves a substantial fraction of supercoiled psPATRR11 carrying the 204-bp human 11q23 PATRR into a linear form, whereas it does not cleave PATRR-deleted pΔPATRR11 or the empty TA cloning vector.",
   "evidence_strength": 3,
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "construct": "psPATRR11 (204-bp short polymorphic human 11q23 PATRR plasmid) vs. pΔPATRR11 and TA cloning vector",
   "assay": "T7 endonuclease sensitivity assay",
   "source_quote": "When incubated at room temperature, a considerable amount of the ps-PATRR11 was digested by T7 endonuclease into a linear form (Fig. 2, lane 3). In contrast, the endonuclease did not cut either pΔPATRR11 or the TA cloning vector (Fig. 2, lanes 7 and 11).",
-  "notes": "T7 endonuclease specificity for four-way DNA junctions distinguishes cruciform extrusion from simple AT-rich single-stranded DNA melting."
+  "notes": "T7 endonuclease specificity for four-way DNA junctions distinguishes cruciform extrusion from simple AT-rich single-stranded DNA melting. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): GO:0071103 (DNA conformation change, for four-way-junction cruciform DNA), NCBITaxon:9606 (Homo sapiens); assay_id omitted (no exact OBI assay term for T7 endonuclease sensitivity assay). Claim-only (semantic_triple: null per DESIGN.md A7): cell-free T7 endonuclease cleavage of plasmid cruciform DNA at PATRR11 has no applicable predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }
