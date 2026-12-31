@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000703",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001823",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003007",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,17 +42,22 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
-  "genotype_id": null,
+  "tissue_id": "UBERON:0002370",
+  "genotype_id": "MGI:3623881",
   "construct": null,
   "assay_id": null,
   "variant": null,
@@ -45,5 +71,5 @@
   "tissue": "thymus (E18.5 embryo)",
   "genotype": "Df1/+ (congenic C57BL/6 c-/c- and inbred 129SvEvBrd backgrounds)",
   "assay": "anatomical dissection of E18.5 embryos",
-  "notes": "Authors note in Discussion that thymic hypoplasia is relatively mild even in the most severely affected embryo."
+  "notes": "Authors note in Discussion that thymic hypoplasia is relatively mild even in the most severely affected embryo. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO/MP/NCBIGene/UBERON/NCBITaxon), OLS4 (OBI), and MGI:3623881 (Df1)."
 }
