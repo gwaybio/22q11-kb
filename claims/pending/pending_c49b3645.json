@@ -8,7 +8,18 @@
   "source_date": "2012-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +30,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "c49b3645",
   "claim_text": "Adolescents with 22q11.2 deletion syndrome (n = 27) show bidirectional resting-state functional connectivity alterations within the default-mode network (DMN) relative to controls (n = 33), with decreased connectivity in left medial frontal gyrus, right cingulate gyrus, left superior frontal gyrus (BA 10), and left precuneus, and increased connectivity in bilateral middle frontal gyri, right inferior parietal lobule, left superior frontal gyrus (BA 6), and left cuneus.",
   "claim_type": "phenotype_association",
@@ -30,7 +47,9 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "tissue": "cerebral cortex",
+  "tissue_id": "UBERON:0000956",
   "assay": "3T resting-state fMRI with group-level spatial ICA (GIFT InfoMax) and SPM8 two-sample t-test",
+  "assay_id": "OBI:0002985",
   "source_quote": "Group comparisons for functional connectivity within the RSNs yielded significant group differences for the following networks: highlevel visual network (Control > 22q11DS), sensorimotor network (22q11DS > Control), visuo-spatial processing network (22q11DS > Control), and default-mode network (Control > 22q11DS; 22q11DS> Control; Fig. 2a).",
-  "notes": "Table 2 DMN FWE-corrected clusters: Controls > 22q11DS in L medial frontal gyrus BA 9 (p = 0.036), R cingulate gyrus BA 31 (p = 0.001), L superior frontal gyrus BA 10 (p = 0.007), L precuneus BA 31 (p = 0.001); 22q11DS > Controls in R middle frontal gyrus BA 9 (p = 0.001), R inferior parietal lobule BA 40 (p = 0.009), L middle frontal gyrus BA 8 (p = 0.015), L superior frontal gyrus BA 6 (p = 0.01), L cuneus BA 19 (p = 0.04)."
+  "notes": "Table 2 DMN FWE-corrected clusters: Controls > 22q11DS in L medial frontal gyrus BA 9 (p = 0.036), R cingulate gyrus BA 31 (p = 0.001), L superior frontal gyrus BA 10 (p = 0.007), L precuneus BA 31 (p = 0.001); 22q11DS > Controls in R middle frontal gyrus BA 9 (p = 0.001), R inferior parietal lobule BA 40 (p = 0.009), L middle frontal gyrus BA 8 (p = 0.015), L superior frontal gyrus BA 6 (p = 0.01), L cuneus BA 19 (p = 0.04). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0012638 (Abnormal nervous system physiology), NCBITaxon:9606 (Homo sapiens), UBERON:0000956 (cerebral cortex), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): bidirectional quantitative resting-state fMRI DMN functional connectivity has no exact HPO phenotype term. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

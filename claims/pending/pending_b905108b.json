@@ -8,7 +8,28 @@
   "source_date": "2012-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005485",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +40,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "b905108b",
   "claim_text": "Between-group resting-state functional connectivity differences between adolescents with 22q11.2 deletion syndrome and controls across the high-level visual, sensorimotor, visuo-spatial processing, and default-mode networks persist after excluding the 7 participants with 22q11.2DS who met criteria for prodromal syndromes or psychotic disorder.",
   "claim_type": "phenotype_association",
@@ -30,7 +57,9 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "tissue": "cerebral cortex",
+  "tissue_id": "UBERON:0000956",
   "assay": "3T resting-state fMRI with group-level spatial ICA (GIFT InfoMax) and SPM8 two-sample t-test",
+  "assay_id": "OBI:0002985",
   "source_quote": "Group comparisons for functional connectivity within the RSNs yielded significant group differences for the following networks: highlevel visual network (Control > 22q11DS), sensorimotor network (22q11DS > Control), visuo-spatial processing network (22q11DS > Control), and default-mode network (Control > 22q11DS; 22q11DS> Control; Fig. 2a). The same networks are found when we exclude the 7 participants with prodromal syndromes in the 22q11DS group.",
-  "notes": "Sensitivity analysis excluding the 6 participants meeting COPS 3.0 prodromal criteria and 1 participant diagnosed with a psychotic disorder (remaining 22q11DS n = 20)."
+  "notes": "Sensitivity analysis excluding the 6 participants meeting COPS 3.0 prodromal criteria and 1 participant diagnosed with a psychotic disorder (remaining 22q11DS n = 20). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0012638 (Abnormal nervous system physiology), HP:0000709 (Psychosis), MONDO:0005485 (psychotic disorder), NCBITaxon:9606 (Homo sapiens), UBERON:0000956 (cerebral cortex), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): multi-network resting-state fMRI sensitivity analysis excluding prodromal/psychotic participants. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
