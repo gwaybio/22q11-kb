@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "ab8a1570",
+  "claim_id": "C9587",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Febrile seizures were reported significantly more frequently in young people with 22q11.2 deletion syndrome (26/107, reported as 24.1% in text and 24.3% in Table 2) than in unaffected sibling controls (0%, P < 0.001).",
+  "claim_text": "Among young people with 22q11.2 deletion syndrome without a prior epilepsy diagnosis, 59.4% (57/96) screened positive for seizures or seizurelike symptoms on the Epilepsy Screening Questionnaire compared to 13.3% (8/60) of unaffected control siblings (OR = 9.66, P < 0.001).",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
@@ -12,7 +12,7 @@
   "source_year": 2019,
   "source_date": "2019-05-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
@@ -21,11 +21,16 @@
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0002373",
+      "identifier": "HP:0001250",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005027",
       "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "Minor arithmetic discrepancy in paper: 26/107 = 24.3% (as reported in Table 2, with 59 control siblings), whereas abstract and Discussion text write 24.1% (26/107). In second-stage validation, 94% (16/17) of caregiver-reported febrile seizures were confirmed by an epileptologist. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002373 (Febrile seizure), NCBITaxon:9606 (Homo sapiens); RTX-KG2 TRAPI unavailable (HTTP 404).",
+  "notes": "Overall 'any positive' on the ESQ was 63.9% (69/108) in deletion carriers vs 13.3% (8/60) in controls (OR = 12, P < 0.001). Age, gender, preterm birth, cardiovascular problems, and psychotropic/antiepileptic medication use did not influence these findings. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0001250 (Seizure), MONDO:0005027 (epilepsy), NCBITaxon:9606 (Homo sapiens); RTX-KG2 TRAPI unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -33,11 +38,11 @@
     "subject": "22q11.2 deletion syndrome",
     "subject_id": "MONDO:0018923",
     "predicate": "HAS_PHENOTYPE",
-    "object": "Febrile seizure",
-    "object_id": "HP:0002373",
+    "object": "Seizure",
+    "object_id": "HP:0001250",
     "result_polarity": "positive"
   },
-  "source_quote": "A febrile seizure was reported for 24.1% (26/107) of cases (controls 0%, P < 0.001).",
+  "source_quote": "Of deletion carriers, 11.1% (12/108) had an epilepsy diagnosis, yet when excluding these cases 59.4% (57/96) had \u201cany positive excluding epilepsy\u201d compared to 13.3% (8/60) of controls (b = 2.27, z = 5.15, OR 9.66, P < 0.001).",
   "bel_notation": null,
   "curation_history": [
     {
@@ -49,6 +54,11 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
