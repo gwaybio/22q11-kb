@@ -643,3 +643,4 @@
 | McLysaght 2014 | 24368850 | 7 | 2026-12-30 | 54ea3dd6,dd7e469a,0cef360d,a8be12ef,86712b74,7f51c146,45ffd6ce |
 | McCabe 2014 | 25279014 | 9 | 2026-12-30 | pending_f1b30ce0, pending_0c716fb2, pending_bb53680b, pending_61b2266d, pending_a532f0e6, pending_e3b5db8b, pending_209613bf, pending_f1ce4fe7, pending_9d8df514 |
 | Lu 2017 | 28404750 | 10 | 2026-12-30 | 7f602216, 2518a338, eeae8005, 29b523d6, ab81f95f, a2b53ef5, 3d7f5343, 067a0ddd, c4afc660, 9fcc4974 |
+| Enwright Iii 2018 | 29112193 | 0 | 2026-12-30 | out of scope (0 claims) |
