@@ -16,7 +16,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:93310",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P01579",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:84491",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P0C0L4",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P0C0L5",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,13 +51,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_type": "astrocyte",
+  "cell_type_id": "CL:0000127",
   "assay": "anti-human C4 ELISA",
-  "notes": "Figure S5J. IMD-0354 also inhibited poly(I:C)-induced p65 nuclear translocation (Figures S5G-S5H) and reduced C4B mRNA at 48 h in 1016A-hASTROs (Figure S5I)."
+  "assay_id": "OBI:0000661",
+  "notes": "Figure S5J. IMD-0354 also inhibited poly(I:C)-induced p65 nuclear translocation (Figures S5G-S5H) and reduced C4B mRNA at 48 h in 1016A-hASTROs (Figure S5I). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (CHEBI:93310 IMD-0354, UniProtKB:P01579 IFNG, CHEBI:84491 poly(I:C), UniProtKB:P0C0L4 Complement C4-A, UniProtKB:P0C0L5 Complement C4-B; NCBITaxon:9606, CL:0000127, OBI:0000661 ELISA). Claim-only (semantic_triple: null, DESIGN.md A7): co-treatment reduction of total C4 (C4A+C4B) protein secretion under basal and inflammatory conditions has no single-target INHIBITS predicate in edge_constraints.yaml. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

@@ -16,7 +16,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:137113",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:720",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:721",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,13 +41,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_type": "astrocyte",
+  "cell_type_id": "CL:0000127",
   "assay": "TaqMan qPCR for C4A and C4B mRNA",
-  "notes": "Figure 5A. Biological triplicates, one-way ANOVA (p <= 0.0026). JQ1 also displaced BRD4 from chromatin at 24 h (Figure 5B) and downregulated C1s, C2, C3, and C5 mRNA (Figure S5D)."
+  "assay_id": "OBI:0000893",
+  "notes": "Figure 5A. Biological triplicates, one-way ANOVA (p <= 0.0026). JQ1 also displaced BRD4 from chromatin at 24 h (Figure 5B) and downregulated C1s, C2, C3, and C5 mRNA (Figure S5D). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (CHEBI:137113 JQ1, NCBIGene:720 C4A, NCBIGene:721 C4B; NCBITaxon:9606, CL:0000127, OBI:0000893 real time PCR assay). Claim-only (semantic_triple: null, DESIGN.md A7): Drug-induced mRNA downregulation across two genes (C4A and C4B) has no matching predicate in edge_constraints.yaml (INHIBITS requires Protein/Pathway object). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

@@ -16,7 +16,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P01579",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P0C0L4",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P0C0L5",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "REACT:R-HSA-877300",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,13 +46,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_type": "astrocyte",
+  "cell_type_id": "CL:0000127",
   "assay": "anti-human C4 ELISA normalized to nuclei count",
-  "notes": "Figure 3B. Tested across multiple human ESC and iPSC astrocyte lines (n=8 wells across 3 biological replicates per line)."
+  "assay_id": "OBI:0000661",
+  "notes": "Figure 3B. Tested across multiple human ESC and iPSC astrocyte lines (n=8 wells across 3 biological replicates per line). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (UniProtKB:P01579 IFNG [normalizes to NCBIGene:3458], UniProtKB:P0C0L4 Complement C4-A, UniProtKB:P0C0L5 Complement C4-B, REACT:R-HSA-877300 Interferon gamma signaling; NCBITaxon:9606, CL:0000127, OBI:0000661 ELISA). Claim-only (semantic_triple: null, DESIGN.md A7): anti-human C4 ELISA measures total C4 (C4A+C4B) protein secretion rather than direct single-protein enzymatic activation (ACTIVATES). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
