@@ -10,7 +10,23 @@
   "source_date": "2014-11-11",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001273",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,12 +37,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -35,7 +56,7 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "cfdec438",
   "claim_text": "Compared with typically developing controls, individuals with 22q11.2 deletion syndrome (n = 36) show a significantly stronger positive linear correlation between axial diffusivity (AD) and radial diffusivity (RD) in the right hippocampal cingulum bundle (Z = 2.84, q = 0.03), the genu of the corpus callosum (Z = 3.2, q = 0.01), and the right uncinate fasciculus (Z = 2.76, q = 0.03).",
@@ -43,5 +64,5 @@
   "source_quote": "Compared to controls, 22q11DS participants showed a significantly stronger linear relationship between AD and RD in the right cingulum bundle (Z = 2.84, q = 0.03), the genu (Z = 3.2, q = 0.01), and the right uncinate fasciculus (Z = 2.76, q = 0.03).",
   "tissue": "right cingulum bundle, genu of corpus callosum, and right uncinate fasciculus",
   "assay": "64-direction 3T diffusion tensor imaging (DTI) JHU atlas ROI correlation analysis",
-  "notes": "Fisher r-to-Z transformation comparing within-group AD-RD residual correlations (controlling for age, scanner location, sex) with FDR correction. Minor discrepancy in paper: text reports q = 0.03 for right cingulum bundle while Table 2 lists q = 0.02 (hippocampal region) and N = 36 for controls in Table 2 header (actual control N = 29)."
+  "notes": "Fisher r-to-Z transformation comparing within-group AD-RD residual correlations (controlling for age, scanner location, sex) with FDR correction. Minor discrepancy in paper: text reports q = 0.03 for right cingulum bundle while Table 2 lists q = 0.02 (hippocampal region) and N = 36 for controls in Table 2 header (actual control N = 29). Claim-only (semantic_triple: null per DESIGN.md A7: quantitative between-group comparison of within-group AD-RD residual correlations). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002500 (Abnormal cerebral white matter morphology), HP:0001273 (Abnormal corpus callosum morphology); context NCBITaxon:9606, OBI:0002985 (magnetic resonance imaging assay); tissue_id left null (composite three-tract ROI list). RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }

@@ -10,32 +10,60 @@
   "source_date": "2014-11-11",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001273",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral white matter morphology",
+    "object_id": "HP:0002500",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0003544",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "c19384ab",
   "claim_text": "In FDR-corrected ROI DTI ANCOVA (n = 36 22q11.2DS vs 29 controls), individuals with 22q11.2 deletion syndrome have significantly lower axial diffusivity (AD) in bilateral anterior cingulum bundle, IFO, ILF, and SLF (largest effect size, partial eta-squared = 0.40 bilaterally), as well as in the left uncinate fasciculus and the splenium and genu of the corpus callosum.",
@@ -43,5 +71,5 @@
   "source_quote": "AD was lower in bilateral regions of the anterior portion of the cingulum bundle, IFO, ILF, and SLF. Also, compared to controls, 22q11DS participants had lower AD in the left uncinate fasciculus and the splenium and genu of the corpus callosum. The greatest effect sizes were observed for AD in the SLF (partial η2 for right and left = 0.40; see Supplementary Table S3).",
   "tissue": "brain white matter",
   "assay": "64-direction 3T diffusion tensor imaging (DTI) JHU atlas ROI ANCOVA",
-  "notes": "ANCOVA covarying for sex, age, and scanner location with FDR correction across 60 comparisons; all AD group differences remained significant (p < 0.05) or approached significance (p <= 0.10) in both scanner subgroups."
+  "notes": "ANCOVA covarying for sex, age, and scanner location with FDR correction across 60 comparisons; all AD group differences remained significant (p < 0.05) or approached significance (p <= 0.10) in both scanner subgroups. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002500 (Abnormal cerebral white matter morphology); also linked HP:0001273 (Abnormal corpus callosum morphology); context NCBITaxon:9606, UBERON:0003544 (brain white matter), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }

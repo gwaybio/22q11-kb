@@ -10,7 +10,18 @@
   "source_date": "2014-11-11",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,21 +32,26 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0034743",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "589d567b",
   "claim_text": "Between ages 10 and 26 years, individuals with 22q11.2 deletion syndrome (n = 36) fail to show the typical age-associated increase in fractional anisotropy (FA; age-by-group F(5,59) = 4.2, p = 0.04; r = 0.06 vs controls r = 0.52) and decrease in radial diffusivity (RD; F(5,59) = 5.8, p = 0.02; r = -0.08 vs controls r = -0.62) in the left inferior longitudinal fasciculus.",
@@ -43,5 +59,5 @@
   "source_quote": "There were significant age∗group interactions for left ILF FA [F(5,59) = 4.2, p = 0.04] and RD [F(5,59) = 5.8, p = 0.02; Figure 5]. In controls, ILF FA values increased with increasing age (r = 0.52, q = 0.03). However, this relationship was not present in 22q11DS participants (r = 0.06, q = 0.90). In the left ILF, controls showed decreasing RD with increasing age (r = -0.62, q = 0.02), but again, this pattern was not seen in 22q11DS (r = -0.08, q = 0.85).",
   "tissue": "left inferior longitudinal fasciculus",
   "assay": "64-direction 3T diffusion tensor imaging (DTI) JHU atlas ROI ANCOVA",
-  "notes": "Cross-sectional age-by-diagnosis interaction covarying for sex and scanner location across ages 10-26 years (36 22q11DS, 29 controls)."
+  "notes": "Cross-sectional age-by-diagnosis interaction covarying for sex and scanner location across ages 10-26 years (36 22q11DS, 29 controls). Claim-only (semantic_triple: null per DESIGN.md A7: quantitative age-by-diagnosis developmental trajectory interaction). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002500 (Abnormal cerebral white matter morphology); context NCBITaxon:9606, UBERON:0034743 (inferior longitudinal fasciculus), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }

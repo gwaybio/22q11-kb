@@ -10,7 +10,23 @@
   "source_date": "2014-11-11",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5200118",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,12 +37,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "source_quote": "A similar pattern of results was observed for the relationship between ER40 performance and the left IFO (r = 0.47, q = 0.02) and left uncinate fasciculus (r = 0.45, q = 0.03) in 22q11DS, but not in controls (left IFO: r = 0.11, q = 0.8, left uncinate fasciculus: r = -0.07, q = 0.8).",
   "tissue": "left inferior fronto-occipital fasciculus and left uncinate fasciculus",
   "assay": "3T diffusion tensor imaging (DTI) and Penn Emotion Recognition Test (ER40)",
-  "notes": "Partial Pearson correlations controlling for age, sex, and scanner location with FDR correction; remained significant after regressing out WASI IQ. Secondary emotion-specific analysis showed fear recognition drove the correlation (left IFO r = 0.46, p = 0.005; left uncinate r = 0.38, p = 0.02)."
+  "notes": "Partial Pearson correlations controlling for age, sex, and scanner location with FDR correction; remained significant after regressing out WASI IQ. Secondary emotion-specific analysis showed fear recognition drove the correlation (left IFO r = 0.46, p = 0.005; left uncinate r = 0.38, p = 0.02). Claim-only (semantic_triple: null per DESIGN.md A7: quantitative DTI-emotion recognition correlation within 22q11.2DS, null in controls). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002500 (Abnormal cerebral white matter morphology), HP:5200118 (Difficulty recognizing another's emotions); context NCBITaxon:9606; tissue_id and assay_id left null (composite two-tract tissue and composite DTI + ER40 assay). RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }

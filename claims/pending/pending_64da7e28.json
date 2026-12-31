@@ -10,32 +10,60 @@
   "source_date": "2014-11-11",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001273",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral white matter morphology",
+    "object_id": "HP:0002500",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0003544",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "64da7e28",
   "claim_text": "In whole-brain TBSS analysis (n = 36 22q11.2DS vs 29 controls), individuals with 22q11.2 deletion syndrome show widespread reductions in both axial diffusivity (AD) and radial diffusivity (RD) in the body and splenium of the corpus callosum and bilateral ATR, SLF, and ILF, with AD-specific reductions in bilateral IFO and RD-specific reductions in the left superior corona radiata and upper corticospinal tract.",
@@ -43,5 +71,5 @@
   "source_quote": "The body and splenium of the corpus callosum, bilateral regions of ATR, and bilateral portions of the SLF and ILF showed reductions in both AD and RD in 22q11DS. Reductions that were specific to AD (but not observed for measures of RD) in 22q11DS were found in the bilateral IFO, while reductions that were specific to RD in 22q11DS were in the left superior corona radiata and upper regions of the corticospinal tract.",
   "tissue": "brain white matter",
   "assay": "64-direction 3T diffusion tensor imaging (DTI) whole-brain TBSS",
-  "notes": "FSL randomize 10,000 permutations with TFCE and FWE correction, covarying for age, sex, and scanner location."
+  "notes": "FSL randomize 10,000 permutations with TFCE and FWE correction, covarying for age, sex, and scanner location. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002500 (Abnormal cerebral white matter morphology); also linked HP:0001273 (Abnormal corpus callosum morphology); context NCBITaxon:9606, UBERON:0003544 (brain white matter), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }
