@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C10624",
   "resurrected_from": null,
   "source_pmid": "PMID:22438823",
   "source_doi": "DOI:10.1371/journal.pgen.1002571",
@@ -7,7 +7,7 @@
   "source_year": 2012,
   "source_date": "2012-03-15",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Protein",
@@ -15,8 +15,8 @@
       "edge_type": "HAS_OBJECT"
     },
     {
-      "label": "Protein",
-      "identifier": "UniProtKB:Q8VHL1",
+      "label": "Gene",
+      "identifier": "NCBIGene:22418",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -40,21 +40,26 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
-  "pending_id": "e03be6a2",
-  "claim_text": "In mouse P19Cl6 cells, endogenous Tbx1 physically interacts with the histone H3K4 monomethyltransferase Setd7 by nuclear extract co-immunoprecipitation.",
+  "pending_id": null,
+  "claim_text": "In mouse P19Cl6 cells, Tbx1 overexpression significantly increases H3K4 monomethylation (H3K4me1) enrichment at the Wnt5a TBE1-2 and TBE3 regions compared with empty vector controls (p < 0.05).",
   "claim_type": "molecular_function",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000178",
-  "knowledge_level": "observation",
+  "knowledge_level": "statistical_association",
   "organism": "mouse",
   "cell_line": "P19Cl6",
-  "assay": "co-immunoprecipitation",
-  "notes": "Endogenous Tbx1 immunoprecipitated from P19Cl6 nuclear extracts and blotted with anti-Setd7 antibody (Figure 8B). Grounded 2026-12-30 via UniProtKB (P70323 Tbx1, Q8VHL1 Setd7), Cellosaurus CVCL_L981, OBI:0001700; claim-only (protein-protein physical interaction; no interaction predicate in edge_constraints.yaml).",
-  "source_quote": "Under the experimental conditions tested, we found that Baf60a and Setd7, but not Baf60c, Baf155 and p300, co-immunoprecipitated with Tbx1 (Figure 8 and Figure S4A)).",
+  "assay": "q-ChIP",
+  "notes": "Values from 3 experiments (mean +/- S.D.); in contrast, H3K4me2, H3K4me3, and AcH3 were not enriched at Wnt5a TBE loci regardless of Tbx1 transfection (Figures 11A-B, 12). Grounded 2026-12-30 via UniProtKB (P70323 Tbx1), SRI Name Resolver/Node Normalizer (NCBIGene:22418 Wnt5a), Cellosaurus CVCL_L981, OBI:0001956; claim-only (locus-specific H3K4me1 chromatin mark enrichment at Wnt5a TBEs).",
+  "source_quote": "TBE regions are significantly more enriched in the Tbx1 overexpressing sample, indicating that increased dosage of Tbx1 correlates with increased methylation of H3K4 cross-linked to these DNA sequences.",
   "organism_id": "NCBITaxon:10090",
   "cell_line_id": "CVCL_L981",
-  "assay_id": "OBI:0001700"
+  "assay_id": "OBI:0001956"
 }
