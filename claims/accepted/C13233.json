@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "07596237",
+  "claim_id": "C13233",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "In 63 individuals with Emanuel syndrome, renal malformations were reported in 36%, and pyloric stenosis and choanal atresia were observed as congenital anomalies not previously reported in the syndrome.",
+  "claim_text": "In a cohort of 63 individuals with Emanuel syndrome, vision impairment was reported in at least one-third of subjects, with myopia and strabismus as the most commonly reported visual problems.",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
@@ -12,35 +12,42 @@
   "source_year": 2009,
   "source_date": "2009-08-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0012176",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000505",
       "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0000077",
+      "identifier": "HP:0000545",
       "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0002021",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0000453",
+      "identifier": "HP:0000486",
       "edge_type": "HAS_OBJECT"
     }
   ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Emanuel syndrome",
+    "subject_id": "MONDO:0012176",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Visual impairment",
+    "object_id": "HP:0000505",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "source_quote": "Renal malformations were reported to occur in 19% in the largest study [Fraccaro et al., 1980] but were seen in 36% in our cohort; this increase is likely secondary to improved imaging techniques. Congenital anomalies reported by parents in our study that have not previously been reported include pyloric stenosis and choanal atresia (Table II).",
+  "source_quote": "In our study, vision is impaired in at least one-third of subjects, with myopia and strabismus being the most commonly reported problems.",
   "curation_history": [
     {
       "event": "extracted",
@@ -51,12 +58,17 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
   "assay": "parent/caregiver clinical questionnaire survey via Chromosome 22 Central support group (karyotype-confirmed 47,+der(22)t(11;22))",
-  "notes": "No cases of nephrolithiasis or renal insufficiency were reported. Imperforate anus occurred in 14% and intestinal malrotation in 8%. Parent-reported survey without medical record verification. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HPO); RTX-KG2 TRAPI endpoint unavailable (404).",
+  "notes": "Parent-reported survey without medical record verification. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HPO); RTX-KG2 TRAPI endpoint unavailable (404).",
   "organism_id": "NCBITaxon:9606"
 }

@@ -1,10 +1,10 @@
 {
-  "claim_id": null,
-  "pending_id": "bdecf458",
+  "claim_id": "C13234",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "In a cohort of 63 individuals with Emanuel syndrome, hypothyroidism was reported in 10% and adult-onset parathyroid disease in one individual.",
+  "claim_text": "Seizures (all types combined, including febrile seizures) were reported in 48% of 63 individuals with Emanuel syndrome.",
   "claim_type": "phenotype_association",
-  "evidence_strength": 2,
+  "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "source_pmid": "PMID:19606488",
   "source_doi": "DOI:10.1002/ajmg.a.32957",
@@ -12,30 +12,32 @@
   "source_year": 2009,
   "source_date": "2009-08-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0012176",
-      "edge_type": "HAS_OBJECT"
+      "edge_type": "HAS_SUBJECT"
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0000821",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0000828",
+      "identifier": "HP:0001250",
       "edge_type": "HAS_OBJECT"
     }
   ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Emanuel syndrome",
+    "subject_id": "MONDO:0012176",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Seizure",
+    "object_id": "HP:0001250",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "source_quote": "Hypothyroidism was reported in 10%. One individual had “parathyroid disease” diagnosed in adulthood.",
+  "source_quote": "Our data suggest that seizures are common (48%) but unfortunately we were not able to determine the type of seizure(s) experienced in all cases, so this figure likely includes febrile seizures and all other types of seizures.",
   "curation_history": [
     {
       "event": "extracted",
@@ -46,12 +48,17 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
   "assay": "parent/caregiver clinical questionnaire survey via Chromosome 22 Central support group (karyotype-confirmed 47,+der(22)t(11;22))",
-  "notes": "Endocrinopathies were not commonly reported overall. Graded 2 due to small affected counts and parent-reported survey without medical record verification. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HPO); RTX-KG2 TRAPI endpoint unavailable (404).",
+  "notes": "Seizure subtypes could not be determined in all cases and include both febrile and non-febrile seizures. Parent-reported survey without medical record verification. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HPO); RTX-KG2 TRAPI endpoint unavailable (404).",
   "organism_id": "NCBITaxon:9606"
 }
