@@ -10,11 +10,34 @@
   "status": "pending",
   "evidence_type": "ECO:0000179",
   "evidence_strength": 3,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009460",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "skeletal muscle hypoplasia",
+    "object_id": "MP:0009460",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -22,6 +45,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
@@ -33,5 +61,7 @@
   "genotype": "Tbx1+/- (C57BL/6 background)",
   "assay": "Masson's Trichrome serial histological sectioning and volumetric measurement",
   "source_quote": "(E and F) Measurements of the mLVP show that muscle masses in neonatal Df1/+ (n = 4, E) and Tbx1+/− (n = 6, F) animals are significantly smaller compared with their control littermates (WT = 4 and WT = 6, respectively; P = 0.0286 and 0.0022, respectively).",
-  "notes": "Split by genotype (Tbx1+/- here; Df1/+ in separate claim sharing quote). Non-parametric Mann-Whitney test; neonatal ages ranged E18.5 to P1."
+  "notes": "Split by genotype (Tbx1+/- here; Df1/+ in separate claim sharing quote). Non-parametric Mann-Whitney test; neonatal ages ranged E18.5 to P1. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer & OLS4 (UBERON/MP/HP/MONDO/OBI/MGI); RTX-KG2 TRAPI check unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0008585"
 }

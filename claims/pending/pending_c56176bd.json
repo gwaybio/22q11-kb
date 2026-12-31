@@ -10,11 +10,39 @@
   "status": "pending",
   "evidence_type": "ECO:0000179",
   "evidence_strength": 3,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0004866",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0040269",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "eustachian tube disorder",
+    "object_id": "MONDO:0004866",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -22,6 +50,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
@@ -33,5 +66,7 @@
   "genotype": "Tbx1+/- (C57BL/6 background)",
   "assay": "middle ear fluorescent dye (1% Fluorescein) Eustachian tube patency test",
   "source_quote": "In 88% of WT animals, the dye was cleared from the cavity and appeared in the palate and pharynx region 5 min after the injection (Fig. 4B). In contrast, after the same time interval, the dye was found in the pharyngeal region in only 14% of Tbx1+/− mice. In the other Tbx1+/− mice, the dye was either not cleared at all (43%) or only visible on one side of the palate (43%; Fig. 4D), indicating impairment of and higher variability in the clearing ability of the ET in Tbx1+/− mice.",
-  "notes": "Analysed across 3 litters (16 WT, 7 Tbx1+/-; ages P18-P21; no significant body weight difference by one-way ANOVA, P = 0.0954)."
+  "notes": "Analysed across 3 litters (16 WT, 7 Tbx1+/-; ages P18-P21; no significant body weight difference by one-way ANOVA, P = 0.0954). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer & OLS4 (UBERON/MP/HP/MONDO/OBI/MGI); RTX-KG2 TRAPI check unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002393"
 }

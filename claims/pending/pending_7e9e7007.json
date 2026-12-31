@@ -10,7 +10,23 @@
   "status": "pending",
   "evidence_type": "ECO:0000179",
   "evidence_strength": 3,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004819",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009460",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +38,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
@@ -33,5 +54,9 @@
   "genotype": "Df1/+ (C57BL/6 background)",
   "assay": "12/101 skeletal muscle immunohistochemistry and serial histological volumetric measurement",
   "source_quote": "(E and F) Measurements of the mLVP show that muscle masses in neonatal Df1/+ (n = 4, E) and Tbx1+/− (n = 6, F) animals are significantly smaller compared with their control littermates (WT = 4 and WT = 6, respectively; P = 0.0286 and 0.0022, respectively).",
-  "notes": "Split by genotype (Df1/+ here; Tbx1+/- in separate claim sharing quote). 12/101 immunostaining also showed reduced mLVP fascicle number in newborn Df1/+ mice."
+  "notes": "Split by genotype (Df1/+ here; Tbx1+/- in separate claim sharing quote). 12/101 immunostaining also showed reduced mLVP fascicle number in newborn Df1/+ mice. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer & OLS4 (UBERON/MP/HP/MONDO/OBI/MGI); RTX-KG2 TRAPI check unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0008585",
+  "genotype_id": "MGI:3623881",
+  "assay_id": "OBI:0001986"
 }
