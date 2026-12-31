@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:66863",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001640",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001744",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +53,7 @@
   "genotype": "Lztr1+/- (Lztr1tm1a(EUCOMM)Wtsi)",
   "assay": "organ-to-body weight ratio measurement and immunoblot",
   "source_quote": "In addition, we assessed whether heterozygous mice displayed either cardiomegaly or splenomegaly, as these signs have been observed in other NS-like mouse models, but we failed to observe differences with wild-type animals (Figure 3c–d). No significant changes in RAS GTPases levels were seen either in tissue extracts from these mice (Figure 3—figure supplement 1).",
-  "notes": "8-week heart-to-body and spleen-to-body weight ratios (male n=8 WT, n=6 het; female n=9 WT, n=7 het; Mann-Whitney not significant) and lung/liver immunoblots (n=4 WT, n=4 het; Figure 3—figure supplement 1e). Contrasts with prior Steklov et al. (2018) report of Lztr1 haploinsufficiency."
+  "notes": "8-week heart-to-body and spleen-to-body weight ratios (male n=8 WT, n=6 het; female n=9 WT, n=7 het; Mann-Whitney not significant) and lung/liver immunoblots (n=4 WT, n=4 het; Figure 3—figure supplement 1e). Contrasts with prior Steklov et al. (2018) report of Lztr1 haploinsufficiency. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer + IMPC/MouseMine): NCBIGene:66863 (mouse Lztr1, NCBITaxon:10090), HP:0001640 (Cardiomegaly), HP:0001744 (Splenomegaly); organism_id=NCBITaxon:10090, genotype_id=MGI:4432946 (Lztr1<tm1a(EUCOMM)Wtsi>). Claim-only (semantic_triple: null, DESIGN.md A7): heterozygous-specific multi-phenotype null finding; a gene-level negative triple would contradict homozygous Lztr1-/- cardiomegaly. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:4432946"
 }

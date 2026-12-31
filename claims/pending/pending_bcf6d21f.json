@@ -8,9 +8,27 @@
   "source_date": "2022-04-25",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Lztr1",
+    "subject_id": "NCBIGene:66863",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "embryonic lethality",
+    "object_id": "MP:0008762",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:66863",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008762",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +37,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +55,7 @@
   "genotype": "Lztr1-/- (Lztr1tm1a(EUCOMM)Wtsi)",
   "assay": "heterozygous intercross Mendelian genotype survival analysis at weaning",
   "source_quote": "After one backcross (referred to as F1), using a heterozygous x heterozygous breeding scheme, we obtained 1/55 (~1.8%) homozygous viable mice. At F2, we obtained 3/45 (~6.7%) homozygous viable mice. At F3, we obtained 3/34 (~8.8%) homozygous viable mice (Figure 3e). In contrast, mice in the 129Sv pure background did not yield any homozygous viable mice, suggesting that a combination of strain-specific genetic modifiers is likely required to tolerate Lztr1 deletion.",
-  "notes": "Genotypes assessed upon weaning at 21 days of age across C57BL/6N, mixed C57BL/6N-129Sv F1-F3, and pure 129Sv backgrounds (Figure 3e)."
+  "notes": "Genotypes assessed upon weaning at 21 days of age across C57BL/6N, mixed C57BL/6N-129Sv F1-F3, and pure 129Sv backgrounds (Figure 3e). Grounding (2026-12-30, SRI Name Resolver + Node Normalizer + IMPC/MouseMine): NCBIGene:66863 (mouse Lztr1, NCBITaxon:10090) GENE_ASSOCIATED_WITH_CONDITION MP:0008762 (embryonic lethality, result_polarity=positive); organism_id=NCBITaxon:10090, genotype_id=MGI:4432946 (Lztr1<tm1a(EUCOMM)Wtsi>). RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:4432946"
 }

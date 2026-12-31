@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:66863",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012817",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001629",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +54,8 @@
   "genotype": "Lztr1-/- (Lztr1tm1a(EUCOMM)Wtsi)",
   "assay": "H&E histology and ventricular wall morphometry",
   "source_quote": "In Lztr1 knockout embryos, the ventricular myocardial wall showed defects that are compatible with ventricular noncompaction cardiomyopathy, similar to that seen in the Ptpn11 Q79R transgenic mouse model (Nakamura et al., 2007). Detailed analysis of compact and trabecular myocardial thickness showed significant differences in mutant embryos (Figure 4b). In addition, we observed interventricular septal defects in ~20% mutant hearts.",
-  "notes": "E18.5 embryos (n = 5 for wall thickness quantification at outflow tract and atrioventricular canal levels; Student's t-test); valve leaflets and endocardial cushions were normal (Figure 4b)."
+  "notes": "E18.5 embryos (n = 5 for wall thickness quantification at outflow tract and atrioventricular canal levels; Student's t-test); valve leaflets and endocardial cushions were normal (Figure 4b). Grounding (2026-12-30, SRI Name Resolver + Node Normalizer + OLS4 HPO + IMPC/MouseMine): NCBIGene:66863 (mouse Lztr1, NCBITaxon:10090), HP:0012817 (Noncompaction cardiomyopathy), HP:0001629 (Ventricular septal defect; SRI Node Normalizer maps to MONDO:0002070); organism_id=NCBITaxon:10090, tissue_id=UBERON:0000948 (heart), genotype_id=MGI:4432946 (Lztr1<tm1a(EUCOMM)Wtsi>). Claim-only (semantic_triple: null, DESIGN.md A7): multi-phenotype cardiac histology claim (ventricular noncompaction + interventricular septal defects). RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000948",
+  "genotype_id": "MGI:4432946"
 }

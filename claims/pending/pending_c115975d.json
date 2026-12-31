@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:66863",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19769",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +48,7 @@
   "genotype": "Lztr1-/- (Lztr1tm1a(EUCOMM)Wtsi)",
   "assay": "immunoblot",
   "source_quote": "In addition, Lztr1 knockout mice exhibited increased levels of Rit1 in all the tissues that we analyzed, while RAS levels remained mostly unchanged (Figure 3g).",
-  "notes": "Protein lysates from two mice per genotype (WT, heterozygous, homozygous Lztr1 knockout on C57BL/6N-129Sv F3 background) immunoblotted for RIT1, RAS, and Tubulin (Figure 3g)."
+  "notes": "Protein lysates from two mice per genotype (WT, heterozygous, homozygous Lztr1 knockout on C57BL/6N-129Sv F3 background) immunoblotted for RIT1, RAS, and Tubulin (Figure 3g). Grounding (2026-12-30, SRI Name Resolver + Node Normalizer + IMPC/MouseMine): NCBIGene:66863 (mouse Lztr1, NCBITaxon:10090), NCBIGene:19769 (mouse Rit1, NCBITaxon:10090); organism_id=NCBITaxon:10090, genotype_id=MGI:4432946 (Lztr1<tm1a(EUCOMM)Wtsi>). Claim-only (semantic_triple: null, DESIGN.md A7): comparative protein abundance change upon Lztr1 knockout (INHIBITS is activity-specific). RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:4432946"
 }

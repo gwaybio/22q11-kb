@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:31037",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "FBcv:0000349",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "FBcv:0000374",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +53,6 @@
   "genotype": "Lztr11 and Lztr12",
   "assay": "CRISPR/Cas9 mutagenesis and wing vein morphological phenotyping",
   "source_quote": "Lztr1 null flies were normal and fertile and did not display any obvious phenotype. A previous study showed that flies expressing RNA interference constructs against Lztr1 displayed minor defects in wing vein patterning (Bigenzahn et al., 2018); however, we did not find consistent vein defects in our null mutants (Figure 2b).",
-  "notes": "n = 209 flies examined for wing vein patterning in Figure 2b, with very few individuals showing small ectopic veinlets; contrasts with prior RNAi phenotype in Bigenzahn et al. (2018)."
+  "notes": "n = 209 flies examined for wing vein patterning in Figure 2b, with very few individuals showing small ectopic veinlets; contrasts with prior RNAi phenotype in Bigenzahn et al. (2018). Grounding (2026-12-30, SRI Name Resolver + Monarch FlyBase CV): NCBIGene:31037 (Drosophila Lztr1, NCBITaxon:7227), FBcv:0000349 (viable), FBcv:0000374 (fertile); organism_id=NCBITaxon:7227; genotype_id left null (FlyBase CRISPR alleles, not MGI). Claim-only (semantic_triple: null, DESIGN.md A7): multi-phenotype viability/fertility and absence of consistent wing vein patterning defects in Drosophila null mutants. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:7227"
 }

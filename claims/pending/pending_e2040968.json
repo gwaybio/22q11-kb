@@ -8,9 +8,37 @@
   "source_date": "2022-04-25",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "LZTR1",
+    "subject_id": "NCBIGene:8216",
+    "predicate": "HOMOLOGOUS_TO",
+    "object": "Lztr1",
+    "object_id": "NCBIGene:31037",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8216",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:31037",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6016",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:36776",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +47,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,5 +63,5 @@
   "knowledge_level": "observation",
   "assay": "multiple protein sequence alignment (Clustal Omega)",
   "source_quote": "In contrast, we found that RIT1 rapidly diverged in less complex organisms and a mildly conserved protein in Drosophila melanogaster (RIC; 60% protein identity) was the most distant ortholog that could be found in these laboratory model species. LZTR1 followed a similar pattern as RIT1; we could identify an ortholog in fruit flies (CG3711/LZTR1; 60% protein identity), but not in the roundworm Caenorhabditis elegans (Figure 1a).",
-  "notes": "LZTR1 resides in the 22q11.2 LCR22C-D deletion interval. Clustal Omega phylogenetic/ortholog analysis across 9 model organisms (Figure 1a)."
+  "notes": "LZTR1 resides in the 22q11.2 LCR22C-D deletion interval. Clustal Omega phylogenetic/ortholog analysis across 9 model organisms (Figure 1a). Grounding (2026-12-30, SRI Name Resolver + Node Normalizer): NCBIGene:8216 (human LZTR1, NCBITaxon:9606) HOMOLOGOUS_TO NCBIGene:31037 (Drosophila Lztr1/CG3711, NCBITaxon:7227, result_polarity=positive); also NCBIGene:6016 (human RIT1, NCBITaxon:9606) and NCBIGene:36776 (Drosophila Ric, NCBITaxon:7227). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
