@@ -594,3 +594,4 @@
 | Lowther 2017 | 29187259 | 3 | 2026-12-30 | pending_69374122, pending_d4a598a9, pending_777fbadf |
 | D'Angelo 2016 | 26629640 | 0 | 2026-12-30 | 0 claims |
 | Huguet 2018 | 29562078 | 9 | 2026-12-30 | dba7e84b, 5127cb88, 25e6cd3c, 07703d43, 62049160, 16325037, 9480da0a, 398ba5bc, 63242e06 |
+| Hanson 2015 | 25064419 | 0 | 2026-12-30 | out of scope (0 claims) |
