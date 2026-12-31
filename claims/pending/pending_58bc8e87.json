@@ -14,18 +14,46 @@
   "source_tier": "primary",
   "status": "pending",
   "source_quote": "Transient transfection of Tbx1 in JEG3 cells results in a 10-fold activation of the 2xT-tk-GL227 over control levels. The Ash2l-containing HMT complex has previously been associated with transcriptional activation,20,28,32 and consistent with the hypothesis that Ash2l is a Tbx1 co-factor, we show that co-transfection of Ash2l augments this activation in a dose-dependent manner (Figure 1f).",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Ash2l",
+    "subject_id": "UniProtKB:Q91X20",
+    "predicate": "ACTIVATES",
+    "object": "Tbx1",
+    "object_id": "UniProtKB:P70323",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q91X20",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P70323",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:23808",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": "JEG3",
-  "cell_line_id": null,
+  "cell_line_id": "CVCL_0363",
   "cell_type": null,
   "cell_type_id": null,
   "tissue": null,
@@ -34,14 +62,19 @@
   "genotype_id": null,
   "construct": "TBX1 and Ash2l expression constructs with 2xT-tk-GL2 luciferase reporter and phRL-TK",
   "assay": "Dual-Luciferase reporter assay",
-  "assay_id": null,
+  "assay_id": "OBI:0002082",
   "variant": null,
-  "notes": "Normalized for transfection efficiency; average of nine experiments.",
+  "notes": "Normalized for transfection efficiency; average of nine experiments. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090 for mouse constructs), UniProtKB (reviewed Swiss-Prot), Cellosaurus, and OBI: Triple UniProtKB:Q91X20 (Ash2l) ACTIVATES UniProtKB:P70323 (Tbx1) [result_polarity: positive] (transcriptional co-activator augmenting Tbx1 transcriptional activity); genes NCBIGene:23808 (Ash2l), NCBIGene:21380 (Tbx1); context NCBITaxon:9606 (human host cell line), CVCL_0363 (JEG-3), OBI:0002082 (reporter gene assay). RTX-KG2 check unavailable locally (No module named 'literature.rtx_kg2').",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }
