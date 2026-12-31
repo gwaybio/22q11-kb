@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +31,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
@@ -31,5 +47,6 @@
   "knowledge_level": "statistical_association",
   "assay": "Structured Interview for Prodromal Syndromes (SIPS)",
   "source_quote": "Post hoc contrast analysis using FDR for adjustment of significance level revealed significantly higher rates of positive subthreshold symptoms in adolescents compared to children, FDR = 0.039, χ2(1) = 6.07, P < .02, η2 = .12, and older adults, FDR = 0.047, χ2(1) = 4.47, P < .03, η2 = .12.",
-  "notes": "Table 3 rates across age groups (overall chi2 = 8.31, P = 0.04, eta2 = 0.11): children 48/175 (27.4%), adolescents 97/251 (38.5%), young adults 69/203 (33.9%), older adults 13/55 (23.6%)."
+  "notes": "Table 3 rates across age groups (overall chi2 = 8.31, P = 0.04, eta2 = 0.11): children 48/175 (27.4%), adolescents 97/251 (38.5%), young adults 69/203 (33.9%), older adults 13/55 (23.6%). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): within-cohort age-group comparison of positive subthreshold psychotic symptom rates. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606"
 }

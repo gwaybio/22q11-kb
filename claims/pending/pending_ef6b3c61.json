@@ -10,7 +10,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000738",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012154",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0030213",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +46,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
@@ -31,5 +62,6 @@
   "knowledge_level": "statistical_association",
   "assay": "Structured Interview for Prodromal Syndromes (SIPS)",
   "source_quote": "Specifically, adolescents scored higher on items: P4, “perceptual abnormalities/hallucinations,” F(3, 686) = 6.20, P < .001, η2 = .02; N1, “social anhedonia,” F(3, 616) = 6.94, P < .001, η2 = .03; N3, “expression of emotion,” F(3, 617) = 17.00, P < .001, η2 = .07, N4, “experience of emotions and self ”, F(3, 597) = 6.11, P < .001, η2 = .03, and, N5, poor “ideational richness”, F(3, 617) = 17.33, P < .001, η2 = .08, compared to all or most other age groups.",
-  "notes": "Univariate ANOVA across 4 age groups with Bonferroni post hoc threshold P < 0.003 (0.05/15 items); site included as covariate in supplementary table S3."
+  "notes": "Univariate ANOVA across 4 age groups with Bonferroni post hoc threshold P < 0.003 (0.05/15 items); site included as covariate in supplementary table S3. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis), HP:0000738 (Hallucinations), HP:0012154 (Anhedonia), HP:0030213 (Emotional dearth), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): within-cohort age-group comparison across multiple SIPS symptom items. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606"
 }
