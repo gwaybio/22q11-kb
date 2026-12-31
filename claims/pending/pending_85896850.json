@@ -8,32 +8,55 @@
   "source_date": "2010-01-30",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002389",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Cavum septum pellucidum",
+    "object_id": "HP:0002389",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "brain",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000955",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "85896850",
   "claim_text": "In non-psychotic children with 22q11.2 deletion syndrome (n = 22) compared to age- and sex-matched controls (n = 16), large cavum septum pellucidum (25-50 mm) occurs exclusively in 22q11.2DS (7/22 vs 0/16, Fisher's exact p = 0.03), whereas overall occurrence of any routine MRI abnormality (p = 0.09) or any CSP > 4 mm (p = 0.2) does not differ significantly between groups.",
@@ -43,5 +66,5 @@
   "knowledge_level": "statistical_association",
   "assay": "qualitative 1.5T structural brain MRI",
   "source_quote": "There were no significant differences between the 22q11DS and control groups in the occurrence of any MRI finding or a CSP (p=0.09 and 0.2 respectively, Fisher’s exact test). However, all of the CSPs that were large in size (25–50 mm) occurred only in the 22q11DS group (n=7/22) [p=0.03].",
-  "notes": "Cross-sectional qualitative 1.5T MRI analysis of non-psychotic children with FISH-confirmed 22q11.2DS (n=22, mean age 12.8 y) vs matched controls (n=16, mean age 12.89 y). Overall routine MRI abnormalities occurred in 17/22 22q11.2DS children (14 CSP > 4 mm, 3 subcortical white matter densities, 1 Arnold-Chiari type 1 malformation) and CSP > 4 mm in 4/16 controls."
+  "notes": "Cross-sectional qualitative 1.5T MRI analysis of non-psychotic children with FISH-confirmed 22q11.2DS (n=22, mean age 12.8 y) vs matched controls (n=16, mean age 12.89 y). Overall routine MRI abnormalities occurred in 17/22 22q11.2DS children (14 CSP > 4 mm, 3 subcortical white matter densities, 1 Arnold-Chiari type 1 malformation) and CSP > 4 mm in 4/16 controls. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (MONDO:0018923 22q11.2 deletion syndrome; HP:0002389 Cavum septum pellucidum; NCBITaxon:9606 Homo sapiens; UBERON:0000955 brain; OBI:0002985 magnetic resonance imaging assay). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

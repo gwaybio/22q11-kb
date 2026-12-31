@@ -8,32 +8,70 @@
   "source_date": "2010-01-30",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012443",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010993",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001317",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal brain morphology",
+    "object_id": "HP:0012443",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "brain",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000955",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "e51f2205",
   "claim_text": "In region-of-interest ANCOVA adjusting for age, sex, and total intracranial volume, non-psychotic children with 22q11.2 deletion syndrome (n = 22) show significantly reduced gray matter volume compared to matched controls (n = 16) in the anterior, middle, and posterior cingulate gyri, dorsolateral prefrontal cortex (DLPFC), cerebellum, lingual gyrus, left fusiform gyrus, bilateral substantia nigra, and left subthalamus.",
@@ -43,5 +81,5 @@
   "knowledge_level": "statistical_association",
   "assay": "1.5T 3D SPGR structural brain MRI with WFU PickAtlas modulated ROI volumetric ANCOVA",
   "source_quote": "We performed ANCOVA on the patient and control groups and were able to confirm the reduced gray matter within the anterior and middle cingulate gyri, areas corresponding to the dorsolateral prefrontal cortex (DLPFC), the cerebellum, lingual gyrus and the left fusiform gyrus. Additionally, the posterior cingulate and the substantia nigra on both sides and the left subthalamus were also volumetrically reduced in the 22q11DS group (Table 2).",
-  "notes": "Modulated gray matter ROI volumes extracted with WFU PickAtlas and compared via ANCOVA covarying for age, sex, and ICV. DLPFC reduction corresponds to middle frontal gyrus (Brodmann area 9). Authors note VBM is less ideal for small structures such as substantia nigra."
+  "notes": "Modulated gray matter ROI volumes extracted with WFU PickAtlas and compared via ANCOVA covarying for age, sex, and ICV. DLPFC reduction corresponds to middle frontal gyrus (Brodmann area 9). Authors note VBM is less ideal for small structures such as substantia nigra. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (MONDO:0018923 22q11.2 deletion syndrome; HP:0012443 Abnormal brain morphology; HP:0002538 Abnormal cerebral cortex morphology; HP:0010993 Abnormal cerebral subcortex morphology; HP:0001317 Abnormal cerebellum morphology; NCBITaxon:9606 Homo sapiens; UBERON:0000955 brain; OBI:0002985 magnetic resonance imaging assay). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
