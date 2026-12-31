@@ -443,3 +443,4 @@
 | Iossifov 2014 | 25363768 | 0 | 2026-12-30 | 0 claims |
 | Marshall 2008 | 18252227 | 5 | 2026-12-30 | 393ae615, adb3e214, 03bdb97a, 7c2f2f04, cdae2375 |
 | Talkowski 2012 | 22521361 | 0 | 2026-12-30 | out of scope (0 claims) |
+| Shashi 2012 | 22763378 | 12 | 2026-12-30 | aa9c83b5,58a57835,c1c7475c,d9a704b4,0b8daf47,cb301cc8,df5c1f34,307f79db,a37c832b,d67f2d62,73cbc89d,e647d7d2 |
