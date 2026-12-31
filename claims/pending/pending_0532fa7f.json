@@ -11,7 +11,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001332",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001300",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +43,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "0532fa7f",
@@ -30,5 +56,6 @@
   "evidence_strength": 2,
   "knowledge_level": "observation",
   "source_quote": "Six of the 11 cases of dystonia were considered potentially related to active exposure to antipsychotic medications (Table 2). Of the five cases deemed unlikely to be drug‐related, four had dystonia associated with PD, while the other patient presented with cervical and limb dystonia years before receiving any antipsychotic therapy (Table S1).",
-  "notes": "Demonstrates that dystonia in 22q11.2DS can manifest independently of drug exposure or parkinsonism, though most cases were linked to antipsychotic exposure or PD."
+  "notes": "Demonstrates that dystonia in 22q11.2DS can manifest independently of drug exposure or parkinsonism, though most cases were linked to antipsychotic exposure or PD. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and JAX HPO API (RTX-KG2 TRAPI unavailable). Claim-only (etiologic breakdown of dystonia across generic antipsychotic class, PD, and independent cases).",
+  "organism_id": "NCBITaxon:9606"
 }

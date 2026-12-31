@@ -9,9 +9,36 @@
   "source_date": "2025-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Levodopa",
+    "subject_id": "CHEBI:15765",
+    "predicate": "HAS_ADVERSE_EVENT",
+    "object": "Dyskinesia",
+    "object_id": "HP:0100660"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:15765",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100660",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +49,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "96d2c9a9",
@@ -30,5 +62,6 @@
   "evidence_strength": 2,
   "knowledge_level": "observation",
   "source_quote": "All six cases of dyskinesia were considered potentially drug‐related (Table 2). Of these, five were observed in individuals with PD treated with levodopa.",
-  "notes": "The sixth case was longstanding orofacial dyskinesia deemed potentially SSRI-related in a patient without psychotic disorder or PD."
+  "notes": "The sixth case was longstanding orofacial dyskinesia deemed potentially SSRI-related in a patient without psychotic disorder or PD. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and JAX HPO API (RTX-KG2 TRAPI unavailable).",
+  "organism_id": "NCBITaxon:9606"
 }

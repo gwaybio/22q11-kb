@@ -11,7 +11,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001337",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002174",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0030186",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +43,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "aea6d923",
@@ -30,5 +56,6 @@
   "evidence_strength": 3,
   "knowledge_level": "observation",
   "source_quote": "Among 21 patients with non‐parkinsonian tremor, nine (43%) were considered potentially related to or exacerbated by medications (Table 2 and Table S1). Postural and kinetic limb tremor were the most common subtypes observed, occurring in 19 (91%) and 16 (76%) cases, respectively.",
-  "notes": "Cohort of 31 adults with 22q11.2DS referred for movement disorder assessment; 21/31 had non-parkinsonian tremor."
+  "notes": "Cohort of 31 adults with 22q11.2DS referred for movement disorder assessment; 21/31 had non-parkinsonian tremor. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and JAX HPO API (RTX-KG2 TRAPI unavailable). Claim-only (multi-object tremor subtype breakdown; HP:0030186 retained for kinetic tremor).",
+  "organism_id": "NCBITaxon:9606"
 }
