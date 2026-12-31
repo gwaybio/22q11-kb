@@ -11,7 +11,33 @@
   "source_date": "2014-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000851",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001320",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100307",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,26 +48,31 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002037",
   "genotype": "Df(16)A+/-",
-  "genotype_id": null,
+  "genotype_id": "MGI:3798964",
   "construct": null,
   "assay": "7 Tesla T2-weighted 3D fast spin echo MRI",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "799b20ef",
   "claim_text": "Voxel-wise 7T MRI analysis in Df(16)A+/- mice (n = 10 mutant, n = 10 WT littermates) reveals bilateral volume reductions in the cerebellar flocculus, paraflocculus, dorsal surface of crus I, and medial anterior lobule, as well as robust volume decreases in cerebellar vermis lobules IV/V, IX, and X.",
   "source_quote": "Affected bilateral hemispheric areas included the flocculous and para-flocculus, crus I dorsal surface, and medial aspects of the anterior lobule. Within the vermis, lobules IV/V, IX and X showed robust volume decreases in the Df(16)A+/− mice compared with WT mice.",
   "tissue": "cerebellum",
-  "notes": "Voxel-wise Jacobian determinant analysis with Threshold Free Cluster Enhancement (TFCE). Source text spells 'flocculus' as 'flocculous' (preserved verbatim in source_quote). Flocculus and paraflocculus were the most significantly affected cerebellar subregions."
+  "notes": "Voxel-wise Jacobian determinant analysis with Threshold Free Cluster Enhancement (TFCE). Source text spells 'flocculus' as 'flocculous' (preserved verbatim in source_quote). Flocculus and paraflocculus were the most significantly affected cerebellar subregions. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and Alliance/MGI (MGI:3798964 Del(16Dgcr2-Hira)3Aam, synonym Df(16)A); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): multi-subregion voxel-wise volume reductions spanning cerebellar hemispheres (flocculus, paraflocculus, crus I, anterior lobule) and vermis lobules IV/V, IX, and X."
 }

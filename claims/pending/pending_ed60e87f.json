@@ -11,37 +11,65 @@
   "source_date": "2014-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000798",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal frontal lobe morphology",
+    "object_id": "MP:0000798",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0016525",
   "genotype": "Df(16)A+/-",
-  "genotype_id": null,
+  "genotype_id": "MGI:3798964",
   "construct": null,
   "assay": "7 Tesla T2-weighted 3D fast spin echo MRI",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "ed60e87f",
   "claim_text": "In Df(16)A+/- mice (n = 10 mutant, n = 10 WT littermates), overall frontal lobe relative volume does not reach statistical significance on 7T MRI (q = 0.18), but hemispheric analysis shows a significant relative volume increase in the left frontal lobe (q = 0.10) with no change in the right frontal lobe (q = 0.54).",
   "source_quote": "However, the alteration in overall frontal lobe volume did not reach significance (q=0.18) (Supplementary Table 1). Interestingly, when we looked at left/right asymmetry, the left side of the frontal lobe was significantly increased in relative volume (q=0.10) while the right frontal lobe remained unchanged (q=0.54) (Figure 2H).",
   "tissue": "frontal lobe",
-  "notes": "Overall frontal lobe relative volume was +3.2% (q = 0.18, Discussion). Left/right hemispheric split revealed left-specific enlargement (q = 0.10)."
+  "notes": "Overall frontal lobe relative volume was +3.2% (q = 0.18, Discussion). Left/right hemispheric split revealed left-specific enlargement (q = 0.10). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and Alliance/MGI (MGI:3798964 Del(16Dgcr2-Hira)3Aam, synonym Df(16)A); RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

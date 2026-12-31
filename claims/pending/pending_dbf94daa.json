@@ -11,37 +11,65 @@
   "source_date": "2014-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031423",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Small cerebellar cortex",
+    "object_id": "HP:0031423",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002129",
   "genotype": "Df(16)A+/-",
-  "genotype_id": null,
+  "genotype_id": "MGI:3798964",
   "construct": null,
   "assay": "7 Tesla T2-weighted 3D fast spin echo MRI",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "dbf94daa",
   "claim_text": "In 14- to 24-week-old male Df(16)A+/- mice (n = 10 mutant, n = 10 WT littermates), the cerebellar cortex is 5% smaller in relative volume than in wild-type littermates on 7T MRI, whereas the overall cerebellar arbor vita volume does not differ significantly (q = 0.27).",
   "source_quote": "The cerebellar cortex in the Df(16)A+/− mice was 5% smaller than WT littermates, whereas the arbor vita of the cerebellum (i.e., the white matter of the cerebellum including the deep cerebellar nuclei) was not significantly different (q=0.27).",
   "tissue": "cerebellar cortex",
-  "notes": "Relative volume across a 62-region atlas; although overall arbor vita volume was unchanged, voxel-wise analysis detected local deep cerebellar alterations."
+  "notes": "Relative volume across a 62-region atlas; although overall arbor vita volume was unchanged, voxel-wise analysis detected local deep cerebellar alterations. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and Alliance/MGI (MGI:3798964 Del(16Dgcr2-Hira)3Aam, synonym Df(16)A); RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

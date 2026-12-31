@@ -11,7 +11,18 @@
   "source_date": "2014-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,26 +33,31 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue_id": null,
   "genotype": "Df(16)A+/-",
-  "genotype_id": null,
+  "genotype_id": "MGI:3798964",
   "construct": null,
   "assay": "7 Tesla T2-weighted 3D fast spin echo MRI",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "6d7941fc",
   "claim_text": "Voxel-wise 7T MRI analysis of Df(16)A+/- mice (n = 10 mutant, n = 10 WT littermates) identifies bilateral volume decreases in the superior vestibular and vestibulocerebellar nuclei compared with wild-type littermates.",
   "source_quote": "The superior vestibular and vestibulocerebellar nuclei showed bilateral volumetric decrease as well (Figure 4C).",
   "tissue": "superior vestibular and vestibulocerebellar nuclei",
-  "notes": "Voxel-wise Jacobian determinant analysis with TFCE (Figure 4C). Together with cerebellar flocculus, paraflocculus, and vermis lobules IV/V and X, these form part of the vestibulo-cerebellar smooth pursuit eye movement circuit."
+  "notes": "Voxel-wise Jacobian determinant analysis with TFCE (Figure 4C). Together with cerebellar flocculus, paraflocculus, and vermis lobules IV/V and X, these form part of the vestibulo-cerebellar smooth pursuit eye movement circuit. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and Alliance/MGI (MGI:3798964 Del(16Dgcr2-Hira)3Aam, synonym Df(16)A); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): no exact MP/HP phenotype term for vestibular/vestibulocerebellar nucleus volume reduction. tissue_id left null because claim spans superior vestibular nucleus (UBERON:0007227) and vestibulocerebellar nuclei."
 }
