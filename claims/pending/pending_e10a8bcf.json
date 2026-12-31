@@ -7,21 +7,46 @@
   "source_date": "2014-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7122",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "CLDN5",
+    "subject_id": "NCBIGene:7122",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "schizophrenia",
+    "object_id": "MONDO:0005090",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "whole blood",
+  "tissue_id": "UBERON:0000178",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "e10a8bcf",
@@ -35,5 +60,5 @@
     "text": "rs10314",
     "reference_sequence": "not stated"
   },
-  "notes": "Study recruited 150 schizophrenia patients (DSM-IV) and 150 healthy controls in Tehran, Iran. Methodological/reporting caveats: Abstract reports v2 = 3.55 (P = 0.022) whereas Results text and Table 2 report v2 = 4.75 (P = 0.022, C=103/G=74); Methods describes unrelated cases and controls yet statistical analysis reports family-based TDT (no erratum in PubMed). Evidence strength capped at 2 (preliminary)."
+  "notes": "Study recruited 150 schizophrenia patients (DSM-IV) and 150 healthy controls in Tehran, Iran. Methodological/reporting caveats: Abstract reports v2 = 3.55 (P = 0.022) whereas Results text and Table 2 report v2 = 4.75 (P = 0.022, C=103/G=74); Methods describes unrelated cases and controls yet statistical analysis reports family-based TDT (no erratum in PubMed). Evidence strength capped at 2 (preliminary). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground): NCBIGene:7122 (CLDN5), MONDO:0005090 (schizophrenia); context NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); composite assay left ungrounded; variant rs10314 not normalized (reference_sequence: 'not stated'). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

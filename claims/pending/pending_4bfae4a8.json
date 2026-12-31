@@ -7,21 +7,46 @@
   "source_date": "2014-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7122",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "CLDN5",
+    "subject_id": "NCBIGene:7122",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "schizophrenia",
+    "object_id": "MONDO:0005090",
+    "result_polarity": "negative"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "whole blood",
+  "tissue_id": "UBERON:0000178",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "4bfae4a8",
@@ -35,5 +60,5 @@
     "text": "rs739371",
     "reference_sequence": "not stated"
   },
-  "notes": "Negative association per authors' text (result_polarity: negative when grounded). Reporting caveat: Table 2 lists C=77/G=92, x2=1.33, and prints P=0.049 (mathematically 1-df chi-square of 1.33 corresponds to P=0.249, consistent with the authors' Results text stating rs739371 did not show an association). Methods describes 150 unrelated cases and 150 unrelated controls yet analysis reports TDT."
+  "notes": "Negative association per authors' text (result_polarity: negative when grounded). Reporting caveat: Table 2 lists C=77/G=92, x2=1.33, and prints P=0.049 (mathematically 1-df chi-square of 1.33 corresponds to P=0.249, consistent with the authors' Results text stating rs739371 did not show an association). Methods describes 150 unrelated cases and 150 unrelated controls yet analysis reports TDT. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground): NCBIGene:7122 (CLDN5), MONDO:0005090 (schizophrenia); context NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); composite assay left ungrounded; variant rs739371 not normalized (reference_sequence: 'not stated'). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
