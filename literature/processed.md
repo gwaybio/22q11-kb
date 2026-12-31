@@ -131,3 +131,4 @@
 | Leung KY et al. (2013) Brain | 23935126 | 0 | 2026-12-30 | 0 claims |
 | Au 2021 | 33574475 | 0 | 2026-12-30 | 0 claims |
 | Wolujewicz P et al. (2021) Genet Med | 33686259 | 0 | 2026-12-30 | 0 claims |
+| Haller 2017 | 28439006 | 11 | 2026-12-30 | 94bdf77b, 7dd432ec, eaceb715, 0d2f4136, 90e8865a, e46f1284, dd67ed2b, 717be24a, 3139aa29, c3897e32, 4f808751 |
