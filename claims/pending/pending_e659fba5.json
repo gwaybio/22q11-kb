@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5625",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005258",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +40,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "claim_text": "Youths with 22q11.2 deletion syndrome carrying the low-activity alleles of both COMT (rs4680A) and PRODH (rs4819756A) are significantly more likely to have autism spectrum disorder (ASD) than those carrying the high-activity alleles of both genes (G-G) (Fisher's exact test p=0.041; OR=6.0, 95% CI=1.27-28.26; N=87 total cohort; Caucasian-only OR=5.8, 95% CI=1.22-27.14).",
   "claim_type": "genetic_association",
   "evidence_strength": 2,
@@ -30,6 +57,6 @@
   "knowledge_level": "statistical_association",
   "source_quote": "However, COMT and PRODH showed an interaction, such that individuals with VCFS and low-activity alleles of both COMT and PRODH (rs4680A and rs4819756A) were more likely to have ASD, as compared to individuals with VCFS and the high-activity alleles of COMT and PRODH: Fisher's Exact test: p<0.05; OR=6.0 (95% CI=1.27-28.26) (Table 1). When the two non-Caucasian individuals were excluded from analysis, these results remained significant (Fisher's Exact test: p<0.05; OR=5.8 (95% CI= 1.22-27.14).",
   "assay": "Autism Diagnostic Interview, Revised (ADI-R) and SNP genotyping of COMT rs4680 and PRODH rs4819756",
-  "notes": "Table 1 counts for rs4819756-rs4680 interaction: ASD 6 A-A (32%) vs 4 G-G (21%); no ASD 6 A-A (9%) vs 24 G-G (38%); Fisher's exact p=0.041, OR=6.0 (95% CI 1.27-28.26). Single small cohort requiring independent replication. Note missing closing parenthesis in paper's '(95% CI= 1.22-27.14).' preserved verbatim in source_quote.",
+  "notes": "Table 1 counts for rs4819756-rs4680 interaction: ASD 6 A-A (32%) vs 4 G-G (21%); no ASD 6 A-A (9%) vs 24 G-G (38%); Fisher's exact p=0.041, OR=6.0 (95% CI 1.27-28.26). Single small cohort requiring independent replication. Note missing closing parenthesis in paper's '(95% CI= 1.22-27.14).' preserved verbatim in source_quote. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): NCBIGene:1312 (COMT), NCBIGene:5625 (PRODH), MONDO:0005258 (autism spectrum disorder), MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): two-gene COMT x PRODH epistatic interaction cannot be represented as a single-gene triple without contradicting the null single-gene main effects. RTX-KG2 check N/A.",
   "pending_id": "e659fba5"
 }

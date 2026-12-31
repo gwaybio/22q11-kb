@@ -8,9 +8,32 @@
   "source_date": "2014-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "COMT",
+    "subject_id": "NCBIGene:1312",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "autism spectrum disorder",
+    "object_id": "MONDO:0005258",
+    "result_polarity": "negative"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005258",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +42,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "claim_text": "In youths with 22q11.2 deletion syndrome (N=87), hemizygous COMT Val158Met (rs4680) genotype alone is not significantly associated with autism spectrum disorder (ASD) diagnosis (Fisher's exact test p=0.193; OR=2.2, 95% CI=0.80-6.03 for low-activity A vs high-activity G allele).",
   "claim_type": "genetic_association",
   "evidence_strength": 2,
@@ -30,6 +59,6 @@
   "knowledge_level": "statistical_association",
   "source_quote": "There were no significant main effects of PRODH or COMT on ASD diagnosis (Fisher's Exact test: p>0.05).",
   "assay": "Autism Diagnostic Interview, Revised (ADI-R) and sequencing or TaqMan genotyping of COMT rs4680",
-  "notes": "Negative main-effect finding (result_polarity: negative for Grounder). Table 1 allele counts for COMT rs4680: ASD 11 A (55%) vs 9 G (45%); no ASD 24 A (36%) vs 43 G (64%); OR=2.2 (95% CI 0.80-6.03), Fisher's exact p=0.193.",
+  "notes": "Negative main-effect finding (result_polarity: negative for Grounder). Table 1 allele counts for COMT rs4680: ASD 11 A (55%) vs 9 G (45%); no ASD 24 A (36%) vs 43 G (64%); OR=2.2 (95% CI 0.80-6.03), Fisher's exact p=0.193. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): NCBIGene:1312 (COMT), MONDO:0005258 (autism spectrum disorder), MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded. Triple: NCBIGene:1312 GENE_ASSOCIATED_WITH_CONDITION MONDO:0005258 (result_polarity: negative). RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent).",
   "pending_id": "622dd3c5"
 }
