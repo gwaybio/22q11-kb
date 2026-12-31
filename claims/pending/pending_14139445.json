@@ -14,9 +14,32 @@
   "source_tier": "primary",
   "source_quote": "Of 32 patients identified, 26 (81%) had severe or recurrent infection, of which 13 (50%) had abnormal serum immunoglobulin measurements and 11/20 ≥4 years old (55%) had an abnormal response to pneumococcal polysaccharide.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Decreased specific antibody response to unconjugated polysaccharide vaccine",
+    "object_id": "HP:0410299",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0410299",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002719",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,23 +48,28 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "serum",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001977",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "specific vaccine antibody measurement after pneumococcal polysaccharide vaccination",
   "assay_id": null,
   "variant": null,
-  "notes": "Full text unavailable, extracted from abstract. PMC1763000 is PDF-only and automated PDF download is gated."
+  "notes": "Full text unavailable, extracted from abstract. PMC1763000 is PDF-only and automated PDF download is gated. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and OLS4 HPO (MONDO:0018923 HAS_PHENOTYPE HP:0410299; co-occurring HP:0002719; NCBITaxon:9606; UBERON:0001977)."
 }
