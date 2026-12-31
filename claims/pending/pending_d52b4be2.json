@@ -13,17 +13,39 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5200044",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "agent_type": "text_mining_agent",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "d52b4be2",
@@ -31,5 +53,5 @@
   "knowledge_level": "statistical_association",
   "assay": "spatial/object-based visual attention cueing task",
   "source_quote": "An omnibus 2 × 3 × 2 ANOVA, with group as a between subjects variable, and condition (valid, invalid-within, invalid-between), and orientation (horizontal, vertical) as within subjects variables revealed a significant main effect of group: F (1, 27) = 5.689, p = .024, indicating slower performance for children with DS22q11.2 on all conditions (see Fig. 2 ). Specifically, children with DS22q11.2 had a grand mean 110.78 ms slower than typically developing children across the entire task.",
-  "notes": "Experiment 1 (n=15 FISH-confirmed 22q11.2DS, mean age 9y1m, SD=2.37; n=15 age-matched TD controls, mean age 9y7m, SD=2.03). Main effect of group remained significant in 3x2 ANCOVA with age as covariate (F(1, 26) = 5.885, p = 0.023). IQ was not measured as a covariate. Extracted from PMC2727671 full text."
+  "notes": "Experiment 1 (n=15 FISH-confirmed 22q11.2DS, mean age 9y1m, SD=2.37; n=15 age-matched TD controls, mean age 9y7m, SD=2.03). Main effect of group remained significant in 3x2 ANCOVA with age as covariate (F(1, 26) = 5.885, p = 0.023). IQ was not measured as a covariate. Extracted from PMC2727671 full text. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a measured psychophysical cognitive task outcome (grand mean response time). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), HP:5200044 (Reduced attention regulation), NCBITaxon:9606 (Homo sapiens)."
 }

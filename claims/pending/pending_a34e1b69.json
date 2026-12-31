@@ -13,17 +13,39 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5200044",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "agent_type": "text_mining_agent",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "a34e1b69",
@@ -31,5 +53,5 @@
   "knowledge_level": "statistical_association",
   "assay": "single-cue inhibition of return visual attention task",
   "source_quote": "The interaction between SOA and group was also significant, F (3, 81) = 2.933, p = .038. Post hoc contrasts ( p < .05) for the interaction revealed that children with DS22q11.2 demonstrated significant facilitation at 100, 300, and 500 ms SOAs and significant inhibition at 700 ms, while the typically developing children demonstrated significant facilitation at 100 ms and significant inhibition at 700 ms and trended towards significant inhibition at 500 ms.",
-  "notes": "Experiment 2, single-cue IOR 2x4 repeated-measures ANCOVA with age covariate (n=15 FISH-confirmed 22q11.2DS vs n=15 age-matched TD controls; no IQ covariate). Note minor typo in Section 3.3 of the paper referring to DS22q11.1 instead of DS22q11.2. Extracted from PMC2727671 full text."
+  "notes": "Experiment 2, single-cue IOR 2x4 repeated-measures ANCOVA with age covariate (n=15 FISH-confirmed 22q11.2DS vs n=15 age-matched TD controls; no IQ covariate). Note minor typo in Section 3.3 of the paper referring to DS22q11.1 instead of DS22q11.2. Extracted from PMC2727671 full text. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a measured psychophysical cognitive task outcome (SOA time-course of facilitation-to-IOR transition). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), HP:5200044 (Reduced attention regulation), NCBITaxon:9606 (Homo sapiens)."
 }
