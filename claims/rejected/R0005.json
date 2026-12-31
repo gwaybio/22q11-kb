@@ -1,6 +1,6 @@
 {
-  "claim_id": null,
-  "pending_id": "1f3fcbb7",
+  "claim_id": "R0005",
+  "pending_id": null,
   "resurrected_from": null,
   "claim_text": "At 10.5 days postcoitus, surviving homozygous Trx-2-/- mouse embryos are smaller than wild-type and Trx-2+/- littermates, display an open anterior neural tube, and undergo massive cleaved caspase-3-positive apoptosis compared to very few apoptotic cells in wild-type and heterozygous embryos.",
   "claim_type": "genetic_association",
@@ -12,8 +12,8 @@
   "source_year": 2003,
   "source_date": "2003-02-01",
   "source_tier": "primary",
-  "source_quote": "At 10.5 dpc, we observed that surviving Trx-2 −/− embryos had an open anterior neural tube and were smaller than their wild-type and Trx-2 +/− littermates (Fig. 2E and F ). Anti-caspase-3 staining of the 10.5-dpc embryos showed massive apoptosis in the Trx-2 −/− embryos, whereas very few caspase-3 positive cells were detected in the wild-type and Trx-2 +/− embryos (Fig. 2G and H ).",
-  "status": "pending",
+  "source_quote": "At 10.5 dpc, we observed that surviving Trx-2 \u2212/\u2212 embryos had an open anterior neural tube and were smaller than their wild-type and Trx-2 +/\u2212 littermates (Fig. 2E and F ). Anti-caspase-3 staining of the 10.5-dpc embryos showed massive apoptosis in the Trx-2 \u2212/\u2212 embryos, whereas very few caspase-3 positive cells were detected in the wild-type and Trx-2 +/\u2212 embryos (Fig. 2G and H ).",
+  "status": "rejected",
   "semantic_triple": {
     "subject": "Txn2",
     "subject_id": "NCBIGene:56551",
@@ -68,6 +68,13 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "rejected",
+      "date": "2026-12-30",
+      "agent": "curator",
+      "rejection_class": "structural",
+      "reason": "Unsplit multi-object claim bundling three distinct phenotypes (decreased embryo size MP:0001698, open anterior neural tube MP:0000929 already captured in ec25d5e2, and massive cleaved caspase-3-positive apoptosis MP:0006042) across two assays into one claim while semantic_triple only encodes increased apoptosis. Split into atomic claims for cleaved caspase-3 apoptosis and decreased embryo size at 10.5 dpc."
     }
   ],
   "agent_type": "text_mining_agent",
