@@ -2,7 +2,7 @@
   "claim_id": null,
   "pending_id": "c0c51ca4",
   "resurrected_from": null,
-  "claim_text": "Developmental midline brain defects\u2014specifically cavum vergae (4/11) or enlarged cavum septum pellucidum (1/11)\u2014occur in 45% (5/11) of adults with 22q11.2 deletion syndrome and schizophrenia on qualitative brain MRI.",
+  "claim_text": "Developmental midline brain defects—specifically cavum vergae (4/11) or enlarged cavum septum pellucidum (1/11)—occur in 45% (5/11) of adults with 22q11.2 deletion syndrome and schizophrenia on qualitative brain MRI.",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
@@ -13,18 +13,51 @@
   "source_date": "1999-11-15",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal septum pellucidum morphology",
+    "object_id": "HP:0007375",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007375",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002389",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "source_quote": "Five (45%) subjects had developmental defects in midline brain structures, either CSP or CV. Four subjects had CV (see Figure 1 , part 1 and part 2) and one had an enlarged CSP; there was no significant difference in median IQ between subjects with or without these midline defects (70 vs. 75; Z = \u22121.01; p = .31).",
+  "source_quote": "Five (45%) subjects had developmental defects in midline brain structures, either CSP or CV. Four subjects had CV (see Figure 1 , part 1 and part 2) and one had an enlarged CSP; there was no significant difference in median IQ between subjects with or without these midline defects (70 vs. 75; Z = −1.01; p = .31).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +65,8 @@
   "organism": "human",
   "tissue": "septum pellucidum",
   "assay": "1.5 Tesla magnetic resonance imaging (MRI)",
-  "notes": "Small descriptive case series (n=11 adults with 22qDS-Sz; no control group)."
+  "notes": "Small descriptive case series (n=11 adults with 22qDS-Sz; no control group). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/UBERON/OBI); RTX-KG2 TRAPI endpoint unavailable from batch-ground. Cavum vergae lacks a distinct HPO term; grounded under HP:0007375 (Abnormal septum pellucidum morphology) with HP:0002389 (Cavum septum pellucidum).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0004714",
+  "assay_id": "OBI:0002985"
 }
