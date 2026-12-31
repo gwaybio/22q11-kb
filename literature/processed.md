@@ -64,3 +64,4 @@
 | Schleifer 2019 | 30478034 | 4 | 2026-12-30 | 163a662e, 92288773, 63f2dc0c, c330a7d8 |
 | Olszewski 2017 | 28209179 | 15 | 2026-12-30 | 10e30d3e, 41e12638, 4896396e, 6eb55459, 873b377d, 905ae850, 969f8f7b, a3de92f4, aa37e16e, aaf8c22b, ace57c46, c0d6c4d4, c7af7b47, e47c941c, ea4df03f |
 | Eisenberg DP et al. (2020) Am J Psychiatry | 32605438 | 0 | 2026-12-30 | 0 claims |
+| Heung 2022 | 36360275 | 8 | 2026-12-30 | bf5a1fe7,9e9b279b,d111c6f2,a553e0dc,342f7156,c7c8a42c,22299fc1,33322715 |
