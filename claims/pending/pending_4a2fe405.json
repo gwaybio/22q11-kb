@@ -12,7 +12,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007018",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -23,6 +34,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "4a2fe405",
@@ -31,5 +47,6 @@
   "assay": "Conners Rating Scales (CRS)",
   "claim_text": "Children and adolescents with 22q11.2 deletion syndrome without clinically diagnosed ADHD (n=11) score significantly higher on the Conners Rating Scales ADHD index than healthy controls (n=9; 60 ± 10 vs 48 ± 5).",
   "source_quote": "We measured ADHD symptoms with the ‘Conners Rating Scales’ (CRS) [89, 90]. Among those who agreed to provide the data, children with 22q11DS scored significantly higher (60 ± 10) than the controls (48 ± 5).",
-  "notes": "Table 1 reports ADHD index 60±10 (n=11) in 22q11DS vs 48±5 (n=9) in controls, p=0.039. Participants with clinically detectable ADHD were excluded from the study."
+  "notes": "Table 1 reports ADHD index 60±10 (n=11) in 22q11DS vs 48±5 (n=9) in controls, p=0.039. Participants with clinically detectable ADHD were excluded from the study. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO/HP/UBERON/OBI/NCBITaxon); claim-only (semantic_triple: null, DESIGN.md A7) — measured subthreshold CRS ADHD index score in participants without clinical ADHD.",
+  "organism_id": "NCBITaxon:9606"
 }

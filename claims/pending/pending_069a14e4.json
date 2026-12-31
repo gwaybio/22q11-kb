@@ -12,7 +12,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -23,6 +39,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "069a14e4",
@@ -31,5 +52,6 @@
   "assay": "Wechsler Intelligence Scale for Children-III (WISC-III) and incidental facial gender discrimination task",
   "claim_text": "Non-psychotic children and adolescents with 22q11.2 deletion syndrome (n=14) have significantly lower Full Scale IQ than healthy controls (n=14; mean 66 vs 114, t(26) = 10.4, p < 0.001) while maintaining comparable accuracy and reaction times on an incidental facial gender-discrimination task during fearful and disgusted face presentation.",
   "source_quote": "There were no significant between-group differences in age (t(26) = .07, p > .05), response accuracy (Fear: t(26) = 1.48, p > .05; Disgust: t(26) = .52, p > .05), or reaction times (Fear: t(26) = 1.12, p > .05; Disgust: t(26) = .84, p > .05). However, as noted above, as expected, the healthy controls had a significantly higher FSIQ (t(26) = 10.4, p < .001) (see Table 1).",
-  "notes": "Table 1 values: FSIQ 66±7 vs 114±16 (p<0.001); Fear gender-discrimination accuracy 73±20% vs 83±17% (p=0.15), RT 771±212 vs 842±109 ms (p=0.279); Disgust accuracy 81±9% vs 83±17% (p=0.606), RT 883±139 vs 840±126 ms (p=0.408). Recruitment required minimum FSIQ of 55."
+  "notes": "Table 1 values: FSIQ 66±7 vs 114±16 (p<0.001); Fear gender-discrimination accuracy 73±20% vs 83±17% (p=0.15), RT 771±212 vs 842±109 ms (p=0.279); Disgust accuracy 81±9% vs 83±17% (p=0.606), RT 883±139 vs 840±126 ms (p=0.408). Recruitment required minimum FSIQ of 55. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO/HP/UBERON/OBI/NCBITaxon); claim-only (semantic_triple: null, DESIGN.md A7) — compound measured cognitive/behavioral outcome (lower FSIQ + null gender-discrimination difference).",
+  "organism_id": "NCBITaxon:9606"
 }

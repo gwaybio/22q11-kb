@@ -12,7 +12,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000708",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -23,6 +39,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "e01386f3",
@@ -32,5 +53,8 @@
   "assay": "event-related functional magnetic resonance imaging (fMRI) and parent-report Strengths and Difficulties Questionnaire (SDQ)",
   "claim_text": "Within children and adolescents with 22q11.2 deletion syndrome (n=11), higher parent-reported social and behavioural difficulties (SDQ Total Difficulties Score) significantly negatively correlate with fMRI activation to disgusted facial expressions in the left fusiform gyrus (BA 19; reported r = 0.447), right lingual gyrus (BA 18), and bilateral cerebellum (reported r = 0.613).",
   "source_quote": "In children with 22q11DS, we found a significant correlation between decreasing brain activations as the SDQ Total Difficulties Score increased, to fearful expressions in the left precentral gyrus (BA 4, r = 0.453), and to disgusted expressions in the left fusiform gyrus (BA 19, r = 0.447), right lingual gyrus (BA 18) (Figure 3), and bilateral cerebellum (r = 0.613).",
-  "notes": "Exploratory correlation analysis restricted to 11/14 children with 22q11.2DS whose guardians completed the parent SDQ, masked to brain regions showing Controls > 22q11DS main effect. Note: the paper reports unsigned r values (r = 0.447, r = 0.613) for this negative correlation."
+  "notes": "Exploratory correlation analysis restricted to 11/14 children with 22q11.2DS whose guardians completed the parent SDQ, masked to brain regions showing Controls > 22q11DS main effect. Note: the paper reports unsigned r values (r = 0.447, r = 0.613) for this negative correlation. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO/HP/UBERON/OBI/NCBITaxon); claim-only (semantic_triple: null, DESIGN.md A7) — within-group statistical correlation between SDQ score and fMRI activation.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000955",
+  "assay_id": "OBI:0002985"
 }
