@@ -8,7 +8,33 @@
   "source_date": "2005-04-30",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011800",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000460",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000356",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -16,11 +42,17 @@
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "4b3e8418",
@@ -31,5 +63,5 @@
   "knowledge_level": "observation",
   "assay": "craniofacial anthropometry plotted against NCHS normative standards",
   "source_quote": "In addition, we identified several anthropometric measures, which were found to be variant from the norm (two standard deviations below the mean) including: midfacial depth, lower facial depth, nasal breadth, and auricular height and breadth [ Minugh-Purvis et al., 2000 ].",
-  "notes": "Reported as a summary finding from the authors' anthropometric evaluation (citing co-author Minugh-Purvis et al., 2000 conference presentation) without subgroup sample sizes or p-values in this paper; strength assigned 2 accordingly."
+  "notes": "Reported as a summary finding from the authors' anthropometric evaluation (citing co-author Minugh-Purvis et al., 2000 conference presentation) without subgroup sample sizes or p-values in this paper; strength assigned 2 accordingly. [Grounder 2026-12-30] Grounded via SRI Name Resolver + Node Normalizer + OLS4 HPO (MONDO:0018923, HP:0001999, HP:0011800, HP:0000460, HP:0000356, NCBITaxon:9606). Claim-only (multi-measure quantitative anthropometric summary)."
 }

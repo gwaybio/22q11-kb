@@ -8,19 +8,48 @@
   "source_date": "2005-04-30",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000356",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of the outer ear",
+    "object_id": "HP:0000356",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "5ed6158a",
@@ -31,5 +60,5 @@
   "knowledge_level": "observation",
   "assay": "clinical genetics craniofacial dysmorphology evaluation (N = 33 African-American patients)",
   "source_quote": "Eighteen African-American patients had auricular abnormalities ( Fig. 5 ) as their only dysmorphism.",
-  "notes": "Table II reports overall auricular anomalies in 78.8% of African-American patients (N=33) versus 83.3% of Caucasian patients (N=204), 90.9% of Hispanic patients (N=11), and 75% of Asian patients (N=4)."
+  "notes": "Table II reports overall auricular anomalies in 78.8% of African-American patients (N=33) versus 83.3% of Caucasian patients (N=204), 90.9% of Hispanic patients (N=11), and 75% of Asian patients (N=4). [Grounder 2026-12-30] Grounded via SRI Name Resolver + Node Normalizer + OLS4 HPO (MONDO:0018923, HP:0000356, HP:0001999, NCBITaxon:9606). RTX-KG2 TRAPI endpoint unavailable at grounding time."
 }

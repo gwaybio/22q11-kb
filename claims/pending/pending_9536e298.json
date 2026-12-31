@@ -8,7 +8,18 @@
   "source_date": "2005-04-30",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004322",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -16,11 +27,17 @@
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "9536e298",
@@ -31,5 +48,5 @@
   "knowledge_level": "statistical_association",
   "assay": "anthropometric growth measurements (height, head circumference, interpupillary distance) compared by chi-square analysis (N = 255)",
   "source_quote": "Growth parameters, including head circumference and interpupillary distance revealed only minor differences between Caucasians and non-Caucasians. However, short stature was notably more common among Caucasians, Hispanics, and Asians as compared to African-Americans (significance > P = 0.05 using χ 2 analysis) ( Table III ).",
-  "notes": "Table III rates for short stature (<5%): Caucasian 35.8% (N=204), African-American 15.2% (N=33), Hispanic 36.4% (N=11), Asian 50% (N=4), Other 0% (N=3). Note: paper writes '(significance > P = 0.05 using χ 2 analysis)', which is ambiguous notation (either significance exceeding the P = 0.05 threshold, i.e. P < 0.05, or P > 0.05). Discussion also notes height, head circumference, and interpupillary distance were not diagnostically contributory in any category."
+  "notes": "Table III rates for short stature (<5%): Caucasian 35.8% (N=204), African-American 15.2% (N=33), Hispanic 36.4% (N=11), Asian 50% (N=4), Other 0% (N=3). Note: paper writes '(significance > P = 0.05 using χ 2 analysis)', which is ambiguous notation (either significance exceeding the P = 0.05 threshold, i.e. P < 0.05, or P > 0.05). Discussion also notes height, head circumference, and interpupillary distance were not diagnostically contributory in any category. [Grounder 2026-12-30] Grounded via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0004322, NCBITaxon:9606). Claim-only (comparative subgroup frequency and null inter-group growth differences)."
 }

@@ -8,7 +8,13 @@
   "source_date": "2005-04-30",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -16,11 +22,17 @@
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "f3d78517",
@@ -31,5 +43,5 @@
   "knowledge_level": "observation",
   "assay": "FISH with N25 (D22S75) or TUPLE1 probes and clinical demographic review (N = 370)",
   "source_quote": "In looking at our large cohort of 370 patients, only12% are African-American. This is in contrast to our hospital’s population of patients where 42% are African-American.",
-  "notes": "Table I full breakdown (N=370 vs hospital %): Caucasian 79.5% (294) vs 50%, African-American 12% (45) vs 42%, Hispanic 4% (15) vs 1%, Asian 1% (4) vs 1%, Other/mixed 3.5% (12) vs 6%. Note typo 'only12%' preserved verbatim from PMC2810968 full text."
+  "notes": "Table I full breakdown (N=370 vs hospital %): Caucasian 79.5% (294) vs 50%, African-American 12% (45) vs 42%, Hispanic 4% (15) vs 1%, Asian 1% (4) vs 1%, Other/mixed 3.5% (12) vs 6%. Note typo 'only12%' preserved verbatim from PMC2810968 full text. [Grounder 2026-12-30] Grounded via SRI Name Resolver + Node Normalizer (MONDO:0018923, NCBITaxon:9606). Claim-only (demographic cohort ascertainment proportion)."
 }
