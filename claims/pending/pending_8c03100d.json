@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8216",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018177",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012174",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +37,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "8c03100d",
@@ -31,5 +52,6 @@
   "knowledge_level": "statistical_association",
   "source_quote": "It also scored at the top of the list of genes whose CNVs are statistically correlated with expression (Pearson correlation between LZTR-1 CNVs and expression is 0.36, p-value<10−6 by Student’s t-distribution, Supplementary Table 7). Finally, LZTR-1 emerged as the gene with the highest correlation for monoallelic expression of mutant alleles in tumors harboring LZTR-1 deletions (p-value = 0.0007, Supplementary Table 8).",
   "assay": "Affymetrix SNP6.0 copy number profiling and RNA expression analysis",
-  "notes": "LZTR1 resides at 22q11.21. Demonstrates dosage sensitivity of LZTR1 expression and two-hit biallelic inactivation in glioblastoma."
+  "notes": "LZTR1 resides at 22q11.21. Demonstrates dosage sensitivity of LZTR1 expression and two-hit biallelic inactivation in glioblastoma. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer + OLS4 HPO): NCBIGene:8216 (LZTR1, NCBITaxon:9606), MONDO:0018177 (glioblastoma), HP:0012174 (Glioblastoma multiforme); organism_id=NCBITaxon:9606; assay_id left null (composite assay). Claim-only (semantic_triple: null, DESIGN.md A7): statistical CNV-mRNA correlation and monoallelic expression finding with no matching predicate in edge_constraints.yaml. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606"
 }

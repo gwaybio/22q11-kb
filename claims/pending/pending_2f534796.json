@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q8N653",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8216",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0021042",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +37,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "2f534796",
@@ -33,5 +54,6 @@
   "cell_type": "glioma stem-like sphere cell",
   "construct": "LZTR-1 R810W and W437STOP mutants",
   "assay": "glioma sphere formation assay",
-  "notes": "LZTR1 resides at 22q11.21. Demonstrates loss of tumor-suppressive function for both missense (R810W) and truncating (W437STOP) LZTR1 BTB-BACK mutations."
+  "notes": "LZTR1 resides at 22q11.21. Demonstrates loss of tumor-suppressive function for both missense (R810W) and truncating (W437STOP) LZTR1 BTB-BACK mutations. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer + UniProtKB): UniProtKB:Q8N653 (LZTR1_HUMAN), NCBIGene:8216 (LZTR1, NCBITaxon:9606), MONDO:0021042 (glioma); organism_id=NCBITaxon:9606; cell_type_id left null (tumor sphere cells belong in MONDO, not CL). Claim-only (semantic_triple: null, DESIGN.md A7): mutant-specific loss of sphere-suppression function where only gene/protein-level CURIEs exist. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606"
 }

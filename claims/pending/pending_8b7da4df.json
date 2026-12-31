@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q8N653",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8216",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +32,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "8b7da4df",
@@ -32,5 +48,6 @@
   "source_quote": "Each of the three LZTR-1 mutants predicted to compromise integrity of the BTB-BACK domains accumulated at higher levels than wild-type LZTR-1 in transient transfection assays (Fig. 2d). The steady state and half-life of the LZTR-1 R810W mutant protein were markedly increased, in the absence of changes of the mutant mRNA (Fig. 2e, f).",
   "construct": "LZTR-1 E353STOP, W437STOP, and R810W mutants",
   "assay": "transient transfection and protein half-life assay",
-  "notes": "LZTR1 resides at 22q11.21. Accumulation and prolonged half-life of BTB-BACK mutants indicate impaired auto-ubiquitylation and ubiquitin-mediated degradation by the LZTR1-CUL3 complex."
+  "notes": "LZTR1 resides at 22q11.21. Accumulation and prolonged half-life of BTB-BACK mutants indicate impaired auto-ubiquitylation and ubiquitin-mediated degradation by the LZTR1-CUL3 complex. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer + UniProtKB): UniProtKB:Q8N653 (LZTR1_HUMAN), NCBIGene:8216 (LZTR1, NCBITaxon:9606); organism_id=NCBITaxon:9606. Claim-only (semantic_triple: null, DESIGN.md A7): mutant protein accumulation and half-life observation with no matching predicate in edge_constraints.yaml. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606"
 }

@@ -10,7 +10,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q8N653",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8216",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q13618",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8452",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0021042",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +47,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "a32187d3",
@@ -32,5 +63,6 @@
   "source_quote": "To ask whether LZTR-1 directly binds Cul3, we performed co-immunoprecipitation experiments in human glioma cells. Fig. 2a shows that Cul3 immunoprecipitates contain LZTR-1, suggesting that LZTR-1 is an adaptor in Cul3 ubiquitin ligase complexes.",
   "cell_type": "glioma cell",
   "assay": "co-immunoprecipitation",
-  "notes": "LZTR1 resides at 22q11.21. Establishes LZTR1 as a CUL3 E3 ubiquitin ligase adaptor."
+  "notes": "LZTR1 resides at 22q11.21. Establishes LZTR1 as a CUL3 E3 ubiquitin ligase adaptor. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer + UniProtKB): UniProtKB:Q8N653 (LZTR1_HUMAN), NCBIGene:8216 (LZTR1, NCBITaxon:9606), UniProtKB:Q13618 (CUL3_HUMAN), NCBIGene:8452 (CUL3, NCBITaxon:9606), MONDO:0021042 (glioma); organism_id=NCBITaxon:9606; cell_type_id left null (tumor cell identity belongs in MONDO, not CL). Claim-only (semantic_triple: null, DESIGN.md A7): protein-protein binding (LZTR1-CUL3) has no Protein->Protein binding predicate in edge_constraints.yaml. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606"
 }

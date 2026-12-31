@@ -8,9 +8,32 @@
   "source_date": "2013-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "LZTR1",
+    "subject_id": "NCBIGene:8216",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "glioblastoma",
+    "object_id": "MONDO:0018177",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8216",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018177",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012174",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +44,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "ee0bdb3a",
@@ -31,5 +59,6 @@
   "knowledge_level": "statistical_association",
   "source_quote": "The LZTR-1 coding region had non-synonymous mutations in 4.4%, and the LZTR-1 locus (human chromosome 22q11) was deleted in 22.4% of GBM. Among the 18 new GBM genes, LZTR-1 had the highest co-occurrence score of mutations and deletions (Fisher’s exact test, p = 0.0007, Supplementary Table 6).",
   "assay": "whole-exome sequencing and Affymetrix SNP6.0 copy number profiling",
-  "notes": "LZTR1 resides at 22q11.21 (LCR22C-D interval of the typical 3 Mb 22q11.2 deletion). MutComFocal analysis of 139 GBM whole exomes and 469 GBM SNP6.0 profiles, with validation in 83 independent GBMs."
+  "notes": "LZTR1 resides at 22q11.21 (LCR22C-D interval of the typical 3 Mb 22q11.2 deletion). MutComFocal analysis of 139 GBM whole exomes and 469 GBM SNP6.0 profiles, with validation in 83 independent GBMs. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer + OLS4 HPO): NCBIGene:8216 (LZTR1, NCBITaxon:9606) GENE_ASSOCIATED_WITH_CONDITION MONDO:0018177 (glioblastoma, result_polarity=positive); related_nodes also include HP:0012174 (Glioblastoma multiforme); organism_id=NCBITaxon:9606; assay_id left null (composite assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606"
 }

@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q8N653",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8216",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q13618",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8452",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +42,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "5e5d9819",
@@ -31,5 +57,6 @@
   "knowledge_level": "prediction",
   "source_quote": "We predict that the second BTB-BACK region of LZTR-1 binds Cul3 because of a φ-X-E motif in this BTB domain, followed by a 3-Box/BACK region (Supplementary Fig. 5a)26.",
   "assay": "structural homology modeling",
-  "notes": "LZTR1 resides at 22q11.21. Homology model built from crystal structures of SPOP, KLHL3, KLHL11, and KEAP1."
+  "notes": "LZTR1 resides at 22q11.21. Homology model built from crystal structures of SPOP, KLHL3, KLHL11, and KEAP1. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer + UniProtKB): UniProtKB:Q8N653 (LZTR1_HUMAN), NCBIGene:8216 (LZTR1, NCBITaxon:9606), UniProtKB:Q13618 (CUL3_HUMAN), NCBIGene:8452 (CUL3, NCBITaxon:9606); organism_id=NCBITaxon:9606. Claim-only (semantic_triple: null, DESIGN.md A7): computational structural prediction of domain-level protein-protein interaction with no matching predicate in edge_constraints.yaml. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606"
 }
