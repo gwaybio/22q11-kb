@@ -9,11 +9,54 @@
   "source_year": 2012,
   "source_date": "2012-08-07",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "UNII:082VH54RF1",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001392",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:10125",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "UNII:L4BX842T8C",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:34725",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3623881",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "SL-651498",
+    "subject_id": "UNII:082VH54RF1",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "abnormal locomotor behavior",
+    "object_id": "MP:0001392",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "bel_notation": null,
   "curation_history": [
@@ -21,11 +64,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -33,7 +81,7 @@
   "tissue": null,
   "tissue_id": null,
   "genotype": "Df1/+",
-  "genotype_id": null,
+  "genotype_id": "MGI:3623881",
   "construct": null,
   "assay": "open field test",
   "assay_id": null,
@@ -43,5 +91,5 @@
   "claim_type": "drug_response",
   "knowledge_level": "observation",
   "source_quote": "SL651498, a selective agonist of GABAA α2/α3 receptor, but neither zolpidem, a selective agonist of GABAA α1 receptor, nor L655708, a selective inverse agonist of GABAA α5 receptor, specifically reversed the enhanced response of Df1/+ mice to MK801 (ambulatory distance for 60 min after administration of drugs: control mice; MK801 and SL651498 1 mg kg−1 treatment, 6580.75±1499.15 cm, MK801 treatment, 7359.18±1586.83 cm, n=8–11 per group, P=0.73, Df1/+ mice; MK801 and SL651498 1 mg kg−1 treatment, 4332.44±1229.75 cm, MK801 treatment, 10 825.50±1372.96 cm, n=6–9 per group, P=0.0043; Figures 1d–g).",
-  "notes": "Df1/+ MK801+SL651498 vs MK801: P=0.0043 (n=6-9/group); wild-type control mice unaffected (P=0.73, n=8-11/group)."
+  "notes": "Df1/+ MK801+SL651498 vs MK801: P=0.0043 (n=6-9/group); wild-type control mice unaffected (P=0.73, n=8-11/group). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090 for mouse genes); RTX-KG2 local client unavailable in batch-ground."
 }
