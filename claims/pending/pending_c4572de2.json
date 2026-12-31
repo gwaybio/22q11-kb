@@ -8,11 +8,34 @@
   "source_date": "2022-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100033",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002420",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Tics",
+    "object_id": "HP:0100033",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "c4572de2",
@@ -31,5 +59,6 @@
   "organism": "human",
   "assay": "retrospective medical chart review",
   "source_quote": "Other movement-related abnormalities included: myoclonus (7.6%), tic disorder (5.4%), functional neurological disorder (3.3%), and catatonia (2.2%).",
-  "notes": "Table 2 reports 5/92 overall: 2/35 (5.7%) with antipsychotic history vs 3/57 (5.3%) antipsychotic-naive (Fisher exact P = 1.00)."
+  "notes": "Table 2 reports 5/92 overall: 2/35 (5.7%) with antipsychotic history vs 3/57 (5.3%) antipsychotic-naive (Fisher exact P = 1.00). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HPO/CHEBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0100033 (Tics), MONDO:0002420 (tic disorder), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }
