@@ -8,7 +8,28 @@
   "source_date": "2002-05-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6909",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6910",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1482",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4878",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +58,7 @@
   "construct": "TBX5; FLAG-Nkx2.5; TBX2; 0.7-kb ANF promoter reporter",
   "assay": "transient cotransfection reporter assay",
   "source_quote": "Adding as little as 10 to 100 ng of Tbx2 compared with 400 ng of Tbx5 and Nkx2.5 resulted in a loss of induction, indicating that Tbx2 can efficiently compete with Tbx5 in the regulation of ANF promoter activity (Fig. 5 F). Adding larger amounts of Tbx2 resulted in an even higher reduction (Fig. 5 F).",
-  "notes": "Competition was specific to DNA-binding-competent Tbx2: neither DNA-binding-deficient Tbx2-R122E/R123E nor the unrelated factor Irx5 interfered with Tbx5+Nkx2.5 activation."
+  "notes": "Competition was specific to DNA-binding-competent Tbx2: neither DNA-binding-deficient Tbx2-R122E/R123E nor the unrelated factor Irx5 interfered with Tbx5+Nkx2.5 activation. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606), Cellosaurus (CVCL_0224), and EBI OLS4 (OBI); RTX-KG2 unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null): three-factor transcriptional competition on ANF promoter has no matching Biolink predicate in edge_constraints.yaml. Entities: TBX2 (NCBIGene:6909), TBX5 (NCBIGene:6910), NKX2-5 (NCBIGene:1482), NPPA (NCBIGene:4878); context: CVCL_0224, OBI:0002082.",
+  "cell_line_id": "CVCL_0224",
+  "assay_id": "OBI:0002082"
 }

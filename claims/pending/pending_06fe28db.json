@@ -8,7 +8,18 @@
   "source_date": "2002-05-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6909",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4878",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +49,8 @@
   "construct": "TBX2; VP16-Tbx2-delRD; 0.7-kb ANF promoter reporter",
   "assay": "transient cotransfection reporter assay",
   "source_quote": "In atrial cultures, cotransfection of full-length Tbx2 resulted in a twofold decrease of ANF promoter activity, whereas cotransfection of Tbx2 without its repressor domain (RD) and fused to the transactivation domain of VP16 (VP16-Tbx2-delRD) gave a twofold increase in ANF promoter activity. Although the effect of cotransfecting these factors is similar in atrial and ventricular cardiomyocyte cultures, the differences are more pronounced in the ventricular cultures (Fig. 5 A).",
-  "notes": "Results from one representative experiment out of 3 independent experiments performed in duplicate."
+  "notes": "Results from one representative experiment out of 3 independent experiments performed in duplicate. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 (CL/OBI); RTX-KG2 unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null): transcriptional promoter-reporter regulation comparing TBX2 and chimeric VP16-Tbx2-delRD (INHIBITS requires Protein/Pathway object, not gene promoter). Entities: TBX2 (NCBIGene:6909), NPPA (NCBIGene:4878); context: NCBITaxon:10116, CL:0000746, OBI:0002082.",
+  "organism_id": "NCBITaxon:10116",
+  "cell_type_id": "CL:0000746",
+  "assay_id": "OBI:0002082"
 }

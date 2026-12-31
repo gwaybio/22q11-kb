@@ -8,7 +8,18 @@
   "source_date": "2002-05-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:230899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21954",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +49,7 @@
   "construct": "ANF(-638/-138)-cTnI(-230/+126)-nlacZ",
   "assay": "whole-mount X-gal staining of transgenic mouse embryos",
   "source_quote": "At E10.5, transgene expression was observed in the chamber myocardium of the RA, LA, LV, and RV, with lower expression levels in the RV as compared with the LV. No transgene expression was observed in the myocardium of the IFT, AVC, inner curvature, and OFT (Fig. 2 B).",
-  "notes": "All 6 ANF-cTnI transgenic lines/F0 embryos lacked AVC expression, whereas insulated cTnI alone (10/10) and MLC2V-cTnI chimeric controls (4/4) retained AVC expression, showing AVC repression is specific to the ANF regulatory fragment."
+  "notes": "All 6 ANF-cTnI transgenic lines/F0 embryos lacked AVC expression, whereas insulated cTnI alone (10/10) and MLC2V-cTnI chimeric controls (4/4) retained AVC expression, showing AVC repression is specific to the ANF regulatory fragment. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090) and EBI OLS4 (UBERON); RTX-KG2 unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null): cis-regulatory promoter fusion spatial restriction has no matching Biolink predicate in edge_constraints.yaml. Entities: Nppa (NCBIGene:230899), Tnni3 (NCBIGene:21954); context: NCBITaxon:10090, UBERON:0000948.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000948"
 }
