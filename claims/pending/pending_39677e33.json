@@ -8,22 +8,50 @@
   "source_date": "2018-11-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0014114",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:6430609",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal cognition",
+    "object_id": "MP:0014114",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -31,10 +59,10 @@
   "tissue": null,
   "tissue_id": null,
   "genotype": "Df(h22q11)/+",
-  "genotype_id": null,
+  "genotype_id": "MGI:6430609",
   "construct": null,
   "assay": "touchscreen rodent continuous performance test (rCPT) stimulus duration and inter-stimulus interval probe challenges",
-  "assay_id": null,
+  "assay_id": "OBI:0003712",
   "variant": null,
   "pending_id": "39677e33",
   "claim_text": "Older, cognitively experienced male Df(h22q11)/+ mice (aged 70 weeks at testing, N = 12) exhibit attentional load-dependent rCPT impairments relative to wild-type littermates (N = 16), showing significantly decreased target hit rates under shorter stimulus durations (genotype x SD: F5,130 = 4.795, p < 0.0001) and increased response criterion c under longer inter-stimulus intervals (genotype x ISI: F2,50 = 3.221, p = 0.048).",
@@ -43,5 +71,5 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "source_quote": "A second older cohort of Df(h22q11)/+mice (aged 70 weeks at start of testing), with extensive previous cognitive testing experience, also showed decreased target hit rates when challenged with shorter stimulus durations (Supplementary Fig. S1a–b; genotype × SD: F5,130 = 4.795, p < 0.0001) and increased response criterion c when challenged with longer ISI times (Supplementary Fig. S2c–d; genotype × ISI: F2,50 = 3.221, p = 0.048).",
-  "notes": "Independent older cohort (aged 16 months / 70 weeks at start of rCPT testing; WT N = 16, Df(h22q11)/+ N = 12) previously tested on a cognitive battery."
+  "notes": "Independent older cohort (aged 16 months / 70 weeks at start of rCPT testing; WT N = 16, Df(h22q11)/+ N = 12) previously tested on a cognitive battery. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP/OBI/UBERON), and Alliance/MGI (MGI:6430609 Del(16Dgcr2-Hira)2Tac, synonym Df(h22q11)). RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 HAS_PHENOTYPE MP:0014114 (abnormal cognition); NCBITaxon:10090, MGI:6430609, OBI:0003712."
 }

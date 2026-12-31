@@ -8,7 +8,23 @@
   "source_date": "2018-11-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004994",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:6430609",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +35,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -31,10 +52,10 @@
   "tissue": "infralimbic/prelimbic prefrontal cortex and dorsal hippocampus CA1",
   "tissue_id": null,
   "genotype": "Df(h22q11)/+",
-  "genotype_id": null,
+  "genotype_id": "MGI:6430609",
   "construct": null,
   "assay": "bilateral local field potential (LFP) power spectral density analysis during quiet wakefulness",
-  "assay_id": null,
+  "assay_id": "OBI:0002189",
   "variant": null,
   "pending_id": "c934403f",
   "claim_text": "During quiet wakefulness, male Df(h22q11)/+ mice (N = 8) do not differ from wild-type littermates (N = 8) in basal local field potential power spectral density within either the prefrontal cortex (Friedman ANOVA chi2 = 0.09, p = 0.762) or dorsal hippocampus CA1 (two-way ANOVA F1,42 = 7.04, p = 0.601), indicating that reduced PFC-hippocampal coherence occurs without altered local oscillatory power.",
@@ -43,5 +64,5 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "source_quote": "Genotype did not affect LFP frequency contents in the PFC (Fig. 3b, left; χ2 = 0.09, p = 0.762, Friedman ANOVA) or hippocampus (Fig. 3b, middle; F1,42 = 7.04, p = 0.601, two-way ANOVA).",
-  "notes": "Negative/specificity finding accompanying PFC-hippocampal coherence loss. Note: paper prints 'F1,42 = 7.04, p = 0.601' verbatim (likely a typographic discrepancy in the reported F-statistic); preserved verbatim in source_quote."
+  "notes": "Negative/specificity finding accompanying PFC-hippocampal coherence loss. Note: paper prints 'F1,42 = 7.04, p = 0.601' verbatim (likely a typographic discrepancy in the reported F-statistic); preserved verbatim in source_quote. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP/OBI/UBERON), and Alliance/MGI (MGI:6430609 Del(16Dgcr2-Hira)2Tac, synonym Df(h22q11)). RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7): null statistical finding on local LFP power spectral density (distinct from reduced inter-regional coherence); NCBITaxon:10090, MGI:6430609, OBI:0002189. tissue_id left null for dual regions UBERON:0000451 and UBERON:0003881."
 }

@@ -8,22 +8,50 @@
   "source_date": "2018-11-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004994",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:6430609",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal brain wave pattern",
+    "object_id": "MP:0004994",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -31,10 +59,10 @@
   "tissue": "infralimbic/prelimbic prefrontal cortex and dorsal hippocampus CA1",
   "tissue_id": null,
   "genotype": "Df(h22q11)/+",
-  "genotype_id": null,
+  "genotype_id": "MGI:6430609",
   "construct": null,
   "assay": "bilateral local field potential (LFP) electrophysiological recording during quiet wakefulness",
-  "assay_id": null,
+  "assay_id": "OBI:0002189",
   "variant": null,
   "pending_id": "09c392c6",
   "claim_text": "During quiet wakefulness independent of cognitive task performance, male Df(h22q11)/+ mice (aged 3-7 months, N = 8) exhibit significantly reduced prefrontal cortex (infralimbic/prelimbic)-dorsal hippocampal (CA1) local field potential coherence compared to wild-type littermates (N = 8; genotype F1,36 = 16.190, p < 0.001), with Holm-Bonferroni corrected reductions in delta (0.1-3 Hz, p = 0.030), theta (6-12 Hz, p = 0.0027), and gamma (30-80 Hz, p = 0.0035) bands.",
@@ -43,5 +71,5 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "source_quote": "PFC-hippocampal coherence was reduced in Df(h22q11)/+ mice (Fig. 3c; genotype: F1,36 = 16.190, p < 0.001). Post-hoc analyses showed PFC-hippocampal coherence reductions in the delta (p = 0.030, t-test, H-B corrected) theta (p = 0.0027, t-test, H-B corrected) and gamma (p = 0.0035, Wilcoxon rank-sum, H-B corrected) bands of Df(h22q11)/+ mice.",
-  "notes": "Recorded over 60 min under quiet-wake baseline conditions (C57BL/6N background, N = 8 per genotype); corroborates task-based PFC-HPC coherence disruption previously reported in Df(16)A+/- mice."
+  "notes": "Recorded over 60 min under quiet-wake baseline conditions (C57BL/6N background, N = 8 per genotype); corroborates task-based PFC-HPC coherence disruption previously reported in Df(16)A+/- mice. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP/OBI/UBERON), and Alliance/MGI (MGI:6430609 Del(16Dgcr2-Hira)2Tac, synonym Df(h22q11)). RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 HAS_PHENOTYPE MP:0004994 (abnormal brain wave pattern); NCBITaxon:10090, MGI:6430609, OBI:0002189 (local field potential recording). tissue_id left null because recording spans two distinct regions: prefrontal cortex (UBERON:0000451) and CA1 field of hippocampus (UBERON:0003881)."
 }

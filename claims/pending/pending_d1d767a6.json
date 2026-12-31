@@ -8,7 +8,18 @@
   "source_date": "2018-11-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:6430609",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +30,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -31,10 +47,10 @@
   "tissue": null,
   "tissue_id": null,
   "genotype": "Df(h22q11)/+",
-  "genotype_id": null,
+  "genotype_id": "MGI:6430609",
   "construct": null,
   "assay": "touchscreen progressive ratio task (PR4-PR16)",
-  "assay_id": null,
+  "assay_id": "OBI:0003712",
   "variant": null,
   "pending_id": "d1d767a6",
   "claim_text": "Male Df(h22q11)/+ mice (aged 9 weeks, N = 15) show no impairment in motivational capacity compared to wild-type littermate controls (N = 16) on a touchscreen progressive ratio task (PR4-PR16), with no genotype effect on break-point (F1,29 = 0.882, p = 0.355; genotype x PR schedule F3,87 = 0.603, p = 0.615) or any other performance metric (p >= 0.096).",
@@ -43,5 +59,5 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "source_quote": "There was no effect of genotype on break-point (genotype: F1,29 = 0.882, p = 0.355, genotype × PR schedule: F3,87 = 0.603, p = 0.615) or any other performance measurement (p ≥ 0.096; data not shown).",
-  "notes": "Negative/specificity control demonstrating that rCPT attentional deficits in Df(h22q11)/+ mice are not attributable to reduced motivation."
+  "notes": "Negative/specificity control demonstrating that rCPT attentional deficits in Df(h22q11)/+ mice are not attributable to reduced motivation. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP/OBI/UBERON), and Alliance/MGI (MGI:6430609 Del(16Dgcr2-Hira)2Tac, synonym Df(h22q11)). RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7): null statistical finding on progressive ratio motivational control; NCBITaxon:10090, MGI:6430609, OBI:0003712."
 }

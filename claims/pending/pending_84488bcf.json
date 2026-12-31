@@ -8,22 +8,55 @@
   "source_date": "2018-11-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:4469",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0014114",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:6430609",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Dextroamphetamine",
+    "subject_id": "CHEBI:4469",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "abnormal cognition",
+    "object_id": "MP:0014114",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -31,10 +64,10 @@
   "tissue": null,
   "tissue_id": null,
   "genotype": "Df(h22q11)/+",
-  "genotype_id": null,
+  "genotype_id": "MGI:6430609",
   "construct": null,
   "assay": "touchscreen rodent continuous performance test (rCPT), randomized Latin-square acute dosing",
-  "assay_id": null,
+  "assay_id": "OBI:0003712",
   "variant": null,
   "pending_id": "84488bcf",
   "claim_text": "Acute systemic d-amphetamine (0, 0.25, 0.5, and 1.0 mg/kg, i.p., 20 min pretreatment) dose-dependently improves rCPT discrimination sensitivity (d') in male Df(h22q11)/+ mice (N = 15; linear effect of dose F1,14 = 6.683, p = 0.022), with 1.0 mg/kg significantly increasing d' relative to saline vehicle (p = 0.018).",
@@ -43,5 +76,5 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "source_quote": "In Df(h22q11)/+ mice, amphetamine increased discrimination sensitivity (d’). On d’ (Fig. 4c), there was a significant linear effect of dose (F1,14 = 6.683, p = 0.022) with amphetamine dose-dependently improving d’. Relative to vehicle, 1.0 mg/kg amphetamine increased d’ (p = 0.018).",
-  "notes": "Across both genotypes combined, amphetamine also dose-linearly reduced ISI touch rate (F1,26 = 8.551, p = 0.007; 1.0 mg/kg vs vehicle p = 0.006) and false alarm rate (F1,26 = 4.629, p = 0.041; 1.0 mg/kg vs vehicle p = 0.025)."
+  "notes": "Across both genotypes combined, amphetamine also dose-linearly reduced ISI touch rate (F1,26 = 8.551, p = 0.007; 1.0 mg/kg vs vehicle p = 0.006) and false alarm rate (F1,26 = 4.629, p = 0.041; 1.0 mg/kg vs vehicle p = 0.025). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP/OBI/UBERON), and Alliance/MGI (MGI:6430609 Del(16Dgcr2-Hira)2Tac, synonym Df(h22q11)). RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: CHEBI:4469 (Dextroamphetamine / d-amphetamine) BENEFICIAL_IN_MODELS_OF MP:0014114 (abnormal cognition); NCBITaxon:10090, MGI:6430609, OBI:0003712."
 }
