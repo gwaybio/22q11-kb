@@ -8,22 +8,50 @@
   "source_date": "2019-06-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007010",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007057",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Poor fine motor coordination",
+    "object_id": "HP:0007010",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +71,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "ANCOVA results also illustrated that 22q11.2 deletion carriers’ aiming movements comprised a longer preparatory phase (longer reaction times) and, once initiated, exhibited increased normalised jerk and time to peak speed compared to controls, with medium-to-large effect sizes (Table 2). Deletion carriers had a lower peak speed compared to controls, with a medium effect size.",
-  "notes": "Table 2 ANCOVA controlling for age and gender (Bonferroni-Holm adjusted): peak speed 324.286±75.247 vs 379.144±106.222 mm/s (F=7.756, p=0.007, padj=0.028, ηp2=0.095); reciprocal time to peak speed 1.7±0.267 vs 1.845±0.296 (F=10.482, p=0.002, padj=0.012, ηp2=0.124); reciprocal normalised jerk 0.004±0.001 vs 0.005±0.002 (F=27.655, p<0.001, padj<0.001, ηp2=0.272); reciprocal reaction time 2.848±0.442 vs 3.03±0.477 (F=9.846, p=0.002, padj=0.013, ηp2=0.117)."
+  "notes": "Table 2 ANCOVA controlling for age and gender (Bonferroni-Holm adjusted): peak speed 324.286±75.247 vs 379.144±106.222 mm/s (F=7.756, p=0.007, padj=0.028, ηp2=0.095); reciprocal time to peak speed 1.7±0.267 vs 1.845±0.296 (F=10.482, p=0.002, padj=0.012, ηp2=0.124); reciprocal normalised jerk 0.004±0.001 vs 0.005±0.002 (F=27.655, p<0.001, padj<0.001, ηp2=0.272); reciprocal reaction time 2.848±0.442 vs 3.03±0.477 (F=9.846, p=0.002, padj=0.013, ηp2=0.117). Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer + OLS4 HPO (MONDO:0018923, HP:0007010, HP:0007057, NCBITaxon:9606); RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }

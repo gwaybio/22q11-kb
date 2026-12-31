@@ -8,7 +8,38 @@
   "source_date": "2019-06-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007057",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007010",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007743",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005258",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +50,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +79,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Hierarchical models of each kinematic outcome regressed on the number of ADHD, indicative ASD or anxiety symptoms observed, after controlling for age and gender, revealed nominal (p < .05) associations between increased ADHD symptoms (R2 change = .07, F = 5.31, df = 1, p = .025, padj = .077) and increased mean tracking error. All other relationships were non-significant before and after correction for multiple comparisons.",
-  "notes": "Hierarchical regressions controlling for age and gender within 22q11.2DS (n=54 for ADHD/anxiety via CAPA; n=53 for indicative ASD via SCQ). Sensitivity analyses excluding 3 medicated children (1 aripiprazole, 2 methylphenidate) and 1 child with 1.5 Mb A-B deletion found an additional nominal unadjusted association between anxiety symptoms and path accuracy (R2 change=0.06, p=0.036, padj=0.093)."
+  "notes": "Hierarchical regressions controlling for age and gender within 22q11.2DS (n=54 for ADHD/anxiety via CAPA; n=53 for indicative ASD via SCQ). Sensitivity analyses excluding 3 medicated children (1 aripiprazole, 2 methylphenidate) and 1 child with 1.5 Mb A-B deletion found an additional nominal unadjusted association between anxiety symptoms and path accuracy (R2 change=0.06, p=0.036, padj=0.093). Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer + OLS4 HPO (MONDO:0018923, HP:0007057, HP:0007010, MONDO:0007743, MONDO:0005258, HP:0000739, NCBITaxon:9606); claim-only (semantic_triple: null) because finding is a null statistical association between kinematic outcomes and psychiatric symptom counts."
 }

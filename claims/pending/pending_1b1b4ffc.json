@@ -8,22 +8,45 @@
   "source_date": "2019-06-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007057",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Poor hand-eye coordination",
+    "object_id": "HP:0007057",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +66,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "ANCOVA results indicated that visuo-manual tracking performance, in terms of both its average and intra-individual variability (i.e. mean tracking error and standard deviation of tracking error), was poorer in children with 22q11.2DS compared to siblings, with small to moderate effect sizes (see Table 2 and Fig. 1a).",
-  "notes": "Table 2 ANCOVA controlling for age and gender (Bonferroni-Holm adjusted): reciprocal-transformed mean tracking error 22q11.2DS 0.089±0.056 vs controls 0.106±0.067 (F=40.812, p<0.001, padj<0.001, ηp2=0.082); IIV of tracking error 0.147±0.094 vs 0.185±0.105 (F=46.617, p<0.001, padj<0.001, ηp2=0.093). 53/54 had 3 Mb A-D deletion, 1/54 had 1.5 Mb A-B deletion."
+  "notes": "Table 2 ANCOVA controlling for age and gender (Bonferroni-Holm adjusted): reciprocal-transformed mean tracking error 22q11.2DS 0.089±0.056 vs controls 0.106±0.067 (F=40.812, p<0.001, padj<0.001, ηp2=0.082); IIV of tracking error 0.147±0.094 vs 0.185±0.105 (F=46.617, p<0.001, padj<0.001, ηp2=0.093). 53/54 had 3 Mb A-D deletion, 1/54 had 1.5 Mb A-B deletion. Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer + OLS4 HPO (MONDO:0018923, HP:0007057, NCBITaxon:9606); RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }

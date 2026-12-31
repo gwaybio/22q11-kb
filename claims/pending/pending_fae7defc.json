@@ -8,7 +8,28 @@
   "source_date": "2019-06-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007057",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007010",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +40,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +69,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "These models showed that addition of FSIQ increased predictive power for mean tracking error (R2 change = .09, F = 7.15, df = 1, p = .010, padj = .040), time to peak speed (R2 change = 0.10, F = 8.43, df = 1, p = .005, padj = .025) and path accuracy (R2 change = 0.12, F = 10.69, df = 1, p = .002 padj = .012), after corrections for multiple comparisons were applied. Before correction, nominal associations between FSIQ and intra-individual variability of tracking error (R2 change = .09, F = 6.00, df = 1, p = .018, padj = .064) and peak speed (R2 change = .10, F = 5.29, df = 1, p = .026, padj = .077) were observed. No other relationships were found.",
-  "notes": "Hierarchical linear regressions within 22q11.2DS controlling for age and gender (Bonferroni-Holm adjusted). Nominal unadjusted associations before correction were seen for IIV of tracking error (R2 change=0.09, p=0.018, padj=0.064) and peak speed (R2 change=0.10, p=0.026, padj=0.077). Note: the Methods/Results text mentions 'six' significant kinematic outcomes from Analysis 1, whereas the Abstract and Table 2 report seven of eight outcomes significant."
+  "notes": "Hierarchical linear regressions within 22q11.2DS controlling for age and gender (Bonferroni-Holm adjusted). Nominal unadjusted associations before correction were seen for IIV of tracking error (R2 change=0.09, p=0.018, padj=0.064) and peak speed (R2 change=0.10, p=0.026, padj=0.077). Note: the Methods/Results text mentions 'six' significant kinematic outcomes from Analysis 1, whereas the Abstract and Table 2 report seven of eight outcomes significant. Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer + OLS4 HPO (MONDO:0018923, HP:0100543, HP:0007057, HP:0007010, NCBITaxon:9606); claim-only (semantic_triple: null) because finding is a within-cohort regression between FSIQ and kinematic sensorimotor measures (no Phenotype->Phenotype predicate)."
 }

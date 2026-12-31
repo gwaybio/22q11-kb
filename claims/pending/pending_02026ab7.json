@@ -8,7 +8,18 @@
   "source_date": "2019-06-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007057",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +30,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +59,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Interaction terms within these models also indicated a significant interaction between deletion status and target speed for both mean (F = 6.80, df = 2, p = .001, ηp2 = .029) and standard deviation (F = 7.08, df = 1, p = .001, ηp2 = .030) of tracking error. All other interactions between deletion status and experiment manipulations on this sub-test were not significant (p > .0056). These interactions arose due to the deficits in the performance between carriers and siblings reducing as target speed increased.",
-  "notes": "ANCOVA controlling for age and gender across three increasing target speeds and two guide-path conditions. Other interactions between deletion status and experimental manipulations were not significant (p > 0.0056)."
+  "notes": "ANCOVA controlling for age and gender across three increasing target speeds and two guide-path conditions. Other interactions between deletion status and experimental manipulations were not significant (p > 0.0056). Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer + OLS4 HPO (MONDO:0018923, HP:0007057, NCBITaxon:9606); claim-only (semantic_triple: null) because finding is a statistical deletion-status x target-speed interaction modulating tracking error."
 }
