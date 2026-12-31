@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "R0034",
   "resurrected_from": null,
   "source_pmid": "PMID:31159889",
   "source_doi": "DOI:10.1186/s13023-019-1098-1",
@@ -7,7 +7,7 @@
   "source_year": 2019,
   "source_date": "2019-06-03",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "rejected",
   "related_nodes": [
     {
       "label": "Disease",
@@ -30,6 +30,13 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "rejected",
+      "date": "2026-12-31",
+      "agent": "curator",
+      "rejection_class": "biological",
+      "reason": "Unsupported due to unresolved internal contradiction in Sgardioli et al. (2019) (PMID:31159889, PMC6547599; Verifier verdict INCONCLUSIVE on 2026-12-30): Results para 1 reports lower mean age at 22q11.2DS diagnosis in Group II vs Group I (8.8 vs 12.7 years, p = 0.0344), whereas Discussion explicitly states that standardized criteria 'still did not affected the mean age at 22q11.2DS diagnosis' and 'the sample was not large enough to verify the repercussion on age at diagnosis'. No continuous-variable statistical test is specified in Patients and methods, no SD/IQR or individual age data are provided to independently verify p = 0.0344, and the 3.9-year difference in age at diagnosis is confounded by a nearly identical 3.7-year drop in age at database inclusion (11.6 vs 7.9 years, p < 0.0001)."
     }
   ],
   "agent_type": "text_mining_agent",
@@ -46,13 +53,13 @@
   "construct": null,
   "assay_id": null,
   "variant": null,
-  "pending_id": "22228199",
+  "pending_id": null,
   "claim_text": "Among individuals confirmed positive for 22q11.2 deletion syndrome in the Brazilian Database on Craniofacial Anomalies, mean age at diagnosis was lower in Group II after implementation of standardized clinical criteria (8.8 years) than in Group I before implementation (12.7 years; p = 0.0344).",
   "claim_type": "clinical_outcome",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
-  "source_quote": "Among the individuals who were positive for 22q11.2DS in Groups I and II, the mean age at diagnosis was 12.7 against 8.8 years old (p = 0.0344), respectively.",
+  "source_quote": "Among the individuals who were positive for 22q11.2DS in Groups I and II, the mean age at diagnosis was 12.7 against 8.8\u2009years old (p\u2009=\u20090.0344), respectively.",
   "assay": "FISH (TUPLE1 probe) and/or MLPA (P250 kit); retrospective vs prospective clinical registry comparison",
   "notes": "Internal discrepancy caveat: Results report mean age at diagnosis of 12.7 years in Group I vs 8.8 years in Group II (p = 0.0344), whereas Discussion states that mean age at inclusion decreased significantly (11.6 vs 7.9 years, p < 0.0001) but 'still did not affected the mean age at 22q11.2DS diagnosis' and notes the sample was not large enough to verify the repercussion on age at diagnosis. Evidence strength graded 2 (preliminary) accordingly. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OLS4 MONDO; claim-only per DESIGN.md A7 (measured clinical outcome: mean age at diagnosis); RTX-KG2 TRAPI v1.4 returned HTTP 404 (unavailable)."
 }
