@@ -8,25 +8,58 @@
   "source_date": "2008-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009538",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:72961",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal synapse morphology",
+    "object_id": "MP:0009538",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line_id": null,
-  "cell_type_id": null,
-  "tissue_id": null,
-  "genotype_id": null,
+  "cell_type_id": "CL:0002608",
+  "tissue_id": "UBERON:0001954",
+  "genotype_id": "MGI:3798964",
   "assay_id": null,
   "variant": null,
   "pending_id": "7ec906df",
@@ -43,5 +76,5 @@
   "genotype": "Df(16)A+/-",
   "construct": null,
   "assay": "quantitative immunocytochemistry with confocal microscopy",
-  "notes": "Fig. 1f,h."
+  "notes": "Fig. 1f,h. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, UniProtKB (reviewed Swiss-Prot), and OLS/MGI (MGI:3798964 Del(16Dgcr2-Hira)3Aam); RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
