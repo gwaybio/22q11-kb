@@ -13,12 +13,35 @@
   "source_date": "2008-09-11",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "International Schizophrenia Consortium (ISC) multi-site European cohort (3,391 DSM-IV/ICD-10 schizophrenia cases, 3,181 ancestrally matched controls; total N = 6,572). The 11 typical deletions comprise 6 consistent with the 3 Mb deletion and 5 with the nested 1.5 Mb deletion.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "International Schizophrenia Consortium (ISC) multi-site European cohort (3,391 DSM-IV/ICD-10 schizophrenia cases, 3,181 ancestrally matched controls; total N = 6,572). The 11 typical deletions comprise 6 consistent with the 3 Mb deletion and 5 with the nested 1.5 Mb deletion. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer + EBI OLS4): MONDO:0018923 (22q11.2 deletion syndrome), HP:0100753 (Schizophrenia), MONDO:0005090 (schizophrenia), NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), OBI:0002031 (genotyping by SNP array assay). RTX-KG2 TRAPI endpoint unreachable (DNS resolution failure).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Schizophrenia",
+    "object_id": "HP:0100753",
+    "result_polarity": "positive"
+  },
   "source_quote": "The 11 samples with typical deletions defined an interval with the strongest association (empirical P = 0.0017; genome-wide corrected P = 0.0046; odds ratio = 21.6) (Figure 1A). Controlling for sample collection site or genotyping plate instead of array type did not change the results (Table S10).",
   "bel_notation": null,
   "curation_history": [
@@ -26,11 +49,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "whole blood",
-  "assay": "Affymetrix Genome-Wide Human SNP 5.0 and 6.0 Array CNV analysis"
+  "tissue_id": "UBERON:0000178",
+  "assay": "Affymetrix Genome-Wide Human SNP 5.0 and 6.0 Array CNV analysis",
+  "assay_id": "OBI:0002031"
 }

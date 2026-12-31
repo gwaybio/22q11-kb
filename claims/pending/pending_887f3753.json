@@ -13,12 +13,35 @@
   "source_date": "2008-09-11",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "International Schizophrenia Consortium (ISC) cohort (N = 6,572). All 13 deletions (>500 kb within 22q11.2, 17-21 Mb) were confirmed by qPCR.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "International Schizophrenia Consortium (ISC) cohort (N = 6,572). All 13 deletions (>500 kb within 22q11.2, 17-21 Mb) were confirmed by qPCR. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer + EBI OLS4): MONDO:0018923 (22q11.2 deletion syndrome), HP:0100753 (Schizophrenia), MONDO:0005090 (schizophrenia), NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), OBI:0002031 (genotyping by SNP array assay). RTX-KG2 TRAPI endpoint unreachable (DNS resolution failure).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Schizophrenia",
+    "object_id": "HP:0100753",
+    "result_polarity": "positive"
+  },
   "source_quote": "We identified 13 large deletions (>500 kb) in SCZ cases within this interval and none in controls (Table S7). Of these, six were consistent with the larger deletion, five with the shorter deletion, and two were atypical.",
   "bel_notation": null,
   "curation_history": [
@@ -26,11 +49,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "whole blood",
-  "assay": "Affymetrix Genome-Wide Human SNP 5.0 and 6.0 Array CNV analysis"
+  "tissue_id": "UBERON:0000178",
+  "assay": "Affymetrix Genome-Wide Human SNP 5.0 and 6.0 Array CNV analysis",
+  "assay_id": "OBI:0002031"
 }
