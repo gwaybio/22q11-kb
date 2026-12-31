@@ -8,17 +8,45 @@
   "source_date": "2005-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000712",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031473",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Emotional lability",
+    "object_id": "HP:0000712",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +59,6 @@
   "knowledge_level": "observation",
   "assay": "Child and Adolescent Psychiatric Assessment (CAPA) semi-structured interview",
   "source_quote": "Rapid emotional lability, characterised by frequent, angry outbursts, was a common and intrusive symptom present in 9 out of 25 participants with 22q11 deletion syndrome (36%); 12 out of 25 participants with the syndrome (48%) reported psychosis-like phenomena (corresponding to specific definitions within the CAPA glossary).",
-  "notes": "Discussion (p. 118) confirms that frequent, angry outbursts were not reported by any control participant (0/25)."
+  "notes": "Discussion (p. 118) confirms that frequent, angry outbursts were not reported by any control participant (0/25). Grounded via SRI Name Resolver/Node Normalizer and JAX HPO API (2026-12-30); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:9606"
 }
