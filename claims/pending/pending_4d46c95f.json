@@ -14,11 +14,36 @@
   "source_tier": "primary",
   "status": "pending",
   "source_quote": "Levinson et al. reported a frequency of ~ 0.32% among 11,400 schizophrenia cases, while no control with the full deletion was found in any control samples (Table 1) (Levinson et al., 2011). No deletions were observed in the WTCCC reference set either, confirming once again the status of this locus as a highly penetrant risk factor for schizophrenia (lower confidence interval for the OR = 44.2, p = 1.1 × 10− 27) and other neurodevelopmental disorders.",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Schizophrenia",
+    "object_id": "HP:0100753",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Affymetrix 500K SNP microarray CNV analysis",
+  "assay_id": "OBI:0002031",
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "supporting_dois": [],
@@ -26,12 +51,17 @@
   "independence_flags": [
     "Schizophrenia case counts (35/11,400, 0.31%) and prior control counts (0/45,361) are drawn from Levinson et al. (2011) (PMID:21285140); new primary data are the 10,259 UK WTCCC non-psychiatric reference individuals (0/10,259)."
   ],
-  "notes": "WTCCC reference set (n=10,259 White European UK individuals across 6 non-psychiatric disease cohorts: CAD n=1,855, Crohn disease n=1,450, hypertension n=1,864, rheumatoid arthritis n=1,374, T1D n=1,903, T2D n=1,813) had 0/10,259 full 2.4 Mb 22q11.2 deletions (hg18 chr22:17.4-19.8 Mb; Table 1 & Table 2). Schizophrenia cases (35/11,400; note text states ~0.32% while Table 1 & Table 3 list 0.31%) vs WTCCC reference set alone: Fisher exact p = 3.4 x 10^-10, OR 95% CI (8.1-infinity) (Table 1). Combined controls (0/55,620) vs schizophrenia cases (35/11,400): Fisher exact p = 1.1 x 10^-27, OR 95% CI (44.2-infinity) (Table 3). Note: Abstract and Discussion text contain a minor locus typo (15q13.1 instead of 15q13.3) unrelated to 22q11.2.",
+  "notes": "WTCCC reference set (n=10,259 White European UK individuals across 6 non-psychiatric disease cohorts: CAD n=1,855, Crohn disease n=1,450, hypertension n=1,864, rheumatoid arthritis n=1,374, T1D n=1,903, T2D n=1,813) had 0/10,259 full 2.4 Mb 22q11.2 deletions (hg18 chr22:17.4-19.8 Mb; Table 1 & Table 2). Schizophrenia cases (35/11,400; note text states ~0.32% while Table 1 & Table 3 list 0.31%) vs WTCCC reference set alone: Fisher exact p = 3.4 x 10^-10, OR 95% CI (8.1-infinity) (Table 1). Combined controls (0/55,620) vs schizophrenia cases (35/11,400): Fisher exact p = 1.1 x 10^-27, OR 95% CI (44.2-infinity) (Table 3). Note: Abstract and Discussion text contain a minor locus typo (15q13.1 instead of 15q13.3) unrelated to 22q11.2. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer via khepri.core.batch_ground + EBI OLS4 via khepri lookup-ids): MONDO:0018923 (22q11.2 deletion syndrome), HP:0100753 (Schizophrenia), MONDO:0005090 (schizophrenia), NCBITaxon:9606 (Homo sapiens), OBI:0002031 (genotyping by SNP array assay); RTX-KG2 helper unavailable in local environment (No module named 'literature.rtx_kg2').",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }
