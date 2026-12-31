@@ -8,11 +8,39 @@
   "source_date": "2011-05-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012443",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001317",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal brain morphology",
+    "object_id": "HP:0012443",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,9 +48,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "df4fbce5",
   "claim_text": "In late childhood (mean age 11.9 years), youth with 22q11.2 deletion syndrome (n = 86 at Time 1) exhibit significantly decreased adjusted volumes of cerebellar tissue and occipital gray matter compared to both unaffected siblings (n = 33) and community controls (n = 37), and decreased occipital white matter relative to community controls.",
   "claim_type": "phenotype_association",
@@ -30,7 +64,9 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "tissue": "brain",
+  "tissue_id": "UBERON:0000955",
   "assay": "1.5 T T1-weighted 3-D structural MRI with BrainImage volumetric parcellation and MANCOVA",
+  "assay_id": "OBI:0002985",
   "source_quote": "Cerebellar tissue, occipital gray and occipital white matter (relative to controls only) volumes were significantly decreased in VCFS.",
-  "notes": "Cross-sectional Time 1 MANCOVA with follow-up univariate ANOVA (Bonferroni-corrected significance threshold p <= 0.006). Adjusted for whole brain volume (cerebellum) or cranial gray/white matter (occipital gray/white)."
+  "notes": "Cross-sectional Time 1 MANCOVA with follow-up univariate ANOVA (Bonferroni-corrected significance threshold p <= 0.006). Adjusted for whole brain volume (cerebellum) or cranial gray/white matter (occipital gray/white). Grounded 2026-12-30 via SRI Name Resolver, Node Normalizer, and EBI OLS4 (MONDO:0018923, HP:0012443, HP:0001317, HP:0002500; context NCBITaxon:9606, UBERON:0000955, OBI:0002985). RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }

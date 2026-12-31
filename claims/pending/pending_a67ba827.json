@@ -8,11 +8,44 @@
   "source_date": "2011-05-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012443",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033669",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002119",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal brain morphology",
+    "object_id": "HP:0012443",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,9 +53,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "a67ba827",
   "claim_text": "In late childhood (mean age 11.9 years), youth with 22q11.2 deletion syndrome (n = 86 at Time 1) exhibit significantly increased adjusted volumes of the amygdala, frontal lobe gray and white matter, and lateral ventricles compared to both unaffected siblings (n = 33) and age-matched community controls (n = 37).",
   "claim_type": "phenotype_association",
@@ -30,7 +69,9 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "tissue": "brain",
+  "tissue_id": "UBERON:0000955",
   "assay": "1.5 T T1-weighted 3-D structural MRI with BrainImage volumetric parcellation and MANCOVA",
+  "assay_id": "OBI:0002985",
   "source_quote": "Follow-up, univariate analyses of variance indicated that relative to both siblings and controls, adjusted volumes of amygdala tissue, frontal lobe gray, and white matter, and lateral ventricles were significantly increased in participants with VCFS.",
-  "notes": "Cross-sectional Time 1 MANCOVA (Bonferroni threshold p <= 0.006); whole brain volume entered as covariate for amygdala and ventricles, cranial gray/white matter for lobar gray/white matter. Cohort at Time 1: 86 VCFS (mean age 11.9 y), 33 siblings (12.3 y), 37 community controls (12.1 y)."
+  "notes": "Cross-sectional Time 1 MANCOVA (Bonferroni threshold p <= 0.006); whole brain volume entered as covariate for amygdala and ventricles, cranial gray/white matter for lobar gray/white matter. Cohort at Time 1: 86 VCFS (mean age 11.9 y), 33 siblings (12.3 y), 37 community controls (12.1 y). Grounded 2026-12-30 via SRI Name Resolver, Node Normalizer, and EBI OLS4 (MONDO:0018923, HP:0012443, HP:0033669, HP:0002119, HP:0002500; context NCBITaxon:9606, UBERON:0000955, OBI:0002985). RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }

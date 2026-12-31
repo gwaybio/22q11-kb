@@ -8,7 +8,18 @@
   "source_date": "2011-05-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012443",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,9 +31,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "be35df4c",
   "claim_text": "Between late childhood (mean age 11.9 years) and mid-adolescence (mean age 15.1 years), longitudinal neuroanatomic volume trajectories in youth with 22q11.2 deletion syndrome (n = 72) are comparable to those of unaffected siblings (n = 26) and community controls (n = 24) across most brain regions, with nominally significant time-by-group interactions limited to orbitolateral prefrontal cortex (p = 0.02) and cranial gray matter (p = 0.04).",
   "claim_type": "phenotype_association",
@@ -30,7 +47,9 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "tissue": "brain",
+  "tissue_id": "UBERON:0000955",
   "assay": "longitudinal 1.5 T T1-weighted 3-D structural MRI and repeated-measures MANOVA",
+  "assay_id": "OBI:0002985",
   "source_quote": "With the exception of cranial gray matter and orbitofrontal prefrontal cortex, neuroanatomic trajectories in youth with VCFS were comparable to unaffected siblings and community controls during this developmental window.",
-  "notes": "Table 2 repeated-measures MANOVA time-by-diagnosis interactions: OLPFC F(2,94)=3.9, p=0.02, eta2=0.08 (controls +14.2%, VCFS +0.7%); cranial gray matter F(2,95)=3.3, p=0.04, eta2=0.07 (siblings -2.7%, controls -0.2%, VCFS -0.6%). Neither interaction survived Bonferroni correction (p <= 0.006). Mean inter-scan interval 1161.8 days (SD 179.3)."
+  "notes": "Table 2 repeated-measures MANOVA time-by-diagnosis interactions: OLPFC F(2,94)=3.9, p=0.02, eta2=0.08 (controls +14.2%, VCFS +0.7%); cranial gray matter F(2,95)=3.3, p=0.04, eta2=0.07 (siblings -2.7%, controls -0.2%, VCFS -0.6%). Neither interaction survived Bonferroni correction (p <= 0.006). Mean inter-scan interval 1161.8 days (SD 179.3). Grounded 2026-12-30 via SRI Name Resolver, Node Normalizer, and EBI OLS4 (MONDO:0018923, HP:0012443; context NCBITaxon:9606, UBERON:0000955, OBI:0002985). Claim-only (semantic_triple: null): null/comparable longitudinal trajectory finding across brain regions."
 }
