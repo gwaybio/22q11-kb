@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5116",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:23181",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,9 +41,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "9336783e",
   "claim_text": "Whole-genome sequencing and qPCR confirmation in an adult with 22q11.2 deletion syndrome and treatment-resistant schizophrenia (SCZ4) identified a rare maternally inherited 84-kb deletion at chromosome 21q22.3 outside the 22q11.2 region that disrupts exons of PCNT and DIP2A.",
   "claim_type": "genetic_association",
@@ -31,5 +58,5 @@
   "knowledge_level": "observation",
   "assay": "whole-genome sequencing and quantitative polymerase chain reaction",
   "source_quote": "In one individual with schizophrenia (SCZ4), we identified and confirmed via quantitative polymerase chain reaction a rare maternally inherited 84-kb deletion at 21q22.3. This CNV disrupts exons of the genes PCNT and DIP2A, the latter gene implicating DGCR8 and FMR1 interactome mechanisms (Stark et al. 2008; Darnell et al. 2011).",
-  "notes": "Single-patient observation (SCZ4; female with treatment-resistant schizophrenia and developmental brain anomaly in Table 1) from WGS of 9 adults with 22q11.2DS, orthogonally confirmed by qPCR. Authors note DIP2A implicates DGCR8 and FMR1 interactome mechanisms."
+  "notes": "Single-patient observation (SCZ4; female with treatment-resistant schizophrenia and developmental brain anomaly in Table 1) from WGS of 9 adults with 22q11.2DS, orthogonally confirmed by qPCR. Authors note DIP2A implicates DGCR8 and FMR1 interactome mechanisms. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), NCBIGene:5116 (PCNT), NCBIGene:23181 (DIP2A), NCBITaxon:9606; assay_id left null for composite WGS + qPCR assay. Claim-only (semantic_triple: null, DESIGN.md A7): single-case multi-gene 84-kb CNV observation disrupting two genes (PCNT and DIP2A). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
