@@ -214,3 +214,4 @@
 | Van L et al. (2020) EClinicalMedicine | 33089125 | 8 | 2026-12-30 | pending_d6a4ffa1, pending_ba6e4aa9, pending_92ff28ea, pending_4aa44a4b, pending_f6617a83, pending_46631915, pending_da0e4be0, pending_1af2410b |
 | Chan 2015 | 25579115 | 14 | 2026-12-30 | d2e146ec,bd1c06ab,66bd85e7,e9179fbe,dea3d19d,d47efd39,e7deb54c,36a9c30c,4a2a3400,678bc941,701dd6b9,6ad36c14,c7cd35f8,cea48fe5 |
 | Butcher 2012 | 22744446 | 14 | 2026-12-30 | e8c23beb, ae1cbb68, 349ed553, 7ed7791d, 338eb655, b4fc0a3a, fb3ac110, c2258863, cbc4c34d, d2f01b30, 99fb42bc, bac78b3d, 6eea27b5, aa87e2df |
+| Reddy 2012 | 23215556 | 3 | 2026-12-30 | 72d0f18f, c63b0099, 95c99c08 |
