@@ -8,7 +8,18 @@
   "source_date": "2014-12-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +30,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "WISC-III (ages <=16 years 11 months) and WAIS-III (ages >16 years 11 months; abbreviated Vocabulary and Block Design subtests for parents)",
+  "assay_id": null,
   "pending_id": "99f16c34",
   "claim_text": "In linear regressions predicting child Full Scale IQ from first-degree relative Full Scale IQ, youth with de novo 22q11.2 deletion syndrome show regression slopes significantly less than 1 for most maternal, paternal, and unaffected sibling comparisons, whereas unaffected siblings and community controls show parent-child slopes close to 1.",
   "claim_type": "phenotype_association",
@@ -31,5 +49,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Namely, while the IQ regressions between unaffected siblings/controls and their parents had a slope close to 1 (i.e., not significantly less than 1), the majority of the slopes of the regression lines between maternal-22q11DS, paternal-22q11DS and sibling-22q11DS IQ scores were significantly less than 1 (Figure 1, Table 5).",
-  "notes": "Table 5 linear regression slopes B [95% CI] predicting 22q11DS FSIQ: from Mother FSIQ T1 B=0.70 [0.46, 0.94] (R2=.370, p<.001), T2 B=0.80 [0.57, 1.04] (R2=.401, p<.001), T3 B=0.73 [0.48, 0.99] (R2=.359, p<.001); from Father FSIQ T2 B=0.45 [0.08, 0.82] (p=.019), T3 B=0.52 [0.19, 0.85] (p=.004); from Sibling FSIQ T1 B=0.30 [0.04, 0.57] (p=.026), T2 B=0.37 [0.15, 0.60] (p=.002), T3 B=0.44 [0.17, 0.71] (p=.003). Authors interpret slopes <1 as suggesting a larger relative IQ decrement in 22q11DS probands whose relatives have higher IQ."
+  "notes": "Table 5 linear regression slopes B [95% CI] predicting 22q11DS FSIQ: from Mother FSIQ T1 B=0.70 [0.46, 0.94] (R2=.370, p<.001), T2 B=0.80 [0.57, 1.04] (R2=.401, p<.001), T3 B=0.73 [0.48, 0.99] (R2=.359, p<.001); from Father FSIQ T2 B=0.45 [0.08, 0.82] (p=.019), T3 B=0.52 [0.19, 0.85] (p=.004); from Sibling FSIQ T1 B=0.30 [0.04, 0.57] (p=.026), T2 B=0.37 [0.15, 0.60] (p=.002), T3 B=0.44 [0.17, 0.71] (p=.003). Authors interpret slopes <1 as suggesting a larger relative IQ decrement in 22q11DS probands whose relatives have higher IQ. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment); context NCBITaxon:9606 (Homo sapiens), composite WISC-III/WAIS-III assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): linear regression slope comparison predicting child FSIQ from relative FSIQ. RTX-KG2 check N/A."
 }

@@ -8,7 +8,18 @@
   "source_date": "2014-12-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +30,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "WISC-III (ages <=16 years 11 months) and WAIS-III (ages >16 years 11 months; abbreviated Vocabulary and Block Design subtests for parents)",
+  "assay_id": null,
   "pending_id": "a705601c",
   "claim_text": "In youth with de novo 22q11.2 deletion syndrome, the strength of the correlation between proband and maternal, paternal, or sibling Full Scale IQ remains stable from late childhood to late adolescence, whereas mother-child Full Scale IQ correlation increases significantly with age in community controls.",
   "claim_type": "phenotype_association",
@@ -31,5 +49,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "The strength of the association between the mother and child FSIQ scores increased significantly over time in the community control group, as evidenced by a significant r-to-z transformation (Table 4). The correlation coefficients remained stable in children with 22q11DS, and did not increase significantly in unaffected siblings (Table 2 and Table 4).",
-  "notes": "Table 4 r-to-z transformations (Time 1 vs Time 3 FSIQ): 22q11DS-mother r=.608 vs .599 (z=0.08, p=.94); 22q11DS-father r=.322 vs .588 (z=-1.08, p=.28); 22q11DS-sibling r=.387 vs .579 (z=-0.89, p=.37); sibling-mother r=.580 vs .745 (z=-0.91, p=.36); control-mother r=.525 vs .848 (z=-2.04, p=.04). Note: Discussion text has a minor typo citing Table 5 instead of Table 4 for the r-to-z transformations."
+  "notes": "Table 4 r-to-z transformations (Time 1 vs Time 3 FSIQ): 22q11DS-mother r=.608 vs .599 (z=0.08, p=.94); 22q11DS-father r=.322 vs .588 (z=-1.08, p=.28); 22q11DS-sibling r=.387 vs .579 (z=-0.89, p=.37); sibling-mother r=.580 vs .745 (z=-0.91, p=.36); control-mother r=.525 vs .848 (z=-2.04, p=.04). Note: Discussion text has a minor typo citing Table 5 instead of Table 4 for the r-to-z transformations. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment); context NCBITaxon:9606 (Homo sapiens), composite WISC-III/WAIS-III assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): longitudinal stability of familial IQ correlation coefficients across age. RTX-KG2 check N/A."
 }
