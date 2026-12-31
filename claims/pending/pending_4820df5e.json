@@ -13,7 +13,33 @@
   "source_date": "2007-12-03",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7290",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002069",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,11 +51,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "fluorescent in situ hybridization (TUPLE1/HIRA 22q11.2 and ARSA 22q13.3 probes); serum calcium and intact parathyroid hormone assay",
-  "notes": "Single adult case report (40-year-old man, PMC2222674). FISH using dual-color Vysis TUPLE1 (HIRA) at 22q11.2 and ARSA control at 22q13.3 showed deletion of TUPLE1 in all 50 metaphase and 100 interphase cells analyzed. TSH was normal; urine calcium was 3 mg/dl on spot and 88 mg in a 24-hour collection (NV: 100-300 mg/24 h)."
+  "notes": "Single adult case report (40-year-old man, PMC2222674). FISH using dual-color Vysis TUPLE1 (HIRA) at 22q11.2 and ARSA control at 22q13.3 showed deletion of TUPLE1 in all 50 metaphase and 100 interphase cells analyzed. TSH was normal; urine calcium was 3 mg/dl on spot and 88 mg in a 24-hour collection (NV: 100-300 mg/24 h). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (MONDO/HPO/NCBIGene): MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:7290 (HIRA), HP:0002069 (Bilateral tonic-clonic seizure), HP:0002901 (Hypocalcemia), HP:0000829 (Hypoparathyroidism); context NCBITaxon:9606. Claim-only (semantic_triple: null, DESIGN.md A7) because the claim reports a multi-phenotype clinical cascade (hypoparathyroidism -> hypocalcemia -> generalized tonic-clonic seizures) in a single case report. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
