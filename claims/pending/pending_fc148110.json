@@ -8,7 +8,13 @@
   "source_date": "2012-11-21",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:67474",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,13 +25,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-31",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line_id": null,
-  "cell_type_id": null,
-  "tissue_id": null,
+  "cell_type_id": "CL:0000097",
+  "tissue_id": "UBERON:0002371",
   "genotype_id": null,
   "assay_id": null,
   "variant": null,
@@ -43,5 +54,5 @@
   "genotype": "C57BL/6",
   "construct": null,
   "assay": "cell fractionation; Western blot",
-  "notes": "Figure 1B-D (n = 3). SNAP29 migrates as a single ~30 kDa species; actin and VAMP8 served as cytosolic and membrane fractionation controls."
+  "notes": "Figure 1B-D (n = 3). SNAP29 migrates as a single ~30 kDa species; actin and VAMP8 served as cytosolic and membrane fractionation controls. Grounded 2026-12-31 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4: NCBIGene:67474 (mouse Snap29); context NCBITaxon:10090 (Mus musculus), CL:0000097 (mast cell), UBERON:0002371 (bone marrow), genotype_id null (C57BL/6 is an inbred strain, not an MGI allele), assay_id null (compound assay). Claim-only (semantic_triple: null per DESIGN.md A7): subcellular fractionation expression/distribution observation; RTX-KG2 triple check N/A."
 }
