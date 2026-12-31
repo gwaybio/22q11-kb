@@ -8,7 +8,28 @@
   "source_date": "2014-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P01270",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002917",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +58,7 @@
   "tissue": "serum",
   "assay": "concurrent serum magnesium, intact PTH, and calcium measurement",
   "source_quote": "Furthermore, among the 19 hypocalcaemic measurements with concurrent low intact PTH, six (31·6%) also had concurrent low serum magnesium documented. Conversely, only eight (10·8%) of 74 hypocalcaemic measurements with normal intact PTH were accompanied by hypomagnesaemia. As expected, in the presence of hypocalcaemia, the intact PTH level was significantly associated with hypomagnesaemia (χ2 = 2·91, df = 1, P = 0·02).",
-  "notes": "Measurement-level analysis across 93 hypocalcaemic measurements with concurrent PTH and magnesium data (19 low PTH, 74 normal PTH)."
+  "notes": "Measurement-level analysis across 93 hypocalcaemic measurements with concurrent PTH and magnesium data (19 low PTH, 74 normal PTH). Grounder (2026-12-30): grounded via SRI Name Resolver/Node Normalizer and EBI OLS4 (MONDO/HP/UBERON/NCBITaxon/UniProtKB/ChEBI); RTX-KG2 TRAPI endpoint unavailable.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0001977"
 }
