@@ -10,7 +10,23 @@
   "source_date": "2014-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -23,16 +39,24 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "heart",
+  "tissue_id": "UBERON:0000948",
   "assay": "fluorescent in situ hybridization (FISH)",
+  "assay_id": "OBI:0003094",
   "pending_id": "759bb54c",
   "claim_text": "Among 170 patients with congenital heart defects screened for 22q11.2 deletion syndrome by FISH, restricting screening to patients with conotruncal heart defects (45/170, 26.5%) achieved 50% sensitivity, 74% specificity, 4.4% positive predictive value, and 98.4% negative predictive value.",
   "claim_type": "clinical_outcome",
   "knowledge_level": "statistical_association",
   "source_quote": "Forty-five patients (26.5%) had conotruncal heart defects and fulfilled criterion 3, with sensitivity 50%, specificity 74%, PPV 4.4% and NPV 98.4%.",
-  "notes": "Screening criterion 3 tests only patients with conotruncal heart defects. Evaluated in n = 170 CHD patients with 4 FISH-confirmed 22q11DS cases."
+  "notes": "Screening criterion 3 tests only patients with conotruncal heart defects. Evaluated in n = 170 CHD patients with 4 FISH-confirmed 22q11DS cases. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0001627, HP:0001710, UBERON:0000948, NCBITaxon:9606) and EBI OLS4 (OBI:0003094). Claim-only (semantic_triple: null) per DESIGN.md A7 (diagnostic screening performance metrics)."
 }

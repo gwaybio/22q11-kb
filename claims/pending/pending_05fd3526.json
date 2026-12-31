@@ -10,7 +10,18 @@
   "source_date": "2014-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -23,16 +34,24 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "heart",
+  "tissue_id": "UBERON:0000948",
   "assay": "fluorescent in situ hybridization (FISH)",
+  "assay_id": "OBI:0003094",
   "pending_id": "05fd3526",
   "claim_text": "Among 170 patients with congenital heart defects screened for 22q11.2 deletion syndrome by FISH, the Tobias et al. clinical screening criteria were met by 111 patients (65%) and achieved 100% sensitivity, 36% specificity, 3.6% positive predictive value, and 100% negative predictive value.",
   "claim_type": "clinical_outcome",
   "knowledge_level": "statistical_association",
   "source_quote": "One hundred and eleven patients (65%) met screening criterion 1, with sensitivity 100%, specificity 36%, PPV 3.6% and NPV 100%.",
-  "notes": "Screening criterion 1 corresponds to Tobias et al. (1999) criteria (conotruncal CHD, or >=2 common 22q11DS findings, or 1 common + 1 less common finding). Evaluated in n = 170 CHD patients with 4 FISH-confirmed 22q11DS cases."
+  "notes": "Screening criterion 1 corresponds to Tobias et al. (1999) criteria (conotruncal CHD, or >=2 common 22q11DS findings, or 1 common + 1 less common finding). Evaluated in n = 170 CHD patients with 4 FISH-confirmed 22q11DS cases. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0001627, UBERON:0000948, NCBITaxon:9606) and EBI OLS4 (OBI:0003094). Claim-only (semantic_triple: null) per DESIGN.md A7 (diagnostic screening performance metrics)."
 }
