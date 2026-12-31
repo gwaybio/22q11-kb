@@ -8,7 +8,23 @@
   "source_date": "2007-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O43435",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0363",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -35,7 +56,16 @@
   "assay": "dual-luciferase transcriptional reporter assay",
   "variant": {
     "text": "c.582C>G",
-    "reference_sequence": "NM_080647.1"
+    "reference_sequence": "NM_080647.1",
+    "genomic_hgvs": "NC_000022.11:g.19764224C>G",
+    "mane_c_hgvs": "NM_001379200.1:c.609C>G",
+    "mane_p_hgvs": "NP_001366129.1:p.(His203Gln)",
+    "tool": "VariantValidator",
+    "tool_version": "4.0.1.dev7+gbdab9c72f",
+    "normalized_date": "2026-12-30"
   },
-  "notes": "Normalized to wild-type TBX1C across 9 independent transfections in 3 independent experiments; Mann-Whitney-Wilcoxon test."
+  "notes": "Normalized to wild-type TBX1C across 9 independent transfections in 3 independent experiments; Mann-Whitney-Wilcoxon test. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground), Cellosaurus (CVCL_0363 JEG-3), VariantValidator 4.0.1.dev7+gbdab9c72f, and khepri lookup-ids; RTX-KG2 check N/A (claim-only). Claim-only (semantic_triple: null per DESIGN.md A7): variant-specific gain-of-function transcriptional activation on synthetic 2xTtkGL2 luciferase reporter.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_0363",
+  "assay_id": "OBI:0002082"
 }

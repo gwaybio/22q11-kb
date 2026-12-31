@@ -8,7 +8,23 @@
   "source_date": "2007-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O43435",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0363",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +54,8 @@
   "cell_line": "JEG3",
   "construct": "CMV-TBX1C wild-type; 2xTtkGL2 and tkGL2 luciferase reporters",
   "assay": "dual-luciferase transcriptional reporter assay",
-  "notes": "Normalized to cotransfected renilla luciferase; 3 independent experiments x 3 independent transfections each."
+  "notes": "Normalized to cotransfected renilla luciferase; 3 independent experiments x 3 independent transfections each. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground), Cellosaurus (CVCL_0363 JEG-3), and khepri lookup-ids (NCBITaxon/CVCL/OBI/ECO); RTX-KG2 check N/A (claim-only). Claim-only (semantic_triple: null per DESIGN.md A7): transcriptional activation of synthetic 2xTtkGL2 luciferase reporter construct by wild-type TBX1C.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_0363",
+  "assay_id": "OBI:0002082"
 }

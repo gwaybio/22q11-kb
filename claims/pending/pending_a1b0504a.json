@@ -8,7 +8,18 @@
   "source_date": "2007-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O43435",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,7 +49,14 @@
   "assay": "homology modeling (SWISS-MODEL, Sybyl 6.9, Insight II, LIGPLOT) on Xbra-DNA template PDB:1xbr",
   "variant": {
     "text": "c.582C>G",
-    "reference_sequence": "NM_080647.1"
+    "reference_sequence": "NM_080647.1",
+    "genomic_hgvs": "NC_000022.11:g.19764224C>G",
+    "mane_c_hgvs": "NM_001379200.1:c.609C>G",
+    "mane_p_hgvs": "NP_001366129.1:p.(His203Gln)",
+    "tool": "VariantValidator",
+    "tool_version": "4.0.1.dev7+gbdab9c72f",
+    "normalized_date": "2026-12-30"
   },
-  "notes": "Computational structural prediction; H194 lies on the same peptide stretch as dimer-interface salt-bridge residue K202, and G227 is proximal to DNA-binding residues N220 and S233."
+  "notes": "Computational structural prediction; H194 lies on the same peptide stretch as dimer-interface salt-bridge residue K202, and G227 is proximal to DNA-binding residues N220 and S233. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground), VariantValidator 4.0.1.dev7+gbdab9c72f, and khepri lookup-ids; RTX-KG2 check N/A (claim-only). Claim-only (semantic_triple: null per DESIGN.md A7): computational homology-modeling structural prediction of intramolecular hydrogen bond in TBX1 H194Q; assay_id left unset (no exact OBI term for homology modeling).",
+  "organism_id": "NCBITaxon:9606"
 }
