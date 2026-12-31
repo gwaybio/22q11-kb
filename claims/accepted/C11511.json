@@ -1,9 +1,9 @@
 {
-  "claim_id": null,
-  "pending_id": "04a6bd50",
+  "claim_id": "C11511",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Heterozygous loss-of-function mutation of the retinoic acid synthetic enzyme Raldh2 induces novel cranial anomalies and enhances cardiovascular phenotypes in LgDel mouse embryos, but not in control or single-mutant genotypes.",
-  "claim_type": "genetic_association",
+  "claim_text": "Exogenous retinoic acid (RA) exposure induces novel cranial anomalies and enhances cardiovascular phenotypes in LgDel mouse embryos, but not in control or other genotypes.",
+  "claim_type": "drug_response",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "source_pmid": "PMID:23077214",
@@ -12,13 +12,8 @@
   "source_year": 2013,
   "source_date": "2013-01-15",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
-    {
-      "label": "Gene",
-      "identifier": "NCBIGene:19378",
-      "edge_type": "HAS_OBJECT"
-    },
     {
       "label": "Drug",
       "identifier": "CHEBI:26536",
@@ -45,7 +40,7 @@
       "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "Full text unavailable, extracted from abstract. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, NCBITaxon:10090): NCBIGene:19378 (mouse Aldh1a2/Raldh2), CHEBI:26536 (retinoic acid), MP:0000438 (abnormal cranium morphology), MP:0002127 (abnormal cardiovascular system morphology), MONDO:0018923 (22q11.2 deletion syndrome), MGI:3702642 (Del(16Dgcr2-Hira)1Rak, LgDel); context NCBITaxon:10090 (Mus musculus), genotype_id left null for compound genotype LgDel; heterozygous Raldh2 mutant. Claim-only (semantic_triple: null per DESIGN.md A7): compound epistatic interaction across two phenotype categories absent in single-mutant genotypes (RTX-KG2 triple check N/A).",
+  "notes": "Full text unavailable, extracted from abstract. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground): CHEBI:26536 (retinoic acid), MP:0000438 (abnormal cranium morphology), MP:0002127 (abnormal cardiovascular system morphology), MONDO:0018923 (22q11.2 deletion syndrome), MGI:3702642 (Del(16Dgcr2-Hira)1Rak, LgDel); context NCBITaxon:10090 (Mus musculus). Claim-only (semantic_triple: null per DESIGN.md A7): preclinical teratogenic sensitization across two phenotype categories in a deletion mouse model (RTX-KG2 triple check N/A).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -62,12 +57,17 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "mouse",
   "organism_id": "NCBITaxon:10090",
-  "genotype": "LgDel; heterozygous Raldh2 mutant",
-  "genotype_id": null
+  "genotype": "LgDel",
+  "genotype_id": "MGI:3702642"
 }

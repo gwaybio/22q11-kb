@@ -1,9 +1,9 @@
 {
-  "claim_id": null,
-  "pending_id": "7ec35085",
+  "claim_id": "C11509",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "LgDel mouse embryos carrying mutations in the Sonic hedgehog (Shh) signaling effector Gli3 (Gli3(Xtj)) exhibit morphogenetic anomalies that are absent or occur at significantly lower frequencies in control or single-mutant embryos.",
-  "claim_type": "genetic_association",
+  "claim_text": "Treatment of LgDel mouse embryos with the Sonic hedgehog (Shh) inhibitor cyclopamine produces morphogenetic anomalies that are absent or occur at significantly lower frequencies in control embryos.",
+  "claim_type": "drug_response",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "source_pmid": "PMID:23077214",
@@ -12,11 +12,11 @@
   "source_year": 2013,
   "source_date": "2013-01-15",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
-      "label": "Gene",
-      "identifier": "NCBIGene:14634",
+      "label": "Drug",
+      "identifier": "CHEBI:4021",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -40,7 +40,7 @@
       "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "Full text unavailable, extracted from abstract. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, NCBITaxon:10090): NCBIGene:14634 (mouse Gli3), GO:0007224 (smoothened signaling pathway), MP:0001672 (abnormal embryo development), MONDO:0018923 (22q11.2 deletion syndrome), MGI:3702642 (Del(16Dgcr2-Hira)1Rak, LgDel); context NCBITaxon:10090 (Mus musculus), genotype_id left null for compound genotype LgDel; Gli3(Xtj). Claim-only (semantic_triple: null per DESIGN.md A7): compound epistatic interaction producing unspecified morphogenetic anomalies absent or lower in single-mutant embryos (RTX-KG2 triple check N/A).",
+  "notes": "Full text unavailable, extracted from abstract. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground): CHEBI:4021 (Cyclopamine), GO:0007224 (smoothened signaling pathway), MP:0001672 (abnormal embryo development), MONDO:0018923 (22q11.2 deletion syndrome), MGI:3702642 (Del(16Dgcr2-Hira)1Rak, LgDel); context NCBITaxon:10090 (Mus musculus). Claim-only (semantic_triple: null per DESIGN.md A7): preclinical teratogenic gene-environment sensitization producing unspecified morphogenetic anomalies (RTX-KG2 triple check N/A).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -57,12 +57,17 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
   "organism_id": "NCBITaxon:10090",
-  "genotype": "LgDel; Gli3(Xtj)",
-  "genotype_id": null
+  "genotype": "LgDel",
+  "genotype_id": "MGI:3702642"
 }
