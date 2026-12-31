@@ -8,17 +8,45 @@
   "source_date": "2000-11-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18012",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006030",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003703",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Neurod1",
+    "subject_id": "NCBIGene:18012",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal otic vesicle development",
+    "object_id": "MP:0006030",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +62,7 @@
   "cell_type": "cochlear-vestibular ganglion neuroblast",
   "assay": "beta-galactosidase (X-gal) histological staining",
   "source_quote": "By E11.5, the otocyst epithelium had few β-gal-positive cells in heterozygote (Fig. 4 e) but numerous β-gal-positive cells in the null (Fig. 4 f). This result suggests that there is a failure or delay of CVG neuroblasts to delaminate from the BETA2/NeuroD1 null otocyst.",
-  "notes": "Abnormal retention and apical-to-basal dispersion of beta-gal-positive CVG neuroblasts in the null otic epithelium was observed as early as E9.5, accompanied by reduced CVG size and scattered clusters instead of a compact ganglion at E12.5 (Fig. 4)."
+  "notes": "Abnormal retention and apical-to-basal dispersion of beta-gal-positive CVG neuroblasts in the null otic epithelium was observed as early as E9.5, accompanied by reduced CVG size and scattered clusters instead of a compact ganglion at E12.5 (Fig. 4). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer + OLS4 (NCBITaxon:10090, MP/UBERON/CL); RTX-KG2 local client unavailable in khepri.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0003051"
 }

@@ -8,17 +8,40 @@
   "source_date": "2000-11-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18012",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008307",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Neurod1",
+    "subject_id": "NCBIGene:18012",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "short scala media",
+    "object_id": "MP:0008307",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +56,7 @@
   "tissue": "cochlear duct",
   "assay": "latex paint-filling of membranous labyrinths",
   "source_quote": "Two days later, the control cochlear duct had grown to one and a quarter turns, while the null duct was still just a bit over one turn in length and was appreciably thicker than the control duct (double arrowheads Fig. 7 c,d). The null duct failed to grow any more, while the control duct continued to grow, reaching its mature form by E17 (data not shown).",
-  "notes": "Membranous labyrinth morphology was otherwise normal outside the shortened cochlear duct (at least two pairs of inner ears injected per stage; Fig. 7). Minor text/legend discrepancy noted: Results text states control E15.5 duct is 'one and a quarter turns' whereas Fig. 7 legend states 'greater than one and one-half turns'."
+  "notes": "Membranous labyrinth morphology was otherwise normal outside the shortened cochlear duct (at least two pairs of inner ears injected per stage; Fig. 7). Minor text/legend discrepancy noted: Results text states control E15.5 duct is 'one and a quarter turns' whereas Fig. 7 legend states 'greater than one and one-half turns'. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer + OLS4 (NCBITaxon:10090, MP/UBERON/CL); RTX-KG2 local client unavailable in khepri.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001855"
 }

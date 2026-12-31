@@ -8,17 +8,60 @@
   "source_date": "2000-11-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18012",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004742",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0005191",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001523",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001399",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001394",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Neurod1",
+    "subject_id": "NCBIGene:18012",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal vestibular system physiology",
+    "object_id": "MP:0004742",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +76,7 @@
   "tissue": "inner ear",
   "assay": "behavioral observation and righting reflex assessment",
   "source_quote": "By 7–10 d of age, all surviving null animals show deficits in balance, manifested by head tilting, lack of coordination, and an inability to right themselves when laid on their sides or backs (but they all learned this skill by 1 mo of age). Between weeks two and three, they displayed abnormal hyperactivity and circling behavior.",
-  "notes": "Null animals also displayed hindlimb clutching when suspended by the tail, ataxia, and spontaneous seizures; circling behavior and lack of righting reflex indicate abnormal vestibular function."
+  "notes": "Null animals also displayed hindlimb clutching when suspended by the tail, ataxia, and spontaneous seizures; circling behavior and lack of righting reflex indicate abnormal vestibular function. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer + OLS4 (NCBITaxon:10090, MP/UBERON/CL); RTX-KG2 local client unavailable in khepri.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001846"
 }
