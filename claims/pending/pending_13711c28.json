@@ -10,7 +10,43 @@
   "source_date": "2010-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000160",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000174",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000347",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004322",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,15 +57,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "13711c28",
   "claim_type": "phenotype_association",
   "claim_text": "In a Brazilian cohort of 14 patients with DiGeorge syndrome, facial dysmorphisms were observed in 11 patients, with microstomia in 9 of 14 (64.3%) and palate defects, micrognathia, and short stature each occurring in 8 of 14 patients (57.2%).",
   "source_quote": "Eleven (11) patients (85.7%) had facial dimorphisms, and the most prevalent were oral defects, alone or in combinations. Microstomia was found in 64.3% (9/14) of the patients, and 57.2% (8/14) had palate defects, micrognathia, and short stature.",
   "assay": "clinical dysmorphology and anthropometric examination",
-  "notes": "n = 14 (13 with confirmed 22q11.2 deletion). Paper typo noted: source text reports 'Eleven (11) patients (85.7%)', whereas 11/14 is 78.6%."
+  "notes": "n = 14 (13 with confirmed 22q11.2 deletion). Paper typo noted: source text reports 'Eleven (11) patients (85.7%)', whereas 11/14 is 78.6%. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008564 (DiGeorge syndrome), HP:0001999 (Abnormal facial shape), HP:0000160 (Narrow mouth), HP:0000174 (Abnormal palate morphology), HP:0000347 (Micrognathia), HP:0004322 (Short stature), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): multi-phenotype descriptive frequency profile spanning facial dysmorphisms and short stature. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

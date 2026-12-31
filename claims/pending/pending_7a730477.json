@@ -10,26 +10,65 @@
   "source_date": "2010-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001629",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal heart morphology",
+    "object_id": "HP:0001627",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "7a730477",
   "claim_type": "phenotype_association",
   "claim_text": "In a Brazilian cohort of 14 patients with DiGeorge syndrome, isolated or combined congenital cardiac malformations occurred in 12 of 14 patients (86%), most commonly tetralogy of Fallot (n = 5) and ventricular septal defect (n = 5), and only 4 patients did not require surgical correction.",
   "source_quote": "Isolated or combined cardiac malformations were the most frequent findings, and 12 patients (86%) were affected with the followed distributions: 5 had tetralogy of Fallot; 5 ventricular septal defect (3 isolated and 2 associated with atrial septal defects); 1 isolated transposition of great vessels; 1 aortic arch disruption associated with septal defects; 1 truncus arteriosus associated with septal defects; and 1 pulmonary atresia. Only 4 patients did not need to undergo surgical correction of these malformations.",
   "assay": "clinical and cardiologic evaluation",
-  "notes": "n = 14 (13 with confirmed 22q11.2 deletion). Note: Results report 5 patients with tetralogy of Fallot, whereas Discussion text later states 50%."
+  "notes": "n = 14 (13 with confirmed 22q11.2 deletion). Note: Results report 5 patients with tetralogy of Fallot, whereas Discussion text later states 50%. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008564 (DiGeorge syndrome), HP:0001627 (Abnormal heart morphology), HP:0001636 (Tetralogy of Fallot), HP:0001629 (Ventricular septal defect), NCBITaxon:9606 (Homo sapiens). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

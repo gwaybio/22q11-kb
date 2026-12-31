@@ -10,26 +10,55 @@
   "source_date": "2010-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001888",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Decreased total lymphocyte count",
+    "object_id": "HP:0001888",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "3afab7e3",
   "claim_type": "phenotype_association",
   "claim_text": "In a Brazilian cohort of 14 patients with DiGeorge syndrome (age 8 months to 18 years 11 months), all 14 patients had normal leukocyte counts at evaluation, whereas 2 of 14 patients (14.3%) had lymphocyte counts below the normal range for their age.",
   "source_quote": "All patients currently have normal leukocyte counts, but two have low lymphocyte counts, below the normal range for their age.",
   "assay": "complete blood count using Comans-Bitter age-specific lymphocyte reference values",
-  "notes": "n = 14 (13 with confirmed 22q11.2 deletion)."
+  "notes": "n = 14 (13 with confirmed 22q11.2 deletion). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008564 (DiGeorge syndrome), HP:0001888 (Decreased total lymphocyte count), NCBITaxon:9606 (Homo sapiens). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

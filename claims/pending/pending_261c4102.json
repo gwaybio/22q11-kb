@@ -10,7 +10,23 @@
   "source_date": "2010-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000716",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,15 +37,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "261c4102",
   "claim_type": "clinical_outcome",
   "claim_text": "In a Brazilian cohort of 14 patients with DiGeorge syndrome, 2 of 14 patients (14.3%) developed symptoms of depression requiring medication and psychotherapy, and both continued to show poor school performance and inadequate family relations despite treatment.",
   "source_quote": "Two patients described here had symptoms of depression and required medication. Both patients underwent psychotherapy; despite treatment, they still do not have good school performance, and their family relations are inadequate.",
   "assay": "clinical neurological and behavioral evaluation",
-  "notes": "n = 14 (13 with confirmed 22q11.2 deletion)."
+  "notes": "n = 14 (13 with confirmed 22q11.2 deletion). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008564 (DiGeorge syndrome), HP:0000716 (Depression), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): clinical outcome and treatment response observation (persistent poor school performance and inadequate family relations despite medication and psychotherapy for depression). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
