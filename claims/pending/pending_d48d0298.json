@@ -8,7 +8,33 @@
   "source_date": "2013-03-12",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:548593",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:79008",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:80198",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006310",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0045",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +45,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
-  "cell_line_id": null,
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_0045",
   "cell_type_id": null,
   "tissue": null,
   "tissue_id": null,
@@ -42,6 +73,6 @@
   "construct": "PATRR22 cruciform-extruding plasmid",
   "assay": "siRNA knockdown and Southern blot",
   "source_quote": "The result of double knockdown of SLX1 and MUS81 did not show any effect. On the other hand, the combination of a GEN1 and SLX1 or a GEN1 and MUS81 knockdown showed a decrease in cleavage similar to that of single knockdown of GEN1 (Fig. 4a,b).",
-  "notes": "Negative result for SLX1 and MUS81 involvement in PATRR cruciform cleavage (single knockdown n = 6, double knockdown n = 3).",
+  "notes": "Negative result for SLX1 and MUS81 involvement in PATRR cruciform cleavage (single knockdown n = 6, double knockdown n = 3). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, taxon NCBITaxon:9606) and Cellosaurus: NCBIGene:548593 (SLX1A) and NCBIGene:79008 (SLX1B) for human SLX1 paralogs, NCBIGene:80198 (MUS81), GO:0006310 (DNA recombination), CVCL_0045 (HEK293), NCBITaxon:9606 (Homo sapiens); compound assay (siRNA knockdown + Southern blot) left assay_id null. Claim-only (semantic_triple: null per DESIGN.md A7): null knockdown effect on cruciform PATRR22 plasmid cleavage has no matching predicate in edge_constraints.yaml; RTX-KG2 triple check N/A.",
   "pending_id": "d48d0298"
 }

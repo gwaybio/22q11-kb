@@ -8,7 +8,23 @@
   "source_date": "2013-03-12",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:64421",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006310",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +35,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line_id": null,
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000019",
   "tissue": null,
   "tissue_id": null,
   "genotype": null,
@@ -42,6 +63,6 @@
   "construct": null,
   "assay": "single-molecule translocation-specific PCR and DNA sequencing",
   "source_quote": "In addition, proximal-to-distal exchange was also observed at the centre of the palindrome of de novo t(11;22) junctions in human sperm. In five junction sequences that escaped central deletion and retain their palindromic centre, two manifested the exchange pattern at the centre without exchanges in the arm, whereas the other two had no central exchange with proximal-to-distal exchanges in the arm.",
-  "notes": "Single healthy male donor, n = 5 junctions retaining the palindromic centre; strength set to 2.",
+  "notes": "Single healthy male donor, n = 5 junctions retaining the palindromic centre; strength set to 2. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, taxon NCBITaxon:9606): HP:0031411 (Abnormal chromosome morphology; de novo t(11;22) translocation), NCBIGene:64421 (DCLRE1C / Artemis), GO:0006310 (DNA recombination), NCBITaxon:9606 (Homo sapiens), CL:0000019 (sperm); compound assay (single-molecule PCR + DNA sequencing) left assay_id null. Claim-only (semantic_triple: null per DESIGN.md A7): sequence-exchange pattern observation in five human sperm translocation junctions has no matching predicate in edge_constraints.yaml; RTX-KG2 triple check N/A.",
   "pending_id": "9c6221ff"
 }
