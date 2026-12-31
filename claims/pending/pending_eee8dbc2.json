@@ -8,17 +8,55 @@
   "source_date": "2009-10-23",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P70323",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q9JM73",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20807",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0188",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "UniProtKB:P70323",
+    "predicate": "INHIBITS",
+    "object": "Srf",
+    "object_id": "UniProtKB:Q9JM73",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +71,8 @@
   "cell_type": "myoblast",
   "assay": "western blotting and real-time PCR",
   "source_quote": "Indeed, transfection of a Tbx1 expression vector into these cells reduced the Srf protein level in a dosage-dependent fashion (Fig. 6E). In contrast, Srf mRNA level was not affected by Tbx1 expression (Fig. 6F), indicating that the reduced level of the protein is not due to transcriptional regulation of the Srf gene.",
-  "notes": "C2C12 myoblasts were transfected with a Tbx1-c-myc expression vector and assayed 24 hours post-transfection."
+  "notes": "C2C12 myoblasts were transfected with a Tbx1-c-myc expression vector and assayed 24 hours post-transfection. [Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090), UniProtKB, OLS4 (HPO), and Cellosaurus; RTX-KG2 TRAPI endpoint returned HTTP 404.]",
+  "organism_id": "NCBITaxon:10090",
+  "cell_line_id": "CVCL_0188",
+  "cell_type_id": "CL:0000056"
 }

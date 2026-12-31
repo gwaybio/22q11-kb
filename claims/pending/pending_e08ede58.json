@@ -8,17 +8,50 @@
   "source_date": "2009-10-23",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P70323",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q9JM73",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20807",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "UniProtKB:P70323",
+    "predicate": "INHIBITS",
+    "object": "Srf",
+    "object_id": "UniProtKB:Q9JM73",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,6 +65,8 @@
   "tissue": "second heart field",
   "genotype": "Tbx1-/-",
   "assay": "anti-Srf immunohistochemistry",
-  "source_quote": "Because α-SMA and cardiac actin are targets of the Serum response factor (Srf), a myogenic transcription factor23, 24, we tested whether the expression of Srf might also be extended posteriorly in Tbx1−/− embryos. Immunohistochemistry results showed that this is indeed the case (Fig. 6A–B).",
-  "notes": "Demonstrates that loss of Tbx1 expands the Srf protein expression domain into the SHF."
+  "source_quote": "Because \u03b1-SMA and cardiac actin are targets of the Serum response factor (Srf), a myogenic transcription factor23, 24, we tested whether the expression of Srf might also be extended posteriorly in Tbx1\u2212/\u2212 embryos. Immunohistochemistry results showed that this is indeed the case (Fig. 6A\u2013B).",
+  "notes": "Demonstrates that loss of Tbx1 expands the Srf protein expression domain into the SHF. [Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090), UniProtKB, OLS4 (HPO), and Cellosaurus; RTX-KG2 TRAPI endpoint returned HTTP 404.]",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0009889"
 }
