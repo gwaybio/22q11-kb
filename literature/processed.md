@@ -331,3 +331,4 @@
 | Zahnleiter 2013 | 23516380 | 2 | 2026-12-30 | 16f580e5, 9a5c1b19 |
 | van Duyvenvoorde 2014 | 24065112 | 2 | 2026-12-30 | c26d8e9d,30bd87c5 |
 | Cleynen 2021 | 32015465 | 12 | 2026-12-30 | cee1c8fe,4b95bffa,2da41cb9,93ef24c2,ae878a83,e80b2671,4ba8bbc3,502bd57d,0a8f1b5f,6ca50dff,165e78ff,5f7db04f |
+| Dauber 2011 | 22118881 | 0 | 2026-12-30 | 0 claims |
