@@ -8,17 +8,40 @@
   "source_date": "2002-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14048",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006042",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Eya1",
+    "subject_id": "NCBIGene:14048",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "increased apoptosis",
+    "object_id": "MP:0006042",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,6 +55,7 @@
   "tissue": "pharyngeal surface ectoderm, pharyngeal arches, and pharyngeal pouch endoderm",
   "genotype": "Eya1-/-",
   "assay": "TUNEL apoptosis assay",
-  "source_quote": "In Eya1 −/− embryos, there were more apoptotic cells in the proximal region of the 1st and 2nd arches (arrows in D,E, other data not shown). No significant changes of apoptotic cells were observed either in the neural crest mesenchyme or the pouch endoderm in the 3rd and 4th pharyngeal regions (E,F and other data not shown). Note that numerous apoptotic cells were detected in the surface ectoderm (se) of the 3rd (reflexed arrows in E,F) and 4th pharyngeal regions (data not shown).",
-  "notes": "Figure 8A-F (n=3 wild-type and n=3 mutant embryos analyzed by TUNEL assay at E10.5-E11.5)."
+  "source_quote": "In Eya1 \u2212/\u2212 embryos, there were more apoptotic cells in the proximal region of the 1st and 2nd arches (arrows in D,E, other data not shown). No significant changes of apoptotic cells were observed either in the neural crest mesenchyme or the pouch endoderm in the 3rd and 4th pharyngeal regions (E,F and other data not shown). Note that numerous apoptotic cells were detected in the surface ectoderm (se) of the 3rd (reflexed arrows in E,F) and 4th pharyngeal regions (data not shown).",
+  "notes": "Figure 8A-F (n=3 wild-type and n=3 mutant embryos analyzed by TUNEL assay at E10.5-E11.5). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090). RTX-KG2 check unavailable locally (No module named literature.rtx_kg2). Triple NCBIGene:14048 (Eya1) GENE_ASSOCIATED_WITH_CONDITION MP:0006042 (increased apoptosis); context NCBITaxon:10090; multi-tissue tissue_id, TUNEL assay_id, and unspecified allele genotype_id left null.",
+  "organism_id": "NCBITaxon:10090"
 }

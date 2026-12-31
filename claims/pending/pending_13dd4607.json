@@ -8,17 +8,50 @@
   "source_date": "2002-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14048",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0013225",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18503",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18511",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Eya1",
+    "subject_id": "NCBIGene:14048",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal third pharyngeal pouch morphology",
+    "object_id": "MP:0013225",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,6 +65,8 @@
   "tissue": "third pharyngeal pouch and thymus/parathyroid primordia",
   "genotype": "Eya1-/-",
   "assay": "histology and in situ hybridization",
-  "source_quote": "In Eya1 −/− embryos, the expression of Pax1 and Pax9 was only detected in the rudiments of ultimobranchial bodies (arrows). The absence of Pax1 and Pax9 expression in the prospective region of the thymus/parathyroid rudiments confirms the absence of these structures in Eya1 −/− embryos (D,F).",
-  "notes": "Figure 2A-F. At E11.5-E12.5, the 3rd pharyngeal pouches never separated as epithelial buds to form thymus/parathyroid primordia."
+  "source_quote": "In Eya1 \u2212/\u2212 embryos, the expression of Pax1 and Pax9 was only detected in the rudiments of ultimobranchial bodies (arrows). The absence of Pax1 and Pax9 expression in the prospective region of the thymus/parathyroid rudiments confirms the absence of these structures in Eya1 \u2212/\u2212 embryos (D,F).",
+  "notes": "Figure 2A-F. At E11.5-E12.5, the 3rd pharyngeal pouches never separated as epithelial buds to form thymus/parathyroid primordia. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090). RTX-KG2 check unavailable locally (No module named literature.rtx_kg2). Triple NCBIGene:14048 (Eya1) GENE_ASSOCIATED_WITH_CONDITION MP:0013225 (abnormal third pharyngeal pouch morphology), with related markers NCBIGene:18503 (Pax1) and NCBIGene:18511 (Pax9); context NCBITaxon:10090, UBERON:0007124 (pharyngeal pouch 3); composite assay_id and unspecified allele genotype_id left null.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0007124"
 }

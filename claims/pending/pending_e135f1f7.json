@@ -8,17 +8,50 @@
   "source_date": "2002-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14048",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003499",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0013163",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004696",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Eya1",
+    "subject_id": "NCBIGene:14048",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "thyroid gland hypoplasia",
+    "object_id": "MP:0003499",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,6 +65,8 @@
   "tissue": "thyroid gland",
   "genotype": "Eya1-/- (BALB/c background)",
   "assay": "histology and calcitonin immunohistochemistry",
-  "source_quote": "In all cases examined the thyroid lobe was reduced by approximately 40–60% ( Fig. 3D and data not shown) and three animals lacked an isthmus ( Table 1 ). Follicles were formed, but the follicular cells were reduced in number.",
-  "notes": "Figure 3D and Table 1 (n=4 BALB/c newborns analyzed by calcitonin staining; 3/4 lacked an isthmus)."
+  "source_quote": "In all cases examined the thyroid lobe was reduced by approximately 40\u201360% ( Fig. 3D and data not shown) and three animals lacked an isthmus ( Table 1 ). Follicles were formed, but the follicular cells were reduced in number.",
+  "notes": "Figure 3D and Table 1 (n=4 BALB/c newborns analyzed by calcitonin staining; 3/4 lacked an isthmus). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090). RTX-KG2 check unavailable locally (No module named literature.rtx_kg2). Triple NCBIGene:14048 (Eya1) GENE_ASSOCIATED_WITH_CONDITION MP:0003499 (thyroid gland hypoplasia), with MP:0013163 (absent thyroid gland isthmus) and MP:0004696 (abnormal thyroid follicle morphology); context NCBITaxon:10090, UBERON:0002046 (thyroid gland); composite assay_id and unspecified allele genotype_id left null.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002046"
 }

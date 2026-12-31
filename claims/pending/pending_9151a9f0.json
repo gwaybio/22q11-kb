@@ -8,17 +8,45 @@
   "source_date": "2002-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14048",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000705",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000680",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Eya1",
+    "subject_id": "NCBIGene:14048",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "athymia",
+    "object_id": "MP:0000705",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,6 +60,7 @@
   "tissue": "thymus and parathyroid gland",
   "genotype": "Eya1-/- (BALB/c and C57BL/6J backgrounds)",
   "assay": "serial histological H&E section analysis",
-  "source_quote": "To study whether Eya1 plays any role during the formation of thymus and parathyroid, serial histological sections of the neck and upper trunk region of Eya1 −/− embryos from E14.5 to P0 were analyzed. The thymus and parathyroid, both derivatives of the 3rd pharyngeal pouches, are absent in Eya1 −/− animals on both BALB/c and C57BL/6J backgrounds ( Fig. 1E–H ).",
-  "notes": "Figure 1E-H. No thymus or parathyroid tissue was found at the normal level or elsewhere in the neck and upper trunk."
+  "source_quote": "To study whether Eya1 plays any role during the formation of thymus and parathyroid, serial histological sections of the neck and upper trunk region of Eya1 \u2212/\u2212 embryos from E14.5 to P0 were analyzed. The thymus and parathyroid, both derivatives of the 3rd pharyngeal pouches, are absent in Eya1 \u2212/\u2212 animals on both BALB/c and C57BL/6J backgrounds ( Fig. 1E\u2013H ).",
+  "notes": "Figure 1E-H. No thymus or parathyroid tissue was found at the normal level or elsewhere in the neck and upper trunk. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090). RTX-KG2 check unavailable locally (No module named literature.rtx_kg2). Triple NCBIGene:14048 (Eya1) GENE_ASSOCIATED_WITH_CONDITION MP:0000705 (athymia), with co-occurring MP:0000680 (absent parathyroid glands); context NCBITaxon:10090; multi-organ tissue_id and unspecified allele genotype_id left null.",
+  "organism_id": "NCBITaxon:10090"
 }

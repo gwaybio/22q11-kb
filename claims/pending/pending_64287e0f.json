@@ -8,7 +8,18 @@
   "source_date": "2002-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14048",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:107889",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,6 +48,9 @@
   "tissue": "third pharyngeal pouch endoderm",
   "genotype": "Eya1-/-",
   "assay": "in situ hybridization",
-  "source_quote": "However, Gcm2 expression was not detectable in the 3rd pouches of Eya1 −/− embryos at E9.5–11.5 ( Fig. 7B and data not shown), indicating that Gcm2 expression in the 3rd pouch endoderm is also Eya1 dependent.",
-  "notes": "Figure 7A,B."
+  "source_quote": "However, Gcm2 expression was not detectable in the 3rd pouches of Eya1 \u2212/\u2212 embryos at E9.5\u201311.5 ( Fig. 7B and data not shown), indicating that Gcm2 expression in the 3rd pouch endoderm is also Eya1 dependent.",
+  "notes": "Figure 7A,B. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090). RTX-KG2 check unavailable locally (No module named literature.rtx_kg2). Claim-only (gene-level transcriptional dependence in knockout; no Gene->Gene regulatory predicate in edge_constraints.yaml; DESIGN.md A7): Eya1 (NCBIGene:14048), Gcm2 (NCBIGene:107889); context NCBITaxon:10090, UBERON:0007124 (pharyngeal pouch 3), OBI:0001686 (in situ hybridization); unspecified allele genotype_id left null.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0007124",
+  "assay_id": "OBI:0001686"
 }

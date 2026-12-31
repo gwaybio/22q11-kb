@@ -8,17 +8,45 @@
   "source_date": "2002-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14048",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0013225",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:15218",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Eya1",
+    "subject_id": "NCBIGene:14048",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal third pharyngeal pouch morphology",
+    "object_id": "MP:0013225",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,6 +60,9 @@
   "tissue": "third pharyngeal pouch",
   "genotype": "Eya1-/-",
   "assay": "in situ hybridization",
-  "source_quote": "In Eya1 −/− embryos, the 3rd pouches do not separate from the pharyngeal endoderm as epithelial buds and no Foxn1 expression was detected in the 3rd pharyngeal region ( Fig. 7D and data not shown).",
-  "notes": "Figure 7C,D. Absence of Foxn1 expression further supports failure to initiate thymus/parathyroid primordia formation."
+  "source_quote": "In Eya1 \u2212/\u2212 embryos, the 3rd pouches do not separate from the pharyngeal endoderm as epithelial buds and no Foxn1 expression was detected in the 3rd pharyngeal region ( Fig. 7D and data not shown).",
+  "notes": "Figure 7C,D. Absence of Foxn1 expression further supports failure to initiate thymus/parathyroid primordia formation. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090). RTX-KG2 check unavailable locally (No module named literature.rtx_kg2). Triple NCBIGene:14048 (Eya1) GENE_ASSOCIATED_WITH_CONDITION MP:0013225 (abnormal third pharyngeal pouch morphology), with NCBIGene:15218 (Foxn1); context NCBITaxon:10090, UBERON:0007124 (pharyngeal pouch 3), OBI:0001686 (in situ hybridization); unspecified allele genotype_id left null.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0007124",
+  "assay_id": "OBI:0001686"
 }
