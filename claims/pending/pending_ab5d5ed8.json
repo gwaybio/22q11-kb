@@ -8,11 +8,39 @@
   "source_date": "2008-02-26",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19378",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006126",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17877",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17901",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Aldh1a2",
+    "subject_id": "NCBIGene:19378",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal cardiac outflow tract development",
+    "object_id": "MP:0006126",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,16 +48,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "cardiac outflow tract myocardium",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0004265",
   "genotype": "Raldh2-/-; y96-Myf5-nlacZ-16 and Raldh2-/-; Mlc3f-nlacZ-9",
   "genotype_id": null,
   "construct": "y96-Myf5-nlacZ-16; Mlc3f-nlacZ-9",
@@ -42,6 +75,6 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "The y96-Myf5-nlacZ-16 transgene displays a domain of expression in the WT OFT myocardium beginning at the 12- to 14-somite stage ( 26 ), which was absent in Raldh2 −/− mutants ( Fig. 4 A and B ). The absence or reduction of OFT myocardium in mutants was confirmed by the Mlc3f-nlacZ-9 pattern ( Fig. 4 C and D ).",
-  "notes": "Fig. 4A-D; in mutants, most or all of the unlooped heart tube contains Mlc3f-nlacZ-9-labeled cells, lacking the normal OFT non-expressing domain."
+  "source_quote": "The y96-Myf5-nlacZ-16 transgene displays a domain of expression in the WT OFT myocardium beginning at the 12- to 14-somite stage ( 26 ), which was absent in Raldh2 \u2212/\u2212 mutants ( Fig. 4 A and B ). The absence or reduction of OFT myocardium in mutants was confirmed by the Mlc3f-nlacZ-9 pattern ( Fig. 4 C and D ).",
+  "notes": "Fig. 4A-D; in mutants, most or all of the unlooped heart tube contains Mlc3f-nlacZ-9-labeled cells, lacking the normal OFT non-expressing domain. Grounded 2026-12-30 via SRI Name Resolver (taxon NCBITaxon:10090), SRI Node Normalizer, and EBI OLS4 (MP/UBERON/CL); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: NCBIGene:19378 (Aldh1a2), MP:0006126 (abnormal cardiac outflow tract development), NCBIGene:17877 (Myf5), NCBIGene:17901 (Myl1), UBERON:0004265 (outflow tract myocardium), NCBITaxon:10090 (Mus musculus)."
 }

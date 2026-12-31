@@ -8,11 +8,34 @@
   "source_date": "2008-02-26",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19378",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0010548",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14165",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Aldh1a2",
+    "subject_id": "NCBIGene:19378",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal dorsal mesocardium morphology",
+    "object_id": "MP:0010548",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,10 +43,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -42,6 +70,6 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "First, the labeled cells were dramatically expanded toward posterior regions (compare Fig. 2 C and D , arrowheads), an alteration that was accentuated at the seven-somite stage ( Fig. 2 E–J′ ). Thus, in Raldh2 −/− mutants the X-gal staining was present in the lateral mesoderm well beyond the level of the developing heart tube (compare Fig. 2 I′ with J′ , arrowheads). Second, the closure of the dorsal mesocardium was defective, because the midline gap in X-gal staining became progressively wider in the Raldh2 −/− mutants ( Fig. 2 D , F , and J , brackets).",
-  "notes": "Fig. 2A-J'; no major difference at 1- to 2-somite stage, posterior expansion evident from 5-somite stage onward."
+  "source_quote": "First, the labeled cells were dramatically expanded toward posterior regions (compare Fig. 2 C and D , arrowheads), an alteration that was accentuated at the seven-somite stage ( Fig. 2 E\u2013J\u2032 ). Thus, in Raldh2 \u2212/\u2212 mutants the X-gal staining was present in the lateral mesoderm well beyond the level of the developing heart tube (compare Fig. 2 I\u2032 with J\u2032 , arrowheads). Second, the closure of the dorsal mesocardium was defective, because the midline gap in X-gal staining became progressively wider in the Raldh2 \u2212/\u2212 mutants ( Fig. 2 D , F , and J , brackets).",
+  "notes": "Fig. 2A-J'; no major difference at 1- to 2-somite stage, posterior expansion evident from 5-somite stage onward. Grounded 2026-12-30 via SRI Name Resolver (taxon NCBITaxon:10090), SRI Node Normalizer, and EBI OLS4 (MP/UBERON/CL); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: NCBIGene:19378 (Aldh1a2), MP:0010548 (abnormal dorsal mesocardium morphology), NCBIGene:14165 (Fgf10), NCBITaxon:10090 (Mus musculus)."
 }
