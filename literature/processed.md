@@ -568,3 +568,4 @@
 | Bennett 2010 | 21145461 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Frattini 2013 | 23917401 | 10 | 2026-12-30 | ee0bdb3a,8c03100d,a32187d3,5e5d9819,c624548c,c80fe27a,8b7da4df,b6d0d54a,1cb30e47,2f534796 |
 | Wajapeyee 2008 | 18267069 | 0 | 2026-12-30 | out of scope (0 claims) |
+| Ravasi 2010 | 20211142 | 0 | 2026-12-30 | out of scope (0 claims) |
