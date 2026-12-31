@@ -9,11 +9,39 @@
   "source_year": 2009,
   "source_date": "2009-03-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P70323",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P37237",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14179",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "UniProtKB:P70323",
+    "predicate": "ACTIVATES",
+    "object": "Fgf8",
+    "object_id": "UniProtKB:P37237",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "bel_notation": null,
   "curation_history": [
@@ -21,6 +49,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +67,7 @@
   "genotype": "COET;Tbx1cre/−",
   "tissue": "pharyngeal pouch endoderm",
   "assay": "whole-mount RNA in situ hybridization",
-  "notes": null
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (MP/UBERON/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: UniProtKB:P70323 (Tbx1) ACTIVATES UniProtKB:P37237 (Fgf8).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0004117"
 }
