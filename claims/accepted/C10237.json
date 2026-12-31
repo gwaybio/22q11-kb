@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "6466884b",
+  "claim_id": "C10237",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Haloperidol (1 µM) reverses the excitatory synaptic transmission defect at auditory thalamocortical projections in Df(16)1/+ 22q11.2 deletion syndrome model mice, whereas wild-type auditory thalamocortical projections are insensitive to haloperidol.",
+  "claim_text": "Mature Dgcr8+/- mice exhibit deficient prepulse inhibition (PPI) of the acoustic startle response at 90 dB SPL compared to wild-type littermates (24/29 mice, P < 0.05), and this PPI deficit is rescued by haloperidol (P < 0.05 at 90 dB SPL).",
   "claim_type": "drug_response",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
@@ -12,7 +12,7 @@
   "source_year": 2014,
   "source_date": "2014-06-06",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Drug",
@@ -20,13 +20,18 @@
       "edge_type": "HAS_SUBJECT"
     },
     {
-      "label": "Disease",
-      "identifier": "MONDO:0018923",
+      "label": "Phenotype",
+      "identifier": "MP:0009142",
       "edge_type": "HAS_OBJECT"
     },
     {
-      "label": "Phenotype",
-      "identifier": "MP:0002206",
+      "label": "Gene",
+      "identifier": "NCBIGene:94223",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -38,11 +43,11 @@
     "subject": "haloperidol",
     "subject_id": "CHEBI:5613",
     "predicate": "BENEFICIAL_IN_MODELS_OF",
-    "object": "22q11.2 deletion syndrome",
-    "object_id": "MONDO:0018923",
+    "object": "decreased prepulse inhibition",
+    "object_id": "MP:0009142",
     "result_polarity": "positive"
   },
-  "source_quote": "Antipsychotics haloperidol (1 µM) and clozapine (40 µM) reversed the synaptic defect of Df(16)1/+ TC connections (Figs. 2, S9). Normalized EPSC data revealed that Df(16)1/+ (but not WT) TC projections are sensitive to antipsychotics (Figs. 2B, S9A).",
+  "source_quote": "Dgcr8+/\u2212 mice were deficient in PPI (24/29 mice, P < 0.05 at 90 dB sound pressure level [SPL]) (Fig. 3D), and this deficit was rescued by haloperidol (P < 0.05 at 90 dB SPL) (Fig. 3D).",
   "bel_notation": null,
   "curation_history": [
     {
@@ -54,17 +59,17 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
-  "knowledge_level": "observation",
+  "knowledge_level": "statistical_association",
   "organism": "Mus musculus",
-  "genotype": "Df(16)1/+",
-  "tissue": "auditory cortex",
-  "cell_type": "layer 3/4 pyramidal neuron",
-  "assay": "whole-cell patch-clamp electrophysiology",
-  "organism_id": "NCBITaxon:10090",
-  "tissue_id": "UBERON:0001393",
-  "cell_type_id": "CL:0000598",
-  "assay_id": "OBI:0002178"
+  "genotype": "Dgcr8+/-",
+  "assay": "prepulse inhibition of acoustic startle response",
+  "organism_id": "NCBITaxon:10090"
 }

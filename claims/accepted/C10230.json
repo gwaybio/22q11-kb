@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "0b5bce75",
+  "claim_id": "C10230",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Mature Dgcr8+/- mice exhibit deficient prepulse inhibition (PPI) of the acoustic startle response at 90 dB SPL compared to wild-type littermates (24 Dgcr8+/- vs. 29 wild-type mice, P < 0.05), and this PPI deficit is rescued by haloperidol (P < 0.05 at 90 dB SPL).",
+  "claim_text": "Haloperidol (1 \u00b5M) reverses the excitatory synaptic transmission defect at auditory thalamocortical projections in Df(16)1/+ 22q11.2 deletion syndrome model mice, whereas wild-type auditory thalamocortical projections are insensitive to haloperidol.",
   "claim_type": "drug_response",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
@@ -12,7 +12,7 @@
   "source_year": 2014,
   "source_date": "2014-06-06",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Drug",
@@ -20,18 +20,13 @@
       "edge_type": "HAS_SUBJECT"
     },
     {
-      "label": "Phenotype",
-      "identifier": "MP:0009142",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Gene",
-      "identifier": "NCBIGene:94223",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
       "label": "Disease",
       "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002206",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -43,11 +38,11 @@
     "subject": "haloperidol",
     "subject_id": "CHEBI:5613",
     "predicate": "BENEFICIAL_IN_MODELS_OF",
-    "object": "decreased prepulse inhibition",
-    "object_id": "MP:0009142",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923",
     "result_polarity": "positive"
   },
-  "source_quote": "Dgcr8+/− mice were deficient in PPI (24/29 mice, P < 0.05 at 90 dB sound pressure level [SPL]) (Fig. 3D), and this deficit was rescued by haloperidol (P < 0.05 at 90 dB SPL) (Fig. 3D).",
+  "source_quote": "Antipsychotics haloperidol (1 \u00b5M) and clozapine (40 \u00b5M) reversed the synaptic defect of Df(16)1/+ TC connections (Figs. 2, S9). Normalized EPSC data revealed that Df(16)1/+ (but not WT) TC projections are sensitive to antipsychotics (Figs. 2B, S9A).",
   "bel_notation": null,
   "curation_history": [
     {
@@ -59,12 +54,22 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
-  "knowledge_level": "statistical_association",
+  "knowledge_level": "observation",
   "organism": "Mus musculus",
-  "genotype": "Dgcr8+/-",
-  "assay": "prepulse inhibition of acoustic startle response",
-  "organism_id": "NCBITaxon:10090"
+  "genotype": "Df(16)1/+",
+  "tissue": "auditory cortex",
+  "cell_type": "layer 3/4 pyramidal neuron",
+  "assay": "whole-cell patch-clamp electrophysiology",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001393",
+  "cell_type_id": "CL:0000598",
+  "assay_id": "OBI:0002178"
 }
