@@ -10,9 +10,27 @@
   "source_date": "2009-09-15",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx2",
+    "subject_id": "NCBIGene:21385",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "increased retina apoptosis",
+    "object_id": "MP:0030005",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21385",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0030005",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,17 +39,25 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "Tbx2tm1Pa/Tbx2tm1Pa (Tbx2-/-)",
+  "genotype_id": "MGI:3505715",
   "pending_id": "bfbea34f",
   "claim_text": "Homozygous loss of Tbx2 in mouse embryos (Tbx2tm1Pa/Tbx2tm1Pa) significantly increases TUNEL-positive apoptosis in the presumptive neural retina at 9.5 dpc (somite stages 20-24) prior to optic vesicle invagination compared to somite-matched wild-type littermates.",
   "claim_type": "genetic_association",
   "knowledge_level": "statistical_association",
   "source_quote": "A significantly increased level of TUNEL labelling index was detected in the mutant retina compared with somite-matched wild types at 9.5 dpc (Fig. 4A, B, C).",
   "tissue": "presumptive neural retina",
+  "tissue_id": "UBERON:0005425",
   "assay": "TUNEL apoptosis assay on frozen sections",
-  "notes": "Fig. 4A-C; 25 sections from 8 wild-type eyes and 24 sections from 6 mutant eyes at 9.5 dpc (Mann-Whitney test). By 10.5 dpc (ss 30-31), TUNEL apoptosis returns to normal levels (P=0.358, Table 1)."
+  "notes": "Fig. 4A-C; 25 sections from 8 wild-type eyes and 24 sections from 6 mutant eyes at 9.5 dpc (Mann-Whitney test). By 10.5 dpc (ss 30-31), TUNEL apoptosis returns to normal levels (P=0.358, Table 1). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP, UBERON), and MouseMine (MGI:3505715 Tbx2<tm1Pa>): NCBIGene:21385 (mouse Tbx2, NCBITaxon:10090), MP:0030005 (increased retina apoptosis), UBERON:0005425 (presumptive neural retina); assay_id left null (no OBI term for TUNEL assay). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

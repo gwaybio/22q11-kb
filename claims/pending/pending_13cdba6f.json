@@ -10,9 +10,27 @@
   "source_date": "2009-09-15",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx2",
+    "subject_id": "NCBIGene:21385",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "increased cell proliferation",
+    "object_id": "MP:0000351",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21385",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000351",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,17 +39,26 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "Tbx2tm1Pa/Tbx2tm1Pa (Tbx2-/-)",
+  "genotype_id": "MGI:3505715",
   "pending_id": "13cdba6f",
   "claim_text": "Homozygous loss of Tbx2 in mouse embryos (Tbx2tm1Pa/Tbx2tm1Pa) significantly increases the number of phospho-histone H3-positive mitotic cells in the dorsal neural retina at 10.5 dpc (P=0.04) and in the distal optic vesicle presumptive retina at 9.5 dpc, without altering the ventral retinal mitotic index.",
   "claim_type": "genetic_association",
   "knowledge_level": "statistical_association",
   "source_quote": "Significantly more cells were in M-phase in mutants compared to wild-type embryos in the dorsal neural retina (Fig. 3E; P= 0.04). However, there was no difference in the mitotic index of the ventral retina (data not shown).",
   "tissue": "dorsal neural retina",
+  "tissue_id": "UBERON:0003902",
   "assay": "phospho-histone H3 (pH3) immunohistochemistry",
-  "notes": "Fig. 3C-E and Fig. 4E; 14 sections from 6 mutant eyes and 8 sections from 4 wild-type eyes at 10.5 dpc (one-way ANOVA / ANCOVA); 25 mutant and 32 wild-type sections at 9.5 dpc."
+  "assay_id": "OBI:0001986",
+  "notes": "Fig. 3C-E and Fig. 4E; 14 sections from 6 mutant eyes and 8 sections from 4 wild-type eyes at 10.5 dpc (one-way ANOVA / ANCOVA); 25 mutant and 32 wild-type sections at 9.5 dpc. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP, UBERON, OBI), and MouseMine (MGI:3505715 Tbx2<tm1Pa>): NCBIGene:21385 (mouse Tbx2, NCBITaxon:10090), MP:0000351 (increased cell proliferation), UBERON:0003902 (retinal neural layer), OBI:0001986 (immunohistochemistry). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

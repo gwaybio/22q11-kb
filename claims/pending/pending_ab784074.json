@@ -10,9 +10,32 @@
   "source_date": "2009-09-15",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx2",
+    "subject_id": "NCBIGene:21385",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal optic cup morphology",
+    "object_id": "MP:0004269",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21385",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004269",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0010707",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,17 +44,25 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "Tbx2tm1Pa/Tbx2tm1Pa (Tbx2-/-)",
+  "genotype_id": "MGI:3505715",
   "pending_id": "ab784074",
   "claim_text": "Homozygous Tbx2 loss-of-function (Tbx2tm1Pa/Tbx2tm1Pa) in mouse embryos significantly reduces presumptive neural retinal volume at 10.5 dpc (somite stages 33-35; p=0.007) without altering head length (p=0.352), causing ventral retinal hypocellularity and small, abnormally shaped optic cups.",
   "claim_type": "genetic_association",
   "knowledge_level": "statistical_association",
   "source_quote": "Mutant presumptive retinae were significantly smaller in volume than wild-type retinae (p= 0.007; Fig. 2A). By contrast, head length measurements did not differ significantly between mutant and wild-type embryos (p= 0.352, Fig. 2B).",
   "tissue": "presumptive neural retina",
+  "tissue_id": "UBERON:0005425",
   "assay": "vibratome section retinal volume morphometry and whole-mount head length measurement",
-  "notes": "Fig. 2A-C; somite stages 33-35 (10.5 dpc); independent samples t-test. Ventral retina is hypocellular at 10.5 dpc while dorsal retinal cell number is unaffected; full severe small-eye phenotype seen in 8/12 mutant eyes at 12.5 dpc."
+  "notes": "Fig. 2A-C; somite stages 33-35 (10.5 dpc); independent samples t-test. Ventral retina is hypocellular at 10.5 dpc while dorsal retinal cell number is unaffected; full severe small-eye phenotype seen in 8/12 mutant eyes at 12.5 dpc. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP, UBERON), and MouseMine (MGI:3505715 Tbx2<tm1Pa>): NCBIGene:21385 (mouse Tbx2, NCBITaxon:10090), MP:0004269 (abnormal optic cup morphology), MP:0010707 (decreased ventral retina size), UBERON:0005425 (presumptive neural retina); assay_id left null (combined morphometry). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

@@ -12,7 +12,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21385",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14609",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20431",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,17 +37,26 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "Tbx2tm1Pa/Tbx2tm1Pa (Tbx2-/-)",
+  "genotype_id": "MGI:3505715",
   "pending_id": "874ab41a",
   "claim_text": "Homozygous loss of Tbx2 in mouse embryos (Tbx2tm1Pa/Tbx2tm1Pa) upregulates Connexin 43 (Cx43) protein expression in the dorsal, nasal, and temporal retinal pigmented epithelium at 10.5 dpc (112 +/- 24.7 vs 74.3 +/- 28.7 fluorescent intensity units; n=6/6 eyes) while leaving Silver-marked RPE specification intact.",
   "claim_type": "molecular_function",
   "knowledge_level": "observation",
   "source_quote": "However, in mutants the Cx43 expression domain appeared increased in the dorsal, nasal, and temporal RPE, compared to weak or barely detectable labelling in equivalent regions in wild-type eyes (n= 6/6 eyes; wild type = 74.3 +/- 28.7; mutant =112 +/- 24.7 fluorescent intensity units; Fig. 5 G-J).",
   "tissue": "retinal pigmented epithelium",
+  "tissue_id": "UBERON:0001782",
   "assay": "Connexin43 immunohistochemistry with ImageJ fluorescence quantification",
-  "notes": "Fig. 5G-J; blinded ImageJ quantification on sections from age-matched wild-type (n=2) and mutant (n=3) embryos (n=6/6 eyes). Silver expression remains restricted to RPE (Fig. 5E-F)."
+  "assay_id": "OBI:0001986",
+  "notes": "Fig. 5G-J; blinded ImageJ quantification on sections from age-matched wild-type (n=2) and mutant (n=3) embryos (n=6/6 eyes). Silver expression remains restricted to RPE (Fig. 5E-F). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (UBERON, OBI), and MouseMine (MGI:3505715 Tbx2<tm1Pa>): NCBIGene:21385 (mouse Tbx2, NCBITaxon:10090), NCBIGene:14609 (mouse Gja1/Cx43, NCBITaxon:10090), NCBIGene:20431 (mouse Pmel/Silver, NCBITaxon:10090), UBERON:0001782 (pigmented layer of retina), OBI:0001986 (immunohistochemistry). Claim-only (semantic_triple: null, DESIGN.md A7): comparative protein abundance/expression change upon Tbx2 knockout (INHIBITS is activity-specific). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

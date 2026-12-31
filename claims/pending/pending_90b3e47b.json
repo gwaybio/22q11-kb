@@ -12,7 +12,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21385",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13078",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,17 +32,25 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "Tbx2tm1Pa/Tbx2tm1Pa (Tbx2-/-)",
+  "genotype_id": "MGI:3505715",
   "pending_id": "90b3e47b",
   "claim_text": "Homozygous loss of Tbx2 in mouse embryos (Tbx2tm1Pa/Tbx2tm1Pa) expands the dorsal-most neural retinal expression domain of the retinoic acid-synthesizing enzyme Cyp1b1 at 10.5-11.5 dpc compared to stage-matched wild-type littermates (n=5/6 eyes).",
   "claim_type": "molecular_function",
   "knowledge_level": "observation",
   "source_quote": "Furthermore, the expression of Cyp1b1 in the dorsal-most region of the neural retina appeared expanded as compared with stage-matched wild-type littermates (n= 5/6 eyes; Fig. 6Q, R).",
   "tissue": "dorsal neural retina",
+  "tissue_id": "UBERON:0003902",
   "assay": "whole mount in situ hybridisation",
-  "notes": "Fig. 6Q-R; Cyp1b1 synthesizes all-trans-retinal and all-trans-retinoic acid independently of RALDH1-3."
+  "notes": "Fig. 6Q-R; Cyp1b1 synthesizes all-trans-retinal and all-trans-retinoic acid independently of RALDH1-3. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (UBERON), and MouseMine (MGI:3505715 Tbx2<tm1Pa>): NCBIGene:21385 (mouse Tbx2), NCBIGene:13078 (mouse Cyp1b1), both NCBITaxon:10090; UBERON:0003902 (retinal neural layer); assay_id left null (colorimetric whole-mount ISH lacks exact OBI term). Claim-only (semantic_triple: null, DESIGN.md A7): gene expression domain expansion in knockout (INHIBITS requires Protein->Protein/Pathway activity). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

@@ -12,7 +12,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21385",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13642",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21388",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,17 +37,25 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "Tbx2tm1Pa/Tbx2tm1Pa (Tbx2-/-)",
+  "genotype_id": "MGI:3505715",
   "pending_id": "4e133549",
   "claim_text": "Homozygous loss of Tbx2 in mouse embryos (Tbx2tm1Pa/Tbx2tm1Pa) expands the dorsal optic cup expression domain of ephrinB2 (Efnb2) at 10.5-11.5 dpc compared to somite-matched wild-type littermates (n=5/6 eyes), indicating Tbx2 normally restricts Efnb2 expression independently of Tbx5.",
   "claim_type": "molecular_function",
   "knowledge_level": "observation",
   "source_quote": "In contrast to the reduction in Tbx5 expression dorsally, ephrinB2 appeared expanded to cover a wider region of the dorsal optic cup (n= 5/6 eyes; Fig. 6O, P).",
   "tissue": "dorsal optic cup",
+  "tissue_id": "UBERON:0016854",
   "assay": "whole mount in situ hybridisation",
-  "notes": "Fig. 6O-P; Efnb2 expands ventrally within the dorsal optic cup despite reduced Tbx5 expression."
+  "notes": "Fig. 6O-P; Efnb2 expands ventrally within the dorsal optic cup despite reduced Tbx5 expression. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (UBERON), and MouseMine (MGI:3505715 Tbx2<tm1Pa>): NCBIGene:21385 (mouse Tbx2), NCBIGene:13642 (mouse Efnb2), NCBIGene:21388 (mouse Tbx5), all NCBITaxon:10090; UBERON:0016854 (dorsal part of optic cup); assay_id left null (colorimetric whole-mount ISH lacks exact OBI term). Claim-only (semantic_triple: null, DESIGN.md A7): gene expression domain expansion in knockout (INHIBITS requires Protein->Protein/Pathway activity). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

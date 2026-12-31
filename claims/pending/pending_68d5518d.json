@@ -12,7 +12,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21385",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14170",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,18 +32,27 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "Tbx2tm1Pa/Tbx2tm1Pa (Tbx2-/-)",
+  "genotype_id": "MGI:3505715",
   "pending_id": "68d5518d",
   "claim_text": "In Tbx2 homozygous mutant (Tbx2tm1Pa/Tbx2tm1Pa) mouse optic cups at somite stage 35 (10.5 dpc) after invagination, central retinal progenitor expression of Fgf15 is lost in 4/6 eyes and weakly expressed in 2/6 eyes, whereas early optic vesicle Fgf15 induction is normal.",
   "claim_type": "molecular_function",
   "knowledge_level": "observation",
   "source_quote": "In the Tbx2 mutants we found that at early optic vesicle stage, Fgf15 was correctly expressed (data not shown), whereas after invagination at ss 35, Fgf15 expression was absent in 4/6 mutant retina and weakly expressed in the other two (n= 4/6 eyes; Fig. 5A, B and data not shown).",
   "tissue": "neural retina",
+  "tissue_id": "UBERON:0003902",
   "cell_type": "retinal progenitor cell",
+  "cell_type_id": "CL:0002672",
   "assay": "whole mount in situ hybridisation",
-  "notes": "Fig. 5A-B; demonstrates that Tbx2 is required to maintain Fgf15 expression in proliferating central retinal progenitor cells after optic vesicle invagination."
+  "notes": "Fig. 5A-B; demonstrates that Tbx2 is required to maintain Fgf15 expression in proliferating central retinal progenitor cells after optic vesicle invagination. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (UBERON, CL), and MouseMine (MGI:3505715 Tbx2<tm1Pa>): NCBIGene:21385 (mouse Tbx2, NCBITaxon:10090), NCBIGene:14170 (mouse Fgf15, NCBITaxon:10090), UBERON:0003902 (retinal neural layer), CL:0002672 (retinal progenitor cell); assay_id left null (colorimetric whole-mount ISH lacks exact OBI term). Claim-only (semantic_triple: null, DESIGN.md A7): gene expression loss in knockout (ACTIVATES/INHIBITS require Protein->Protein/Pathway activity). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

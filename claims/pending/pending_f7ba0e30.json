@@ -10,9 +10,37 @@
   "source_date": "2009-09-15",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx2",
+    "subject_id": "NCBIGene:21385",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal retinal ganglion cell axon guidance",
+    "object_id": "MP:0014750",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21385",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0014750",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001333",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008259",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,18 +49,27 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "Tbx2tm1Pa/Tbx2tm1Pa (Tbx2-/-)",
+  "genotype_id": "MGI:3505715",
   "pending_id": "f7ba0e30",
   "claim_text": "In Tbx2 homozygous mutant (Tbx2tm1Pa/Tbx2tm1Pa) mouse embryos at 12.5 dpc, retinal ganglion cell (RGC) axons are severely disorganized, misproject into the vitreous chamber, and fail to exit the poorly defined optic disc to form an optic nerve (n=4 eyes), while RGC and amacrine/horizontal cell differentiation onset is preserved.",
   "claim_type": "genetic_association",
   "knowledge_level": "observation",
   "source_quote": "In comparison to the neat layer of RGC axons in wild-type retinae, axons were extremely disorganised in mutant retinae, where the majority appeared to project into the vitreous chamber rather than follow the vitreal surface towards the optic nerve head (Fig. 7C-F).",
   "tissue": "neural retina",
+  "tissue_id": "UBERON:0003902",
   "cell_type": "retinal ganglion cell",
+  "cell_type_id": "CL:0000740",
   "assay": "RMO270 and VC1.1 immunohistochemistry and H&E histology",
-  "notes": "Fig. 1M-N and Fig. 7A-L; n=4 mutant eyes for RMO270 and n=4 for VC1.1 at 12.5 dpc; RGC differentiation onset and VC1.1 amacrine/horizontal precursor labelling are normal."
+  "notes": "Fig. 1M-N and Fig. 7A-L; n=4 mutant eyes for RMO270 and n=4 for VC1.1 at 12.5 dpc; RGC differentiation onset and VC1.1 amacrine/horizontal precursor labelling are normal. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP, UBERON, CL), and MouseMine (MGI:3505715 Tbx2<tm1Pa>): NCBIGene:21385 (mouse Tbx2, NCBITaxon:10090), MP:0014750 (abnormal retinal ganglion cell axon guidance), MP:0001333 (absent optic nerve), MP:0008259 (abnormal optic disk morphology), UBERON:0003902 (retinal neural layer), CL:0000740 (retinal ganglion cell); assay_id left null (combined IHC and H&E histology). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
