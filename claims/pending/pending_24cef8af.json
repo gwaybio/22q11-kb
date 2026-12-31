@@ -14,9 +14,32 @@
   "source_tier": "primary",
   "source_quote": "In our 2 years of screening, 9 infants, or 5% of the expected number of births with DiGeorge/22q11 deletion, were identified to have <1,500 T cells/μL. While our TCL cutoff is somewhat arbitrary, this is the first unbiased estimate of T lymphopenia of this degree in this condition.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Decreased total T cell count",
+    "object_id": "HP:0005403",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005403",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -25,15 +48,23 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "T cell",
+  "cell_type_id": "CL:0000084",
   "tissue": "blood",
+  "tissue_id": "UBERON:0000178",
   "assay": "TREC qPCR newborn screening and flow cytometry",
-  "notes": "Expected births estimated from published ~1/5,000 birth prevalence (~100 California births/year, ~200 over 2 years). The 9 cases comprise 8 partial DiGeorge syndrome with 22q11.2 interstitial deletion and 1 complete DiGeorge syndrome.",
+  "notes": "Expected births estimated from published ~1/5,000 birth prevalence (~100 California births/year, ~200 over 2 years). The 9 cases comprise 8 partial DiGeorge syndrome with 22q11.2 interstitial deletion and 1 complete DiGeorge syndrome. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO/CL/UBERON): MONDO:0018923 (22q11.2 deletion syndrome, project anchor), MONDO:0008564 (DiGeorge syndrome), HP:0005403 (Decreased total T cell count); context NCBITaxon:9606, CL:0000084 (T cell), UBERON:0000178 (blood); composite assay left ungrounded; RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }
