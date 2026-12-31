@@ -10,7 +10,23 @@
   "source_tier": "primary",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0071514",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,18 +35,23 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
-  "genotype_id": null,
+  "tissue_id": "UBERON:0000955",
+  "genotype_id": "MGI:3702642",
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0000911",
   "variant": null,
   "pending_id": "6a52083f",
   "claim_text": "In postnatal day 0 (P0) whole brain of heterozygous LgDel/+ mice modeling 22q11.2 deletion syndrome, Tbx1 mRNA expression is approximately 50% of wild-type littermate levels with no statistically significant difference between maternally and paternally inherited deletions, indicating biallelic expression without imprinting.",
@@ -43,5 +64,5 @@
   "tissue": "brain",
   "genotype": "LgDel/+",
   "assay": "quantitative real-time RT-PCR",
-  "notes": "n=4 maternally deleted, n=4 paternally deleted, n=8 matched wild-type C57BL/6 littermate controls, measured in triplicate relative to Gapdh; Mann-Whitney U test Z > 0.1. Tbx1 had 0 coding SNPs across 1,514 bp sequenced between ICR and Mus spretus, requiring qPCR in LgDel/+ mice."
+  "notes": "n=4 maternally deleted, n=4 paternally deleted, n=8 matched wild-type C57BL/6 littermate controls, measured in triplicate relative to Gapdh; Mann-Whitney U test Z > 0.1. Tbx1 had 0 coding SNPs across 1,514 bp sequenced between ICR and Mus spretus, requiring qPCR in LgDel/+ mice. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090) and MGI/OBI: NCBIGene:21380 (mouse Tbx1), MONDO:0018923 (22q11.2 deletion syndrome), GO:0071514 (genomic imprinting); context NCBITaxon:10090 (Mus musculus), UBERON:0000955 (brain), MGI:3702642 (Del(16Dgcr2-Hira)1Rak, LgDel), OBI:0000911 (real time reverse-transcription polymerase chain reaction assay). Claim-only (semantic_triple: null, DESIGN.md A7): biallelic mRNA expression / null parent-of-origin difference in LgDel/+ brain. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
