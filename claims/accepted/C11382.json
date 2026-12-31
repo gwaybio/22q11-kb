@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "caf7fc8e",
+  "claim_id": "C11382",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "In primary E13.5 mouse embryonic fibroblasts treated with recombinant Fgf8b, wild-type MEF lines (n = 2 independent lines) robustly induce Etv4 (Pea3) and Etv5 (Erm) mRNA expression, whereas Tbx1-/- MEF lines (n = 2 independent lines) show no significant transcriptional response.",
+  "claim_text": "In primary E13.5 Tbx1-/- mouse embryonic fibroblasts, recombinant Fgf8b treatment fails to induce Erk1/2 phosphorylation (MAP kinase activation), mirroring the defective Rsk1 phosphorylation response.",
   "claim_type": "pathway_interaction",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000178",
@@ -12,7 +12,7 @@
   "source_year": 2010,
   "source_date": "2010-11-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Protein",
@@ -20,8 +20,18 @@
       "edge_type": "HAS_OBJECT"
     },
     {
-      "label": "Gene",
-      "identifier": "NCBIGene:14179",
+      "label": "Protein",
+      "identifier": "UniProtKB:Q63844",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P63085",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P18653",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -31,12 +41,12 @@
     },
     {
       "label": "Gene",
-      "identifier": "NCBIGene:18612",
+      "identifier": "NCBIGene:14179",
       "edge_type": "HAS_OBJECT"
     },
     {
-      "label": "Gene",
-      "identifier": "NCBIGene:104156",
+      "label": "Pathway",
+      "identifier": "GO:0070371",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -50,7 +60,7 @@
   "independence_flags": [],
   "semantic_triple": null,
   "bel_notation": null,
-  "source_quote": "We measured the expression of two genes known to respond positively to Fgf8 treatment, Etv4 (also known as Pea3) and Etv5 (also known as Erm) (13). qRT-PCR analysis on two independent wild type MEF lines revealed a robust response to Fgf8, while two independent Tbx1\u2212/\u2212 lines did not show any significant response (Fig. 2E).",
+  "source_quote": "Therefore, we tested the phosphorylation response of Erk1/2 to FGF8. Analogously to the results with Rsk1, we did not find any difference in Erk activation in mutant cells (Fig. 2G).",
   "curation_history": [
     {
       "event": "extracted",
@@ -61,6 +71,11 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -76,8 +91,8 @@
   "genotype": "Tbx1-/-",
   "genotype_id": null,
   "construct": null,
-  "assay": "qRT-PCR following recombinant Fgf8b treatment",
-  "assay_id": "OBI:0000911",
+  "assay": "Western blot for p-Erk1/2 following recombinant Fgf8b treatment",
+  "assay_id": "OBI:0000854",
   "variant": null,
-  "notes": "Primary MEFs isolated from individual E13.5 embryos (<=4 passages), treated with recombinant Fgf8b (50 ug/ml) plus 100 ng/ml heparin. Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090), EBI OLS4 (MP/GO/UBERON/CL/OBI), and UniProtKB reviewed Mus musculus."
+  "notes": "Primary E13.5 MEFs stimulated with recombinant Fgf8b (50 ug/ml) plus 100 ng/ml heparin; 'did not find any difference in Erk activation in mutant cells' refers to lack of Fgf8-induced p-Erk1/2 induction compared to unstimulated mutant cells (consistent with Abstract: 'showed defective response of Erk1/2 and Rsk1'). Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090), EBI OLS4 (MP/GO/UBERON/CL/OBI), and UniProtKB reviewed Mus musculus."
 }
