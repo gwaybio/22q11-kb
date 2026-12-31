@@ -8,7 +8,18 @@
   "source_date": "2007-04-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007131",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +30,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "565d5945",
   "claim_text": "HapMap linkage disequilibrium hotspot modeling (PHASE v2.1.1, 2074 SNPs in 60 unrelated CEU individuals) predicts that LCR22-2, LCR22-3A, and LCR22-4—but not LCR22-5 or LCR22-6—contain the main recombination hotspot in their respective 800 kb windows, with LCR22-2 exhibiting the highest hotspot intensity (lambda = 298, log Bayes Factor = 3).",
   "claim_type": "genetic_association",
@@ -31,5 +48,5 @@
   "knowledge_level": "statistical_association",
   "assay": "HapMap SNP linkage disequilibrium recombination hotspot modeling (PHASE v2.1.1)",
   "source_quote": "The program predicts LCR22-2, LCR22-3A and LCR22-4 to contain the main recombination hotspot of their 800 kb window (Table 2), but not LCR22-5 and LCR22-6. LCR22-2 is again the one with the highest recombination intensity (λ = 298; 298 times the background recombination of the window that contains LCR22-2) and likelihood (logBF = 3).",
-  "notes": "Population-based historical recombination LD map from HapMap CEU unrelated parents (n=60, 2074 SNPs across 22q11.2) using PHASE v2.1.1 -MR1 simple hotspot model."
+  "notes": "Population-based historical recombination LD map from HapMap CEU unrelated parents (n=60, 2074 SNPs across 22q11.2) using PHASE v2.1.1 -MR1 simple hotspot model. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome, project anchor), GO:0007131 (reciprocal meiotic recombination); context NCBITaxon:9606 (Homo sapiens), assay_id left null (no exact OBI term). Claim-only (semantic_triple: null per DESIGN.md A7): LD-based recombination hotspot modeling across LCR22 windows; RTX-KG2 triple check N/A."
 }

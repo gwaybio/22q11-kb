@@ -8,7 +8,23 @@
   "source_date": "2007-04-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0035825",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007131",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +35,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "4698aef1",
   "claim_text": "In a three-generation family with a 22q11.2 deletion syndrome proband carrying a 3 Mb LCR22-2-to-LCR22-4 deletion, a grandmaternal female allelic homologous recombination event within LCR22-2 occurred without pathological effect, and in the next generation the same chromosome underwent maternal interchromosomal NAHR causing the 3 Mb 22q11.2 deletion.",
   "claim_type": "genetic_association",
@@ -31,5 +53,5 @@
   "knowledge_level": "observation",
   "assay": "three-generation pedigree microsatellite haplotype analysis",
   "source_quote": "In one of these families, we found a grand-maternal AHR event within LCR22-2 that had no pathological consequences. In the next generation, the same chromosome involved in this AHR event participated in a NAHR event causing a 3 Mb deletion (pink haplotype in Figure. 6). Moreover, both events were the product of female recombination.",
-  "notes": "Single-family three-generation pedigree observation (Figure 6) showing sequential female AHR and NAHR on the same chromosome within LCR22-2."
+  "notes": "Single-family three-generation pedigree observation (Figure 6) showing sequential female AHR and NAHR on the same chromosome within LCR22-2. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome, project anchor), GO:0035825 (homologous recombination), GO:0007131 (reciprocal meiotic recombination); context NCBITaxon:9606 (Homo sapiens), assay_id left null (no exact OBI term). Claim-only (semantic_triple: null per DESIGN.md A7): single-family pedigree observation of sequential AHR and NAHR; RTX-KG2 triple check N/A."
 }

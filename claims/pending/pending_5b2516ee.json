@@ -8,7 +8,23 @@
   "source_date": "2007-04-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007131",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0035825",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +35,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "5b2516ee",
   "claim_text": "Pedigree recombination analysis of 22q11.2 shows that LCR22-2 (LCR22-A) has the highest allelic homologous recombination rate among all LCR22s at 4.54 cM/Mb (95% CI: 2.35-9.7), followed by LCR22-3a at 2.76 cM/Mb (95% CI: 1.35-5.2) and LCR22-4 at 1.91 cM/Mb (95% CI: 1.15-6.0), whereas no AHR events are detected within LCR22-5 or LCR22-6.",
   "claim_type": "genetic_association",
@@ -31,5 +53,5 @@
   "knowledge_level": "observation",
   "assay": "pedigree-based microsatellite linkage mapping",
   "source_quote": "Pedigree recombination analysis shows that LCR22-2 displays the highest recombination rates of all the LCR22s: 4, 54 cM/Mb (CI: 2, 35-9, 7 cM/Mb); LCR22-3a, shows a recombination rate of 2,76 cM/Mb (CI: 1, 35-5, 2 cM/Mb) and LCR22-4 of 1,91 cM/Mb (CI: 1, 15-6, 0 cM/Mb). No recombination events were localized within LCR22-5 or LCR22-6.",
-  "notes": "Calculated from pooled Spanish and CEPH pedigree data (440 informative meioses) using polymorphic microsatellite markers flanking each LCR22."
+  "notes": "Calculated from pooled Spanish and CEPH pedigree data (440 informative meioses) using polymorphic microsatellite markers flanking each LCR22. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome, project anchor), GO:0007131 (reciprocal meiotic recombination), GO:0035825 (homologous recombination); context NCBITaxon:9606 (Homo sapiens), assay_id left null (no exact OBI term). Claim-only (semantic_triple: null per DESIGN.md A7): quantitative recombination rates across non-coding LCR22 segmental duplications; RTX-KG2 triple check N/A."
 }

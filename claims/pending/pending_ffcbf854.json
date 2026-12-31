@@ -8,7 +8,23 @@
   "source_date": "2007-04-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007131",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0035825",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +35,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "ffcbf854",
   "claim_text": "In pooled human pedigree analysis (440 informative meioses, 60 crossovers), the sex-averaged allelic homologous recombination rate is 2.1 cM/Mb (95% CI: 1.6-2.76) across 6.58 Mb of 22q11.2 and 2.6 cM/Mb (95% CI: 1.8-4.4) across the 3 Mb typically deleted region (female 4.0 cM/Mb, male 2.0 cM/Mb), neither of which is below chromosome 22 averages.",
   "claim_type": "genetic_association",
@@ -31,5 +53,5 @@
   "knowledge_level": "observation",
   "assay": "pedigree-based microsatellite linkage mapping",
   "source_quote": "Based on these data the sex-averaged recombination rate for the analyzed region (6. 58 Mb, positions 16233835-2281304) is of 2.1 cM/Mb (95% confidence intervals (CI): 1.6–2.76). If we concentrate on the 3 Mb TDR, the sex-averaged recombination rate increases to 2.6 cM/Mb (CI: 1.8–4.4). On the other hand, sex-specific female and male rates in the 6.5 Mb 22q11.2 region are 2.9 cM/Mb (CI: 1.9–4.5) and 1.4 cM/Mb (CI: 0.7–2.5), respectively. In the TDR sex-specific rates increase to 4.0 cM/Mb (CI: 2.2–6.9) in females and 2.0 cM/Mb (CI: 0.9–4.2), in males. Neither 22q11.2 recombination rates, nor those of the 3 Mb TDR included in the larger 6, 58 Mb region, differ significantly from chromosome 22 averages described in previous studies [27,28].",
-  "notes": "Pooled 14 Spanish families (204 meioses) and 20 CEPH families (236 meioses); refutes the hypothesis that 22q11.2 NAHR is explained solely by low regional AHR rates. Note minor paper typo in coordinate '2281304' (for 22813040) preserved verbatim in source_quote."
+  "notes": "Pooled 14 Spanish families (204 meioses) and 20 CEPH families (236 meioses); refutes the hypothesis that 22q11.2 NAHR is explained solely by low regional AHR rates. Note minor paper typo in coordinate '2281304' (for 22813040) preserved verbatim in source_quote. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome, project anchor), GO:0007131 (reciprocal meiotic recombination), GO:0035825 (homologous recombination); context NCBITaxon:9606 (Homo sapiens), assay_id left null (no exact OBI term). Claim-only (semantic_triple: null per DESIGN.md A7): quantitative regional recombination rate measurement and null difference from chromosome 22 averages; RTX-KG2 triple check N/A."
 }
