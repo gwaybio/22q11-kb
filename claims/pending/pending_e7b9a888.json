@@ -7,11 +7,59 @@
   "source_year": 2008,
   "source_date": "2008-02-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:652",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000528",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000589",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000510",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001338",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010442",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001159",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011003",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "BMP4",
+    "subject_id": "NCBIGene:652",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Anophthalmia",
+    "object_id": "HP:0000528",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "bel_notation": null,
   "curation_history": [
@@ -19,6 +67,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,11 +82,12 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "direct sequencing",
   "variant": {
     "text": "c.226del2",
     "reference_sequence": "ENST00000245451"
   },
   "source_quote": "He had a c.226del2, p.S76fs104X mutation within the N-terminal region of the TGF-β1 propeptide domain. This is predicted to truncate the protein at amino acid 104, excluding the functional C-terminal region of the TGF-β1 propeptide (amino acids 41–276) and TGF-β1 domains (amino acids 308–408).",
-  "notes": "Extracted from PMC2427285 full text (issue #924). Case 3 family; Ensembl transcript ENST00000245451 reported in Methods; Table 3 writes c.226del2AG (p.S76fs104X)."
+  "notes": "Extracted from PMC2427285 full text (issue #924). Case 3 family; Ensembl transcript ENST00000245451 reported in Methods; Table 3 writes c.226del2AG (p.S76fs104X). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (NCBITaxon:9606) and JAX HPO; primary triple NCBIGene:652 GENE_ASSOCIATED_WITH_CONDITION HP:0000528 with co-segregating phenotypes in related_nodes. VariantValidator normalize-variant refused unversioned Ensembl ID ENST00000245451 (left untouched). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
