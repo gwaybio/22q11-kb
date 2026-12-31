@@ -628,3 +628,4 @@
 | Chaisson 2019 | 30992455 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Dittwald 2013 | 23657883 | 4 | 2026-12-30 | 190cb4de, 6b03d356, ea6aeff5, f36eb095 |
 | Baker 2012 | 22070653 | 3 | 2026-12-30 | c12a2964,2f4446a7,77049af5 |
+| Nuttle 2014 | 24874815 | 0 | 2026-12-30 | out of scope (0 claims) |
