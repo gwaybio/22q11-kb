@@ -7,11 +7,31 @@
   "source_year": 2004,
   "source_date": "2004-05-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20423",
+      "name": "Shh",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033353",
+      "name": "Abnormal blood vessel morphology",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Shh",
+    "subject_id": "NCBIGene:20423",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Abnormal blood vessel morphology",
+    "object_id": "HP:0033353",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "bel_notation": null,
   "curation_history": [
@@ -19,6 +39,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +58,6 @@
   "tissue": "thyroid gland and adjacent blood vessels",
   "genotype": "Shh-/-",
   "assay": "immunofluorescence staining for E-cadherin, thyroglobulin, and TTF-1 on serial transversal cryosections at 17.5 dpc",
-  "notes": "Fig. 2G-H and Fig. 3; authors discuss parallels to DiGeorge syndrome / Tbx1-deficient vascular anomalies and thyroid hemiagenesis."
+  "notes": "Fig. 2G-H and Fig. 3; authors discuss parallels to DiGeorge syndrome / Tbx1-deficient vascular anomalies and thyroid hemiagenesis. Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (taxon NCBITaxon:10090 for mouse genes; HP).",
+  "organism_id": "NCBITaxon:10090"
 }

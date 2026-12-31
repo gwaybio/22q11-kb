@@ -7,11 +7,37 @@
   "source_year": 2004,
   "source_date": "2004-05-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20423",
+      "name": "Shh",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0019860",
+      "name": "thyroid hemiagenesis",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000681",
+      "name": "abnormal thyroid gland morphology",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Shh",
+    "subject_id": "NCBIGene:20423",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "thyroid hemiagenesis",
+    "object_id": "MONDO:0019860",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "bel_notation": null,
   "curation_history": [
@@ -19,6 +45,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +64,7 @@
   "tissue": "thyroid gland",
   "genotype": "Shh-/-",
   "assay": "immunofluorescence staining for E-cadherin and thyroglobulin on serial transversal cryosections at 15.5 and 17.5 dpc",
-  "notes": "Fig. 2C, G; size of the lateralized unilateral thyroid mass at 17.5 dpc was similar to a single lobe in wild-type mice."
+  "notes": "Fig. 2C, G; size of the lateralized unilateral thyroid mass at 17.5 dpc was similar to a single lobe in wild-type mice. Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (taxon NCBITaxon:10090 for mouse genes; MONDO/MP).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002046"
 }

@@ -7,11 +7,55 @@
   "source_year": 2004,
   "source_date": "2004-05-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20423",
+      "name": "Shh",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0013233",
+      "name": "ectopic thyroid gland",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0019854",
+      "name": "thyroid ectopia",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21869",
+      "name": "Nkx2-1",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:110805",
+      "name": "Foxe1",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21819",
+      "name": "Tg",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Shh",
+    "subject_id": "NCBIGene:20423",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "ectopic thyroid gland",
+    "object_id": "MP:0013233",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "bel_notation": null,
   "curation_history": [
@@ -19,6 +63,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +83,7 @@
   "tissue": "pharyngotracheal epithelium and adjacent mesenchyme",
   "genotype": "Shh-/-",
   "assay": "immunofluorescence staining for TTF-1, TTF-2, and thyroglobulin on serial sagittal and transversal cryosections at 15.5 and 17.5 dpc",
-  "notes": "Fig. 4A-H; ectopic buds also frequently formed small follicle-like structures and occasionally protruded into the presumptive tracheal lumen."
+  "notes": "Fig. 4A-H; ectopic buds also frequently formed small follicle-like structures and occasionally protruded into the presumptive tracheal lumen. Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (taxon NCBITaxon:10090 for mouse genes; MP/MONDO/CL).",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0002258"
 }
