@@ -10,17 +10,60 @@
   "source_date": "2007-03-09",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P42582",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0030509",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12156",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12159",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12162",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17125",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Nkx2-5",
+    "subject_id": "UniProtKB:P42582",
+    "predicate": "INHIBITS",
+    "object": "BMP signaling pathway",
+    "object_id": "GO:0030509",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,10 +72,12 @@
   "claim_type": "pathway_interaction",
   "knowledge_level": "observation",
   "claim_text": "In Nkx2-5 null (Nkx2-5 gfp/gfp) mouse embryos, Bmp2 mRNA is upregulated 3-6-fold in FACS-purified Nkx2-5-GFP+ cells (while Bmp4 and Bmp7 are unchanged), leading to elevated phospho-Smad1/5/8 signaling in precardiac mesoderm (E7.75), fusing heart tube, SHF, anterior foregut/visceral endoderm, and neural ectoderm (E8.0-E9.5).",
-  "source_quote": "Bmp2 and Fgf10 mRNAs were elevated in mutant FACS-purified Nkx2-5- GFP + cells by microarray and qRT-PCR (3\u20136 fold and 2\u201315 fold, respectively; Supp. Fig. S1A,B ). By ISH, Bmp2 mRNA was elevated in mutants in the cardiac crescent (E8.0; Fig. 5A\u2013C ) and then at the pericardial/myocardial boundaries at the poles of the heart tube (E8.5; Fig. 5D ).",
+  "source_quote": "Bmp2 and Fgf10 mRNAs were elevated in mutant FACS-purified Nkx2-5- GFP + cells by microarray and qRT-PCR (3–6 fold and 2–15 fold, respectively; Supp. Fig. S1A,B ). By ISH, Bmp2 mRNA was elevated in mutants in the cardiac crescent (E8.0; Fig. 5A–C ) and then at the pericardial/myocardial boundaries at the poles of the heart tube (E8.5; Fig. 5D ).",
   "tissue": "cardiac crescent, heart tube, second heart field, anterior foregut endoderm, neural ectoderm",
   "cell_type": "cardiac progenitor cell",
   "genotype": "Nkx2-5 gfp/gfp",
   "assay": "microarray, qRT-PCR, whole-mount in situ hybridization, and phospho-Smad1/5/8 immunohistochemistry",
-  "notes": "Fig. 5A-I, Supp. Fig. S1A,B. Expression of Bmp inhibitors Cer1, Dan, and noggin was not altered."
+  "notes": "Fig. 5A-I, Supp. Fig. S1A,B. Expression of Bmp inhibitors Cer1, Dan, and noggin was not altered. Grounded 2026-12-30 via SRI Name Resolver (taxon NCBITaxon:10090 for mouse genes), SRI Node Normalizer (khepri.core.batch_ground), and UniProtKB; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: UniProtKB:P42582 (mouse Nkx2-5 protein; normalizes to NCBIGene:18091, kept as Protein for INHIBITS domain) INHIBITS GO:0030509 (BMP signaling pathway). Other entities: NCBIGene:12156 (Bmp2), NCBIGene:12159 (Bmp4), NCBIGene:12162 (Bmp7), NCBIGene:17125 (Smad1).",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0002664"
 }
