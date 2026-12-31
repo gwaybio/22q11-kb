@@ -8,7 +8,38 @@
   "source_date": "2017-06-28",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012443",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001273",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +51,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -29,8 +65,10 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
-  "source_quote": "There were no significant main effects of scanner location, but significant effects of group were found for total intracranial volume ( F (2,137) = 7.12, p = 0.001), total gray matter volume ( F (2,136) = 5.43, p = 0.005), cortical white matter volume ( F (2,136) = 11.88, p = 1.76e-5), total cortical SA ( F (2,137) = 35.37, p = 4.1e-13), mean CT ( F (2,137) = 4.60, p = 0.01), and the corpus callosum ( F (2,136) = 7.32, p = 9.6e-4; Fig. 2 A–F ). Effects of gene dosage appeared generally proportional in magnitude relative to controls for callosal volume and cortical thickness, although for total intracranial, gray and white matter volume and SA, the percentage reduction in deletion carriers was more substantial than the relative increase seen in duplication carriers ( Table 2 ; Fig. 2 ).",
+  "source_quote": "There were no significant main effects of scanner location, but significant effects of group were found for total intracranial volume ( F (2,137) = 7.12, p = 0.001), total gray matter volume ( F (2,136) = 5.43, p = 0.005), cortical white matter volume ( F (2,136) = 11.88, p = 1.76e-5), total cortical SA ( F (2,137) = 35.37, p = 4.1e-13), mean CT ( F (2,137) = 4.60, p = 0.01), and the corpus callosum ( F (2,136) = 7.32, p = 9.6e-4; Fig. 2 A\u2013F ). Effects of gene dosage appeared generally proportional in magnitude relative to controls for callosal volume and cortical thickness, although for total intracranial, gray and white matter volume and SA, the percentage reduction in deletion carriers was more substantial than the relative increase seen in duplication carriers ( Table 2 ; Fig. 2 ).",
   "tissue": "brain",
   "assay": "3T T1-weighted structural MRI with FreeSurfer v5.3.0 morphometry",
-  "notes": "Table 2: relative to controls, 22q-del vs 22q-dup % differences were corpus callosum +7.6% vs -8.3%, cortical WM -5.7% vs -0.9%, total GM -3.7% vs +0.6%, mean CT +1.5% vs -1.1%, total ICV -4.9% vs +0.7%, total SA -11.1% vs +2.9%."
+  "notes": "Table 2: relative to controls, 22q-del vs 22q-dup % differences were corpus callosum +7.6% vs -8.3%, cortical WM -5.7% vs -0.9%, total GM -3.7% vs +0.6%, mean CT +1.5% vs -1.1%, total ICV -4.9% vs +0.7%, total SA -11.1% vs +2.9%. Grounding via SRI Name Resolver + Node Normalizer (2026-12-30); claim-only (semantic_triple: null per DESIGN.md A7). Quantitative multi-metric global MRI ANCOVA across 3 cohorts.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000955"
 }

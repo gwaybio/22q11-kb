@@ -8,7 +8,23 @@
   "source_date": "2017-06-28",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -32,5 +53,7 @@
   "source_quote": "Post hoc pairwise t tests revealed that, compared with controls, 22q-del showed significantly greater thickness in 8 ROIs and significantly lower thickness in 1 ROI. In contrast, 22q-dup carriers had significantly lower CT relative to controls, specifically in 3 lateral frontal and parietal ROIs: the left caudal and superior frontal gyrus, and the right precuneus ( Table 3 ).",
   "tissue": "cerebral cortex",
   "assay": "3T T1-weighted structural MRI with FreeSurfer v5.3.0 Desikan atlas cortical thickness analysis",
-  "notes": "In Table 3, the 3 FDR-significant 22q-dup vs control ROIs are left caudal middle frontal gyrus (F=18.2), left superior frontal gyrus (F=14.7), and right precuneus (F=11.3); the single ROI with lower thickness in 22q-del vs controls is left parahippocampal gyrus (F=13.0)."
+  "notes": "In Table 3, the 3 FDR-significant 22q-dup vs control ROIs are left caudal middle frontal gyrus (F=18.2), left superior frontal gyrus (F=14.7), and right precuneus (F=11.3); the single ROI with lower thickness in 22q-del vs controls is left parahippocampal gyrus (F=13.0). Grounding via SRI Name Resolver + Node Normalizer (2026-12-30); claim-only (semantic_triple: null per DESIGN.md A7). Quantitative regional cortical thickness comparisons across 20 ROIs.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000956"
 }

@@ -8,7 +8,23 @@
   "source_date": "2017-06-28",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012443",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -32,5 +53,7 @@
   "source_quote": "For the subsample of unrelated individuals, the estimated effects for all global metrics, as well as the ROIs showing significant 22q-dup versus control differences, were all within 2 SEs of the estimated effects in the primary analyses ( Table 6 ). Similarly, the results of the analyses excluding participants on antipsychotics were within 2 SEs of the estimates obtained in the primary analyses for all ROIs.",
   "tissue": "brain",
   "assay": "3T T1-weighted structural MRI sensitivity analyses",
-  "notes": "Table 6 confirms robustness of all global metrics and the 3 significant 22q-dup vs control CT ROIs to familial relatedness; covarying for race also preserved all 3 22q-dup vs control CT ROIs."
+  "notes": "Table 6 confirms robustness of all global metrics and the 3 significant 22q-dup vs control CT ROIs to familial relatedness; covarying for race also preserved all 3 22q-dup vs control CT ROIs. Grounding via SRI Name Resolver + Node Normalizer (2026-12-30); claim-only (semantic_triple: null per DESIGN.md A7). Methodological sensitivity analysis of quantitative MRI estimates.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000955"
 }
