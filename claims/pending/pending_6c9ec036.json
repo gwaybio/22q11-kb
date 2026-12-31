@@ -8,17 +8,40 @@
   "source_date": "2016-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001622",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Premature birth",
+    "object_id": "HP:0001622",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,5 +53,6 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "The prevalence of prematurity (n = 16, 13.0%) in 22q11.2DS was greater than the population norm (5.8%; χ2 = 11.48, df = 1, P = 0.0007; OR = 2.41, 95% CI = 1.33–4.10). Most were late preterm births—only five were <34 weeks (Figure 1).",
-  "notes": "Excluded maternally inherited or unknown-origin 22q11.2 deletions (n = 7); 117/123 (95.1%) confirmed or probable de novo, 6 paternally inherited. Reference population: Kramer et al. 2001 Canadian population norm."
+  "notes": "Excluded maternally inherited or unknown-origin 22q11.2 deletions (n = 7); 117/123 (95.1%) confirmed or probable de novo, 6 paternally inherited. Reference population: Kramer et al. 2001 Canadian population norm. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4 (HPO); organism_id=NCBITaxon:9606; RTX-KG2 TRAPI endpoint unavailable at grounding time.",
+  "organism_id": "NCBITaxon:9606"
 }
