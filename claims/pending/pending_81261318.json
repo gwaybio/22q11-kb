@@ -8,17 +8,45 @@
   "source_date": "2012-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000111",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0013546",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "cleft palate",
+    "object_id": "MP:0000111",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +61,7 @@
   "genotype": "Tbx1-/-",
   "assay": "gross morphological examination",
   "source_quote": "Seven of 17 (41%) manifested complete cleft palate (Fig. 1Ab). Eight (47%) had anterior cleft, which was present at the junction between the primary and secondary palates, and an incomplete cleft palate (Fig. 1Ac). Two (12%) showed anterior cleft and soft palate cleft (Fig. 1Ad). In wild-type and Tbx1+/− mice, none of the newborns had any type of cleft palate (Fig. 1Aa and data not shown).",
-  "notes": "Postnatal day 1 (P1) Tbx1-/- mice (n = 17) compared with wild-type and Tbx1+/- littermates."
+  "notes": "Postnatal day 1 (P1) Tbx1-/- mice (n = 17) compared with wild-type and Tbx1+/- littermates. | Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090 for mouse genes, MP/UBERON/CL/GO/Cellosaurus); RTX-KG2 TRAPI endpoint returned HTTP 404.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0007375"
 }

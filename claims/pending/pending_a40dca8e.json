@@ -8,7 +8,28 @@
   "source_date": "2012-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0031",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0008283",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0000082",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +60,8 @@
   "construct": "pAd-CMV-Tbx1 adenovirus",
   "assay": "Trypan Blue cell proliferation assay and flow cytometric cell-cycle analysis",
   "source_quote": "Proliferation assays comparing Tbx1-transfected MCF7 cells with control enhanced green fluorescent protein (EGFP)-transfected cells revealed a reduction in total cell numbers following adenovirus infection (Fig. 7B). Because of the decreased growth rate found in the Tbx1-expressing cell lines, we examined the effect of Tbx1 expression on the cell-cycle kinetics, measuring DNA content by flow cytometer. There was an increased accumulation of cells in G1 phase in Tbx1-expressing cells (46.3%) at 96 h, compared with the EGFP-expressing control cells (37.7%), representing a trend toward a more quiescent cell-cycle profile (Fig. 7C, Supplementary Material, Fig. S4).",
-  "notes": "MCF7 cells lack readily detectable endogenous TBX1 by RT-PCR; proliferation reduction is statistically significant at P < 0.05 (Fig. 7B), and G1 accumulation at 96 h (n = 3) represents a trend toward quiescence."
+  "notes": "MCF7 cells lack readily detectable endogenous TBX1 by RT-PCR; proliferation reduction is statistically significant at P < 0.05 (Fig. 7B), and G1 accumulation at 96 h (n = 3) represents a trend toward quiescence. | Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090 for mouse genes, MP/UBERON/CL/GO/Cellosaurus); RTX-KG2 TRAPI endpoint returned HTTP 404.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_0031",
+  "cell_type_id": "CL:0000066"
 }
