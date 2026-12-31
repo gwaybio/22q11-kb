@@ -212,3 +212,4 @@
 | Widdershoven 2013 | 23121717 | 4 | 2026-12-30 | 8be1d8c8, 31fbb0ef, 7a5fe17b, 832ce10a |
 | Blagojevic 2021 | 34404688 | 9 | 2026-12-30 | ba67b495, b93d5c42, 4283749d, 499d77de, e02884e4, acae3bc7, 496cb159, 3c51f048, b8e7fc4c |
 | Van L et al. (2020) EClinicalMedicine | 33089125 | 8 | 2026-12-30 | pending_d6a4ffa1, pending_ba6e4aa9, pending_92ff28ea, pending_4aa44a4b, pending_f6617a83, pending_46631915, pending_da0e4be0, pending_1af2410b |
+| Chan 2015 | 25579115 | 14 | 2026-12-30 | d2e146ec,bd1c06ab,66bd85e7,e9179fbe,dea3d19d,d47efd39,e7deb54c,36a9c30c,4a2a3400,678bc941,701dd6b9,6ad36c14,c7cd35f8,cea48fe5 |
