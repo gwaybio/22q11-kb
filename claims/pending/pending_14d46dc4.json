@@ -13,8 +13,19 @@
   "source_date": "2014-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Full text unavailable, extracted from abstract. Unpaywall EPFL repository PDF (infoscience.epfl.ch) is gated by an AWS WAF human verification challenge and UNIGE repository is geo-restricted; Springer publisher version is paywalled. Strength capped at 3 (abstract-only; single cohort of 42 patients with 22q11DS).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Full text unavailable, extracted from abstract. Unpaywall EPFL repository PDF (infoscience.epfl.ch) is gated by an AWS WAF human verification challenge and UNIGE repository is geo-restricted; Springer publisher version is paywalled. Strength capped at 3 (abstract-only; single cohort of 42 patients with 22q11DS). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis); context NCBITaxon:9606 (Homo sapiens); tissue_id left null for multi-region anterior cingulate / superior temporal / inferior frontal gyri and assay_id left null for composite resting-state fMRI connectivity decoding; claim-only (semantic_triple: null per DESIGN.md A7, multivariate neuroimaging diagnostic classification accuracy for psychotic symptoms; RTX-KG2 triple check N/A).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -28,12 +39,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "prediction",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
