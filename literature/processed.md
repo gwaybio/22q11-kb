@@ -542,3 +542,4 @@
 | Blundon 2011 | 22049443 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Song K et al. (2012) Nature | 22660318 | 0 | 2026-12-30 | 0 claims |
 | Chun 2013 | 23616541 | 0 | 2026-12-30 | out of scope (0 claims) |
+| Stankunas 2008 | 18723445 | 16 | 2026-12-30 | 1b2a809c, 7bd9e234, f3b9514b, 2554dfce, f946ba8e, 7c19a051, 18370340, fb090064, ec4ff569, 594bc35e, 4bd238f4, 4500e6cb, 7312b9e3, 179e4bba, effb1a10, 58bdc4b8 |
