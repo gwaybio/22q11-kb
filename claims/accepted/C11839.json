@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C11839",
   "resurrected_from": null,
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
@@ -9,23 +9,30 @@
   "source_year": 2009,
   "source_date": "2009-04-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
-      "edge_type": "HAS_OBJECT"
+      "edge_type": "HAS_SUBJECT"
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0001627",
+      "identifier": "HP:0001710",
       "edge_type": "HAS_OBJECT"
     }
   ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Conotruncal defect",
+    "object_id": "HP:0001710",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
@@ -37,6 +44,11 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -54,10 +66,10 @@
   "construct": null,
   "assay_id": null,
   "variant": null,
-  "pending_id": "9e730220",
+  "pending_id": null,
   "claim_type": "genetic_association",
   "assay": "FISH with TUPLE1 probe and PCR of polymorphic DNA markers D22S941, D22S944N, and D22S264",
-  "claim_text": "In Brazilian patients presenting with the 22q11.2 deletion syndrome phenotype without a congenital heart defect, a 22q11.2 deletion was detected in 20% (2/10) of individuals.",
+  "claim_text": "In Brazilian patients presenting with both the 22q11.2 deletion syndrome phenotype and a conotruncal heart defect (normal karyotype), a 22q11.2 deletion was detected in approximately 42% (5/12) of individuals.",
   "source_quote": "However, when analyzing the groups separately, the deletion was present in about 42% (5/12) of the patients with the syndrome phenotype associated with a heart defect, in 20% (2/10) of the individuals with the syndrome phenotype, but without a heart defect, and in none (0/6) of the patients with isolated conotruncal heart defect.",
-  "notes": "Subgroup II (syndrome phenotype without heart defect, n=10). Deletion-positive patients: S5, S10. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0001627 (Abnormal heart morphology); context NCBITaxon:9606 (Homo sapiens), CL:0000542 (lymphocyte), UBERON:0000178 (blood); composite assay left ungrounded; claim-only (semantic_triple: null per DESIGN.md A7, subgroup diagnostic yield without congenital heart defect; RTX-KG2 N/A)."
+  "notes": "Subgroup I (syndrome phenotype + conotruncal heart defect, n=12 with normal karyotype). Deletion-positive patients: S48, S49, S69, S72, S94. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0001710 (Conotruncal defect), polarity positive; context NCBITaxon:9606 (Homo sapiens), CL:0000542 (lymphocyte), UBERON:0000178 (blood); composite assay left ungrounded; RTX-KG2 check unavailable in khepri.core.batch_ground (missing literature.rtx_kg2 module)."
 }
