@@ -439,3 +439,4 @@
 | Moreno-De-Luca 2013 | 23044707 | 6 | 2026-12-30 | 604a58c0,caaa4a4b,1e118497,1087f26a,b1aee142,710d4599 |
 | De Rubeis 2014 | 25363760 | 0 | 2026-12-30 | 0 claims |
 | Pinto 2010 | 20531469 | 0 | 2026-12-30 | 0 claims |
+| Deciphering Developmental Disorders Study 2015 | 25533962 | 0 | 2026-12-30 | 0 claims |
