@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,18 +30,26 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "cerebral cortex",
+  "tissue_id": "UBERON:0000956",
   "assay": "3T resting-state functional magnetic resonance imaging (rs-fMRI) with posterior cingulate cortex seed-based functional connectivity analysis",
+  "assay_id": "OBI:0002985",
   "pending_id": "3a399c46",
   "claim_text": "Youth and young adults with 22q11.2 deletion syndrome (n = 26) exhibit significantly weaker resting-state functional connectivity than age- and sex-matched typically developing controls (n = 51) between the posterior cingulate cortex and other default mode network regions, including the precuneus, bilateral precentral gyrus, left frontal pole, and left lateral occipitoparietal regions (cluster-corrected P = 2.56e-6 to 0.0195).",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "source_quote": "Controls showed significantly stronger FC between the PCC and other DMN regions, including the precuneus, the left and right precentral gyrus, the left frontal pole and left lateral occipito-parietal regions (Figure 1b).",
-  "notes": "UCLA cohort: n = 26 molecularly confirmed 22q11.2DS participants (ages 8-26, mean 15.9 +/- 4.9) vs n = 51 typically developing controls (ages 6-28, mean 14.4 +/- 6.4), controlling for age, gender, and scanner site (Gaussian random field cluster correction min z > 2.3, P < 0.05). Table 2 clusters: precuneus (432 voxels, P = 2.56e-6), right precentral gyrus (349 voxels, P = 3.22e-5), left precentral gyrus (284 voxels, P = 2.69e-4), left frontal pole (227 voxels, P = 0.00198), left lateral occipitoparietal regions (167 voxels, P = 0.0195)."
+  "notes": "UCLA cohort: n = 26 molecularly confirmed 22q11.2DS participants (ages 8-26, mean 15.9 +/- 4.9) vs n = 51 typically developing controls (ages 6-28, mean 14.4 +/- 6.4), controlling for age, gender, and scanner site (Gaussian random field cluster correction min z > 2.3, P < 0.05). Table 2 clusters: precuneus (432 voxels, P = 2.56e-6), right precentral gyrus (349 voxels, P = 3.22e-5), left precentral gyrus (284 voxels, P = 2.69e-4), left frontal pole (227 voxels, P = 0.00198), left lateral occipitoparietal regions (167 voxels, P = 0.0195). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0012638 (Abnormal nervous system physiology), NCBITaxon:9606 (Homo sapiens), UBERON:0000956 (cerebral cortex), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null) per DESIGN.md A7 because quantitative resting-state fMRI DMN functional connectivity has no exact HPO phenotype term; RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

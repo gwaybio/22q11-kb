@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012760",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,18 +35,26 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "cerebral cortex",
+  "tissue_id": "UBERON:0000956",
   "assay": "3T resting-state functional magnetic resonance imaging (rs-fMRI) with posterior cingulate cortex seed-based functional connectivity regression against parent-report Social Responsiveness Scale (SRS) t-scores",
+  "assay_id": "OBI:0002985",
   "pending_id": "8d39ec9b",
   "claim_text": "Within individuals with 22q11.2 deletion syndrome (n = 26), stronger resting-state functional connectivity between the posterior cingulate cortex and frontal/cingulate regions—predominantly right lateral and medial frontal cortex, anterior cingulate/paracingulate gyrus, and left medial frontal pole—is significantly associated with lower Social Responsiveness Scale t-scores, indicating better reciprocal social competence (cluster-corrected P = 1.19e-7 to 0.00162).",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "source_quote": "Cortical areas with significant connectivity to the PCC that were also significantly associated with lower SRS scores (i.e. better social competence) were predominantly constrained to the right frontal cortex, including lateral and medial regions as well as portions of the anterior cingulate cortex (ACC) and paracingulate gyrus and left medial frontal pole (Table 2; Figure 3).",
-  "notes": "Within-22q11DS regression controlling for age, gender, and scanner site (min z > 2.3, cluster-corrected P < 0.05). Table 2 clusters: anterior cingulate/paracingulate gyrus (405 voxels, P = 1.19e-7), right lateral frontal cortex (277 voxels, P = 2.03e-5), right medial frontal cortex (250 voxels, P = 6.38e-5), left medial frontal pole (179 voxels, P = 0.00162). Remained significant after excluding medicated 22q11DS participants; SRS scores were not associated with Full Scale IQ within the 22q11DS sample."
+  "notes": "Within-22q11DS regression controlling for age, gender, and scanner site (min z > 2.3, cluster-corrected P < 0.05). Table 2 clusters: anterior cingulate/paracingulate gyrus (405 voxels, P = 1.19e-7), right lateral frontal cortex (277 voxels, P = 2.03e-5), right medial frontal cortex (250 voxels, P = 6.38e-5), left medial frontal pole (179 voxels, P = 0.00162). Remained significant after excluding medicated 22q11DS participants; SRS scores were not associated with Full Scale IQ within the 22q11DS sample. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0012760 (Reduced social responsiveness), HP:0012638 (Abnormal nervous system physiology), NCBITaxon:9606 (Homo sapiens), UBERON:0000956 (cerebral cortex), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null) per DESIGN.md A7 because this is a within-cohort quantitative brain-behavior regression rather than a direct Disease->Phenotype assertion; RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
