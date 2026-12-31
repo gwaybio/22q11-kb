@@ -8,7 +8,23 @@
   "source_date": "2018-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +35,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "knowledge_level": "statistical_association",
   "assay": "Wechsler Intelligence Scale for Children (WISC); Wechsler Preschool and Primary Scale of Intelligence (WPPSI); serum/ionized calcium measurement",
   "source_quote": "Of the 146 subjects with hypocalcemia, 38 (26%) had intellectual disability (ID) (FSIQ ≤ 69), 42 (28.8%) had a borderline IQ (FSIQ 70-79), and 66 (45.2%) had an average IQ (FSIQ ≥80). Of the 119 with normal calcium levels, 28 (23.5%) had ID, 34 (28.6%) had a borderline FSIQ, and 57 (47.9%) had an average FSIQ. Pearson’s chi-squared test showed that these results were not statistically significant (χ2 = 0.2676, p=0.8748) (Table 5).",
-  "notes": "Overall intellectual disability rate in this 265-patient subset was 24.9% (66/265). Abstract reports mean FSIQ 77.09 (SD = 13.56) for hypocalcemia vs 77.27 (SD = 14.25) for normocalcemia. Retrospective cohort; incomplete hypocalcemia treatment records."
+  "notes": "Overall intellectual disability rate in this 265-patient subset was 24.9% (66/265). Abstract reports mean FSIQ 77.09 (SD = 13.56) for hypocalcemia vs 77.27 (SD = 14.25) for normocalcemia. Retrospective cohort; incomplete hypocalcemia treatment records. Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer (MONDO:0018923, HP:0002901, HP:0001249, NCBITaxon:9606); claim-only (semantic_triple: null) per DESIGN.md A7 (null statistical association for measured clinical IQ/ID outcome)."
 }

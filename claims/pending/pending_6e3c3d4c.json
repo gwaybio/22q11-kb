@@ -8,22 +8,45 @@
   "source_date": "2018-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hypocalcemia",
+    "object_id": "HP:0002901",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +66,5 @@
   "knowledge_level": "observation",
   "assay": "endocrinology evaluation; ionized calcium and serum calcium laboratory measurement; FISH, array CGH, MLPA, or genome-wide microarray",
   "source_quote": "Of the 1073 patients in the study, 852 had an endocrinology evaluation with laboratory confirmed calcium levels; 466 (54.7%) had a diagnosis of hypocalcemia, 241 (51.7%) were male and 225 (48.3%) female. 386 (45.3%) patients had laboratory confirmed normal calcium levels, of which, 196 (50.8%) were male and 190 (49.2%) were female.",
-  "notes": "Retrospective single-center chart review at Children's Hospital of Philadelphia (n = 1,073 total 22q11.2DS patients aged 0-51 years; 852 with laboratory-confirmed calcium levels; 167 of 386 normocalcemic patients had only one laboratory measurement)."
+  "notes": "Retrospective single-center chart review at Children's Hospital of Philadelphia (n = 1,073 total 22q11.2DS patients aged 0-51 years; 852 with laboratory-confirmed calcium levels; 167 of 386 normocalcemic patients had only one laboratory measurement). Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer (MONDO:0018923, HP:0002901, NCBITaxon:9606); RTX-KG2 TRAPI endpoint unavailable."
 }
