@@ -8,7 +8,23 @@
   "source_date": "2018-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "EFO:0004798",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +35,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "knowledge_level": "prediction",
   "assay": "intraclass correlation (ICC 3,1) comparing model-predicted de novo probability with DECIPHER empirical de novo frequencies",
   "source_quote": "The concordance between the probability of occurring de novo estimated by model 5 and de novo frequency calculated using empirical data from the DECIPHER database on 15 recurrent deletions is 0.77 (95% CI, 0.43-0.91; P = 2.7 × 10 −4 ) ( https://decipher.sanger.ac.uk/ ) ( Figure 3 B).",
-  "notes": "Figure 3B explicitly lists 22q11.2 as recurrent CNV (11) among the 15 recurrent deletions. Note minor internal text discrepancy in the paper: Results reports concordance 0.77 (95% CI, 0.43-0.91), Abstract reports 0.76 (95% CI, 0.41-0.91), and Discussion reports 0.75."
+  "notes": "Figure 3B explicitly lists 22q11.2 as recurrent CNV (11) among the 15 recurrent deletions. Note minor internal text discrepancy in the paper: Results reports concordance 0.77 (95% CI, 0.43-0.91), Abstract reports 0.76 (95% CI, 0.41-0.91), and Discussion reports 0.75. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), EFO:0004798 (copy number variation), HP:0100543 (Cognitive impairment); context NCBITaxon:9606 (Homo sapiens), assay_id left null (statistical ICC validation against DECIPHER). Claim-only (semantic_triple: null per DESIGN.md A7): predictive model concordance between Model 5 de novo probability and empirical DECIPHER frequencies across 15 recurrent deletions; RTX-KG2 triple check N/A."
 }

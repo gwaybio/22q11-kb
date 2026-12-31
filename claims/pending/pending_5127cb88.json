@@ -8,7 +8,18 @@
   "source_date": "2018-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "EFO:0004798",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +30,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +59,5 @@
   "knowledge_level": "statistical_association",
   "assay": "chromosomal microarray genotyping (PennCNV/QuantiSNP) and WISC-IV/WISC-III IQ testing",
   "source_quote": "In model 3, each exon deleted by a rare CNV decreases PIQ by a mean (SE) of 0.07 (0.02) points ( P = 2 × 10 −5 ) and VIQ by 0.06 (0.02) points. For models 1 through 3, effects are similar in both cohorts separately. We found no measurable associations of common deletions or duplications with IQ ( Table 2 ).",
-  "notes": "Table 2 also reports VIQ P = 4 x 10^-4 for rare deletion exons and no significant pooled effect for rare duplications (PIQ P = 0.30, VIQ P = 0.77)."
+  "notes": "Table 2 also reports VIQ P = 4 x 10^-4 for rare deletion exons and no significant pooled effect for rare duplications (PIQ P = 0.30, VIQ P = 0.77). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): EFO:0004798 (copy number variation), HP:0100543 (Cognitive impairment); context NCBITaxon:9606 (Homo sapiens), assay_id left null (composite chromosomal microarray + WISC IQ testing). Claim-only (semantic_triple: null per DESIGN.md A7): additive rare autosomal CNV exon-count burden effect on continuous PIQ/VIQ and null common-CNV association; RTX-KG2 triple check N/A."
 }

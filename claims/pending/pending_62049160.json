@@ -8,7 +8,28 @@
   "source_date": "2018-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "EFO:0004798",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0001071",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +40,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +69,5 @@
   "knowledge_level": "prediction",
   "assay": "intraclass correlation (ICC 3,1) validation of pLI linear regression model against published empirical IQ loss",
   "source_quote": "We compared IQ loss predicted by the model to IQ loss empirically measured in previous studies 20 , 21 of 15 known recurrent CNVs without causal genes for IDs (eTable 3 and eFigure 6 in the Supplement ). The concordance is 0.75 for PIQ (95% CI, 0.39-0.91; P = 5 × 10 −4 ) and 0.72 for VIQ (95% CI, 0.35-0.90, P = 8 × 10 −4 ) ( Figure 2 B and eFigure 5B in the Supplement ).",
-  "notes": "Figure 2B explicitly lists 22q11.2 as recurrent CNV (11) among the 15 validated recurrent CNVs. Including 17q21.31 deletion (which contains the major ID causal gene KANSL1; predicted PIQ loss 4.4 vs empirical 36.3 points) lowers PIQ concordance to 0.62 (95% CI, 0.20-0.85)."
+  "notes": "Figure 2B explicitly lists 22q11.2 as recurrent CNV (11) among the 15 validated recurrent CNVs. Including 17q21.31 deletion (which contains the major ID causal gene KANSL1; predicted PIQ loss 4.4 vs empirical 36.3 points) lowers PIQ concordance to 0.62 (95% CI, 0.20-0.85). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), EFO:0004798 (copy number variation), HP:0100543 (Cognitive impairment), MONDO:0001071 (intellectual disability); context NCBITaxon:9606 (Homo sapiens), assay_id left null (statistical ICC validation). Claim-only (semantic_triple: null per DESIGN.md A7): predictive model concordance across 15 recurrent pathogenic deletions; RTX-KG2 triple check N/A."
 }

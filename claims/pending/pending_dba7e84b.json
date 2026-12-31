@@ -8,7 +8,23 @@
   "source_date": "2018-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "EFO:0004798",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +35,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "knowledge_level": "statistical_association",
   "assay": "chromosomal microarray genotyping (PennCNV/QuantiSNP) and WISC-IV/WISC-III IQ testing",
   "source_quote": "In model 2, each gene deleted by a rare CNV decreases PIQ by a mean (SE) of 0.67 (0.19) points ( P = 6 × 10 −4 ) and VIQ by 0.72 (0.19) points ( P = 2 × 10 −4 ).",
-  "notes": "Replicated across two independent general-population cohorts (IMAGEN n=1,744; Saguenay Youth Study n=967); provides the baseline polygenic/additive model for recurrent deletions including 22q11.2."
+  "notes": "Replicated across two independent general-population cohorts (IMAGEN n=1,744; Saguenay Youth Study n=967); provides the baseline polygenic/additive model for recurrent deletions including 22q11.2. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): EFO:0004798 (copy number variation), HP:0100543 (Cognitive impairment), MONDO:0018923 (22q11.2 deletion syndrome, project anchor); context NCBITaxon:9606 (Homo sapiens), assay_id left null (composite chromosomal microarray + WISC IQ testing). Claim-only (semantic_triple: null per DESIGN.md A7): polygenic/additive rare autosomal CNV gene-count burden effect on continuous PIQ/VIQ; RTX-KG2 triple check N/A."
 }
