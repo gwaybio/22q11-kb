@@ -8,7 +8,28 @@
   "source_date": "2012-09-28",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Pathway",
+      "identifier": "GO:0055007",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14465",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:15111",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:214384",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +58,7 @@
   "cell_line": "E14 Tg(Nkx2-5-EmGFP)",
   "assay": "RNA-Seq",
   "source_quote": "We find that lncRNAs identified in our data are significantly correlated in expression with their neighboring genes compared to randomly selected neighboring protein coding genes (hypergeometric test p=4E-32). We tested the possibility that the observed correlations are attributable to coordinately regulated gene clusters, however, we find that lncRNA expression is more highly correlated with the nearest adjacent gene (p= 0.0275) relative to our background model (Figure 1F, Supplementary Methods).",
-  "notes": "Authors also report in the same paragraph that many correlated lncRNA-gene pairs are associated with known cardiac genes such as Gata6, Hand2, and Myocd (Figure 1G, Table S1)."
+  "notes": "Authors also report in the same paragraph that many correlated lncRNA-gene pairs are associated with known cardiac genes such as Gata6, Hand2, and Myocd (Figure 1G, Table S1). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090), OLS4, and Cellosaurus; claim-only (semantic_triple: null, DESIGN.md A7).",
+  "organism_id": "NCBITaxon:10090",
+  "assay_id": "OBI:0001271"
 }

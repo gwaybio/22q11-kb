@@ -8,7 +8,28 @@
   "source_date": "2012-09-28",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12715",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:76722",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21393",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0055007",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +58,6 @@
   "cell_line": "E14 Tg(Nkx2-5-EmGFP)",
   "assay": "ChIP-Seq and RNA-Seq",
   "source_quote": "Group II gained H3K4me1 over time, but failed to gain H3K4me3 or robust expression and included muscle lineage genes such as Ckm, Ckmt2, and Tcap, whose expression is associated with cardiomyocyte maturation. Group III genes transiently gained H3K4me1 at specific stages, but showed no H3K4me3 enrichment during differentiation.",
-  "notes": "Followed immediately by: 'These genes were not expressed above background levels throughout differentiation and function in non-cardiac lineages. Group II and III genes did not acquire H3K27me3 suggesting Polycomb-independent silencing.'"
+  "notes": "Followed immediately by: 'These genes were not expressed above background levels throughout differentiation and function in non-cardiac lineages. Group II and III genes did not acquire H3K27me3 suggesting Polycomb-independent silencing.' Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090), OLS4, and Cellosaurus; claim-only (semantic_triple: null, DESIGN.md A7).",
+  "organism_id": "NCBITaxon:10090"
 }

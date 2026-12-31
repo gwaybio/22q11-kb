@@ -8,7 +8,18 @@
   "source_date": "2012-09-28",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Pathway",
+      "identifier": "GO:0055007",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0003007",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +48,6 @@
   "cell_line": "E14 Tg(Nkx2-5-EmGFP)",
   "assay": "ChIP-Seq and RNA-Seq",
   "source_quote": "To test whether active enhancers correlate with stage specific gene expression, we assigned active enhancers to their single nearest gene (Table S4) and found that genes associated with active enhancers are expressed at significantly higher levels than genes associated with unmarked or poised enhancers at each stage (Figure 5D). GO analysis of genes associated with active enhancers revealed enriched categories that progressively become cardiomyocyte-specific (Figure 5E, Figure S5A, Table S5).",
-  "notes": "Stage-specific GO enrichment: mesoderm/embryonic pattern specification at MES, heart morphogenesis/cardiac tissue development at CP, and cardiomyocyte structure/function at CM."
+  "notes": "Stage-specific GO enrichment: mesoderm/embryonic pattern specification at MES, heart morphogenesis/cardiac tissue development at CP, and cardiomyocyte structure/function at CM. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090), OLS4, and Cellosaurus; claim-only (semantic_triple: null, DESIGN.md A7).",
+  "organism_id": "NCBITaxon:10090"
 }
