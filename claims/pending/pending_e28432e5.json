@@ -10,7 +10,28 @@
   "source_date": "2014-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007018",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007743",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033687",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,11 +42,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +69,5 @@
   "knowledge_level": "statistical_association",
   "assay": "visuospatial working memory task (3 x 3 grid); SNAP-IV",
   "source_quote": "To examine a possible relationship between ADHD status and performance, individuals with and without ADHD were compared on accuracy, span error rate, and spatiotemporal error rate. No effect of ADHD status was observed (all p > .6).",
-  "notes": "Negative/null finding within n = 36 children with 22q11.2DS (16 with ADHD, 20 without ADHD), indicating visuospatial working memory impairments are not explained by comorbid ADHD."
+  "notes": "Negative/null finding within n = 36 children with 22q11.2DS (16 with ADHD, 20 without ADHD), indicating visuospatial working memory impairments are not explained by comorbid ADHD. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a null statistical finding (no effect of comorbid ADHD status on working memory outcomes). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0007018 (Attention deficit hyperactivity disorder), MONDO:0007743 (attention deficit-hyperactivity disorder), HP:0033687 (Short term memory impairment), NCBITaxon:9606 (Homo sapiens)."
 }
