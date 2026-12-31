@@ -13,12 +13,35 @@
   "source_date": "2012-10-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Cross-sectional Wake Forest cohort (22q11DS n=26, mean age 10.9 +/- 2.6 yr; controls n=23, mean age 11.0 +/- 2.2 yr). Table 2: NAA 11.3 +/- 0.9 vs 10.7 +/- 0.9 mmol/kg w.w. (t=2.14, p<0.05); NAA+NAAG 11.7 +/- 0.95 (n=26) vs 10.9 +/- 0.96 (n=21) mmol/kg w.w. (t=2.68, p<0.05). Group differences did not remain significant after Bonferroni correction for multiple comparisons.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025053",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:21547",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Cross-sectional Wake Forest cohort (22q11DS n=26, mean age 10.9 +/- 2.6 yr; controls n=23, mean age 11.0 +/- 2.2 yr). Table 2: NAA 11.3 +/- 0.9 vs 10.7 +/- 0.9 mmol/kg w.w. (t=2.14, p<0.05); NAA+NAAG 11.7 +/- 0.95 (n=26) vs 10.9 +/- 0.96 (n=21) mmol/kg w.w. (t=2.68, p<0.05). Group differences did not remain significant after Bonferroni correction for multiple comparisons. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/UBERON/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0025053 (Elevated brain N-acetyl aspartate level by MRS), CHEBI:21547 (N-acetyl-L-aspartic acid); context: NCBITaxon:9606 (Homo sapiens), UBERON:0009834 (dorsolateral prefrontal cortex), OBI:0000623 (NMR spectroscopy assay).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Elevated brain N-acetyl aspartate level by MRS",
+    "object_id": "HP:0025053",
+    "result_polarity": "positive"
+  },
   "source_quote": "NAA levels were significantly higher in the 22q11DS group, relative to the control group and this group difference in NAA remained significant when ADHD medication status was used as a covariate (Univariate analysis of variance, F= 4.5, p<0.05) as well as using age, gender as covariates (Univariate analysis of variance, F= 4.1, p<.05).",
   "bel_notation": null,
   "curation_history": [
@@ -26,22 +49,27 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "left dorsolateral prefrontal cortex",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0009834",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "1.5T single-voxel short-echo-time proton magnetic resonance spectroscopy (1H MRS, PRESS, TE=35 ms, LCModel)",
-  "assay_id": null,
+  "assay_id": "OBI:0000623",
   "variant": null
 }
