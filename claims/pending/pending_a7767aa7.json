@@ -13,12 +13,30 @@
   "source_date": "2019-02-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Summed baseline-corrected 1.2 Hz amplitudes over left and right occipito-temporal ROIs across 5 basic emotions (anger, disgust, fear, happiness, sadness) at 20%, 60%, and 100% intensity; corresponds to ~36% reduction at moderate and high intensities.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000649",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Summed baseline-corrected 1.2 Hz amplitudes over left and right occipito-temporal ROIs across 5 basic emotions (anger, disgust, fear, happiness, sadness) at 20%, 60%, and 100% intensity; corresponds to ~36% reduction at moderate and high intensities. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4: MONDO:0018923 HAS_PHENOTYPE HP:0000649 (Abnormality of visual evoked potentials), NCBITaxon:9606, OBI:0002186 (electroencephalography). RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of visual evoked potentials",
+    "object_id": "HP:0000649",
+    "result_polarity": "positive"
+  },
   "source_quote": "Most importantly for our purpose, a main effect of Group (F1, 42 = 5.01, p = .031, ηp2 = 0.11) qualified by a Group × Intensity interaction (F1.4, 56.9 = 4.79, ε = 0.68, p = .023, ηp2 = 0.10) revealed that while the expression-change response is almost absent at low expression intensity for both groups of participants (22q11DS: M = 0.03 ± 0.04 µV, controls: M = 0.02 ± 0.02 µV) with no difference between groups (p = .75), the increase of the response as a function of expression intensity is lower in 22q11DS individuals (M = + 0.45 ± 0.06 µV) than healthy controls (M = + 0.73 ± 0.09 µV) with significant differences between groups at both moderate (22q11DS: M = 0.20 ± 0.03 µV, controls: M = 0.32 ± 0.05 µV, p = .044) and high (22q11DS: M = 0.48 ± 0.06 µV, controls: M = 0.75 ± 0.09 µV, p = .021) intensities (Fig. 2).",
   "bel_notation": null,
   "curation_history": [
@@ -26,12 +44,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -42,6 +65,6 @@
   "genotype_id": null,
   "construct": null,
   "assay": "frequency-tagging electroencephalography (EEG)",
-  "assay_id": null,
+  "assay_id": "OBI:0002186",
   "variant": null
 }

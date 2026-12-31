@@ -13,12 +13,30 @@
   "source_date": "2019-02-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "At Z > 1.64 (p < 0.05), 11/22 (50%) 22q11.2DS participants vs 15/22 (68%) healthy controls showed a significant moderate-intensity response.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000649",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "At Z > 1.64 (p < 0.05), 11/22 (50%) 22q11.2DS participants vs 15/22 (68%) healthy controls showed a significant moderate-intensity response. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4: MONDO:0018923 HAS_PHENOTYPE HP:0000649 (Abnormality of visual evoked potentials), NCBITaxon:9606, OBI:0002186 (electroencephalography). RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of visual evoked potentials",
+    "object_id": "HP:0000649",
+    "result_polarity": "positive"
+  },
   "source_quote": "However, if we consider a higher significance threshold (i.e., Z > 2.32, p < .01), only 5 (i.e., 23%) individuals with 22q11DS still present with a significant response vs. 14 (i.e., 64%) healthy participants, thus demonstrating the reduced sensitivity of the visual system to brief expression changes in many 22q11DS individuals. An even higher threshold (i.e., Z > 3.09, p < .001) abolishes significant responses in the 22q11DS group compared with 10 (i.e., 45%) participants still remaining in the control group.",
   "bel_notation": null,
   "curation_history": [
@@ -26,12 +44,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -42,6 +65,6 @@
   "genotype_id": null,
   "construct": null,
   "assay": "frequency-tagging electroencephalography (EEG)",
-  "assay_id": null,
+  "assay_id": "OBI:0002186",
   "variant": null
 }

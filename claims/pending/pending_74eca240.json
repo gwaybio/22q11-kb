@@ -13,12 +13,30 @@
   "source_date": "2019-02-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "One-tailed Z-score test (signal > noise) averaged across five emotions and left/right occipito-temporal ROIs.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000649",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "One-tailed Z-score test (signal > noise) averaged across five emotions and left/right occipito-temporal ROIs. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4: MONDO:0018923 HAS_PHENOTYPE HP:0000649 (Abnormality of visual evoked potentials), NCBITaxon:9606, OBI:0002186 (electroencephalography). RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of visual evoked potentials",
+    "object_id": "HP:0000649",
+    "result_polarity": "positive"
+  },
   "source_quote": "For high-intensity facial expressions, 18 (i.e., 82%) participants with 22q11DS and all healthy controls show a significant expression-change response, but again Z-scores are lower in the 22q11DS group as clearly visible in Fig. 3.",
   "bel_notation": null,
   "curation_history": [
@@ -26,12 +44,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -42,6 +65,6 @@
   "genotype_id": null,
   "construct": null,
   "assay": "frequency-tagging electroencephalography (EEG)",
-  "assay_id": null,
+  "assay_id": "OBI:0002186",
   "variant": null
 }
