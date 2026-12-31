@@ -491,3 +491,4 @@
 | Shaffer 1994 | 7977360 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Goodship 1995 | 8544199 | 4 | 2026-12-30 | 64d07ddf, 4fd74af0, d5650e4d, b5241021 |
 | Mears 1994 | 7912885 | 5 | 2026-12-30 | c1c7b041, 4761d30a, 8318d771, 8bb9537e, 4b00fa61 |
+| van Amelsvoort 2001 | 11331556 | 9 | 2026-12-30 | a5beb6a0, cc0b23e6, bbbc026e, fea02325, 985b1b01, e8ec36f4, 0a4c1fb8, c74c59d6, a8a2dbc3 |
