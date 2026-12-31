@@ -10,7 +10,38 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:949076",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:945049",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:947286",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:947294",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:947367",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:946529",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +51,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "a99c3935",
@@ -30,7 +66,8 @@
   "knowledge_level": "observation",
   "source_quote": "The PATRR22-pal were extensively deleted in a wild-type strain (Figure 6, AB1157), but were kept intact in most, but not all, colonies in two independent SbcC mutant strains (Figure 6, SURE and CES200). The other relevant mutations that are in the SURE and CES200 strains, such as recB, recC, recJ and sbcB, did not inhibit the deletions as demonstrated by the use of the other mutant strains (Figure 6, RIK200, JC5519 and BW1012).",
   "organism": "Escherichia coli",
+  "organism_id": "NCBITaxon:562",
   "construct": "PATRR22-pal and PATRR22-quasi plasmids",
   "assay": "colony PCR assay of plasmid insert stability across E. coli DNA repair/nuclease mutant strains",
-  "notes": "Demonstrates that SbcCD structure-specific endonuclease activity—not RecBC, RecJ, or SbcB—is required for PATRR22-pal instability in E. coli, supporting cruciform formation in vivo."
+  "notes": "Demonstrates that SbcCD structure-specific endonuclease activity—not RecBC, RecJ, or SbcB—is required for PATRR22-pal instability in E. coli, supporting cruciform formation in vivo. Grounded 2026-12-30 via UniProt Swiss-Prot (E. coli K-12, NCBITaxon:83333) + SRI Node Normalizer (khepri.core.batch_ground): NCBIGene:949076 (sbcC, UniProtKB:P13458), NCBIGene:945049 (sbcD, UniProtKB:P0AG76), NCBIGene:947286 (recB, UniProtKB:P08394), NCBIGene:947294 (recC, UniProtKB:P07648), NCBIGene:947367 (recJ, UniProtKB:P21893), NCBIGene:946529 (sbcB, UniProtKB:P04995); context NCBITaxon:562 (Escherichia coli); colony PCR stability assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): multi-mutant epistasis assay for PATRR22-pal deletion requirement has no applicable predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }

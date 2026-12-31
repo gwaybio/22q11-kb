@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Pathway",
+      "identifier": "GO:0071103",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006310",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +31,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "7df1bb08",
@@ -30,7 +46,8 @@
   "knowledge_level": "observation",
   "source_quote": "More importantly, the wild type strain-specific, extensive deletions were observed in most clones of the PATRR22-pal, and to a lesser extent in the clones of the PATRR11-long (Figure 4, gray bars), but not in the clones of the other PATRRs. In contrast to the PATRR22-pal, the PATRR22-quasi was quite stable, and only a subtle deletion was infrequently observed in the wild-type E. coli (Figure 4, arrow).",
   "organism": "Escherichia coli",
+  "organism_id": "NCBITaxon:562",
   "construct": "PATRR22-pal, PATRR22-quasi, PATRR11-long, PATRR11-short, PATRR17-long, PATRR17-short plasmids",
   "assay": "in vivo plasmid stability assay in E. coli AB1157 (12 independent clones per construct) analyzed by restriction digestion and agarose gel electrophoresis",
-  "notes": "Wild-type-specific instability in E. coli correlates directly with in vitro cruciform extrusion propensity at physiological salt concentrations (PATRR22-pal > PATRR11-long >> PATRR22-quasi and others)."
+  "notes": "Wild-type-specific instability in E. coli correlates directly with in vitro cruciform extrusion propensity at physiological salt concentrations (PATRR22-pal > PATRR11-long >> PATRR22-quasi and others). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground): GO:0071103 (DNA conformation change), GO:0006310 (DNA recombination); context NCBITaxon:562 (Escherichia coli); composite plasmid stability assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): comparative in vivo deletion stability across PATRR plasmid constructs in E. coli has no applicable predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }

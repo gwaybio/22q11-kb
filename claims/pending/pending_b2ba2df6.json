@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P00641",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006265",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0071103",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "b2ba2df6",
@@ -32,5 +53,5 @@
   "organism": null,
   "construct": "PATRR22-pal, PATRR22-quasi, PATRR11-long, PATRR11-short, PATRR17-long, PATRR17-short plasmids",
   "assay": "T7 endonuclease I digestion and agarose gel electrophoretic mobility shift assay",
-  "notes": "Cruciform-free plasmids prepared by non-denaturing Triton lysis were incubated in TE (pH 7.5) for 16 h at room temperature (condition 1) vs TE with 100 mM NaCl on ice (condition 2). PATRR22-pal (1044 bp -> 556 + 488 bp) and PATRR22-quasi (1035 bp -> 552 + 483 bp) relaxed completely to the open-circular position."
+  "notes": "Cruciform-free plasmids prepared by non-denaturing Triton lysis were incubated in TE (pH 7.5) for 16 h at room temperature (condition 1) vs TE with 100 mM NaCl on ice (condition 2). PATRR22-pal (1044 bp -> 556 + 488 bp) and PATRR22-quasi (1035 bp -> 552 + 483 bp) relaxed completely to the open-circular position. Grounded 2026-12-30 via UniProt Swiss-Prot + SRI Node Normalizer (khepri.core.batch_ground): UniProtKB:P00641 (Bacteriophage T7 Endonuclease I, NCBIGene:1261079), GO:0006265 (DNA topological change), GO:0071103 (DNA conformation change); composite digestion + EMSA assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): biochemical confirmation of cruciform DNA formation via plasmid relaxation and T7 endonuclease I cleavage has no applicable predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }

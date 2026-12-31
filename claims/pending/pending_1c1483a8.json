@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P13458",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P0AG76",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0045002",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "1c1483a8",
@@ -30,7 +51,9 @@
   "knowledge_level": "observation",
   "source_quote": "In contrast to types B and C deletions, type A deletions were relatively independent of replication direction, and occurred more asymmetrically, i.e. near the centre and the outside of the palindrome (Figure 7, type A). The localization of one deletion end near the centre of the palindrome is in agreement with putative DNA cleavage at the tips of the cruciform structure by the SbcCD endonuclease followed by asymmetric resection of the DNA ends (16).",
   "organism": "Escherichia coli",
+  "organism_id": "NCBITaxon:562",
   "construct": "PATRR22-pal in opposite replication orientations (pBluescript II-KS 22P-d and -SK 22P-p)",
   "assay": "Sanger sequencing of deletion junctions from plasmids propagated in E. coli AB1157",
-  "notes": "Type A deletions utilized 6-23 bp direct repeats (consistent with cruciform cleavage + single-strand annealing), whereas co-occurring SbcCD-dependent types B and C deletions were replication-direction-dependent and utilized 2-7 bp direct repeats (consistent with replication slippage)."
+  "assay_id": "OBI:0000626",
+  "notes": "Type A deletions utilized 6-23 bp direct repeats (consistent with cruciform cleavage + single-strand annealing), whereas co-occurring SbcCD-dependent types B and C deletions were replication-direction-dependent and utilized 2-7 bp direct repeats (consistent with replication slippage). Grounded 2026-12-30 via UniProt Swiss-Prot (E. coli K-12, NCBITaxon:83333) + SRI Node Normalizer (khepri.core.batch_ground): UniProtKB:P13458 (Nuclease SbcCD subunit C, NCBIGene:949076), UniProtKB:P0AG76 (Nuclease SbcCD subunit D, NCBIGene:945049), GO:0045002 (double-strand break repair via single-strand annealing); context NCBITaxon:562 (Escherichia coli), OBI:0000626 (DNA sequencing). Claim-only (semantic_triple: null per DESIGN.md A7): deletion-junction breakpoint architecture of SbcCD-dependent PATRR22-pal deletions has no applicable predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }
