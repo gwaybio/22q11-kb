@@ -8,17 +8,50 @@
   "source_date": "2014-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P21964",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "NCIT:C18888",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "COMT",
+    "subject_id": "NCBIGene:1312",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +65,7 @@
   "cell_type": "B lymphoblast",
   "assay": "real-time quantitative RT-PCR, Western blotting, and radiochemical COMT enzyme activity assay",
   "source_quote": "Yet, as hypothesized, we found ~50% reduction in 22q11.2DS compared to controls in COMT mRNA levels (47% reduction), S-COMT protein levels (44% reduction), and enzyme activity (43% reduction), suggesting that our findings accurately reflect haploinsufficiency of the COMT gene in 22q11.2DS.",
-  "notes": "Age- and sex-matched adult comparison: n=20 22q11.2DS (Jewish-Israeli) vs n=16 healthy controls (European ancestry); all COMT products (COMT-extended and COMT-common mRNAs, S-COMT and MB-COMT proteins, enzyme activity) differed at p < 0.0001."
+  "notes": "Age- and sex-matched adult comparison: n=20 22q11.2DS (Jewish-Israeli) vs n=16 healthy controls (European ancestry); all COMT products (COMT-extended and COMT-common mRNAs, S-COMT and MB-COMT proteins, enzyme activity) differed at p < 0.0001. Grounding (2026-12-30): SRI Name Resolver (taxon NCBITaxon:9606) + SRI Node Normalizer + UniProtKB + OLS4; RTX-KG2 v1.4 endpoint returned HTTP 404 (unavailable).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0017006"
 }
