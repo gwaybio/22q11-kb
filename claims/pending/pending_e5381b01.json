@@ -10,9 +10,32 @@
   "source_date": "2010-11-15",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "COMT",
+    "subject_id": "NCBIGene:1312",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Intelligence Quotient",
+    "object_id": "NCIT:C115125",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "NCIT:C115125",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,15 +44,22 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "e5381b01",
   "claim_type": "genetic_association",
   "claim_text": "In adolescents with 22q11.2 deletion syndrome (n=43; 26 Val and 17 Met hemizygotes), hemizygous COMT Val108/158 allele carriers have significantly higher full-scale IQ scores than Met108/158 allele carriers (ANOVA F[1,1,1,39]=4.84, p=0.034; two-tailed t-test p=0.008), with no significant gender effect or COMT-by-gender interaction.",
   "source_quote": "We also observed a significant effect of COMT genotype (Val > Met) on IQ scores (F [1,1,1,39] = 4.84; p=0.034), but no significant gender effect or COMT-by-gender interaction.",
   "assay": "Full-scale IQ assessment and TaqMan 5' nuclease or Sanger sequencing COMT Val108/158Met genotyping",
-  "notes": "Table 1 full-scale IQ means (SD): Val females 75 (+/-10.2, n=17), Val males 71.5 (+/-12.2, n=9), Met females 67.5 (+/-7.4, n=8), Met males 65.4 (+/-9.8, n=9). Section 2.1 also reports p=0.008 (two-tailed t-test) for Val > Met. Single small 22q11.2DS cohort (n=43, no non-deleted control group; subsample of SUNY Upstate longitudinal cohort). Contradicts null COMT-FSIQ result in Vorstman et al. 2009 (PMID:18769474, C8297)."
+  "assay_id": "OBI:0000435",
+  "notes": "Table 1 full-scale IQ means (SD): Val females 75 (+/-10.2, n=17), Val males 71.5 (+/-12.2, n=9), Met females 67.5 (+/-7.4, n=8), Met males 65.4 (+/-9.8, n=9). Section 2.1 also reports p=0.008 (two-tailed t-test) for Val > Met. Single small 22q11.2DS cohort (n=43, no non-deleted control group; subsample of SUNY Upstate longitudinal cohort). Contradicts null COMT-FSIQ result in Vorstman et al. 2009 (PMID:18769474, C8297). Grounded 2026-12-30 via SRI Name Resolver (taxon NCBITaxon:9606), SRI Node Normalizer, and EBI OLS4 (NCBIGene:1312 COMT, NCIT:C115125 Intelligence Quotient matching C8297/C9006, MONDO:0018923 22q11.2 deletion syndrome, NCBITaxon:9606, OBI:0000435); RTX-KG2 v1.4 endpoint returned HTTP 404 (unavailable)."
 }

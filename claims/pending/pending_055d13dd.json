@@ -12,7 +12,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,15 +32,22 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "055d13dd",
   "claim_type": "genetic_association",
   "claim_text": "In adolescents with 22q11.2 deletion syndrome (n=43), post-scan subjective valence ratings of pleasant and neutral International Affective Picture System (IAPS) images do not differ significantly (p<0.05) by COMT Val108/158Met genotype, gender, or COMT-by-gender interaction, and the genotype effect (Val > Met) on unpleasant ratings only approaches significance (F[1,1,1,31]=3.58, p=0.068).",
   "source_quote": "ANOVA of the average pleasant ratings and neutral ratings indicated no significant differences (p<0.05) by COMT, gender, or COMT-by-gender interaction. However, the effect of COMT genotype (Val > Met) on unpleasant ratings approached significance (F [1,1,1,31] = 3.58; p=0.068).",
   "assay": "Post-scan behavioral valence rating (1-8 scale) of International Affective Picture System (IAPS) stimuli and TaqMan or sequencing COMT Val108/158Met genotyping",
-  "notes": "Negative result for pleasant and neutral subjective ratings, trend-level (p=0.068) for unpleasant ratings (Val > Met). Single small 22q11.2DS cohort (n=43; Val/Male=9, Val/Female=17, Met/Male=9, Met/Female=8; no non-deleted control group)."
+  "assay_id": "OBI:0000435",
+  "notes": "Negative result for pleasant and neutral subjective ratings, trend-level (p=0.068) for unpleasant ratings (Val > Met). Single small 22q11.2DS cohort (n=43; Val/Male=9, Val/Female=17, Met/Male=9, Met/Female=8; no non-deleted control group). Grounded 2026-12-30 via SRI Name Resolver (taxon NCBITaxon:9606), SRI Node Normalizer, and EBI OLS4 (NCBIGene:1312 COMT, MONDO:0018923 22q11.2 deletion syndrome, NCBITaxon:9606, OBI:0000435); claim-only (semantic_triple: null) per DESIGN.md A7 (null/trend-level behavioral valence rating outcome; no matching edge_constraints.yaml predicate); RTX-KG2 v1.4 endpoint returned HTTP 404 (unavailable)."
 }
