@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005403",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +40,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "6315e1e2",
   "claim_text": "Among 28 infants with DiGeorge syndrome (26 with 22q11.2 deletion and 2 with heterozygous pathogenic TBX1 variants) who underwent newborn SCID screening, 16 (57%) had an abnormal screen and exhibited significantly lower median CD3+ T-cell counts than those with normal screens (1124 vs. 2116 cells/μL, p=0.024).",
   "claim_type": "phenotype_association",
@@ -30,8 +57,10 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "cell_type": "CD3+ T cell",
+  "cell_type_id": "CL:0000084",
   "assay": "newborn SCID TREC RT-PCR screening and CD3+ T-cell flow cytometry",
   "source_quote": "During the 6-year study period, our institution cared for a total of 28 infants with DiGeorge syndrome (DGS) including 26 infants with 22q11.2 deletion and 2 infants with heterozygous pathogenic variants in TBX1 who had undergone newborn SCID screening (Table 3 and Figure 3). Sixteen infants (57%) had an abnormal SCID screen, and those patients had a lower median CD3+ T cell count compared to infants with normal SCID screens: 1124 (954-1392) cells/μL vs. 2116 (1143-2690) cells/μL respectively, p=0.024.",
-  "notes": "Authors note two confounders: (1) median age at first T-cell count was 12 days in screen-positive vs. 90 days in screen-negative DGS infants, and (2) tertiary-center ascertainment of hospitalized CHD cases may overestimate overall DGS SCID-screen positivity."
+  "notes": "Authors note two confounders: (1) median age at first T-cell count was 12 days in screen-positive vs. 90 days in screen-negative DGS infants, and (2) tertiary-center ascertainment of hospitalized CHD cases may overestimate overall DGS SCID-screen positivity. Claim-only (DESIGN.md A7: within-cohort quantitative comparison by newborn screening status). Grounded via SRI Name Resolver + SRI Node Normalizer (2026-12-30)."
 }
