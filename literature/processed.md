@@ -200,3 +200,4 @@
 | Crowley 2018 | 29341423 | 5 | 2026-12-30 | pending_c1a83c02, pending_519b9c0f, pending_c361d8e3, pending_2a275421, pending_3b988789 |
 | Arganbright 2020 | 32222065 | 11 | 2026-12-30 | 685cae3a, 431ee137, 5f06ccef, 93ed4087, 3eb018fd, 8ad41a31, 5b9d6321, 9be8ee3f, 61fe115b, 12fe52fd, 830a6dac |
 | Sobin 2006 | 16991148 | 4 | 2026-12-30 | efcbfda2, 7bed4285, 92c89963, 761f7357 |
+| Rosa 2011 | 23284264 | 4 | 2026-12-30 | 74595cdf,0fd76053,792ede53,1e299f3b |
