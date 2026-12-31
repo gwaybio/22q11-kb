@@ -7,7 +7,18 @@
   "source_year": 1995,
   "source_date": "1995-10-02",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P20293",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20997",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +30,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
@@ -43,5 +59,5 @@
   "construct": "pBP4.T, pBS.1-6, pBS.2-24",
   "assay": "DNase I footprinting assay",
   "source_quote": "Up to 3 nt adjacent to the dodecamer, that is up to 15 nt in total, were found to be protected from degradation by Dnase I. Interestingly, neighbouring nucleotides become hypersensitive to DNase I, suggesting structural constraints in the DNA-T protein complex that expose nearby DNA regions.",
-  "notes": "Mouse T protein translated in vitro in rabbit reticulocyte lysate (cell-free assay, ECO:0000181). In parallel EMSA (Figure 5A), BS.1-6-T complexes were directly visible whereas BS.2-24-T complexes required stabilization by anti-T C-terminal antiserum (alpha-TC328-420) to appear as a supershifted band."
+  "notes": "Mouse T protein translated in vitro in rabbit reticulocyte lysate (cell-free assay, ECO:0000181). In parallel EMSA (Figure 5A), BS.1-6-T complexes were directly visible whereas BS.2-24-T complexes required stabilization by anti-T C-terminal antiserum (alpha-TC328-420) to appear as a supershifted band. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and UniProtKB: UniProtKB:P20293 (TBXT_MOUSE, 436 aa; normalizes to NCBIGene:20997), NCBIGene:20997 (mouse T/Tbxt, NCBITaxon:10090); context NCBITaxon:10090 (Mus musculus). Claim-only (semantic_triple: null per DESIGN.md A7; direct in vitro protein-DNA binding to synthetic dodecameric half-site probes has no predicate in edge_constraints.yaml; RTX-KG2 triple check N/A)."
 }

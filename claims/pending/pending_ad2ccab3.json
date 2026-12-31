@@ -7,7 +7,18 @@
   "source_year": 1995,
   "source_date": "1995-10-02",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P20293",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20997",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +30,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
-  "cell_line_id": null,
+  "organism_id": "NCBITaxon:10090",
+  "cell_line_id": "CVCL_0224",
   "cell_type": null,
   "cell_type_id": null,
   "tissue": null,
@@ -43,5 +59,5 @@
   "construct": "pSG5.T deletion constructs T(1-300), T(137-400), T(156-400)",
   "assay": "indirect immunofluorescence",
   "source_quote": "In our deletion analysis we were able to define the region between amino acid residues 137 and 320 as necessary and sufficient to achieve exclusive nuclear localization of the T protein. Further truncation from either side led to partial cytoplasmic retention of the T protein.",
-  "notes": "Detected by indirect immunofluorescence with anti-TN1-123 and anti-TC328-420 polyclonal antisera and DAPI nuclear counterstaining in Cos7 cells (Figure 6). Candidate basic-residue clusters lie at residues 145-151 and 278-286, conserved across vertebrate T proteins."
+  "notes": "Detected by indirect immunofluorescence with anti-TN1-123 and anti-TC328-420 polyclonal antisera and DAPI nuclear counterstaining in Cos7 cells (Figure 6). Candidate basic-residue clusters lie at residues 145-151 and 278-286, conserved across vertebrate T proteins. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground), UniProtKB, and Cellosaurus: UniProtKB:P20293 (TBXT_MOUSE, 436 aa; normalizes to NCBIGene:20997), NCBIGene:20997 (mouse T/Tbxt, NCBITaxon:10090); context NCBITaxon:10090 (Mus musculus), CVCL_0224 (COS-7). Claim-only (semantic_triple: null per DESIGN.md A7; nuclear localization domain mapping has no predicate in edge_constraints.yaml; RTX-KG2 triple check N/A)."
 }
