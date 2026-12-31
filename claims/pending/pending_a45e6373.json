@@ -6,11 +6,49 @@
   "source_year": 2020,
   "source_date": "2020-07-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010993",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010663",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031982",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025100",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033668",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral subcortex morphology",
+    "object_id": "HP:0010993",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_tier": "primary",
   "agent_type": "text_mining_agent",
@@ -21,6 +59,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "a45e6373",
@@ -31,5 +74,8 @@
   "source_quote": "Gross volumetric analysis revealed significant group differences across the majority of ROIs (14/17), with moderate to large effects (Cohen’s d = −0.90 – 0.93) (Figure 1; Supplemental Table S14). The pattern of effects included significantly lower volumes, in 22q11DS relative to HC for total ICV, thalamus, putamen, hippocampus, and amygdala.",
   "tissue": "subcortical brain structures",
   "assay": "T1-weighted structural brain MRI (FreeSurfer 5.3.0)",
-  "notes": "Multicenter ENIGMA cohort (11 study sites / 14 scanners, age 6-56 years, 49% female). Results remained essentially unchanged when adjusting for medication, IQ, and treating scanning site as a random effect."
+  "notes": "Multicenter ENIGMA cohort (11 study sites / 14 scanners, age 6-56 years, 49% female). Results remained essentially unchanged when adjusting for medication, IQ, and treating scanning site as a random effect. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0010993 (Abnormal cerebral subcortex morphology), HP:0010663 (Abnormal thalamus morphology), HP:0031982 (Abnormal putamen morphology), HP:0025100 (Abnormal hippocampus morphology), HP:0033668 (Abnormal amygdala morphology), NCBITaxon:9606 (Homo sapiens), UBERON:0000454 (cerebral subcortex), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000454",
+  "assay_id": "OBI:0002985"
 }

@@ -6,7 +6,18 @@
   "source_year": 2020,
   "source_date": "2020-07-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010993",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +32,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "e1b57e3c",
@@ -31,5 +47,8 @@
   "source_quote": "While no gross volume differences between 22q11DS subjects with A-B versus A-D deletions surpassed multiple comparison correction (Figure 2; Supplemental Table S14), shape analysis revealed that subjects with A-B deletions had higher local SA (higher Jacobian measures) in the hippocampus, thalamus, and putamen, with lower caudate and accumbens thickness/Jacobian measures, compared to those with A-D deletions (Figure 2).",
   "tissue": "subcortical brain structures",
   "assay": "T1-weighted structural brain MRI (FreeSurfer 5.3.0)",
-  "notes": "Matched deletion subtype comparison (106 A-D, 23 A-B, 86 HC); limited A-B sample size."
+  "notes": "Matched deletion subtype comparison (106 A-D, 23 A-B, 86 HC); limited A-B sample size. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0010993 (Abnormal cerebral subcortex morphology), NCBITaxon:9606 (Homo sapiens), UBERON:0000454 (cerebral subcortex), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null, DESIGN.md A7): null statistical finding comparing within-22q11.2DS LCR A-B vs A-D deletion subtypes. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000454",
+  "assay_id": "OBI:0002985"
 }

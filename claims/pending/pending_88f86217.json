@@ -6,11 +6,44 @@
   "source_year": 2020,
   "source_date": "2020-07-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0006956",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002339",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010994",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025100",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Lateral ventricle dilatation",
+    "object_id": "HP:0006956",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_tier": "primary",
   "agent_type": "text_mining_agent",
@@ -21,6 +54,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "88f86217",
@@ -31,5 +69,8 @@
   "source_quote": "In contrast, 22q11DS cases had greater ventricular, caudate and accumbens volumes. Effects were greatest for the lateral ventricles (54.05–60.02% weighted mean difference, larger in 22q11DS) and the hippocampus (10.75–11.85% weighted mean difference, smaller in 22q11DS).",
   "tissue": "subcortical brain structures",
   "assay": "T1-weighted structural brain MRI (FreeSurfer 5.3.0)",
-  "notes": "Multicenter ENIGMA cohort (n = 533 22q11DS vs 330 HC). Effects remained essentially unchanged after adjusting for medication, IQ, and scanning site as a random effect."
+  "notes": "Multicenter ENIGMA cohort (n = 533 22q11DS vs 330 HC). Effects remained essentially unchanged after adjusting for medication, IQ, and scanning site as a random effect. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0006956 (Lateral ventricle dilatation), HP:0002339 (Abnormal caudate nucleus morphology), HP:0010994 (Abnormal corpus striatum morphology; covers nucleus accumbens), HP:0025100 (Abnormal hippocampus morphology), NCBITaxon:9606 (Homo sapiens), UBERON:0000454 (cerebral subcortex), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000454",
+  "assay_id": "OBI:0002985"
 }

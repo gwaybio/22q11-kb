@@ -6,7 +6,33 @@
   "source_year": 2020,
   "source_date": "2020-07-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005485",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025100",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033668",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010663",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +47,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "85a14bbd",
@@ -31,5 +62,8 @@
   "source_quote": "22q+Psy showed significantly smaller hippocampal, amygdala, right thalamus and ICV volumes compared to the matched 22q-Psy cohort (Figure 3; Supplemental Table S14). These effects were similar when adjusting for medication (Supplemental Table S24) and IQ (Supplemental Table 25).",
   "tissue": "subcortical brain structures",
   "assay": "T1-weighted structural brain MRI (FreeSurfer 5.3.0)",
-  "notes": "Cohen's d range -0.91 to 0.53 (Abstract). When additionally adjusting for ICV, no gross volumetric group differences survived multiple comparison correction, likely due to significantly lower overall ICV in 22q+Psy."
+  "notes": "Cohen's d range -0.91 to 0.53 (Abstract). When additionally adjusting for ICV, no gross volumetric group differences survived multiple comparison correction, likely due to significantly lower overall ICV in 22q+Psy. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005485 (psychotic disorder), HP:0025100 (Abnormal hippocampus morphology), HP:0033668 (Abnormal amygdala morphology), HP:0010663 (Abnormal thalamus morphology), NCBITaxon:9606 (Homo sapiens), UBERON:0000454 (cerebral subcortex), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null, DESIGN.md A7): within-22q11.2DS subgroup comparison (22q+Psy vs 22q-Psy) across multiple ROIs. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000454",
+  "assay_id": "OBI:0002985"
 }

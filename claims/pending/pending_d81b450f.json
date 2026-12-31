@@ -6,7 +6,28 @@
   "source_year": 2020,
   "source_date": "2020-07-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002339",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002453",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010663",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +42,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "d81b450f",
@@ -31,5 +57,8 @@
   "source_quote": "In addition, a significant group-by-age interaction was detected for the bilateral caudate, pallidum and left thalamus. Whereas the left thalamus and bilateral caudate volumes tended to be lower in 22q11DS with increasing age, the pattern was flipped for the pallidum (i.e., greater age-associated decrease in pallidum volume in HC, relative to 22q11DS; Supplemental Table 18; Supplemental Figure F3).",
   "tissue": "subcortical brain structures",
   "assay": "T1-weighted structural brain MRI (FreeSurfer 5.3.0)",
-  "notes": "No sex-by-diagnosis interactions were detected for any subcortical ROI."
+  "notes": "No sex-by-diagnosis interactions were detected for any subcortical ROI. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002339 (Abnormal caudate nucleus morphology), HP:0002453 (Abnormal globus pallidus morphology), HP:0010663 (Abnormal thalamus morphology), NCBITaxon:9606 (Homo sapiens), UBERON:0000454 (cerebral subcortex), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null, DESIGN.md A7): group-by-age interaction across multiple subcortical structures with opposing age trajectories. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000454",
+  "assay_id": "OBI:0002985"
 }
