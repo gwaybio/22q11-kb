@@ -122,3 +122,4 @@
 | Fromer 2016 | 27668389 | 0 | 2026-12-30 | 0 claims |
 | Reginia 2018 | 30538645 | 0 | 2026-12-30 | 0 claims |
 | Trubetskoy V et al. (2022) Nature | 35396580 | 0 | 2026-12-30 | 0 claims |
+| Föcking 2021 | 30635638 | 0 | 2026-12-30 | 0 claims |
