@@ -473,3 +473,4 @@
 | Bakrania 2008 | 18252212 | 10 | 2026-12-30 | pending_48df87f1,pending_e7b9a888,pending_ba85ed47,pending_15773371,pending_e9f68ac9,pending_0526afd9,pending_8784fc80,pending_28c49f7e,pending_cb66878c,pending_526baaa0 |
 | Gross 2005 | 15755805 | 10 | 2026-12-30 | pending_a818945c, pending_9052836e, pending_6aebb449, pending_b9e072f6, pending_f4ab297a, pending_bcc161bb, pending_cc015d59, pending_8d315be4, pending_b2e0899b, pending_ab4f4540 |
 | Molotkov 2006 | 16611695 | 12 | 2026-12-30 | 3f0821f3,2443d043,7f3c5f23,7653e360,b82fac7d,a55fe9c6,3666ad6b,597ac92a,579eec88,27547121,c834b212,70064a06 |
+| Kispert 1993 | 8344258 | 10 | 2026-12-30 | 3f64dbb3, 920999dc, f0cae616, 141128c5, d5dfa29d, 85c63608, 328f6525, 4863e8cc, b373bdc5, 03e30d4f |
