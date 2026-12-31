@@ -13,7 +13,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,11 +36,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "6734427c",
   "assay": "numerical magnitude comparison (Distance Effect) task",
   "claim_text": "On a numerical magnitude comparison (Distance Effect) task comparing digits and dot arrays to 5, reaction time analyses between children with 22q11.2 deletion syndrome (n = 12) and typically developing controls (n = 15) reveal a significant magnitude-by-distance-by-group interaction (F(1,25) = 6.23, p = 0.02) and a significant 4-way magnitude-by-distance-by-notation-by-group interaction (F(1,25) = 6.72, p = 0.02), with no main effect of notation, magnitude, or group.",
-  "source_quote": "Reaction time analyses revealed a significant main effect of distance [F (1, 25) = 4.73, p < .001], and a magnitude \u00d7 distance \u00d7 group interaction [F (1, 25) = 6.23, p = .02], as well as a significant 4-way interaction between magnitude \u00d7 distance \u00d7 notation \u00d7 group [F (1, 25) = 6.72, p = .02]. There was no main effect of notation, magnitude, or group.",
-  "notes": "Repeated-measures ANOVA with notation (digit vs dot), distance (close vs far from 5), and magnitude (<5 vs >5) as within-subjects factors and group as between-subjects factor. Extracted from PMC4318636 full text."
+  "source_quote": "Reaction time analyses revealed a significant main effect of distance [F (1, 25) = 4.73, p < .001], and a magnitude × distance × group interaction [F (1, 25) = 6.23, p = .02], as well as a significant 4-way interaction between magnitude × distance × notation × group [F (1, 25) = 6.72, p = .02]. There was no main effect of notation, magnitude, or group.",
+  "notes": "Repeated-measures ANOVA with notation (digit vs dot), distance (close vs far from 5), and magnitude (<5 vs >5) as within-subjects factors and group as between-subjects factor. Extracted from PMC4318636 full text. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens); cognitive task assay left ungrounded. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent). Claim-only (semantic_triple: null per DESIGN.md A7): measured numerical magnitude comparison task reaction time interactions and null main effects.",
+  "organism_id": "NCBITaxon:9606"
 }

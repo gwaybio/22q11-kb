@@ -13,7 +13,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,11 +36,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "2c9eda86",
   "assay": "numerical magnitude comparison (Distance Effect) task",
   "claim_text": "On a numerical magnitude comparison (Distance Effect) task, children with 22q11.2 deletion syndrome (n = 12) make significantly more errors overall than typically developing controls (n = 15; 12.0% vs. 2.3%, Mann-Whitney U = 25.5, p = 0.001), with the highest error rates occurring for 4 dots (13.8%) and 4 digits (15%).",
   "source_quote": "22q children made significantly more errors than controls overall (12.0% vs. 2.3%), with highest error rates occurring for 4 dots (13.8%) and 4 digits (15%) (Mann-Whitney U = 25.5, p = .001).",
-  "notes": "Non-parametric Mann-Whitney U comparison of overall error rates on the Distance Effect task. Extracted from PMC4318636 full text."
+  "notes": "Non-parametric Mann-Whitney U comparison of overall error rates on the Distance Effect task. Extracted from PMC4318636 full text. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens); cognitive task assay left ungrounded. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent). Claim-only (semantic_triple: null per DESIGN.md A7): measured numerical magnitude comparison task error rate outcome.",
+  "organism_id": "NCBITaxon:9606"
 }

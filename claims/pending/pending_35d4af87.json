@@ -13,7 +13,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,11 +36,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "35d4af87",
   "assay": "numerical magnitude comparison (Distance Effect) task",
   "claim_text": "On a numerical magnitude comparison task relative to 5, children with 22q11.2 deletion syndrome (n = 12) show a significant 3-way notation-by-magnitude-by-distance interaction (F(1,11) = 7.14, p = 0.02): they do not show the expected distance effect for 1 vs. 4 dots, 1 vs. 4 digits, or 6 vs. 9 digits, but respond significantly faster to 9 dots than to 6 dots (t = 4.16, p = 0.002).",
   "source_quote": "Although there were no main effects of magnitude or notation, there was a significant 3-way interaction between notation, magnitude and distance [F (1, 11) = 7.14, p = .02]. 22q children did not show the expected distance effect for 1 vs. 4 dots or digits, or 6 vs. 9 digits, but had significantly faster RTs for 9 dots than for 6 dots (t = 4.16; p = .002).",
-  "notes": "Within-group analysis of 22q11.2DS children (n=12). By contrast, controls (n=15) showed faster RTs for 1 vs 4 dots (p<0.001), 1 vs 4 digits (p=0.004), 9 vs 6 digits (p=0.02), and trend for 9 vs 6 dots (p=0.08). Extracted from PMC4318636 full text."
+  "notes": "Within-group analysis of 22q11.2DS children (n=12). By contrast, controls (n=15) showed faster RTs for 1 vs 4 dots (p<0.001), 1 vs 4 digits (p=0.004), 9 vs 6 digits (p=0.02), and trend for 9 vs 6 dots (p=0.08). Extracted from PMC4318636 full text. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens); cognitive task assay left ungrounded. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent). Claim-only (semantic_triple: null per DESIGN.md A7): within-group measured numerical magnitude comparison reaction time profile.",
+  "organism_id": "NCBITaxon:9606"
 }
