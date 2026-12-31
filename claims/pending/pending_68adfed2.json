@@ -8,9 +8,32 @@
   "source_date": "2012-10-10",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "enhanced long-term potentiation",
+    "object_id": "MP:0003008",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003008",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0060291",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +42,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +62,9 @@
   "cell_type": "CA3-CA1 pyramidal neuron",
   "genotype": "Df(16)2/+",
   "assay": "extracellular field EPSP electrophysiology in acute hippocampal slices",
-  "notes": "On average, LTP in mature Df(16)2/+ mice was ~100% higher than WT littermates; basal synaptic transmission was normal at both ages (p > 0.05)."
+  "notes": "On average, LTP in mature Df(16)2/+ mice was ~100% higher than WT littermates; basal synaptic transmission was normal at both ages (p > 0.05). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (MP/UBERON/CL/OBI); RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 HAS_PHENOTYPE MP:0003008 (positive); context: NCBITaxon:10090, UBERON:0001954 (Ammon's horn/hippocampus), CL:0000598 (pyramidal neuron; spans CA3-CA1), OBI:0000454 (extracellular electrophysiology recording assay); genotype_id left null (Df(16)2/+).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001954",
+  "cell_type_id": "CL:0000598",
+  "assay_id": "OBI:0000454"
 }

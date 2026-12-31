@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:387180",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:11938",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O55143",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -35,5 +56,9 @@
   "genotype": "wild-type (C57BL/6J)",
   "construct": "AAV-Synapsin-GFP-miR-185",
   "assay": "in vivo AAV-mediated miRNA overexpression and quantitative Western blotting",
-  "notes": "Injected at 10 weeks of age into CA3 (n = 4 WT mice) with GFP-only AAV in contralateral hemisphere as control; measured in whole hippocampus at 16 weeks (p < 0.05)."
+  "notes": "Injected at 10 weeks of age into CA3 (n = 4 WT mice) with GFP-only AAV in contralateral hemisphere as control; measured in whole hippocampus at 16 weeks (p < 0.05). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (UBERON/CL/OBI); RTX-KG2 check N/A. Claim-only (semantic_triple: null per DESIGN.md A7): miRNA-mediated downregulation of SERCA2 protein abundance (INHIBITS requires Drug/Protein subject and activity aspect). Entities: NCBIGene:387180 (Mir185), NCBIGene:11938 (Atp2a2), UniProtKB:O55143 (mouse SERCA2); context: NCBITaxon:10090, UBERON:0001954, CL:0020068 (CA3 pyramidal cell), OBI:0000854.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001954",
+  "cell_type_id": "CL:0020068",
+  "assay_id": "OBI:0000854"
 }

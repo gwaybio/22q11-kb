@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:94223",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:11938",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O55143",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +59,8 @@
   "tissue": "hippocampus",
   "genotype": "Dgcr8+/-",
   "assay": "quantitative Western blotting of hippocampal P2 synaptosomal fractions",
-  "notes": "SERCA2 protein levels were normalized to beta-actin; elevation was detected in crude P2 synaptosomal fractions but not whole-hippocampal lysates."
+  "notes": "SERCA2 protein levels were normalized to beta-actin; elevation was detected in crude P2 synaptosomal fractions but not whole-hippocampal lysates. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (UBERON/OBI); RTX-KG2 check N/A. Claim-only (semantic_triple: null per DESIGN.md A7): gene haploinsufficiency effect on synaptic protein abundance (no edge_constraints.yaml predicate applies). Entities: NCBIGene:94223 (Dgcr8), NCBIGene:11938 (Atp2a2), UniProtKB:O55143 (mouse SERCA2), MONDO:0018923; context: NCBITaxon:10090, UBERON:0001954, OBI:0000854 (western blot assay).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001954",
+  "assay_id": "OBI:0000854"
 }
