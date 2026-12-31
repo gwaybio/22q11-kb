@@ -5,8 +5,41 @@
   "source_year": 2000,
   "source_date": "2000-06-01",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13798",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17702",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002109",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000565",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000557",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "En1",
+    "subject_id": "NCBIGene:13798",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal limb morphology",
+    "object_id": "MP:0002109",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_tier": "primary",
   "curation_history": [
@@ -14,6 +47,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -28,5 +66,8 @@
   "genotype": "Msx2-En1 homozygous",
   "construct": "Msx2-En1 transgene",
   "assay": "newborn skeletal bone and cartilage preparation",
-  "source_quote": "Homozygous transgenics were overall more severely affected, with forelimbs having only 1–2 digits (70%), or truncation below the humerus (10%, Fig. 4D). 20% had more mildly affected forelimbs, with only digits 4 and 5 malformed. The majority of homozygotes lacked hindlimbs, with only small fragments of the femur present (80%, Fig. 4G)."
+  "source_quote": "Homozygous transgenics were overall more severely affected, with forelimbs having only 1\u20132 digits (70%), or truncation below the humerus (10%, Fig. 4D). 20% had more mildly affected forelimbs, with only digits 4 and 5 malformed. The majority of homozygotes lacked hindlimbs, with only small fragments of the femur present (80%, Fig. 4G).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002101",
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MP/GO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple encodes homozygous Msx2-En1 dose-dependent severe limb truncation phenotype (MP:0002109 abnormal limb morphology), with specific phenotypes MP:0000565 (oligodactyly) and MP:0000557 (absent hindlimb) plus promoter gene NCBIGene:17702 (Msx2) in related_nodes. Context: NCBITaxon:10090 (Mus musculus), UBERON:0002101 (limb)."
 }

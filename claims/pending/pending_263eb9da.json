@@ -5,8 +5,46 @@
   "source_year": 2000,
   "source_date": "2000-06-01",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13798",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17702",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000565",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004360",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000562",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002109",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "En1",
+    "subject_id": "NCBIGene:13798",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "oligodactyly",
+    "object_id": "MP:0000565",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_tier": "primary",
   "curation_history": [
@@ -14,6 +52,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -28,6 +71,8 @@
   "genotype": "Msx2-En1 hemizygous",
   "construct": "Msx2-En1 transgene",
   "assay": "newborn skeletal bone and cartilage preparation",
-  "source_quote": "In the forelimbs of the hemizygotes, the most common phenotype was loss of digits 3, 4 and/or 5 (69%) (Fig. 4, cf. C with B). Generation of only a single digit was seen in rare cases (3%). The zeugopod was also affected with partial (8%) or complete loss of the ulna (8%). In cases of partial ulna loss, the proximal portion is preserved, and the radius is bowed. The hindlimbs of hemizygotes frequently had a nearly complete absence of the autopod, with one malformed digit consisting of cartilaginous fragments distal to the zeugopod (67%) (Fig. 4, cf. F with E). Occasionally, extra partial digits were seen in both forelimbs (10%) and hindlimbs (13%), which did not show any preferential anterior–posterior localization (Fig. 4H, arrowheads).",
-  "notes": "Assessed in n=25 newborns across hemizygous and homozygous litters (line 86; similar defects observed in lines 25 and 95)."
+  "source_quote": "In the forelimbs of the hemizygotes, the most common phenotype was loss of digits 3, 4 and/or 5 (69%) (Fig. 4, cf. C with B). Generation of only a single digit was seen in rare cases (3%). The zeugopod was also affected with partial (8%) or complete loss of the ulna (8%). In cases of partial ulna loss, the proximal portion is preserved, and the radius is bowed. The hindlimbs of hemizygotes frequently had a nearly complete absence of the autopod, with one malformed digit consisting of cartilaginous fragments distal to the zeugopod (67%) (Fig. 4, cf. F with E). Occasionally, extra partial digits were seen in both forelimbs (10%) and hindlimbs (13%), which did not show any preferential anterior\u2013posterior localization (Fig. 4H, arrowheads).",
+  "notes": "Assessed in n=25 newborns across hemizygous and homozygous litters (line 86; similar defects observed in lines 25 and 95). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MP/GO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple encodes primary dominant phenotype (oligodactyly, 69% forelimb / 67% hindlimb) from Msx2-En1 transgenic En1 misexpression; co-occurring phenotypes (MP:0004360 absent ulna, MP:0000562 polydactyly, MP:0002109 abnormal limb morphology) and promoter gene NCBIGene:17702 (Msx2) listed in related_nodes. Context: NCBITaxon:10090 (Mus musculus), UBERON:0002101 (limb).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002101"
 }
