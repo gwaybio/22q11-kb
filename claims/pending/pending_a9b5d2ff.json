@@ -12,7 +12,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009142",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000736",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +37,17 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "a9b5d2ff",
@@ -33,5 +55,5 @@
   "evidence_strength": 2,
   "source_quote": "For comparative purposes, we also considered the correlations between %PPI and %LTR, and the remaining ANT variables ( Table 3 ). As the table suggests, %PPI does not appear to be associated with any of the other ANT index measures.",
   "assay": "acoustic startle prepulse inhibition (PPI) paradigm and child Attention Network Test (ANT)",
-  "notes": "Exploratory secondary correlation analysis (Table 3) confirming specificity of %PPI correlation to ANT Executive attention. Within 22q11DS (n=21), %PPI correlations were r=-0.003 (%LTR), -0.130 (Alert), -0.219 (Orient), 0.157 (Accuracy), and -0.276 (RT)."
+  "notes": "Exploratory secondary correlation analysis (Table 3) confirming specificity of %PPI correlation to ANT Executive attention. Within 22q11DS (n=21), %PPI correlations were r=-0.003 (%LTR), -0.130 (Alert), -0.219 (Orient), 0.157 (Accuracy), and -0.276 (RT). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MP:0009142 (decreased prepulse inhibition), HP:0000736 (Short attention span), NCBITaxon:9606 (Homo sapiens); composite assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): null exploratory correlation analysis across %PPI and multiple ANT behavioral task metrics. RTX-KG2 check N/A."
 }

@@ -10,9 +10,27 @@
   "source_date": "2005-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "decreased prepulse inhibition",
+    "object_id": "MP:0009142",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009142",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +39,17 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "492c6909",
@@ -33,5 +57,5 @@
   "evidence_strength": 3,
   "source_quote": "%PPI for children with 22q11DS was significantly less than that of sibling controls (22q11DS and control sibling %PPI means = 22.97 and 42.75%, respectively, mean diff = 19.78%, F 1,42 = 6.52, P = 0.014). No effect of gender was apparent.",
   "assay": "acoustic startle prepulse inhibition (PPI) paradigm with photoelectric cell eyeblink recording (100 ms lead interval, 70 dB prepulse, 104 dB pulse)",
-  "notes": "Primary hypothesized ANOVA controlling for gender in medication-free children with FISH-confirmed 22q11DS (n=21) and unaffected sibling controls (n=25). Male %PPI means were 18.60% (22q11DS) vs 50.60% (controls); female %PPI means were 26.93% (22q11DS) vs 36.58% (controls)."
+  "notes": "Primary hypothesized ANOVA controlling for gender in medication-free children with FISH-confirmed 22q11DS (n=21) and unaffected sibling controls (n=25). Male %PPI means were 18.60% (22q11DS) vs 50.60% (controls); female %PPI means were 26.93% (22q11DS) vs 36.58% (controls). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE MP:0009142 (decreased prepulse inhibition), NCBITaxon:9606 (Homo sapiens); assay_id left null (specialized photoelectric acoustic startle PPI paradigm). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

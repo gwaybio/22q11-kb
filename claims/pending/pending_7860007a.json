@@ -10,9 +10,27 @@
   "source_date": "2005-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Impaired executive functioning",
+    "object_id": "HP:0033051",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +39,17 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "7860007a",
@@ -33,5 +57,5 @@
   "evidence_strength": 3,
   "source_quote": "For children with 22q11DS, however, EXECUTIVE was significantly higher than that of control siblings (log values for 22q11 and sibling control means = 1.87 (0.40) and 1.70 (0.41), mean diff = 0.17, F 1,41 = 11.6, P = 0.002). This model also revealed a significant interaction effect for group × accuracy (F 1,41 = 11.1, P = 0.002).",
   "assay": "child Attention Network Test (ANT)",
-  "notes": "Primary hypothesized ANCOVA (accuracy covaried) on log10-transformed ANT Executive index scores (incongruent RT minus congruent RT; higher scores indicate less efficient executive attention). One 22q11DS child with a negative Executive index score was set to missing."
+  "notes": "Primary hypothesized ANCOVA (accuracy covaried) on log10-transformed ANT Executive index scores (incongruent RT minus congruent RT; higher scores indicate less efficient executive attention). One 22q11DS child with a negative Executive index score was set to missing. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0033051 (Impaired executive functioning), NCBITaxon:9606 (Homo sapiens); assay_id left null (child Attention Network Test). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

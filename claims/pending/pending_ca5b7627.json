@@ -12,7 +12,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000736",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +32,17 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "ca5b7627",
@@ -33,5 +50,5 @@
   "evidence_strength": 3,
   "source_quote": "ANOVA comparisons for ALERT and ORIENT suggested no significant differences between groups, and no accuracy effects (22q11DS and control sibling ALERT means (SDs) = 79.25 (38.22) and 62.04 (40.20); 22q11DS and control sibling ORIENT means (SDs) = 52.70 (34.13) and 69.04 (41.74)).",
   "assay": "child Attention Network Test (ANT)",
-  "notes": "Negative primary analysis finding showing selective sparing of Alerting and Orienting visual attention networks in children with 22q11DS (n=21) vs sibling controls (n=25). Note minor text/table rounding difference for 22q11DS Alerting mean (79.25 in Results text vs 79.23 in Table 2)."
+  "notes": "Negative primary analysis finding showing selective sparing of Alerting and Orienting visual attention networks in children with 22q11DS (n=21) vs sibling controls (n=25). Note minor text/table rounding difference for 22q11DS Alerting mean (79.25 in Results text vs 79.23 in Table 2). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000736 (Short attention span), NCBITaxon:9606 (Homo sapiens); assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding on measured ANT Alerting and Orienting behavioral sub-scores. RTX-KG2 check N/A."
 }

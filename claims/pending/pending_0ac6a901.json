@@ -12,7 +12,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003088",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +37,17 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "0ac6a901",
@@ -33,5 +55,5 @@
   "evidence_strength": 2,
   "source_quote": "Among children with 22q11DS, the slower the RT on the ANT, the greater the latency reduction effect. That is, among children with 22q11DS, greater latency reduction occurred in children who were better able to slow thumb-press responding, while children who pressed faster had less latency reduction.",
   "assay": "acoustic startle prepulse inhibition (PPI) paradigm and child Attention Network Test (ANT)",
-  "notes": "Exploratory secondary correlation (Table 3: 22q11DS r=0.455, P<0.05; sibling controls r=-0.306, NS; combined n=46 r=0.087). Authors explicitly note this non-hypothesized finding requires replication in a study hypothesizing this outcome."
+  "notes": "Exploratory secondary correlation (Table 3: 22q11DS r=0.455, P<0.05; sibling controls r=-0.306, NS; combined n=46 r=0.087). Authors explicitly note this non-hypothesized finding requires replication in a study hypothesizing this outcome. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MP:0003088 (abnormal prepulse inhibition), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens); composite assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): exploratory within-cohort correlation between two measured behavioral task outcomes (%LTR and ANT overall reaction time). RTX-KG2 check N/A."
 }
