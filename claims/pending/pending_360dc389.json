@@ -14,24 +14,54 @@
   "source_tier": "primary",
   "source_quote": "At a higher magnification in the wild-type brain, the biotinylation reagent was retained in the blood vessels, whereas in the Cld5 −/− brain, this reagent was distributed diffusely throughout the brain parenchyma with some concentration in blood vessels (Fig. 5, b , b′, c, and c′).",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Cldn5",
+    "subject_id": "NCBIGene:12741",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal blood-brain barrier function",
+    "object_id": "MP:0005167",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12741",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0005167",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003070",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "tissue": "brain",
+  "tissue_id": "UBERON:0000955",
   "genotype": "Cld5-/-",
   "assay": "transcardial perfusion tracer permeability assay (EZ-Link Sulfo-NHS-Biotin, 443 D)",
-  "notes": "Resuscitated E18.5 embryos from Cld5+/- intercrosses; leakage was already detectable 1 min after perfusion (Fig. 6) and involved both brain and spinal cord (Fig. 5a').",
+  "notes": "Resuscitated E18.5 embryos from Cld5+/- intercrosses; leakage was already detectable 1 min after perfusion (Fig. 6) and involved both brain and spinal cord (Fig. 5a'). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, NCBITaxon:10090): NCBIGene:12741 (Cldn5, mouse), MP:0005167 (abnormal blood-brain barrier function), MP:0003070 (increased vascular permeability), NCBITaxon:10090 (Mus musculus), UBERON:0000955 (brain); genotype_id left unset. RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }

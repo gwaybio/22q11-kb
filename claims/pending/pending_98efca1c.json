@@ -14,24 +14,54 @@
   "source_tier": "primary",
   "source_quote": "Interestingly, in the Cld5 −/− brain, nuclei of not only endothelial cells but also surrounding neurons/glial cells were intensively stained by H33258, whereas dextran was detected only within blood vessels.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Cldn5",
+    "subject_id": "NCBIGene:12741",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal blood-brain barrier function",
+    "object_id": "MP:0005167",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12741",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0005167",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003070",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "tissue": "brain",
+  "tissue_id": "UBERON:0000955",
   "genotype": "Cld5-/-",
   "assay": "transcardial perfusion dual-tracer assay (Hoechst H33258 562 D and 10 kD dextran)",
-  "notes": "In wild-type E18.5 littermate brains after 5-min incubation, both 10 kDa dextran and Hoechst H33258 remained within blood vessels (H33258 stained only endothelial nuclei).",
+  "notes": "In wild-type E18.5 littermate brains after 5-min incubation, both 10 kDa dextran and Hoechst H33258 remained within blood vessels (H33258 stained only endothelial nuclei). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, NCBITaxon:10090): NCBIGene:12741 (Cldn5, mouse), MP:0005167 (abnormal blood-brain barrier function), MP:0003070 (increased vascular permeability), NCBITaxon:10090 (Mus musculus), UBERON:0000955 (brain); genotype_id left unset. RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }
