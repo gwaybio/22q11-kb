@@ -8,7 +8,23 @@
   "source_date": "2009-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:92843",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:112400",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:31746",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -28,9 +49,12 @@
   "claim_type": "drug_response",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
-  "source_quote": "When slices were pretreated with 10 μM PD158780 for 30 min, to allow penetration of the inhibitor into the cell, subsequent application of 2 nM NRG-1β did not alter significantly the power of kainate-induced gamma oscillations ( Fig. 1 D ; 105 ± 58%; n = 6; P = 0.13).",
+  "source_quote": "When slices were pretreated with 10 \u03bcM PD158780 for 30 min, to allow penetration of the inhibitor into the cell, subsequent application of 2 nM NRG-1\u03b2 did not alter significantly the power of kainate-induced gamma oscillations ( Fig. 1 D ; 105 \u00b1 58%; n = 6; P = 0.13).",
   "organism": "Wistar rat",
   "tissue": "hippocampal CA3 stratum pyramidale",
   "assay": "extracellular field recording in acute hippocampal slices",
-  "notes": "Male Wistar rats (4-5 weeks); Fig. 1D comparison KA + PD/NRG-1beta vs KA + NRG-1beta P = 0.013."
+  "notes": "Male Wistar rats (4-5 weeks); Fig. 1D comparison KA + PD/NRG-1beta vs KA + NRG-1beta P = 0.013. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:10116) and EBI OLS4 (UBERON/OBI); RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): slice-level pharmacological blockade of NRG-1beta gamma oscillation potentiation by pan-ErbB antagonist PD158780.",
+  "organism_id": "NCBITaxon:10116",
+  "tissue_id": "UBERON:0014550",
+  "assay_id": "OBI:0000454"
 }

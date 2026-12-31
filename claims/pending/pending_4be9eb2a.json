@@ -8,17 +8,45 @@
   "source_date": "2009-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13869",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008948",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19293",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Erbb4",
+    "subject_id": "NCBIGene:13869",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "decreased neuron number",
+    "object_id": "MP:0008948",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -28,11 +56,15 @@
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
-  "source_quote": "This analysis revealed that the numerical density (cells/mm 3 ) of PV-positive cell bodies is reduced by 31% in cornu ammonis of ErbB4 MHC-ErbB4 −/− compared with WT mice ( Fig. 3 E ; WT: 1183 ± 98, n = 4; ErbB4 MHC-ErbB4 −/−: 812 ± 58, n = 4; P = 0.017).",
+  "source_quote": "This analysis revealed that the numerical density (cells/mm 3 ) of PV-positive cell bodies is reduced by 31% in cornu ammonis of ErbB4 MHC-ErbB4 \u2212/\u2212 compared with WT mice ( Fig. 3 E ; WT: 1183 \u00b1 98, n = 4; ErbB4 MHC-ErbB4 \u2212/\u2212: 812 \u00b1 58, n = 4; P = 0.017).",
   "organism": "Mus musculus",
   "genotype": "ErbB4 MHC-ErbB4 -/-",
   "cell_type": "parvalbumin-positive interneuron",
   "tissue": "hippocampus cornu ammonis",
   "assay": "parvalbumin immunohistochemistry and cell quantification",
-  "notes": "Adult mice (9-12 weeks), 16-20 horizontal 50 um sections per animal, 2-tailed Student's t-test. The 31% loss did not alter across-layer distribution of PV+ cells (2-way ANOVA, P = 0.787, n = 2 per genotype)."
+  "notes": "Adult mice (9-12 weeks), 16-20 horizontal 50 um sections per animal, 2-tailed Student's t-test. The 31% loss did not alter across-layer distribution of PV+ cells (2-way ANOVA, P = 0.787, n = 2 per genotype). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:10090) and EBI OLS4 (MP/CL/UBERON/OBI); RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 absent). Triple: NCBIGene:13869 (Erbb4) GENE_ASSOCIATED_WITH_CONDITION MP:0008948 (decreased neuron number); genotype_id omitted for compound KO + cardiac MHC-ErbB4 rescue transgene.",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:4023018",
+  "tissue_id": "UBERON:0001954",
+  "assay_id": "OBI:0001986"
 }
