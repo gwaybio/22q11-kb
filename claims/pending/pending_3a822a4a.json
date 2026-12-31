@@ -13,7 +13,18 @@
   "source_date": "2010-12-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006325",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0001709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,12 +36,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
   "assay": "ChIP-Seq",
-  "notes": "Evaluated across 118,935 distal H3K4me1-enriched enhancers in fibroblasts, fibroblast-derived iPS cells, and ES cells (Fig. 4A-B).",
-  "cell_type": "induced pluripotent stem cell"
+  "notes": "Evaluated across 118,935 distal H3K4me1-enriched enhancers in fibroblasts, fibroblast-derived iPS cells, and ES cells (Fig. 4A-B). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground): GO:0006325 (chromatin organization), GO:0001709 (cell fate determination), NCBITaxon:10090 (mouse), OBI:0000716 (ChIP-seq assay); cell_type_id left null (CL lacks an exact induced pluripotent stem cell term). Claim-only (semantic_triple: null, DESIGN.md A7): global H3K4me1 enhancer landscape correlation during nuclear reprogramming; RTX-KG2 check N/A.",
+  "cell_type": "induced pluripotent stem cell",
+  "organism_id": "NCBITaxon:10090",
+  "assay_id": "OBI:0000716"
 }

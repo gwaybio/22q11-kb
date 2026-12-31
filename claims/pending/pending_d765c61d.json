@@ -13,7 +13,18 @@
   "source_date": "2010-12-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19724",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007399",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,12 +36,20 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
   "assay": "ChIP-Seq",
-  "notes": "Motif analysis also identified the Rfx x-box motif at NPC enhancers (P = 4.5E-125), validated by Rfx1 ChIP-Seq.",
-  "cell_type": "neural progenitor cell"
+  "notes": "Motif analysis also identified the Rfx x-box motif at NPC enhancers (P = 4.5E-125), validated by Rfx1 ChIP-Seq. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, NCBITaxon:10090): NCBIGene:19724 (Rfx1), GO:0007399 (nervous system development), NCBITaxon:10090 (mouse), CL:0011020 (neural progenitor cell), OBI:0000716 (ChIP-seq assay). Claim-only (semantic_triple: null, DESIGN.md A7): ChIP-Seq enrichment of Rfx1 at neural precursor enhancers; RTX-KG2 check N/A.",
+  "cell_type": "neural progenitor cell",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0011020",
+  "assay_id": "OBI:0000716"
 }

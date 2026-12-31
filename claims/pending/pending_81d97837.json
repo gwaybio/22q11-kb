@@ -13,7 +13,23 @@
   "source_date": "2010-12-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18999",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20674",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006357",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,12 +41,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
   "assay": "ChIP-Seq and microarray",
-  "notes": "Oct4 and Sox2 ChIP-Seq datasets adapted from Marson et al. (2008) and Chen et al. (2008); H3K27me3 was enriched at only 1.2% of identified ES cell enhancers.",
-  "cell_type": "embryonic stem cell"
+  "notes": "Oct4 and Sox2 ChIP-Seq datasets adapted from Marson et al. (2008) and Chen et al. (2008); H3K27me3 was enriched at only 1.2% of identified ES cell enhancers. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, NCBITaxon:10090): NCBIGene:18999 (Pou5f1/Oct4), NCBIGene:20674 (Sox2), GO:0006357 (regulation of transcription by RNA polymerase II), NCBITaxon:10090 (mouse), CL:0002322 (embryonic stem cell); assay_id left null (composite ChIP-Seq + microarray). Claim-only (semantic_triple: null, DESIGN.md A7): multi-TF enhancer binding correlation with proximal gene activity and null H3K27me3 enrichment; RTX-KG2 check N/A.",
+  "cell_type": "embryonic stem cell",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0002322"
 }
