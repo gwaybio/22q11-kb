@@ -8,9 +8,29 @@
   "source_date": "2006-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Fgf8",
+    "subject_id": "NCBIGene:14179",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "decreased cell proliferation",
+    "object_id": "MP:0000352",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14179",
+      "name": "Fgf8",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000352",
+      "name": "decreased cell proliferation",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +41,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "54876173",
@@ -33,5 +58,7 @@
   "tissue": "cardiac crescent mesoderm",
   "genotype": "Fgf8C/-; MesP1Cre/+",
   "assay": "anti-phospho-histone H3 (PHH3) immunohistochemistry",
-  "notes": "Fewer PHH3-positive mitotic cells were also observed in the proximal outflow tract and pharyngeal epithelia of 9ss conditional mutants."
+  "notes": "Fewer PHH3-positive mitotic cells were also observed in the proximal outflow tract and pharyngeal epithelia of 9ss conditional mutants. Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (taxon NCBITaxon:10090 for mouse genes).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0004139"
 }

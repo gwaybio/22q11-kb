@@ -8,9 +8,41 @@
   "source_date": "2006-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Fgf8",
+    "subject_id": "NCBIGene:14179",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal cardiac outflow tract development",
+    "object_id": "MP:0006126",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14179",
+      "name": "Fgf8",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006126",
+      "name": "abnormal cardiac outflow tract development",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0000153",
+      "name": "transposition of the great arteries",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018089",
+      "name": "double outlet right ventricle",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,17 +53,23 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "cafd6a39",
-  "claim_text": "Conditional ablation of Fgf8 in post-crescent anterior heart field mesoderm in Fgf8C/-;Mef2c-AHFCre mice causes outflow tract alignment defects—transposition of the great arteries (TGA) and double outlet right ventricle (DORV)—in 25% of mutants (n=16) without outflow tract septation failure.",
+  "claim_text": "Conditional ablation of Fgf8 in post-crescent anterior heart field mesoderm in Fgf8C/-;Mef2c-AHFCre mice causes outflow tract alignment defects\u2014transposition of the great arteries (TGA) and double outlet right ventricle (DORV)\u2014in 25% of mutants (n=16) without outflow tract septation failure.",
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "The importance of post-crescent stage mesodermal Fgf8 for subsequent OFT alignment was confirmed by the occurrence of TGA and double outlet right ventricle (DORV) in Fgf8 C/- ; Mef2c-AHFCre mutants (25%, n =16; Fig. 2S,S′ ).",
+  "source_quote": "The importance of post-crescent stage mesodermal Fgf8 for subsequent OFT alignment was confirmed by the occurrence of TGA and double outlet right ventricle (DORV) in Fgf8 C/- ; Mef2c-AHFCre mutants (25%, n =16; Fig. 2S,S\u2032 ).",
   "tissue": "anterior heart field mesoderm, outflow tract",
   "genotype": "Fgf8C/-; Mef2c-AHFCre",
   "assay": "conditional mutagenesis and newborn cardiac histology",
-  "notes": "Confirms that autocrine Fgf8 in AHF mesoderm regulates outflow tract rotation/alignment independently of outflow tract septation (all surviving Mef2c-AHFCre mutants had septated OFTs)."
+  "notes": "Confirms that autocrine Fgf8 in AHF mesoderm regulates outflow tract rotation/alignment independently of outflow tract septation (all surviving Mef2c-AHFCre mutants had septated OFTs). Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (taxon NCBITaxon:10090 for mouse genes).",
+  "organism_id": "NCBITaxon:10090"
 }

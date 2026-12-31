@@ -8,9 +8,41 @@
   "source_date": "2006-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Fgf8",
+    "subject_id": "NCBIGene:14179",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal cardiac outflow tract development",
+    "object_id": "MP:0006126",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14179",
+      "name": "Fgf8",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006126",
+      "name": "abnormal cardiac outflow tract development",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000266",
+      "name": "abnormal heart morphology",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008762",
+      "name": "embryonic lethality",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +53,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "d45863dc",
@@ -29,9 +66,10 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "Early, complete ablation of Fgf8 function in both heart fields in Fgf8 C/- ; MesP1 Cre/+ conditional mutants ( Fgf8;MesP1Cre ) disrupted HT formation, looping, and accretion of OFT/RV myocardium. These severely affected embryos (66/103, 65%) had hypoplastic heart tubes ( Fig. 2E ), short or absent OFTs, and a single dilated ventricle and atrium ( Fig. 2E′ ), and died by E10.0 with anasarca and pericardial effusion ( Fig. 2M′ ).",
+  "source_quote": "Early, complete ablation of Fgf8 function in both heart fields in Fgf8 C/- ; MesP1 Cre/+ conditional mutants ( Fgf8;MesP1Cre ) disrupted HT formation, looping, and accretion of OFT/RV myocardium. These severely affected embryos (66/103, 65%) had hypoplastic heart tubes ( Fig. 2E ), short or absent OFTs, and a single dilated ventricle and atrium ( Fig. 2E\u2032 ), and died by E10.0 with anasarca and pericardial effusion ( Fig. 2M\u2032 ).",
   "tissue": "cardiac crescent mesoderm, heart tube, outflow tract, right ventricle",
   "genotype": "Fgf8C/-; MesP1Cre/+",
   "assay": "conditional mutagenesis and embryonic morphological/histological analysis",
-  "notes": "MesP1Cre ablates Fgf8 across both primary and anterior heart field mesoderm prior to crescent formation; Fgf8C/+;MesP1Cre/+ controls were phenotypically normal (n=79 at E8-E11.5)."
+  "notes": "MesP1Cre ablates Fgf8 across both primary and anterior heart field mesoderm prior to crescent formation; Fgf8C/+;MesP1Cre/+ controls were phenotypically normal (n=79 at E8-E11.5). Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (taxon NCBITaxon:10090 for mouse genes).",
+  "organism_id": "NCBITaxon:10090"
 }

@@ -8,9 +8,29 @@
   "source_date": "2006-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Fgf8",
+    "subject_id": "NCBIGene:14179",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "increased apoptosis",
+    "object_id": "MP:0006042",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14179",
+      "name": "Fgf8",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006042",
+      "name": "increased apoptosis",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +41,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "17297fbc",
@@ -29,9 +54,10 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
-  "source_quote": "At 7-9ss, we detected excess apoptotic cells in ventral endoderm and adjacent midline SM accumulating to the OFT in both MesP1Cre and Isl1Cre mutants ( Fig. 3M-P′ , Fig. 4E-J ), relative to double heterozygote controls ( P =0.004, paired t -test; controls mean=9 cells/high-power field, n =6; mutants mean=22 cells/high-power field, n =4 Fgf8;MesP1Cre and n =5 Fgf8;Isl1Cre mutants).",
+  "source_quote": "At 7-9ss, we detected excess apoptotic cells in ventral endoderm and adjacent midline SM accumulating to the OFT in both MesP1Cre and Isl1Cre mutants ( Fig. 3M-P\u2032 , Fig. 4E-J ), relative to double heterozygote controls ( P =0.004, paired t -test; controls mean=9 cells/high-power field, n =6; mutants mean=22 cells/high-power field, n =4 Fgf8;MesP1Cre and n =5 Fgf8;Isl1Cre mutants).",
   "tissue": "ventral endoderm, midline splanchnic mesoderm, outflow tract",
   "genotype": "Fgf8C/-; MesP1Cre/+ and Fgf8C/-; Isl1Cre/+",
   "assay": "TUNEL apoptosis assay",
-  "notes": "No reproducible increase in mesodermal apoptosis was observed earlier at 0-4ss, though ventral endoderm and neuroectoderm apoptosis increased after 0ss."
+  "notes": "No reproducible increase in mesodermal apoptosis was observed earlier at 0-4ss, though ventral endoderm and neuroectoderm apoptosis increased after 0ss. Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (taxon NCBITaxon:10090 for mouse genes).",
+  "organism_id": "NCBITaxon:10090"
 }

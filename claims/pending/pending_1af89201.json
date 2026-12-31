@@ -8,9 +8,35 @@
   "source_date": "2006-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Fgf8",
+    "subject_id": "NCBIGene:14179",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "persistent truncus arteriosus",
+    "object_id": "MONDO:0018072",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14179",
+      "name": "Fgf8",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018072",
+      "name": "persistent truncus arteriosus",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006126",
+      "name": "abnormal cardiac outflow tract development",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +47,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "1af89201",
@@ -29,9 +60,10 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "Fgf8 C/- ; Isl1 Cre/+ conotruncal cushions were hypocellular relative to controls; fusion of the conotruncal cushions to form the AP septum was already underway in E10.5 Fgf8 C/+ ;Isl1 Cre/+ controls, but not in Fgf8 C/- ; Isl1 Cre/+ mutants ( Fig. 2N,O ). Remarkably, 100% of E18.5/newborn Fgf8;Isl1Cre mutants had PTA. The truncal vessel was abnormally positioned over the RV ( Fig. 2T-T″ ), which is surprising given the severity of RV hypoplasia observed at midgestation.",
+  "source_quote": "Fgf8 C/- ; Isl1 Cre/+ conotruncal cushions were hypocellular relative to controls; fusion of the conotruncal cushions to form the AP septum was already underway in E10.5 Fgf8 C/+ ;Isl1 Cre/+ controls, but not in Fgf8 C/- ; Isl1 Cre/+ mutants ( Fig. 2N,O ). Remarkably, 100% of E18.5/newborn Fgf8;Isl1Cre mutants had PTA. The truncal vessel was abnormally positioned over the RV ( Fig. 2T-T\u2033 ), which is surprising given the severity of RV hypoplasia observed at midgestation.",
   "tissue": "pharyngeal endoderm, outflow tract, conotruncal cushions",
   "genotype": "Fgf8C/-; Isl1Cre/+",
   "assay": "conditional mutagenesis and embryonic/newborn cardiac histology",
-  "notes": "65% of Fgf8C/-;Isl1Cre/+ mutants survived to E18.5/birth (n=18), whereas 35% (26/73) died early with severe cardiac hypoplasia; Fgf8C/+;Isl1Cre/+ controls had normal OFTs (n=26 at E18.5/newborn)."
+  "notes": "65% of Fgf8C/-;Isl1Cre/+ mutants survived to E18.5/birth (n=18), whereas 35% (26/73) died early with severe cardiac hypoplasia; Fgf8C/+;Isl1Cre/+ controls had normal OFTs (n=26 at E18.5/newborn). Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (taxon NCBITaxon:10090 for mouse genes).",
+  "organism_id": "NCBITaxon:10090"
 }
