@@ -13,7 +13,33 @@
   "source_date": "2003-11-25",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5413",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7290",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5902",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7353",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,12 +51,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "notes": "Pooled human cDNA panels (BD Biosciences Clontech: adult brain from donors aged 12-75 years; fetal cDNA from 12 fetuses aged 19-23 weeks). Strength 2 because authors characterize human profiling as a limited analysis.",
+  "notes": "Pooled human cDNA panels (BD Biosciences Clontech: adult brain from donors aged 12-75 years; fetal cDNA from 12 fetuses aged 19-23 weeks). Strength 2 because authors characterize human profiling as a limited analysis. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, UniProtKB (reviewed mouse), NCBI Gene, and EBI OLS4 (UBERON/CL); claim-only (semantic_triple: null) per DESIGN.md A7 (expression/localization/genomic mapping observation; no matching edge_constraints.yaml predicate). Entities: NCBIGene:5413 (human SEPTIN5/CDCrel-1), NCBIGene:1312 (human COMT), NCBIGene:7290 (human HIRA), NCBIGene:5902 (human RANBP1), NCBIGene:7353 (human UFD1/Ufd1L), NCBITaxon:9606 (Homo sapiens). tissue_id left null (brain and peripheral tissues).",
   "tissue": "fetal and adult brain and peripheral tissues",
-  "assay": "semiquantitative RT-PCR on pooled human cDNA"
+  "assay": "semiquantitative RT-PCR on pooled human cDNA",
+  "organism_id": "NCBITaxon:9606"
 }
