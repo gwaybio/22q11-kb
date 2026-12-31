@@ -8,7 +8,18 @@
   "source_date": "2005-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012290",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -37,5 +53,8 @@
     "reference_sequence": "not stated"
   },
   "source_quote": "Interestingly, abnormal vesicles were also observed in dermal fibroblasts (not shown), suggesting a generalized defect in vesicle trafficking in patient tissues.",
-  "notes": "Reported in Discussion as data not shown."
+  "notes": "Reported in Discussion as data not shown. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4 (MONDO/CL/UBERON): NCBIGene:9342 (SNAP29), MONDO:0012290 (CEDNIK syndrome); context NCBITaxon:9606, CL:0002620 (skin fibroblast), UBERON:0002067 (dermis; no generic OBI term for TEM); variant not normalized (reference_sequence: 'not stated'); claim-only (semantic_triple: null, DESIGN.md A7: ultrastructural dermal fibroblast observation). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0002620",
+  "tissue_id": "UBERON:0002067"
 }

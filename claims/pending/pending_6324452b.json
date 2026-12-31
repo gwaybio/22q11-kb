@@ -8,7 +8,13 @@
   "source_date": "2005-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012290",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +25,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +42,6 @@
   "organism": "human",
   "assay": "microsatellite genotyping and multipoint LOD score analysis",
   "source_quote": "Multipoint LOD score analysis generated a maximum score of 4.85 at marker D22S446. Haplotype analysis identified a critical recombination event in individual 8 and loss of homozygosity in individual 14, at markers D22S308 and D22S873, respectively, thereby establishing the telomeric and centromeric boundaries of the disease-associated interval.",
-  "notes": "Initial genome-wide scan of 332 microsatellite loci in 5 affected individuals identified a shared 4 Mb homozygous haplotype on 22q11.2, refined to ~2 Mb (84 genes, including SNAP29) with 13 markers across all family members using SuperLink under autosomal recessive inheritance."
+  "notes": "Initial genome-wide scan of 332 microsatellite loci in 5 affected individuals identified a shared 4 Mb homozygous haplotype on 22q11.2, refined to ~2 Mb (84 genes, including SNAP29) with 13 markers across all family members using SuperLink under autosomal recessive inheritance. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4: MONDO:0012290 (CEDNIK syndrome); context NCBITaxon:9606 (compound genotyping/linkage assay left ungrounded); claim-only (semantic_triple: null, DESIGN.md A7: chromosomal interval linkage mapping without single-gene triple). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:9606"
 }

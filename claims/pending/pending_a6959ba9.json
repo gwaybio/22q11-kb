@@ -8,7 +8,43 @@
   "source_date": "2005-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012290",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001273",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002539",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001302",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002126",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011951",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +55,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -36,5 +77,8 @@
     "reference_sequence": "not stated"
   },
   "source_quote": "Brain MRI performed on four patients showed various degrees of corpus callosum abnormalities and cortical dysplasia, with pachygyria and polimicrogyria ( fig. 1 d ). Three male patients died of aspiration pneumonia between 5 and 12 years of age.",
-  "notes": "Note source paper spelling typo \"polimicrogyria\" preserved verbatim in source_quote; n=4 brain MRIs, n=7 total patients."
+  "notes": "Note source paper spelling typo \"polimicrogyria\" preserved verbatim in source_quote; n=4 brain MRIs, n=7 total patients. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4 (HPO/MONDO/UBERON/OBI): MONDO:0012290 (CEDNIK syndrome), NCBIGene:9342 (SNAP29), HP:0001273 (Abnormal corpus callosum morphology), HP:0002539 (Cortical dysplasia), HP:0001302 (Pachygyria), HP:0002126 (Polymicrogyria), HP:0011951 (Aspiration pneumonia); context NCBITaxon:9606, UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay); variant not normalized (reference_sequence: 'not stated'); claim-only (semantic_triple: null, DESIGN.md A7: multi-phenotype imaging and clinical mortality outcome). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000955",
+  "assay_id": "OBI:0002985"
 }

@@ -8,7 +8,23 @@
   "source_date": "2005-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012290",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000962",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -36,5 +57,7 @@
     "reference_sequence": "not stated"
   },
   "source_quote": "The most striking ultrastructural abnormality in the patient epidermis was the presence of countless clear vesicles in the spinous and granular epidermal layers (fig. 4 a and 4 b ) that were not found in control epidermis (fig. 4 c and 4 d ). Vesicles of various sizes and contents were also present, abnormally, in the lower layers of the significantly thickened stratum corneum in patient skin (fig. 4 e and 4 f ) but not in normal skin (not shown).",
-  "notes": "TEM performed on skin biopsy from a CEDNIK syndrome patient and a healthy control; some normal-appearing lipid-loaded lamellar granules were also observed and secreted into the extracellular space."
+  "notes": "TEM performed on skin biopsy from a CEDNIK syndrome patient and a healthy control; some normal-appearing lipid-loaded lamellar granules were also observed and secreted into the extracellular space. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4 (HPO/MONDO/UBERON): NCBIGene:9342 (SNAP29), MONDO:0012290 (CEDNIK syndrome), HP:0000962 (Hyperkeratosis); context NCBITaxon:9606, UBERON:0001003 (skin epidermis; no generic OBI term for TEM); variant not normalized (reference_sequence: 'not stated'); claim-only (semantic_triple: null, DESIGN.md A7: ultrastructural microscopy observation). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0001003"
 }
