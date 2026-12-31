@@ -16,7 +16,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002194",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,12 +41,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "assay": "clinical developmental assessment",
   "assay_id": null,
   "variant": null,
-  "notes": "Twin 1 (birth weight 2200 g, tetralogy of Fallot with multiple hospital admissions) vs twin 2 (birth weight 2800 g, normal cardiovascular exam) at 24 months of age. Both twins could point to body parts, build towers, and imitate household jobs; authors note it is difficult to determine how much of twin 1's slower development is attributable to his numerous hospital admissions."
+  "notes": "Twin 1 (birth weight 2200 g, tetralogy of Fallot with multiple hospital admissions) vs twin 2 (birth weight 2800 g, normal cardiovascular exam) at 24 months of age. Both twins could point to body parts, build towers, and imitate household jobs; authors note it is difficult to determine how much of twin 1's slower development is attributable to his numerous hospital admissions. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and OLS4 (MONDO/HP): claim-only (semantic_triple: null per DESIGN.md A7, comparative developmental milestone observation); MONDO:0018923 (22q11.2 deletion syndrome), HP:0001636 (Tetralogy of Fallot), HP:0002194 (Delayed gross motor development), NCBITaxon:9606."
 }
