@@ -8,7 +8,23 @@
   "source_date": "2003-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001250",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +52,6 @@
   "knowledge_level": "statistical_association",
   "assay": "clinical medication assessment",
   "source_quote": "A nonsignificantly higher proportion of 22qDS-schizophrenia patients (25.00% [N=4]) than comparison patients (6.52% [N=3]) were prescribed an anticonvulsant medication (p=0.07, Fisher’s exact test). These prescriptions followed a medication-related seizure, except in the case of one comparison patient who had an abnormal EEG.",
-  "notes": "Non-significant difference (Fisher's exact p=0.07) with small event counts (4/16 vs 3/46); evidence_strength 2."
+  "notes": "Non-significant difference (Fisher's exact p=0.07) with small event counts (4/16 vs 3/46); evidence_strength 2. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO/HPO/NCBITaxon); claim-only (semantic_triple: null per DESIGN.md A7).",
+  "organism_id": "NCBITaxon:9606"
 }

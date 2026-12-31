@@ -8,7 +8,28 @@
   "source_date": "2003-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000174",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +57,6 @@
   "knowledge_level": "observation",
   "assay": "clinical evaluation and medical record review",
   "source_quote": "With respect to major birth defects requiring surgery, five (31.3%) 22qDS-schizophrenia patients had congenital cardiac defects, and seven (43.8%) had palatal defects. Five (31.3%) 22qDS-schizophrenia patients and all of the comparison patients had neither of these major birth defects.",
-  "notes": "N=16 non-ID 22qDS-schizophrenia patients; demonstrates that nearly one-third lack major surgical cardiac or palatal birth defects."
+  "notes": "N=16 non-ID 22qDS-schizophrenia patients; demonstrates that nearly one-third lack major surgical cardiac or palatal birth defects. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO/HPO/NCBITaxon); claim-only (semantic_triple: null per DESIGN.md A7).",
+  "organism_id": "NCBITaxon:9606"
 }

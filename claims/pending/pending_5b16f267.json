@@ -8,7 +8,18 @@
   "source_date": "2003-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +47,6 @@
   "knowledge_level": "statistical_association",
   "assay": "clinical medication assessment",
   "source_quote": "Antiparkinsonian use was significantly lower in the 22qDS-schizophrenia group (Table 1), probably because more second-generation antipsychotic medications were used in this group.",
-  "notes": "Antiparkinsonian use: 2/16 (12.50%) vs 26/46 (56.52%), chi2=9.29, df=1, p=0.002. Antipsychotic use: 14/16 (87.50%) vs 42/46 (91.30%), Fisher's exact p=0.64."
+  "notes": "Antiparkinsonian use: 2/16 (12.50%) vs 26/46 (56.52%), chi2=9.29, df=1, p=0.002. Antipsychotic use: 14/16 (87.50%) vs 42/46 (91.30%), Fisher's exact p=0.64. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO/HPO/NCBITaxon); claim-only (semantic_triple: null per DESIGN.md A7).",
+  "organism_id": "NCBITaxon:9606"
 }
