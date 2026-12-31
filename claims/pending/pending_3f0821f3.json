@@ -8,22 +8,45 @@
   "source_date": "2006-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:56847",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0011085",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Aldh1a3",
+    "subject_id": "NCBIGene:56847",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "postnatal lethality, complete penetrance",
+    "object_id": "MP:0011085",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -34,7 +57,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "PCR genotyping",
-  "assay_id": null,
+  "assay_id": "OBI:0000435",
   "variant": null,
   "pending_id": "3f0821f3",
   "claim_text": "Homozygous deletion of Raldh3 exon 11 in mice causes complete lethality prior to adulthood, yielding 0 Raldh3-/- (0%), 45 Raldh3+/- (64%), and 25 Raldh3+/+ (36%) offspring among 70 adult mice from heterozygous intercrosses.",
@@ -42,6 +65,6 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "Initial matings of Raldh3 +/− heterozygous null mice resulted in 70 adult offspring with the following genotypes: 0 −/− (0%), 45 +/− (64%), 25 +/+ (36%). The absence of surviving homozygous mice indicated that the Raldh3 knockout leads to a lethal phenotype.",
-  "notes": "Materials and Methods (Generation of Raldh3 null mice). Exon 11 (~600 bp) excised in germline via Cre-loxP; replicates newborn lethality reported by Dupe et al. (2003)."
+  "source_quote": "Initial matings of Raldh3 +/\u2212 heterozygous null mice resulted in 70 adult offspring with the following genotypes: 0 \u2212/\u2212 (0%), 45 +/\u2212 (64%), 25 +/+ (36%). The absence of surviving homozygous mice indicated that the Raldh3 knockout leads to a lethal phenotype.",
+  "notes": "Materials and Methods (Generation of Raldh3 null mice). Exon 11 (~600 bp) excised in germline via Cre-loxP; replicates newborn lethality reported by Dupe et al. (2003). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, NCBITaxon:10090 for mouse genes) and EBI OLS4 (MP/UBERON/OBI); RTX-KG2 TRAPI endpoint unavailable (HTTP 404). NCBIGene:56847 (Aldh1a3/Raldh3, Mus musculus), MP:0011085 (postnatal lethality, complete penetrance), OBI:0000435 (genotyping assay)."
 }

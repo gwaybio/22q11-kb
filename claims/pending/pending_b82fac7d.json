@@ -8,28 +8,61 @@
   "source_date": "2006-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:15367",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001286",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:11668",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:56847",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "all-trans-retinoic acid",
+    "subject_id": "CHEBI:15367",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "abnormal eye development",
+    "object_id": "MP:0001286",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "eye",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000970",
   "genotype": "Raldh1-/-; Raldh3-/-",
   "genotype_id": null,
   "construct": null,
@@ -42,6 +75,6 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "Following RA treatment from E8.5–E14.5, we found that E14.5 Raldh1 −/− ; Raldh3 −/− embryos exhibited eye development that was very similar to normal with a vitreous body now clearly observable, a neural retina of close to normal thickness, a diffuse retrolenticular membrane, and normal perioptic mesenchyme growth ( Fig. 2A,B ; n =3 out of 4).",
-  "notes": "Results, Fig. 2A-B; maternal dietary all-trans-RA at 0.2 mg/g powdered mouse chow from E8.5-E14.5, n=3/4 rescued."
+  "source_quote": "Following RA treatment from E8.5\u2013E14.5, we found that E14.5 Raldh1 \u2212/\u2212 ; Raldh3 \u2212/\u2212 embryos exhibited eye development that was very similar to normal with a vitreous body now clearly observable, a neural retina of close to normal thickness, a diffuse retrolenticular membrane, and normal perioptic mesenchyme growth ( Fig. 2A,B ; n =3 out of 4).",
+  "notes": "Results, Fig. 2A-B; maternal dietary all-trans-RA at 0.2 mg/g powdered mouse chow from E8.5-E14.5, n=3/4 rescued. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, NCBITaxon:10090 for mouse genes) and EBI OLS4 (MP/UBERON/OBI); RTX-KG2 TRAPI endpoint unavailable (HTTP 404). CHEBI:15367 (all-trans-retinoic acid / Tretinoin), MP:0001286 (abnormal eye development), NCBIGene:11668 (Aldh1a1/Raldh1), NCBIGene:56847 (Aldh1a3/Raldh3), UBERON:0000970 (eye)."
 }

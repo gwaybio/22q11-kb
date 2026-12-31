@@ -8,7 +8,28 @@
   "source_date": "2006-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:11668",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:56847",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0048384",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0008283",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,22 +40,27 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "eye",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000970",
   "genotype": "Raldh1-/-; Raldh3-/-",
   "genotype_id": null,
   "construct": null,
   "assay": "anti-phosphohistone-3 immunohistochemistry",
-  "assay_id": null,
+  "assay_id": "OBI:0001986",
   "variant": null,
   "pending_id": "a55fe9c6",
   "claim_text": "Loss of ocular retinoic acid synthesis in E11.5 Raldh1-/-; Raldh3-/- mouse embryos does not significantly alter cell proliferation (phosphohistone-3-positive cells) compared with Raldh1-/- littermates in either perioptic mesenchyme (95+/-7.6 vs. 99+/-7.3, n=6 sections) or neural retina (27.5+/-1.1 vs. 26.3+/-2.8, n=6 sections).",
@@ -42,6 +68,6 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "The number of H3P-positive cells in Raldh1 −/− perioptic mesenchyme was 99±7.3, whereas in Raldh1 −/− ; Raldh3 −/− littermates the number was 95±7.6 ( n =6). For retina, the number of H3P-positive cells in Raldh1 −/− embryos was 26.3±2.8, whereas in Raldh1 −/− ; Raldh3 −/− littermates the number was 27.5±1.1 ( n =6).",
-  "notes": "Results, Fig. 4A-B; averages of 6 paraffin sections from comparable ocular regions of 2 embryos (3 sections per eye). Negative result for proliferation."
+  "source_quote": "The number of H3P-positive cells in Raldh1 \u2212/\u2212 perioptic mesenchyme was 99\u00b17.3, whereas in Raldh1 \u2212/\u2212 ; Raldh3 \u2212/\u2212 littermates the number was 95\u00b17.6 ( n =6). For retina, the number of H3P-positive cells in Raldh1 \u2212/\u2212 embryos was 26.3\u00b12.8, whereas in Raldh1 \u2212/\u2212 ; Raldh3 \u2212/\u2212 littermates the number was 27.5\u00b11.1 ( n =6).",
+  "notes": "Results, Fig. 4A-B; averages of 6 paraffin sections from comparable ocular regions of 2 embryos (3 sections per eye). Negative result for proliferation. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, NCBITaxon:10090 for mouse genes) and EBI OLS4 (MP/UBERON/OBI); RTX-KG2 TRAPI endpoint unavailable (HTTP 404). Claim-only (semantic_triple: null per DESIGN.md A7; null statistical finding for cell proliferation in double-null embryos). NCBIGene:11668 (Aldh1a1/Raldh1), NCBIGene:56847 (Aldh1a3/Raldh3), GO:0048384 (retinoic acid receptor signaling pathway), GO:0008283 (cell population proliferation), UBERON:0000970 (eye), OBI:0001986 (immunohistochemistry)."
 }
