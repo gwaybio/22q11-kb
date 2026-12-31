@@ -8,11 +8,44 @@
   "source_date": "2014-08-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004234",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0020822",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17292",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20997",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal masticatory muscle morphology",
+    "object_id": "MP:0004234",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,14 +53,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
-  "tissue_id": null,
+  "cell_type_id": "CL:0000222",
+  "tissue_id": "UBERON:0003681",
   "genotype_id": null,
   "construct": null,
   "assay_id": null,
@@ -43,5 +81,5 @@
   "tissue": "muscles of mastication (masseter, pterygoid, temporalis)",
   "cell_type": "pharyngeal core mesoderm cell",
   "assay": "hematoxylin and eosin histology of transverse E17.5 embryo sections",
-  "notes": "Fig. 9A and Supplementary Fig. S3; n = 4 mutant embryos (1 bilateral absence, 1 unilateral absence/contralateral hypoplasia, 2 bilateral hypoplasia), largely replaced by adipocytes."
+  "notes": "Fig. 9A and Supplementary Fig. S3; n = 4 mutant embryos (1 bilateral absence, 1 unilateral absence/contralateral hypoplasia, 2 bilateral hypoplasia), largely replaced by adipocytes. Grounded via SRI Name Resolver/Node Normalizer & OLS4 (2026-12-30): Tbx1=NCBIGene:21380, abnormal masticatory muscle morphology=MP:0004234, absent masticatory muscles=MP:0020822, Mesp1=NCBIGene:17292, T (Tbxt)=NCBIGene:20997."
 }

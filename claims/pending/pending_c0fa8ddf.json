@@ -8,11 +8,29 @@
   "source_date": "2014-08-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006042",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "increased apoptosis",
+    "object_id": "MP:0006042",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,14 +38,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
-  "tissue_id": null,
+  "cell_type_id": "CL:0000222",
+  "tissue_id": "UBERON:0004362",
   "genotype_id": null,
   "construct": null,
   "assay_id": null,
@@ -38,10 +61,10 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "We observed a large, intense region of TUNEL staining in the center of the PA1 in the vicinity of the Tbx1 lineage in Tbx1Cre/− mutant embryos that was not observed in heterozygous controls as shown in the representative image in Figure 8 and Supplementary Material, Figure S2.",
+  "source_quote": "We observed a large, intense region of TUNEL staining in the center of the PA1 in the vicinity of the Tbx1 lineage in Tbx1Cre/\u2212 mutant embryos that was not observed in heterozygous controls as shown in the representative image in Figure 8 and Supplementary Material, Figure S2.",
   "genotype": "Tbx1Cre/-; RCEEGFP/+ vs Tbx1Cre/+; RCEEGFP/+",
   "tissue": "pharyngeal arch 1 (PA1) core mesoderm",
   "cell_type": "pharyngeal core mesoderm cell",
   "assay": "DeadEnd Fluorometric TUNEL assay and GFP immunofluorescence on frozen sections",
-  "notes": "Fig. 8A and Supplementary Fig. S2; E9.5-E10.0 (somites 23-26; heterozygous controls n = 5, homozygous mutants n = 6)."
+  "notes": "Fig. 8A and Supplementary Fig. S2; E9.5-E10.0 (somites 23-26; heterozygous controls n = 5, homozygous mutants n = 6). Grounded via SRI Name Resolver/Node Normalizer & OLS4 (2026-12-30): Tbx1=NCBIGene:21380, increased apoptosis=MP:0006042."
 }

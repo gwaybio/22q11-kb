@@ -8,11 +8,44 @@
   "source_date": "2014-08-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006345",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17877",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17292",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20997",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "absent second pharyngeal arch",
+    "object_id": "MP:0006345",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,17 +53,22 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
-  "tissue_id": null,
+  "cell_type_id": "CL:0000222",
+  "tissue_id": "UBERON:0004362",
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0001686",
   "variant": null,
   "pending_id": "4e14241e",
   "claim_text": "Combined mesoderm-specific inactivation of Tbx1 (T-Cre; Mesp1Cre/+; Tbx1flox/-) abolishes Myf5 expression in the pharyngeal arch 1 (PA1) core mesoderm at E10.5 and results in loss of the second and distal pharyngeal arches in most mutant embryos.",
@@ -38,10 +76,10 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "The second and distal pharyngeal arches were missing in most mutant embryos (MesoTbx1flox/−; Fig. 9C). Myf5 expression, normally in the core mesoderm, was lost in the MesoTbx1flox/− embryos at E10.5 (Fig. 9C), indicating that mesoderm loss of Tbx1 behaves similar to that of the global null mutant.",
+  "source_quote": "The second and distal pharyngeal arches were missing in most mutant embryos (MesoTbx1flox/\u2212; Fig. 9C). Myf5 expression, normally in the core mesoderm, was lost in the MesoTbx1flox/\u2212 embryos at E10.5 (Fig. 9C), indicating that mesoderm loss of Tbx1 behaves similar to that of the global null mutant.",
   "genotype": "T-Cre; Mesp1Cre/+; Tbx1flox/- (MesoTbx1flox/-)",
   "tissue": "pharyngeal arch 1 (PA1) core mesoderm",
   "cell_type": "pharyngeal core mesoderm cell",
   "assay": "whole-mount RNA in situ hybridization",
-  "notes": "Fig. 9B-C; mesodermal Tbx1 expression at E9.5 was greatly reduced though not completely lost in MesoTbx1flox/- embryos."
+  "notes": "Fig. 9B-C; mesodermal Tbx1 expression at E9.5 was greatly reduced though not completely lost in MesoTbx1flox/- embryos. Grounded via SRI Name Resolver/Node Normalizer & OLS4 (2026-12-30): Tbx1=NCBIGene:21380, absent second pharyngeal arch=MP:0006345, Myf5=NCBIGene:17877, Mesp1=NCBIGene:17292, T (Tbxt)=NCBIGene:20997 (note: claim also reports loss of Myf5 expression in PA1 core mesoderm)."
 }
