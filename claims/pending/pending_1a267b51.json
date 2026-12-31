@@ -7,7 +7,18 @@
   "source_year": 2003,
   "source_date": "2003-11-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0003812",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,5 +46,6 @@
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "source_quote": "Our preliminary results do not support a correlation between the size of the duplication and the severity of the phenotypic presentation.",
-  "notes": "Negative genotype-phenotype correlation finding: the most severely affected patient (patient 5, lethal cardiac/immunologic anomalies) carried a ~3-Mb duplication, whereas patients with ~4-Mb and ~6-Mb duplications had milder phenotypes (Table 1). Authors suggest genetic/environmental interactions and possibly imprinting."
+  "notes": "Negative genotype-phenotype correlation finding: the most severely affected patient (patient 5, lethal cardiac/immunologic anomalies) carried a ~3-Mb duplication, whereas patients with ~4-Mb and ~6-Mb duplications had milder phenotypes (Table 1). Authors suggest genetic/environmental interactions and possibly imprinting. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer + JAX HPO (MONDO:0012020, HP:0003812, NCBITaxon:9606). Claim-only (null genotype-phenotype size/severity correlation).",
+  "organism_id": "NCBITaxon:9606"
 }
