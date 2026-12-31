@@ -14,23 +14,54 @@
   "source_tier": "primary",
   "source_quote": "No compelling evidence for an effect of COMT polymorphism on cortical maturation was observed.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "COMT",
+    "subject_id": "NCBIGene:1312",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Abnormal cerebral cortex morphology",
+    "object_id": "HP:0002538",
+    "result_polarity": "negative"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "cerebral cortex",
+  "tissue_id": "UBERON:0000956",
   "assay": "cerebral magnetic resonance imaging",
-  "notes": "Full text unavailable, extracted from abstract (EPFL Infoscience gated by AWS WAF human verification; UNIGE repository restricted to university VPN); evidence_strength set to 2 because this is an exploratory within-group analysis without subgroup sample sizes or quantitative statistics in the abstract. Negative finding (Grounder: consider result_polarity: negative).",
+  "assay_id": "OBI:0002985",
+  "notes": "Full text unavailable, extracted from abstract (EPFL Infoscience gated by AWS WAF human verification; UNIGE repository restricted to university VPN); evidence_strength set to 2 because this is an exploratory within-group analysis without subgroup sample sizes or quantitative statistics in the abstract. Negative finding (result_polarity: negative). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBIGene:1312, HP:0002538, MONDO:0018923) and OLS/Uberon/OBI (NCBITaxon:9606, UBERON:0000956, OBI:0002985); RTX-KG2 TRAPI endpoint unavailable.",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }
