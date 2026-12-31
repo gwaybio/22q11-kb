@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005258",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000729",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +37,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "08a86284",
@@ -31,5 +52,6 @@
   "knowledge_level": "statistical_association",
   "assay": "structured autism spectrum disorder diagnostic assessment (DSM-IV-TR)",
   "source_quote": "The prevalence of autism spectrum disorders (autistic disorder, Asperger's syndrome, and pervasive developmental disorder not otherwise specified) differed among age groups and was highest among adolescents. There was no significant gender difference (p=0.77).",
-  "notes": "Assessed in a 7-cohort subgroup (n=548, 39% of total cohort) with substantial inter-site heterogeneity (0% to 80% across sites; only 3 cohorts used both ADI-R and ADOS). Strength 3 reflects subgroup size and inter-site heterogeneity."
+  "notes": "Assessed in a 7-cohort subgroup (n=548, 39% of total cohort) with substantial inter-site heterogeneity (0% to 80% across sites; only 3 cohorts used both ADI-R and ADOS). Strength 3 reflects subgroup size and inter-site heterogeneity. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005258 (autism spectrum disorder), HP:0000729 (Autistic behavior), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null) per DESIGN.md A7: age-group trajectory and null sex-difference finding.",
+  "organism_id": "NCBITaxon:9606"
 }

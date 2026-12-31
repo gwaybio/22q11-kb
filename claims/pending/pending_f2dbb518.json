@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005485",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +37,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "f2dbb518",
@@ -31,5 +52,6 @@
   "knowledge_level": "statistical_association",
   "assay": "validated structured psychiatric diagnostic assessment (DSM-IV-TR)",
   "source_quote": "There was no sex difference in the prevalence of psychotic disorders (p=0.24).",
-  "notes": "Assessed across N=1,402 consortium cohort (235 individuals diagnosed with a psychotic disorder)."
+  "notes": "Assessed across N=1,402 consortium cohort (235 individuals diagnosed with a psychotic disorder). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005485 (psychotic disorder), HP:0000709 (Psychosis), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null) per DESIGN.md A7: null statistical finding (no sex difference in prevalence).",
+  "organism_id": "NCBITaxon:9606"
 }

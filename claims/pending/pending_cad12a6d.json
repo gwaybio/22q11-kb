@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007743",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007018",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +37,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "cad12a6d",
@@ -31,5 +52,6 @@
   "knowledge_level": "statistical_association",
   "assay": "validated structured psychiatric diagnostic assessment (DSM-IV-TR)",
   "source_quote": "A description of the ADHD subtype was available for 79.05% of the individuals with ADHD (200 of 253): 63.00% met the diagnostic criteria for the inattentive subtype, 6.50% for the hyperactive-impulsive subtype, and 30.50% for the combined subtype. ADHD was more prevalent in males (60.87%) than females (13.13%) (binomial test, p=0.001).",
-  "notes": "Note: The published text prints 'females (13.13%)', which is a likely typographical error for '39.13%' (60.87% + 39.13% = 100.00%); preserved verbatim in source_quote."
+  "notes": "Note: The published text prints 'females (13.13%)', which is a likely typographical error for '39.13%' (60.87% + 39.13% = 100.00%); preserved verbatim in source_quote. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0007743 (attention deficit-hyperactivity disorder), HP:0007018 (Attention deficit hyperactivity disorder), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null) per DESIGN.md A7: within-ADHD subtype distribution and sex-ratio observation.",
+  "organism_id": "NCBITaxon:9606"
 }
