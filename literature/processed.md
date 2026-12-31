@@ -419,3 +419,4 @@
 | Harper 2012 | 22589251 | 7 | 2026-12-30 | e97f8e72, ec1027ed, 40e3cd49, 6b521b47, f2cdb8ec, 0ecc0724, 4fdd937c |
 | Suzuki 2009 | 19240081 | 15 | 2026-12-30 | 42f68d0c, 7cc5e432, 688baf1a, 2d3a0bed, 01c38f5e, e52f9998, 57420aa9, 8c475850, 060daf8e, aa82fbe3, 5fd620db, 6db23855, 202a83cf, 355e2e7c, 6d301996 |
 | Montojo 2014 | 24567911 | 10 | 2026-12-30 | pending_a6b2d760, pending_fadef44f, pending_f70a58b7, pending_5292d847, pending_78f3d9f3, pending_faeeb5cb, pending_2636bdf6, pending_352a8bb0, pending_acf4e38b, pending_55cfa20c |
+| Funato 2012 | 22371266 | 16 | 2026-12-30 | 81261318, 150e4201, 79c93b48, 231cda6d, dbcb64c6, 39576eb9, f117be17, e95a6ba1, 2bd6803f, 1d6bccd1, 1057b5eb, d74c2041, 7d0a3b90, 800666fd, 1733220b, a40dca8e |
