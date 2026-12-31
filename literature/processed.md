@@ -636,3 +636,4 @@
 | Catalina-Rodriguez 2012 | 23100451 | 13 | 2026-12-30 | 87f9a6df, 5b05f2a6, 08fcf246, 85f83a18, 3dfc86f8, d8dc60e5, d59c5f81, 1bc3601b, 4a38e27c, 227daab3, 08ddc019, ed770d7a, b226386c |
 | Goldmuntz 2011 | 22010865 | 1 | 2026-12-30 | pending_f9fb6589 |
 | Harris 2008 | 19088852 | 0 | 2026-12-30 | out of scope (0 claims) |
+| Nota 2013 | 23561848 | 2 | 2026-12-30 | 8638e43b, 8426e75b |
