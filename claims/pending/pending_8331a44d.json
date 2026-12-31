@@ -8,9 +8,32 @@
   "source_date": "2011-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "calpain inhibitor 2",
+    "subject_id": "CHEBI:7209",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "retinal degeneration",
+    "object_id": "MONDO:0004580",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:7209",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0004580",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12741",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "8331a44d",
@@ -34,5 +62,8 @@
   "cell_type": "photoreceptor cell",
   "construct": "AAV-2/9 doxycycline-inducible CLDN5 shRNA",
   "assay": "TUNEL staining",
-  "notes": "Albino Balb/c mice received 2 mg/ml doxycycline for 3 weeks and 20 mg/kg ALLM i.p. 24 h before light ablation; photoreceptor protection was significant (***p = 0.0006, Fig 4 legend) and accompanied by decreased cleavage of the calpain substrate alpha-fodrin (Fig 4C)."
+  "notes": "Albino Balb/c mice received 2 mg/ml doxycycline for 3 weeks and 20 mg/kg ALLM i.p. 24 h before light ablation; photoreceptor protection was significant (***p = 0.0006, Fig 4 legend) and accompanied by decreased cleavage of the calpain substrate alpha-fodrin (Fig 4C). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4: CHEBI:7209 (N-Acetylleucyl-leucyl-methioninal / ALLM / calpain inhibitor 2), MONDO:0004580 (retinal degeneration), NCBIGene:12741 (mouse Cldn5); context NCBITaxon:10090 (Mus musculus), UBERON:0000966 (retina), CL:0000210 (photoreceptor cell). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000966",
+  "cell_type_id": "CL:0000210"
 }

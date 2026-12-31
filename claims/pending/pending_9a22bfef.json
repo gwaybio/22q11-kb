@@ -8,9 +8,37 @@
   "source_date": "2011-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Cldn5",
+    "subject_id": "NCBIGene:12741",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal blood-retina barrier function",
+    "object_id": "MP:0014179",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12741",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0014179",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003070",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:35778",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +48,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "9a22bfef",
@@ -33,5 +66,7 @@
   "tissue": "retina",
   "construct": "AAV-2/9 doxycycline-inducible CLDN5 shRNA",
   "assay": "contrast-enhanced 7 T MRI with Gd-DTPA",
-  "notes": "Observed consistently in n = 9 C57/Bl6 mice supplemented with 2 mg/ml doxycycline and 5% sucrose for 3 weeks post-injection, with contralateral NT AAV-2/9 eye background subtracted."
+  "notes": "Observed consistently in n = 9 C57/Bl6 mice supplemented with 2 mg/ml doxycycline and 5% sucrose for 3 weeks post-injection, with contralateral NT AAV-2/9 eye background subtracted. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4: NCBIGene:12741 (mouse Cldn5), MP:0014179 (abnormal blood-retina barrier function), MP:0003070 (increased vascular permeability), CHEBI:35778 (gadopentetic acid / Gd-DTPA); context NCBITaxon:10090 (Mus musculus), UBERON:0000966 (retina). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000966"
 }

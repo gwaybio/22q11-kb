@@ -8,9 +8,32 @@
   "source_date": "2011-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "sunitinib",
+    "subject_id": "CHEBI:38940",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "choroidal neovascularization",
+    "object_id": "MONDO:0810000",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:38940",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0810000",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12741",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "dfcea995",
@@ -33,5 +61,7 @@
   "tissue": "retina",
   "construct": "AAV-2/9 doxycycline-inducible CLDN5 shRNA",
   "assay": "confocal scanning laser microscopy of choroidal flatmounts",
-  "notes": "n = 5-7 C57/Bl6 mice/group; contralateral NT AAV-2/9 eye served as within-animal control exposed to identical systemic drug levels."
+  "notes": "n = 5-7 C57/Bl6 mice/group; contralateral NT AAV-2/9 eye served as within-animal control exposed to identical systemic drug levels. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4: CHEBI:38940 (sunitinib; malate salt CHEBI:232546), MONDO:0810000 (choroidal neovascularization), NCBIGene:12741 (mouse Cldn5); context NCBITaxon:10090 (Mus musculus), UBERON:0000966 (retina). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000966"
 }
