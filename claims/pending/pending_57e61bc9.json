@@ -10,7 +10,23 @@
   "source_year": 2016,
   "source_date": "2016-08-17",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5200118",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,14 +38,20 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "57e61bc9",
   "claim_text": "Visual perception and processing measures (form perception, visual object recognition, implicit memory, and semantic memory) and age do not significantly predict facial emotion recognition performance in children and adolescents with 22q11.2 deletion syndrome.",
   "source_quote": "The same variables (form perception, visual object recognition, implicit memory and semantic memory and age) were then used to predict performance on facial emotion recognition. The regression model did not predict facial emotion performance in the 22q11DS or HC groups or when the groups were combined.",
   "assay": "Birmingham Object Recognition Battery (BORB) and MRC Face Processing Skills Battery",
-  "notes": "Negative/null regression finding in 22q11DS, healthy sibling controls, and combined groups. Authors note fewer items on the emotion task (36 items, variance = 307) than the identity task (80 items, variance = 383) may have reduced power."
+  "notes": "Negative/null regression finding in 22q11DS, healthy sibling controls, and combined groups. Authors note fewer items on the emotion task (36 items, variance = 307) than the identity task (80 items, variance = 383) may have reduced power. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:5200118 (Difficulty recognizing another's emotions), HP:0100543 (Cognitive impairment); context NCBITaxon:9606 (Homo sapiens), composite BORB + MRC assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): null within-group regression predicting facial emotion recognition. RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }

@@ -10,7 +10,18 @@
   "source_year": 2016,
   "source_date": "2016-08-17",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,14 +33,20 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "1f1577d4",
   "claim_text": "Children and adolescents with 22q11.2 deletion syndrome do not differ significantly from healthy sibling controls in Embedded Figures Task accuracy (U = 488, N = 68, p = 0.5, r = 0.09) or reaction time (U = 404, N = 68, p = 0.07, r = 0.22).",
   "source_quote": "Performance on accuracy and reaction time on the embedded figures task did not differ between the groups (accuracy: U = 488, N = 68, p = 0.5, r = 0.09; reaction time: U = 404, N = 68, p = 0.07, r = 0.22, see Table 2).",
   "assay": "Embedded Figures Test (EFT)",
-  "notes": "Negative/null finding for field dependence/independence (extracting simple shapes from a surrounding gestalt). Does not replicate Giersch et al. 2014 (PMID:24871794), which used a more complex multi-level local/global task. IQ was not associated with EFT performance (p > 0.05)."
+  "notes": "Negative/null finding for field dependence/independence (extracting simple shapes from a surrounding gestalt). Does not replicate Giersch et al. 2014 (PMID:24871794), which used a more complex multi-level local/global task. IQ was not associated with EFT performance (p > 0.05). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment); context NCBITaxon:9606 (Homo sapiens), EFT assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): null statistical comparison on Embedded Figures Task accuracy and reaction time. RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }
