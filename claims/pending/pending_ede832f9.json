@@ -8,7 +8,33 @@
   "source_date": "2011-12-21",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008343",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8318",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8216",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7290",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +45,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +63,7 @@
   "knowledge_level": "observation",
   "assay": "fluorescence in situ hybridization (FISH) and multiplex ligation-dependent probe amplification (MLPA)",
   "source_quote": "In patient NO.10D, with a deletion region from CDC45L to LZTR1, the signals of both probes N25 (D22S75) and TUPLE1 were detected in the FISH slides (data not shown).",
-  "notes": "Single patient observation (patient NO.10D, 120 months old, PA/VSD). The remaining 12 MLPA-positive deletions were confirmed by N25 and TUPLE1 FISH and shown to be de novo by parental FISH."
+  "notes": "Single patient observation (patient NO.10D, 120 months old, PA/VSD). The remaining 12 MLPA-positive deletions were confirmed by N25 and TUPLE1 FISH and shown to be de novo by parental FISH. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008343 (pulmonary atresia with ventricular septal defect), NCBIGene:8318 (CDC45/CDC45L), NCBIGene:8216 (LZTR1), NCBIGene:7290 (HIRA/TUPLE1); context: NCBITaxon:9606, UBERON:0000178; composite FISH+MLPA assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): diagnostic assay sensitivity / FISH false-negative observation.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178"
 }

@@ -8,17 +8,45 @@
   "source_date": "2011-12-21",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "TBX1",
+    "subject_id": "NCBIGene:6899",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Conotruncal defect",
+    "object_id": "HP:0001710",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -36,5 +64,8 @@
     "reference_sequence": "not stated"
   },
   "source_quote": "The allele and genotype frequencies of SNPs rs5748417 (c.-87+242T > C) and rs5748418 (c.-87+256G > A) were significantly different between the non-del22q11 CTDs patients and controls. The alleles c.-87+242T and c.-87+256G were more frequent in the group of non-del22q11 patients with CTDs than in controls.",
-  "notes": "Table 3 & Table 5: rs5748418 G allele 72.9% (290/398) in non-del CTD vs 59.0% (164/278) in controls (Fisher exact P=2.0E-4); genotype GG/GA/AA distribution P=0.011. Not significant in del22q11 CTD (n=13) vs controls (P=0.777)."
+  "notes": "Table 3 & Table 5: rs5748418 G allele 72.9% (290/398) in non-del CTD vs 59.0% (164/278) in controls (Fisher exact P=2.0E-4); genotype GG/GA/AA distribution P=0.011. Not significant in del22q11 CTD (n=13) vs controls (P=0.777). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Entities: NCBIGene:6899 (TBX1), HP:0001710 (Conotruncal defect), MONDO:0018923 (22q11.2 deletion syndrome); context: NCBITaxon:9606, UBERON:0000178, OBI:0000626 (DNA sequencing). Variant c.-87+256G>A not normalized (reference_sequence not stated in paper).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0000626"
 }

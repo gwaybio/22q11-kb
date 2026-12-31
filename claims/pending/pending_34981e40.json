@@ -8,7 +8,23 @@
   "source_date": "2011-12-21",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -36,5 +57,8 @@
     "reference_sequence": "not stated"
   },
   "source_quote": "All variants, except for rs41298840 (c.933A > G, A311A), were detected at similar frequencies between del22q11 and non-del CTD patients (Table 3). The frequencies of polymorphisms c.933A > G were similar between the non-del22q11 CTD patients and the healthy controls, but they differed from that of the del22q11 CTD patients (P < 0.05) (Table 3).",
-  "notes": "Table 3: rs41298840 A allele frequency 76.9% (10/13) in del22q11 CTD vs 44.7% (178/398) in non-del CTD (Fisher exact P=0.025) and 47.1% (131/278) in controls (P=0.046); non-del vs control P=0.583. Strength 2 due to small del22q11 sample size (n=13) and unadjusted p-values."
+  "notes": "Table 3: rs41298840 A allele frequency 76.9% (10/13) in del22q11 CTD vs 44.7% (178/398) in non-del CTD (Fisher exact P=0.025) and 47.1% (131/278) in controls (P=0.046); non-del vs control P=0.583. Strength 2 due to small del22q11 sample size (n=13) and unadjusted p-values. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Entities: NCBIGene:6899 (TBX1), MONDO:0018923 (22q11.2 deletion syndrome), HP:0001710 (Conotruncal defect); context: NCBITaxon:9606, UBERON:0000178, OBI:0000626 (DNA sequencing). Variant c.933A>G not normalized (reference_sequence not stated in paper). Claim-only (semantic_triple: null per DESIGN.md A7): subgroup-specific synonymous SNP allele-frequency difference in del22q11 CTD (null in non-del CTD vs controls).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0000626"
 }
