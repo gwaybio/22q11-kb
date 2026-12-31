@@ -9,9 +9,32 @@
   "source_date": "2015-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Ranbp1",
+    "subject_id": "NCBIGene:19385",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal neuronal migration",
+    "object_id": "MP:0006009",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19385",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006009",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13813",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +62,8 @@
   "cell_type": "basal progenitor and postmitotic neuroblast",
   "assay": "16-hour BrdU birth-dating and Tbr2 immunofluorescence",
   "source_quote": "We found a significant increase in BrdU + /Tbr2 + cells in the Ranpb1 −/− SVZ (145% of WT, P = 0.023; Fig. 7 C , left), in sharp contrast to decreased Tbr2 + /BrdU + SVZ following a 1 h of BrdU pulse (see Fig. 6 G – I ). In addition, fewer likely postmitotic neurons (Tbr2 − /BrdU + cells in the IZ) are generated (67% of WT, P = 0.013; Fig. 7 C , right).",
-  "notes": "Measured from 4 embryos per genotype (Fig. 7A-C); contrasts with the 1-hour BrdU pulse decrease, indicating prolonged cell division/delayed SVZ exit and compromised migration into the intermediate zone."
+  "notes": "Measured from 4 embryos per genotype (Fig. 7A-C); contrasts with the 1-hour BrdU pulse decrease, indicating prolonged cell division/delayed SVZ exit and compromised migration into the intermediate zone. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (MP/UBERON/CL/GO/OBI); RTX-KG2 TRAPI endpoint unavailable (HTTP 404). Triple captures delayed SVZ exit and impaired migration of newly born neurons into the intermediate zone (MP:0006009); marker Eomes/Tbr2 (NCBIGene:13813) linked in related_nodes.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0014940",
+  "cell_type_id": "CL:0011020"
 }

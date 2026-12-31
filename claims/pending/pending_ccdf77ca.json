@@ -9,9 +9,37 @@
   "source_date": "2015-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Ranbp1",
+    "subject_id": "NCBIGene:19385",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal neuronal precursor cell number",
+    "object_id": "MP:0004979",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19385",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004979",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17345",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:22152",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +48,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +67,8 @@
   "cell_type": "radial glial progenitor",
   "assay": "BrdU pulse labeling and immunofluorescence microscopy",
   "source_quote": "We did not see a significant decrease in BrdU incorporation in the Ranpb1 −/− pallial neuroepithelium (Fig. 4 A – C ). In contrast, there was a significant decrease in E10.5 mitotic progenitors based upon diminished frequency of nuclear Ki67 (73% ± 2% SEM of WT, P = 0.0005; Fig. 4 D – F ) and PH3-labeled cells (83% ± 6% SEM of WT, P = 0.03; Fig. 4 G – I ). These changes in apparent mitotic efficiency are not accompanied by a detectable increase in cell death, which is equivalent in WT and Ranpb1 −/− cortices (Fig. 4 J – N ).",
-  "notes": "Cell death (activated/cleaved caspase at E10.5 and E14) and premature neurogenesis (TuJ1+ cells at E10.5) are not increased in Ranbp1-/- embryos (Fig. 4J-Q)."
+  "notes": "Cell death (activated/cleaved caspase at E10.5 and E14) and premature neurogenesis (TuJ1+ cells at E10.5) are not increased in Ranbp1-/- embryos (Fig. 4J-Q). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (MP/UBERON/CL/GO/OBI); RTX-KG2 TRAPI endpoint unavailable (HTTP 404). Triple captures reduced mitotic radial glial progenitor frequency (MP:0004979); markers Mki67 (NCBIGene:17345) and Tubb3 (NCBIGene:22152) linked in related_nodes.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0014740",
+  "cell_type_id": "CL:0000681"
 }

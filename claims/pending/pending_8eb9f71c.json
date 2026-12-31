@@ -9,9 +9,42 @@
   "source_date": "2015-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Ranbp1",
+    "subject_id": "NCBIGene:19385",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal cerebral cortex lamination",
+    "object_id": "MP:0000790",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19385",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000790",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:212712",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13047",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:58208",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +53,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +72,8 @@
   "cell_type": "cortical projection neuron",
   "assay": "E14.5-to-E17.5 BrdU birth-dating and laminar marker immunofluorescence",
   "source_quote": "In the E17.5 Ranbp1 −/− cortex, we found reduced frequency of Satb2-labeled cells (56% of WT; P = 0.01; Fig. 7 D – F ) thought to represent commissural neurons ( Alcamo et al. 2008 ) found predominantly (but not exclusively) in layer 2/3, and Cux1-labeled cells (70% of WT, P = 0.02, Fig. 7 G – I ) that include a broader population of layer 2/3 projection neurons ( Cubelos et al. 2010 ). In contrast, layer 5/6 projection neuron frequency, identified by Ctip2, is not significantly reduced in the E17.5 Ranpb1 −/− cortex (Fig. 7 D – F ).",
-  "notes": "Confirmed by E14.5 BrdU birth-dating analyzed at E17.5: no change in BrdU+/Ctip2+ layer 5/6 neurons, substantial decrease in BrdU+/Cux1+ layer 2/3 neurons (Fig. 7J-L)."
+  "notes": "Confirmed by E14.5 BrdU birth-dating analyzed at E17.5: no change in BrdU+/Ctip2+ layer 5/6 neurons, substantial decrease in BrdU+/Cux1+ layer 2/3 neurons (Fig. 7J-L). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (MP/UBERON/CL/GO/OBI); RTX-KG2 TRAPI endpoint unavailable (HTTP 404). Triple captures selective layer 2/3 projection neuron reduction / abnormal cortical lamination (MP:0000790); markers Satb2 (NCBIGene:212712), Cux1 (NCBIGene:13047), and Bcl11b/Ctip2 (NCBIGene:58208) linked in related_nodes.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000956",
+  "cell_type_id": "CL:0020139"
 }

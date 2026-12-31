@@ -11,7 +11,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19385",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +26,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +45,9 @@
   "cell_type": "mitotic cortical progenitor",
   "assay": "high-resolution confocal microscopy of PH3 and gamma-tubulin",
   "source_quote": "We found no statistically significant difference in the frequency of each mitotic phase among the PH3-labeled VZ/SVZ mitotic population ( P = 0.14 by Fisher's Exact test), and we saw no evidence of any chromosomal anomalies (e.g., lagging chromosomes or cytokinesis asymmetries) in any examined cell, although relatively few anaphase and telophase cells were present in either WT or Ranbp1 −/− cortical samples. Furthermore, we saw no significant difference in the mitotic cleavage angle of the apical population (Fig. 6 N ) as distinguished by the angle of the spindle poles relative to the ventricular surface.",
-  "notes": "Negative finding for mitotic spindle cleavage angle or chromosome segregation anomalies (Fig. 6M-N; legend notes P = 0.15 for mitotic phase and P = 0.48 for spindle angle across all cells, with a non-significant trend P = 0.054 in n = 5 WT vs 4 Ranbp1-/- anaphase/telophase cells)."
+  "notes": "Negative finding for mitotic spindle cleavage angle or chromosome segregation anomalies (Fig. 6M-N; legend notes P = 0.15 for mitotic phase and P = 0.48 for spindle angle across all cells, with a non-significant trend P = 0.054 in n = 5 WT vs 4 Ranbp1-/- anaphase/telophase cells). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (MP/UBERON/CL/GO/OBI); RTX-KG2 TRAPI endpoint unavailable (HTTP 404). Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding for mitotic phase distribution (P = 0.14), chromosome segregation, and spindle cleavage angle (P = 0.48).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000956",
+  "cell_type_id": "CL:0011020",
+  "assay_id": "OBI:0003857"
 }

@@ -9,9 +9,27 @@
   "source_date": "2015-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Ranbp1",
+    "subject_id": "NCBIGene:19385",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "microcephaly",
+    "object_id": "MP:0000433",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19385",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000433",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +38,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +56,7 @@
   "tissue": "cerebral cortex",
   "assay": "histological morphometry of cortical mantle thickness",
   "source_quote": "We quantified this apparent change in E14.5 cortical thickness in a cohort of non-exencephalic Ranbp1 −/− and WT embryos, at multiple locations along the ventrolateral to dorsomedial extent of the hemisphere (Fig. 1 Q , R ). The cortical mantle in E14.5 Ranpb1 −/− embryos is reduced between 11 and 23% of WT ( P < 0.001 by two-way ANOVA), with the greatest reduction observed near the midpoint of the ventrolateral to dorsomedial axis (Fig. 1 S ).",
-  "notes": "Sample size n = 10 WT and n = 10 Ranbp1-/- cortices measured at 6 evenly spaced landmarks (Fig. 1Q-S legend). Note original paper contains a typo 'Ranpb1' in this sentence."
+  "notes": "Sample size n = 10 WT and n = 10 Ranbp1-/- cortices measured at 6 evenly spaced landmarks (Fig. 1Q-S legend). Note original paper contains a typo 'Ranpb1' in this sentence. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (MP/UBERON/CL/GO/OBI); RTX-KG2 TRAPI endpoint unavailable (HTTP 404). Triple captures Ranbp1-/- microcephaly (MP:0000433).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000956"
 }

@@ -9,9 +9,37 @@
   "source_date": "2015-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Ranbp1",
+    "subject_id": "NCBIGene:19385",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "decreased neuron number",
+    "object_id": "MP:0008948",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19385",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008948",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:22152",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:58208",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +48,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +67,8 @@
   "cell_type": "early cortical projection neuron",
   "assay": "immunofluorescence microscopy and morphometry",
   "source_quote": "Quantification of the thickness of the TuJ1 layer shows reduction in Ranbp1 −/− cortex ( K ; P < 0.001 by two-way ANOVA), whereas the thickness of the underlying VZ/SVZ layer is unchanged ( L , P = 0.18). ( M – O ) Quantification of early generated neurons in 3 evenly distributed 150-µm-wide counting boxes (dashed lines, M ) shows a reduction in the number of Ctip2-expressing neurons in the Ranbp1 −/− cortex ( O ; P < 0.001 by two-way ANOVA).",
-  "notes": "Quote taken from Figure 5K-O legend because the main text contains an obvious typo '(P > 0.001; Fig. 5K)' for the statistically significant TuJ1 layer thinning, and states P = 0.16 (vs P = 0.18 in legend) for unchanged VZ/SVZ thickness."
+  "notes": "Quote taken from Figure 5K-O legend because the main text contains an obvious typo '(P > 0.001; Fig. 5K)' for the statistically significant TuJ1 layer thinning, and states P = 0.16 (vs P = 0.18 in legend) for unchanged VZ/SVZ thickness. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (MP/UBERON/CL/GO/OBI); RTX-KG2 TRAPI endpoint unavailable (HTTP 404). Triple captures decreased early cortical projection neuron number (MP:0008948); markers Tubb3 (NCBIGene:22152) and Bcl11b/Ctip2 (NCBIGene:58208) linked in related_nodes.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000956",
+  "cell_type_id": "CL:0020139"
 }

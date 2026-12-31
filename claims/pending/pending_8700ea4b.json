@@ -9,9 +9,32 @@
   "source_date": "2015-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Ranbp1",
+    "subject_id": "NCBIGene:19385",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "microphthalmia",
+    "object_id": "MP:0001297",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19385",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001297",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0005262",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +61,7 @@
   "tissue": "eye",
   "assay": "embryonic gross morphological assessment",
   "source_quote": "Anomalies are also apparent in the developing eyes. Their position is shifted (Fig. 1 H – J , arrows), and microphthalmia or severe colobomas (incomplete iris closure) are present in 21/22 eyes of exencephalic Ranbp1 −/− embryos, and 13/26 eyes of non-exencephalic null embryos (insets, Fig. 1 H – J ).",
-  "notes": "Incomplete iris closure (coloboma) and microphthalmia occur in both exencephalic and non-exencephalic E14.5 Ranbp1-/- embryos."
+  "notes": "Incomplete iris closure (coloboma) and microphthalmia occur in both exencephalic and non-exencephalic E14.5 Ranbp1-/- embryos. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (MP/UBERON/CL/GO/OBI); RTX-KG2 TRAPI endpoint unavailable (HTTP 404). Primary triple captures microphthalmia (MP:0001297); coloboma (MP:0005262) also linked in related_nodes.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000970"
 }
