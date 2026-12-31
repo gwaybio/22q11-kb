@@ -645,3 +645,4 @@
 | Lu 2017 | 28404750 | 10 | 2026-12-30 | 7f602216, 2518a338, eeae8005, 29b523d6, ab81f95f, a2b53ef5, 3d7f5343, 067a0ddd, c4afc660, 9fcc4974 |
 | Enwright Iii 2018 | 29112193 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Arion 2015 | 25560755 | 0 | 2026-12-30 | out of scope (0 claims) |
+| Rikhy 2003 | 14668379 | 4 | 2026-12-30 | c0988cda, 332e355a, 02be63fb, fe661e68 |
