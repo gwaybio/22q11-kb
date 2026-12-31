@@ -13,12 +13,40 @@
   "source_date": "2014-06-06",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": null,
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:5613",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009142",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:94223",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, EBI OLS4 (MP/UBERON/CL/OBI), and UniProtKB (NCBITaxon:10090); RTX-KG2 TRAPI check unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "haloperidol",
+    "subject_id": "CHEBI:5613",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "decreased prepulse inhibition",
+    "object_id": "MP:0009142",
+    "result_polarity": "positive"
+  },
   "source_quote": "Dgcr8+/− mice were deficient in PPI (24/29 mice, P < 0.05 at 90 dB sound pressure level [SPL]) (Fig. 3D), and this deficit was rescued by haloperidol (P < 0.05 at 90 dB SPL) (Fig. 3D).",
   "bel_notation": null,
   "curation_history": [
@@ -26,11 +54,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Mus musculus",
   "genotype": "Dgcr8+/-",
-  "assay": "prepulse inhibition of acoustic startle response"
+  "assay": "prepulse inhibition of acoustic startle response",
+  "organism_id": "NCBITaxon:10090"
 }

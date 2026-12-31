@@ -13,12 +13,35 @@
   "source_date": "2014-06-06",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": null,
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:5613",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002206",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, EBI OLS4 (MP/UBERON/CL/OBI), and UniProtKB (NCBITaxon:10090); RTX-KG2 TRAPI check unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "haloperidol",
+    "subject_id": "CHEBI:5613",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923",
+    "result_polarity": "positive"
+  },
   "source_quote": "Antipsychotics haloperidol (1 µM) and clozapine (40 µM) reversed the synaptic defect of Df(16)1/+ TC connections (Figs. 2, S9). Normalized EPSC data revealed that Df(16)1/+ (but not WT) TC projections are sensitive to antipsychotics (Figs. 2B, S9A).",
   "bel_notation": null,
   "curation_history": [
@@ -26,6 +49,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +62,9 @@
   "genotype": "Df(16)1/+",
   "tissue": "auditory cortex",
   "cell_type": "layer 3/4 pyramidal neuron",
-  "assay": "whole-cell patch-clamp electrophysiology"
+  "assay": "whole-cell patch-clamp electrophysiology",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001393",
+  "cell_type_id": "CL:0000598",
+  "assay_id": "OBI:0002178"
 }

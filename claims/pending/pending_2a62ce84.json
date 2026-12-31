@@ -13,12 +13,45 @@
   "source_date": "2014-06-06",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": null,
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:92090",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:5613",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13489",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002910",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, EBI OLS4 (MP/UBERON/CL/OBI), and UniProtKB (NCBITaxon:10090); RTX-KG2 TRAPI check unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "L-741,626",
+    "subject_id": "CHEBI:92090",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923",
+    "result_polarity": "positive"
+  },
   "source_quote": "The Drd2-specific antagonist L-741,626 (20 nM) enhanced TC EPSCs in Df(16)1/+ but not WT mice (Fig. 2D). Subsequent application of haloperidol did not induce an additional effect, suggesting that both agents act through Drd2s (Fig. 2D).",
   "bel_notation": null,
   "curation_history": [
@@ -26,6 +59,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +72,9 @@
   "genotype": "Df(16)1/+",
   "tissue": "auditory cortex",
   "cell_type": "layer 3/4 pyramidal neuron",
-  "assay": "whole-cell patch-clamp electrophysiology"
+  "assay": "whole-cell patch-clamp electrophysiology",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001393",
+  "cell_type_id": "CL:0000598",
+  "assay_id": "OBI:0002178"
 }
