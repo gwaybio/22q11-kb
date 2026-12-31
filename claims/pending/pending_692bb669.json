@@ -14,9 +14,29 @@
   "source_tier": "primary",
   "source_quote": "Of the total number of patients, the FISH technique could be performed in 198 of them and in 4 of them (2%), the 22q11.2 microdeletion was detected.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal heart morphology",
+    "object_id": "HP:0001627",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "name": "Abnormal heart morphology",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -25,14 +45,20 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "assay": "fluorescent in situ hybridization (FISH) with DiGeorge/VCFS Region Probe (TUPLE 1)",
-  "notes": "Prospective consecutive cohort of pediatric patients admitted for the first time for congenital cardiopathy to the cardiology ICU of Hospital da Crianca Santo Antonio (Porto Alegre, RS, Brazil) over one year (235 initial admissions, 28 excluded, 207 remaining, 198 evaluated by FISH; 20 metaphase plaques and 100 interphase nuclei per patient, or 30 metaphases and 500 interphase nuclei when mosaicism was suspected). Same patient cohort as Rosa et al. 2008 (PMID:18512234). Extracted from SciELO OA English full-text PDF.",
+  "assay_id": "OBI:0003094",
+  "notes": "Prospective consecutive cohort of pediatric patients admitted for the first time for congenital cardiopathy to the cardiology ICU of Hospital da Crianca Santo Antonio (Porto Alegre, RS, Brazil) over one year (235 initial admissions, 28 excluded, 207 remaining, 198 evaluated by FISH; 20 metaphase plaques and 100 interphase nuclei per patient, or 30 metaphases and 500 interphase nuclei when mosaicism was suspected). Same patient cohort as Rosa et al. 2008 (PMID:18512234). Extracted from SciELO OA English full-text PDF. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/OBI): MONDO:0018923 (22q11.2 deletion syndrome), HP:0001627 (Abnormal heart morphology); context NCBITaxon:9606 (Homo sapiens), OBI:0003094 (fluorescence in-situ hybridization assay). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0001627 (positive). RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }
