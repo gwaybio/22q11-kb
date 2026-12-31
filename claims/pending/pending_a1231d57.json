@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007283",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +31,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "a1231d57",
@@ -32,5 +48,8 @@
   "cell_type": "sperm",
   "assay": "nested PCR of t(1;22)(p21.2;q11.2) junction fragments in sperm DNA",
   "source_quote": "Unlike the t(8;22) and the t(11;22), junction fragments from the t(1;22)22 were not detected in sperm, indicating that not all PATRR22-mediated translocations recur during spermatogenesis.",
-  "notes": "Negative finding contrasting PATRR22-mediated t(1;22) with recurrent t(8;22) and t(11;22) in healthy male sperm DNA."
+  "notes": "Negative finding contrasting PATRR22-mediated t(1;22) with recurrent t(8;22) and t(11;22) in healthy male sperm DNA. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (HPO, GO, CL, OBI): HP:0031411 (Abnormal chromosome morphology; t(1;22)(p21.2;q11.2) vs t(8;22) and t(11;22)), GO:0007283 (spermatogenesis), NCBITaxon:9606 (Homo sapiens), CL:0000019 (sperm), OBI:0002684 (nested polymerase chain reaction). Claim-only (semantic_triple: null per DESIGN.md A7): null detection of de novo PATRR22-mediated t(1;22) junction fragments in healthy male sperm; RTX-KG2 triple check N/A.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000019",
+  "assay_id": "OBI:0002684"
 }

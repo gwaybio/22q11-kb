@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0013374",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0045132",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "78a9ca55",
@@ -31,5 +52,6 @@
   "organism": "Homo sapiens",
   "assay": "family segregation and cytogenetic/molecular inheritance analysis",
   "source_quote": "Similar to the t(11;22), nondisjunction of the t(8;22) occurs during both male and female meiosis. The site-specific balanced translocation in the nine families we have described is paternally inherited in three and maternally derived in five (one case unknown).",
-  "notes": "Summary of parental origin across nine families (11 affected individuals in Table 1, including two sibling pairs)."
+  "notes": "Summary of parental origin across nine families (11 affected individuals in Table 1, including two sibling pairs). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (MONDO, HPO, GO): MONDO:0013374 (supernumerary der(22)t(8;22) syndrome), HP:0031411 (Abnormal chromosome morphology), GO:0045132 (meiotic chromosome segregation), NCBITaxon:9606 (Homo sapiens); assay_id omitted for composite segregation/cytogenetic analysis. Claim-only (semantic_triple: null per DESIGN.md A7): parental origin and meiotic 3:1 nondisjunction frequency observation has no applicable predicate in edge_constraints.yaml; RTX-KG2 triple check N/A.",
+  "organism_id": "NCBITaxon:9606"
 }

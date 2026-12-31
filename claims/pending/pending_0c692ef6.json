@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007283",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +31,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "0c692ef6",
@@ -32,5 +48,7 @@
   "cell_type": "sperm",
   "assay": "PATRR8 flanking-primer PCR and agarose gel electrophoresis genotyping",
   "source_quote": "The size of the PATRR8 appears to correlate with the frequency of the t(8;22) in sperm. Interestingly, as of yet, the long and super-short PATRR8 alleles have not been observed to produce de novo translocations in the sperm samples.",
-  "notes": "Four PATRR8 size alleles (L, M, S, SS) distinguished by gel electrophoresis (Figure 3B)."
+  "notes": "Four PATRR8 size alleles (L, M, S, SS) distinguished by gel electrophoresis (Figure 3B). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (HPO, GO, CL): HP:0031411 (Abnormal chromosome morphology; de novo t(8;22) translocation), GO:0007283 (spermatogenesis), NCBITaxon:9606 (Homo sapiens), CL:0000019 (sperm); assay_id omitted for composite PCR and agarose gel electrophoresis genotyping. Claim-only (semantic_triple: null per DESIGN.md A7): correlation between non-coding PATRR8 allele length polymorphism and sperm t(8;22) translocation frequency; RTX-KG2 triple check N/A.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000019"
 }

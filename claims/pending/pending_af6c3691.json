@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0013374",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +31,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "af6c3691",
@@ -31,5 +47,7 @@
   "organism": "Homo sapiens",
   "assay": "Affymetrix Genome-Wide Human SNP Array 6.0 copy-number analysis",
   "source_quote": "The three DNA samples demonstrate a duplication of distal 8q and proximal 22q, indicating three copies of the identical chromosomal region.",
-  "notes": "Figure 1; three unrelated patients carrying supernumerary der(22)t(8;22) (cases 9, 10, and 11); case 10 also carries an inversion on 22q."
+  "notes": "Figure 1; three unrelated patients carrying supernumerary der(22)t(8;22) (cases 9, 10, and 11); case 10 also carries an inversion on 22q. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (MONDO, HPO, OBI): MONDO:0013374 (supernumerary der(22)t(8;22) syndrome), HP:0031411 (Abnormal chromosome morphology; supernumerary der(22)t(8;22) distal 8q / proximal 22q trisomy), NCBITaxon:9606 (Homo sapiens), OBI:0002031 (genotyping by SNP array assay). Claim-only (semantic_triple: null per DESIGN.md A7): copy-number architecture of supernumerary der(22)t(8;22) has no applicable predicate in edge_constraints.yaml; RTX-KG2 triple check N/A.",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0002031"
 }
