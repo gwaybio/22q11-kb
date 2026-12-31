@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -27,9 +43,10 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "semi-structured qualitative interviews with Framework analysis",
   "pending_id": "55c1ff2a",
   "claim_text": "Adults with 22q11.2 deletion syndrome (n = 13) reported that existing written information leaflets on reproductive medicine options are overly long, technical, and not designed for people with intellectual disability or sensory impairments.",
   "source_quote": "Currently available information resources on reproductive medicine options are not designed for people with intellectual disability or sensory impairments. The information leaflets which participants had read were “very long…I know my attention span isn’t massive and I find it challenging to understand a lot of technical information”[P1], with “too much to take in”[P10] and “they are bit rubbish for people with 22q11 deletion”[P2].",
-  "notes": "Theme 3 (lack of accessible information); 8/13 participants had intellectual disability or mild intellectual disability and 2/13 had hearing impairment (Table 1)."
+  "notes": "Theme 3 (lack of accessible information); 8/13 participants had intellectual disability or mild intellectual disability and 2/13 had hearing impairment (Table 1). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0001249 (Intellectual disability; normalizes to MONDO:0001071, HP:0001249 retained as canonical Phenotype per 22q11-kb corpus convention), NCBITaxon:9606 (Homo sapiens); generic 'sensory impairments' not over-specified to a narrower HPO term; claim-only (semantic_triple: null, DESIGN.md A7 — qualitative patient feedback on written information leaflets, no edge_constraints.yaml predicate applies)."
 }
