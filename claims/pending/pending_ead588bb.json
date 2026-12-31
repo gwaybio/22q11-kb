@@ -15,7 +15,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:10938",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012290",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,6 +41,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +54,7 @@
   "cell_line": "F110T, F165T",
   "cell_type": "fibroblast",
   "assay": "qRT-PCR, Western blot, and confocal microscopy",
-  "notes": "Negative finding. CEDNIK patient fibroblasts (F110T, F165T; SV40-transformed) carry the homozygous SNAP29 exon 1 1-bp deletion (c.222delG) causing complete loss of SNAP29 protein; compared with SV80 control fibroblasts. RT-PCR and confocal microscopy of transfected YFP-EHD2, GFP-EHD3, and YFP-EHD4 likewise showed no changes in mRNA levels or intracellular localization (Figure 2D-E)."
+  "notes": "Negative finding. CEDNIK patient fibroblasts (F110T, F165T; SV40-transformed) carry the homozygous SNAP29 exon 1 1-bp deletion (c.222delG) causing complete loss of SNAP29 protein; compared with SV80 control fibroblasts. RT-PCR and confocal microscopy of transfected YFP-EHD2, GFP-EHD3, and YFP-EHD4 likewise showed no changes in mRNA levels or intracellular localization (Figure 2D-E). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and Cellosaurus: NCBIGene:9342 (SNAP29), NCBIGene:10938 (EHD1), MONDO:0012290 (CEDNIK syndrome); context NCBITaxon:9606 (Homo sapiens), CL:0000057 (fibroblast); F110T/F165T not in Cellosaurus (cell_line_id left null), composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): null finding on EHD1 expression and localization; RTX-KG2 triple check N/A.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000057"
 }

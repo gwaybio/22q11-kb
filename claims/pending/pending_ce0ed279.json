@@ -15,7 +15,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:3688",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012290",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0032456",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,6 +46,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +59,7 @@
   "cell_line": "F110T",
   "cell_type": "fibroblast",
   "assay": "β1-integrin antibody pulse-chase immunofluorescence microscopy and Western blot",
-  "notes": "Internalized β1-integrin quantified in 50-70 cells per time point via ImageJ (**p < 0.01, ***p < 0.001, Student's t-test; Figure 6K) in F110T CEDNIK fibroblasts vs. SV80 controls grown on fibronectin; plasma membrane β1-integrin staining was also more intense in CEDNIK cells (Figure 6A, F) and β1-integrin occasionally colocalized with SNAP29-containing vesicles (Figure S1B-C)."
+  "notes": "Internalized β1-integrin quantified in 50-70 cells per time point via ImageJ (**p < 0.01, ***p < 0.001, Student's t-test; Figure 6K) in F110T CEDNIK fibroblasts vs. SV80 controls grown on fibronectin; plasma membrane β1-integrin staining was also more intense in CEDNIK cells (Figure 6A, F) and β1-integrin occasionally colocalized with SNAP29-containing vesicles (Figure S1B-C). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and Cellosaurus: NCBIGene:9342 (SNAP29), NCBIGene:3688 (ITGB1, beta1-integrin), MONDO:0012290 (CEDNIK syndrome), GO:0032456 (endocytic recycling); context NCBITaxon:9606 (Homo sapiens), CL:0000057 (fibroblast); F110T not in Cellosaurus (cell_line_id left null), composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): compound beta1-integrin recycling retention and steady-state protein level observation; RTX-KG2 triple check N/A.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000057"
 }
