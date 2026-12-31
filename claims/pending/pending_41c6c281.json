@@ -8,11 +8,29 @@
   "source_date": "2014-11-06",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal heart morphology",
+    "object_id": "HP:0001627",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +38,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -32,5 +55,7 @@
   "tissue": "heart",
   "assay": "echocardiogram",
   "source_quote": "Of the 366 patients for whom cardiac anatomy information was available, 233 (63.7%) had a CHD, and 133 (36.3%) had a structurally normal heart and great vessels according to echocardiogram.",
-  "notes": "Cardiac anatomy was available for 366 of 419 cohort participants (87% of total cohort, 88.5% of deceased)."
+  "notes": "Cardiac anatomy was available for 366 of 419 cohort participants (87% of total cohort, 88.5% of deceased). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001627 (Abnormal heart morphology, canonical repo HPO term for congenital heart disease), NCBITaxon:9606 (Homo sapiens), UBERON:0000948 (heart). RTX-KG2 check unavailable (literature.rtx_kg2 module absent and TRAPI v1.4 endpoint returned HTTP 404).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000948"
 }
