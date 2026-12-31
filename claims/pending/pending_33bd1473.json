@@ -10,7 +10,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +25,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "33bd1473",
   "claim_text": "Putative gap-spanning genomic clones isolated from the 22q11.2 t(11;22) breakpoint interval between BAC 444p24 and BAC 562f10 (including BAC 48m11 and PAC 181g22) contain chromosome 22-specific duplicated sequences present at multiple 22q11 locations both proximal and distal to the t(11;22) breakpoint and share only 96%\u201397% nucleotide sequence identity with BACs 444p24 and 562f10.",
   "claim_type": "genetic_association",
@@ -31,5 +43,5 @@
   "knowledge_level": "observation",
   "assay": "interphase FISH, metaphase FISH, and DNA sequencing",
   "source_quote": "Multiple signals are observed in interphase nuclei, suggesting that the human genomic DNA contained in BAC 48m11 is duplicated in multiple locations on chromosome 22. This would explain the misleading result of metaphase FISH, since there are copies of the duplicated sequences both above and below the t(11;22) breakpoint (Emanuel et al. 1998, and in press; Edelmann et al. 1999; Saitta et al. 1999).",
-  "notes": "Extracted from PMC1288370 full text (Results: Clustering of the t(11;22) Breakpoint on Chromosome 22). Also confirmed by 96%-97% sequence identity between putative gap-spanning clones (PAC 181g22, BAC 48m11) and BACs 444p24/562f10."
+  "notes": "Extracted from PMC1288370 full text (Results: Clustering of the t(11;22) Breakpoint on Chromosome 22). Also confirmed by 96%-97% sequence identity between putative gap-spanning clones (PAC 181g22, BAC 48m11) and BACs 444p24/562f10. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground): HP:0031411 (Abnormal chromosome morphology), NCBITaxon:9606 (Homo sapiens); assay_id omitted for combined FISH and DNA sequencing. Claim-only (semantic_triple: null per DESIGN.md A7): genomic architecture / segmental duplication content of BAC/PAC clones spanning the 22q11.2 t(11;22) breakpoint interval has no applicable edge_constraints.yaml predicate; RTX-KG2 triple check N/A."
 }
