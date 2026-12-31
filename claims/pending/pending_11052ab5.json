@@ -15,7 +15,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0099504",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,11 +37,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
   "cell_type": "excitatory neuron",
   "assay": "whole-cell TMT mass spectrometry proteomics and SynGO enrichment",
-  "source_quote": "The synaptic components exhibiting alterations in deletion neurons were predominantly presynaptic and specifically involved in synaptic vesicle cycle (pFDR adj = 3.5 × 10−19) (Fig. 6c; Supplementary Data 21), and included Synaptotagmin 11 (SYT11), Neurexin-1 (NRXN-1), and Synaptic Vesicle Glycoprotein 2 A (SV2A).",
-  "notes": "Strength 2 for global proteomics screen due to small donor sample size (n=2 deletion lines vs n=2 control lines, 18 technical/biological replicates). 37 of the 182 downregulated synaptic proteins were upregulated at the mRNA level."
+  "source_quote": "The synaptic components exhibiting alterations in deletion neurons were predominantly presynaptic and specifically involved in synaptic vesicle cycle (pFDR adj\u2009=\u20093.5 \u00d7 10\u221219) (Fig.\u00a06c; Supplementary Data\u00a021), and included Synaptotagmin 11 (SYT11), Neurexin-1 (NRXN-1), and Synaptic Vesicle Glycoprotein 2\u2009A (SV2A).",
+  "notes": "Strength 2 for global proteomics screen due to small donor sample size (n=2 deletion lines vs n=2 control lines, 18 technical/biological replicates). 37 of the 182 downregulated synaptic proteins were upregulated at the mRNA level. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606), EBI OLS4 (CL/OBI), Cellosaurus (CVCL_9771), and UniProtKB. Claim-only (null triple): Disease-to-Pathway proteomics enrichment (no Disease-Pathway edge in edge_constraints.yaml).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000679",
+  "assay_id": "OBI:0000470"
 }

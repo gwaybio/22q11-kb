@@ -15,7 +15,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0099504",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_9771",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,11 +42,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
   "cell_type": "excitatory neuron",
   "assay": "RNA sequencing and SynGO synaptic gene ontology enrichment",
-  "source_quote": "193 of the 2,173 transcripts with increased abundance (p < 0.05) in 22q11.2 neurons possessed a synaptic process annotation in SynGO31 (q = 1.1 × 10−4), with a particular enrichment for transcripts with presynaptic functions in synaptic vesicle cycle (GO:0099504, q = 0.001, Fig. 4a, Supplementary Data 10), while 41 of the 1203 downregulated transcripts, including five cis genes, had a SynGO annotation.",
-  "notes": "Of the 193 SynGO-annotated upregulated transcripts in the discovery cohort, 49 were also upregulated in isogenic H1 22q11.2del neurons (expected 28, p = 8.2e-5, binomial test)."
+  "source_quote": "193 of the 2,173 transcripts with increased abundance (p\u2009<\u20090.05) in 22q11.2 neurons possessed a synaptic process annotation in SynGO31 (q\u2009=\u20091.1 \u00d7 10\u22124), with a particular enrichment for transcripts with presynaptic functions in synaptic vesicle cycle (GO:0099504, q\u2009=\u20090.001, Fig.\u00a04a, Supplementary Data\u00a010), while 41 of the 1203 downregulated transcripts, including five cis genes, had a SynGO annotation.",
+  "notes": "Of the 193 SynGO-annotated upregulated transcripts in the discovery cohort, 49 were also upregulated in isogenic H1 22q11.2del neurons (expected 28, p = 8.2e-5, binomial test). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606), EBI OLS4 (CL/OBI), Cellosaurus (CVCL_9771), and UniProtKB. Claim-only (null triple): Disease-to-Pathway gene-set enrichment (no Disease-Pathway edge in edge_constraints.yaml).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000679",
+  "assay_id": "OBI:0001271"
 }

@@ -15,7 +15,38 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q7L0J3",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q9BT88",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q9ULB1",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_9771",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +57,20 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
   "cell_type": "excitatory neuron",
   "assay": "whole-cell TMT proteomics, immunofluorescence microscopy, and immunoblotting",
-  "source_quote": "We confirmed the decreased expression of SV2A (Fig. 6e), along with the reduction of protein levels of SYT11 (Supplementary Fig. 9g) and NRXN1 (Supplementary Fig. 9h, 10) in 22q11.2del neurons by immunostaining or immunoblotting.",
-  "notes": "SV2A immunostaining quantification in MAP2+ neurites of isogenic H1 22q11.2del neurons (4 independent inductions) showed statistically significant reduction (two-sided Student t-test, p = 0.037).",
-  "cell_line": "H1 (WA01) and patient hiPSC lines"
+  "source_quote": "We confirmed the decreased expression of SV2A (Fig.\u00a06e), along with the reduction of protein levels of SYT11 (Supplementary Fig.\u00a09g) and NRXN1 (Supplementary Fig.\u00a09h, 10) in 22q11.2del neurons by immunostaining or immunoblotting.",
+  "notes": "SV2A immunostaining quantification in MAP2+ neurites of isogenic H1 22q11.2del neurons (4 independent inductions) showed statistically significant reduction (two-sided Student t-test, p = 0.037). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606), EBI OLS4 (CL/OBI), Cellosaurus (CVCL_9771), and UniProtKB. Claim-only (null triple): multi-protein abundance observation across SV2A, SYT11, and NRXN1 (no Protein-Disease edge in edge_constraints.yaml).",
+  "cell_line": "H1 (WA01) and patient hiPSC lines",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000679",
+  "assay_id": "OBI:0000470"
 }
