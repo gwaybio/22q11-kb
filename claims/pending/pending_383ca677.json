@@ -13,12 +13,60 @@
   "source_date": "2012-11-13",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Uncouples cardiac outflow tract defects from aortic arch patterning anomalies; E14.5 Lhx2-/- standard knockouts also had 10/10 normal aortic arches.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16870",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006126",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17292",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002070",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008542",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018089",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Uncouples cardiac outflow tract defects from aortic arch patterning anomalies; E14.5 Lhx2-/- standard knockouts also had 10/10 normal aortic arches. Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer + OLS4 (NCBITaxon:10090 mouse genes; RTX-KG2 endpoint unavailable).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Lhx2",
+    "subject_id": "NCBIGene:16870",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal cardiac outflow tract development",
+    "object_id": "MP:0006126",
+    "result_polarity": "positive"
+  },
   "source_quote": "Indeed, at E17.5 about 50% of MesP1Cre+/−;Lhx2−/floxed (Lhx2mKO) mutants exhibited DGS-like cardiac defects, including various OFT anomalies, such as ventricular septal defect (VSD), tetralogy of Fallot, and double-outlet right ventricle (Fig. 5 and Table S1) (n = 7/13). Interestingly, aortic arch patterning, one of the most common features of DGS, was normal in all Lhx2mKO mutants (n = 13/13; and in E14.5 Lhx2−/− embryos n = 10/10) (Fig. 5 A–E and Table S1).",
   "bel_notation": null,
   "curation_history": [
@@ -26,6 +74,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -36,5 +89,11 @@
   "tissue": "cardiac outflow tract and aortic arch",
   "genotype": "MesP1^Cre+/-; Lhx2^-/floxed",
   "construct": null,
-  "assay": "whole-mount morphology and H&E histology"
+  "assay": "whole-mount morphology and H&E histology",
+  "organism_id": "NCBITaxon:10090",
+  "cell_line_id": null,
+  "cell_type_id": null,
+  "tissue_id": null,
+  "genotype_id": null,
+  "assay_id": null
 }
