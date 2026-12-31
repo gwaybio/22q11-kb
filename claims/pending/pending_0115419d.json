@@ -14,23 +14,48 @@
   "source_tier": "primary",
   "source_quote": "In addition, youth with VCFS exhibited bilateral increases (ie., protrusions of the cortical surface) in the dorsal frontal cortices (BA 6, 8, and 9).",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral cortex morphology",
+    "object_id": "HP:0002538"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "dorsal frontal cortex",
+  "tissue_id": "UBERON:0001870",
   "assay": "1.5 T T1-weighted structural MRI cortical surface morphology analysis",
-  "notes": "GRF-corrected group comparison at both Time 1 and Time 2, covarying for age and sex.",
+  "assay_id": "OBI:0002985",
+  "notes": "GRF-corrected group comparison at both Time 1 and Time 2, covarying for age and sex. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (khepri lookup-ids); RTX-KG2 helper unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002538 (Abnormal cerebral cortex morphology). Context: NCBITaxon:9606 (Homo sapiens), UBERON:0001870 (frontal cortex), OBI:0002985 (magnetic resonance imaging assay).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }

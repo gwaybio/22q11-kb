@@ -14,23 +14,52 @@
   "source_tier": "primary",
   "source_quote": "GRF-corrected analyses indicated that at both Time 1 and Time 2, youth with VCFS relative to controls exhibited significant reductions (ie., contractions of the cortical surface) bilaterally in inferior frontal cortex (BA 44, 45, and 47), anterolateral orbitofrontal cortex (OFC) (BA 11), inferior postcentral gyrus (BA 3), primary visual cortex (BA 17), inferior temporal gyrus (BA 20), and anterior cerebellum.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral cortex morphology",
+    "object_id": "HP:0002538"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001317",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "cerebral cortex and anterior cerebellum",
   "assay": "1.5 T T1-weighted structural MRI cortical surface morphology analysis",
-  "notes": "Longitudinal case-control MRI study (n = 44 VCFS, n = 25 controls: 13 siblings + 12 community controls, ages 9-15 at baseline, rescanned ~3 years later); covaried for age and sex with Gaussian Random Field (GRF) correction.",
+  "assay_id": "OBI:0002985",
+  "notes": "Longitudinal case-control MRI study (n = 44 VCFS, n = 25 controls: 13 siblings + 12 community controls, ages 9-15 at baseline, rescanned ~3 years later); covaried for age and sex with Gaussian Random Field (GRF) correction. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (khepri lookup-ids); RTX-KG2 helper unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002538 (Abnormal cerebral cortex morphology); also linked HP:0001317 (Abnormal cerebellum morphology). Context: NCBITaxon:9606 (Homo sapiens), OBI:0002985 (magnetic resonance imaging assay); composite tissue left ungrounded.",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }
