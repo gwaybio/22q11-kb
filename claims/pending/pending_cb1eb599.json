@@ -8,17 +8,50 @@
   "source_date": "2002-04-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:426978",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:25828",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:A0A1D5PWT4",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q99757",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "TXN2 (Gallus gallus)",
+    "subject_id": "NCBIGene:426978",
+    "predicate": "HOMOLOGOUS_TO",
+    "object": "TXN2 (Homo sapiens)",
+    "object_id": "NCBIGene:25828",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +65,7 @@
   "tissue": "testis",
   "assay": "RT-PCR cDNA cloning and amino acid sequence alignment",
   "source_quote": "An open reading frame (ORF) in the cDNA encoded a protein consisting of 151 amino acids, which contained a mitochondrial translocation signal peptide at the N-terminus, as shown in Figure 1 . Although the length of this targeting signal peptide in chicken Trx-2 is shorter than that in the mammalian one, the consensus motif for the cleavage by mitochondria signal peptide protease ( Hendrick et al., 1989 ) was conserved in chicken Trx-2. Matured chicken Trx-2 is highly homologous (91.6% identical) to the human counterpart.",
-  "notes": "Chicken TRX-2 cDNA isolated from testis RNA; TXN2 is the direct mitochondrial substrate of the 22q11.2DS core gene TXNRD2."
+  "notes": "Chicken TRX-2 cDNA isolated from testis RNA; TXN2 is the direct mitochondrial substrate of the 22q11.2DS core gene TXNRD2. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground), UniProtKB, Cellosaurus, and EBI OLS4 (CL/UBERON/CHEBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: NCBIGene:426978 (chicken TXN2) HOMOLOGOUS_TO NCBIGene:25828 (human TXN2). Proteins: UniProtKB:A0A1D5PWT4 (chicken Trx-2), UniProtKB:Q99757 (human Trx-2). Context: NCBITaxon:9031 (Gallus gallus), UBERON:0000473 (testis).",
+  "organism_id": "NCBITaxon:9031",
+  "tissue_id": "UBERON:0000473"
 }

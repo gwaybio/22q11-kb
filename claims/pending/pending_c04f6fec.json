@@ -8,7 +8,18 @@
   "source_date": "2002-04-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P97493",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P62897",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +48,6 @@
   "construct": "recombinant mouse Trx-2",
   "assay": "in vitro co-immunoprecipitation and western blotting",
   "source_quote": "To reconfirm the binding of Trx-2 with cytochrome c , we then tested whether Trx-2 binds to cytochrome c directly or not in an in vitro study. Cytochrome c was co-immunoprecipitated with recombinant Trx-2 protein by anti-Trx-2 antibody, but not by control rabbit serum (Figure 9 B). These results suggest that Trx-2 interacts directly with cytochrome c .",
-  "notes": "Cytochrome c and recombinant mouse Trx-2 prepared by in vitro translation and immunoprecipitated in 0.1% digitonin buffer (Fig. 9B)."
+  "notes": "Cytochrome c and recombinant mouse Trx-2 prepared by in vitro translation and immunoprecipitated in 0.1% digitonin buffer (Fig. 9B). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground), UniProtKB, Cellosaurus, and EBI OLS4 (CL/UBERON/CHEBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7): direct protein-protein binding in vitro (edge_constraints.yaml has no Protein-Protein physical interaction predicate; TARGETS is Drug-only). Entities: UniProtKB:P97493 (mouse Trx-2), UniProtKB:P62897 (mouse cytochrome c). Context: NCBITaxon:10090 (Mus musculus).",
+  "organism_id": "NCBITaxon:10090"
 }

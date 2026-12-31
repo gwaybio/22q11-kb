@@ -8,7 +8,43 @@
   "source_date": "2002-04-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:A0A1D5PWT4",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:426978",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P67881",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:137045",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:50845",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0097193",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0249",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +55,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,6 +75,9 @@
   "genotype": "TRX-2-/- /Trx-2",
   "construct": "tet-repressible chicken TRX-2 transgene (pTet-TRX2)",
   "assay": "DiCO6 flow cytometry with zVAD-fmk",
-  "source_quote": "We then measured mitochondria membrane potential of TRX-2 –/– /Trx-2 cells at day 0, day 3 or day 5 after dox treatment using 3,3′-dihexyloxacarbocyanine iodide (DiCO 6 ). These cells were incubated with the caspase inhibitor zVAD-fmk in order to exclude the influence of caspase on mitochondria membrane potential. The mitochondria membrane potential of Trx-2-deficient cells was maintained (Figure 6 D).",
-  "notes": "CCCP served as a positive control for mitochondrial membrane potential loss."
+  "source_quote": "We then measured mitochondria membrane potential of TRX-2 \u2013/\u2013 /Trx-2 cells at day 0, day 3 or day 5 after dox treatment using 3,3\u2032-dihexyloxacarbocyanine iodide (DiCO 6 ). These cells were incubated with the caspase inhibitor zVAD-fmk in order to exclude the influence of caspase on mitochondria membrane potential. The mitochondria membrane potential of Trx-2-deficient cells was maintained (Figure 6 D).",
+  "notes": "CCCP served as a positive control for mitochondrial membrane potential loss. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground), UniProtKB, Cellosaurus, and EBI OLS4 (CL/UBERON/CHEBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7): null/maintenance observation that mitochondrial membrane potential is preserved during Trx-2-depletion-induced cytochrome c release. Entities: UniProtKB:A0A1D5PWT4 (chicken Trx-2), NCBIGene:426978 (chicken TXN2), UniProtKB:P67881 (chicken CYCS), CHEBI:137045 (zVAD-fmk), CHEBI:50845 (doxycycline), GO:0097193 (intrinsic apoptotic signaling pathway), CVCL_0249 (DT40). Context: NCBITaxon:9031, CVCL_0249, CL:0000236.",
+  "organism_id": "NCBITaxon:9031",
+  "cell_line_id": "CVCL_0249",
+  "cell_type_id": "CL:0000236"
 }

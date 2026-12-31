@@ -8,7 +8,23 @@
   "source_date": "2002-04-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q99757",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P99999",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0065",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +54,8 @@
   "cell_type": "T cell",
   "assay": "co-immunoprecipitation and western blotting",
   "source_quote": "To analyze further the mechanism of cell death, we analyzed binding molecules of Trx-2 by the immunoprecipitation with anti-Trx-2 antibody using mitochondrial fraction from Jurkat cells. Cytochrome c was co-immunoprecipitated with Trx-2 (Figure 9 A).",
-  "notes": "Mitochondrial fraction prepared in 0.1% digitonin buffer; normal rabbit serum served as negative control (Fig. 9A)."
+  "notes": "Mitochondrial fraction prepared in 0.1% digitonin buffer; normal rabbit serum served as negative control (Fig. 9A). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground), UniProtKB, Cellosaurus, and EBI OLS4 (CL/UBERON/CHEBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7): protein-protein co-immunoprecipitation (edge_constraints.yaml has no Protein-Protein physical interaction predicate; TARGETS is Drug-only). Entities: UniProtKB:Q99757 (human Trx-2), UniProtKB:P99999 (human cytochrome c), CVCL_0065 (Jurkat). Context: NCBITaxon:9606 (Homo sapiens), CVCL_0065, CL:0000084 (T cell).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_0065",
+  "cell_type_id": "CL:0000084"
 }

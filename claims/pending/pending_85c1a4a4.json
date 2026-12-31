@@ -8,7 +8,33 @@
   "source_date": "2002-04-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:A0A1D5PWT4",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:426978",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:50845",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0097193",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0249",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +45,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,6 +65,9 @@
   "genotype": "TRX-2-/- /Trx-2",
   "construct": "tet-repressible chicken TRX-2 transgene (pTet-TRX2)",
   "assay": "serum deprivation and Trypan Blue dye exclusion",
-  "source_quote": "The viability of the wild-type cells was decreased to 56%. TRX -2 –/– /Trx-2 cells without dox treatment, which express higher levels of Trx-2 than wild-type cells, showed greater viability than wild-type cells (76%) in the serum-free condition. TRX -2 –/– /Trx-2 cells treated with dox for 5 days were more susceptible to serum withdrawal (42%) (Figure 8 ).",
-  "notes": "Data averaged from four separate experiments (Fig. 8)."
+  "source_quote": "The viability of the wild-type cells was decreased to 56%. TRX -2 \u2013/\u2013 /Trx-2 cells without dox treatment, which express higher levels of Trx-2 than wild-type cells, showed greater viability than wild-type cells (76%) in the serum-free condition. TRX -2 \u2013/\u2013 /Trx-2 cells treated with dox for 5 days were more susceptible to serum withdrawal (42%) (Figure 8 ).",
+  "notes": "Data averaged from four separate experiments (Fig. 8). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground), UniProtKB, Cellosaurus, and EBI OLS4 (CL/UBERON/CHEBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7): quantitative 3-way survival comparison (overexpressing 76% vs WT 56% vs depleted 42%) under serum deprivation. Entities: UniProtKB:A0A1D5PWT4 (chicken Trx-2), NCBIGene:426978 (chicken TXN2), CHEBI:50845 (doxycycline), GO:0097193 (intrinsic apoptotic signaling pathway), CVCL_0249 (DT40). Context: NCBITaxon:9031, CVCL_0249, CL:0000236.",
+  "organism_id": "NCBITaxon:9031",
+  "cell_line_id": "CVCL_0249",
+  "cell_type_id": "CL:0000236"
 }

@@ -8,7 +8,18 @@
   "source_date": "2002-04-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:426978",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0249",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,6 +49,9 @@
   "cell_type": "B lymphocyte",
   "construct": "TRX-2-BsrR and TRX-2-HisR disruption constructs",
   "assay": "targeted gene disruption and Southern blot analysis",
-  "source_quote": "Moreover, heterozygous DT40 cells with one allele disrupted by TRX-2–HisR construct were transfected with TRX-2–BsrR construct. None of 63 resistant clones underwent homologous recombination. We were unable to isolate any homozygous TRX-2 –/– mutant clones. This result suggested that TRX-2 is an essential gene in DT40 cells.",
-  "notes": "Heterozygous targeting succeeded in 5/17 clones (TRX-2-BsrR) and 12/35 clones (TRX-2-HisR); reciprocal second-allele targeting failed in 0/83 and 0/63 clones."
+  "source_quote": "Moreover, heterozygous DT40 cells with one allele disrupted by TRX-2\u2013HisR construct were transfected with TRX-2\u2013BsrR construct. None of 63 resistant clones underwent homologous recombination. We were unable to isolate any homozygous TRX-2 \u2013/\u2013 mutant clones. This result suggested that TRX-2 is an essential gene in DT40 cells.",
+  "notes": "Heterozygous targeting succeeded in 5/17 clones (TRX-2-BsrR) and 12/35 clones (TRX-2-HisR); reciprocal second-allele targeting failed in 0/83 and 0/63 clones. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground), UniProtKB, Cellosaurus, and EBI OLS4 (CL/UBERON/CHEBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7): gene essentiality / homozygous knockout lethality observation in DT40 cells (no essentiality predicate in edge_constraints.yaml). Entities: NCBIGene:426978 (chicken TXN2), CVCL_0249 (DT40). Context: NCBITaxon:9031, CVCL_0249, CL:0000236 (B cell).",
+  "organism_id": "NCBITaxon:9031",
+  "cell_line_id": "CVCL_0249",
+  "cell_type_id": "CL:0000236"
 }

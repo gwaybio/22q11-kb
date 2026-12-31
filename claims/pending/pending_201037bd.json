@@ -8,17 +8,60 @@
   "source_date": "2002-04-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:A0A1D5PWT4",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006915",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:426978",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:395476",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:50845",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0249",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Trx-2 (Gallus gallus)",
+    "subject_id": "UniProtKB:A0A1D5PWT4",
+    "predicate": "INHIBITS",
+    "object": "apoptotic process",
+    "object_id": "GO:0006915",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,6 +77,9 @@
   "genotype": "TRX-2-/- /Trx-2",
   "construct": "tet-repressible chicken TRX-2 transgene (pTet-TRX2)",
   "assay": "Annexin V-FITC/PI flow cytometry and PhiPhiLux G1D2 caspase-3 assay",
-  "source_quote": "The proportion of the TRX-2 –/– /Trx-2 cells undergoing apoptosis (Annexin-V–FITC-positive and PI-negative) was 10.0% at day 0, 14.2% at day 3, 24.6% at day 5 and 45.3% at day 7, after treatment with dox. Flow cytometric analysis was performed using PhiPhiLux G1D2 (OncoImmunin, Inc., Gaithersburg, MD) for detection of caspase-3 protease activity (Figure 5 B). Caspase-3 activity was increased in TRX-2 –/– /Trx-2 cells at day 5, after the addition of dox, compared with untreated cells.",
-  "notes": "Figure 5A-B; demonstrates induction of caspase-3-associated apoptosis upon Trx-2 ablation."
+  "source_quote": "The proportion of the TRX-2 \u2013/\u2013 /Trx-2 cells undergoing apoptosis (Annexin-V\u2013FITC-positive and PI-negative) was 10.0% at day 0, 14.2% at day 3, 24.6% at day 5 and 45.3% at day 7, after treatment with dox. Flow cytometric analysis was performed using PhiPhiLux G1D2 (OncoImmunin, Inc., Gaithersburg, MD) for detection of caspase-3 protease activity (Figure 5 B). Caspase-3 activity was increased in TRX-2 \u2013/\u2013 /Trx-2 cells at day 5, after the addition of dox, compared with untreated cells.",
+  "notes": "Figure 5A-B; demonstrates induction of caspase-3-associated apoptosis upon Trx-2 ablation. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground), UniProtKB, Cellosaurus, and EBI OLS4 (CL/UBERON/CHEBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: UniProtKB:A0A1D5PWT4 (chicken Trx-2) INHIBITS GO:0006915 (apoptotic process) (depletion progressively induces Annexin-V+ apoptosis and caspase-3 activity). Additional entities: NCBIGene:426978 (chicken TXN2), NCBIGene:395476 (chicken CASP3), CHEBI:50845 (doxycycline), CVCL_0249 (DT40). Context: NCBITaxon:9031, CVCL_0249, CL:0000236.",
+  "organism_id": "NCBITaxon:9031",
+  "cell_line_id": "CVCL_0249",
+  "cell_type_id": "CL:0000236"
 }
