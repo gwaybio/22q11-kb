@@ -485,3 +485,4 @@
 | van Kogelenberg 2010 | 20648244 | 4 | 2026-12-30 | pending_76259b6f, pending_f69beae9, pending_9b18e9db, pending_66ef8908 |
 | Hiramoto 2011 | 21908517 | 15 | 2026-12-30 | c60a517e, 1dd359d9, 746f55e0, 87489295, 96b89263, a5c532da, 788ff2a5, 044b53d0, 96533e7d, 9499dc7a, f6637487, 46119fa3, 9a563d0e, 632c0ab8, 68a44264 |
 | Simon 2005 | 16262991 | 11 | 2026-12-30 | b91d5c42,1767e51a,a2cb0aef,e522fb8e,218fe479,d9bb6e22,372f953b,b11f8997,02395f75,a27ebfcc,4dda2d90 |
+| Lange 2015 | 26471271 | 0 | 2026-12-30 | out of scope (0 claims) |
