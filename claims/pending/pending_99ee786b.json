@@ -8,7 +8,23 @@
   "source_date": "2008-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012740",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7290",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,9 +36,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "99ee786b",
   "claim_text": "Routine 22q11.2 FISH probes (N25 or TUPLE1/HIRA) fail to detect atypical proximal 22q11.2 deletions (LCR-B to LCR-D and LCR-C to LCR-D) and distal deletions (LCR-D to LCR-E and LCR-D to LCR-F), and the standard MLPA P023 kit fails to detect distal deletions extending beyond LCR-D.",
   "claim_type": "clinical_outcome",
@@ -30,6 +52,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "assay": "high-density multiplex ligation-dependent probe amplification (MLPA-HD); fluorescence in situ hybridization (FISH)",
+  "assay_id": null,
   "source_quote": "It is of interest that none of these atypical cases (Patients 3–10) would have been detected by the N25 or TUPLE/HIRA probes which are the routine FISH probes used for detecting deletions of 22q11. Although patients with deletions between LCR-B and LCR-D (Patients 3–8) would have been detected using the existing MLPA kit; neither of the cases with distal deletions that extend beyond LCR-D (Patients 9 and 10) would have been detected.",
-  "notes": "Case series of 8 atypical deletion patients (Patients 3-10)."
+  "notes": "Case series of 8 atypical deletion patients (Patients 3-10). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923 22q11.2 deletion syndrome, MONDO:0012740 chromosome 22q11.2 deletion syndrome, distal, NCBIGene:7290 HIRA [NCBITaxon:9606], NCBITaxon:9606 Homo sapiens); claim-only (diagnostic probe detection coverage per DESIGN.md A7)."
 }

@@ -8,11 +8,34 @@
   "source_date": "2008-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6598",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002728",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012740",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "SMARCB1",
+    "subject_id": "NCBIGene:6598",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "rhabdoid tumor",
+    "object_id": "MONDO:0002728",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,9 +43,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "4485b4d9",
   "claim_text": "In patients with constitutional distal 22q11.2 deletions (LCR-D to LCR-G, LCR-E to LCR-G, or LCR-F to LCR-G) and malignant rhabdoid tumors, MLPA-HD confirms deletion of SMARCB1 (INI1) in all four patients and somatic homozygous deletion of SMARCB1 (INI1) in paired rhabdoid tumor DNA from two patients (Patients 21 and 23).",
   "claim_type": "genetic_association",
@@ -30,6 +59,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "assay": "high-density multiplex ligation-dependent probe amplification (MLPA-HD)",
+  "assay_id": null,
   "source_quote": "In all of these patients, the MLPA-HD analysis confirmed the deletion of SMARCB1 ( INI1 ), the tumor-suppressor gene inactivated in rhabdoid tumors. Thus, in Patients 21 and 23, MLPA-HD confirmed homozygous deletions of the INI1 gene observed in the majority of rhabdoid tumor samples and also validated the copy number change in one of these cases (Sample 22; T0511T).",
-  "notes": "Case series of n=4 patients with constitutional distal 22q11.2 deletions and malignant rhabdoid tumors (2 with paired somatic homozygous SMARCB1 deletion)."
+  "notes": "Case series of n=4 patients with constitutional distal 22q11.2 deletions and malignant rhabdoid tumors (2 with paired somatic homozygous SMARCB1 deletion). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBIGene:6598 SMARCB1 [NCBITaxon:9606], MONDO:0002728 rhabdoid tumor, MONDO:0012740 chromosome 22q11.2 deletion syndrome, distal, NCBITaxon:9606 Homo sapiens); RTX-KG2 TRAPI endpoint returned 404."
 }

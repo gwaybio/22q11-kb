@@ -8,7 +8,18 @@
   "source_date": "2008-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:23119",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,9 +31,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "c14370dd",
   "claim_text": "Atypical 22q11.2 LCR-B to LCR-D deletions exhibit heterogeneous distal deletion breakpoints, with a subset of cases (Patients 5 and 6) extending distally to delete the HIC2 locus within LCR-D compared with other LCR-B to LCR-D deletion cases (Patients 3 and 4) that spare HIC2.",
   "claim_type": "genetic_association",
@@ -30,6 +47,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "assay": "high-density multiplex ligation-dependent probe amplification (MLPA-HD)",
+  "assay_id": null,
   "source_quote": "Patients 5 and 6 (06-006997 and 07-000363) have similar LCR-B to LCR-D deletions. Interestingly, the distal deletion breakpoints are at a different location for these latter two cases when compared with the previous two cases. In these latter cases there is the loss of the HIC2 probe, suggesting a more extensive deleted area.",
-  "notes": "Small case series (n=4 LCR-B to LCR-D deletion cases)."
+  "notes": "Small case series (n=4 LCR-B to LCR-D deletion cases). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBIGene:23119 HIC2 [NCBITaxon:9606], MONDO:0018923 22q11.2 deletion syndrome, NCBITaxon:9606 Homo sapiens); claim-only (breakpoint heterogeneity observation per DESIGN.md A7)."
 }
