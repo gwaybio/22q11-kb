@@ -13,12 +13,40 @@
   "source_date": "2010-04-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Additionally, 2/36 (6%) Hes1fl/-;Ap2alphaCre embryos exhibited great vessel defects (branched right common carotid or isolated right subclavian artery).",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:15205",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010515",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001823",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000705",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Additionally, 2/36 (6%) Hes1fl/-;Ap2alphaCre embryos exhibited great vessel defects (branched right common carotid or isolated right subclavian artery). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and OLS4.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Hes1",
+    "subject_id": "NCBIGene:15205",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Aplasia/Hypoplasia of the thymus",
+    "object_id": "HP:0010515",
+    "result_polarity": "positive"
+  },
   "source_quote": "26 of 32 (81%) Hes1fl/−;Ap2αCre as compared to 2 of 23 Hes1fl/− (9%) embryos exhibited thymic hypo/aplasia (Table 5, Figs. 6K–M). This recapitulates much of the thymic malformation seen in the constitutive nulls, (thymic aplasia was noted in seven cases).",
   "bel_notation": null,
   "curation_history": [
@@ -26,6 +54,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +66,6 @@
   "organism": "mouse",
   "tissue": "thymus; pharyngeal ectoderm",
   "genotype": "Hes1fl/-;Ap2alphaCre",
-  "assay": "conditional mutagenesis; histology; MRI"
+  "assay": "conditional mutagenesis; histology; MRI",
+  "organism_id": "NCBITaxon:10090"
 }

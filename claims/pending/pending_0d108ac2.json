@@ -13,12 +13,30 @@
   "source_date": "2010-04-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "No great vessel abnormalities were detected in Hes1+/- heterozygotes at E15.5, suggesting recovery during later development.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:15205",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002672",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "No great vessel abnormalities were detected in Hes1+/- heterozygotes at E15.5, suggesting recovery during later development. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and OLS4.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Hes1",
+    "subject_id": "NCBIGene:15205",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal pharyngeal arch artery morphology",
+    "object_id": "MP:0002672",
+    "result_polarity": "positive"
+  },
   "source_quote": "We also detected the same range of PAA defects in a smaller proportion of heterozygous embryos (13/80, 16%) (Table 3, Figs. 3B, C), although defects involved hypoplasia rather than aplasia.",
   "bel_notation": null,
   "curation_history": [
@@ -26,6 +44,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +56,7 @@
   "organism": "mouse",
   "tissue": "pharyngeal arch arteries",
   "genotype": "Hes1+/- (MF1 background)",
-  "assay": "Indian ink injection"
+  "assay": "Indian ink injection",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0004363"
 }

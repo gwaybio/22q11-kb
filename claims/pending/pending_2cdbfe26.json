@@ -13,12 +13,40 @@
   "source_date": "2010-04-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": null,
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:15205",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006126",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002127",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0010402",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and OLS4.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Hes1",
+    "subject_id": "NCBIGene:15205",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal cardiac outflow tract development",
+    "object_id": "MP:0006126",
+    "result_polarity": "positive"
+  },
   "source_quote": "A proportion of Hes1−/− embryos exhibited cardiovascular defects (7/40, 17.5%, both genetic backgrounds; 4/23 (17%) MF1;Bl6 and 3/17 (17%) MF1) (Table 4, Fig. 5). We observed defects in OFT alignment in 3/40 (8%) Hes1−/− homozygotes (1/23 (4%) MF1;Bl6 and 2/17 (12%) MF1) (Table 4, Figs. 5K, L) which were accompanied by a ventricular septal defect (VSD) (Fig. 5H).",
   "bel_notation": null,
   "curation_history": [
@@ -26,6 +54,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +66,7 @@
   "organism": "mouse",
   "tissue": "heart; outflow tract",
   "genotype": "Hes1-/- (MF1 and MF1;C57Bl/6 backgrounds)",
-  "assay": "MRI; histology; ink injection"
+  "assay": "MRI; histology; ink injection",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000948"
 }

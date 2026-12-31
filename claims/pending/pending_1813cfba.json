@@ -13,12 +13,55 @@
   "source_date": "2010-04-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": null,
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:15205",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004113",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006354",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004158",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004157",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011613",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031632",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and OLS4.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Hes1",
+    "subject_id": "NCBIGene:15205",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal aortic arch morphology",
+    "object_id": "MP:0004113",
+    "result_polarity": "positive"
+  },
   "source_quote": "Great vessel defects (4/23 (17%) MF1;Bl6 and 1/17 (6%) MF1) included right-sided aortic arch (RAA) (Figs. 5B, C), interruption of the aortic arch type B (IAA-B) (Fig. 5C) and isolation of the right subclavian artery (I-RSA) (Figs. 5D, F) which branched off the pulmonary trunk instead of the right common carotid. These defects represent aberrant development of the 4th PAA.",
   "bel_notation": null,
   "curation_history": [
@@ -26,6 +69,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +81,7 @@
   "organism": "mouse",
   "tissue": "great vessels; aortic arch",
   "genotype": "Hes1-/- (MF1 and MF1;C57Bl/6 backgrounds)",
-  "assay": "MRI; histology; ink injection"
+  "assay": "MRI; histology; ink injection",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001508"
 }

@@ -13,12 +13,35 @@
   "source_date": "2010-04-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": null,
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:15205",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002672",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006354",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and OLS4.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Hes1",
+    "subject_id": "NCBIGene:15205",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal pharyngeal arch artery morphology",
+    "object_id": "MP:0002672",
+    "result_polarity": "positive"
+  },
   "source_quote": "We therefore assessed the growth and patency of Hes1 mutant PAAs at E10.5 using ink injection and found a defect in 13/40 (32.5%) Hes1−/− embryos analysed on an MF1 background (Table 3), including hypo/aplasia of the 3rd, 4th (Fig. 3D) and 6th arch arteries (Fig. 3F), persistent 1st and 2nd arch arteries (Fig. 3E and not shown), and aberrant branching of the arch arteries (arrows and inset, Fig. 3E).",
   "bel_notation": null,
   "curation_history": [
@@ -26,6 +49,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +61,7 @@
   "organism": "mouse",
   "tissue": "pharyngeal arch arteries",
   "genotype": "Hes1-/- (MF1 background)",
-  "assay": "Indian ink injection"
+  "assay": "Indian ink injection",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0004363"
 }

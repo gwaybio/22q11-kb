@@ -13,12 +13,40 @@
   "source_date": "2010-04-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Endomucin-positive endothelial tubes still formed around hypoplastic PAAs at E10.5.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:15205",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0005592",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002672",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:11475",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Endomucin-positive endothelial tubes still formed around hypoplastic PAAs at E10.5. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and OLS4.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Hes1",
+    "subject_id": "NCBIGene:15205",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal vascular smooth muscle morphology",
+    "object_id": "MP:0005592",
+    "result_polarity": "positive"
+  },
   "source_quote": "However, in Hes1−/− mutants which exhibit hypoplastic PAAs, α-SMA staining is absent (PAA3, red arrow in Fig. 4D) or diminished (PAA4, white arrow in Fig. 4D). These results demonstrate that during PAA morphogenesis Hes1 is required for normal VSM development.",
   "bel_notation": null,
   "curation_history": [
@@ -26,6 +54,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +67,8 @@
   "tissue": "pharyngeal arch arteries",
   "genotype": "Hes1-/-",
   "assay": "immunofluorescence (alpha-SMA)",
-  "cell_type": "vascular smooth muscle cell"
+  "cell_type": "vascular smooth muscle cell",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0004363",
+  "cell_type_id": "CL:0000359"
 }

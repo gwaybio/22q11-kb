@@ -13,12 +13,30 @@
   "source_date": "2010-04-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Great vessel defects were not apparent in any Hes1fl/-;Wnt1Cre embryos.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:15205",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001823",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Great vessel defects were not apparent in any Hes1fl/-;Wnt1Cre embryos. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and OLS4.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Hes1",
+    "subject_id": "NCBIGene:15205",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "thymus hypoplasia",
+    "object_id": "MP:0001823",
+    "result_polarity": "positive"
+  },
   "source_quote": "Thymic hypo/aplasia was observed in 3 of 21 Hes1fl/− embryos, 2 of 31 embryos hemizygous for Hes1 in neural crest only, and in 10 of 26 (38%) Hes1fl/−;Wnt1Cre embryos. Thus, complete loss of Hes1 in neural crest increased the frequency of thymic hypoplasia; however, there were no instances of thymic aplasia in these crosses.",
   "bel_notation": null,
   "curation_history": [
@@ -26,6 +44,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +56,6 @@
   "organism": "mouse",
   "tissue": "thymus; neural crest",
   "genotype": "Hes1fl/-;Wnt1Cre",
-  "assay": "conditional mutagenesis; histology; MRI"
+  "assay": "conditional mutagenesis; histology; MRI",
+  "organism_id": "NCBITaxon:10090"
 }
