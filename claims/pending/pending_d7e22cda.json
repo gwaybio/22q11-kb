@@ -8,7 +8,18 @@
   "source_date": "2010-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0004979",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,18 +30,26 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "whole blood",
+  "tissue_id": "UBERON:0000178",
   "pending_id": "d7e22cda",
   "claim_type": "genetic_association",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "assay": "Illumina HumanHap550 SNP microarray",
+  "assay_id": "OBI:0001274",
   "claim_text": "In whole-blood DNA from 386 Mexican pediatric asthma parent-child trios screened by Illumina HumanHap550 SNP microarray, two distinct individuals (10421 and 2648, confirmed non-replicate by SNP genotypes) carried the same ~2.5 Mb de novo 22q11.2 deletion (hg18 chr22:17.2-19.7 Mb), accounting for 2 of 9 de novo CNVs detected.",
   "source_quote": "In summary, manual screening for de novo CNVs recovered 11 candidate events, two of which we later excluded, yielding nine de novo CNVs from 386 trios. Finally, we note that two individuals (10421, 2648) sharing the same deletion at 22q11 (chr22:17.2–19.7M) were confirmed using SNP genotypes to represent distinct samples as opposed to mislabeled replicates.",
-  "notes": "Extracted from PMC2963811 full text (Results: Asthma analysis). Coordinates are human genome assembly Build 36 (hg18). Cohort consisted of 386 complete trios (children aged 5-17 years with mild-to-moderate asthma from Mexico City) passing CNV-specific QC. Table 3 could not be inspected separately due to PMC table-page reCAPTCHA."
+  "notes": "Extracted from PMC2963811 full text (Results: Asthma analysis). Coordinates are human genome assembly Build 36 (hg18). Cohort consisted of 386 complete trios (children aged 5-17 years with mild-to-moderate asthma from Mexico City) passing CNV-specific QC. Table 3 could not be inspected separately due to PMC table-page reCAPTCHA. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0004979 (asthma); context NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), OBI:0001274 (genotyping by array assay). Claim-only (semantic_triple: null per DESIGN.md A7): descriptive cohort observation of de novo 22q11.2 deletion count and non-replicate confirmation; RTX-KG2 triple check N/A."
 }

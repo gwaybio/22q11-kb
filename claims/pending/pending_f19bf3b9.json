@@ -8,22 +8,47 @@
   "source_date": "2010-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002099",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Asthma",
+    "object_id": "HP:0002099",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "whole blood",
+  "tissue_id": "UBERON:0000178",
   "pending_id": "f19bf3b9",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
@@ -32,5 +57,5 @@
   "assay": "Illumina HumanHap550 SNP microarray and spirometry-based asthma classification",
   "claim_text": "Observing two de novo 22q11.2 deletions among 386 trios of children with spirometry-defined asthma represents a nominally significant elevation compared with the 1-in-3900 historical prevalence estimate for velocardiofacial/DiGeorge syndrome (two-sided Fisher's exact test, P = 0.02).",
   "source_quote": "Two of the de novo CNVs observed in our asthma data set were 22q11 deletions for which the phenotype has previously characterized as associated with Velo-Cardio facial syndrome (VCFS) or DiGeorge syndrome. It is unclear whether individuals with 22q11 deletions are at increased risk for asthma ( Staple et al. 2005 ). Compared with previous prevalence estimates of one in 3900, observing two deletions in 386 represents a significant elevation ( P = 0.02, two-sided Fisher's exact test).",
-  "notes": "Extracted from PMC2963811 full text (Discussion). Authors explicitly caution that 1 in 3900 is a minimal prevalence estimate based on cardiac-anomaly ascertainment and that variable presentation of 22q11.2 deletions makes it unclear whether this reflects a true elevation above population prevalence."
+  "notes": "Extracted from PMC2963811 full text (Discussion). Authors explicitly caution that 1 in 3900 is a minimal prevalence estimate based on cardiac-anomaly ascertainment and that variable presentation of 22q11.2 deletions makes it unclear whether this reflects a true elevation above population prevalence. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: triple MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002099 (Asthma; normalizes to MONDO:0100470 in Node Normalizer, kept as HP:0002099 Phenotype for HAS_PHENOTYPE); context NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); composite microarray/spirometry assay left ungrounded. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }
