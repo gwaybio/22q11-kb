@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "R0008",
   "resurrected_from": null,
   "source_pmid": "PMID:24705356",
   "source_doi": "DOI:10.1093/hmg/ddu140",
@@ -7,7 +7,7 @@
   "source_year": 2014,
   "source_date": "2014-08-15",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "rejected",
   "related_nodes": [
     {
       "label": "Gene",
@@ -16,7 +16,7 @@
     },
     {
       "label": "Gene",
-      "identifier": "NCBIGene:21412",
+      "identifier": "NCBIGene:17681",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -36,6 +36,13 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "rejected",
+      "date": "2026-12-30",
+      "agent": "curator",
+      "rejection_class": "structural",
+      "reason": "source_quote: quote only covers Msc/Tcf21 whole-mount ISH expression at E9.5 and loss at E10.5 (Fig. 1) and does not support the added qRT-PCR confirmation at E10.5 stated in claim_text; restrict claim_text to the ISH finding or provide a verbatim quote covering the qRT-PCR result"
     }
   ],
   "organism": "Mus musculus",
@@ -48,16 +55,16 @@
   "construct": null,
   "assay_id": null,
   "variant": null,
-  "pending_id": "9af311e6",
-  "claim_text": "In Tbx1-/- mouse embryos, Tcf21 mRNA expression in pharyngeal arch 1 (PA1) is significantly reduced at E9.5 and E10.5 by microarray and qRT-PCR, and is lost in the PA1 core mesoderm by E10.5 by whole-mount in situ hybridization.",
+  "pending_id": null,
+  "claim_text": "In Tbx1-/- mouse embryos, Msc (MyoR) is expressed in pharyngeal arch 1 (PA1) core mesoderm at E9.5 by whole-mount in situ hybridization but is lost by E10.5, with reduced expression at E10.5 confirmed by qRT-PCR.",
   "claim_type": "molecular_function",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
-  "knowledge_level": "statistical_association",
-  "source_quote": "For example, expression of Tcf21 as detected by whole-mount in situ hybridization was not visibly changed in Tbx1\u2212/\u2212 embryos at E9.5, but was lost in mutant embryos at E10.5 (Fig. 1). In contrast, Tcf21 expression was significantly reduced in Tbx1\u2212/\u2212 embryos by microarray (Supplementary Material, Table S1) and qRT\u2013PCR (Fig. 2B) analyses at E9.5 and E10.5.",
+  "knowledge_level": "observation",
+  "source_quote": "The Tcf21 and Msc genes were expressed in PA1 in Tbx1\u2212/\u2212 embryos at E9.5, but not E10.5 (Fig. 1).",
   "genotype": "Tbx1-/- (congenic Swiss Webster)",
   "tissue": "pharyngeal arch 1 (PA1) core mesoderm",
   "cell_type": "pharyngeal core mesoderm cell",
-  "assay": "whole-mount in situ hybridization, Affymetrix microarray, and TaqMan qRT-PCR",
-  "notes": "Fig. 1, Fig. 2B, Table S1; E9.5 (somites 20-25) and E10.5 (somites 30-35); qRT-PCR n = 3 biological replicates. Grounded via SRI Name Resolver/Node Normalizer & OLS4 (2026-12-30): Tbx1=NCBIGene:21380, Tcf21=NCBIGene:21412; claim-only (mRNA expression change in Tbx1-/-, no Gene->Gene expression predicate in edge_constraints.yaml)."
+  "assay": "whole-mount and section RNA in situ hybridization and TaqMan qRT-PCR",
+  "notes": "Fig. 1 and Supplementary Fig. S1; E9.5 (somites 20-25) and E10.5 (somites 30-35). Msc was not significantly changed by E10.5 microarray but was reduced by qRT-PCR. Grounded via SRI Name Resolver/Node Normalizer & OLS4 (2026-12-30): Tbx1=NCBIGene:21380, Msc=NCBIGene:17681; claim-only (mRNA expression change in Tbx1-/-)."
 }
