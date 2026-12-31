@@ -8,7 +8,23 @@
   "source_date": "2014-01-31",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033687",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +53,8 @@
   "tissue": "left intraparietal sulcus",
   "assay": "3T fMRI during spatial capacity working memory (SCAP) task",
   "source_quote": "Group comparison revealed that controls showed significantly greater activation than 22q11DS patients in the left IPS at each delay length, and there were no regions showing greater activity for 22q11DS patients than controls at any delay length, consistent with the findings observed for the WM load contrasts.",
-  "notes": "Table 3 (Controls > 22q11DS, left IPS, whole-brain cluster-corrected z > 2.3, p < 0.05): Delay 4.5 s (1409 voxels, max z=4.33), Delay 3 s (1058 voxels, max z=5.16), Delay 1.5 s (560 voxels, max z=4.0)."
+  "notes": "Table 3 (Controls > 22q11DS, left IPS, whole-brain cluster-corrected z > 2.3, p < 0.05): Delay 4.5 s (1409 voxels, max z=4.33), Delay 3 s (1058 voxels, max z=5.16), Delay 1.5 s (560 voxels, max z=4.0). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0012638 (Abnormal nervous system physiology), HP:0033687 (Short term memory impairment), NCBITaxon:9606 (Homo sapiens), UBERON:0002913 (intraparietal sulcus; laterality kept in text), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): regional task-fMRI delay-length contrast hypoactivation. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0002913",
+  "assay_id": "OBI:0002985"
 }

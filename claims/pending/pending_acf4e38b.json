@@ -8,7 +8,33 @@
   "source_date": "2014-01-31",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025779",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000746",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +45,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +63,8 @@
   "tissue": "left intraparietal sulcus",
   "assay": "3T fMRI (SCAP Load 5 > Load 1 ROI analysis) and Structured Interview for Prodromal Syndromes (SIPS)",
   "source_quote": "The partial correlation between percent signal change during SCAP task performance and left IPS and unusual thought content (P1) was statistically significant (r(10) = − 0.639, p < 0.05), indicating that greater left IPS activation during task performance was associated with reduced symptom severity (Fig. 2d). The strength of this relationship, as indexed by eta2, was 0.38. The association between left IPS percent signal change and the total positive symptom score from the SIPS was also statistically significant, r(10) = − 0.538, p < 0.05 (eta2 = 0.29), indicating that greater IPS activation was also associated with lower overall psychotic symptom severity (Fig. 2e).",
-  "notes": "Exploratory ROI partial correlation within 22q11DS patients (n = 14 with SIPS data, df = 10, controlling for age and gender). Authors explicitly note in Limitations that none of the 8 ROI x SIPS partial correlations survived FDR correction at p = 0.05. Trending inverse associations were also noted for right IPS vs P1 (r(10)=-0.452, p=0.07) and left SFS vs P1 (r(10)=-0.448, p=0.07)."
+  "notes": "Exploratory ROI partial correlation within 22q11DS patients (n = 14 with SIPS data, df = 10, controlling for age and gender). Authors explicitly note in Limitations that none of the 8 ROI x SIPS partial correlations survived FDR correction at p = 0.05. Trending inverse associations were also noted for right IPS vs P1 (r(10)=-0.452, p=0.07) and left SFS vs P1 (r(10)=-0.448, p=0.07). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0012638 (Abnormal nervous system physiology), HP:0025779 (Disorder of thought content), HP:0000746 (Delusion), HP:0000709 (Psychosis), NCBITaxon:9606 (Homo sapiens), UBERON:0002913 (intraparietal sulcus; laterality kept in text), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): within-cohort brain-symptom partial correlations across continuous SIPS scores. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0002913",
+  "assay_id": "OBI:0002985"
 }

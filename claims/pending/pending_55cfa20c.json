@@ -8,7 +8,18 @@
   "source_date": "2014-01-31",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +48,8 @@
   "tissue": "intraparietal sulcus and superior frontal sulcus",
   "assay": "3T fMRI during spatial capacity working memory (SCAP) task",
   "source_quote": "In addition, secondary analyses showed that our group differences in fMRI activity for spatial WM load effects within the IPS and SFS were not accounted for by antipsychotic or antidepressant medication usage within our 22q11DS patients.",
-  "notes": "Secondary covariate/sensitivity analysis; among 16 22q11DS patients, 7 were unmedicated, 8 on antidepressants, 2 on antipsychotics, 3 on antianxiety medications, and 5 on psychostimulants (Table 1)."
+  "notes": "Secondary covariate/sensitivity analysis; among 16 22q11DS patients, 7 were unmedicated, 8 on antidepressants, 2 on antipsychotics, 3 on antianxiety medications, and 5 on psychostimulants (Table 1). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0012638 (Abnormal nervous system physiology), NCBITaxon:9606 (Homo sapiens), OBI:0002985 (magnetic resonance imaging assay); tissue_id left null because claim spans two regions: intraparietal sulcus (UBERON:0002913) and superior frontal sulcus (UBERON:0002562). Claim-only (semantic_triple: null per DESIGN.md A7): null medication confounding/sensitivity analysis across generic drug classes. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": null,
+  "assay_id": "OBI:0002985"
 }

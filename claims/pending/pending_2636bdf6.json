@@ -8,7 +8,23 @@
   "source_date": "2014-01-31",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033687",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +53,8 @@
   "tissue": "left intraparietal sulcus",
   "assay": "3T fMRI (SCAP Load 5 > Load 1 ROI analysis) and letter-number sequencing (LNS) task",
   "source_quote": "Partial correlations revealed that percent signal change in left IPS was significantly correlated with LNS performance for 22q11DS patients (r(11) = 0.637, p = 0.010), but not for controls (r(21) = 0.180, p = 0.20; Fig. 2b).",
-  "notes": "Exploratory ROI partial correlation controlling for age and gender (R2 = 0.41 in 22q11DS, R2 = 0.03 in controls). Right IPS vs LNS was marginally significant in 22q11DS (r(11) = 0.420, p = 0.076) and non-significant in controls (r(21) = 0.194, p = 0.187)."
+  "notes": "Exploratory ROI partial correlation controlling for age and gender (R2 = 0.41 in 22q11DS, R2 = 0.03 in controls). Right IPS vs LNS was marginally significant in 22q11DS (r(11) = 0.420, p = 0.076) and non-significant in controls (r(21) = 0.194, p = 0.187). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0012638 (Abnormal nervous system physiology), HP:0033687 (Short term memory impairment), NCBITaxon:9606 (Homo sapiens), UBERON:0002913 (intraparietal sulcus; laterality kept in text), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): within-cohort brain-behavior partial correlation between ROI fMRI signal change and LNS score. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0002913",
+  "assay_id": "OBI:0002985"
 }
