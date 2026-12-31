@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "fe4fff53",
+  "claim_id": "C9828",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Across all anatomical subtypes of transposition of the great arteries (d-TGA and l-TGA, single- and two-ventricle anatomy), only one patient carried a 22q11.2 deletion, and that patient had d-TGA {S,D,D}, a ventricular septal defect, and a right aortic arch with an aberrant left subclavian artery.",
+  "claim_text": "In contrast to interrupted aortic arch type B (56% 22q11.2 deletion prevalence), no 22q11.2 deletions were detected in 20 patients with interrupted aortic arch type A, whether occurring with a ventricular septal defect (n=11) or with complex conotruncal malformations such as DORV or TGA (n=9).",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
@@ -12,29 +12,31 @@
   "source_year": 2013,
   "source_date": "2013-10-01",
   "source_tier": "primary",
-  "source_quote": "All anatomical subtypes of TGA, (d-TGA and l-TGA) including cases with single and two-ventricle anatomy were included (Supplemental table 3). Of this subset, only one patient with d-TGA {S,D,D}, VSD, and a right aortic arch with an aberrant left subclavian artery had a 22q11del.",
-  "status": "pending",
-  "semantic_triple": null,
+  "source_quote": "Though 22q11.2 deletions were commonly identified in cases with IAA-B (56%), no deletions were seen in cases with IAA-A (Table 1), either in the context of a VSD (n= 11), or in conjunction with more complex conotruncal malformations such as DORV or TGA (n= 9).",
+  "status": "accepted",
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Interrupted aortic arch type A",
+    "object_id": "HP:0011612",
+    "result_polarity": "negative"
+  },
   "bel_notation": null,
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011612",
       "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0001669",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0031348",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0011540",
+      "identifier": "HP:0011613",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -44,12 +46,12 @@
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0012020",
+      "identifier": "HP:0001719",
       "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0031253",
+      "identifier": "HP:0001669",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -69,7 +71,7 @@
   "variant": null,
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "notes": "Overall TGA deletion prevalence <1%. Grounding (2026-12-30): SRI Name Resolver, SRI Node Normalizer, and JAX HPO API; RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "notes": "Largest reported cohort of IAA-A tested for 22q11.2 deletion at time of publication (n=20). Grounding (2026-12-30): SRI Name Resolver, SRI Node Normalizer, and JAX HPO API; RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -83,6 +85,11 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ]
 }

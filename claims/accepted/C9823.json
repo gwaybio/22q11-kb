@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "30f8450a",
+  "claim_id": "C9823",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "In patients with ventricular septal defects, a concurrent aortic arch anomaly significantly increases the odds of carrying a 22q11.2 deletion compared with a normal aortic arch (OR 3.51, 95% CI: 1.43-8.64).",
+  "claim_text": "In patients with tetralogy of Fallot, neither multiple aorto-pulmonary collateral arteries (OR 1.50, 95% CI: 0.73-3.06, p = 0.27) nor discontinuous branch pulmonary arteries are independently associated with 22q11.2 deletion status in multivariable logistic regression.",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
@@ -12,31 +12,29 @@
   "source_year": 2013,
   "source_date": "2013-10-01",
   "source_tier": "primary",
-  "source_quote": "In particular, a 22q11del was more likely with a concurrent aortic arch anomaly as compared to a normal aortic arch in TA (OR 10.4, 95% CI: 3.50–30.92), VSD (OR 3.51, 95% CI: 1.43–8.64), IAA-B (OR 3.02, 95% CI: 1.30–7.03), and TOF (OR 2.92, 95% CI: 1.81–4.71).",
-  "status": "pending",
-  "semantic_triple": {
-    "subject": "22q11.2 deletion syndrome",
-    "subject_id": "MONDO:0018923",
-    "predicate": "HAS_PHENOTYPE",
-    "object": "Abnormal aortic arch morphology",
-    "object_id": "HP:0012303",
-    "result_polarity": "positive"
-  },
+  "source_quote": "Although the presence of MAPCAs was modestly associated with deletion status (OR 1.50, 95% CI: 0.73\u20133.06), the association was not significant (p = 0.27). Finally, the presence of DPAs was not associated with deletion status (Table 4).",
+  "status": "accepted",
+  "semantic_triple": null,
   "bel_notation": null,
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
-      "edge_type": "HAS_SUBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0012303",
       "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0001629",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031834",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004414",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -56,7 +54,7 @@
   "variant": null,
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
-  "notes": "Lesion-stratified logistic regression for ventricular septal defect (VSD) subset. Grounding (2026-12-30): SRI Name Resolver, SRI Node Normalizer, and JAX HPO API; RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "notes": "Negative independent association in multivariable logistic regression adjusting for aortic arch anomaly and pulmonary valve anatomy in TOF. Grounding (2026-12-30): SRI Name Resolver, SRI Node Normalizer, and JAX HPO API; RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -70,6 +68,11 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ]
 }

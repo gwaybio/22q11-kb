@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "38ac2335",
+  "claim_id": "C9822",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "In a consecutive cohort of 1,610 patients with conotruncal cardiac defects, 187 subjects (13%) carried a 22q11.2 deletion, with prevalence highest in interrupted aortic arch type B (56%) and lowest in double-outlet right ventricle (<1%) and transposition of the great arteries (<1%).",
+  "claim_text": "In patients with tetralogy of Fallot, pulmonary valve atresia independently increases the likelihood of carrying a 22q11.2 deletion compared with pulmonary stenosis in multivariable logistic regression (OR 2.03, 95% CI: 1.02-4.02).",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
@@ -12,14 +12,14 @@
   "source_year": 2013,
   "source_date": "2013-10-01",
   "source_tier": "primary",
-  "source_quote": "A total of 187 subjects (13%) carried the 22q11.2 deletion. Deletion frequency varied by primary anatomic phenotype with the highest prevalence in IAA-B (56%) and the lowest in DORV (< 1%) and TGA (< 1%) (Table 1).",
-  "status": "pending",
+  "source_quote": "Those with pulmonary atresia were also more likely to have a 22q11del (OR 2.03, 95% CI: 1.02\u20134.02) compared to those with pulmonary stenosis.",
+  "status": "accepted",
   "semantic_triple": {
     "subject": "22q11.2 deletion syndrome",
     "subject_id": "MONDO:0018923",
     "predicate": "HAS_PHENOTYPE",
-    "object": "Conotruncal defect",
-    "object_id": "HP:0001710",
+    "object": "Pulmonary valve atresia",
+    "object_id": "HP:0010882",
     "result_polarity": "positive"
   },
   "bel_notation": null,
@@ -31,22 +31,17 @@
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0001710",
+      "identifier": "HP:0010882",
       "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0011613",
+      "identifier": "HP:0001636",
       "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0001719",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0001669",
+      "identifier": "HP:0001642",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -65,8 +60,8 @@
   "assay_id": null,
   "variant": null,
   "agent_type": "text_mining_agent",
-  "knowledge_level": "observation",
-  "notes": "Single-center consecutive cohort (n=1,610; CHOP, 1994-2010) tested by FISH or MLPA. Percentage 13% is reported verbatim by authors in Results. Grounding (2026-12-30): SRI Name Resolver, SRI Node Normalizer, and JAX HPO API; RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "knowledge_level": "statistical_association",
+  "notes": "Multivariable logistic regression in TOF subset adjusted for aortic arch anomaly, MAPCAs, and discontinuous branch pulmonary arteries (p=0.04 reported in Abstract). Grounding (2026-12-30): SRI Name Resolver, SRI Node Normalizer, and JAX HPO API; RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -80,6 +75,11 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ]
 }
