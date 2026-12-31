@@ -8,7 +8,23 @@
   "source_date": "2014-03-17",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12846",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:18243",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0090494",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +55,7 @@
   "tissue": "dorsomedial striatum",
   "assay": "in vivo fast-scan cyclic voltammetry (FSCV) with 60-Hz medial forebrain bundle stimulation in urethane-anesthetized mice",
   "source_quote": "In contrast, the rate of dopamine decay after release was unchanged, Control = 1.071 ± 0.176 sec, COMT-OE = 0.918 ± 0.229 sec, f(24) = 0.668, P = 0.51 (Fig. 6E). Together these results suggest that increased COMT activity impacts dopamine function in the striatum and this impact is primarily on the capacity for dopamine release, rather than on the rate of clearance of extracellular dopamine.",
-  "notes": "Negative result for striatal dopamine clearance rate (Fig. 6E: Control n=15, COMT-OE n=11 male mice). Note minor typesetting typo in paper ('f(24)' instead of 't(24)' for df=24) preserved verbatim in source_quote."
+  "notes": "Negative result for striatal dopamine clearance rate (Fig. 6E: Control n=15, COMT-OE n=11 male mice). Note minor typesetting typo in paper ('f(24)' instead of 't(24)' for df=24) preserved verbatim in source_quote. Grounding (2026-12-30): CURIEs resolved via SRI Name Resolver + Node Normalizer and EBI OLS4 (NCBITaxon, UBERON, CL, MP, GO, CHEBI); RTX-KG2 TRAPI endpoint unavailable (HTTP 404). Claim-only (null statistical finding on extracellular dopamine decay/clearance rate); tissue grounded to closest UBERON parent UBERON:0005382 (dorsal striatum).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0005382"
 }

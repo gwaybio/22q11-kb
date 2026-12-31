@@ -8,17 +8,40 @@
   "source_date": "2014-03-17",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12846",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0010698",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Comt",
+    "subject_id": "NCBIGene:12846",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal impulsive behavior control",
+    "object_id": "MP:0010698",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +56,6 @@
   "knowledge_level": "statistical_association",
   "assay": "5-Choice Serial Reaction Time Task (5-CSRTT)",
   "source_quote": "We found that during testing on the short stimulus durations, COMT-OE mice made significantly more premature and perseverative responses (Fig. 4C,D, respectively). Average number of premature responses made per session: Control = 3.66 ± 0.37, COMT-OE = 7.61 ± 1.42, unpaired t-test, t(10) = 2.69, P = 0.0226.",
-  "notes": "Fig. 4C: Control n=6, COMT-OE n=6 male mice; premature responding before stimulus presentation indexes impulsive behavior."
+  "notes": "Fig. 4C: Control n=6, COMT-OE n=6 male mice; premature responding before stimulus presentation indexes impulsive behavior. Grounding (2026-12-30): CURIEs resolved via SRI Name Resolver + Node Normalizer and EBI OLS4 (NCBITaxon, UBERON, CL, MP, GO, CHEBI); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:10090"
 }

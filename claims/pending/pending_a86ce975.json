@@ -8,7 +8,18 @@
   "source_date": "2014-03-17",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12846",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21823",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +50,7 @@
   "tissue": "striatum",
   "assay": "quantitative immunoblotting (Western blot) normalized to tubulin",
   "source_quote": "Figure 5A shows no difference in the level of tyrosine hydroxylase (TH), the enzyme which catalyzes a rate-limiting step in the synthesis of catecholamines in the striatum of COMT-OE and in control mice.",
-  "notes": "Negative result in validated animal model (small sample size caveat: Control n=3, COMT-OE n=3 male mice, Fig. 5A,C). Paper text reports 'For TH levels, Control = 1.16 ± 0.061, COMT-OE = 1.093 ± 0.044, unpaired t-test, t = 0.865(4), P = 0.436.'"
+  "notes": "Negative result in validated animal model (small sample size caveat: Control n=3, COMT-OE n=3 male mice, Fig. 5A,C). Paper text reports 'For TH levels, Control = 1.16 ± 0.061, COMT-OE = 1.093 ± 0.044, unpaired t-test, t = 0.865(4), P = 0.436.' Grounding (2026-12-30): CURIEs resolved via SRI Name Resolver + Node Normalizer and EBI OLS4 (NCBITaxon, UBERON, CL, MP, GO, CHEBI); RTX-KG2 TRAPI endpoint unavailable (HTTP 404). Claim-only (null statistical finding on striatal TH protein abundance).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002435"
 }

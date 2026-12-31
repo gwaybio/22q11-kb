@@ -8,17 +8,45 @@
   "source_date": "2014-03-17",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12846",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0012586",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0016206",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Comt",
+    "subject_id": "NCBIGene:12846",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "increased catechol O-methyltransferase activity",
+    "object_id": "MP:0012586",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +62,7 @@
   "tissue": "forebrain",
   "assay": "ex vivo radiochemical COMT enzyme activity assay",
   "source_quote": "A two-way ANOVA revealed a highly significant effect of genotype across the three forebrain structures tested, F(1,31) = 55.97, P < 0.0001. As expected, activity level in the cerebellum was unaffected by genotype (Control = 2253 ± 87.75, COMT-OE = 2202 ± 130.9, P = 0.750).",
-  "notes": "Fig. 2B sample sizes: frontal cortex (COMT-OE n=3, Control n=3), striatum (COMT-OE n=8, Control n=7), hippocampus (COMT-OE n=8, Control n=8); cerebellar negative control (COMT-OE n=8, Control n=8, P=0.750). Western blot (Fig. 2A) confirmed increased COMT protein in striatum and unchanged levels in cerebellum."
+  "notes": "Fig. 2B sample sizes: frontal cortex (COMT-OE n=3, Control n=3), striatum (COMT-OE n=8, Control n=7), hippocampus (COMT-OE n=8, Control n=8); cerebellar negative control (COMT-OE n=8, Control n=8, P=0.750). Western blot (Fig. 2A) confirmed increased COMT protein in striatum and unchanged levels in cerebellum. Grounding (2026-12-30): CURIEs resolved via SRI Name Resolver + Node Normalizer and EBI OLS4 (NCBITaxon, UBERON, CL, MP, GO, CHEBI); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001890"
 }

@@ -8,17 +8,50 @@
   "source_date": "2014-03-17",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12846",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0005445",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:18243",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0014046",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Comt",
+    "subject_id": "NCBIGene:12846",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal neurotransmitter secretion",
+    "object_id": "MP:0005445",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +67,7 @@
   "tissue": "dorsomedial striatum",
   "assay": "in vivo fast-scan cyclic voltammetry (FSCV) with 60-Hz medial forebrain bundle stimulation in urethane-anesthetized mice",
   "source_quote": "Figure 6C shows that the average peak dopamine current obtained was significantly affected by genotype, Control = 13.8 ± 1.4 nA, COMT-OE = 24.83 ± 4.0 nA, f(24) = 2.81, P = 0.009. Figure 6D shows there was also a significant difference in the amount of dopamine released (area under the curve), Control = 32.85 ± 2.95 nA s, COMT-OE = 61.09 ± 9.66 nA s, f(24) = 3.17, P = 0.004.",
-  "notes": "Fig. 6C-D: Control n=15, COMT-OE n=11 male mice. Note minor typesetting typo in paper ('f(24)' instead of 't(24)' for df=24) preserved verbatim in source_quote."
+  "notes": "Fig. 6C-D: Control n=15, COMT-OE n=11 male mice. Note minor typesetting typo in paper ('f(24)' instead of 't(24)' for df=24) preserved verbatim in source_quote. Grounding (2026-12-30): CURIEs resolved via SRI Name Resolver + Node Normalizer and EBI OLS4 (NCBITaxon, UBERON, CL, MP, GO, CHEBI); RTX-KG2 TRAPI endpoint unavailable (HTTP 404). Tissue grounded to closest UBERON parent UBERON:0005382 (dorsal striatum).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0005382"
 }

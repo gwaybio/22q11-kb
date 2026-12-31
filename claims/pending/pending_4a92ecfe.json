@@ -8,7 +8,18 @@
   "source_date": "2014-03-17",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12846",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21823",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -35,5 +51,8 @@
   "cell_type": "dopaminergic neuron",
   "assay": "combined digoxigenin-labeled cRNA riboprobe in situ hybridization and anti-TH immunohistochemistry",
   "source_quote": "Bi-transgenic mice carrying both the CamKIIα-tTA and tet-O-Comt transgenes express the Comt transgene predominantly in forebrain neurons, with some staining also apparent in the midbrain (Fig. 1A).",
-  "notes": "Figure 1C additionally confirms co-expression of Comt transgenic mRNA and TH protein in VTA neurons (and Discussion notes double-positive cells in both VTA and substantia nigra). Only male mice were used across all experiments due to known sex differences in COMT effects."
+  "notes": "Figure 1C additionally confirms co-expression of Comt transgenic mRNA and TH protein in VTA neurons (and Discussion notes double-positive cells in both VTA and substantia nigra). Only male mice were used across all experiments due to known sex differences in COMT effects. Grounding (2026-12-30): CURIEs resolved via SRI Name Resolver + Node Normalizer and EBI OLS4 (NCBITaxon, UBERON, CL, MP, GO, CHEBI); RTX-KG2 TRAPI endpoint unavailable (HTTP 404). Claim-only (model validation of transgene expression).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002691",
+  "cell_type_id": "CL:0000700"
 }
