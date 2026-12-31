@@ -13,14 +13,32 @@
   "source_date": "2011-01-13",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Reported in the Discussion as unpublished Duke cohort data (M.L.M., June 2010) comparing pre-transplantation PHA responses in 60 complete DiGeorge anomaly patients with the paper's FOXN1-deficient subject 1; graded evidence_strength 2 because patient-level methods/table data for the complete DiGeorge anomaly cohort are not presented in this paper. The two primary case-report subjects have FOXN1 deficiency (out of scope for 22q11.2DS) and were not extracted.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025834",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Reported in the Discussion as unpublished Duke cohort data (M.L.M., June 2010) comparing pre-transplantation PHA responses in 60 complete DiGeorge anomaly patients with the paper's FOXN1-deficient subject 1; graded evidence_strength 2 because patient-level methods/table data for the complete DiGeorge anomaly cohort are not presented in this paper. The two primary case-report subjects have FOXN1 deficiency (out of scope for 22q11.2DS) and were not extracted. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (MONDO:0008564 DiGeorge syndrome, HP:0025834 Decreased PHA-induced T-cell proliferation, NCBITaxon:9606, CL:0000084; assay_id left null). RTX-KG2 TRAPI v1.4 unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Duke University complete DiGeorge anomaly thymus transplantation cohort (Markert lab)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "DiGeorge syndrome",
+    "subject_id": "MONDO:0008564",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Decreased PHA-induced T-cell proliferation",
+    "object_id": "HP:0025834",
+    "result_polarity": "positive"
+  },
   "source_quote": "Only 3 patients with complete DiGeorge anomaly (of 60 transplanted with thymus tissue) have developed PHA responses > 100 000 counts per minute before transplantation (unpublished data, M.L.M., June 2010).",
   "bel_notation": null,
   "curation_history": [
@@ -28,16 +46,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "T cell",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000084",
   "tissue": null,
   "tissue_id": null,
   "genotype": null,
