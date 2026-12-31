@@ -9,11 +9,39 @@
   "source_year": 2013,
   "source_date": "2013-11-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001273",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010663",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral white matter morphology",
+    "object_id": "HP:0002500",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "bel_notation": null,
   "curation_history": [
@@ -21,16 +49,24 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "84c6135a",
   "claim_text": "Girls aged 7-14 years with 22q11.2 deletion syndrome (n = 19) show significantly higher axial diffusivity (AD; p < 0.0010), radial diffusivity (RD; p < 0.0016), and mean diffusivity (MD; p < 0.0011, FDR-corrected) than typically developing girls (n = 20) in the genu and splenium of the corpus callosum, anterior limbs of the internal capsules, external capsules, and inferior and posterior thalami.",
   "evidence_strength": 3,
   "knowledge_level": "statistical_association",
   "tissue": "corpus callosum (genu and splenium), anterior limb of internal capsule, external capsule, and inferior and posterior thalamus",
+  "tissue_id": "UBERON:0003544",
   "assay": "3.0T diffusion tensor imaging (DTI) voxel-based analysis",
+  "assay_id": "OBI:0002985",
   "source_quote": "By contrast, girls with 22q11.2DS had higher AD, RD and MD values in regions including clusters in the corpus callosum (genu and splenium), the anterior limb of the internal capsules, external capsules, inferior and posterior parts of the thalami (p<0.0010, 0.0016 and p< 0.0011) (Figure 1).",
-  "notes": "UCDMC cohort after QC: 19 girls with 22q11.2DS vs 20 TD1 controls; linear regression adjusted for age and total brain volume, FDR q = 0.05."
+  "notes": "UCDMC cohort after QC: 19 girls with 22q11.2DS vs 20 TD1 controls; linear regression adjusted for age and total brain volume, FDR q = 0.05. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002500 (Abnormal cerebral white matter morphology), also related HP:0001273 (Abnormal corpus callosum morphology), HP:0010663 (Abnormal thalamus morphology); context NCBITaxon:9606 (Homo sapiens), UBERON:0003544 (brain white matter), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

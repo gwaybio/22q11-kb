@@ -9,11 +9,34 @@
   "source_year": 2013,
   "source_date": "2013-11-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010663",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal thalamus morphology",
+    "object_id": "HP:0010663",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "bel_notation": null,
   "curation_history": [
@@ -21,16 +44,24 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "ec171fe3",
   "claim_text": "Girls aged 7-14 years with 22q11.2 deletion syndrome exhibit significantly lower fractional anisotropy (FA) and higher axial, radial, and mean diffusivity (AD, RD, MD) in bilateral inferior and posterior thalamic clusters that give rise to cortico-thalamic fibers projecting to the occipital cortex.",
   "evidence_strength": 3,
   "knowledge_level": "statistical_association",
   "tissue": "inferior and posterior thalamus and thalamo-occipital projection fibers",
+  "tissue_id": "UBERON:0001897",
   "assay": "3.0T diffusion tensor imaging (DTI) and global probabilistic Hough-transform tractography",
+  "assay_id": "OBI:0002985",
   "source_quote": "Other regions of interest in participants with 22q11.2DS included significantly lower FA values and higher AD, RD and MD in bilateral clusters in the inferior and posterior part of the thalami which we could demonstrate that is where a bundle of fibers projecting to the occipital cortex is originating.",
-  "notes": "UCDMC cohort after QC: 19 girls with 22q11.2DS vs 20 TD1 controls; FDR-corrected DTI clusters overlaid on probabilistic tractography."
+  "notes": "UCDMC cohort after QC: 19 girls with 22q11.2DS vs 20 TD1 controls; FDR-corrected DTI clusters overlaid on probabilistic tractography. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0010663 (Abnormal thalamus morphology), also related HP:0002500 (Abnormal cerebral white matter morphology); context NCBITaxon:9606 (Homo sapiens), UBERON:0001897 (dorsal plus ventral thalamus), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
