@@ -11,17 +11,39 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0003826",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "c63b0099",
@@ -30,6 +52,7 @@
   "evidence_strength": 3,
   "knowledge_level": "statistical_association",
   "assay": "Affymetrix GenomeWide Human SNP Array 6.0",
+  "assay_id": "OBI:0001274",
   "source_quote": "The three stillbirths with a pathogenic variant in the 22q11.2 region represent an increase in the prevalence of this abnormality by a factor of 22.6 (P = 3.5×10−4), as compared with the frequency in the general population (1 in 4000 births). If we count all four variants in the 22q11.2 region and the 41 stillbirths that underwent microarray analysis but not karyotype analysis, the prevalence is increased by a factor of 27.3 (P = 1.5×10−5).",
-  "notes": "Primary cohort comprised 532 stillbirths (465 with microarray results; 3 pathogenic 22q11.2 CNVs: two deletions and one duplication). Adding 41 stillbirths that underwent microarray analysis without karyotyping identified a fourth case carrying a 2.8 Mb typical DiGeorge deletion."
+  "notes": "Primary cohort comprised 532 stillbirths (465 with microarray results; 3 pathogenic 22q11.2 CNVs: two deletions and one duplication). Adding 41 stillbirths that underwent microarray analysis without karyotyping identified a fourth case carrying a 2.8 Mb typical DiGeorge deletion. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and khepri lookup-ids: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), HP:0003826 (Stillbirth), NCBITaxon:9606 (Homo sapiens), OBI:0001274 (genotyping by array assay). Claim-only (semantic_triple: null per DESIGN.md A7): combined statistical enrichment test across pooled 22q11.2 deletions and duplication with no single Gene/Mutation CURIE (RTX-KG2 triple check N/A)."
 }
