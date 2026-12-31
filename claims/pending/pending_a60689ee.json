@@ -8,7 +8,33 @@
   "source_date": "2018-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0032388",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:146713",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:794",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6855",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "semantic_triple": null,
@@ -18,23 +44,28 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "neuron",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000540",
   "tissue": "frontal lobe white matter",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0016528",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "postmortem immunohistochemistry",
-  "assay_id": null,
+  "assay_id": "OBI:0001986",
   "variant": null,
   "pending_id": "a60689ee",
   "claim_text": "Postmortem immunohistochemistry of periventricular nodular heterotopia in the deep frontal white matter of an adult with 22q11.2 deletion syndrome demonstrates that the nodules consist of mature neurons and GABAergic interneurons expressing NeuN, calretinin, and synaptophysin.",
@@ -45,5 +76,5 @@
   "independence_flags": [
     "overlapping_cohort: patient 7 postmortem pathology previously reported by the same Toronto group (ref 12)"
   ],
-  "notes": "Immunohistochemistry in Patient 7 (61-year-old male with 22q11.2DS, Fig. 2D-F) showed gray matter nodules containing differentiated NeuN-positive neurons, synaptophysin staining, and calretinin-positive cortical GABAergic interneurons."
+  "notes": "Immunohistochemistry in Patient 7 (61-year-old male with 22q11.2DS, Fig. 2D-F) showed gray matter nodules containing differentiated NeuN-positive neurons, synaptophysin staining, and calretinin-positive cortical GABAergic interneurons. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (NCBITaxon:9606: RBFOX3/NeuN=NCBIGene:146713, CALB2/calretinin=NCBIGene:794, SYP/synaptophysin=NCBIGene:6855) and EBI OLS4 (MONDO/HP/CL/UBERON/OBI); claim-only (semantic_triple: null) per DESIGN.md A7 as a cellular/histological composition observation."
 }
