@@ -13,11 +13,34 @@
   "source_date": "2015-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012290",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012385",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "CEDNIK syndrome",
+    "subject_id": "MONDO:0012290",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Camptodactyly",
+    "object_id": "HP:0012385",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "In addition, our patients had peripheral camptodactyly that has not been previously described in CEDNIK.",
   "curation_history": [
@@ -25,14 +48,20 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "variant": {
     "text": "c.223delG",
     "reference_sequence": "not stated"
   },
-  "notes": "Observed in two affected sisters with homozygous SNAP29 c.223delG from a consanguineous Jordanian Arab family (index case also had wrist drop with radial deviation and contractures of the proximal interphalangeal joints)."
+  "notes": "Observed in two affected sisters with homozygous SNAP29 c.223delG from a consanguineous Jordanian Arab family (index case also had wrist drop with radial deviation and contractures of the proximal interphalangeal joints). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (khepri.core.batch_ground) and JAX HPO API: MONDO:0012290 (CEDNIK syndrome) HAS_PHENOTYPE HP:0012385 (Camptodactyly); NCBIGene:9342 (SNAP29) in related_nodes; context NCBITaxon:9606; variant not normalized (reference_sequence: 'not stated'). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
