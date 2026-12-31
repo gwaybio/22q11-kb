@@ -9,7 +9,23 @@
   "source_date": "2017-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005403",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031545",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,17 +36,25 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "assay": "triplex real-time quantitative PCR for TREC, KREC, and ACTB on dried blood spots",
+  "assay_id": "OBI:0000893",
   "pending_id": "5e194264",
   "claim_text": "In the Stockholm County 2-year combined TREC/KREC newborn screening pilot of 58,834 infants, no newborns with chromosome 22q deletion syndrome were identified below the recall cutoff, which was not statistically different from the 1 to 2 cases expected given Sweden's estimated 1/4,000 prevalence and <10% rate of pronounced neonatal T cell lymphopenia.",
   "claim_type": "clinical_outcome",
   "evidence_strength": 3,
-  "notes": "Prospective 2-year Stockholm County, Sweden newborn screening pilot (58,834 infants; Nov 2013-Nov 2015). TREC/KREC recall cutoffs were <=15/<=10 (n=16,582), <=8/<=4 (n=28,298), and <=10/<=6 copies/3.2 mm blood spot (n=13,954). No 22q11.2 deletion / DiGeorge syndrome cases screened positive.",
+  "notes": "Prospective 2-year Stockholm County, Sweden newborn screening pilot (58,834 infants; Nov 2013-Nov 2015). TREC/KREC recall cutoffs were <=15/<=10 (n=16,582), <=8/<=4 (n=28,298), and <=10/<=6 copies/3.2 mm blood spot (n=13,954). No 22q11.2 deletion / DiGeorge syndrome cases screened positive. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/OBI): MONDO:0018923 (22q11.2 deletion syndrome), HP:0005403 (Decreased total T cell count), HP:0031545 (Abnormally low T cell receptor excision circle level); context: NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), OBI:0000893 (real time polymerase chain reaction assay). Claim-only (semantic_triple: null per DESIGN.md A7): null statistical comparison of observed vs. expected newborn screening detection yield; RTX-KG2 triple check N/A.",
   "source_quote": "However, less than 10 % of chromosome 22q deletion patients had pronounced T cell lymphopenia (measured as low TREC levels) and an additional 5–10 % had levels close to the cutoff. Thus, we would have expected only one to two children to be identified in our tested cohort, which is not statistically different from the present result (no child identified)."
 }

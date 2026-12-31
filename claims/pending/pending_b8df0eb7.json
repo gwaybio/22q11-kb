@@ -9,28 +9,59 @@
   "source_date": "2017-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031545",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "DiGeorge syndrome",
+    "subject_id": "MONDO:0008564",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormally low T cell receptor excision circle level",
+    "object_id": "HP:0031545",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "assay": "triplex real-time quantitative PCR for TREC, KREC, and ACTB on dried blood spots",
+  "assay_id": "OBI:0000893",
   "pending_id": "b8df0eb7",
   "claim_text": "In the Stockholm County, Sweden 2-year newborn screening pilot (58,834 infants), two children clinically diagnosed with DiGeorge syndrome had low neonatal TREC levels that remained above the screening cutoff at the time of testing.",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
-  "notes": "Prospective 2-year Stockholm County, Sweden newborn screening pilot (58,834 infants; Nov 2013-Nov 2015) using triplex qPCR for TREC, KREC, and ACTB on dried blood spots; TREC recall cutoffs were <=15, <=8, and <=10 copies/3.2 mm blood spot across three study periods.",
+  "notes": "Prospective 2-year Stockholm County, Sweden newborn screening pilot (58,834 infants; Nov 2013-Nov 2015) using triplex qPCR for TREC, KREC, and ACTB on dried blood spots; TREC recall cutoffs were <=15, <=8, and <=10 copies/3.2 mm blood spot across three study periods. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/OBI): MONDO:0008564 (DiGeorge syndrome) HAS_PHENOTYPE HP:0031545 (Abnormally low T cell receptor excision circle level), with MONDO:0018923 (22q11.2 deletion syndrome, project anchor); context: NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), OBI:0000893 (real time polymerase chain reaction assay). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
   "source_quote": "Two children were diagnosed with DiGeorge syndrome in the Department of Clinical Genetics, and both had a low TREC level but these were still above the cutoff level at the time of testing."
 }
