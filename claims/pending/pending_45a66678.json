@@ -16,20 +16,42 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Pathway",
+      "identifier": "GO:0008543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0048562",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0035108",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "knowledge_assertion",
   "organism": "Mus musculus",
+  "organism_id": "NCBITaxon:10090",
   "construct": "soluble dominant-negative FGFR",
-  "notes": "Full text unavailable, extracted from abstract. Evidence strength capped at 3 for abstract-only extraction.",
+  "notes": "Full text unavailable, extracted from abstract. Evidence strength capped at 3 for abstract-only extraction. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground): claim-only (semantic_triple: null per DESIGN.md A7; specific FGFR isoform unnamed in abstract and no valid edge_constraints.yaml predicate from Pathway to multi-organ/limb morphogenesis); related_nodes GO:0008543 (fibroblast growth factor receptor signaling pathway), GO:0048562 (embryonic organ morphogenesis), GO:0035108 (limb morphogenesis); context NCBITaxon:10090 (Mus musculus). RTX-KG2 check N/A (claim-only).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }
