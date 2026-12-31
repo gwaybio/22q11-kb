@@ -8,7 +8,18 @@
   "source_date": "2016-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +32,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +61,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "We found that there were significant site effects for both accuracy (F1,202 = 19.53, p<0.001) and speed (F1,202 = 13.99, p = 0.0002). The effects remained significant even when parental education (Accuracy: F1,195 = 11.82, p = 0.0007; Speed: F1,195 = 14.03, p =0.0002) and site x parental education interaction term (Accuracy: F1,188 = 12.16, p =0.0006; Speed: F1,188 = 7.30, p = 0.0075) were entered as covariates (Table S1).",
-  "notes": "Site effects on accuracy and speed independently cancel out in the composite efficiency score (accuracy/speed trade-off)."
+  "notes": "Site effects on accuracy and speed independently cancel out in the composite efficiency score (accuracy/speed trade-off). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0100543, NCBITaxon:9606); claim-only (cross-site methodological comparison of measured accuracy/speed sub-scores); RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }
