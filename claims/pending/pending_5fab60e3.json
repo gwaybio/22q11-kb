@@ -10,9 +10,42 @@
   "source_date": "2018-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal palate morphology",
+    "object_id": "HP:0000174",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000174",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000220",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5201016",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000175",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +55,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -30,5 +68,6 @@
   "claim_type": "phenotype_association",
   "knowledge_level": "observation",
   "source_quote": "Palatal anomalies were present in 67% of the patients studied. The vast majority of abnormalities were not overt clefts, but rather submucous cleft palate (21%) or velopharyngeal dysfunction (VPD) (52%).",
-  "notes": "Extracted from PMC6501214 full text (CHOP longitudinal cohort, n = 1,421; issue #146)."
+  "notes": "Extracted from PMC6501214 full text (CHOP longitudinal cohort, n = 1,421; issue #146). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HP/NCBIGene/NCBITaxon).",
+  "organism_id": "NCBITaxon:9606"
 }

@@ -10,9 +10,37 @@
   "source_date": "2018-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of the genital system",
+    "object_id": "HP:0000078",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000078",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000028",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000047",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +50,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -30,5 +63,6 @@
   "claim_type": "phenotype_association",
   "knowledge_level": "statistical_association",
   "source_quote": "In terms of genital anomalies, boys were significantly more likely to be diagnosed with an abnormality than girls (8% vs. 0.5%, p < 0.001, Fisher exact test). Among males, 4% had cryptorchidism and 4% had hypospadias, which was noted to be mild (megameatus or glanular) in all except 1 boy.",
-  "notes": "Extracted from PMC6501214 full text (CHOP longitudinal cohort, n = 1,421; issue #146)."
+  "notes": "Extracted from PMC6501214 full text (CHOP longitudinal cohort, n = 1,421; issue #146). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HP/NCBIGene/NCBITaxon).",
+  "organism_id": "NCBITaxon:9606"
 }

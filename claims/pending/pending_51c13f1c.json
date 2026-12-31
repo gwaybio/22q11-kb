@@ -10,9 +10,32 @@
   "source_date": "2018-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hypocalcemia",
+    "object_id": "HP:0002901",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +45,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -30,5 +58,6 @@
   "claim_type": "clinical_outcome",
   "knowledge_level": "statistical_association",
   "source_quote": "Hypocalcemia was seen in 55% of patients at some point in their life regardless of perioperative period. There was a strong correlation with the severity of cardiac disease and presence of hypocalcemia (p < 0.00001, τ = 0.31, Kendall’s tau correlation).",
-  "notes": "Extracted from PMC6501214 full text (CHOP longitudinal cohort, n = 1,421; issue #146)."
+  "notes": "Extracted from PMC6501214 full text (CHOP longitudinal cohort, n = 1,421; issue #146). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HP/NCBIGene/NCBITaxon).",
+  "organism_id": "NCBITaxon:9606"
 }

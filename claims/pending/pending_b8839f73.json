@@ -10,9 +10,37 @@
   "source_date": "2018-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "CRKL",
+    "subject_id": "NCBIGene:1399",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Abnormality of the kidney",
+    "object_id": "HP:0000077",
+    "result_polarity": "negative"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1399",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000077",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000104",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +50,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -30,5 +63,6 @@
   "claim_type": "genetic_association",
   "knowledge_level": "statistical_association",
   "source_quote": "However, there was no significant difference in the number of renal abnormalities, including renal agenesis, between individuals with deletions involving the CRKL gene and those without (p = 1, Fisher exact test).",
-  "notes": "Extracted from PMC6501214 full text (CHOP longitudinal cohort, n = 1,421; issue #146). Negative association finding regarding CRKL deletion status and renal anomalies."
+  "notes": "Extracted from PMC6501214 full text (CHOP longitudinal cohort, n = 1,421; issue #146). Negative association finding regarding CRKL deletion status and renal anomalies. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HP/NCBIGene/NCBITaxon).",
+  "organism_id": "NCBITaxon:9606"
 }

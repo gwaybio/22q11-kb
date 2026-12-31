@@ -12,7 +12,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007743",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005258",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +38,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -30,5 +51,6 @@
   "claim_type": "phenotype_association",
   "knowledge_level": "observation",
   "source_quote": "52% carried a diagnosis of attention deficit hyperactivity disorder (ADHD). Autism spectrum disorder was seen in 19% of patients.",
-  "notes": "Extracted from PMC6501214 full text (CHOP longitudinal cohort, n = 1,421; issue #146)."
+  "notes": "Extracted from PMC6501214 full text (CHOP longitudinal cohort, n = 1,421; issue #146). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HP/NCBIGene/NCBITaxon). Claim-only: multi-object claim reporting two co-equal neurodevelopmental diagnoses (ADHD 52%, ASD 19%).",
+  "organism_id": "NCBITaxon:9606"
 }
