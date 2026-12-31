@@ -13,9 +13,27 @@
   "source_date": "2012-03-13",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "GGT3P",
+    "subject_id": "NCBIGene:2679",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2679",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,12 +43,20 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "assay": "Illumina HumanCytoSNP-12 BeadChip genomic DNA microarray",
-  "notes": "Single case report (n=1 monozygotic twin pair). Table 2 coordinates: First twin (milder) chr22:17,257,787-19,792,353 (2,534,566 bp; 447 markers; 65 genes); Second twin (severe) chr22:17,118,296-19,792,353 (2,674,057 bp; 452 markers; 66 genes including GGT3P), a 139,491 bp proximal extension. Both parents tested negative for 22q11.2 microdeletion by FISH."
+  "assay_id": "OBI:0001204",
+  "notes": "Single case report (n=1 monozygotic twin pair). Table 2 coordinates: First twin (milder) chr22:17,257,787-19,792,353 (2,534,566 bp; 447 markers; 65 genes); Second twin (severe) chr22:17,118,296-19,792,353 (2,674,057 bp; 452 markers; 66 genes including GGT3P), a 139,491 bp proximal extension. Both parents tested negative for 22q11.2 microdeletion by FISH. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: NCBIGene:2679 (GGT3P, human), MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), OBI:0001204 (SNP microarray)."
 }
