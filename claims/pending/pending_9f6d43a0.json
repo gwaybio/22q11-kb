@@ -9,9 +9,37 @@
   "source_date": "2017-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Azoospermia",
+    "object_id": "HP:0000027",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000027",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0003251",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,9 +49,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "claim_text": "In a 35-year-old male with FISH-confirmed 22q11.2 deletion (DiGeorge syndrome) evaluated for primary infertility, recurrent semen analyses demonstrated azoospermia despite normal testicular and scrotal examinations and normal serum testosterone, luteinizing hormone, and follicle-stimulating hormone levels.",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
@@ -31,5 +65,5 @@
   "knowledge_level": "observation",
   "assay": "semen analysis; serum testosterone, luteinizing hormone, and follicle-stimulating hormone measurement; FISH (Vysis LSI TUPLE 1 [HIRA] / LSI ARSA)",
   "source_quote": "Recurrent semen analyses of the case showed azoospermia. His routine blood tests, testosterone, luteinizing hormone and follicle stimulating hormone levels were within normal range.",
-  "notes": "Single-patient case report (n = 1; 35-year-old male, married 10 years, evaluated for primary infertility). Testicular and scrotal examinations were normal; peripheral blood G-banded karyotype was normal; 22q11.2 deletion confirmed by FISH using Vysis LSI TUPLE 1 (HIRA) spectrum orange / LSI ARSA spectrum green probe. Authors note coexistence of DiGeorge syndrome and azoospermia may be coincidental or an unrecognized clinical feature of the syndrome."
+  "notes": "Single-patient case report (n = 1; 35-year-old male, married 10 years, evaluated for primary infertility). Testicular and scrotal examinations were normal; peripheral blood G-banded karyotype was normal; 22q11.2 deletion confirmed by FISH using Vysis LSI TUPLE 1 (HIRA) spectrum orange / LSI ARSA spectrum green probe. Authors note coexistence of DiGeorge syndrome and azoospermia may be coincidental or an unrecognized clinical feature of the syndrome. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO): MONDO:0018923 (22q11.2 deletion syndrome, project anchor), MONDO:0008564 (DiGeorge syndrome), HP:0000027 (Azoospermia; HPO Phenotype retained for HAS_PHENOTYPE range; SRI normalizes to MONDO:0100459), HP:0003251 (Male infertility; SRI normalizes to MONDO:0005372); context NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded; RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
