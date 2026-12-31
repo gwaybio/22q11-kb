@@ -483,3 +483,4 @@
 | Lal 2015 | 25950944 | 2 | 2026-12-30 | 1b3537a4, 8fe0ebde |
 | Chow 2002 | 11839363 | 15 | 2026-12-30 | 51261fb9, e9a930a2, 19fdbc4d, fe8e4ecc, cbfe4acb, 46a2b17d, 06dafe03, cdb26eea, 32f390bb, 1e00a727, d0a6a61f, 2a06e729, 72f9e9fc, 4b64e609, 32c0bdab |
 | van Kogelenberg 2010 | 20648244 | 4 | 2026-12-30 | pending_76259b6f, pending_f69beae9, pending_9b18e9db, pending_66ef8908 |
+| Hiramoto 2011 | 21908517 | 15 | 2026-12-30 | c60a517e, 1dd359d9, 746f55e0, 87489295, 96b89263, a5c532da, 788ff2a5, 044b53d0, 96533e7d, 9499dc7a, f6637487, 46119fa3, 9a563d0e, 632c0ab8, 68a44264 |
