@@ -617,3 +617,4 @@
 | Kurahashi 2007 | 17267815 | 10 | 2026-12-30 | 8454a738, 5bc22b2e, 2eacf443, b8a158ce, c650adb0, 20574f13, cc453312, b669c8a1, 8054b7e7, 87b97cd7 |
 | Vergés 2014 | 25435913 | 6 | 2026-12-30 | 81e81b43, 6a87c2fc, e5f3c88a, 28601214, 300af798, 1d3e64ed |
 | Inagaki 2013 | 23481400 | 11 | 2026-12-30 | fbae5b60, 9daf34e0, 17eb49bd, d48d0298, 061a1dd4, ba6ff11f, f53747b8, 6cdaeb6a, 733d203d, 67aa938c, 9c6221ff |
+| Porubsky 2022 | 35525246 | 0 | 2026-12-30 | out of scope (0 claims) |
