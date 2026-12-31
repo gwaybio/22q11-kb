@@ -8,17 +8,45 @@
   "source_date": "2006-03-08",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14745",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002911",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:31746",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Lpar1",
+    "subject_id": "NCBIGene:14745",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal inhibitory postsynaptic potential",
+    "object_id": "MP:0002911",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +62,10 @@
   "genotype": "LPA1-/- (young adult male)",
   "assay": "intracellular recording of IPSPs during kainate-induced gamma oscillations",
   "source_quote": "IPSPs seen during gamma oscillations in WT slices had a mean amplitude of 9.1 ± 0.1 mV (at −30 mV resting membrane potential). In slices from LPA1−/− mice mean amplitude was slightly smaller at 8.1 ± 0.1 mV. Cumulative probability analysis of IPSP amplitude revealed a highly significant difference (p < 0.05; n = 4), although the kinetics of these IPSPs was not significantly different in tissue from the two types of mice (WT decay time, 37.3 ± 4.7 ms; LPA1−/− decay time, 24.7 ± 12.7 ms; p > 0.05; n = 4). Cumulative probability analysis of inter-IPSP intervals revealed a highly significant increase (p < 0.05; n = 4) (Fig. 2B).",
-  "notes": "Small intracellular sample size (n = 4); corroborated by evoked IPSPs in n = 10 slices."
+  "notes": "Small intracellular sample size (n = 4); corroborated by evoked IPSPs in n = 10 slices. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090); RTX-KG2 TRAPI v1.4 returned HTTP 404.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0007224",
+  "cell_type_id": "CL:0000122",
+  "genotype_id": null,
+  "assay_id": null
 }

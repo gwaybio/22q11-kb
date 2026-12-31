@@ -8,7 +8,18 @@
   "source_date": "2006-03-08",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:6121",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002911",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +49,10 @@
   "tissue": "superficial medial entorhinal cortex",
   "assay": "intracellular recording of IPSPs, firing, and membrane resistance during acute ketamine (20 uM) application",
   "source_quote": "In the LPA1−/− model the decrease in gamma activity in superficial layers was associated with a decrease in IPSPs in principal cells and a concurrent increase in neuronal output. This also was seen with bath application of ketamine (Fig. 8) and again was accompanied by an increase in stellate cell membrane resistance (control, 27 ± 3; ketamine, 38 ± 2 MΩ; p < 0.05; n = 5).",
-  "notes": "Tested in control slices from C57BL/6J mice and Wistar rats; same pattern of effects observed in both species."
+  "notes": "Tested in control slices from C57BL/6J mice and Wistar rats; same pattern of effects observed in both species. Claim-only (acute psychotomimetic slice perturbation with multiple measured electrophysiological outcomes; no Drug->Phenotype predicate applies). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090); RTX-KG2 TRAPI v1.4 returned HTTP 404.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0007224",
+  "cell_type_id": "CL:0000122",
+  "genotype_id": null,
+  "assay_id": null
 }

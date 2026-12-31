@@ -8,17 +8,45 @@
   "source_date": "2006-03-08",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14745",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004994",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:31746",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Lpar1",
+    "subject_id": "NCBIGene:14745",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal brain wave pattern",
+    "object_id": "MP:0004994",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +61,10 @@
   "genotype": "LPA1-/- (young adult male)",
   "assay": "extracellular field potential recording of kainate-induced (200-400 nM) gamma oscillations in horizontal brain slices",
   "source_quote": "In field recordings from LII the gamma rhythm was almost absent in LPA1-deficient tissue (WT area power, 303.9 ± 73.0 μV2; LPA1−/− area power, 85.5 ± 33.3 μV2; p < 0.001; n = 10), but what gamma remained was not significantly different in frequency from that seen in slices from WT mice (WT, 41.5 ± 2.8 Hz; LPA1−/−, 40.5 ± 4.1 Hz; p > 0.05; n = 10).",
-  "notes": "Mechanistic schizophrenia/psychosis animal model queued from issue #286 for PV-interneuron/gamma-oscillation neurobiology relevant to 22q11.2DS psychosis."
+  "notes": "Mechanistic schizophrenia/psychosis animal model queued from issue #286 for PV-interneuron/gamma-oscillation neurobiology relevant to 22q11.2DS psychosis. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090); RTX-KG2 TRAPI v1.4 returned HTTP 404.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0007224",
+  "cell_type_id": null,
+  "genotype_id": null,
+  "assay_id": null
 }

@@ -8,17 +8,50 @@
   "source_date": "2006-03-08",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14745",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003246",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19293",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12308",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Lpar1",
+    "subject_id": "NCBIGene:14745",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "loss of GABAergic neurons",
+    "object_id": "MP:0003246",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +67,10 @@
   "genotype": "LPA1-/- (young adult male)",
   "assay": "lamina-specific blinded immunohistochemical quantification (cells per mm^2)",
   "source_quote": "In LPA1−/− tissue a decrease in the number of GABA-reactive cells per unit area was seen in LII when compared with WT slices (LPA1−/−, 3020 ± 285 mm−2; WT, 4656 ± 391 mm−2; p < 0.05). The majority of this decrease in GABA-reactive neurons was correlated selectively with a decrease in parvalbumin-immunoreactive cell bodies (LPA1−/−, 3687 ± 206 mm−2; WT, 5198 ± 336 mm−2; p < 0.05), but not calretinin (LPA1−/−, 3097 ± 365 mm−2; WT, 3255 ± 407 mm−2; p > 0.05). This decrease in parvalbumin-positive GABAergic neurons was selective for LII. No significant differences were seen for parvalbumin-reactive neurons (LPA1−/−, 5187 ± 512 mm−2; WT, 5366 ± 570 mm−2; p > 0.05) or calretinin-reactive neurons (LPA1−/−, 3089 ± 340 mm−2; WT, 2958 ± 261 mm−2; p > 0.05) in LIII.",
-  "notes": "Deep layers below lamina dissecans also showed no significant change in PV (2960 +/- 226 vs WT 2811 +/- 197 mm^-2; p > 0.05) or calretinin (2006 +/- 195 vs WT 2409 +/- 174 mm^-2; p > 0.05)."
+  "notes": "Deep layers below lamina dissecans also showed no significant change in PV (2960 +/- 226 vs WT 2811 +/- 197 mm^-2; p > 0.05) or calretinin (2006 +/- 195 vs WT 2409 +/- 174 mm^-2; p > 0.05). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090); RTX-KG2 TRAPI v1.4 returned HTTP 404.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0007224",
+  "cell_type_id": "CL:0011005",
+  "genotype_id": null,
+  "assay_id": null
 }

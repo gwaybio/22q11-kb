@@ -8,17 +8,45 @@
   "source_date": "2006-03-08",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14745",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0005402",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:31746",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Lpar1",
+    "subject_id": "NCBIGene:14745",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal action potential",
+    "object_id": "MP:0005402",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +62,10 @@
   "genotype": "LPA1-/- (young adult male)",
   "assay": "intracellular recording of action potentials and membrane potential during kainate-induced gamma oscillations",
   "source_quote": "WT stellate cells generated action potentials with a frequency of 1.3 ± 0.5 Hz, whereas stellate cells in slices from LPA1−/− mice generated action potentials at 5.5 ± 0.5 Hz (p < 0.05; n = 4). This increase in output was not accompanied by a significant change in mean membrane potential during the gamma oscillation (WT membrane potential, −59 ± 3 mV; LPA1−/− membrane potential, −56 ± 3 mV; p > 0.05; n = 5).",
-  "notes": "Small intracellular sample size (n = 4 for firing rate, n = 5 for membrane potential)."
+  "notes": "Small intracellular sample size (n = 4 for firing rate, n = 5 for membrane potential). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090); RTX-KG2 TRAPI v1.4 returned HTTP 404.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0007224",
+  "cell_type_id": "CL:0000122",
+  "genotype_id": null,
+  "assay_id": null
 }

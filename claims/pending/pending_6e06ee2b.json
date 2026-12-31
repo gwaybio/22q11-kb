@@ -8,17 +8,50 @@
   "source_date": "2006-03-08",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14745",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003246",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19293",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12308",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Lpar1",
+    "subject_id": "NCBIGene:14745",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "loss of GABAergic neurons",
+    "object_id": "MP:0003246",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +67,10 @@
   "genotype": "LPA1-/- (young adult male)",
   "assay": "blinded immunohistochemistry and cell counting for GABA, parvalbumin, and calretinin in 60 um sections",
   "source_quote": "mEC slices from LPA1−/− mice showed that the total number of GABA-reactive cells was only 53% of WT number (WT, 84 ± 12; LPA1−/−, 45 ± 6; p < 0.05; n = 8) (Fig. 4). This reduction in GABAergic interneuron number appeared to be predominantly attributable to a loss of parvalbumin-positive neurons. In slices from LPA1−/− mice the parvalbumin-immunoreactive cells were only 63% of the number found in WT slices (WT, 120 ± 15; LPA1−/−, 77 ± 8; p < 0.05; n = 8), whereas calretinin-immunoreactive cell numbers were not significantly different (WT, 84 ± 10; LPA1−/−, 89 ± 9; p > 0.05; n = 5).",
-  "notes": "Quantification performed independently and blinded to genotype."
+  "notes": "Quantification performed independently and blinded to genotype. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090); RTX-KG2 TRAPI v1.4 returned HTTP 404.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0007224",
+  "cell_type_id": "CL:0011005",
+  "genotype_id": null,
+  "assay_id": null
 }
