@@ -124,3 +124,4 @@
 | Trubetskoy V et al. (2022) Nature | 35396580 | 0 | 2026-12-30 | 0 claims |
 | Föcking 2021 | 30635638 | 0 | 2026-12-30 | 0 claims |
 | Gorelik 2017 | 28462915 | 17 | 2026-12-30 | 0246a82c,86ccc90f,9e4b8d22,17a229ca,50bd21be,6ad35eba,d660c6bb,a67cd846,14c4e452,f4acaee2,0545e977,7d7a540e,9b58a175,6816a409,947f0b77,3ae951fd,08fd5eb7 |
+| Dahl M et al. (2004) J Exp Med | 15148337 | 0 | 2026-12-30 | 0 claims |
