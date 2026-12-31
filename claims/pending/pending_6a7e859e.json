@@ -8,7 +8,23 @@
   "source_date": "2015-07-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +53,8 @@
   "knowledge_level": "statistical_association",
   "tissue": "superior frontal gyrus and superior temporal gyrus",
   "source_quote": "In contrast, a cluster including portions of the left superior frontal gyrus (SFG), anterior cingulate, and medial orbitofrontal cortex was more complex, with significant differences between all groups and with the ND-PS intermediate in thickness between the other two groups. A similar pattern was seen in left superior temporal lobe (STG).",
-  "notes": "Post-hoc clusterwise permutation analysis (FWHM=20, 5000 permutations, global p=0.05, Tukey-Kramer pairwise post-hoc tests); authors characterize these triangulation findings as preliminary evidence of partially shared neuroanatomic substrates for psychosis."
+  "notes": "Post-hoc clusterwise permutation analysis (FWHM=20, 5000 permutations, global p=0.05, Tukey-Kramer pairwise post-hoc tests); authors characterize these triangulation findings as preliminary evidence of partially shared neuroanatomic substrates for psychosis. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and OLS4 (khepri.core.batch_ground); RTX-KG2 TRAPI endpoint unavailable. Claim-only (semantic_triple: null per DESIGN.md A7): three-group comparative neuroimaging contrast (22q11.2DS vs ND-PS vs ND-TD) with intermediate ordering. Composite tissue left tissue_id=null (superior frontal gyrus UBERON:0002661; superior temporal gyrus UBERON:0002769). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002538 (Abnormal cerebral cortex morphology), HP:0000709 (Psychosis), NCBITaxon:9606 (Homo sapiens), OBI:0002985 (magnetic resonance imaging assay).",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0002985",
+  "tissue_id": null
 }
