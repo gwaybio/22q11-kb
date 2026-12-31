@@ -8,7 +8,23 @@
   "source_date": "2020-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,6 +37,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +54,6 @@
   "knowledge_level": "statistical_association",
   "assay": "Affymetrix Human 6.0 microarray genotyping with imputation, PGC schizophrenia GWAS polygenic score (PRSice2, P < 0.05), and logistic regression",
   "source_quote": "We observed a decreasing trend of PS_SZ for phenotypes of SSD (mean, 0.23), sub-threshold psychosis (mean, 0.16), putative controls (mean, −0.05) and definite controls (mean, −0.27) (Fig. 1). PS_SZ was nominally significantly higher in individuals with sub-threshold psychosis compared to the merged control groups (n = 755, P = 0.0247, r2 = 0.01; Table 2 and Fig. 1).",
-  "notes": "Nominal association (P = 0.0247; authors note findings tentatively suggest a genetic correlation and require replication). Post-hoc checks: not attenuated by comorbid mood disorders (beta = 0.239, P = 0.025 without vs beta = 0.250, P = 0.021 with mood disorder); explaining the signal purely by future undiagnosed SSD would require an implausible 86% (95% CI 56-100%) transition rate; residual quantitative SIPS score adjusted for binary status was non-significant (n = 347, P = 0.77, r2 = 0.0001)."
+  "notes": "Nominal association (P = 0.0247; authors note findings tentatively suggest a genetic correlation and require replication). Post-hoc checks: not attenuated by comorbid mood disorders (beta = 0.239, P = 0.025 without vs beta = 0.250, P = 0.021 with mood disorder); explaining the signal purely by future undiagnosed SSD would require an implausible 86% (95% CI 56-100%) transition rate; residual quantitative SIPS score adjusted for binary status was non-significant (n = 347, P = 0.77, r2 = 0.0001). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground); context NCBITaxon:9606; RTX-KG2 unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null): polygenic score (PS_SZ) predictor (DESIGN.md A7); HP:0000709 (Psychosis) for sub-threshold psychotic symptoms.",
+  "organism_id": "NCBITaxon:9606"
 }

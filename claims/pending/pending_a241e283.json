@@ -8,19 +8,46 @@
   "source_date": "2020-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001268",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005485",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "IBBC 22q11.2DS cohort (n = 962 European ancestry; overlaps with Cleynen et al. 2020 PMID:32015465 and Vorstman et al. 2015 PMID:25715178)."
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Mental deterioration",
+    "object_id": "HP:0001268"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +60,6 @@
   "knowledge_level": "statistical_association",
   "assay": "Longitudinal Wechsler Intelligence Scale IQ assessment",
   "source_quote": "In addition, in individuals without psychosis, 55% showed an IQ decline versus 45% stable or increase (P = 0.02), indicating that, on average, a modest cognitive decline can be observed in 22q11DS regardless of the occurrence of a psychotic disorder, as previously reported22.",
-  "notes": "Consistent with earlier IBBC longitudinal IQ report (Vorstman et al. 2015, PMID:25715178) in an overlapping cohort."
+  "notes": "Consistent with earlier IBBC longitudinal IQ report (Vorstman et al. 2015, PMID:25715178) in an overlapping cohort. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground); context NCBITaxon:9606; RTX-KG2 unavailable (literature.rtx_kg2 absent). MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0001268 (Mental deterioration / longitudinal IQ decline); MONDO:0005485 (psychotic disorder) for non-psychotic subgroup context.",
+  "organism_id": "NCBITaxon:9606"
 }

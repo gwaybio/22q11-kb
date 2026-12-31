@@ -8,7 +8,23 @@
   "source_date": "2020-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,6 +37,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +54,6 @@
   "knowledge_level": "statistical_association",
   "assay": "Affymetrix Human 6.0 microarray genotyping with imputation, UK Biobank fluid intelligence GWAS polygenic score (PRSice2, P < 0.10), and logistic regression",
   "source_quote": "Neither the association between sub-threshold psychosis and PS_IQ (P = 0.056) nor between VIQ decline and PS_IQ (P = 0.658) reached statistical significance.",
-  "notes": "Negative/null association at alpha = 0.05 (borderline P = 0.056). Logistic regression adjusted for age, sex, and first five genotype principal components."
+  "notes": "Negative/null association at alpha = 0.05 (borderline P = 0.056). Logistic regression adjusted for age, sex, and first five genotype principal components. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground); context NCBITaxon:9606; RTX-KG2 unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null): null statistical finding with polygenic score (PS_IQ) predictor (DESIGN.md A7).",
+  "organism_id": "NCBITaxon:9606"
 }
