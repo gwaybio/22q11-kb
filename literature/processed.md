@@ -648,3 +648,4 @@
 | Rikhy 2003 | 14668379 | 4 | 2026-12-30 | c0988cda, 332e355a, 02be63fb, fe661e68 |
 | Magnée 2011 | 21998713 | 7 | 2026-12-30 | pending_1687dcbe, pending_b2aa0538, pending_84556c6c, pending_51e3a3c5, pending_08ef57b3, pending_1f55fcc0, pending_bdac747f |
 | Kates WR et al. (2011) J Am Acad Child Adolesc Psychiatry | 21334567 | 7 | 2026-12-30 | pending_3d6bda59, pending_0115419d, pending_edfd5877, pending_1b151d1c, pending_04364a41, pending_ca88509a, pending_e1958d91 |
+| Schoch 2014 | 22572413 | 12 | 2026-12-30 | 985c05c7, 2b9f92ea, eb5e9e5c, 90f94ff4, 9ec59fb0, d0565a9d, ac10ec45, acccb5a1, 9713ba7a, 26a8c484, f917d880, 993d0383 |
