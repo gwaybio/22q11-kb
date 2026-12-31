@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C10813",
   "resurrected_from": null,
   "source_pmid": "PMID:29895892",
   "source_doi": "DOI:10.1038/s41380-018-0078-5",
@@ -7,11 +7,16 @@
   "source_year": 2020,
   "source_date": "2020-08-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -37,20 +42,25 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "evidence_type": "ECO:0000180",
   "organism": "Homo sapiens",
-  "pending_id": "71ac5cb0",
-  "claim_type": "genetic_association",
-  "evidence_strength": 3,
-  "claim_text": "Compared with healthy controls (n = 87), individuals with proximal nested 1.5 Mb (A-B) 22q11.2 deletions (n = 23) exhibit significantly thinner cortex in the left anterior superior temporal gyrus and right posterior cingulate gyrus, and thicker cortex in bilateral pericalcarine and inferior frontal regions.",
-  "source_quote": "Compared to healthy controls, subjects with A–B deletions showed significantly thinner cortex in the left anterior superior temporal gyrus and right posterior cingulate gyrus, and thicker cortex in bilateral pericalcarine and inferior frontal regions (Fig. 4a, middle panel).",
-  "tissue": "superior temporal gyrus, posterior cingulate gyrus, pericalcarine cortex, and inferior frontal gyrus",
-  "assay": "MLPA 22q11.2 deletion sizing and T1-weighted structural MRI FreeSurfer 5.3.0 cortical thickness ANCOVA",
-  "notes": "Matched ANCOVA (n=23 A-B vs n=87 controls) controlling for site, sex, age, and age^2, FDR q=0.05. Distribution of CT alterations in A-B deletions was narrower than in A-D deletions. Grounded via SRI Name Resolver + Node Normalizer (2026-12-30).",
+  "pending_id": null,
+  "claim_type": "clinical_outcome",
+  "evidence_strength": 4,
+  "claim_text": "Overall mean cortical thickness is significantly lower in individuals with 22q11.2 deletion syndrome with psychosis (n = 60) than in matched 22q11.2DS individuals without psychosis (n = 60), with moderate effect sizes in both hemispheres (right hemisphere Cohen's d = -0.63, left hemisphere Cohen's d = -0.58).",
+  "source_quote": "Overall, the cortex was significantly thinner in 22q11DS\u2009+\u2009Psychosis, with similar, moderate effect sizes in the right and left hemispheres (d\u2009=\u2009\u22120.63 and \u22120.58, respectively; see Supplementary Figures\u00a0S5a, b for scatterplots of regional differences in CT and SA).",
+  "tissue": "cerebral cortex",
+  "assay": "T1-weighted structural MRI processed with FreeSurfer 5.3.0 cortical thickness analysis",
+  "notes": "Matched 1:1 on site, sex, and age (n=60 per group). Note that Glmnet classification of 22q11DS+Psychosis vs 22q11DS-No-Psychosis was not statistically significant (accuracy 61.2%, p=0.19). Grounded via SRI Name Resolver + Node Normalizer (2026-12-30).",
   "organism_id": "NCBITaxon:9606",
   "tissue_id": "UBERON:0000956",
   "assay_id": "OBI:0002985"
