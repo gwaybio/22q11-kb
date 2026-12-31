@@ -10,7 +10,18 @@
   "source_year": 2001,
   "source_date": "2001-05-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012443",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,15 +33,23 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "fea02325",
   "claim_text": "On quantitative brain MRI controlling for age, IQ, and total intracranial volume, adults with 22q11.2 deletion syndrome (VCFS; n=10) show no significant difference in total brain volume compared with IQ-matched controls (n=13; F=0.4, d.f.=1, 22, P=0.6), with a non-significant trend toward smaller total intracranial volume (F=3.8, d.f.=1, 22, P=0.07).",
   "source_quote": "There were no significant group differences in total brain volume (F=0.4, d.f.=1, 22, P=0.6), although total intracranial volume tended to be smaller in people with VCFS (F=3.8, d.f.=1, 22, P=0.07).",
   "tissue": "brain",
+  "tissue_id": "UBERON:0000955",
   "assay": "quantitative volumetric magnetic resonance imaging (SPGR, 1.5T)",
-  "notes": "Results p. 413-414 and Table 2: no significant between-group differences were also found in traced volumes of cerebral hemispheres, frontal/occipito-parietal/temporal lobes, hippocampus, amygdala, putamen, caudate, lateral or third ventricles, or peripheral CSF (all P>=0.08)."
+  "assay_id": "OBI:0002985",
+  "notes": "Results p. 413-414 and Table 2: no significant between-group differences were also found in traced volumes of cerebral hemispheres, frontal/occipito-parietal/temporal lobes, hippocampus, amygdala, putamen, caudate, lateral or third ventricles, or peripheral CSF (all P>=0.08). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0012443 (Abnormal brain morphology), NCBITaxon:9606, UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null, DESIGN.md A7): null statistical finding (no significant difference in total brain volume, P=0.6; non-significant trend for total intracranial volume, P=0.07). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

@@ -10,11 +10,29 @@
   "source_year": 2001,
   "source_date": "2001-05-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral cortex morphology",
+    "object_id": "HP:0002538",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "bel_notation": null,
   "curation_history": [
@@ -22,15 +40,23 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "0a4c1fb8",
   "claim_text": "On voxel-based MRI (clusterwise P=0.001), adults with 22q11.2 deletion syndrome (VCFS; n=10) exhibit relatively increased grey matter volume compared with IQ-matched controls (n=13) in two clusters\u2014left insula extending to superior and transverse temporal gyri (1943 voxels) and left frontal lobe from median to medial and superior frontal gyri (1324 voxels)\u2014with a 30% combined increase (P=0.0001).",
   "source_quote": "In contrast, two voxel clusters showed relatively increased grey matter volume in the VCFS group: a temporal cluster (extending from the left insula to the superior and trans temporal gyrus) and a frontal cluster (extending from the left median gyrus to the medial and superior frontal gyrus) (Table 4 and Fig. 1).",
   "tissue": "brain",
+  "tissue_id": "UBERON:0000955",
   "assay": "voxel-based morphometry on dual-echo fast-spin-echo MRI (1.5T)",
-  "notes": "Results p. 414 and Table 4 (ANCOVA with age and gender covariates, clusterwise randomisation P=0.001): combined grey matter excess regions +30%, t=10.9, d.f.=21, P=0.0001."
+  "assay_id": "OBI:0002985",
+  "notes": "Results p. 414 and Table 4 (ANCOVA with age and gender covariates, clusterwise randomisation P=0.001): combined grey matter excess regions +30%, t=10.9, d.f.=21, P=0.0001. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002538 (Abnormal cerebral cortex morphology), NCBITaxon:9606, UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0002538 (positive). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
