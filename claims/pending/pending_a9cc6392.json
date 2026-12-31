@@ -13,11 +13,28 @@
   "source_date": "2010-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:3000062",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal internal carotid artery morphology",
+    "object_id": "HP:3000062"
+  },
   "bel_notation": null,
   "source_quote": "Medial deviation of a least one internal carotid artery was present in 42 subjects (49%). In 39 of these 42 subjects (93%), the internal carotid arteries were displaced at the level of the oropharynx between the C2-C4 spinal levels.",
   "curation_history": [
@@ -25,6 +42,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +54,8 @@
   "organism": "human",
   "tissue": "internal carotid artery",
   "assay": "magnetic resonance angiography (MRA)",
-  "notes": "Source quote contains original paper typo 'a least' for 'at least'. Discussion text cites 47% for medial deviation whereas Abstract and Results report 42/86 (49%)."
+  "notes": "Source quote contains original paper typo 'a least' for 'at least'. Discussion text cites 47% for medial deviation whereas Abstract and Results report 42/86 (49%). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4 (HPO/MONDO/UBERON/OBI); RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 module absent). Triple: MONDO:0018923 HAS_PHENOTYPE HP:3000062 (Abnormal internal carotid artery morphology); context: NCBITaxon:9606, UBERON:0001532 (internal carotid artery), OBI:0002985 (magnetic resonance imaging assay).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0001532",
+  "assay_id": "OBI:0002985"
 }

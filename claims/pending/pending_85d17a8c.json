@@ -13,11 +13,38 @@
   "source_date": "2010-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0030321",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033981",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0030322",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal vertebral artery morphology",
+    "object_id": "HP:0030321"
+  },
   "bel_notation": null,
   "source_quote": "Other vertebral artery anomalies included vessel tortuosity (35 cases or 40%), hypoplasia (10 cases or 12%), looping (four cases or 5%), and one case of a double left vertebral artery (Figure 3).",
   "curation_history": [
@@ -25,6 +52,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +64,8 @@
   "organism": "human",
   "tissue": "vertebral artery",
   "assay": "magnetic resonance angiography (MRA)",
-  "notes": "Abstract reports 34 cases (40%) for vertebral artery tortuosity, whereas Results text reports 35 cases (40%)."
+  "notes": "Abstract reports 34 cases (40%) for vertebral artery tortuosity, whereas Results text reports 35 cases (40%). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4 (HPO/MONDO/UBERON/OBI); RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 module absent). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0030321 (Abnormal vertebral artery morphology), with specific subtype nodes HP:0033981 (Vertebral artery tortuosity) and HP:0030322 (Vertebral artery hypoplasia); context: NCBITaxon:9606, UBERON:0001535 (vertebral artery), OBI:0002985.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0001535",
+  "assay_id": "OBI:0002985"
 }
