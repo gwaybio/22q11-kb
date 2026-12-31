@@ -8,9 +8,27 @@
   "source_date": "2012-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral white matter morphology",
+    "object_id": "HP:0002500",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,21 +37,26 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0016531",
   "genotype": "22q11.2 deletion (FISH-confirmed)",
   "genotype_id": null,
   "construct": null,
   "assay": "diffusion tensor MRI (1.5T line scan diffusion imaging) with Tract-Based Spatial Statistics (TBSS)",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "c16821bb",
   "claim_text": "In adult 22q11.2 deletion syndrome patients without schizophrenia (n = 9) compared with matched healthy controls (n = 9), whole-brain TBSS diffusion tensor imaging shows a localized statistically significant reduction of fractional anisotropy (FA; t >= 3, FWE-corrected p < 0.05) in left parietal lobe white matter where the IFOF, ILF, SLF, cingulum, and anterior thalamic radiation intersect.",
@@ -43,5 +66,5 @@
   "knowledge_level": "statistical_association",
   "tissue": "left parietal lobe white matter",
   "source_quote": "Only one region of the cerebrum showed statistically significant reductions of FA (t>=3, P<0.05corrected), and this was localized to left parietal lobe WM (Figure 1), where the inferior fronto-occipital fasciculus (IFOF), the inferior longitudinal fasciculus (ILF), the superior longitudinal fasciculus (SLF), cingulum and anterior thalamic radiation intersect.",
-  "notes": "Pilot TBSS study (n = 9 FISH-confirmed 22q11.2DS adults without schizophrenia vs n = 9 controls matched for age, gender, and PSES; not matched for IQ; 2 patients on low-dose risperdal/seroquel for anxiety/insomnia). ROI comparison p < 0.001; Cohen's d = 2.846, effect size r = 0.8181, power > 99%."
+  "notes": "Pilot TBSS study (n = 9 FISH-confirmed 22q11.2DS adults without schizophrenia vs n = 9 controls matched for age, gender, and PSES; not matched for IQ; 2 patients on low-dose risperdal/seroquel for anxiety/insomnia). ROI comparison p < 0.001; Cohen's d = 2.846, effect size r = 0.8181, power > 99%. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002500 (Abnormal cerebral white matter morphology); context NCBITaxon:9606 (Homo sapiens), UBERON:0016531 (white matter of parietal lobe), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }
