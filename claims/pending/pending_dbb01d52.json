@@ -11,7 +11,23 @@
   "source_date": "2011-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012760",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -24,12 +40,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +66,5 @@
   "claim_text": "Within children with 22q11.2 deletion syndrome, parent-rated social competence (SDQ peer relationship problems) correlates significantly with both aggregate social-perceptual face processing (r(49) = 0.33, p < 0.03) and social-cognitive theory of mind (r(49) = 0.30, p < 0.03), and the two theory of mind constructs correlate with each other (r(45) = 0.32, p < 0.03).",
   "source_quote": "Correlational analyses revealed that performance of both the social-perceptual (r(49) = 0.33, p < 0.03) and the social-cognitive (r(49) = 0.3, p < 0.03) construct were related to social competence in the children with 22q11DS. In addition, the social-perceptual and social-cognitive constructs were correlated in both groups (22q11DS, r(45) = 0.32, p < 0.03; controls r(30) = 0.38, p < 0.04).",
   "assay": "parent-report SDQ peer relationship problems subscale and aggregate standardised social-perceptual and social-cognitive theory of mind scores",
-  "notes": "In sibling controls, only the social-perceptual construct correlated with social competence (r(30)=0.38, p<0.04); the two theory of mind constructs also correlated in controls (r(30)=0.38, p<0.04)."
+  "notes": "In sibling controls, only the social-perceptual construct correlated with social competence (r(30)=0.38, p<0.04); the two theory of mind constructs also correlated in controls (r(30)=0.38, p<0.04). Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (MONDO/HPO/NCBITaxon); RTX-KG2 check unavailable (literature.rtx_kg2 absent; ARAX TRAPI v1.4 returned 404). Claim-only (semantic_triple: null) per DESIGN.md A7 as within-group correlations between social competence and theory of mind constructs. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0012760 (Reduced social responsiveness), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens)."
 }

@@ -11,25 +11,53 @@
   "source_date": "2011-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012760",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "partial_cohort_overlap:Campbell_2006_N39_Campbell_2009_N15"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Cognitive impairment",
+    "object_id": "HP:0100543",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +73,5 @@
   "claim_text": "Among participants who passed both first-order false-belief tasks, significantly fewer children with 22q11.2 deletion syndrome pass the second-order false-belief Chocolate task compared with age-matched typically developing sibling controls (82.2% [n = 37] vs. 100% [n = 31]; Fisher's exact test, p = 0.02), with 7 of 8 failures occurring in 6-to-9-year-olds.",
   "source_quote": "Significantly more control participants (100%, n = 31) passed the Chocolate Task compared with the 22q11DS participants (82.2%, n = 37) (Fisher’s exact test, p = 0.02). The majority of participants that failed the task was between 6 to 9 years of age (n = 7 out of 8).",
   "assay": "Chocolate second-order false-belief task",
-  "notes": "Administered only to participants who passed both Sally-Anne and Smarties tasks (100% of controls, 90% [45/50] of 22q11DS group; 37/45 = 82.2%)."
+  "notes": "Administered only to participants who passed both Sally-Anne and Smarties tasks (100% of controls, 90% [45/50] of 22q11DS group; 37/45 = 82.2%). Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (MONDO/HPO/NCBITaxon); RTX-KG2 check unavailable (literature.rtx_kg2 absent; ARAX TRAPI v1.4 returned 404). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0100543 (Cognitive impairment). Additional entities: HP:0012760 (Reduced social responsiveness), NCBITaxon:9606 (Homo sapiens)."
 }

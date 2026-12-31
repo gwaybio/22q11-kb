@@ -11,25 +11,48 @@
   "source_date": "2011-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012760",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "partial_cohort_overlap:Campbell_2006_N39_Campbell_2009_N15"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Reduced social responsiveness",
+    "object_id": "HP:0012760",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +68,5 @@
   "claim_text": "Children with FISH-confirmed 3 Mb 22q11.2 deletion syndrome (n = 50, age 6–16.75 years) have significantly poorer parent-rated social competence (higher Strengths and Difficulties Questionnaire peer relationship problems; mean 3.74, SD 2.57 vs. 1.04, SD 1.88; p < 0.0005) compared with age-matched typically developing sibling controls (n = 31).",
   "source_quote": "The 22q11DS group had significantly poorer social competence (SDQ; peer relationship problems, p < 0.0005) and more emotional problems (t = 4.88, df = 65.26, p < 0.0005) compared with sibling controls (see Table 1).",
   "assay": "parent-report Strengths and Difficulties Questionnaire (SDQ) peer relationship problems subscale",
-  "notes": "Cross-sectional sibling-controlled study (50 22q11DS, 31 unaffected siblings; matched on age p = 0.56 and gender p = 0.22; Table 1 peer problems means 3.74 SD 2.57 vs 1.04 SD 1.88). Subgroup overlapped with Campbell et al. 2006 (N=39) and Campbell et al. 2009 (N=15)."
+  "notes": "Cross-sectional sibling-controlled study (50 22q11DS, 31 unaffected siblings; matched on age p = 0.56 and gender p = 0.22; Table 1 peer problems means 3.74 SD 2.57 vs 1.04 SD 1.88). Subgroup overlapped with Campbell et al. 2006 (N=39) and Campbell et al. 2009 (N=15). Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (MONDO/HPO/NCBITaxon); RTX-KG2 check unavailable (literature.rtx_kg2 absent; ARAX TRAPI v1.4 returned 404). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0012760 (Reduced social responsiveness). Context: NCBITaxon:9606 (Homo sapiens)."
 }
