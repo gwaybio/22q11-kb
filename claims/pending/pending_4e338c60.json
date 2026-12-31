@@ -15,20 +15,62 @@
   "source_tier": "primary",
   "source_quote": "This change reflects cell-autonomous disruption of interneuron migration caused by altered expression of the cytokine C-X-C chemokine receptor type 4 (Cxcr4), an established regulator of this process.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Cxcr4",
+    "subject_id": "NCBIGene:12767",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal neuronal migration",
+    "object_id": "MP:0006009",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12767",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006009",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0021853",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "agent_type": "text_mining_agent",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "LgDel",
+  "genotype_id": "MGI:3702642",
   "cell_type": "interneuron",
+  "cell_type_id": "CL:0000099",
   "tissue": "cortex",
-  "notes": "Full text unavailable, extracted from abstract"
+  "tissue_id": "UBERON:0000956",
+  "notes": "Full text unavailable, extracted from abstract. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer (taxon NCBITaxon:10090), and EBI OLS4 (MP/CL/UBERON/GO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: NCBIGene:12767 (Cxcr4), MP:0006009 (abnormal neuronal migration), GO:0021853 (cerebral cortex GABAergic interneuron migration), MONDO:0018923 (22q11.2 deletion syndrome), MGI:3702642 (Del(16Dgcr2-Hira)1Rak, LgDel), NCBITaxon:10090 (Mus musculus), CL:0000099 (interneuron), UBERON:0000956 (cerebral cortex)."
 }

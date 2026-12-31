@@ -17,18 +17,43 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19293",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "agent_type": "text_mining_agent",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "LgDel",
+  "genotype_id": "MGI:3702642",
   "cell_type": "parvalbumin-expressing interneuron",
+  "cell_type_id": "CL:4023018",
   "tissue": "cortex",
-  "notes": "Full text unavailable, extracted from abstract"
+  "tissue_id": "UBERON:0000956",
+  "notes": "Full text unavailable, extracted from abstract. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer (taxon NCBITaxon:10090), and EBI OLS4 (MP/CL/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as disrupted distribution of early-generated parvalbumin-expressing cortical interneurons has no exact MP/HP phenotype term. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MGI:3702642 (Del(16Dgcr2-Hira)1Rak, LgDel), NCBIGene:19293 (Pvalb), NCBITaxon:10090 (Mus musculus), CL:4023018 (pvalb GABAergic cortical interneuron), UBERON:0000956 (cerebral cortex)."
 }
