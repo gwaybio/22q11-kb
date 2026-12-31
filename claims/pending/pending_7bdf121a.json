@@ -10,7 +10,23 @@
   "source_date": "2015-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002353",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -23,12 +39,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -38,12 +59,12 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002186",
   "variant": null,
   "pending_id": "7bdf121a",
   "evidence_strength": 2,
   "claim_text": "Fractal analysis of resting-state EEG microstate sequences shows no significant overall between-group difference in Hurst exponents between adolescents with 22q11.2 deletion syndrome (n = 30) and age-matched controls (n = 28), but post-hoc analysis reveals significant within-group differences in Hurst exponents among 22q11.2DS adolescents (p = 0.0005) and schizophrenia patients (p = 0.014) that are absent in controls.",
   "source_quote": "Fractal analysis of the microstates showed no significant group effects between the control adolescents and 22q11DS group as well as between the control adults and schizophrenia patients. However, individual post-hoc analysis provided significant differences of the Hurst exponents within the patients with schizophrenia (p = 0.014) group, as well as within the 22q11DS group (p = 0.0005). The post-hoc analysis did not yield any differences of Hurst exponents within the control groups.",
   "assay": "5-minute eyes-closed resting-state high-density EEG microstate multidimensional random-walk fractal analysis (Hurst exponent MANOVA)",
-  "notes": "Rated evidence_strength 2 (preliminary) because overall between-group MANOVA was non-significant and the perturbation was detected in post-hoc within-group analysis of Hurst exponents across individuals."
+  "notes": "Rated evidence_strength 2 (preliminary) because overall between-group MANOVA was non-significant and the perturbation was detected in post-hoc within-group analysis of Hurst exponents across individuals. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (MONDO/HPO/OBI): MONDO:0018923 (22q11.2 deletion syndrome), HP:0002353 (EEG abnormality), MONDO:0005090 (schizophrenia), NCBITaxon:9606 (Homo sapiens), OBI:0002186 (electroencephalography); claim-only (semantic_triple: null per DESIGN.md A7: null overall between-group MANOVA with exploratory post-hoc within-group Hurst exponent differences). RTX-KG2 TRAPI v1.4 unavailable (HTTP 404)."
 }
