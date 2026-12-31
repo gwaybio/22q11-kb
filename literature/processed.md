@@ -562,3 +562,4 @@
 | Yavich 2007 | 17881525 | 7 | 2026-12-30 | 1727b65a,aa875014,7f62b91b,f1d06784,544170ec,35dcab1c,31bf5b69 |
 | Grozeva 2012 | 22130109 | 1 | 2026-12-30 | 4d46c95f |
 | Simpson 2014 | 24639487 | 12 | 2026-12-30 | pending_4a92ecfe, pending_908043be, pending_036a1c11, pending_34c91d43, pending_a86f8b75, pending_df751871, pending_51c55fa9, pending_0dfbc222, pending_a86ce975, pending_a285b73c, pending_9e80e97f, pending_25a3a819 |
+| Szatkiewicz 2014 | 24776740 | 5 | 2026-12-30 | 5661e812, 40f2bd2e, 12744c6c, e3b80e07, bd8edaac |
