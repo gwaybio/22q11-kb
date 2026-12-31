@@ -604,3 +604,4 @@
 | McKinnell 2008 | 18066051 | 13 | 2026-12-30 | pending_0f505012, pending_6a6a4b29, pending_4caa3f0e, pending_7174597f, pending_b8e78e86, pending_c00a5112, pending_95333030, pending_11b19402, pending_2b9875f3, pending_95eb364f, pending_6ca1b995, pending_e895af6c, pending_2911b6c1 |
 | Takeuchi 2005 | 15843409 | 17 | 2026-12-30 | bba1d899, 9ab3618b, c88f5a37, 97565172, 08d2fc1f, e558b846, 7bf7e878, 07094a52, 6774891c, 30dd7da5, 08ca290f, 52c41e2b, 9992556a, c2fa36db, 94493989, fdd9c102, ba67379d |
 | Kato 2006 | 16484486 | 7 | 2026-12-30 | 284a3dbd, 1a94831c, b26e4ebf, 67387563, 4fb2b4a3, 2755923e, 996a6f3a |
+| Kogo 2007 | 17264116 | 6 | 2026-12-30 | pending_04a04ec2,pending_b2ba2df6,pending_8655373d,pending_7df1bb08,pending_a99c3935,pending_1c1483a8 |
