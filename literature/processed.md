@@ -647,3 +647,4 @@
 | Arion 2015 | 25560755 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Rikhy 2003 | 14668379 | 4 | 2026-12-30 | c0988cda, 332e355a, 02be63fb, fe661e68 |
 | Magnée 2011 | 21998713 | 7 | 2026-12-30 | pending_1687dcbe, pending_b2aa0538, pending_84556c6c, pending_51e3a3c5, pending_08ef57b3, pending_1f55fcc0, pending_bdac747f |
+| Kates WR et al. (2011) J Am Acad Child Adolesc Psychiatry | 21334567 | 7 | 2026-12-30 | pending_3d6bda59, pending_0115419d, pending_edfd5877, pending_1b151d1c, pending_04364a41, pending_ca88509a, pending_e1958d91 |
