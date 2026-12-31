@@ -12,7 +12,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -23,16 +39,24 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "ef86d6d4",
   "claim_text": "Structural and resting-state functional connectivity measures between the anterior and posterior medial default mode network nodes are not significantly correlated in either individuals with 22q11.2 deletion syndrome (n = 41; Spearman p > 0.317) or healthy controls (n = 43; Spearman p > 0.366), nor within children, adolescent, or young adult subgroups (all p > 0.078).",
   "evidence_strength": 3,
   "tissue": "brain",
+  "tissue_id": "UBERON:0000955",
   "assay": "Multimodal 3T DTI probabilistic tractography and resting-state fMRI partial correlation analysis",
+  "assay_id": "OBI:0002985",
   "source_quote": "We used the Spearman correlation coefficient to evaluate the presence of an association between structural and functional connectivity measures between the anterior and the posterior medial nodes of the DMN. There were no significant correlations in both groups (p > 0.366 in controls and p > 0.317 in 22q11DS).",
-  "notes": "Spearman correlation subgroup p-values: children controls p > 0.74, children 22q11DS p > 0.38, adolescent controls p > 0.65, adolescent 22q11DS p > 0.62, adult controls p > 0.078, adult 22q11DS p > 0.56."
+  "notes": "Spearman correlation subgroup p-values: children controls p > 0.74, children 22q11DS p > 0.38, adolescent controls p > 0.65, adolescent 22q11DS p > 0.62, adult controls p > 0.078, adult 22q11DS p > 0.56. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002500 (Abnormal cerebral white matter morphology), HP:0012638 (Abnormal nervous system physiology), NCBITaxon:9606 (Homo sapiens), UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null) per DESIGN.md A7: null statistical correlation between structural and functional DMN connectivity measures. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

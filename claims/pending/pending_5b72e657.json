@@ -12,7 +12,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -23,16 +44,24 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "5b72e657",
   "claim_text": "Among individuals with 22q11.2 deletion syndrome assessed with the Structured Interview of Prodromal Syndromes (n = 33), neither structural nor resting-state functional default mode network connectivity strength correlates with any of the five SIPS positive prodromal psychotic symptom scales (P1-P5; all p > 0.24).",
   "evidence_strength": 2,
   "tissue": "brain",
+  "tissue_id": "UBERON:0000955",
   "assay": "Multimodal 3T DTI probabilistic tractography, resting-state fMRI, and Structured Interview of Prodromal Syndromes (SIPS)",
+  "assay_id": "OBI:0002985",
   "source_quote": "The strength of functional and structural DMN connections was not correlated with any of the five positive symptoms scales of the SIPS in our group of patients with 22q11DS (p > 0.24).",
-  "notes": "Of 41 patients with 22q11.2DS, 6 were too young (<12 years) and 2 had severe cognitive deficits to complete SIPS (n = 33 assessed; 3 had psychotic disorders, 5 met UHR criteria). Authors note low mean symptom intensity and potentially insufficient statistical power; evidence_strength set to 2 accordingly."
+  "notes": "Of 41 patients with 22q11.2DS, 6 were too young (<12 years) and 2 had severe cognitive deficits to complete SIPS (n = 33 assessed; 3 had psychotic disorders, 5 met UHR criteria). Authors note low mean symptom intensity and potentially insufficient statistical power; evidence_strength set to 2 accordingly. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002500 (Abnormal cerebral white matter morphology), HP:0012638 (Abnormal nervous system physiology), HP:0000709 (Psychosis; normalizes to MONDO:0005485, kept as HP Phenotype consistent with C8529/C8556/C8558), NCBITaxon:9606 (Homo sapiens), UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null) per DESIGN.md A7: null within-cohort statistical correlation between DMN connectivity and SIPS positive prodromal psychotic symptom scores. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
