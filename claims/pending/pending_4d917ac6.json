@@ -10,7 +10,18 @@
   "source_year": 2012,
   "source_date": "2012-04-12",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,14 +33,20 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "4d917ac6",
   "claim_text": "Increasing object motion speed from 30 fps to 60 fps does not produce a statistically significant main effect or interaction on multiple object tracking performance in children with 22q11.2 deletion syndrome (n=34) or typically developing peers (n=41) (all Ps > 0.37).",
   "source_quote": "There were no other statistically significant main effects or interactions for OBJECT SPEED, NUMBER OF TARGETS, AGE, or GENDER (all Ps > 0.37).",
   "assay": "Multiple object tracking (MOT) task (30 fps and 60 fps, 1 to 3 targets)",
-  "notes": "Negative result (polarity: negative). Authors note that 60 fps trial duration was shortened to 6 s (vs 10 s for 30 fps) because pilot data showed several children with 22q11.2DS performed below chance at 60 fps for 10 s."
+  "notes": "Negative result (polarity: negative). Authors note that 60 fps trial duration was shortened to 6 s (vs 10 s for 30 fps) because pilot data showed several children with 22q11.2DS performed below chance at 60 fps for 10 s. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a null statistical finding on measured MOT performance. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens)."
 }
