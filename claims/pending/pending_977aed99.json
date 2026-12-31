@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q92908",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +53,7 @@
   "organism": "Homo sapiens",
   "construct": "in vitro-translated human GATA6 protein; biotin-labeled human TBX1 +115/+302 probe",
   "assay": "electrophoretic mobility shift assay (EMSA)",
-  "notes": "Cell-free binding assay using TNT reticulocyte lysate-translated human GATA6 protein and biotin-labeled TBX1 +115/+302 probe containing three candidate GATA binding sites."
+  "notes": "Cell-free binding assay using TNT reticulocyte lysate-translated human GATA6 protein and biotin-labeled TBX1 +115/+302 probe containing three candidate GATA binding sites. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, UniProtKB, Cellosaurus, and EBI OLS4 (CL/UBERON/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7): direct in vitro protein-DNA binding (EMSA) of GATA6 to a TBX1 cis-regulatory DNA probe has no applicable predicate in edge_constraints.yaml (TARGETS is Drug-only).",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0001671"
 }

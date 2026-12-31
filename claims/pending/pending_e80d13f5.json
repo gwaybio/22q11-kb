@@ -8,9 +8,42 @@
   "source_date": "2021-07-31",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "GATA4",
+    "subject_id": "UniProtKB:P43694",
+    "predicate": "ACTIVATES",
+    "object": "TBX1",
+    "object_id": "UniProtKB:O43435",
+    "result_polarity": "negative"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P43694",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O43435",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2626",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0188",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +52,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +72,9 @@
   "cell_type": "myoblast",
   "construct": "pcDNA3.1(+)-GATA4; human TBX1 p-138/+514",
   "assay": "dual-luciferase reporter assay",
-  "notes": "Negative specificity finding (GATA4 and SRF showed no effect on TBX1 -138/+514 luciferase activity, whereas NKX2-5 showed a ~2-fold increase and GATA6 showed a ~6-fold increase). Grounder should set result_polarity: negative."
+  "notes": "Negative specificity finding (GATA4 and SRF showed no effect on TBX1 -138/+514 luciferase activity, whereas NKX2-5 showed a ~2-fold increase and GATA6 showed a ~6-fold increase). Grounder should set result_polarity: negative. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, UniProtKB, Cellosaurus, and EBI OLS4 (CL/UBERON/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: UniProtKB:P43694 (GATA4) ACTIVATES UniProtKB:O43435 (TBX1) [result_polarity: negative].",
+  "organism_id": "NCBITaxon:10090",
+  "cell_line_id": "CVCL_0188",
+  "cell_type_id": "CL:0000056",
+  "assay_id": "OBI:0002082"
 }
