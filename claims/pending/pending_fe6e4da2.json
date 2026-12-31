@@ -16,7 +16,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,12 +36,20 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "cerebral white matter",
+  "tissue_id": "UBERON:0002437",
   "assay": "diffusion tensor imaging",
-  "notes": "Linear regression of mean whole-brain white matter fractional anisotropy against age (7-25 years) in 30 22q11.2DS patients and 30 healthy controls."
+  "assay_id": "OBI:0002985",
+  "notes": "Linear regression of mean whole-brain white matter fractional anisotropy against age (7-25 years) in 30 22q11.2DS patients and 30 healthy controls. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002500 (Abnormal cerebral white matter morphology), NCBITaxon:9606 (Homo sapiens), UBERON:0002437 (cerebral hemisphere white matter), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null, DESIGN.md A7): age-related fractional anisotropy trajectory with null statistical correlation in 22q11.2DS. RTX-KG2 TRAPI check unavailable."
 }

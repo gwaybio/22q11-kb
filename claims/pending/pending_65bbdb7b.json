@@ -14,9 +14,27 @@
   "source_tier": "primary",
   "source_quote": "In the limbic structure, the patients showed a decreased number of fibers in the right rostral anterior cingulate parcel, the left posterior cingulate parcel and the left isthmus cingulate but showed an increased number of fibers in the left parahippocampal parcel.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral white matter morphology",
+    "object_id": "HP:0002500",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,12 +43,20 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "left parahippocampal gyrus",
+  "tissue_id": "UBERON:0002973",
   "assay": "diffusion tensor imaging deterministic streamline tractography",
-  "notes": "Table 1: Left parahippocampal parcel 115.6% absolute, +25.6% relative difference, F(1,58) = 17.666, p = 0.008 (FDR-corrected)."
+  "assay_id": "OBI:0002985",
+  "notes": "Table 1: Left parahippocampal parcel 115.6% absolute, +25.6% relative difference, F(1,58) = 17.666, p = 0.008 (FDR-corrected). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002500 (Abnormal cerebral white matter morphology), NCBITaxon:9606 (Homo sapiens), UBERON:0002973 (parahippocampal gyrus), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 TRAPI check unavailable."
 }
