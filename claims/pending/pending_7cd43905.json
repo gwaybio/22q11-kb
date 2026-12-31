@@ -17,17 +17,38 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "name": "TBX1",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "assay": "PCR and Sanger sequencing",
-  "notes": "Negative finding for TBX1 coding-region mutations in non-deleted 22q11.2DS-suspected patients (n = 31); consistent with Gong et al. 2001 (PMID:11748311).",
+  "assay_id": "OBI:0000626",
+  "notes": "Negative finding for TBX1 coding-region mutations in non-deleted 22q11.2DS-suspected patients (n = 31); consistent with Gong et al. 2001 (PMID:11748311). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and khepri lookup-ids: NCBIGene:6899 (TBX1, NCBITaxon:9606), MONDO:0018923 (22q11.2 deletion syndrome, project anchor); context NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), OBI:0000626 (DNA sequencing). Claim-only (semantic_triple: null per DESIGN.md A7): null coding-region mutation screening finding in a small non-deleted cohort (n = 31) does not negate TBX1 association with 22q11.2DS; RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent).",
   "agent_type": "text_mining_agent",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }
