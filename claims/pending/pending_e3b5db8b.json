@@ -8,22 +8,45 @@
   "source_date": "2014-09-19",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Cognitive impairment",
+    "object_id": "HP:0100543",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +66,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "The groups (22q11DS/HC) did not differ from each other in age (t(53) = 0.28, p = 0.78) or gender (χ2(1) = 0.25, p = 0.62), but IQ difference was greater than two standard deviations between groups (Full-scale IQ: mean (SD): 22q11DS = 75.4(15.3); HC = 104.4(15.8), Table 1).",
   "assay": "Wechsler Abbreviated Scale of Intelligence (WASI, 4-subscale version)",
-  "notes": "Minor discrepancy in paper: Results prose reports Full-scale IQ mean (SD) as 75.4 (15.3) vs 104.4 (15.8) across the full cohort (n=25 vs n=30), whereas Table 1 reports 75.2 (15.0) vs 107.2 (15.6) for the n=23 vs n=27 neuropsychological subsample."
+  "notes": "Minor discrepancy in paper: Results prose reports Full-scale IQ mean (SD) as 75.4 (15.3) vs 104.4 (15.8) across the full cohort (n=25 vs n=30), whereas Table 1 reports 75.2 (15.0) vs 107.2 (15.6) for the n=23 vs n=27 neuropsychological subsample. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens)."
 }

@@ -8,7 +8,23 @@
   "source_date": "2014-09-19",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000570",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +35,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "Following Bonferroni correction, antisaccade error was moderately associated with executive function measures of planning ability, with increased moves on the Tower of London task associated with increased rates of antisaccade error (df = 37, r = 0.447, p = 0.004).",
   "assay": "antisaccade eye-tracking task and Tower of London (ToL) planning task",
-  "notes": "Partial correlation controlling for group membership (22q11DS vs HC); zero-order correlation r=0.630."
+  "notes": "Partial correlation controlling for group membership (22q11DS vs HC); zero-order correlation r=0.630. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a cross-group phenotype-phenotype partial correlation with no applicable predicate in edge_constraints.yaml. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000570 (Abnormal saccadic eye movements), HP:0033051 (Impaired executive functioning), NCBITaxon:9606 (Homo sapiens)."
 }

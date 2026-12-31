@@ -8,22 +8,50 @@
   "source_date": "2014-09-19",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009142",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0060134",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "decreased prepulse inhibition",
+    "object_id": "MP:0009142",
+    "result_polarity": "negative"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +71,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "Both groups showed PPI to the 120-ms pre-pulse interval versus baseline startle response (no pre-pulse presented) in both the passive and active pre-pulse conditions (passive task: t(18) = 2.72, p = 0.014 HC subjects; t(16) = 5.35, p < 0.001 22q11DS subjects; active task: t(18) = 4.30, p < 0.001 HC subjects; t(16) = 2.58, p = 0.02 22q11DS subjects, Table 2).",
   "assay": "orbicularis oculi electromyography (EMG) acoustic startle prepulse inhibition (PPI) paradigm",
-  "notes": "Two-way ANOVA interactions interval x group (F(1,34)=0.045, p>0.05) and condition x group (F(1,34)=0.08, p>0.05) were non-significant. Authors note low overall PPI (floor effects) and older adolescent age may explain why passive PPI group differences reported in younger 22q11DS children (e.g. Sobin et al. 2005, PMID:15930057) were not replicated here."
+  "notes": "Two-way ANOVA interactions interval x group (F(1,34)=0.045, p>0.05) and condition x group (F(1,34)=0.08, p>0.05) were non-significant. Authors note low overall PPI (floor effects) and older adolescent age may explain why passive PPI group differences reported in younger 22q11DS children (e.g. Sobin et al. 2005, PMID:15930057) were not replicated here. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Negative polarity triple captures the non-replication of overall passive PPI deficit (MP:0009142) in 22q11.2DS. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MP:0009142 (decreased prepulse inhibition), GO:0060134 (prepulse inhibition), NCBITaxon:9606 (Homo sapiens)."
 }
