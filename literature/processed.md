@@ -626,3 +626,4 @@
 | Nurk 2022 | 35357919 | 0 | 2026-12-30 | 0 claims |
 | Alemany-Schmidt 2014 | 24689083 | 1 | 2026-12-30 | 80c15d6d |
 | Chaisson 2019 | 30992455 | 0 | 2026-12-30 | out of scope (0 claims) |
+| Dittwald 2013 | 23657883 | 4 | 2026-12-30 | 190cb4de, 6b03d356, ea6aeff5, f36eb095 |
