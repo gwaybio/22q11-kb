@@ -11,9 +11,37 @@
   "source_year": 2008,
   "source_date": "2008-09-11",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Multi-cohort European case-control study (SGENE consortium and phase II replication cohorts; 3,838 schizophrenia and related psychosis cases vs. 39,299 controls tested for the large 22q11.2 VCFS deletion). Carriers identified in Icelandic (n=1), Scottish (n=5), Dutch (n=1), and German (Bonn, n=1) cases; 0 carriers in controls. Statistical test: exact conditional Cochran-Mantel-Haenszel test. Note: the primary focus of Stefansson et al. (2008) is recurrent deletions at 1q21.1, 15q11.2, and 15q13.3 (out of scope for 22q11-kb); only the 22q11.2 VCFS deletion result is extracted.",
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005485",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Multi-cohort European case-control study (SGENE consortium and phase II replication cohorts; 3,838 schizophrenia and related psychosis cases vs. 39,299 controls tested for the large 22q11.2 VCFS deletion). Carriers identified in Icelandic (n=1), Scottish (n=5), Dutch (n=1), and German (Bonn, n=1) cases; 0 carriers in controls. Statistical test: exact conditional Cochran-Mantel-Haenszel test. Note: the primary focus of Stefansson et al. (2008) is recurrent deletions at 1q21.1, 15q11.2, and 15q13.3 (out of scope for 22q11-kb); only the 22q11.2 VCFS deletion result is extracted. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; MONDO/HPO/NCBITaxon): MONDO:0018923 (22q11.2 deletion syndrome / VCFS), HP:0100753 (Schizophrenia), MONDO:0005090 (schizophrenia), MONDO:0005485 (psychotic disorder), NCBITaxon:9606 (Homo sapiens); assay_id left null (multi-platform SNP array CNV analysis). RTX-KG2 TRAPI check unavailable locally (literature.rtx_kg2 module absent).",
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Schizophrenia",
+    "object_id": "HP:0100753",
+    "result_polarity": "positive"
+  },
   "source_quote": "The frequency of the deletions identified here is comparable to the frequency of the velo-cardio-facial syndrome (VCFS) deletion on 22q11, previously shown to associate with schizophrenia24,25. The large VCFS deletion was present in 8 out of 3,838 cases tested (0.2%) (Icelandic (n=1), Scottish (n=5), Dutch (n=1) and German (Bonn, n=1)) but was absent in 39,299 controls (P=4.2×10−5, OR=∞).",
   "bel_notation": null,
   "curation_history": [
@@ -21,10 +49,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "genome-wide SNP array CNV analysis (Illumina HumanHap300/HumanHap550/HumanCNV370, Affymetrix GenomeWide SNP 6.0)"
 }
