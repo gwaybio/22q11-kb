@@ -16,7 +16,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:56551",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000929",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,6 +36,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +49,8 @@
   "tissue": "embryo",
   "genotype": "Trx-2-/- (Txn2 gene-trap clone OST69169)",
   "assay": "histological microscopy",
-  "notes": "Negative morphological finding from histological inspection of 9.5-10.5 dpc embryos, relevant for comparing Trx-2-/- embryos with Txnrd2-/- cardiac phenotypes."
+  "notes": "Negative morphological finding from histological inspection of 9.5-10.5 dpc embryos, relevant for comparing Trx-2-/- embryos with Txnrd2-/- cardiac phenotypes. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090) and UniProtKB (mouse reviewed); RTX-KG2 TRAPI v1.4 returned HTTP 404 (arax.ncats.io) / DNS failure (kg2cploverdb). Claim-only (unaffected developmental processes: primitive heart enlargement, septum formation, limb bud development). Entities: NCBIGene:56551 (Txn2), MP:0000929 (open neural tube); context: NCBITaxon:10090, UBERON:0000922.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000922",
+  "genotype_id": null
 }

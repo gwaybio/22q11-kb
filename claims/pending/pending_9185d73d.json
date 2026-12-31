@@ -16,7 +16,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:56551",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P97493",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,6 +36,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +48,7 @@
   "organism": "Mus musculus",
   "genotype": "Trx-2+/- (Txn2 gene-trap clone OST69169)",
   "assay": "gross phenotypic observation and breeding",
-  "notes": "In Results and Discussion, the authors note that heterozygous Trx-2+/- mice show no gross phenotype at least up to 8 months of age."
+  "notes": "In Results and Discussion, the authors note that heterozygous Trx-2+/- mice show no gross phenotype at least up to 8 months of age. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090) and UniProtKB (mouse reviewed); RTX-KG2 TRAPI v1.4 returned HTTP 404 (arax.ncats.io) / DNS failure (kg2cploverdb). Claim-only (null gross phenotype / normal fertility in heterozygotes). Entities: NCBIGene:56551 / UniProtKB:P97493 (Txn2/Trx-2); context: NCBITaxon:10090.",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": null
 }

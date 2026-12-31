@@ -16,7 +16,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:56551",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,6 +31,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +44,8 @@
   "cell_type": "mouse embryonic fibroblast",
   "genotype": "Trx-2-/- (Txn2 gene-trap clone OST69169)",
   "assay": "primary cell culture viability assay and PCR genotyping",
-  "notes": "Table 1 reports 20 total 9.5-dpc MEF preparations: 4 +/+, 11 +/-, and 5 -/- (all 5 homozygous Trx-2-/- MEF cultures were not viable). Strength 2 because 24-hour death kinetics are cited as data not shown."
+  "notes": "Table 1 reports 20 total 9.5-dpc MEF preparations: 4 +/+, 11 +/-, and 5 -/- (all 5 homozygous Trx-2-/- MEF cultures were not viable). Strength 2 because 24-hour death kinetics are cited as data not shown. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090) and UniProtKB (mouse reviewed); RTX-KG2 TRAPI v1.4 returned HTTP 404 (arax.ncats.io) / DNS failure (kg2cploverdb). Claim-only (in vitro primary MEF viability failure). Entities: NCBIGene:56551 (Txn2); context: NCBITaxon:10090, CL:2000042 (embryonic fibroblast).",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:2000042",
+  "genotype_id": null
 }
