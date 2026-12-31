@@ -15,20 +15,38 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "pulsed-field gel electrophoresis",
-  "notes": "Preliminary physical sizing data reported in Discussion (p. 930); strength 2 for preliminary data.",
+  "assay_id": null,
+  "notes": "Preliminary physical sizing data reported in Discussion (p. 930); strength 2 for preliminary data. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground), HGNC REST API, and EBI OLS4: MONDO:0008564 (DiGeorge syndrome), MONDO:0018923 (22q11.2 deletion syndrome, project anchor); D22S75, D22S66, and D22S259 are anonymous STS/RFLP markers without NCBIGene/HGNC CURIEs. Context: NCBITaxon:9606 (Homo sapiens); assay_id left null (OBI:0001106 is the PFGE device, no exact PFGE assay term). Claim-only (semantic_triple: null per DESIGN.md A7: physical size estimate of chromosomal critical region; RTX-KG2 triple check N/A).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }
