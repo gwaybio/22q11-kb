@@ -8,7 +8,23 @@
   "source_date": "2006-12-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P12644",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21385",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21388",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +54,7 @@
   "tissue": "presumptive retinal pigmented epithelium",
   "assay": "whole mouse embryo culture with BMP4-soaked bead implantation and wholemount RNA in situ hybridisation",
   "source_quote": "Exogenous BMP4 induced ectopic Tbx2 and Tbx5 expression in the proximal optic vesicle, the presumptive RPE (Table 1; Fig. 3A–F). The extension of the normal expression domain is visible in dorsal views of the embryos (Fig. 3A,B). Transverse sections showed Tbx2 and Tbx5 up-regulation in the presumptive RPE that normally does not express the T-box genes, with Tbx2 showing the most marked response (Fig. 3C,D).",
-  "notes": "Table 1 counts for peri-ocular mesenchyme BMP4 beads: E9.5 Tbx5 3/3 (+), Tbx2 2/2 (+); E10.5 Tbx5 3/8 (+), Tbx2 1/4 (+); BSA control beads 0/2 to 0/3 altered."
+  "notes": "Table 1 counts for peri-ocular mesenchyme BMP4 beads: E9.5 Tbx5 3/3 (+), Tbx2 2/2 (+); E10.5 Tbx5 3/8 (+), Tbx2 1/4 (+); BSA control beads 0/2 to 0/3 altered. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (NCBITaxon:10090), UniProtKB Swiss-Prot, and EBI OLS4 (UBERON): UniProtKB:P12644 (human BMP4 protein, recombinant human BMP4 beads), NCBIGene:21385 (mouse Tbx2), NCBIGene:21388 (mouse Tbx5); UBERON:0005424 (presumptive retinal pigmented epithelium); genotype_id null (wild-type CBA/Ca); assay_id null (wholemount RNA ISH lacks exact OBI term). Claim-only (semantic_triple: null, DESIGN.md A7): multi-object ectopic mRNA induction (ACTIVATES requires Protein->Protein/Pathway activity). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0005424"
 }

@@ -8,7 +8,18 @@
   "source_date": "2006-12-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P12644",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0000278",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +49,8 @@
   "tissue": "neural retina",
   "assay": "anti-phospho-histone H3 (pH3) immunohistochemistry",
   "source_quote": "There was a significant overall decrease in the mitotic index (number of pH3-labelled cells as a percentage of total cells) in BMP4-treated compared with contralateral non-treated eyes in cultured embryos (p = 0.005, 2-way ANCOVA, n = 30 sections; Fig. 7A–C). Comparisons of both dorsal and ventral cell counts between eyes showed that the number of pH3-labelled cells were significantly reduced after BMP4 treatment in both the dorsal (p = 0.007; 2-way ANOVA, n = 44 sections) and the ventral (p = 0.018; 2-way ANOVA, n = 44 sections) retina [see Additional File 2A, B]. Non-treated eyes showed a significantly higher level of mitosis (pH3 per mm2) in the ventral retina, compared to the dorsal region (p = 0.013; 2-way ANOVA, n = 19 sections, data not shown), but this difference was abolished in BMP4-treated eyes (p = 0.4, data not shown).",
-  "notes": "Assessed in n = 4 BMP4-treated embryos (3-5 midline sections per eye per embryo)."
+  "notes": "Assessed in n = 4 BMP4-treated embryos (3-5 midline sections per eye per embryo). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, UniProtKB Swiss-Prot, and EBI OLS4 (UBERON, OBI): UniProtKB:P12644 (human BMP4 protein, exogenous BMP4 beads), GO:0000278 (mitotic cell cycle); NCBITaxon:10090 (Mus musculus); UBERON:0003902 (retinal neural layer); OBI:0001986 (immunohistochemistry); genotype_id null (wild-type CBA/Ca). Claim-only (semantic_triple: null, DESIGN.md A7): quantitative proliferation measurement (mitotic index and dorso-ventral proliferation gradient). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0003902",
+  "assay_id": "OBI:0001986"
 }

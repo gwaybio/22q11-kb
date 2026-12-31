@@ -8,7 +8,18 @@
   "source_date": "2006-12-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P12644",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006915",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +49,7 @@
   "tissue": "neural retina",
   "assay": "TUNEL apoptosis assay",
   "source_quote": "No significant differences in apoptosis were detected in the ventral (domain 4-containing) or the central retina between BMP4-treated and control eyes, suggesting that loss of Vax2 expression was not associated with apoptosis (Fig. 7D,E). Instead, more TUNEL-positive cells were found at the vitreal edge in the dorsal retina (domain 1; Fig. 7D,E), close to the source of endogenous BMP4 expression and where BMP4 levels appear highest after exogenous BMP4 addition. In total, 79 TUNEL-positive cells were detected in the dorsal region of BMP4-treated retina compared with 26 in contralateral non-treated eyes (n = 26 sections from 5 embryos; TUNEL-positive cells: p = 0.036 by 2-way ANOVA; TUNEL index: p = 0.04 by ANCOVA; [see Additional File 2C]).",
-  "notes": "Higher-dose BMP4 beads induced widespread apoptosis and tissue ablation throughout the neural retina (Fig. 7G), showing a dosage-sensitive apoptotic response."
+  "notes": "Higher-dose BMP4 beads induced widespread apoptosis and tissue ablation throughout the neural retina (Fig. 7G), showing a dosage-sensitive apoptotic response. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, UniProtKB Swiss-Prot, and EBI OLS4 (UBERON): UniProtKB:P12644 (human BMP4 protein, exogenous BMP4 beads), GO:0006915 (apoptotic process); NCBITaxon:10090 (Mus musculus); UBERON:0003902 (retinal neural layer); genotype_id null (wild-type CBA/Ca); assay_id null (TUNEL apoptosis assay lacks exact OBI term). Claim-only (semantic_triple: null, DESIGN.md A7): region-specific quantitative apoptosis outcome (increased in dorsal retina, unchanged in ventral/central retina). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0003902"
 }
