@@ -8,7 +8,18 @@
   "source_date": "2004-02-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4292",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7625",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +30,22 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "spermatocyte",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000017",
   "tissue": "testis",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000473",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +59,5 @@
   "knowledge_level": "observation",
   "source_quote": "Initial data shows that in the first set of nuclei examined ( n = 12), chromosome 22 had a single MLH1 focus. In 75% of these nuclei the focus was on the distal end of the synaptonemal complex. In 8.3% of nuclei the focus was immediately distal to c87f 9 and in 16.7% of nuclei the focus was between c87f 9 and the centromere.",
   "assay": "fluorescent antibody localization (FAL) and FISH",
-  "notes": "Preliminary spermatocyte immunostaining (anti-MLH1, anti-SCP3, CREST) with sequential FISH (cosmid c87f9 marking ZNF74 and chromosome 22q paint) in n = 12 normal human pachytene nuclei; strength 2 due to small sample size."
+  "notes": "Preliminary spermatocyte immunostaining (anti-MLH1, anti-SCP3, CREST) with sequential FISH (cosmid c87f9 marking ZNF74 and chromosome 22q paint) in n = 12 normal human pachytene nuclei; strength 2 due to small sample size. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and OLS4: NCBIGene:4292 (MLH1; UniProtKB:P40692 normalizes to NCBIGene:4292), NCBIGene:7625 (ZNF74), NCBITaxon:9606 (Homo sapiens), CL:0000017 (spermatocyte), UBERON:0000473 (testis); assay_id left null (combined FAL + FISH). Claim-only (semantic_triple: null, DESIGN.md A7): cytogenetic localization distribution of MLH1 foci relative to ZNF74 on chr22; RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

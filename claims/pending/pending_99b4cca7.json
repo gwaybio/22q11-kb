@@ -8,7 +8,13 @@
   "source_date": "2004-02-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +25,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -33,7 +44,7 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0000435",
   "variant": null,
   "pending_id": "99b4cca7",
   "claim_text": "In three-generation families of probands with de novo 3 Mb 22q11.2 deletions, the transmitted normal chromosome 22 exhibits interchromosomal crossovers in only 2 of 15 informative meioses, consistent with the average genetic distance between flanking markers.",
@@ -43,5 +54,5 @@
   "knowledge_level": "observation",
   "source_quote": "By contrast, when examining exchange events in the normal allele transmitted to these same individuals, we found only two crossovers in 15 informative meioses, consistent with the average genetic distance between the proximal and distal markers ( 10 ).",
   "assay": "microsatellite haplotype reconstruction",
-  "notes": "Internal control comparing the normal chromosome 22 to the deleted chromosome 22 in the same three-generation families; neither exchange on the normal chromosome occurred immediately flanking the deletion endpoints."
+  "notes": "Internal control comparing the normal chromosome 22 to the deleted chromosome 22 in the same three-generation families; neither exchange on the normal chromosome occurred immediately flanking the deletion endpoints. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and OLS4: MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens), OBI:0000435 (genotyping assay). Claim-only (semantic_triple: null, DESIGN.md A7): control meiotic crossover frequency observation; no RTX-KG2 triple applicable."
 }
