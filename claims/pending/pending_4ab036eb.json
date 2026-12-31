@@ -13,12 +13,40 @@
   "source_date": "2012-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Assessed blind to genotype by comparing mean startle amplitude of four 120 dB white noise pulses at the beginning and end of the startle session.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14810",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0011617",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001486",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19293",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Assessed blind to genotype by comparing mean startle amplitude of four 120 dB white noise pulses at the beginning and end of the startle session. Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (taxon NCBITaxon:10090) and EBI OLS4 (MP/CL/UBERON); RTX-KG2 TRAPI module unavailable in environment.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Grin1",
+    "subject_id": "NCBIGene:14810",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal habituation",
+    "object_id": "MP:0011617",
+    "result_polarity": "positive"
+  },
   "source_quote": "Accordingly, we observed a significant reduction in acoustic startle habituation in PV-Cre/NR1f/f mice, supporting the NMDAR-dependent contribution of PV interneurons to learning and memory (Figure 5b and Supplementary Figure 5c).",
   "bel_notation": null,
   "curation_history": [
@@ -26,6 +54,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +66,7 @@
   "organism": "mouse",
   "genotype": "PV-Cre/NR1f/f",
   "cell_type": "parvalbumin interneuron",
-  "assay": "acoustic startle habituation assay"
+  "assay": "acoustic startle habituation assay",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:4023018"
 }

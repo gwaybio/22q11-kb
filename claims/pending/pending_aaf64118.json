@@ -13,12 +13,35 @@
   "source_date": "2012-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Broadband randomly patterned light stimulation also evoked a significant increase in 20-30 Hz and 36-44 Hz activity in controls (P < 0.05) but not in PV-Cre/NR1f/f mice (P > 0.05; source text contains a minor typo 'PV-Cre/NR1/f/f' in that paragraph).",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14810",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004994",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19293",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Broadband randomly patterned light stimulation also evoked a significant increase in 20-30 Hz and 36-44 Hz activity in controls (P < 0.05) but not in PV-Cre/NR1f/f mice (P > 0.05; source text contains a minor typo 'PV-Cre/NR1/f/f' in that paragraph). Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (taxon NCBITaxon:10090) and EBI OLS4 (MP/CL/UBERON); RTX-KG2 TRAPI module unavailable in environment.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Grin1",
+    "subject_id": "NCBIGene:14810",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal brain wave pattern",
+    "object_id": "MP:0004994",
+    "result_polarity": "positive"
+  },
   "source_quote": "Light pulses in the gamma range resulted in significant amplification of relative LFP power at those frequencies in control mice (P<0.01; Figure 2d). Driving FS–PV interneurons lacking NMDAR revealed a specific disruption in the ability of the local network to induce gamma oscillations, resulting in a significantly reduced gamma activity enhancement compared with control mice (Figure 2d).",
   "bel_notation": null,
   "curation_history": [
@@ -26,6 +49,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -35,5 +63,8 @@
   "cell_type": "fast-spiking parvalbumin interneuron",
   "assay": "optogenetic stimulation with in vivo local field potential recording",
   "tissue": "primary somatosensory (barrel) cortex",
-  "construct": "AAV DIO ChR2-mCherry"
+  "construct": "AAV DIO ChR2-mCherry",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:4023018",
+  "tissue_id": "UBERON:0010415"
 }

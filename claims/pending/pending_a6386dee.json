@@ -13,12 +13,35 @@
   "source_date": "2012-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Recorded in male PV-Cre/NR1f/f mice and NR1f/f littermate controls (8-10 weeks old) in a novel empty box.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14810",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004994",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19293",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Recorded in male PV-Cre/NR1f/f mice and NR1f/f littermate controls (8-10 weeks old) in a novel empty box. Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (taxon NCBITaxon:10090) and EBI OLS4 (MP/CL/UBERON); RTX-KG2 TRAPI module unavailable in environment.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Grin1",
+    "subject_id": "NCBIGene:14810",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal brain wave pattern",
+    "object_id": "MP:0004994",
+    "result_polarity": "positive"
+  },
   "source_quote": "During a baseline recording period, PV-Cre/NR1f/f mice exhibited a nonsignificant trend toward elevated spontaneous LFP in the 30–80 Hz gamma range independent of specific behaviors such as grooming or active exploration, compared with control mice (Figure 3b). PV-Cre/NR1f/f mice showed significantly longer mean event durations for spontaneous gamma oscillations compared with control mice (P<0.005) without changes in the number of gamma events (Figure 3c).",
   "bel_notation": null,
   "curation_history": [
@@ -26,6 +49,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +62,8 @@
   "genotype": "PV-Cre/NR1f/f",
   "cell_type": "parvalbumin interneuron",
   "assay": "awake freely moving local field potential recording",
-  "tissue": "somatosensory cortex"
+  "tissue": "somatosensory cortex",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:4023018",
+  "tissue_id": "UBERON:0008930"
 }

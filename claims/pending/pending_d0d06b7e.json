@@ -13,12 +13,45 @@
   "source_date": "2012-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Small sample size (n = 5 per genotype); evidence_strength 3 per rubric for ECO:0000179 validated animal model.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14810",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002062",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001454",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001469",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19293",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Small sample size (n = 5 per genotype); evidence_strength 3 per rubric for ECO:0000179 validated animal model. Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (taxon NCBITaxon:10090) and EBI OLS4 (MP/CL/UBERON); RTX-KG2 TRAPI module unavailable in environment.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Grin1",
+    "subject_id": "NCBIGene:14810",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal associative learning",
+    "object_id": "MP:0002062",
+    "result_polarity": "positive"
+  },
   "source_quote": "PV-Cre/NR1f/f mice exhibited impaired associative learning both in a tone-dependent trial 24 h later (P<0.05, Mann–Whitney test; Figure 5c) and a contextual version of the test (P<0.05, Mann–Whitney test; Figure 5d).",
   "bel_notation": null,
   "curation_history": [
@@ -26,6 +59,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +71,7 @@
   "organism": "mouse",
   "genotype": "PV-Cre/NR1f/f",
   "cell_type": "parvalbumin interneuron",
-  "assay": "cued and contextual fear conditioning"
+  "assay": "cued and contextual fear conditioning",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:4023018"
 }

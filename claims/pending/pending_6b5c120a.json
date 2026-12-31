@@ -13,12 +13,35 @@
   "source_date": "2012-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Both genotypes behaved similarly during 10 days of training prior to variable-delay testing.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14810",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0014370",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19293",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Both genotypes behaved similarly during 10 days of training prior to variable-delay testing. Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (taxon NCBITaxon:10090) and EBI OLS4 (MP/CL/UBERON); RTX-KG2 TRAPI module unavailable in environment.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Grin1",
+    "subject_id": "NCBIGene:14810",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "impaired spatial working memory",
+    "object_id": "MP:0014370",
+    "result_polarity": "positive"
+  },
   "source_quote": "The PV-Cre/NR1f/f mice performed similarly to control mice at 20- and 40-s intratrial intervals (Figure 5h). In contrast, the 1-s intratrial interval revealed a marked difference between genotypes, with PV-Cre/NR1f/f mice remaining at 65% accuracy whereas control mice were significantly better with 82% accuracy (P<0.01; Figure 5h).",
   "bel_notation": null,
   "curation_history": [
@@ -26,6 +49,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +61,7 @@
   "organism": "mouse",
   "genotype": "PV-Cre/NR1f/f",
   "cell_type": "parvalbumin interneuron",
-  "assay": "discrete paired-trial variable-delay T-maze task"
+  "assay": "discrete paired-trial variable-delay T-maze task",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:4023018"
 }
