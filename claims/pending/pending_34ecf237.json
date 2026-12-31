@@ -8,7 +8,23 @@
   "source_year": 2011,
   "source_date": "2011-09-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000175",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,11 +36,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "claim_text": "In a retrospective cohort of Caucasian non-Hispanic individuals with FISH- or CGH-confirmed 22q11.2 deletion syndrome (VCFS; n = 316 in Methods), congenital heart disease is not significantly associated with cleft palate across all analyzed cardiac and palatal anomaly categories (any heart defect vs. any cleft palate: chi-square = 0.049, p = 0.8248).",
   "source_quote": "No significant association was found for congenital heart disease and cleft palate or congenital heart disease and retrognathia (Table 1).",
   "assay": "retrospective chart review with echocardiography/angiography, oral exam plus nasopharyngoscopy, and chi-square or Fisher exact tests",
-  "notes": "Table 1 details any heart defect vs. any cleft palate (n = 314, chi-square = 0.049, p = 0.8248), overt cleft palate (n = 317, p = 0.3059), submucous cleft palate (n = 316, chi-square = 0.713, p = 0.3984), and occult submucous cleft palate (n = 313, chi-square = 0.022, p = 0.8820). Paper cohort size note: Methods state 316 subjects, Discussion states 348, and Table 2 lists up to 330 subjects."
+  "notes": "Table 1 details any heart defect vs. any cleft palate (n = 314, chi-square = 0.049, p = 0.8248), overt cleft palate (n = 317, p = 0.3059), submucous cleft palate (n = 316, chi-square = 0.713, p = 0.3984), and occult submucous cleft palate (n = 313, chi-square = 0.022, p = 0.8820). Paper cohort size note: Methods state 316 subjects, Discussion states 348, and Table 2 lists up to 330 subjects. Grounded 2026-12-30 via SRI Name Resolver, Node Normalizer, and OLS4 (HP/MONDO/NCBITaxon); claim-only (semantic_triple: null) for null phenotype-phenotype statistical association."
 }

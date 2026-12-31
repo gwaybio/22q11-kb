@@ -8,7 +8,23 @@
   "source_year": 2011,
   "source_date": "2011-09-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000278",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,11 +36,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "claim_text": "In a retrospective cohort of Caucasian non-Hispanic individuals with confirmed 22q11.2 deletion syndrome (VCFS; n = 316 in Methods), congenital heart disease is not significantly associated with retrognathia after multiple-comparison adjustment (any heart defect vs. retrognathia: n = 274, chi-square = 2.275, p = 0.1315).",
   "source_quote": "No significant association was found for congenital heart disease and cleft palate or congenital heart disease and retrognathia (Table 1).",
   "assay": "retrospective chart review with echocardiography/angiography, cephalometric/clinical orthodontic evaluation, and chi-square or Fisher exact tests",
-  "notes": "Table 1 reports any heart defect vs. retrognathia (n = 274, chi-square = 2.275, p = 0.1315) and notes a nominal unadjusted association for VSD vs. retrognathia (n = 271, chi-square = 5.042, nominal p = 0.0247) that did not survive multiple-comparison adjustment."
+  "notes": "Table 1 reports any heart defect vs. retrognathia (n = 274, chi-square = 2.275, p = 0.1315) and notes a nominal unadjusted association for VSD vs. retrognathia (n = 271, chi-square = 5.042, nominal p = 0.0247) that did not survive multiple-comparison adjustment. Grounded 2026-12-30 via SRI Name Resolver, Node Normalizer, and OLS4 (HP/MONDO/NCBITaxon); claim-only (semantic_triple: null) for null phenotype-phenotype statistical association."
 }

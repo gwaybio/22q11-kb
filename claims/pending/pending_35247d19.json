@@ -8,7 +8,23 @@
   "source_year": 2011,
   "source_date": "2011-09-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5201016",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000278",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,11 +36,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "claim_text": "In Caucasian non-Hispanic individuals with confirmed 22q11.2 deletion syndrome (VCFS), submucous cleft palate shows a nominal positive association with retrognathia (chi-square = 4.57, nominal p = 0.0325) that does not remain statistically significant after adjusting for multiple comparisons.",
   "source_quote": "In fact, for all categories of associations, no significant positive associations were found with the exception of occult submucous cleft palate and retrognathia (Chi square = 18.959, nominal p= 0.000013) and submucous cleft palate and retrognathia (Chi square = 4.57, nominal p= 0.0325). For overt cleft palate and retrognathia, the Chi square = 0.022 and the p = 0.8821 [23]. After adjusting for the number of comparisons assessed, only the association between occult submucous cleft palate and retrognathia remained significant.",
   "assay": "retrospective chart review with oral exam plus nasopharyngoscopy, cephalometric/clinical orthodontic evaluation, and chi-square test",
-  "notes": "Table 1 reports sample size = 276 (37 with both phenotypes, chi-square = 4.574, nominal p = 0.0325). Evidence strength set to 2 because the association is nominal only and did not survive multiple-testing adjustment."
+  "notes": "Table 1 reports sample size = 276 (37 with both phenotypes, chi-square = 4.574, nominal p = 0.0325). Evidence strength set to 2 because the association is nominal only and did not survive multiple-testing adjustment. Grounded 2026-12-30 via SRI Name Resolver, Node Normalizer, and OLS4 (HP/MONDO/NCBITaxon); claim-only (semantic_triple: null) for non-significant-after-adjustment phenotype-phenotype statistical association."
 }
