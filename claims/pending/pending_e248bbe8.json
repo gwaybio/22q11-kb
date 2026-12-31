@@ -10,7 +10,32 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "name": "Anxiety",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000716",
+      "name": "Depression",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0034434",
+      "name": "Abnormal communication",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +47,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "e248bbe8",
@@ -31,5 +61,6 @@
   "evidence_type": "ECO:0000180",
   "assay": "Behavioral Assessment System for Children, 2nd Edition (BASC-2) maternal parent-report and univariate ANOVA with Fisher's LSD post-hoc comparisons",
   "source_quote": "Similar to previous findings [1, 13], children with higher anxiety and depression also scored higher on scales of hyperactivity and externalizing problems, had poorer functional communication, and reduced ratings of daily life activities.",
-  "notes": "Univariate ANOVA across 22q11.2DS self-report clusters in Section 3.3: Functional Communication F(2,50) = 3.76, p < 0.05, partial eta-squared = 0.13 (Fisher's LSD post-hoc confirmed significant differences between the comorbid group and both low anxiety/depression and moderate anxiety/low depression groups)."
+  "notes": "Univariate ANOVA across 22q11.2DS self-report clusters in Section 3.3: Functional Communication F(2,50) = 3.76, p < 0.05, partial eta-squared = 0.13 (Fisher's LSD post-hoc confirmed significant differences between the comorbid group and both low anxiety/depression and moderate anxiety/low depression groups). | Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer & EBI OLS4 HPO (MONDO:0018923, HP:0000739, HP:0000716, HP:0034434, NCBITaxon:9606). Claim-only (semantic_triple: null): within-cohort subgroup association between comorbid anxiety/depression and measured BASC-2 Functional Communication score.",
+  "organism_id": "NCBITaxon:9606"
 }

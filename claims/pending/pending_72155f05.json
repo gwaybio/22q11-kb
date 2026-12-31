@@ -10,7 +10,26 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "name": "Anxiety",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000716",
+      "name": "Depression",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +41,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "72155f05",
@@ -31,5 +55,6 @@
   "evidence_type": "ECO:0000180",
   "assay": "Multidimensional Anxiety Scale for Children (MASC) and Children's Depression Inventory (CDI) child self-report with k-means and two-step cluster analysis",
   "source_quote": "Based upon child self-reports of anxiety and depression, cluster analyses revealed that children with 22q11.2DS in the present sample can be divided into three subgroups: one without anxiety or depression (n = 25; 37% of sample), one with elevated anxiety but little or no depression (n = 34; 50 % of sample), and one with comorbidity of elevated anxiety and elevated depression (n = 9; 13 % of sample).",
-  "notes": "Three-cluster solution selected by lowest BIC (97.73) among FISH-confirmed 22q11.2DS children (total cohort n = 76; n = 68 with complete child self-report cluster assignment)."
+  "notes": "Three-cluster solution selected by lowest BIC (97.73) among FISH-confirmed 22q11.2DS children (total cohort n = 76; n = 68 with complete child self-report cluster assignment). | Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer & EBI OLS4 HPO (MONDO:0018923, HP:0000739, HP:0000716, NCBITaxon:9606). Claim-only (semantic_triple: null): multi-subgroup cluster prevalence distribution across anxiety and depression. RTX-KG2 TRAPI v1.4 endpoint returned HTTP 404.",
+  "organism_id": "NCBITaxon:9606"
 }

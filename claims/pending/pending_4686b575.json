@@ -10,7 +10,26 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "name": "Anxiety",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000716",
+      "name": "Depression",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +41,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "4686b575",
@@ -31,5 +55,6 @@
   "evidence_type": "ECO:0000180",
   "assay": "Multidimensional Anxiety Scale for Children (MASC) and Children's Depression Inventory (CDI) maternal parent-report with four-cluster k-means analysis",
   "source_quote": "Through cross tabulation, it was confirmed that based on mothers’ perceptions of their child’s anxiety and depression levels, children with 22q11.2DS comprised 67% (n = 22) of the primarily anxiety group, 64% (n = 16) moderate depression/low anxiety, 89% (n = 16) for the comorbid, and 33% (n = 10) fell into the no anxiety/no depression group.",
-  "notes": "Combined sample four-cluster maternal-report solution (22q11.2DS and typically developing controls)."
+  "notes": "Combined sample four-cluster maternal-report solution (22q11.2DS and typically developing controls). | Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer & EBI OLS4 HPO (MONDO:0018923, HP:0000739, HP:0000716, NCBITaxon:9606). Claim-only (semantic_triple: null): maternal-report multi-cluster case-control distribution across anxiety and depression subgroups. RTX-KG2 TRAPI v1.4 endpoint returned HTTP 404.",
+  "organism_id": "NCBITaxon:9606"
 }

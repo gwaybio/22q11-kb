@@ -10,7 +10,32 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "name": "Anxiety",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000716",
+      "name": "Depression",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "name": "Cognitive impairment",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +47,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "501b758b",
@@ -31,5 +61,6 @@
   "evidence_type": "ECO:0000180",
   "assay": "Standardized intelligence testing (full-scale, verbal, performance IQ, and processing speed) analyzed by MANOVA across anxiety/depression clusters",
   "source_quote": "Finally, multivariate analysis of variance (MANOVA) revealed no statistically significant differences across cluster groups on measures of full-scale (p =.40), verbal (p = .78), and performance intelligence (p = .35) or processing speed (p = .22).",
-  "notes": "Null finding corroborating that elevated anxiety/depression comorbidity rather than global intelligence predicts behavioral and functional impairments in children with 22q11.2DS."
+  "notes": "Null finding corroborating that elevated anxiety/depression comorbidity rather than global intelligence predicts behavioral and functional impairments in children with 22q11.2DS. | Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer & EBI OLS4 HPO (MONDO:0018923, HP:0000739, HP:0000716, HP:0100543, NCBITaxon:9606). Claim-only (semantic_triple: null): null statistical finding across symptom clusters on measured IQ and processing speed.",
+  "organism_id": "NCBITaxon:9606"
 }
