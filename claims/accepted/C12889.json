@@ -1,16 +1,21 @@
 {
-  "claim_id": null,
+  "claim_id": "C12889",
   "resurrected_from": null,
   "source_pmid": "PMID:17881525",
   "source_doi": "DOI:10.1523/JNEUROSCI.0665-07.2007",
   "source_title": "Site-specific role of catechol-O-methyltransferase in dopamine overflow within prefrontal cortex and dorsal striatum.",
   "source_year": 2007,
   "source_date": "2007-09-19",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Gene",
       "identifier": "NCBIGene:12846",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0020876",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -32,7 +37,14 @@
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Comt",
+    "subject_id": "NCBIGene:12846",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "increased nervous system dopamine level",
+    "object_id": "MP:0020876",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "bel_notation": null,
   "curation_history": [
@@ -45,22 +57,27 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "mouse",
   "genotype": "Comt-/- (COMT KO, C57BL/6J backcrossed 4 generations from 129Sv/C57BL/6J) vs wild-type littermates",
   "assay": "in vivo constant potential amperometry (CPA) and fast cyclic voltammetry (FCV)",
-  "pending_id": "f1d06784",
-  "claim_text": "In 7- to 9-month-old male COMT knock-out mice (n = 7 per group), peak evoked extracellular dopamine release in the caudate nucleus (dorsal striatum) does not differ significantly from wild-type mice across increasing medial forebrain bundle stimulation lengths (0.2-2 s at 50 Hz; F(1) = 0.61, p < 0.5) or frequencies (10-60 Hz).",
+  "pending_id": null,
+  "claim_text": "In 7- to 9-month-old male COMT knock-out mice (n = 7 per group), peak evoked extracellular dopamine release in the prefrontal cortex across increasing medial forebrain bundle stimulation lengths (0.2-2 s at 50 Hz) is 20-25% higher than in wild-type mice (MANOVA F(1) = 8.86, p < 0.005).",
   "claim_type": "molecular_function",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
-  "tissue": "caudate nucleus",
-  "source_quote": "No such differences between genotypes were observed in the caudate nucleus ( Fig. 2 a ) ( F (1) = 0.61; p < 0.5).",
-  "notes": "Negative result for peak evoked dopamine release in caudate nucleus across stimulation lengths (Fig. 2a) and frequencies (Fig. 2c) in n = 7 male mice per group. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090) and MGI (MGI:2178542 Comt<tm1Kara>); RTX-KG2 check N/A. Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding in caudate nucleus.",
+  "tissue": "prefrontal cortex",
+  "source_quote": "COMT KO mice demonstrated a small (20\u201325%) but consistent increase in dopamine release in response to stimulation of increasing length in the prefrontal cortex in comparison with WT mice ( Fig. 2 b ) ( F (1) = 8.86; p < 0.005).",
+  "notes": "Peak dopamine overflow measured in prefrontal cortex in response to 0.2-2 s of 50 Hz MFB stimulation (n = 7 male mice per group; Fig. 2b). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090), EBI OLS4 (MP:0020876), and MGI (MGI:2178542 Comt<tm1Kara>); RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "organism_id": "NCBITaxon:10090",
   "genotype_id": "MGI:2178542",
-  "tissue_id": "UBERON:0001873"
+  "tissue_id": "UBERON:0000451"
 }
