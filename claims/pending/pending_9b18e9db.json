@@ -14,23 +14,49 @@
   "source_tier": "primary",
   "source_quote": "Brain MRI at age 8 years revealed multiple nodules of heterotopic grey matter lining the bodies of the lateral ventricles and the temporal horns (fig. 1k). FISH analysis showed a deletion at 22q11 which was confirmed to be ∼3 Mb in extent by qPCR.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Periventricular nodular heterotopia",
+    "object_id": "HP:0032388",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0032388",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "brain",
+  "tissue_id": "UBERON:0000955",
   "assay": "brain MRI",
-  "notes": "Patient 3 (male): FISH with Tuple1 probe and parental FISH confirmed a de novo ~3-Mb 22q11 deletion; karyotype was normal and FLNA point mutation screening was negative. Table 1 classifies the periventricular heterotopia distribution as bilateral. Additional clinical features included relative short stature, cupped ears, submucosal cleft palate, long tapered fingers, and generalised joint hypermobility, with no congenital heart defect.",
+  "assay_id": "OBI:0002985",
+  "notes": "Patient 3 (male): FISH with Tuple1 probe and parental FISH confirmed a de novo ~3-Mb 22q11 deletion; karyotype was normal and FLNA point mutation screening was negative. Table 1 classifies the periventricular heterotopia distribution as bilateral. Additional clinical features included relative short stature, cupped ears, submucosal cleft palate, long tapered fingers, and generalised joint hypermobility, with no congenital heart defect. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO/UBERON/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0032388 (Periventricular nodular heterotopia); context: NCBITaxon:9606, UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }

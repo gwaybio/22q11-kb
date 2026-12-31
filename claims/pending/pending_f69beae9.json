@@ -16,21 +16,45 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001875",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001876",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "bone marrow",
+  "tissue_id": "UBERON:0002371",
   "assay": "bone marrow examination",
-  "notes": "Patient 2 (female) with de novo ~3-Mb 22q11 deletion (rs418623 to rs140390) confirmed by Affymetrix 250k NspI array and qPCR, and symmetrical bilateral periventricular heterotopia.",
+  "assay_id": null,
+  "notes": "Patient 2 (female) with de novo ~3-Mb 22q11 deletion (rs418623 to rs140390) confirmed by Affymetrix 250k NspI array and qPCR, and symmetrical bilateral periventricular heterotopia. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Claim-only (semantic_triple: null per DESIGN.md A7): multi-phenotype transient clinical course (febrile neutropenia and pancytopenia with normal bone marrow morphology and spontaneous hematological recovery). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001875 (Decreased total neutrophil count / neutropenia), HP:0001876 (Pancytopenia); context: NCBITaxon:9606, UBERON:0002371 (bone marrow), assay_id left null (no exact OBI term for bone marrow examination).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }

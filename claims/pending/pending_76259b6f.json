@@ -14,23 +14,54 @@
   "source_tier": "primary",
   "source_quote": "During pregnancy a mega cisterna magna was identified, leading to an MRI scan after birth. The scan revealed symmetrical bilateral PH lining the lateral ventricles, especially the ventricular bodies, with limited extension into the frontal horns (fig. 1j).",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Periventricular heterotopia",
+    "object_id": "HP:0007165",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007165",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002280",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "brain",
+  "tissue_id": "UBERON:0000955",
   "assay": "brain MRI",
-  "notes": "Patient 2 (female): Affymetrix 250k NspI array and qPCR confirmed a conventional de novo ~3-Mb 22q11 deletion extending from rs418623 to rs140390. Karyotype was normal and FLNA point mutation screening was negative. Epileptic seizures had not been observed; mild global developmental delay and joint hypermobility were present.",
+  "assay_id": "OBI:0002985",
+  "notes": "Patient 2 (female): Affymetrix 250k NspI array and qPCR confirmed a conventional de novo ~3-Mb 22q11 deletion extending from rs418623 to rs140390. Karyotype was normal and FLNA point mutation screening was negative. Epileptic seizures had not been observed; mild global developmental delay and joint hypermobility were present. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO/UBERON/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0007165 (Periventricular heterotopia); co-occurring phenotype HP:0002280 (Enlarged cisterna magna / mega cisterna magna) in related_nodes; context: NCBITaxon:9606, UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }
