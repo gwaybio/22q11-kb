@@ -8,9 +8,47 @@
   "source_date": "2012-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Depression",
+    "object_id": "HP:0000716",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000716",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002050",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002009",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0001442",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100754",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +57,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-31",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +86,5 @@
   "knowledge_level": "observation",
   "assay": "Diagnostic Interview for Genetics Studies (DIGS)",
   "source_quote": "Eight participants met criteria for depression (major depressive disorder either single episode (n=2) or recurrent (n=3), depressive disorder, NOS (n=2), and dysthymia (n=1)). None met criteria for mania or hypomania.",
-  "notes": "Of 21 22q11.2DS participants (age 8-32y, mean 14.9y), 1 did not complete the diagnostic interview; 8/21 (38% as reported in abstract) met criteria for depressive disorders."
+  "notes": "Of 21 22q11.2DS participants (age 8-32y, mean 14.9y), 1 did not complete the diagnostic interview; 8/21 (38% as reported in abstract) met criteria for depressive disorders. Grounded 2026-12-31 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000716 (Depression), MONDO:0002050 (depressive disorder), MONDO:0002009 (major depressive disorder), MONDO:0001442 (dysthymic disorder), HP:0100754 (Mania), NCBITaxon:9606 (Homo sapiens)."
 }
