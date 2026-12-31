@@ -14,9 +14,32 @@
   "source_tier": "primary",
   "source_quote": "Finally, we show that Tbx1 in the mesoderm is required to sustain cell proliferation.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "TBX1",
+    "subject_id": "UniProtKB:P70323",
+    "predicate": "ACTIVATES",
+    "object": "cell population proliferation",
+    "object_id": "GO:0008283",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P70323",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0008283",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,11 +48,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "tissue": "mesoderm",
-  "notes": "Full text unavailable, extracted from abstract."
+  "tissue_id": "UBERON:0000926",
+  "notes": "Full text unavailable, extracted from abstract. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090) and UniProtKB: UniProtKB:P70323 (mouse TBX1 protein), NCBIGene:21380 (Tbx1), GO:0008283 (cell population proliferation); context NCBITaxon:10090, UBERON:0000926 (mesoderm). Triple: UniProtKB:P70323 ACTIVATES GO:0008283 (mesodermal TBX1 required to sustain cell proliferation). RTX-KG2 helper unavailable locally (No module named 'literature.rtx_kg2')."
 }
