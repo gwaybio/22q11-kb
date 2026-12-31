@@ -13,12 +13,30 @@
   "source_date": "1997-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Single-patient clinical observation (patient NA, II.2 in Family A). Family A was ascertained because three children had congenital heart defects; sib II.3 died of complex CHD with no DNA available, and sib II.1 had cardiomyopathy.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001629",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Single-patient clinical observation (patient NA, II.2 in Family A). Family A was ascertained because three children had congenital heart defects; sib II.3 died of complex CHD with no DNA available, and sib II.1 had cardiomyopathy. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:9606) and EBI OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0001629 (Ventricular septal defect) [result_polarity: positive]; context NCBITaxon:9606 (Homo sapiens), assay_id left null for general clinical examination. RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Ventricular septal defect",
+    "object_id": "HP:0001629",
+    "result_polarity": "positive"
+  },
   "source_quote": "Patient NA (II.2) had normal limbs and, at birth, a ventricular septal defect that did not require surgical intervention and closed spontaneously.",
   "bel_notation": null,
   "curation_history": [
@@ -26,10 +44,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "assay": "clinical examination"
+  "organism_id": "NCBITaxon:9606",
+  "assay": "clinical examination",
+  "assay_id": null
 }

@@ -13,8 +13,19 @@
   "source_date": "1997-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Single-patient clinical observation (patient NA, II.2). Immune studies and parathyroid-function studies were not performed, though there was only a history of typical childhood infections and no documented hypocalcemia.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008644",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Single-patient clinical observation (patient NA, II.2). Immune studies and parathyroid-function studies were not performed, though there was only a history of typical childhood infections and no documented hypocalcemia. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome, project anchor), MONDO:0008644 (velocardiofacial syndrome), NCBITaxon:9606 (Homo sapiens), assay_id left null for general clinical examination. Claim-only (semantic_triple: null per DESIGN.md A7): composite clinical description reporting absence of multiple classic VCFS craniofacial, palatal, speech, and neurobehavioral features; RTX-KG2 triple check N/A.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,10 +37,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "assay": "clinical examination"
+  "organism_id": "NCBITaxon:9606",
+  "assay": "clinical examination",
+  "assay_id": null
 }
