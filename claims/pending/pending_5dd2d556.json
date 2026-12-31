@@ -8,7 +8,13 @@
   "source_date": "2006-03-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +26,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "5dd2d556",
@@ -29,7 +40,8 @@
   "evidence_type": "ECO:0000044",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "RepeatMasker and BLASTn repeat-element alignment analysis (minimum alignment length 200 bp)",
   "source_quote": "When the SSBR was compared with different repeat sequences considering a minimum alignment length of 200, the SSBR aligned with SINE/Alu elements 91% of the time and only 7% and 2% of time with LINE/L1 (LINE-1) and LTR (long terminal repeats)/MaLR (mammalian apparent LTR-retrotransposon) sequences respectively (Table 2). The SSBR sequence did not show any similarity to other simple or medium reiteration sequence (MER) type repeats.",
-  "notes": "Table 2 total hit counts (>=200 bp): 198 SINE/Alu, 15 LINE, 5 LTR/MaLR, 0 simple repeats, 0 DNA/MER1_type."
+  "notes": "Table 2 total hit counts (>=200 bp): 198 SINE/Alu, 15 LINE, 5 LTR/MaLR, 0 simple repeats, 0 DNA/MER1_type. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome); context NCBITaxon:9606 (Homo sapiens); composite computational assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7: quantitative repeat-element alignment breakdown across SINE/Alu, LINE/L1, and LTR/MaLR classes; RTX-KG2 check N/A)."
 }

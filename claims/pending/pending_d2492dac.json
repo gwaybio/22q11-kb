@@ -8,7 +8,33 @@
   "source_date": "2006-03-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000220",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5201016",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005344",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +46,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "d2492dac",
@@ -29,7 +60,8 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "nasal endoscopy and 2D echocardiogram",
   "source_quote": "Velopharyngeal insufficiency and a submucous cleft palate were identified by nasal endoscopy and as a result the patient underwent pharyngoplasty. Carotid arteries were noted to be medially deviated, however a 2D echocardiogram showed no evidence of a congenital heart defect.",
-  "notes": "Single male patient (assessed at age 18); also had infantile nasopharyngeal reflux, speech delay by age 3, borderline low serum calcium, limited thumb flexion, brisk deep tendon reflexes with unsustained ankle clonus. Maternal 22q FISH was normal; father was unavailable for testing."
+  "notes": "Single male patient (assessed at age 18); also had infantile nasopharyngeal reflux, speech delay by age 3, borderline low serum calcium, limited thumb flexion, brisk deep tendon reflexes with unsustained ankle clonus. Maternal 22q FISH was normal; father was unavailable for testing. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000220 (Velopharyngeal insufficiency), HP:5201016 (Submucous cleft palate), HP:0005344 (Abnormal carotid artery morphology), HP:0001627 (Abnormal heart morphology / congenital heart defect, matching repo corpus); context NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7: multi-phenotype single-patient clinical presentation combining three positive phenotypes and absent CHD; RTX-KG2 check unavailable, literature.rtx_kg2 module absent)."
 }
