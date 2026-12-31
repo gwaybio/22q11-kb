@@ -8,27 +8,55 @@
   "source_date": "2008-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P10417",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0097193",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:27801",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Bcl-2",
+    "subject_id": "UniProtKB:P10417",
+    "predicate": "INHIBITS",
+    "object": "intrinsic apoptotic signaling pathway",
+    "object_id": "GO:0097193",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "organism_id": null,
-  "cell_line_id": null,
+  "organism_id": "NCBITaxon:10090",
+  "cell_line_id": "CVCL_0594",
   "cell_type_id": null,
   "tissue_id": null,
   "genotype_id": null,
-  "assay_id": null,
+  "assay_id": "OBI:0003769",
   "variant": null,
   "pending_id": "54d5a24f",
   "claim_text": "In mouse NIH-3T3 cells, co-expression of the anti-apoptotic mitochondrial protein Bcl-2 rescues Zdhhc8 overexpression-induced cell death following high-dose doxycycline treatment, reducing the proportion of dead cells from 44.5% to approximately 2.5%.",
@@ -43,5 +71,5 @@
   "genotype": null,
   "construct": "pTRE-Tight HA-Zdhhc8 and Flag-Bcl2-IRES-Hygromycin",
   "assay": "propidium iodide live cell death assay",
-  "notes": "Indicates that Zdhhc8 overexpression engages the mitochondrial apoptotic pathway."
+  "notes": "Indicates that Zdhhc8 overexpression engages the mitochondrial apoptotic pathway. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090) and OLS4."
 }
