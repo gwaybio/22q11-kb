@@ -8,7 +8,33 @@
   "source_date": "2012-02-03",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14056",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18508",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20471",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18091",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +45,22 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "embryonic heart",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000948",
   "genotype": "Ezh2fl/fl::Nkx2-5Cre/+",
   "genotype_id": null,
   "construct": null,
@@ -43,5 +74,5 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
   "source_quote": "Pax6, a transcriptional regulator of eye, brain, spinal cord, and pancreas development21, was upregulated 49-fold in Ezh2NK mutant heart. Six1, a homeodomain transcription factor expressed in key progenitor populations including second heart field and downregulated in most differentiated tissues including cardiomyocytes22, was upregulated 17-fold in Ezh2NK mutant heart. Isl1, an essential regulator of cardiac progenitor differentiation whose expression is normally downregulated in differentiated cardiomyocytes23, was upregulated 7.5-fold.",
-  "notes": "Relevant to 22q11.2DS cardiac biology via second heart field regulators Six1 (Tbx1-Six1/Eya1-Fgf8 pathway) and Isl1."
+  "notes": "Relevant to 22q11.2DS cardiac biology via second heart field regulators Six1 (Tbx1-Six1/Eya1-Fgf8 pathway) and Isl1. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (NCBITaxon:10090 for mouse genes); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7: multi-gene transcriptional upregulation (Pax6, Six1, Isl1) upon Ezh2 conditional KO. Entities: NCBIGene:14056 (Ezh2), NCBIGene:18508 (Pax6), NCBIGene:20471 (Six1), NCBIGene:16392 (Isl1), NCBIGene:18091 (Nkx2-5), NCBITaxon:10090, UBERON:0000948 (heart)."
 }

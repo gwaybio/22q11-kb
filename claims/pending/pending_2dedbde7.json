@@ -8,28 +8,55 @@
   "source_date": "2012-02-03",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14056",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0011395",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18091",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Ezh2",
+    "subject_id": "NCBIGene:14056",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "decreased fetal cardiomyocyte proliferation",
+    "object_id": "MP:0011395"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "cardiomyocyte",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000746",
   "tissue": "E16.5 embryonic heart",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000948",
   "genotype": "Ezh2fl/fl::Nkx2-5Cre/+",
   "genotype_id": null,
   "construct": null,
@@ -43,5 +70,5 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "source_quote": "Loss of EZH2 caused more than two fold reduction in the fraction of pH3+ cardiomyocytes (P<0.05; Fig. 3A-B). In contrast, we did not detect significant cardiomyocyte apoptosis by TUNEL staining in control or mutant heart (Fig. 3C).",
-  "notes": "Demonstrates that compact myocardial hypoplasia in Ezh2NK is driven by decreased cardiomyocyte proliferation rather than apoptosis."
+  "notes": "Demonstrates that compact myocardial hypoplasia in Ezh2NK is driven by decreased cardiomyocyte proliferation rather than apoptosis. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (NCBITaxon:10090 for mouse genes); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: NCBIGene:14056 (Ezh2) GENE_ASSOCIATED_WITH_CONDITION MP:0011395 (decreased fetal cardiomyocyte proliferation). Additional entities: NCBIGene:18091 (Nkx2-5), NCBITaxon:10090 (Mus musculus), CL:0000746 (cardiac muscle cell), UBERON:0000948 (heart)."
 }

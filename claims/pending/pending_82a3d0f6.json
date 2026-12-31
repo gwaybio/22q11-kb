@@ -8,28 +8,75 @@
   "source_date": "2012-02-03",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14056",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002070",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000280",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0014519",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002081",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18091",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Ezh2",
+    "subject_id": "NCBIGene:14056",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "congenital heart disease",
+    "object_id": "MONDO:0005453"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "embryonic heart",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000948",
   "genotype": "Ezh2fl/fl::Nkx2-5Cre/+",
   "genotype_id": null,
   "construct": null,
@@ -43,5 +90,5 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
   "source_quote": "Ezh2NK embryos were present at the expected Mendelian ratio at E16.5, but the vast majority died perinatally so that only 2% of pups at weaning had the mutant genotype (Fig. 1F). The mutant hearts had four chambers, four valves, and normal inflow and outflow tract alignment. The ventricular septa were abnormal and exhibited both muscular and membranous septal defects (Fig. 1G). The compact myocardium (free wall) of both ventricles was hypoplastic, with the right ventricle (RV) more severely affected than the left ventricle (LV). Trabeculation of both ventricles was increased.",
-  "notes": "Right atria were also markedly dilated and some mutant hearts had atrial septal defects (Fig. 1G-I)."
+  "notes": "Right atria were also markedly dilated and some mutant hearts had atrial septal defects (Fig. 1G-I). Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (NCBITaxon:10090 for mouse genes); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: NCBIGene:14056 (Ezh2) GENE_ASSOCIATED_WITH_CONDITION MONDO:0005453 (congenital heart disease). Additional entities: MONDO:0002070 (ventricular septal defect), MP:0000280 (thin ventricular wall), MP:0014519 (myocardial ventricular hypertrabeculation), MP:0002081 (perinatal lethality), NCBIGene:18091 (Nkx2-5), NCBITaxon:10090 (Mus musculus), UBERON:0000948 (heart)."
 }

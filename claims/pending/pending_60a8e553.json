@@ -8,7 +8,28 @@
   "source_date": "2012-02-03",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14056",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:330953",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17898",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12154",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +40,22 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "embryonic heart ventricle",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002082",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +69,5 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
   "source_quote": "EZH2 and H3K27me3 were moderately enriched at the Hcn4 promoter of wild-type ventricles (Fig. 4F). However, neither was enriched at Mlc2a or Bmp10 promoters (Fig. 4F). Thus EZH2 directly represses some markers of regionalized cardiac gene expression, while its regulation of other such markers was either indirect or occurred through a mechanism other than H3K27me3 deposition.",
-  "notes": "Distinguishes direct versus indirect PRC2 targets among regionalized cardiac markers."
+  "notes": "Distinguishes direct versus indirect PRC2 targets among regionalized cardiac markers. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (NCBITaxon:10090 for mouse genes); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7: comparative ChIP-qPCR promoter occupancy distinguishing direct (Hcn4) vs indirect (Myl7, Bmp10) EZH2 targets. Entities: NCBIGene:14056 (Ezh2), NCBIGene:330953 (Hcn4), NCBIGene:17898 (Myl7), NCBIGene:12154 (Bmp10), NCBITaxon:10090, UBERON:0002082 (cardiac ventricle)."
 }

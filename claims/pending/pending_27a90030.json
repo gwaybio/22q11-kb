@@ -8,7 +8,18 @@
   "source_date": "2012-02-03",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14056",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18091",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +30,22 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "E12.5 heart ventricle apex",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002082",
   "genotype": "Ezh2fl/fl::Nkx2-5Cre/+",
   "genotype_id": null,
   "construct": null,
@@ -42,6 +58,6 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
-  "source_quote": "There were 52 genes that were both differentially expressed downstream of EZH2 loss of function and bound by H3K27me3 and EZH2. All 52 of these genes were upregulated in EZH2 loss of function (Fisher’s exact P < 0.0001), as expected for genes directly regulated by EZH2 through establishment of repressive H3K27me3 marks (Fig. 5A and Online Table V). These 52 EZH2-repressed genes were enriched 14-fold for transcriptional regulators (P = 3.9 × 10−9; green arrowheads Fig. 5B) and functional annotations related to gland, limb, forebrain, ear, and heart development (Online Table V).",
-  "notes": "GEO accession GSE29997; 511 total DE genes (FDR < 0.01, >50% FC) and 697 EZH2+H3K27me3 co-occupied promoters."
+  "source_quote": "There were 52 genes that were both differentially expressed downstream of EZH2 loss of function and bound by H3K27me3 and EZH2. All 52 of these genes were upregulated in EZH2 loss of function (Fisher\u2019s exact P < 0.0001), as expected for genes directly regulated by EZH2 through establishment of repressive H3K27me3 marks (Fig. 5A and Online Table V). These 52 EZH2-repressed genes were enriched 14-fold for transcriptional regulators (P = 3.9 \u00d7 10\u22129; green arrowheads Fig. 5B) and functional annotations related to gland, limb, forebrain, ear, and heart development (Online Table V).",
+  "notes": "GEO accession GSE29997; 511 total DE genes (FDR < 0.01, >50% FC) and 697 EZH2+H3K27me3 co-occupied promoters. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (NCBITaxon:10090 for mouse genes); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7: genome-wide RNA-seq/ChIP-seq summary statistic across 52 EZH2/H3K27me3 co-occupied upregulated genes. Entities: NCBIGene:14056 (Ezh2), NCBIGene:18091 (Nkx2-5), NCBITaxon:10090, UBERON:0002082 (cardiac ventricle)."
 }

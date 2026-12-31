@@ -8,28 +8,60 @@
   "source_date": "2012-02-03",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13626",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002081",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000280",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21956",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Eed",
+    "subject_id": "NCBIGene:13626",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "perinatal lethality",
+    "object_id": "MP:0002081"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "fetal cardiomyocyte",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000746",
   "tissue": "embryonic heart",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000948",
   "genotype": "Eedfl/fl::Tg(TNT-Cre)",
   "genotype_id": null,
   "construct": null,
@@ -43,5 +75,5 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "source_quote": "In crosses between Eedfl/+:: Tg(TNT-Cre) and Eedfl/fl parents, at birth only 11% of progeny had the Eedfl/fl::Tg(TNT-Cre) mutant genotype (abbreviated EedTNT), and most mutants died by postnatal day 3, so that only 2% survived to weaning (Fig. 7A). These data indicated that EedTNT mutants had perinatal lethal heart defects. Histological sections of late gestation embryo hearts showed that the mutant compact myocardium was dramatically thinned (Fig. 7B). By morphometric analysis, the mutant compact myocardium thickness was reduced to 32% that of control myocardium (P<0.005, n=4; Fig. 7C). Unlike Ezh2NK mutants, EedTNT mutants had intact atrial and ventricular septae.",
-  "notes": "Demonstrates an ongoing requirement for PRC2 in differentiated fetal cardiomyocytes; pH3+ cardiomyocyte proliferation was also strongly reduced (Fig. 7D-E)."
+  "notes": "Demonstrates an ongoing requirement for PRC2 in differentiated fetal cardiomyocytes; pH3+ cardiomyocyte proliferation was also strongly reduced (Fig. 7D-E). Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (NCBITaxon:10090 for mouse genes); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: NCBIGene:13626 (Eed) GENE_ASSOCIATED_WITH_CONDITION MP:0002081 (perinatal lethality). Additional entities: MP:0000280 (thin ventricular wall), NCBIGene:21956 (Tnnt2), NCBITaxon:10090 (Mus musculus), CL:0000746 (cardiac muscle cell), UBERON:0000948 (heart)."
 }
