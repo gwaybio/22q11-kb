@@ -8,11 +8,28 @@
   "source_date": "2013-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0034396",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "hippocampal malrotation",
+    "object_id": "HP:0034396"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +37,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "56af6330",
@@ -30,7 +52,10 @@
   "knowledge_level": "statistical_association",
   "source_quote": "Using the same criteria in our cohort, HIMAL was observed in six of ten patients (60%) without seizures or malformations of cortical development and good quality MRI (6 out of 10 versus 0 out of 497, Fisher’s exact p < 0.001).",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "hippocampus",
+  "tissue_id": "UBERON:0002421",
   "assay": "3 Tesla MRI",
-  "notes": "External historical control group from Gamss et al. 2009 (PMID:19541778, 0/497 non-seizure controls meeting all four Barsi criteria). No internal healthy control group was scanned in this study."
+  "assay_id": "OBI:0002985",
+  "notes": "External historical control group from Gamss et al. 2009 (PMID:19541778, 0/497 non-seizure controls meeting all four Barsi criteria). No internal healthy control group was scanned in this study. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0034396 (Hippocampal malrotation); context NCBITaxon:9606 (Homo sapiens), UBERON:0002421 (hippocampal formation), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

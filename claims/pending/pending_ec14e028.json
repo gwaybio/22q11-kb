@@ -8,11 +8,28 @@
   "source_date": "2013-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0034396",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "hippocampal malrotation",
+    "object_id": "HP:0034396"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +37,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "ec14e028",
@@ -30,7 +52,10 @@
   "knowledge_level": "observation",
   "source_quote": "However, in addition to the abnormalities previously described in the literature, we found HIMAL in nine (64%) of the 14 patients with 22q11DS and good quality imaging (Figure 1).",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "hippocampus",
+  "tissue_id": "UBERON:0002421",
   "assay": "3 Tesla MRI",
-  "notes": "19 consecutive adult 22q11.2DS patients (age 19-58, mean 30.5 y; 8F/11M) from a neuropsychiatry-enriched cohort underwent 3T MRI with a dedicated seizure protocol; 14 had sufficient image quality (5 moved or were claustrophobic). FISH confirmed 22q11.2 microdeletion and genome-wide microarray excluded other pathogenic CNVs. HIMAL required all 4 Barsi criteria."
+  "assay_id": "OBI:0002985",
+  "notes": "19 consecutive adult 22q11.2DS patients (age 19-58, mean 30.5 y; 8F/11M) from a neuropsychiatry-enriched cohort underwent 3T MRI with a dedicated seizure protocol; 14 had sufficient image quality (5 moved or were claustrophobic). FISH confirmed 22q11.2 microdeletion and genome-wide microarray excluded other pathogenic CNVs. HIMAL required all 4 Barsi criteria. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0034396 (Hippocampal malrotation); context NCBITaxon:9606 (Homo sapiens), UBERON:0002421 (hippocampal formation), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

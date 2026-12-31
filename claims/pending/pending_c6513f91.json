@@ -8,7 +8,28 @@
   "source_date": "2013-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011185",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007359",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002392",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +41,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "c6513f91",
@@ -30,7 +56,10 @@
   "knowledge_level": "observation",
   "source_quote": "One patient had generalized, bisynchronous, 3–4 Hz frontally predominant polyspike and waves. Four patients had focal IEDs, indicating partial onset epilepsy.",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "brain",
+  "tissue_id": "UBERON:0000955",
   "assay": "prolonged digital electroencephalogram (EEG)",
-  "notes": "7 of 19 patients (36.8%) had a clinical history of recurrent, unprovoked, non-hypocalcemic seizures (note: Limitations text states 26%, which matches 5/19 with IEDs rather than 7/19 in Results/Table); EEG disclosed no IEDs in 2 of the 7 epilepsy patients, while 1 patient without clinical epilepsy (Case 8) had left fronto-central IEDs. One patient with bilateral fronto-temporal IEDs had left frontal horn PNH and right hemispheric PMG."
+  "assay_id": "OBI:0002186",
+  "notes": "7 of 19 patients (36.8%) had a clinical history of recurrent, unprovoked, non-hypocalcemic seizures (note: Limitations text states 26%, which matches 5/19 with IEDs rather than 7/19 in Results/Table); EEG disclosed no IEDs in 2 of the 7 epilepsy patients, while 1 patient without clinical epilepsy (Case 8) had left fronto-central IEDs. One patient with bilateral fronto-temporal IEDs had left frontal horn PNH and right hemispheric PMG. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0011185 (EEG with focal epileptiform discharges), HP:0007359 (Focal-onset seizure), HP:0002392 (EEG with polyspike wave complexes); context NCBITaxon:9606 (Homo sapiens), UBERON:0000955 (brain), OBI:0002186 (electroencephalography assay). Claim-only (semantic_triple: null per DESIGN.md A7): multi-object descriptive EEG summary of distinct focal and generalized epileptiform discharge findings. RTX-KG2 triple check N/A."
 }
