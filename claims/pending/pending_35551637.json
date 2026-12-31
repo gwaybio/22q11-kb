@@ -8,7 +8,23 @@
   "source_date": "2018-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +37,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "evidence_type": "ECO:0000180",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "35551637",
   "claim_type": "phenotype_association",
   "evidence_strength": 4,
@@ -33,5 +55,5 @@
   "claim_text": "Among individuals with 22q11.2 deletion syndrome, severe congenital heart disease is not significantly associated with lower full-scale IQ, verbal IQ, or performance IQ compared with having no detectable cardiac or aortic arch defects (all differences < 1 IQ point, all p > 0.05).",
   "source_quote": "We found a decrease of <1 point in full scale IQ, verbal IQ and performance IQ in 22q11.2 subjects with severe CHD compared with 22q11.2 subjects with no detectable cardiac or aortic arch defects (Fig. 3). These differences were not significant (all three P >0.05).",
   "assay": "clinical cardiac phenotyping and standardized IQ assessment",
-  "notes": "Severe CHD (n=307) defined as tetralogy of Fallot, persistent truncus arteriosus, or interrupted aortic arch type B; controls (n=637) had 22q11.2DS with no detectable heart or aortic arch defect. Reinforces accepted claim C10027 (PMID:21125003)."
+  "notes": "Severe CHD (n=307) defined as tetralogy of Fallot, persistent truncus arteriosus, or interrupted aortic arch type B; controls (n=637) had 22q11.2DS with no detectable heart or aortic arch defect. Reinforces accepted claim C10027 (PMID:21125003). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005453 (congenital heart disease), HP:0100543 (Cognitive impairment); context: NCBITaxon:9606 (Homo sapiens), composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding in within-22q11.2DS severe CHD vs no-CHD IQ comparison."
 }

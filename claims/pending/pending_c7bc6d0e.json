@@ -8,7 +8,18 @@
   "source_date": "2018-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +32,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "evidence_type": "ECO:0000180",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "c7bc6d0e",
   "claim_type": "genetic_association",
   "evidence_strength": 3,
@@ -33,5 +50,5 @@
   "claim_text": "Among individuals with 22q11.2 deletion syndrome with cardiac phenotype data, the prevalence of severe congenital heart disease does not differ significantly between carriers of the 3 Mb LCR22A-D deletion (32.5%; 286 cases vs 593 cardiac controls) and carriers of the nested 1.5 Mb LCR22A-B deletion (36.2%; 17 cases vs 30 cardiac controls; Pearson chi-square asymptotic p > 0.05).",
   "source_quote": "There was no significant difference between the prevalence of severe CHD in the AD (32.5%, 593 controls versus 286 severe CHD cases) or AB (36.2% 30 controls versus 17 severe CHD cases, asymptotic P>0.05) using the Pearson chi-square test.",
   "assay": "Affymetrix 6.0 SNP array CNV segmentation, MLPA, and clinical cardiac phenotyping",
-  "notes": "Severe CHD defined as tetralogy of Fallot, persistent truncus arteriosus, or interrupted aortic arch type B; controls had no detectable heart or aortic arch defect. Modest AB subgroup sample size (n=47 with cardiac data)."
+  "notes": "Severe CHD defined as tetralogy of Fallot, persistent truncus arteriosus, or interrupted aortic arch type B; controls had no detectable heart or aortic arch defect. Modest AB subgroup sample size (n=47 with cardiac data). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005453 (congenital heart disease); context: NCBITaxon:9606 (Homo sapiens), composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding in within-22q11.2DS deletion-size subgroup comparison of severe CHD prevalence (LCR22A-D vs LCR22A-B)."
 }

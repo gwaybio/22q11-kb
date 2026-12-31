@@ -8,24 +8,48 @@
   "source_date": "2018-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "International 22q11.2 Brain and Behavior Consortium (IBBC) multisite cohort (21 sites, N=1,478); overlaps with Gur et al. 2017, Vorstman et al. 2015, and Guo et al. 2018"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Cognitive impairment",
+    "object_id": "HP:0100543",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "evidence_type": "ECO:0000180",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "3dce40ee",
   "claim_type": "phenotype_association",
   "evidence_strength": 4,
@@ -33,5 +57,5 @@
   "claim_text": "In 1,478 individuals with 22q11.2 deletion syndrome, the distributions of full-scale IQ, verbal IQ, and performance IQ are shifted downward by nearly two standard deviations compared with the general population (mean 100, SD 15; all p < 0.01).",
   "source_quote": "Overall, in the general population, full scale IQ is normally distributed with a mean score of 100 and a SD of 15. Distribution of full scale IQ, verbal IQ and performance IQ was shifted to the left in subjects with 22q11.2DS as compared with those of the general population by almost two SDs (Fig. 1A-C) (all P values < 0.01 as determined by independent samples t-test; Fig. 1D), which is consistent with previous reports of smaller sized cohorts (Hooper et al., 2013; Niarchou et al., 2014).",
   "assay": "standardized intelligence quotient (IQ) assessment (predominantly Wechsler Intelligence Scales)",
-  "notes": "Independent-samples t-test comparing the full 22q11.2DS cohort (n=1,478) against general population norms (mean 100, SD 15)."
+  "notes": "Independent-samples t-test comparing the full 22q11.2DS cohort (n=1,478) against general population norms (mean 100, SD 15). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0100543 (Cognitive impairment) [positive]; context: NCBITaxon:9606 (Homo sapiens), composite IQ assessment assay left ungrounded."
 }
