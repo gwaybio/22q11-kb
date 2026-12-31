@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "9aeba289",
+  "claim_id": "C9838",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Both children and adults with 22q11.2 deletion syndrome have higher peripheral blood CD19+ B cell percentages within total lymphocytes than controls, reflecting reduced T cell frequency.",
+  "claim_text": "Circulating plasmablast frequencies (defined as CD27++CD38++ or IgM-CD38++) do not differ between patients with 22q11.2 deletion syndrome and controls in either children or adults.",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
@@ -11,21 +11,26 @@
   "source_title": "B cell development in chromosome 22q11.2 deletion syndrome.",
   "source_year": 2016,
   "source_date": "2016-02-01",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
       "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0032127",
+      "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "Cohort of 27 adults and 44 children with 22q11.2DS vs adult and pediatric controls; Mann-Whitney test (p <= 0.05). Claim-only: relative CD19+ B cell percentage increase within lymphocytes reflects reduced T cell frequency rather than elevated absolute total B cell count (HP:0005404). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer and JAX HPO / CL / UBERON / OBI (RTX-KG2 v1.4 endpoint returned HTTP 404).",
+  "notes": "Assessed with two gating schemes (CD27++CD38++ and IgM-CD38++) in children and adults with 22q11.2DS vs controls (Fig. 1). Claim-only: null statistical finding (no difference in circulating plasmablast frequencies). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer and JAX HPO / CL / UBERON / OBI (RTX-KG2 v1.4 endpoint returned HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "semantic_triple": null,
   "source_tier": "primary",
-  "source_quote": "CD19 + B cell percentages in total lymphocytes were higher in patients than controls in both age groups, a reflection of the lower T cell frequency in the lymphocyte population.",
+  "source_quote": "Plasmablasts using either gating scheme were comparable between patients and controls in both age groups (Fig. 1).",
   "bel_notation": null,
   "curation_history": [
     {
@@ -37,16 +42,21 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "cell_type": "CD19+ B cell",
+  "cell_type": "plasmablast",
   "tissue": "peripheral blood",
   "assay": "flow cytometry",
   "organism_id": "NCBITaxon:9606",
-  "cell_type_id": "CL:0000236",
+  "cell_type_id": "CL:0000980",
   "tissue_id": "UBERON:0000178",
   "assay_id": "OBI:0000916"
 }
