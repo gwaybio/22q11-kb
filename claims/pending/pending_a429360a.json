@@ -8,7 +8,18 @@
   "source_date": "2001-12-08",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,9 +31,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "a429360a",
   "claim_text": "Sex distribution differed significantly across the four major dysmorphic clusters of chronic schizophrenia (n = 153), with an approximately equal male-to-female distribution in the 22q11.2DS-enriched cluster (cluster 1) and more women in cluster 4 compared with male excess in clusters 3 and 5.",
   "claim_type": "phenotype_association",
@@ -31,5 +48,5 @@
   "knowledge_level": "statistical_association",
   "assay": "chi-square comparison of sex distribution across k-means dysmorphic clusters",
   "source_quote": "Sex distributions differed significantly across clusters, with an equal sex distribution in clusters 1 and more women in cluster 4 compared with male excess in clusters 3 and 5.",
-  "notes": "Table II sex (% male): cluster 1 = 51.9%, cluster 3 = 62.7%, cluster 4 = 44.4%, cluster 5 = 85.4% (chi-square = 12.97, df = 3, P = 0.005). Note minor plural typo 'clusters 1' in original paper text."
+  "notes": "Table II sex (% male): cluster 1 = 51.9%, cluster 3 = 62.7%, cluster 4 = 44.4%, cluster 5 = 85.4% (chi-square = 12.97, df = 3, P = 0.005). Note minor plural typo 'clusters 1' in original paper text. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7: demographic sex-distribution comparison across schizophrenia clusters. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), NCBITaxon:9606 (Homo sapiens)."
 }
