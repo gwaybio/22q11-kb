@@ -8,7 +8,33 @@
   "source_date": "2012-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6576",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "UNII:CKU8PTZ7M8",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:81631",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0000423",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006914",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +45,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
@@ -43,5 +74,5 @@
   "cell_line": null,
   "construct": "Flag-CIC, Flag-CIC-DN, or BTA treatment",
   "assay": "immunofluorescence (anti-LC3, anti-LAMP-1) and subcellular fractionation immunoblotting (anti-LC3, anti-mitofilin)",
-  "notes": "Demonstrated by immunofluorescence (H1299, Fig 5E) and mitochondrial/cytoplasmic sub-fractionation (293T, Fig 5F)."
+  "notes": "Demonstrated by immunofluorescence (H1299, Fig 5E) and mitochondrial/cytoplasmic sub-fractionation (293T, Fig 5F). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:9606); RTX-KG2 helper unavailable locally (No module named literature.rtx_kg2). Claim-only (semantic_triple: null) per DESIGN.md A7: dual-intervention (CIC-DN or BTA) subcellular recruitment of LC3-II and lysosomes to mitochondria across two cell lines (H1299 and 293T; cell_line_id left null). Entities: NCBIGene:6576 (SLC25A1), UNII:CKU8PTZ7M8 (benzene 1,2,3-tricarboxylic acid / BTA), NCBIGene:81631 (MAP1LC3B), GO:0000423 (mitophagy), GO:0006914 (autophagy). Context: NCBITaxon:9606 (Homo sapiens)."
 }

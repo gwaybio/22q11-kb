@@ -8,21 +8,59 @@
   "source_date": "2012-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:393579",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "ZP:0000038",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "ZP:0001764",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000347",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "slc25a1a",
+    "subject_id": "NCBIGene:393579",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:7955",
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
@@ -43,5 +81,5 @@
   "cell_line": null,
   "construct": "CIC-specific morpholino (CIC MO)",
   "assay": "morpholino knockdown and embryonic developmental phenotyping",
-  "notes": "SLC25A1 (CIC) maps to chromosome 22q11.21; zebrafish knockdown recapitulates craniofacial and cardiac features of velo-cardio-facial syndrome (22q11.2DS)."
+  "notes": "SLC25A1 (CIC) maps to chromosome 22q11.21; zebrafish knockdown recapitulates craniofacial and cardiac features of velo-cardio-facial syndrome (22q11.2DS). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:7955/9606) and EBI OLS4 (ZP/HP/MONDO); RTX-KG2 helper unavailable locally (No module named literature.rtx_kg2). Entities: NCBIGene:393579 (zebrafish slc25a1a; note paper does not distinguish paralogs slc25a1a NCBIGene:393579 vs slc25a1b NCBIGene:795332), MONDO:0018923 (22q11.2 deletion syndrome), ZP:0000038 (pericardium edematous, abnormal), ZP:0001764 (heart decreased size, abnormal), HP:0000347 (Micrognathia). Context: NCBITaxon:7955 (Danio rerio)."
 }

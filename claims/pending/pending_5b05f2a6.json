@@ -8,7 +8,23 @@
   "source_date": "2012-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:393579",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:327206",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:30590",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +35,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:7955",
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
@@ -43,5 +64,5 @@
   "cell_line": null,
   "construct": "CIC-specific morpholino (CIC MO)",
   "assay": "immunoblotting (CIC, mitofilin) and semi-quantitative PCR of mtDNA (NADH-dehydrogenase) and nuclear p53",
-  "notes": "Pooled zebrafish embryos (15-30 per phenotype) analyzed by immunoblot and semi-quantitative PCR."
+  "notes": "Pooled zebrafish embryos (15-30 per phenotype) analyzed by immunoblot and semi-quantitative PCR. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:7955); RTX-KG2 helper unavailable locally (No module named literature.rtx_kg2). Claim-only (semantic_triple: null) per DESIGN.md A7: multi-measurement knockdown assay comparing mitofilin protein and mtDNA reduction against unchanged nuclear tp53 DNA (no Gene->Protein/mtDNA predicate in edge_constraints.yaml). Entities: NCBIGene:393579 (zebrafish slc25a1a; paralog slc25a1b NCBIGene:795332 not distinguished in text), NCBIGene:327206 (zebrafish immt/mitofilin), NCBIGene:30590 (zebrafish tp53). Context: NCBITaxon:7955 (Danio rerio)."
 }
