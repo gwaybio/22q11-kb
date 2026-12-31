@@ -14,21 +14,55 @@
   "source_tier": "primary",
   "source_quote": "In total, 15 different previously unreported germline mutations in LZTR1 were found in 16 of 20 unrelated schwannomatosis probands negative for SMARCB1 mutation (E1?E2+E3+) but in 0 of 8 schwannomatosis probands positive for SMARCB1 mutation (E1+E2+E3+) (P = 0.0002, two-tailed Fisher’s exact test; Supplementary Table 6), including 6 truncating mutations (4 frameshift and 2 out-of-frame splice-site mutations), 1 in-frame splice-site mutation, a 3-nt deletion affecting a highly evolutionarily conserved splice acceptor sequence and 7 different missense mutations predicted to be damaging, all of which were absent in dbSNP137, the 1000 Genomes Project and ESP6500 (Fig. 1, Table 1, Supplementary Figs. 2–4 and Supplementary Table 4).",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "LZTR1",
+    "subject_id": "NCBIGene:8216",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "schwannomatosis",
+    "object_id": "MONDO:0008075",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8216",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008075",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100008",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6598",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
-  "notes": "LZTR1 resides at 22q11.21 (LCR22C-D interval of the typical 3 Mb 22q11.2 deletion). Discovery cohort n=8 (7/8 positive) plus validation cohort n=12 (9/12 positive) of E1?E2+E3+ schwannomatosis probands.",
+  "organism_id": "NCBITaxon:9606",
+  "notes": "LZTR1 resides at 22q11.21 (LCR22C-D interval of the typical 3 Mb 22q11.2 deletion). Discovery cohort n=8 (7/8 positive) plus validation cohort n=12 (9/12 positive) of E1?E2+E3+ schwannomatosis probands. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer + JAX HPO): NCBIGene:8216 (LZTR1, NCBITaxon:9606) GENE_ASSOCIATED_WITH_CONDITION MONDO:0008075 (schwannomatosis, result_polarity=positive); related_nodes also include HP:0100008 (Schwannoma) and NCBIGene:6598 (SMARCB1, NCBITaxon:9606); organism_id=NCBITaxon:9606; assay_id left null (composite assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "assay": "targeted 22q next-generation sequencing and Sanger sequencing"
