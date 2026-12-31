@@ -8,7 +8,38 @@
   "source_date": "2014-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:54487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:90459",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:22916",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0035195",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +52,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "peripheral venous blood",
+  "tissue_id": "UBERON:0013756",
   "pending_id": "e3b80e07",
   "claim_text": "In exploratory GO gene-set enrichment testing of 4,719 Swedish schizophrenia cases and 5,917 controls, large rare deletions are significantly enriched (GO q-value < 0.004) in basic microRNA processing machinery necessary for gene silencing, driven by deletions affecting the 22q11.2 gene DGCR8 alongside ERI1 and NCBP2.",
   "claim_type": "genetic_association",
@@ -34,5 +72,6 @@
   "knowledge_level": "statistical_association",
   "source_quote": "For KEGG and TargetScan, all had q-value <0.01, implying that <1% of significant tests or <0.27 test will result in false discoveries; and for GO, all had q-value <0.004, implying that <0.4% of significant tests or <0.59 test will result in false discoveries. These gene sets included multiple elements of the immune system (T cell receptor signaling, hematopoietic cell lineage, positive regulation of monocyte proliferation), members of chromatin remodeling complexes (e.g. HDAC9, NCOR1), and a novel association with target genes of microRNA miR-10a as well as basic elements of microRNA processing machinery necessary for gene silencing (i.e. DGCR8, ERI1, NCBP2).",
   "assay": "PLINK --cnv-enrichment-test on SNP array CNV calls (GO exploratory enrichment)",
-  "notes": "Table 4 GO:0016458 (gene silencing) deletions: >100 kb OR = 31.52 (95% CI 1.67-595, P = 1e-05, 14 events); >500 kb OR = 28.21 (95% CI 1.48-537, P = 1e-05, 14 events), driven by 3 genes (DGCR8, ERI1, NCBP2)."
+  "assay_id": "OBI:0002031",
+  "notes": "Table 4 GO:0016458 (gene silencing) deletions: >100 kb OR = 31.52 (95% CI 1.67-595, P = 1e-05, 14 events); >500 kb OR = 28.21 (95% CI 1.48-537, P = 1e-05, 14 events), driven by 3 genes (DGCR8, ERI1, NCBP2). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer + OLS4: MONDO:0005090 (schizophrenia), MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:54487 (DGCR8), NCBIGene:90459 (ERI1), NCBIGene:22916 (NCBP2), GO:0035195 (miRNA-mediated post-transcriptional gene silencing; paper's GO:0016458 is obsolete in current GO); context NCBITaxon:9606 (Homo sapiens), UBERON:0013756 (venous blood), OBI:0002031 (genotyping by SNP array assay). Claim-only (semantic_triple: null per DESIGN.md A7): multi-gene exploratory GO enrichment (RTX-KG2 query N/A)."
 }

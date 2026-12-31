@@ -8,7 +8,23 @@
   "source_date": "2014-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +37,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "peripheral venous blood",
+  "tissue_id": "UBERON:0013756",
   "pending_id": "40f2bd2e",
   "claim_text": "In the Swedish national schizophrenia CNV cohort of 4,719 cases and 5,917 controls, 22q11.2 duplications were observed exclusively in controls (0 cases vs. 5 controls), with three spanning the full length of the 22q11.2 deletion locus and two spanning approximately 30% of the locus.",
   "claim_type": "genetic_association",
@@ -34,5 +57,6 @@
   "knowledge_level": "observation",
   "source_quote": "We observed more duplications at 22q11.2 in controls (0 cases and 5 controls), of which three spanned the full length of the known 22q11.2 deletion locus and two spanned ~30%.",
   "assay": "Affymetrix 5.0/6.0 and Illumina OmniExpress SNP array CNV calling (Birdseye) with Illumina exome array validation",
-  "notes": "In Table 2 (>50% reciprocal overlap with chr22:18.7-21.8 Mb, hg19), 22q11.2 duplications occurred in 0 cases vs. 3 controls (OR = 0.18, 95% CI 0-3.03, 2-sided empirical P = 0.26, adjusted P = 0.83). Confirmed on GWAS and exome arrays (Table S13, Figure S3)."
+  "assay_id": "OBI:0002031",
+  "notes": "In Table 2 (>50% reciprocal overlap with chr22:18.7-21.8 Mb, hg19), 22q11.2 duplications occurred in 0 cases vs. 3 controls (OR = 0.18, 95% CI 0-3.03, 2-sided empirical P = 0.26, adjusted P = 0.83). Confirmed on GWAS and exome arrays (Table S13, Figure S3). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer + OLS4: MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), MONDO:0005090 (schizophrenia), HP:0100753 (Schizophrenia); context NCBITaxon:9606 (Homo sapiens), UBERON:0013756 (venous blood), OBI:0002031 (genotyping by SNP array assay). Claim-only (semantic_triple: null per DESIGN.md A7): observational carrier count with non-significant case-control difference (RTX-KG2 query N/A)."
 }

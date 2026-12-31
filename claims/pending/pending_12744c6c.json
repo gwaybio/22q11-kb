@@ -8,7 +8,28 @@
   "source_date": "2014-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012269",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0013847",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +42,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "peripheral venous blood",
+  "tissue_id": "UBERON:0013756",
   "pending_id": "12744c6c",
   "claim_text": "In 4,719 Swedish schizophrenia cases and 5,917 controls, large (>500 kb) rare CNVs are significantly enriched (Holm-Bonferroni adjusted empirical P < 0.05) in postsynaptic density NMDAR and mGluR5 gene sets (deletions and duplications combined) and PSD-95 complex genes (deletions only), with approximately 73% of these case CNVs overlapping the known risk loci 22q11.2, 3q29, and 16p11.2.",
   "claim_type": "genetic_association",
@@ -34,5 +62,6 @@
   "knowledge_level": "statistical_association",
   "source_quote": "We next tested gene sets comprising components of the PSD as in Kirov et al.12, and observed significant enrichment (adj_Pemp <0.05) in the NMDAR gene set and in genes encoding mGluR5 for >500Kb deletions and duplications combined, and in the PSD-95 (post-synaptic density protein 95) complex for >500Kb deletions only (Table 3). Most of the case CNVs (~73%) overlapped three known risk CNV loci (3q29, 16p11.2, 22q11.2) and overlapped genes previously enriched for case de novo CNVs12 (Table S17).",
   "assay": "PLINK --cnv-enrichment-test on SNP array CNV calls",
-  "notes": "Table 3 (>500 kb DEL & DUP): PSD/NMDAR OR = 5.8 (95% CI 2.0-16.8, adj_P = 0.0038); PSD/mGluR5 OR = 4.59 (95% CI 1.56-13.5, adj_P = 0.025). PSD-95 complex (>500 kb deletions only) was significant at adj_Pemp < 0.05 (Table 3 DEL & DUP combined OR = 4.0, adj_P = 0.12)."
+  "assay_id": "OBI:0002031",
+  "notes": "Table 3 (>500 kb DEL & DUP): PSD/NMDAR OR = 5.8 (95% CI 2.0-16.8, adj_P = 0.0038); PSD/mGluR5 OR = 4.59 (95% CI 1.56-13.5, adj_P = 0.025). PSD-95 complex (>500 kb deletions only) was significant at adj_Pemp < 0.05 (Table 3 DEL & DUP combined OR = 4.0, adj_P = 0.12). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer + OLS4: MONDO:0005090 (schizophrenia), MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0012269 (chromosome 3q29 microdeletion syndrome), MONDO:0013847 (chromosome 16p11.2 duplication syndrome); context NCBITaxon:9606 (Homo sapiens), UBERON:0013756 (venous blood), OBI:0002031 (genotyping by SNP array assay). Claim-only (semantic_triple: null per DESIGN.md A7): multi-gene-set, multi-locus CNV enrichment (RTX-KG2 query N/A)."
 }

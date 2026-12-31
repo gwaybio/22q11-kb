@@ -8,7 +8,38 @@
   "source_date": "2014-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012914",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012269",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012774",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0013847",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +52,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "peripheral venous blood",
+  "tissue_id": "UBERON:0013756",
   "pending_id": "bd8edaac",
   "claim_text": "In the Swedish national schizophrenia cohort (4,719 cases and 5,917 controls), rare CNV burden at replicated schizophrenia-associated loci (including 22q11.2 deletions alongside 1q21.1del, 3q29del, 15q13.3del, and 16p11.2dup) and common variant polygenic risk profile scores are significantly, independently, and additively enriched in schizophrenia cases compared to controls.",
   "claim_type": "genetic_association",
@@ -34,5 +72,6 @@
   "knowledge_level": "statistical_association",
   "source_quote": "The two classes of variation were significantly, independently, and additively enriched in schizophrenia cases compared to controls (Table S18). Figure 4 and Tables S19 show the R2 values using CNV burden at known SCZ-associated loci (1q21.1del, 3q29del, 15q13.3del, 22q11.2del, 16p11.2dup, and all 5 loci combined).",
   "assay": "SNP array CNV burden and PGC polygenic risk profile score additive logistic regression",
-  "notes": "Spearman correlations between rare CNV burden and common variant risk profile score (RPS) were near zero (P > 0.05) with no significant interaction term. RPS accounted for at least an order of magnitude more variance (Nagelkerke pseudo R2) than rare CNVs of strongest effects in this sample."
+  "assay_id": "OBI:0002031",
+  "notes": "Spearman correlations between rare CNV burden and common variant risk profile score (RPS) were near zero (P > 0.05) with no significant interaction term. RPS accounted for at least an order of magnitude more variance (Nagelkerke pseudo R2) than rare CNVs of strongest effects in this sample. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer + OLS4: MONDO:0005090 (schizophrenia), MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0012914 (chromosome 1q21.1 deletion syndrome), MONDO:0012269 (chromosome 3q29 microdeletion syndrome), MONDO:0012774 (chromosome 15q13.3 microdeletion syndrome), MONDO:0013847 (chromosome 16p11.2 duplication syndrome); context NCBITaxon:9606 (Homo sapiens), UBERON:0013756 (venous blood), OBI:0002031 (genotyping by SNP array assay). Claim-only (semantic_triple: null per DESIGN.md A7): composite multi-locus CNV burden and polygenic risk score additive model (RTX-KG2 query N/A)."
 }
