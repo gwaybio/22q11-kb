@@ -10,7 +10,28 @@
   "source_date": "2010-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13869",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12424",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003246",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000813",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +42,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +60,8 @@
   "cell_type": "cholecystokinin-positive interneuron",
   "assay": "immunohistochemistry and brightfield microscopy",
   "source_quote": "The comparison of CCK-positive somata shows a uniform but non-significant trend towards a reduction in all four areas of the hippocampus of ErbB4−/− mice (Fig.9C; n=4 each, 4 regions, 2-way ANOVA, F=2.075, p=0.163). The distribution of immunoreactive cells across layers is also not significantly altered (Fig.9D), with the exception of SUB where a higher percentage of cells is located in stratum moleculare of ErbB4−/− mice (n=4 each, 2 layers, 2-way ANOVA, F=40.70, p<0.0001).",
-  "notes": "Along the dorsoventral axis, 2-way ANOVA detected a minor significant reduction (F=5.553, p=0.025) not attributable to any individual level on Bonferroni post-hoc testing."
+  "notes": "Along the dorsoventral axis, 2-way ANOVA detected a minor significant reduction (F=5.553, p=0.025) not attributable to any individual level on Bonferroni post-hoc testing. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090) and EBI OLS4 (UBERON/CL/MP); RTX-KG2 check unavailable locally (No module named 'literature.rtx_kg2'). Entities: NCBIGene:13869 (Erbb4), NCBIGene:12424 (Cck), MP:0003246 (loss of GABAergic neurons), MP:0000813 (abnormal hippocampus layer morphology). Context: NCBITaxon:10090 (Mus musculus), UBERON:0002421 (hippocampal formation), CL:1001569 (hippocampal interneuron); compound genotype_id (ErbB4-/- HER4heart) and composite assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): null overall density finding paired with subiculum-specific laminar shift.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002421",
+  "cell_type_id": "CL:1001569"
 }

@@ -10,7 +10,18 @@
   "source_date": "2010-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13869",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20604",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +32,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +50,8 @@
   "cell_type": "somatostatin-positive interneuron",
   "assay": "double-immunofluorescence microscopy",
   "source_quote": "Single channel images reveal that most SOM-positive cells do not coexpress ErbB4 (Fig.4B,C). This result is verified by the quantification of coexpression (n=3), showing that less than 1% of the populations of SOM cells and ErbB4 cells coexpress both markers (Fig.4D,F).",
-  "notes": "Negative/negligible coexpression result in adult C57BL/6 mice (12-16 weeks old)."
+  "notes": "Negative/negligible coexpression result in adult C57BL/6 mice (12-16 weeks old). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090) and EBI OLS4 (UBERON/CL/MP); RTX-KG2 check unavailable locally (No module named 'literature.rtx_kg2'). Entities: NCBIGene:13869 (Erbb4), NCBIGene:20604 (Sst). Context: NCBITaxon:10090 (Mus musculus), UBERON:0002421 (hippocampal formation), CL:1001569 (hippocampal interneuron); wildtype genotype_id and assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): negative/negligible wildtype coexpression observation.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002421",
+  "cell_type_id": "CL:1001569"
 }
