@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_Y803",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:146713",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4288",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -36,5 +62,11 @@
   "genotype": "NOD.Cg-Prkdcscid Il2rgtm1Wjl/SzJ (NSG)",
   "construct": "SCORE CRISPR-Cas9 22q11.2 A-B deletion",
   "assay": "neonatal cortical xenotransplantation and immunohistochemistry for HNA, NeuN, and Ki67",
-  "notes": "Fig. 5D-F: Ki67+ HNA+ trend was p = ns at both 1.5 and 3 MPT (n = 3 mice per clone); NeuN+ HNA+ p-value could not be determined because <3 tissues were evaluated per condition (1.5 MPT: control clones 1 and 2 vs deletion clones 1 and 2; 3 MPT: control clone 2 vs deletion clone 1)."
+  "notes": "Fig. 5D-F: Ki67+ HNA+ trend was p = ns at both 1.5 and 3 MPT (n = 3 mice per clone); NeuN+ HNA+ p-value could not be determined because <3 tissues were evaluated per condition (1.5 MPT: control clones 1 and 2 vs deletion clones 1 and 2; 3 MPT: control clone 2 vs deletion clone 1). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, Cellosaurus, and EBI OLS4 (MONDO/NCBIGene/GO/CL/UBERON/OBI); RTX-KG2 check N/A (claim-only, semantic_triple: null). Claim-only (semantic_triple: null): proof-of-principle xenotransplant neuronal maturation/proliferation readout (human NeuN->NCBIGene:146713 RBFOX3, Ki67->NCBIGene:4288 MKI67) has no matching edge_constraints.yaml predicate. cell_line_id CVCL_Y803 grounds parental WTC-11; genotype_id left null (multi-allele NSG strain).",
+  "organism_id": "NCBITaxon:10090",
+  "cell_line_id": "CVCL_Y803",
+  "cell_type_id": "CL:0011020",
+  "tissue_id": "UBERON:0000956",
+  "genotype_id": null,
+  "assay_id": "OBI:0001986"
 }

@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_Y803",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:11629",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -36,5 +57,11 @@
   "genotype": "NOD.Cg-Prkdcscid Il2rgtm1Wjl/SzJ (NSG)",
   "construct": "SCORE CRISPR-Cas9 22q11.2 A-B deletion",
   "assay": "neonatal cortical xenotransplantation and immunohistochemistry for HNA and Iba1",
-  "notes": "Proof-of-principle xenotransplant experiment (~80,000-100,000 human NPCs per hemisphere). Same paragraph notes no qualitative increase in Iba1+ macrophage density, no visible engulfment of HNA+ cells, and no ramified/activated microglia in either condition."
+  "notes": "Proof-of-principle xenotransplant experiment (~80,000-100,000 human NPCs per hemisphere). Same paragraph notes no qualitative increase in Iba1+ macrophage density, no visible engulfment of HNA+ cells, and no ramified/activated microglia in either condition. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, Cellosaurus, and EBI OLS4 (MONDO/NCBIGene/GO/CL/UBERON/OBI); RTX-KG2 check N/A (claim-only, semantic_triple: null). Claim-only (semantic_triple: null): xenotransplant survival and absence of host neuroinflammation (mouse Iba1->NCBIGene:11629 Aif1) have no matching edge_constraints.yaml predicate. cell_line_id CVCL_Y803 grounds parental WTC-11; genotype_id left null (multi-allele NSG strain).",
+  "organism_id": "NCBITaxon:10090",
+  "cell_line_id": "CVCL_Y803",
+  "cell_type_id": "CL:0011020",
+  "tissue_id": "UBERON:0000956",
+  "genotype_id": null,
+  "assay_id": "OBI:0001986"
 }

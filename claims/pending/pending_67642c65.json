@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_Y803",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0099504",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0016188",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +60,9 @@
   "cell_type": "forebrain cortical excitatory neuron",
   "construct": "SCORE CRISPR-Cas9 22q11.2 A-B deletion",
   "assay": "bulk RNA sequencing and Gene Ontology enrichment analysis",
-  "notes": "Derived from n = 3 22q11.2 A-B deletion clones vs n = 3 isogenic control clones differentiated for 3 weeks."
+  "notes": "Derived from n = 3 22q11.2 A-B deletion clones vs n = 3 isogenic control clones differentiated for 3 weeks. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, Cellosaurus, and EBI OLS4 (MONDO/NCBIGene/GO/CL/UBERON/OBI); RTX-KG2 check N/A (claim-only, semantic_triple: null). Claim-only (semantic_triple: null): multi-gene 22q11.2 A-B deletion pathway enrichment (GO:0099504 synaptic vesicle cycle, GO:0016188 synaptic vesicle maturation) has no Disease->Pathway predicate in edge_constraints.yaml. cell_line_id CVCL_Y803 grounds parental WTC-11; cell_type_id CL:0000679 (glutamatergic neuron).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_Y803",
+  "cell_type_id": "CL:0000679",
+  "assay_id": "OBI:0001271"
 }
