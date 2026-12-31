@@ -17,12 +17,28 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "assay": "pictorial additive fluency task",
   "assay_id": null,
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002442",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -31,7 +47,12 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "notes": "Small subgroup (n = 11 children <7 years old); strength 2. Older participants (>=7 years, n = 15) showed no significant differences vs controls on single-digit arithmetic fluency (all t < 1.67, p > 0.11), likely reflecting older chronological age and higher school grade."
+  "notes": "Small subgroup (n = 11 children <7 years old); strength 2. Older participants (>=7 years, n = 15) showed no significant differences vs controls on single-digit arithmetic fluency (all t < 1.67, p > 0.11), likely reflecting older chronological age and higher school grade. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer + OLS4 HPO (MONDO:0018923, HP:0002442 Dyscalculia, HP:0100543, NCBITaxon:9606); claim-only (semantic_triple null per DESIGN.md A7: task-specific arithmetic error count outcome)."
 }
