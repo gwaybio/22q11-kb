@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002389",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,20 +32,25 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0004714",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "13e853db",
   "claim_text": "Children aged 7 to 14 years with 22q11.2 deletion syndrome have significantly greater anteroposterior cavum septum pellucidum length (mean 12.58 mm, SD 18.64) than typically developing controls (mean 2.31 mm, SD 2.60; ANOVA controlling for age, sex, and scanner site, F(1) = 10.11, p = 0.002).",
@@ -45,5 +61,5 @@
   "tissue": "septum pellucidum",
   "assay": "3D high-resolution T1-weighted MP-RAGE brain magnetic resonance imaging (1.5-T and 3.0-T)",
   "source_quote": "The anteroposterior CSP lengths (i.e. sum of 1 mm slices where CSP was evident) were compared between TD children (M = 2.31; SD = 2.60) and those with 22q11.2DS (M = 12.58; SD = 18.64) controlling for gender, age, and scanner site using analysis of variance (ANOVA) revealing a significant main effect of Group [F(1) = 10.11, p = 0.002].",
-  "notes": "Inter-rater reliability for CSP length tracing was r^2 = 0.99 (p < 0.0001). No significant main effects of age (p = 0.45), sex (p = 0.92), or scanner site (p = 0.73)."
+  "notes": "Inter-rater reliability for CSP length tracing was r^2 = 0.99 (p < 0.0001). No significant main effects of age (p = 0.45), sex (p = 0.92), or scanner site (p = 0.73). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and OLS4 (MONDO:0018923, HP:0002389, NCBITaxon:9606, UBERON:0004714, OBI:0002985); claim-only (semantic_triple: null per DESIGN.md A7) for continuous morphometric anteroposterior length measurement."
 }

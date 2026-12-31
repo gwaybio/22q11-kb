@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +32,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +61,5 @@
   "tissue": null,
   "assay": "Wechsler Intelligence Scale for Children (WISC-3 and WISC-4)",
   "source_quote": "Full scale [F(1,65) = 128.59, p < 0.0001; 22q11.2DS mean = 76.68, SD = 11.77; TD mean = 110.04, SD = 11.52], Verbal Comprehension [F(1,65) = 75.37, p < 0.0001; 22q11.2DS mean = 81.12, SD = 13.30; TD mean = 111.32, SD = 14.18], and Perceptual Organization/Reasoning [F(1,65) = 104.56, p < 0.0001; 22q11.2DS mean = 76.45, SD = 12.55; TD mean = 108.88, SD = 11.63] scores were lower in the 22q11.2DS group than the TD children.",
-  "notes": "Univariate ANOVA with sex and age in months as covariates (no significant effects of sex or age, all p > 0.15). WISC-4 was administered at UC Davis and HUP, WISC-3 at CHOP; IQ scores were available for 39/45 22q11.2DS children and 26/35 TD controls."
+  "notes": "Univariate ANOVA with sex and age in months as covariates (no significant effects of sex or age, all p > 0.15). WISC-4 was administered at UC Davis and HUP, WISC-3 at CHOP; IQ scores were available for 39/45 22q11.2DS children and 26/35 TD controls. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and OLS4 (MONDO:0018923, HP:0100543, NCBITaxon:9606); claim-only (semantic_triple: null per DESIGN.md A7) for quantitative multi-index WISC IQ scores."
 }

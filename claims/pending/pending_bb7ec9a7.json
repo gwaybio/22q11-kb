@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002389",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,20 +32,25 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0004714",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "bb7ec9a7",
   "claim_text": "Log-transformed cavum septum pellucidum (CSP) volume is significantly greater in children aged 7 to 14 years with 22q11.2 deletion syndrome than in typically developing controls after controlling for sex, age in months, and scanner site (ANOVA F(1, 75) = 14.93, p < 0.001).",
@@ -45,5 +61,5 @@
   "tissue": "septum pellucidum",
   "assay": "3D high-resolution T1-weighted MP-RAGE brain magnetic resonance imaging (1.5-T and 3.0-T) with slice-by-slice Multitracer volumetry",
   "source_quote": "Cava were larger in the 22q11.2DS group than in the TD group. Univariate ANOVA comparing logCSP volumes across Groups (22q11.2DS, TD) while controlling for gender, age in months, and scanner site revealed a significant main effect of Group [F(1, 75) = 14.93, p < 0.001].",
-  "notes": "Raw mean CSP volume was 916.13 mm^3 (SD 2413.68, n = 45) in 22q11.2DS vs 12.83 mm^3 (SD 19.21, n = 35) in TD controls (overall range 0 to 13054 mm^3; log-transformed due to skewness). Inter-rater reliability for CSP volume was r^2 = 0.916 (p < 0.0001). No significant effects of age (p = 0.26), sex (p = 0.75), or scanner site (p = 0.28)."
+  "notes": "Raw mean CSP volume was 916.13 mm^3 (SD 2413.68, n = 45) in 22q11.2DS vs 12.83 mm^3 (SD 19.21, n = 35) in TD controls (overall range 0 to 13054 mm^3; log-transformed due to skewness). Inter-rater reliability for CSP volume was r^2 = 0.916 (p < 0.0001). No significant effects of age (p = 0.26), sex (p = 0.75), or scanner site (p = 0.28). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and OLS4 (MONDO:0018923, HP:0002389, NCBITaxon:9606, UBERON:0004714, OBI:0002985); claim-only (semantic_triple: null per DESIGN.md A7) for continuous volumetric MRI measurement."
 }
