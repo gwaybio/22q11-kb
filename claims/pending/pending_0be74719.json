@@ -7,7 +7,33 @@
   "source_year": 2012,
   "source_date": "2012-05-31",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14463",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17260",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21388",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17888",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005068",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,24 +45,29 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "cardiomyocyte",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000746",
   "tissue": "infarct border zone",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002349",
   "genotype": "αMHC-MerCreMer:R26R-EYFP",
   "genotype_id": null,
   "construct": "pMXs retroviral Gata4, Mef2c, Tbx5, and dsRed",
   "assay": "tamoxifen pulse-labeling and immunofluorescence",
   "assay_id": null,
   "variant": null,
-  "notes": "Source text contains 'dsRed-or' without space, preserved verbatim in source_quote.",
+  "notes": "Source text contains 'dsRed-or' without space, preserved verbatim in source_quote. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090) and EBI OLS4/lookup-ids (CL/UBERON/OBI); RTX-KG2 helper unavailable locally (literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7): tamoxifen pulse-labeling observation ruling out cell fusion during GMT reprogramming (Gata4=NCBIGene:14463, Mef2c=NCBIGene:17260, Tbx5=NCBIGene:21388, Myh6/aMHC=NCBIGene:17888, MI=MONDO:0005068); compound genotype_id and composite assay_id left null.",
   "pending_id": "0be74719",
   "claim_text": "In tamoxifen pulse-labeled αMHC-MerCreMer:R26R-EYFP mice 4 weeks after MI and GMT+dsRed retroviral delivery, no YFP+dsRed+ fused cells are detected and the fraction of YFP+ endogenous cardiomyocytes in the infarct border zone decreases, indicating replenishment by newly reprogrammed iCMs rather than cell fusion.",
   "claim_type": "molecular_function",

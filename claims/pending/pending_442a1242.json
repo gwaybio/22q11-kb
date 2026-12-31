@@ -7,7 +7,38 @@
   "source_year": 2012,
   "source_date": "2012-05-31",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "PUBCHEM.COMPOUND:16132341",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14463",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17260",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21388",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005068",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003141",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,24 +50,29 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "left ventricle",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002084",
   "genotype": null,
   "genotype_id": null,
   "construct": "pMXs retroviral Gata4, Mef2c, and Tbx5",
   "assay": "echocardiography and Masson-Trichrome histology",
   "assay_id": null,
   "variant": null,
-  "notes": "Additive functional and structural benefit of combining Thymosin β4 (40 ng/μl in 10 μl) with GMT retrovirus at the time of coronary ligation.",
+  "notes": "Additive functional and structural benefit of combining Thymosin β4 (40 ng/μl in 10 μl) with GMT retrovirus at the time of coronary ligation. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090) and EBI OLS4/lookup-ids (CL/UBERON/OBI); RTX-KG2 helper unavailable locally (literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7): additive preclinical functional and structural scar-reduction outcomes of Thymosin beta-4 (Timbetasin=PUBCHEM.COMPOUND:16132341) + 3-gene GMT combination over monotherapy (Gata4=NCBIGene:14463, Mef2c=NCBIGene:17260, Tbx5=NCBIGene:21388, MI=MONDO:0005068, cardiac fibrosis=MP:0003141); composite assay_id left null.",
   "pending_id": "442a1242",
   "claim_text": "In mice subjected to coronary artery ligation, intramyocardial co-injection of Thymosin β4 and GMT retrovirus further improves ejection fraction and cardiac output at 8 weeks post-infarction and reduces scar area more than either Thymosin β4 or GMT alone, despite comparable areas at risk and initial infarct sizes.",
   "claim_type": "drug_response",
