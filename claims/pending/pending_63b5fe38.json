@@ -10,7 +10,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +25,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,7 +41,9 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
-  "source_quote": "An unbiased hierarchical cluster analysis failed to reveal any statistically significant clustering of the 22q11.2 deletion syndrome samples compared to normal controls (Supplemental Figs. 1–2). Neutrophil, eosinophil, plasmablast, erythrocyte, monocyte–macrophage, and NK/cytotoxic T cell subsets were similar in the 22q11.2 deletion syndrome cohort and the normal controls (Supplemental Fig. 1).",
+  "source_quote": "An unbiased hierarchical cluster analysis failed to reveal any statistically significant clustering of the 22q11.2 deletion syndrome samples compared to normal controls (Supplemental Figs. 1\u20132). Neutrophil, eosinophil, plasmablast, erythrocyte, monocyte\u2013macrophage, and NK/cytotoxic T cell subsets were similar in the 22q11.2 deletion syndrome cohort and the normal controls (Supplemental Fig. 1).",
   "assay": "NanoString nCounter Plex2 custom 177-gene expression assay",
-  "notes": "Negative/null control finding demonstrating that the observed peripheral blood miRNA expression differences in 22q11.2DS were not driven by shifts in bulk peripheral blood cell subset composition."
+  "notes": "Negative/null control finding demonstrating that the observed peripheral blood miRNA expression differences in 22q11.2DS were not driven by shifts in bulk peripheral blood cell subset composition. Claim-only (null statistical clustering finding across 177-gene panel; DESIGN.md A7). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBITaxon:9606, UBERON:0000178); RTX-KG2 TRAPI endpoint unavailable (404).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178"
 }

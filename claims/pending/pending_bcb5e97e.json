@@ -10,7 +10,48 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:406949",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:406969",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:406970",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:442898",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:574031",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:407011",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:494323",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +60,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +78,7 @@
   "knowledge_level": "statistical_association",
   "source_quote": "MiR-150 was also reduced and miR-15b-3p, miR-194, miR-324-5p, miR-363, miR-23b, and miR-361-5p were elevated in a statistically significantly manner (Fig. 1).",
   "assay": "microRNA microarray expression profiling (LC Sciences)",
-  "notes": "Part of the 18 differentially expressed miRs identified by paired t-test (p<0.05) and associative T-test (p<0.0001, fold change >1.5, normalized expression >20 SD)."
+  "notes": "Part of the 18 differentially expressed miRs identified by paired t-test (p<0.05) and associative T-test (p<0.0001, fold change >1.5, normalized expression >20 SD). Claim-only (multi-gene differential expression panel; DESIGN.md A7). miR-194 maps to both MIR194-1 (NCBIGene:406969) and MIR194-2 (NCBIGene:406970). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBITaxon:9606, UBERON:0000178); RTX-KG2 TRAPI endpoint unavailable (404).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178"
 }

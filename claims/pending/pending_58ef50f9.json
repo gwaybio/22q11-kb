@@ -10,7 +10,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +25,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +43,7 @@
   "knowledge_level": "observation",
   "source_quote": "The 22q11.2 deletion syndrome patient population also had a significant increase in the relative expression values for many genes (Fig. 2B). This was consistent when comparing individual patients, indicating that the miR and gene expression hyper-variability were linked.",
   "assay": "NanoString nCounter Plex2 custom 177-gene expression assay",
-  "notes": "Analyzed on the subset of patient and control samples with sufficient remaining RNA after microRNA profiling (16 normal controls included in Fig. 2A)."
+  "notes": "Analyzed on the subset of patient and control samples with sufficient remaining RNA after microRNA profiling (16 normal controls included in Fig. 2A). Claim-only (global expression hyper-variability across 177 blood-cell module genes; DESIGN.md A7). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBITaxon:9606, UBERON:0000178); RTX-KG2 TRAPI endpoint unavailable (404).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178"
 }
