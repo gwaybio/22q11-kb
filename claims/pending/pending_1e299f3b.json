@@ -13,9 +13,31 @@
   "source_date": "2011-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Aortic dilatation",
+    "object_id": "HP:0004942"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004942",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031664",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -24,18 +46,23 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "aorta",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000947",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +70,5 @@
   "assay_id": null,
   "variant": null,
   "source_quote": "A cardiac evaluation showed a systolic murmur, and echocardiography showed a slight dilatation of the aorta.",
-  "notes": "Single case report (n = 1; Table 1 notes absence of congenital heart defect in this patient)."
+  "notes": "Single case report (n = 1; Table 1 notes absence of congenital heart defect in this patient). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0004942 (Aortic aneurysm; exact HPO synonym Aortic dilatation; HP:0001724 is obsolete), with accompanying HP:0031664 (Systolic heart murmur); context NCBITaxon:9606 (Homo sapiens), UBERON:0000947 (aorta); no OBI term for echocardiography. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
