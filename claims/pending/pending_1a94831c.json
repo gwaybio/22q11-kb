@@ -8,7 +8,18 @@
   "source_date": "2006-02-17",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006310",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +30,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "1a94831c",
   "claim_text": "In sperm DNA from five healthy men with normal karyotypes who are homozygous for the ~450 bp nearly perfect palindrome L-PATRR11 allele, translocation-specific PCR detects de novo t(11;22)(q23;q11) translocations at frequencies ranging from 1.52 x 10^-5 to 1.57 x 10^-4.",
   "claim_type": "genetic_association",
@@ -31,6 +48,8 @@
   "evidence_type": "ECO:0000180",
   "source_quote": "Five men homozygous for the L-PATRR11 genotype produced de novo translocations at a frequency ranging between 1.52 × 10 −5 and 1.57 × 10 −4 ( table S2 ).",
   "cell_type": "sperm",
+  "cell_type_id": "CL:0000019",
   "assay": "translocation-specific PCR on sperm DNA",
-  "notes": "Extracted from PMC2818512 author manuscript full text (table S2). n = 5 L-PATRR11 homozygotes with normal karyotypes (strength 2)."
+  "assay_id": "OBI:0000415",
+  "notes": "Extracted from PMC2818512 author manuscript full text (table S2). n = 5 L-PATRR11 homozygotes with normal karyotypes (strength 2). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (HPO, GO, CL, OBI): HP:0031411 (Abnormal chromosome morphology; de novo t(11;22)(q23;q11) translocation), GO:0006310 (DNA recombination), NCBITaxon:9606 (Homo sapiens), CL:0000019 (sperm), OBI:0000415 (polymerase chain reaction). Claim-only (semantic_triple: null per DESIGN.md A7): measured sperm de novo t(11;22) translocation frequency range for non-coding L-PATRR11 homozygotes has no applicable edge_constraints.yaml predicate; RTX-KG2 triple check N/A."
 }

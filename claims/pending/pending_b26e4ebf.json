@@ -8,7 +8,18 @@
   "source_date": "2006-02-17",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006310",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +30,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "b26e4ebf",
   "claim_text": "In healthy men heterozygous for L-PATRR11 and a shorter symmetric palindrome allele (S1-PATRR11 or S2-PATRR11), overall sperm de novo t(11;22) translocation frequency resembles L-PATRR11 homozygotes, but PCR product sequencing shows S1- or S2-PATRR11-derived translocations occur at a much lower estimated frequency (~10^-6), indicating that PATRR11 size affects translocation frequency.",
   "claim_type": "genetic_association",
@@ -31,6 +48,8 @@
   "evidence_type": "ECO:0000180",
   "source_quote": "A heterozygote for the L-PATRR11 and S1- or S2-PATRR11 alleles produced de novo translocations at a similar overall frequency, as did homozygotes for the L-PATRR11. Sequence analysis of the PCR products revealed that products derived from the symmetrical S1- or S2-PATRR were less frequently observed than products originating from the L-PATRR11, with a low estimated frequency of de novo translocations (~10 −6 ), suggesting that the frequency of de novo translocation depends on the size of the PATRR.",
   "cell_type": "sperm",
+  "cell_type_id": "CL:0000019",
   "assay": "translocation-specific PCR and PCR product sequence analysis on sperm DNA",
-  "notes": "Extracted from PMC2818512 author manuscript full text. Small donor sample (strength 2)."
+  "assay_id": "OBI:0000415",
+  "notes": "Extracted from PMC2818512 author manuscript full text. Small donor sample (strength 2). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (HPO, GO, CL, OBI): HP:0031411 (Abnormal chromosome morphology; de novo t(11;22) translocation), GO:0006310 (DNA recombination), NCBITaxon:9606 (Homo sapiens), CL:0000019 (sperm), OBI:0000415 (polymerase chain reaction). Claim-only (semantic_triple: null per DESIGN.md A7): allele-specific sperm t(11;22) translocation frequency comparison across non-coding PATRR11 length variants (L vs. S1/S2) has no applicable edge_constraints.yaml predicate; RTX-KG2 triple check N/A."
 }
