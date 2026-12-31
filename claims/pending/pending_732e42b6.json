@@ -9,7 +9,23 @@
   "source_date": "2010-07-30",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:445793",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O62522",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0042694",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +37,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "732e42b6",
@@ -29,9 +50,10 @@
   "evidence_strength": 2,
   "knowledge_level": "observation",
   "organism": "Ciona intestinalis",
+  "organism_id": "NCBITaxon:7719",
   "tissue": "atrial siphon muscles",
   "cell_type": "atrial siphon muscle precursor",
   "assay": "functional perturbation assay",
   "source_quote": "Preliminary functional assays suggest that Islet is not instructive for the specification of ASMs (fig. S10).",
-  "notes": "Negative result (fig. S10) graded strength 2 because the authors explicitly describe these as preliminary functional assays."
+  "notes": "Negative result (fig. S10) graded strength 2 because the authors explicitly describe these as preliminary functional assays. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:7719) and UniProtKB: NCBIGene:445793 (C. intestinalis isl), UniProtKB:O62522 (Ci-Islet), GO:0042694 (muscle cell fate specification), NCBITaxon:7719; tissue_id/cell_type_id/assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): negative developmental specification perturbation without disease/phenotype ontology predicate; RTX-KG2 check N/A."
 }
