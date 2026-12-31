@@ -10,17 +10,45 @@
   "source_date": "2010-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14810",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002229",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14415",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Grin1",
+    "subject_id": "NCBIGene:14810",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "neurodegeneration",
+    "object_id": "MP:0002229",
+    "result_polarity": "negative"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,6 +61,10 @@
   "cell_type": "cortical GABAergic interneuron",
   "tissue": "cerebral cortex",
   "assay": "in situ hybridization",
-  "source_quote": "No difference was found for the ratio of Gad67 mRNA–positive neurons to the total number of neurons between genotypes, demonstrating an absence of neurodegeneration following NR1 ablation (medial prefrontal cortex, 20.1 ± 2.3% for control (Ppp1r2-cre and Flox-A, n = 4 in total) versus 19.6 ± 3.4% for mutant (n = 3), t test, P = 0.91; S1 cortex, 21.5 ± 2.3% for control versus 20.3 ± 3.5% for mutant, t test, P = 0.76).",
-  "notes": "Negative/null finding confirming absence of GABAergic neuron loss after early postnatal NR1 deletion. Controls were Ppp1r2-cre and Flox-A (n = 4 total) vs mutant (n = 3)."
+  "source_quote": "No difference was found for the ratio of Gad67 mRNA\u2013positive neurons to the total number of neurons between genotypes, demonstrating an absence of neurodegeneration following NR1 ablation (medial prefrontal cortex, 20.1 \u00b1 2.3% for control (Ppp1r2-cre and Flox-A, n = 4 in total) versus 19.6 \u00b1 3.4% for mutant (n = 3), t test, P = 0.91; S1 cortex, 21.5 \u00b1 2.3% for control versus 20.3 \u00b1 3.5% for mutant, t test, P = 0.76).",
+  "notes": "Negative/null finding confirming absence of GABAergic neuron loss after early postnatal NR1 deletion. Controls were Ppp1r2-cre and Flox-A (n = 4 total) vs mutant (n = 3). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, NCBITaxon:10090) and EBI OLS4 (MP/CHEBI/CL/UBERON/OBI); RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 absent). Entities: NCBIGene:14810 (Grin1, mouse), MP:0002229 (neurodegeneration; result_polarity: negative), NCBIGene:14415 (Gad1/Gad67, mouse); context: NCBITaxon:10090, CL:0011005, UBERON:0000956, OBI:0001686; genotype_id left null.",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0011005",
+  "tissue_id": "UBERON:0000956",
+  "assay_id": "OBI:0001686"
 }

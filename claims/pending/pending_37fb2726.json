@@ -10,17 +10,50 @@
   "source_date": "2010-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:8871",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008428",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009142",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14810",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "risperidone",
+    "subject_id": "CHEBI:8871",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "abnormal spatial working memory",
+    "object_id": "MP:0008428",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +65,6 @@
   "genotype": "Ppp1r2-cre+/-; NR1loxP/loxP-line A",
   "assay": "spontaneous Y-maze alternation and prepulse inhibition tests",
   "source_quote": "Chronic oral administration of risperidone for 3 weeks alleviated the deficit in spatial working memory (Fig. 3h) without affecting general locomotor activity in the Y maze (Supplementary Fig. 9). The PPI deficits in the mutant mice (16 weeks old on average) were also partially ameliorated by risperidone (Supplementary Fig. 9).",
-  "notes": "Evaluates antipsychotic responsiveness in postnatal corticolimbic interneuron NR1 knockout mice."
+  "notes": "Evaluates antipsychotic responsiveness in postnatal corticolimbic interneuron NR1 knockout mice. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, NCBITaxon:10090) and EBI OLS4 (MP/CHEBI/CL/UBERON/OBI); RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 absent). Entities: CHEBI:8871 (risperidone), MP:0008428 (abnormal spatial working memory), MP:0009142 (decreased prepulse inhibition), NCBIGene:14810 (Grin1, mouse); context: NCBITaxon:10090; genotype_id and composite assay_id left null.",
+  "organism_id": "NCBITaxon:10090"
 }

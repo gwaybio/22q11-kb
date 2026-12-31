@@ -10,17 +10,40 @@
   "source_date": "2010-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14810",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004811",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Grin1",
+    "subject_id": "NCBIGene:14810",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal neuron physiology",
+    "object_id": "MP:0004811",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,6 +56,9 @@
   "cell_type": "cortical pyramidal neuron",
   "tissue": "primary somatosensory cortex",
   "assay": "in vivo tetrode recording",
-  "source_quote": "Putative pyramidal neurons from 13–14-week-old mutant mice showed increased mean firing rates compared with age-matched controls (Fig. 5c) and decreased cross-correlation with nearby neurons (Fig. 5d,e).",
-  "notes": "Running speed on the linear track did not differ between genotypes (3.2 +/- 0.7 cm/s control vs 3.5 +/- 1 cm/s mutant, t test, P = 0.85)."
+  "source_quote": "Putative pyramidal neurons from 13\u201314-week-old mutant mice showed increased mean firing rates compared with age-matched controls (Fig. 5c) and decreased cross-correlation with nearby neurons (Fig. 5d,e).",
+  "notes": "Running speed on the linear track did not differ between genotypes (3.2 +/- 0.7 cm/s control vs 3.5 +/- 1 cm/s mutant, t test, P = 0.85). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, NCBITaxon:10090) and EBI OLS4 (MP/CHEBI/CL/UBERON/OBI); RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 absent). Entities: NCBIGene:14810 (Grin1, mouse), MP:0004811 (abnormal neuron physiology); context: NCBITaxon:10090, CL:0000598, UBERON:0008933; genotype_id and assay_id left null.",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000598",
+  "tissue_id": "UBERON:0008933"
 }
