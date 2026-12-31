@@ -12,18 +12,60 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13356",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:11877",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002169",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002161",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001933",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Mus musculus",
+  "organism_id": "NCBITaxon:10090",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "e9cfe434",
@@ -31,6 +73,8 @@
   "evidence_strength": 3,
   "source_quote": "Furthermore, by interbreeding animals that contain both the deleted and the duplicated chromosomes, we obtained animals homozygous for the chromosome with the duplicated region at the expected Mendelian ratio (62/99 heterozygotes for the deletion and the duplication, 37/99 homozygotes for the duplication, no homozygotes for the deletion). Mice homozygous for the chromosome with the duplication were interbred and produced normal-sized litters.",
   "genotype": "heterozygous or homozygous 550-kb Idd-to-Arvcf duplication on mouse chromosome 16",
+  "genotype_id": null,
   "assay": "trans-recombination chimera breeding, intercross Mendelian ratio analysis, and fertility assessment",
-  "notes": "Relevant to human 22q11.2 duplication, cat eye syndrome, and derivative 22 syndrome, which involve extra copies of this 22q11 region."
+  "assay_id": null,
+  "notes": "Relevant to human 22q11.2 duplication, cat eye syndrome, and derivative 22 syndrome, which involve extra copies of this 22q11 region. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, NCBITaxon:10090): MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:13356 (Dgcr2/Idd), NCBIGene:11877 (Arvcf), MP:0002169 (no abnormal phenotype detected), MP:0002161 (abnormal fertility/fecundity), MP:0001933 (abnormal litter size); context NCBITaxon:10090 (genotype_id and composite assay_id left null). Claim-only (semantic_triple: null, DESIGN.md A7): 16-gene contiguous duplication sub-interval with normal viability and fertility; RTX-KG2 triple check N/A."
 }

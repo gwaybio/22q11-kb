@@ -12,18 +12,55 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13356",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:11877",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004157",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0010402",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000266",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Mus musculus",
+  "organism_id": "NCBITaxon:10090",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "2daafaaf",
@@ -31,7 +68,10 @@
   "evidence_strength": 3,
   "source_quote": "We did not detect any cardiovascular abnormalities such as interrupted aortic arch, ventricular septal defect, or any other cardiac or conotruncal defects in the five heterozygotes investigated by necropsy and by microscopic examination of histological sections of the conotruncal region.",
   "tissue": "heart",
+  "tissue_id": "UBERON:0000948",
   "genotype": "heterozygous 550-kb Idd-to-Arvcf deletion on mouse chromosome 16 (4- to 5-month-old adults)",
+  "genotype_id": null,
   "assay": "necropsy and serial H&E histological sectioning of the heart and conotruncal region",
-  "notes": "Validated mouse deletion model with serial 5-um histological sectioning across 80-100 um of the conotruncal region (n=5 heterozygotes, n=3 wild-type controls); complements E18.5 corrosion cast analysis (n=22 heterozygotes)."
+  "assay_id": null,
+  "notes": "Validated mouse deletion model with serial 5-um histological sectioning across 80-100 um of the conotruncal region (n=5 heterozygotes, n=3 wild-type controls); complements E18.5 corrosion cast analysis (n=22 heterozygotes). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, NCBITaxon:10090): MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:13356 (Dgcr2/Idd), NCBIGene:11877 (Arvcf), MP:0004157 (interrupted aortic arch), MP:0010402 (ventricular septal defect), MP:0000266 (abnormal heart morphology); context NCBITaxon:10090, UBERON:0000948 (heart; genotype_id and composite assay_id left null). Claim-only (semantic_triple: null, DESIGN.md A7): negative multi-phenotype result for a 16-gene sub-deletion interval; RTX-KG2 triple check N/A."
 }

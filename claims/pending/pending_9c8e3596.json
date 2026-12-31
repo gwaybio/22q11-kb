@@ -12,18 +12,50 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13356",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:11877",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006126",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004113",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Mus musculus",
+  "organism_id": "NCBITaxon:10090",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "9c8e3596",
@@ -31,7 +63,10 @@
   "evidence_strength": 3,
   "source_quote": "To examine the architecture of the major blood vessels of the heart, E18.5 heterozygous (22/34) and wild-type (12/34) embryos were perfused by intracardiac injection with corrosion cast. All embryos demonstrated a normal pattern of the outflow tracts and major vessel branching from the aortic arch region (Fig. 4b).",
   "tissue": "heart and aortic arch",
+  "tissue_id": null,
   "genotype": "heterozygous 550-kb Idd-to-Arvcf deletion on mouse chromosome 16 (E18.5 embryos)",
+  "genotype_id": null,
   "assay": "intracardiac red acrylic corrosion cast perfusion and stereomicroscopy",
-  "notes": "Negative result excluding the 16 deleted genes (including 13 shared with the 1.2-Mb Es2-to-Ufd1l deletion of Lindsay et al. 1999) as singly or jointly sufficient for 22q11.2DS/VCFS/DGS cardiovascular defects."
+  "assay_id": null,
+  "notes": "Negative result excluding the 16 deleted genes (including 13 shared with the 1.2-Mb Es2-to-Ufd1l deletion of Lindsay et al. 1999) as singly or jointly sufficient for 22q11.2DS/VCFS/DGS cardiovascular defects. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, NCBITaxon:10090): MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:13356 (Dgcr2/Idd), NCBIGene:11877 (Arvcf), MP:0006126 (abnormal cardiac outflow tract development), MP:0004113 (abnormal aortic arch morphology); context NCBITaxon:10090 (composite tissue, genotype_id, and assay_id left null). Claim-only (semantic_triple: null, DESIGN.md A7): negative developmental finding for a 16-gene sub-deletion interval; RTX-KG2 triple check N/A."
 }
