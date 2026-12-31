@@ -8,7 +8,18 @@
   "source_date": "2013-08-07",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +30,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Go/No-Go response inhibition task",
   "pending_id": "c86bce2f",
   "claim_text": "Children with 22q11.2 deletion syndrome aged 7–14 years exhibit aberrant reactive response inhibition on a Go/No-Go task, showing no change in No-Go accuracy as the number of preceding Go trials increases from one to three to five (F(2, 92) = 0.05, p = 0.95; 71.7%, 72.4%, and 72.0%), whereas typically developing children show significantly improved No-Go accuracy (F(2, 70) = 7.07, p = 0.002; 71.7%, 78.5%, and 82.1%).",
@@ -31,5 +48,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "There was a significant effect of No-Go trial type on accuracy in TD children, such that when No-Go trials were preceded by increasing numbers of Go trials, TD children had greater accuracy [F(2, 70) = 7.07, p = 0.002; mean accuracy = 71.7(19.2), 78.5(15.5), and 82.1(15.5)% for one, three, and five preceding Go trials, respectively]. By contrast, children with 22q11.2DS demonstrated no change in performance across trial types [F(2, 92) = 0.05, p = 0.95; mean accuracy = 71.7(16.4), 72.4(16.5), and 72.0(18.0)% for one, three, and five preceding Go trials, respectively; Figure 3A].",
-  "notes": "n = 47 children with 22q11.2DS vs. n = 36 TD children (ages 7–14 years). Nominal Group x Trial Type interaction (F(2, 162) = 3.83, p = 0.02) did not survive FDR correction, whereas the within-TD Trial Type effect (p = 0.002) survived FDR correction. False-alarm RT on incorrect No-Go trials did not differ between groups."
+  "notes": "n = 47 children with 22q11.2DS vs. n = 36 TD children (ages 7–14 years). Nominal Group x Trial Type interaction (F(2, 162) = 3.83, p = 0.02) did not survive FDR correction, whereas the within-TD Trial Type effect (p = 0.002) survived FDR correction. False-alarm RT on incorrect No-Go trials did not differ between groups. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a measured Go/No-Go behavioral task outcome (reactive response inhibition accuracy across trial types; Group x Trial Type interaction did not survive FDR). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0033051 (Impaired executive functioning), NCBITaxon:9606 (Homo sapiens)."
 }
