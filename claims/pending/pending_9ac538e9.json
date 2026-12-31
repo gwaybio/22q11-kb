@@ -13,11 +13,29 @@
   "source_date": "2002-03-19",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5625",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "PRODH",
+    "subject_id": "NCBIGene:5625",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "schizophrenia",
+    "object_id": "MONDO:0005090",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
@@ -27,9 +45,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "source_quote": "Two of the additional variants demonstrated evidence for transmission disequilibrium: PRODH2 *1482 (Asp-426→Asp) in exon 11 showed a significant 2-fold overtransmission of the less common PRODH2 *1482 allele 2 (HHRR, P = 0.038; TDT, P = 0.025; T/nT, 30/15), whereas PRODH2 *1766 (Gln-521→Arg) in exon 13 showed a trend for overtransmission of the most common PRODH2 *1766 allele 2 (HHRR, P = 0.12; TDT, P = 0.07; T/nT, 6/14).",
+  "source_quote": "Two of the additional variants demonstrated evidence for transmission disequilibrium: PRODH2 *1482 (Asp-426\u2192Asp) in exon 11 showed a significant 2-fold overtransmission of the less common PRODH2 *1482 allele 2 (HHRR, P = 0.038; TDT, P = 0.025; T/nT, 30/15), whereas PRODH2 *1766 (Gln-521\u2192Arg) in exon 13 showed a trend for overtransmission of the most common PRODH2 *1766 allele 2 (HHRR, P = 0.12; TDT, P = 0.07; T/nT, 6/14).",
   "assay": "SNP genotyping and family-based transmission disequilibrium testing (HHRR, TDT)",
-  "notes": "Note for Grounder: In Liu et al. (2002), 'PRODH2' (also 'HsPOX2') refers to the chromosome 22q11.2 proline dehydrogenase gene (current HGNC symbol PRODH, NCBIGene:5625), not the chromosome 19 PRODH2 gene."
+  "notes": "Note for Grounder: In Liu et al. (2002), 'PRODH2' (also 'HsPOX2') refers to the chromosome 22q11.2 proline dehydrogenase gene (current HGNC symbol PRODH, NCBIGene:5625), not the chromosome 19 PRODH2 gene. Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:9606), HGNC REST API, and EBI OLS4 (HP); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:9606"
 }

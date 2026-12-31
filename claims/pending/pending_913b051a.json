@@ -13,11 +13,29 @@
   "source_date": "2002-03-19",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5625",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "PRODH",
+    "subject_id": "NCBIGene:5625",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "schizophrenia",
+    "object_id": "MONDO:0005090",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
@@ -27,9 +45,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "source_quote": "In the subset of AS probands with early childhood deviant behavioral profiles, transmission of the three-marker haplotype PRODH2 *1766/1945/2026 2–2-1 was associated with an odds ratio (approximate relative risk) of 4.6 [95% confidence interval (CI), 1.4–14.2], a 2.4-fold increase compared with the entire AS sample. When families were stratified according to age of DSM-IV schizophrenia onset (AS ≤ 18), transmission of the 2–2-1 risk haplotype was also associated with an increase in the relative risk to 3.3 (95% CI, 1.1–9.8) (Fig. 1 d ).",
+  "source_quote": "In the subset of AS probands with early childhood deviant behavioral profiles, transmission of the three-marker haplotype PRODH2 *1766/1945/2026 2\u20132-1 was associated with an odds ratio (approximate relative risk) of 4.6 [95% confidence interval (CI), 1.4\u201314.2], a 2.4-fold increase compared with the entire AS sample. When families were stratified according to age of DSM-IV schizophrenia onset (AS \u2264 18), transmission of the 2\u20132-1 risk haplotype was also associated with an increase in the relative risk to 3.3 (95% CI, 1.1\u20139.8) (Fig. 1 d ).",
   "assay": "stratified three-marker haplotype HHRR analysis",
-  "notes": "Note for Grounder: In Liu et al. (2002), 'PRODH2' (also 'HsPOX2') refers to the chromosome 22q11.2 proline dehydrogenase gene (current HGNC symbol PRODH, NCBIGene:5625), not the chromosome 19 PRODH2 gene."
+  "notes": "Note for Grounder: In Liu et al. (2002), 'PRODH2' (also 'HsPOX2') refers to the chromosome 22q11.2 proline dehydrogenase gene (current HGNC symbol PRODH, NCBIGene:5625), not the chromosome 19 PRODH2 gene. Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:9606), HGNC REST API, and EBI OLS4 (HP); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:9606"
 }
