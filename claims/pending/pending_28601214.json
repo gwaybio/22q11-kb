@@ -8,7 +8,13 @@
   "source_date": "2014-11-25",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,22 +25,27 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "spermatozoon",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000019",
   "tissue": "semen",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001968",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "triple-color sperm fluorescence in situ hybridization (LSI TUPLE1, LSI ARSA, CEP6)",
-  "assay_id": null,
+  "assay_id": "OBI:0003094",
   "variant": null,
   "claim_text": "In spermatozoa from fathers of individuals with 22q11.2 deletion syndrome (n = 9), the mean frequency of 22q11.2 deletions (0.28% ± 0.05%) is significantly higher than that of 22q11.2 duplications (0.11% ± 0.02%; Wilcoxon P = 0.004), with no correlation between deletion and duplication frequencies across fathers (Spearman P = 0.194).",
   "claim_type": "genetic_association",
@@ -42,6 +53,6 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Concerning the participation of the inter-chromatid and/or intra-chromatid NAHR in the generation of anomalies, no correlation was observed between deletion and duplication frequencies in DGS/VCFS fathers (Spearman correlation; P = 0.194). Furthermore, a significant increase in the mean frequency of 22q11.2 deletions was observed compared with the mean frequency of 22q11.2 duplications (Wilcoxon test; P = 0.004) (Figure 3).",
-  "notes": "Divergence between deletion and duplication frequencies is inconsistent with purely reciprocal inter-chromatid/inter-chromosomal NAHR.",
+  "notes": "Divergence between deletion and duplication frequencies is inconsistent with purely reciprocal inter-chromatid/inter-chromosomal NAHR. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (lookup-ids); RTX-KG2 check N/A (claim-only). Claim-only (semantic_triple: null) per DESIGN.md A7 as a within-cohort comparison of sperm 22q11.2 deletion vs duplication frequencies and null inter-individual correlation. Entities/context: MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens), CL:0000019 (sperm), UBERON:0001968 (semen), OBI:0003094 (fluorescence in-situ hybridization assay).",
   "pending_id": "28601214"
 }
