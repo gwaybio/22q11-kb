@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P16104",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q06609",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O60934",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006302",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +41,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "6debd7af",
@@ -32,5 +58,8 @@
   "cell_type": "lymphoblastoid cell",
   "assay": "chromatin immunoprecipitation coupled with quantitative PCR (ChIP-qPCR)",
   "source_quote": "When compared to 9q34, all four PATRR regions had individual fold increase levels ranging from 1.17 to 1.65 over the background with the combined PATRR values having significant fold increases of 1.26 (γH2AX), 1.39 (Rad51) and 1.48 (NBS1) with P -values of 0.0016, 0.0001 and 0.0001, respectively. When compared to the 10q26.1 background, the same trend was observed with all but one of the individual combinations assayed indicating an increased propensity for binding DSB proteins and total PATRR values demonstrating significant fold increases of 1.08 (γH2AX), 1.37 (Rad51) and 1.17 (NBS1) with P -values of 0.011, 0.0001 and 0.0002, respectively ( Table 3 and Supplementary Material, Fig. S3 ).",
-  "notes": "Table 3 (one-sample t-test vs mean of 1). PATRR22 medians: vs 9q34 gamma-H2AX 1.51, Rad51 1.55, NBS1 1.65; vs 10q26.1 gamma-H2AX 1.21, Rad51 1.52, NBS1 1.34."
+  "notes": "Table 3 (one-sample t-test vs mean of 1). PATRR22 medians: vs 9q34 gamma-H2AX 1.51, Rad51 1.55, NBS1 1.65; vs 10q26.1 gamma-H2AX 1.21, Rad51 1.52, NBS1 1.34. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 (GO/CL/OBI): UniProtKB:P16104 (H2AX, normalizes to NCBIGene:3014), UniProtKB:Q06609 (RAD51, NCBIGene:5888), UniProtKB:O60934 (NBN/NBS1, NCBIGene:4683), GO:0006302 (double-strand break repair); context NCBITaxon:9606, CL:0017005 (lymphoblast), OBI:0002169 (ChIP-qPCR assay). Claim-only (semantic_triple: null per DESIGN.md A7): quantitative ChIP-qPCR enrichment across genomic backgrounds; no RTX-KG2 triple.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0017005",
+  "assay_id": "OBI:0002169"
 }

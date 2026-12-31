@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P16104",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q06609",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O60934",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006302",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +41,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "2b4f85d4",
@@ -32,5 +58,8 @@
   "cell_type": "peripheral blood lymphocyte",
   "assay": "chromatin immunoprecipitation coupled with quantitative PCR (ChIP-qPCR)",
   "source_quote": "Initial results showed an increased association to PATRR-DNA with each DSB-associated antibody tested, with the range for individual PATRRs between 1.03 and 1.58 fold increase over the control region. When combining the data from the four PATRR regions, they demonstrate a significant fold increase of 1.20 (γH2AX), 1.15 (Rad51) and 1.21 (NBS1) with P -values of 0.0002, 0.0005 and 0.0086, respectively, using the one-sample t-test ( Table 2 and Supplementary Material, Fig. S1 ).",
-  "notes": "Table 2 (one-sample t-test vs mean of 1). Individual PATRR medians vs 6q26: PATRR17 (1.58/1.41/1.36), PATRR8 (1.20/1.03/1.33), PATRR11 (1.10/1.07/1.05), PATRR22 (1.25/1.16/1.21) for gamma-H2AX/Rad51/NBS1. Note: Table 2 title has a typo 'Rad52' where the column header and text state Rad51."
+  "notes": "Table 2 (one-sample t-test vs mean of 1). Individual PATRR medians vs 6q26: PATRR17 (1.58/1.41/1.36), PATRR8 (1.20/1.03/1.33), PATRR11 (1.10/1.07/1.05), PATRR22 (1.25/1.16/1.21) for gamma-H2AX/Rad51/NBS1. Note: Table 2 title has a typo 'Rad52' where the column header and text state Rad51. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 (GO/CL/OBI): UniProtKB:P16104 (H2AX, normalizes to NCBIGene:3014), UniProtKB:Q06609 (RAD51, NCBIGene:5888), UniProtKB:O60934 (NBN/NBS1, NCBIGene:4683), GO:0006302 (double-strand break repair); context NCBITaxon:9606, CL:4030030 (peripheral blood lymphocyte), OBI:0002169 (ChIP-qPCR assay). Claim-only (semantic_triple: null per DESIGN.md A7): quantitative ChIP-qPCR enrichment of DSB proteins at genomic PATRR loci; no RTX-KG2 triple.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:4030030",
+  "assay_id": "OBI:0002169"
 }

@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P16104",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q06609",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O60934",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006302",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +41,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "2ec6cd4c",
@@ -32,5 +58,8 @@
   "tissue": "testis",
   "assay": "chromatin immunoprecipitation coupled with quantitative PCR (ChIP-qPCR)",
   "source_quote": "When combining all PATRR data for a given antibody there remains a significant increase in association above background with 1.49 fold for γH2AX, 1.62 for Rad51 and 1.18 for NBS1 with P -values of 0.0036, 0.0055 and 0.0037, respectively ( Supplementary Material, Table S2 ). When comparing the median fold increase of testis to normal lymphoblastoid results, only one marker (Rad51) showed a consistent increase in meiotic cells compared to mitotic cells across all the PATRR regions, while the other two markers (γH2AX and NBS1) had similar results between the two cell types ( Supplementary Material, Fig. S5 ).",
-  "notes": "Normal white male testicular tissue donors aged 58-79 years (Supplementary Table S2). Individual PATRR fold increases ranged from 1.04 to 1.79."
+  "notes": "Normal white male testicular tissue donors aged 58-79 years (Supplementary Table S2). Individual PATRR fold increases ranged from 1.04 to 1.79. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 (GO/UBERON/OBI): UniProtKB:P16104 (H2AX, NCBIGene:3014), UniProtKB:Q06609 (RAD51, NCBIGene:5888), UniProtKB:O60934 (NBN/NBS1, NCBIGene:4683), GO:0006302 (double-strand break repair); context NCBITaxon:9606, UBERON:0000473 (testis), OBI:0002169 (ChIP-qPCR assay). Claim-only (semantic_triple: null per DESIGN.md A7): quantitative ChIP-qPCR enrichment in testicular tissue; no RTX-KG2 triple.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000473",
+  "assay_id": "OBI:0002169"
 }

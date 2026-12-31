@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Pathway",
+      "identifier": "GO:1990414",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006310",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +31,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "abdac778",
@@ -32,5 +48,7 @@
   "cell_type": "peripheral blood lymphocyte",
   "assay": "sister chromatid exchange (SCE) analysis coupled with fluorescence in situ hybridization (FISH)",
   "source_quote": "In cultured peripheral blood samples, 11q23 (2.12–2.2%) and 8q24 (2.2–2.5%) are both significantly higher than 6q26 (1.2–1.5%); statistical significance was determined using McNemar test of equality of proportions (1-sided): 11q23—replicate A: P 1 =0.028 and replicate B: p 2 =0.004; and 8q24—replicate A: P 1 =0.008 and replicate B: P 2 =0.003.",
-  "notes": "Table 1: Normal PB-A (540 metaphases, 2970 total SCEs) and Normal PB-B (540 metaphases, 2912 total SCEs). SCEs at PATRR22 (22q11) vs 21q could not be accurately scored due to small chromosome size."
+  "notes": "Table 1: Normal PB-A (540 metaphases, 2970 total SCEs) and Normal PB-B (540 metaphases, 2912 total SCEs). SCEs at PATRR22 (22q11) vs 21q could not be accurately scored due to small chromosome size. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (GO/CL): GO:1990414 (replication-born double-strand break repair via sister chromatid exchange), GO:0006310 (DNA recombination); context NCBITaxon:9606, CL:4030030 (peripheral blood lymphocyte); composite SCE+FISH assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): quantitative locus-specific SCE frequency comparison across PATRR regions; no RTX-KG2 triple.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:4030030"
 }
