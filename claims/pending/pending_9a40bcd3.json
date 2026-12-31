@@ -14,23 +14,47 @@
   "source_tier": "primary",
   "source_quote": "Of 411 infants with non-SCID T-cell lymphopenia (Table 1 and Table 5), 136 (33%) were reported to have a recognized congenital syndrome associated with T-cell impairment. Of these syndromic infants, 78 (57%) had DiGeorge syndrome/chromosome 22q11.2 deletion, followed by 21 (15%) with trisomy 21.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Decreased total T cell count",
+    "object_id": "HP:0005403"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005403",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "T cell",
+  "cell_type_id": "CL:0000084",
   "assay": "TREC PCR newborn screening and flow cytometry",
-  "notes": "Retrospective observational study across 11 US SCID newborn screening programs (10 states plus Navajo Area Indian Health Service, Jan 2008-Jul 2013, N = 3,030,083 newborns). Definitions of non-SCID T-cell lymphopenia varied across programs. PubMed lists an erratum (JAMA. 2014 Nov 26;312(20):2169); PMC4492158 full text was used.",
+  "notes": "Retrospective observational study across 11 US SCID newborn screening programs (10 states plus Navajo Area Indian Health Service, Jan 2008-Jul 2013, N = 3,030,083 newborns). Definitions of non-SCID T-cell lymphopenia varied across programs. PubMed lists an erratum (JAMA. 2014 Nov 26;312(20):2169); PMC4492158 full text was used. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (MONDO:0018923 project anchor for 22q11.2 deletion syndrome/DiGeorge syndrome; HP:0005403 Decreased total T cell count; context NCBITaxon:9606, CL:0000084; compound assay left ungrounded; RTX-KG2 check unavailable: literature.rtx_kg2 module absent).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }

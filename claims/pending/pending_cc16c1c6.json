@@ -16,21 +16,44 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005403",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "T cell",
+  "cell_type_id": "CL:0000084",
   "assay": "TREC PCR newborn screening and flow cytometry",
-  "notes": "From 11 US SCID newborn screening programs (N = 3,030,083 newborns, Jan 2008-Jul 2013). Table 5 footnote b specifies 3 infants with complete DiGeorge syndrome and absent T cells among the 78 DiGeorge cases, 2 of whom received a thymus transplant. PubMed lists an erratum (JAMA. 2014 Nov 26;312(20):2169).",
+  "notes": "From 11 US SCID newborn screening programs (N = 3,030,083 newborns, Jan 2008-Jul 2013). Table 5 footnote b specifies 3 infants with complete DiGeorge syndrome and absent T cells among the 78 DiGeorge cases, 2 of whom received a thymus transplant. PubMed lists an erratum (JAMA. 2014 Nov 26;312(20):2169). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (MONDO:0018923, MONDO:0008564, HP:0005403; context NCBITaxon:9606, CL:0000084; compound assay left ungrounded; claim-only per DESIGN.md A7 as clinical outcome/procedure observation; RTX-KG2 check unavailable: literature.rtx_kg2 module absent).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }
