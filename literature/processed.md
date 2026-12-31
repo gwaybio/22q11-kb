@@ -207,3 +207,4 @@
 | Peyvandi 2013 | 23604262 | 14 | 2026-12-30 | 38ac2335, e539f14f, ea8a502e, c00a7070, 30f8450a, 5f70e08e, 891076ee, 9189eab2, 7cbfcb87, d07c36ee, 6b56f0fe, c0ac3c88, fe4fff53, 2882dbc8 |
 | Randall 2009 | 19855134 | 13 | 2026-12-30 | a84eed9c, f39d19f5, dfd52190, 4121d06f, 591fb9d0, 6988b08d, 6fa16aca, e5d965f6, 3c30a8ea, 41405a6d, b30c8c50, 9c82cd1a, f01b379a |
 | Repetto 2014 | 25377008 | 10 | 2026-12-30 | pending_45f3f2a4, pending_073847b8, pending_332caf0b, pending_41c6c281, pending_46f4fe0b, pending_d9077c11, pending_ab051af9, pending_1c5d6940, pending_f846fc47, pending_77422a47 |
+| Devriendt 1998 | 9733045 | 4 | 2026-12-30 | b12f4723, 1d1d8bbe, 9a8375d1, 8f268041 |
