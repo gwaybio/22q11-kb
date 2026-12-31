@@ -8,7 +8,18 @@
   "source_date": "2017-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "semantic_triple": null,
@@ -18,21 +29,26 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "cerebral cortex",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000956",
   "genotype": "22q11.2 microdeletion",
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "061c2dc2",
   "claim_text": "In the independent Syracuse young-adult replication cohort (28 22q11.2DS vs 28 matched controls, ages 18-26), significant resting-state within-network hypoconnectivity in 22q11.2DS occurs in predominantly frontal and posteromedial cortical regions across 5 ICNs: left executive, right executive, DMN, posterior DMN, and a combined ACC/precuneus and salience network (FWE-corrected P <= 0.001).",
@@ -45,5 +61,5 @@
   "independence_flags": [
     "Partially overlapping Syracuse cohort with Mattiaccio et al. 2016 (PMID:26855683)"
   ],
-  "notes": "Syracuse replication cohort (n=28 22q11.2DS, n=28 controls, ages 18-26); Table 2B cluster FWE-corrected P < 0.001 to 0.001."
+  "notes": "Syracuse replication cohort (n=28 22q11.2DS, n=28 controls, ages 18-26); Table 2B cluster FWE-corrected P < 0.001 to 0.001. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0012638 (Abnormal nervous system physiology), NCBITaxon:9606 (Homo sapiens), UBERON:0000956 (cerebral cortex), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null) per DESIGN.md A7 because quantitative resting-state fMRI within-network hypoconnectivity across specific ICNs has no exact HPO phenotype term; RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

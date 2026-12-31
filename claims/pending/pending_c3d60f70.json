@@ -8,7 +8,23 @@
   "source_date": "2017-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "semantic_triple": null,
@@ -18,21 +34,26 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "cerebral cortex",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000956",
   "genotype": "22q11.2 microdeletion",
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "c3d60f70",
   "claim_text": "Within 22q11.2DS, Lasso logistic regression classifiers trained on UCLA resting-state ICN maps (n = 10 high-risk vs 18 low-risk on SIPS positive symptoms) generalized to the independent Syracuse 22q11.2DS cohort (n = 8 high-risk vs 20 low-risk) with Bonferroni-significant accuracy (P < 0.0042) for 4 of 12 networks: ACC/precuneus (86%, P = 0.0002), DMN (82%, P = 0.0004), left executive (79%, P = 0.0019), and salience (79%, P < 0.0001).",
@@ -46,5 +67,5 @@
     "71% (47/66) of UCLA cohort overlaps with Schreiner et al. 2014 (PMID:23912681)",
     "Partially overlapping Syracuse cohort with Mattiaccio et al. 2016 (PMID:26855683)"
   ],
-  "notes": "Strength 3 (independently replicated across two cohorts, but small high-risk subgroups n=10 UCLA and n=8 Syracuse, and cross-sectional SIPS positive symptom risk >=3 rather than longitudinal psychosis conversion). HR and LR subgroups did not differ in age, sex, IQ, or scanner site in either cohort."
+  "notes": "Strength 3 (independently replicated across two cohorts, but small high-risk subgroups n=10 UCLA and n=8 Syracuse, and cross-sectional SIPS positive symptom risk >=3 rather than longitudinal psychosis conversion). HR and LR subgroups did not differ in age, sex, IQ, or scanner site in either cohort. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis), HP:0012638 (Abnormal nervous system physiology), NCBITaxon:9606 (Homo sapiens), UBERON:0000956 (cerebral cortex), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null) per DESIGN.md A7 because within-22q11.2DS cross-site psychosis-risk classifier accuracy from rs-fMRI ICN maps has no exact Biolink predicate; RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
