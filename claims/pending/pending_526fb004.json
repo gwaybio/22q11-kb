@@ -13,7 +13,18 @@
   "source_date": "1993-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -24,12 +35,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "source_quote": "Chromosome analysis in five cases did not show a deletion at high resolution, but fluorescent in situ hybridisation using probe DO832 showed a deletion within chromosome 22q11 in all cases.",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "high-resolution chromosome analysis; fluorescent in situ hybridisation using probe DO832",
-  "notes": "Full text unavailable, extracted from abstract. PMC1016562 XML is publisher-restricted (BMJ) and PDF endpoints are gated by anti-bot challenges. Small case series (n=5); evidence_strength set to 2 (abstract-only cap is 3)."
+  "notes": "Full text unavailable, extracted from abstract. PMC1016562 XML is publisher-restricted (BMJ) and PDF endpoints are gated by anti-bot challenges. Small case series (n=5); evidence_strength set to 2 (abstract-only cap is 3). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (MONDO/HPO): MONDO:0018923 (22q11.2 deletion syndrome; exact MONDO synonym 'conotruncal anomaly face syndrome'), HP:0001710 (Conotruncal defect), NCBITaxon:9606 (Homo sapiens); assay_id omitted for compound assay. Claim-only (semantic_triple: null, DESIGN.md A7): diagnostic cytogenetic/FISH detection of a chromosomal 22q11 submicroscopic deletion in CAFS (synonymous with MONDO:0018923; no single-gene or HGVS Mutation node and no self-referential Disease->Disease edge). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
