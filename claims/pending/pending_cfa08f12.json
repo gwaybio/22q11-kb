@@ -8,17 +8,50 @@
   "source_date": "2013-10-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:573084",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "ZP:0003099",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "ZP:0006625",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "ZP:0004375",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "tbx2a",
+    "subject_id": "NCBIGene:573084",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "pharyngeal arch morphology, abnormal",
+    "object_id": "ZP:0003099",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,8 +63,10 @@
   "evidence_type": "ECO:0000179",
   "source_quote": "At 96 hpf, MO2 morphants of ET33-1B displayed disorganization of all PAs (Figure 3B), with a malformed hyoid and defective cartilage in posterior PAs (Figure 3C, D) as demonstrated using Alcian Blue staining [48].",
   "organism": "zebrafish (Danio rerio)",
+  "organism_id": "NCBITaxon:7955",
   "tissue": "pharyngeal arches",
+  "tissue_id": "UBERON:0002539",
   "genotype": "ET33-1B transgenic; tbx2a MO2 morphant",
   "assay": "Alcian Blue cartilage staining and fluorescence imaging",
-  "notes": "Co-injection of MO2 with p53 MO produced the same phenotype, ruling out p53-mediated nonspecific morpholino toxicity; MO1 and MO3 produced similar pharyngeal arch defects."
+  "notes": "Co-injection of MO2 with p53 MO produced the same phenotype, ruling out p53-mediated nonspecific morpholino toxicity; MO1 and MO3 produced similar pharyngeal arch defects. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:7955) and EBI OLS4 ZP: NCBIGene:573084 (tbx2a), ZP:0003099 (pharyngeal arch morphology, abnormal), ZP:0006625 (pharyngeal arch disorganized, abnormal), ZP:0004375 (pharyngeal arch cartilage morphology, abnormal); context NCBITaxon:7955, UBERON:0002539 (pharyngeal arch); RTX-KG2 helper unavailable locally (No module named literature.rtx_kg2)."
 }

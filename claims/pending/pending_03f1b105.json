@@ -8,17 +8,45 @@
   "source_date": "2013-10-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:573084",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "ZP:0003150",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "ZP:0007759",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "tbx2a",
+    "subject_id": "NCBIGene:573084",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "pharyngeal pouch morphology, abnormal",
+    "object_id": "ZP:0003150",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,8 +58,10 @@
   "evidence_type": "ECO:0000179",
   "source_quote": "However, in the morphants, this process was affected, with endodermal pouches failing to out-pocket and mesenchymal condensation becoming fused (arrows and asterisks, Figure 3G). Taken together, these results demonstrated that tbx2a is not involved in the patterning and migration of NCCs, but is required for proper mesenchymal condensation and subsequent cartilage differentiation.",
   "organism": "zebrafish (Danio rerio)",
+  "organism_id": "NCBITaxon:7955",
   "tissue": "pharyngeal arches",
+  "tissue_id": "UBERON:0002539",
   "genotype": "tbx2a MO2 morphant",
   "assay": "whole-mount in situ hybridization (WISH) for dlx2a and tbx2a",
-  "notes": "Assessed at 48 hpf (Figure 3F-G); endodermal pouch failure prevents separation of the three NCC streams into seven discrete mesenchymal condensations."
+  "notes": "Assessed at 48 hpf (Figure 3F-G); endodermal pouch failure prevents separation of the three NCC streams into seven discrete mesenchymal condensations. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:7955) and EBI OLS4 ZP: NCBIGene:573084 (tbx2a), ZP:0003150 (pharyngeal pouch morphology, abnormal), ZP:0007759 (mesenchyme pharyngeal arch morphology, abnormal); context NCBITaxon:7955, UBERON:0002539 (pharyngeal arch); RTX-KG2 helper unavailable locally (No module named literature.rtx_kg2)."
 }
