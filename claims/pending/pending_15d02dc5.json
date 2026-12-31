@@ -11,7 +11,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100790",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +33,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "15d02dc5",
@@ -30,5 +46,6 @@
   "evidence_strength": 3,
   "knowledge_level": "statistical_association",
   "source_quote": "There were no significant differences in frequency of features between males and females (results not shown), except for hernias (14 males, 3 females; P = 0.0009).",
-  "notes": "Cohort of 78 adults (36 males, 42 females) with 22q11DS; Table I lists hernia repairs (inguinal, umbilical, and/or femoral) in 17/78 (21.8%)."
+  "notes": "Cohort of 78 adults (36 males, 42 females) with 22q11DS; Table I lists hernia repairs (inguinal, umbilical, and/or femoral) in 17/78 (21.8%). Claim-only (DESIGN.md A7): sex-stratified prevalence comparison (males vs. females) and null sex-difference finding across other clinical features. Grounding (2026-12-30): SRI Name Resolver + Node Normalizer (MONDO/HPO); organism_id NCBITaxon:9606. RTX-KG2 TRAPI unavailable (HTTP 503).",
+  "organism_id": "NCBITaxon:9606"
 }

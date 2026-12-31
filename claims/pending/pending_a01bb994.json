@@ -9,9 +9,27 @@
   "source_date": "2005-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cardiovascular system morphology",
+    "object_id": "HP:0030680",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0030680",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "a01bb994",
@@ -30,5 +53,6 @@
   "evidence_strength": 3,
   "knowledge_level": "observation",
   "source_quote": "As expected, after adjusting for ascertainment source, rates of patients with major CVM (25.8%; 95% CI 9.5, 42.1) and schizophrenia (22.6%; 95% CI 7.0, 38.2) were lower than unadjusted frequencies in the total sample: 41/78 (52.6%) and 39/78 (50.0%), respectively.",
-  "notes": "Cross-sectional and lifetime medical record study of 78 FISH-confirmed adults with 22q11DS (mean age 31.5 ± 10.5 years). Ascertainment-adjusted CVM rate estimated in the schizophrenia ascertainment subgroup (n=31; 8/31)."
+  "notes": "Cross-sectional and lifetime medical record study of 78 FISH-confirmed adults with 22q11DS (mean age 31.5 ± 10.5 years). Ascertainment-adjusted CVM rate estimated in the schizophrenia ascertainment subgroup (n=31; 8/31). Grounding (2026-12-30): SRI Name Resolver + Node Normalizer (MONDO/HPO); organism_id NCBITaxon:9606. RTX-KG2 TRAPI unavailable (HTTP 503).",
+  "organism_id": "NCBITaxon:9606"
 }

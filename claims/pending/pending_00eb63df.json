@@ -11,7 +11,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +28,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "00eb63df",
@@ -30,5 +41,6 @@
   "evidence_strength": 3,
   "knowledge_level": "statistical_association",
   "source_quote": "The number of features per patient was significantly correlated with the number of lifetime hospitalizations (Spearman rho = 0.41; P = 0.0002).",
-  "notes": "Cohort of 78 adults with 22q11DS; patients had a median of 9 (range 3–22) of 43 clinical features and a median of 6 (range 0–19) documented non-psychiatric hospitalizations (including ER visits and day surgery)."
+  "notes": "Cohort of 78 adults with 22q11DS; patients had a median of 9 (range 3–22) of 43 clinical features and a median of 6 (range 0–19) documented non-psychiatric hospitalizations (including ER visits and day surgery). Claim-only (DESIGN.md A7): measured clinical outcome correlation between lifetime feature count and lifetime hospitalizations. Grounding (2026-12-30): SRI Name Resolver + Node Normalizer (MONDO/HPO); organism_id NCBITaxon:9606. RTX-KG2 TRAPI unavailable (HTTP 503).",
+  "organism_id": "NCBITaxon:9606"
 }

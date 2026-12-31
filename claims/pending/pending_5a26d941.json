@@ -9,9 +9,27 @@
   "source_date": "2005-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hypernasal speech",
+    "object_id": "HP:0001611",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001611",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "5a26d941",
@@ -30,5 +53,6 @@
   "evidence_strength": 3,
   "knowledge_level": "observation",
   "source_quote": "Most (89.7%) had some hypernasality of speech.",
-  "notes": "Directly assessed in 78 FISH-confirmed adults with 22q11DS; hypernasality was excluded from the 43-feature Table I count as a broad screening criterion."
+  "notes": "Directly assessed in 78 FISH-confirmed adults with 22q11DS; hypernasality was excluded from the 43-feature Table I count as a broad screening criterion. Grounding (2026-12-30): SRI Name Resolver + Node Normalizer (MONDO/HPO); organism_id NCBITaxon:9606. RTX-KG2 TRAPI unavailable (HTTP 503).",
+  "organism_id": "NCBITaxon:9606"
 }
