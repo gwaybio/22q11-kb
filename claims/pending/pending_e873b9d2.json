@@ -8,7 +8,33 @@
   "source_date": "2016-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005485",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +45,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "nationwide prospective register-based survival analysis (Poisson regression) linking the Danish Civil Registration System, Danish Psychiatric Central Register, and Danish Cytogenetic Central Registry",
   "pending_id": "e873b9d2",
   "claim_text": "Further adjustment for maternal and paternal age, parental country of origin, and parental mental illness produces nonsignificant reductions in the schizophrenia spectrum disorder incidence rate ratio among 22q11.2 deletion syndrome carriers.",
@@ -31,5 +63,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Further adjustment for potential risk factors (ie, maternal and paternal age, country of origin, and mental illness) resulted in nonsignificant reductions of the IRR.",
-  "notes": "Table 2 shows the IRR in all registered 22q11.2 deletion carriers moved from 8.13 (95% CI 3.65-18.09) in the basic model to 7.74 (+place of birth), 7.94 (+parental age), 8.08 (+parental origin), 6.85 (+parental psychiatric history), and 6.55 (95% CI 2.94-14.59) when adjusted for all confounders simultaneously; proband-only full-adjustment IRR was 5.94 (95% CI 2.13-12.77)."
+  "notes": "Table 2 shows the IRR in all registered 22q11.2 deletion carriers moved from 8.13 (95% CI 3.65-18.09) in the basic model to 7.74 (+place of birth), 7.94 (+parental age), 8.08 (+parental origin), 6.85 (+parental psychiatric history), and 6.55 (95% CI 2.94-14.59) when adjusted for all confounders simultaneously; proband-only full-adjustment IRR was 5.94 (95% CI 2.13-12.77). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0100753 (Schizophrenia), HP:0000709 (Psychosis), MONDO:0005090 (schizophrenia), MONDO:0005485 (psychotic disorder), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): confounder-adjustment sensitivity analysis showing nonsignificant change in IRR. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
