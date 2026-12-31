@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C9031",
   "resurrected_from": null,
   "source_pmid": "PMID:19403480",
   "source_doi": "DOI:10.1542/peds.2008-3400",
@@ -7,11 +7,16 @@
   "source_year": 2009,
   "source_date": "2009-05-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000365",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -23,17 +28,19 @@
       "label": "Gene",
       "identifier": "NCBIGene:55636",
       "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0000589",
-      "edge_type": "HAS_OBJECT"
     }
   ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hearing impairment",
+    "object_id": "HP:0000365",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
@@ -45,6 +52,11 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -62,12 +74,12 @@
   "assay": "retrospective clinical chart and database review",
   "assay_id": null,
   "variant": null,
-  "pending_id": "3d153bca",
-  "claim_text": "In the Children's Hospital of Philadelphia 22q11.2 deletion syndrome cohort, coloboma is rare, occurring in 0.5% (3/564 in text; 3/547 in Table 2) of patients compared with 56% (14/25) of CHD7-mutation-positive CHARGE syndrome patients.",
+  "pending_id": null,
+  "claim_text": "Hearing loss was present in 41% (79/193) of patients in the Children's Hospital of Philadelphia 22q11.2 deletion syndrome cohort, compared with 80% (20/25) of patients with CHD7-mutation-positive CHARGE syndrome.",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
-  "source_quote": "Coloboma was found in 56% of patients with CHARGE syndrome compared to 0.5% (3/564) in patients with a 22q11.2 deletion",
-  "notes": "Discussion text reports 0.5% (3/564) for coloboma in the CHOP 22q11.2DS cohort, whereas Table 2 lists 3/547 (0.5%); both yield 0.5%. CHARGE cohort n=25 (14/25, 56%). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4 HPO (claim-only per DESIGN.md A7: comparative rarity observation across two syndromes). Entities: MONDO:0018923, MONDO:0008965, NCBIGene:55636, HP:0000589; context: NCBITaxon:9606."
+  "source_quote": "Hearing loss was present in 80% of patients with CHARGE, but was also present in a significant number of patients with a 22q11.2 deletion (41%).",
+  "notes": "CHOP 22q11.2DS cohort n=193 (79/193, 41% per Table 2); CHD7-mutation-positive CHARGE cohort n=25 (20/25, 80% per Table 1). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4 HPO (RTX-KG2 TRAPI unavailable). Entities: MONDO:0018923, HP:0000365, MONDO:0008965, NCBIGene:55636; context: NCBITaxon:9606."
 }
