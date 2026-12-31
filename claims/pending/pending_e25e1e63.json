@@ -8,7 +8,18 @@
   "source_date": "2016-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,9 +31,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "e25e1e63",
   "claim_text": "Patients with Parkinson's disease carrying a 22q11.2 deletion exhibit abnormal dopamine transporter (DaT) imaging (4/4 tested: 2 asymmetric, 2 symmetric with longer disease duration) alongside normal structural brain MRI (3/3 tested).",
   "claim_type": "phenotype_association",
@@ -31,5 +48,5 @@
   "knowledge_level": "observation",
   "assay": "dopamine transporter scan and brain MRI",
   "source_quote": "No structural abnormalities were noted in all three patients for whom MRI scan data were available (IPDGC NeuroX 4 and 5, and UK 1). Dopamine transporter scans were abnormal in all four patients for whom these data were available, with asymmetric deficits in two (UK 1 and Dutch 1) and a symmetrical decrease in the other two (IPDGC NeuroX 4 and 5), who had longer disease duration.",
-  "notes": "Small retrospective clinical neuroimaging subset of the 8 identified 22q11.2 deletion carriers."
+  "notes": "Small retrospective clinical neuroimaging subset of the 8 identified 22q11.2 deletion carriers. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923 22q11.2 deletion syndrome, MONDO:0005180 Parkinson disease, NCBITaxon:9606); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7): composite clinical neuroimaging observation (abnormal DaT scan alongside normal structural brain MRI)."
 }

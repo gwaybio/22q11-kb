@@ -8,7 +8,33 @@
   "source_date": "2016-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001337",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002067",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002063",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,9 +46,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "e253a628",
   "claim_text": "Patients with idiopathic Parkinson's disease carrying a 3 Mb 22q11.2 deletion present with typical Parkinson's disease motor features fulfilling UK Brain Bank Criteria, including asymmetric onset of motor symptoms and tremor (7/7 with records) and bradykinesia and rigidity during the disease course (6/6 with data).",
   "claim_type": "phenotype_association",
@@ -30,5 +62,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "The eight patients fulfilled the UK Brain Bank Criteria for Parkinson's disease, had asymmetry in onset of motor symptoms and tremor (seven of seven patients with assessment records available), developed bradykinesia and rigidity during the disease course (six of six patients with available data), and most had a good initial response to levodopa or dopamine agonist treatment (five of six).",
-  "notes": "Retrospective medical record review of 8 unrelated Parkinson's disease patients carrying 3 Mb 22q11.2 deletions."
+  "notes": "Retrospective medical record review of 8 unrelated Parkinson's disease patients carrying 3 Mb 22q11.2 deletions. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923 22q11.2 deletion syndrome, MONDO:0005180 Parkinson disease, HP:0001337 Tremor, HP:0002067 Bradykinesia, HP:0002063 Rigidity, NCBITaxon:9606); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7): multi-phenotype clinical motor presentation summary."
 }

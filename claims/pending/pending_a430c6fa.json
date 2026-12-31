@@ -8,7 +8,23 @@
   "source_date": "2016-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0017279",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,9 +36,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "a430c6fa",
   "claim_text": "Carrying a chromosome 22q11.2 deletion is estimated in post-hoc analysis to confer an approximately 20-fold increased risk of early-onset Parkinson's disease compared with the general population, assuming a 0.024% population carrier frequency.",
   "claim_type": "genetic_association",
@@ -31,5 +53,5 @@
   "knowledge_level": "statistical_association",
   "assay": "array-based copy number variation analysis",
   "source_quote": "Post hoc, we attempted an estimation of increased risk of early-onset Parkinson's disease, conferred by deletions at 22q11.2, which is a 20-times increase compared with the general population (assuming the proportion of carriers of a 22q11.2 deletion is 0·024%; appendix A). However, in view of the small number of cases (five) and the large CIs, this finding should be considered an estimate of the conferred risk.",
-  "notes": "Post-hoc risk estimate based on 5 early-onset Parkinson's disease cases with wide confidence intervals."
+  "notes": "Post-hoc risk estimate based on 5 early-onset Parkinson's disease cases with wide confidence intervals. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer + EBI OLS4 MONDO (MONDO:0018923 22q11.2 deletion syndrome, MONDO:0017279 young-onset Parkinson disease, MONDO:0005180 Parkinson disease, NCBITaxon:9606); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7): post-hoc quantitative risk-ratio estimate between 22q11.2 deletion and early-onset Parkinson disease (no Disease->Disease predicate in edge_constraints.yaml)."
 }

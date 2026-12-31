@@ -8,7 +8,43 @@
   "source_date": "2016-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000716",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012378",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000175",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,9 +56,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "b0b7655a",
   "claim_text": "Patients with idiopathic Parkinson's disease carrying a 22q11.2 deletion ascertained through Parkinson's disease GWAS cohorts can present without a prior diagnosis of 22q11.2 deletion syndrome, despite retrospective features such as hypocalcaemia, depression, fatigue, intellectual disability, or cleft palate.",
   "claim_type": "phenotype_association",
@@ -30,5 +72,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "None of the patients identified presented with a diagnosis of chromosome 22q11.2 deletion syndrome. With hindsight, some cases had other features suggestive of 22q11.2 deletion syndrome, such as hypocalcaemia, depression, fatigue, mental retardation, and cleft palate.",
-  "notes": "Additionally, 0/8 had prior schizophrenia and 0/6 with detailed histories had interrupted aortic arch type B, truncus arteriosus, or tetralogy of Fallot; 2/8 died at ages 51 and 56."
+  "notes": "Additionally, 0/8 had prior schizophrenia and 0/6 with detailed histories had interrupted aortic arch type B, truncus arteriosus, or tetralogy of Fallot; 2/8 died at ages 51 and 56. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923 22q11.2 deletion syndrome, MONDO:0005180 Parkinson disease, HP:0002901 Hypocalcemia, HP:0000716 Depression, HP:0012378 Fatigue, HP:0001249 Intellectual disability, HP:0000175 Cleft palate, NCBITaxon:9606); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7): clinical ascertainment and multi-phenotype retrospective presentation observation."
 }

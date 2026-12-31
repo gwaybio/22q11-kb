@@ -8,7 +8,18 @@
   "source_date": "2016-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,9 +31,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "ca8f1490",
   "claim_text": "Across four independent GWAS case-control cohorts (9,387 patients with idiopathic Parkinson's disease and 13,863 controls), chromosome 22q11.2 deletions are significantly enriched in Parkinson's disease (8 cases vs 0 controls; ten-subgroup Mantel-Haenszel p=0.00082).",
   "claim_type": "genetic_association",
@@ -31,5 +48,5 @@
   "knowledge_level": "statistical_association",
   "assay": "array-based copy number variation analysis",
   "source_quote": "We included array-based copy number variation data from 9387 patients with Parkinson's disease and 13 863 controls. Eight patients with Parkinson's disease and none of the controls had 22q11.2 deletions (p=0·00082).",
-  "notes": "Four-subgroup Mantel-Haenszel p=0.00056; leave-one-out sensitivity analysis excluding each study remained significant (all p<=0.016). All 8 carriers had canonical 3 Mb deletions."
+  "notes": "Four-subgroup Mantel-Haenszel p=0.00056; leave-one-out sensitivity analysis excluding each study remained significant (all p<=0.016). All 8 carriers had canonical 3 Mb deletions. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923 22q11.2 deletion syndrome, MONDO:0005180 Parkinson disease, NCBITaxon:9606); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7): Disease-to-Disease / 22q11.2 CNV enrichment association in Parkinson disease (no Disease->Disease predicate in edge_constraints.yaml)."
 }
