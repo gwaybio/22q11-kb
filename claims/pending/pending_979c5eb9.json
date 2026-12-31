@@ -16,7 +16,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000174",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000220",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,12 +41,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "palate",
+  "tissue_id": "UBERON:0001716",
   "assay": "chi-square test or Fisher exact test; odds ratios with 95% confidence intervals",
-  "notes": "Full text unavailable, extracted from abstract (PMC2818507 XML download restricted by publisher; PMC HTML gated by reCAPTCHA and Europe PMC gated by Cloudflare). Direction, magnitude, and p-values of the race association are not reported in the abstract."
+  "notes": "Full text unavailable, extracted from abstract (PMC2818507 XML download restricted by publisher; PMC HTML gated by reCAPTCHA and Europe PMC gated by Cloudflare). Direction, magnitude, and p-values of the race association are not reported in the abstract. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000174 (Abnormal palate morphology), HP:0000220 (Velopharyngeal insufficiency); context NCBITaxon:9606 (Homo sapiens), UBERON:0001716 (secondary palate); statistical assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7 — demographic modifier association between palatal phenotype and race, no edge_constraints.yaml predicate applies). RTX-KG2 check N/A."
 }
