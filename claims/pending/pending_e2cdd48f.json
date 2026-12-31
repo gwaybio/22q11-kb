@@ -10,7 +10,23 @@
   "source_date": "2016-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5200118",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010794",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,12 +37,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "evidence_strength": 2,
   "assay": "Visual matching task of morphed facial emotional expressions, WISC-IV/WAIS-IV Block Design, and Rey-Osterrieth Complex Figure",
   "source_quote": "Block design was negatively correlated with intrusions (rho = -.75, p = .001), and positively correlated with accuracy at 100% morph level (rho = .66, p = .007) and sharpness (rho = .76, p = .001). Rey-Osterrieth Complex Figure was also correlated with sharpness (rho = .60, p = .018).",
-  "notes": "Exploratory Spearman correlations in n = 15 22q11.2DS participants; authors note small sample size yields preliminary evidence. Note: line break hyphen in 'Rey-Osterrieth' normalized."
+  "notes": "Exploratory Spearman correlations in n = 15 22q11.2DS participants; authors note small sample size yields preliminary evidence. Note: line break hyphen in 'Rey-Osterrieth' normalized. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:5200118 (Difficulty recognizing another's emotions), HP:0010794 (Impaired visuospatial constructive cognition); context NCBITaxon:9606 (Homo sapiens), composite assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): within-group phenotype-to-phenotype correlation between visuospatial construction and facial emotion perception. RTX-KG2 v1.4 TRAPI returned HTTP 404."
 }

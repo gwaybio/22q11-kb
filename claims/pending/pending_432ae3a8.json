@@ -10,7 +10,18 @@
   "source_date": "2016-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5200118",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,12 +32,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +59,5 @@
   "evidence_strength": 3,
   "assay": "Visual matching task of morphed facial emotional expressions (10%–100% intensity)",
   "source_quote": "Interestingly, the Group × Emotion interaction was significant (F(4, 112) = 2.63, p = .038) and indicated that differences between groups were significant for anger (d = 7.3%, p = .049), happiness (d = 9.8%, p = .022), fear (d = 8.3%, p = .044), sadness (d = 16.2%, p = .003), but not for disgust (d = 3.9%, p = .22).",
-  "notes": "Both groups showed the same relative emotion pattern (main effect of Emotion: controls F(4, 112) = 10.20, p < .001; 22q11.2DS F(4, 112) = 9.54, p < .001), with happiness perceived at lowest intensity and disgust and sadness at highest intensities."
+  "notes": "Both groups showed the same relative emotion pattern (main effect of Emotion: controls F(4, 112) = 10.20, p < .001; 22q11.2DS F(4, 112) = 9.54, p < .001), with happiness perceived at lowest intensity and disgust and sadness at highest intensities. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:5200118 (Difficulty recognizing another's emotions); context NCBITaxon:9606 (Homo sapiens), visual matching task assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): Group x Emotion interaction mixing significant (anger, happiness, fear, sadness) and null (disgust) emotion-specific threshold effects. RTX-KG2 v1.4 TRAPI returned HTTP 404."
 }
