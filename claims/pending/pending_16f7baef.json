@@ -8,7 +8,33 @@
   "source_date": "2014-08-13",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0013374",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0030084",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004467",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +45,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +74,5 @@
   "knowledge_level": "observation",
   "assay": "clinical phenotyping and translocation-specific PCR",
   "source_quote": "One family (family 1) was identified through a female proband (FHU13-031) with typical features of the supernumerary der(22)t(8;22) syndrome characterized by clinodactyly, mild dysmorphia with preauricular pit, and intellectual disability. Her normal healthy mother was a balanced t(8;22) translocation carrier (FHU13-033).",
-  "notes": "Single family case observation (family 1: proband FHU13-031, mother FHU13-033)."
+  "notes": "Single family case observation (family 1: proband FHU13-031, mother FHU13-033). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (MONDO, HPO): MONDO:0013374 (supernumerary der(22)t(8;22) syndrome), HP:0030084 (Clinodactyly), HP:0004467 (Preauricular pit), HP:0001249 (Intellectual disability; normalizes to MONDO:0001071 in Node Normalizer, kept as HP:0001249 Phenotype), HP:0031411 (Abnormal chromosome morphology; balanced t(8;22) translocation), NCBITaxon:9606 (Homo sapiens); composite clinical phenotyping and PCR assay left ungrounded (assay_id null). Claim-only (semantic_triple: null per DESIGN.md A7): multi-phenotype case observation with three distinct clinical features plus unaffected balanced-carrier contrast; RTX-KG2 triple check N/A."
 }

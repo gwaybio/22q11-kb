@@ -8,7 +8,18 @@
   "source_date": "2014-08-13",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006310",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,21 +30,26 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0000626",
   "variant": null,
   "pending_id": "553df0d4",
   "claim_text": "PATRR8 and PATRR22 lack substantial sequence homology (35-50% similarity), and constitutional t(8;22)(q24.13;q11.21) rejoining occurs with only 2-11 bp of identical nucleotides (microhomology) at the breakpoint junction.",
@@ -43,5 +59,5 @@
   "knowledge_level": "observation",
   "assay": "translocation-specific PCR, Sanger sequencing, and junction sequence alignment",
   "source_quote": "No substantial homology could be observed between PATRR8 and PATRR22 (35-50% similarity). We only observed a few identical nucleotides at the point where the original PATRR8 and PATRR22 sequences were joined (2-11 bp) (Figure 3A, B).",
-  "notes": "Authors note that because both PATRRs are highly AT-rich, 2-11 bp microhomology can occur by chance even during homology-independent end joining (NHEJ, alt-NHEJ, or MMEJ)."
+  "notes": "Authors note that because both PATRRs are highly AT-rich, 2-11 bp microhomology can occur by chance even during homology-independent end joining (NHEJ, alt-NHEJ, or MMEJ). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (HPO, GO, UBERON, OBI): HP:0031411 (Abnormal chromosome morphology; constitutional t(8;22)(q24.13;q11.21) translocation), GO:0006310 (DNA recombination), NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), OBI:0000626 (DNA sequencing). Claim-only (semantic_triple: null per DESIGN.md A7): sequence homology and junction microhomology observation between non-coding PATRR8 and PATRR22 has no matching predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }

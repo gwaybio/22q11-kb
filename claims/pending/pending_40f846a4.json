@@ -8,7 +8,18 @@
   "source_date": "2014-08-13",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006310",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,21 +30,26 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0000626",
   "variant": null,
   "pending_id": "40f846a4",
   "claim_text": "In all analyzed constitutional t(8;22)(q24.13;q11.21) cases, the der(8) and der(22) translocation products share identical breakpoint junction sequences, differing only at subtle arm-region polymorphisms reflecting proximal versus distal PATRR arm differences.",
@@ -43,5 +59,5 @@
   "knowledge_level": "observation",
   "assay": "translocation-specific PCR and bidirectional Sanger capillary sequencing",
   "source_quote": "Strikingly, the der(8) and the der(22) sequences were identical at the junctions in all cases (Figure 4), although subtle nucleotide differences were identified in the arm region that reflected nucleotide differences between the proximal and distal arms.",
-  "notes": "Unexpected under a classical independent double-strand break repair model given minimal junction microhomology; supports pre-translocation interaction between PATRR8 and PATRR22 secondary structures."
+  "notes": "Unexpected under a classical independent double-strand break repair model given minimal junction microhomology; supports pre-translocation interaction between PATRR8 and PATRR22 secondary structures. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (HPO, GO, UBERON, OBI): HP:0031411 (Abnormal chromosome morphology; constitutional t(8;22)(q24.13;q11.21) translocation), GO:0006310 (DNA recombination), NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), OBI:0000626 (DNA sequencing). Claim-only (semantic_triple: null per DESIGN.md A7): reciprocal der(8)/der(22) breakpoint junction sequence identity observation has no matching predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }
