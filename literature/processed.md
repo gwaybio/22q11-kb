@@ -613,3 +613,4 @@
 | Kato 2007 | 17448469 | 3 | 2026-12-30 | 11b656fa, b1e6b45d, b0893680 |
 | Gotter 2004 | 14613967 | 9 | 2026-12-30 | 68828c08, ff4f5641, 8bd62b01, ac021e39, 971fa8a1, c0ec3f71, 0c43962d, 8f973fb8, cfa91415 |
 | Sheridan et al. (2010) Am J Hum Genet | 20673865 | 10 | 2026-12-30 | pending_5e572fc1, pending_8b24f4ff, pending_af6c3691, pending_78a9ca55, pending_cda78850, pending_a1a4f578, pending_a1231d57, pending_9928e48f, pending_0c692ef6, pending_8d4ed675 |
+| Kurahashi 2004 | 15208332 | 10 | 2026-12-30 | fff377e4, a77cb0dd, e16ce2bd, 2733ca85, 17c9aa82, ff9d40c5, 9435c839, f1b89fb3, 1160e481, ca84823c |
