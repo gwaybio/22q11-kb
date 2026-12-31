@@ -8,9 +8,32 @@
   "source_date": "2009-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal heart morphology",
+    "object_id": "HP:0001627",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +43,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +71,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Information on the cardiac phenotype was available for 343 study subjects, of whom 264 (77%) had a cardiac malformation. The most common defect was tetralogy of Fallot (Table 1).",
-  "notes": "CHOP 22q11.2 Deletion Center cohort (n=343; FISH-confirmed 22q11.2 deletion). Table 1 primary cardiac diagnoses among 264 affected subjects: tetralogy of Fallot 80 (30%), ventricular septal defect 44 (17%), interrupted aortic arch 41 (15%), aortic arch anomaly 36 (14%), truncus arteriosus 27 (10%), other or unspecified 36 (14%)."
+  "notes": "CHOP 22q11.2 Deletion Center cohort (n=343; FISH-confirmed 22q11.2 deletion). Table 1 primary cardiac diagnoses among 264 affected subjects: tetralogy of Fallot 80 (30%), ventricular septal defect 44 (17%), interrupted aortic arch 41 (15%), aortic arch anomaly 36 (14%), truncus arteriosus 27 (10%), other or unspecified 36 (14%). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0001627 (Abnormal heart morphology; normalizes to MONDO:0005453, kept as HP Phenotype for HAS_PHENOTYPE matching repo corpus), HP:0001636 (Tetralogy of Fallot; normalizes to MONDO:0008542, kept as HP Phenotype matching repo corpus), NCBITaxon:9606; RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
