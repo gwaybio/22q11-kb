@@ -10,9 +10,27 @@
   "source_date": "2012-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Septin5",
+    "subject_id": "NCBIGene:18951",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal social/conspecific interaction behavior",
+    "object_id": "MP:0002557",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18951",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002557",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,15 +39,22 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "pending_id": "e97f8e72",
   "claim_type": "genetic_association",
   "claim_text": "Deficiency of the 22q11.2 gene Sept5 in a congenic genetic background selectively impairs active affiliative social interaction in mice.",
   "source_quote": "Sept5 deficiency, against a high degree of homogeneity in a congenic genetic background, selectively impaired active affiliative social interaction in mice.",
   "genotype": "congenic Sept5 knockout",
-  "notes": "Full text unavailable, extracted from abstract. Publisher disallows PMC XML download and web endpoints are bot-gated."
+  "genotype_id": null,
+  "notes": "Full text unavailable, extracted from abstract. Publisher disallows PMC XML download and web endpoints are bot-gated. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, NCBITaxon:10090) and EBI OLS4: NCBIGene:18951 (Septin5, mouse Sept5, MGI:1195461), MP:0002557 (abnormal social/conspecific interaction behavior); context NCBITaxon:10090 (Mus musculus), genotype_id left null (exact MGI knockout allele not stated in abstract). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
