@@ -8,7 +8,23 @@
   "source_date": "2008-12-17",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -31,5 +52,6 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Global dysmorphic facial pattern characteristic of 22q11.2DS yielded the highest sensitivity (100%), NPV (100%) and DA (76.1%), but modest specificity (52.2%) and PPV (47.6%).",
-  "notes": "Table 2: DA 76.1% (95% CI 70.2-82.0%), n=99 observations; no single clinical feature yielded DA >80%."
+  "notes": "Table 2: DA 76.1% (95% CI 70.2-82.0%), n=99 observations; no single clinical feature yielded DA >80%. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/NCBITaxon); RTX-KG2 check unavailable (literature.rtx_kg2 absent, TRAPI endpoints unreachable). Claim-only (semantic_triple: null) per DESIGN.md A7 as a diagnostic screening accuracy evaluation (sensitivity, specificity, PPV, NPV, discriminant ability). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005453 (congenital heart disease), HP:0001999 (Abnormal facial shape), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }
