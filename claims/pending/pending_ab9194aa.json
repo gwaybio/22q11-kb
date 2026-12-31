@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16974",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:27470",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +31,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "ab9194aa",
@@ -34,5 +50,8 @@
   "cell_type": "neuroepithelial cell",
   "genotype": "Lrp6+/+, Lrp6+/-, and Lrp6-/- (C3H/HeJ)",
   "assay": "anti-phosphohistone H3 (PH3) immunohistochemistry at E10",
-  "notes": "Figure 2: 10 ppm FA nearly doubled mitotic index in WT (P < 0.05) but left Lrp6+/- unchanged and further suppressed Lrp6-/-."
+  "notes": "Figure 2: 10 ppm FA nearly doubled mitotic index in WT (P < 0.05) but left Lrp6+/- unchanged and further suppressed Lrp6-/-. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP/GO/UBERON/CL), UniProtKB, and Cellosaurus; RTX-KG2 TRAPI helper unavailable (No module named 'literature.rtx_kg2'). Claim-only (semantic_triple: null): gene-dosage by folic acid (CHEBI:27470) interaction on neuroepithelial mitotic index in Lrp6 (NCBIGene:16974) embryos; context: NCBITaxon:10090, UBERON:0005062, CL:0000710.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0005062",
+  "cell_type_id": "CL:0000710"
 }

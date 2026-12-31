@@ -8,9 +8,31 @@
   "source_date": "2010-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "LRP6",
+    "subject_id": "UniProtKB:O88572",
+    "predicate": "ACTIVATES",
+    "object": "canonical Wnt signaling pathway",
+    "object_id": "GO:0060070"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O88572",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0060070",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16973",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +42,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "e5df10cc",
@@ -33,5 +60,7 @@
   "tissue": "midbrain-hindbrain and rostral neural tube",
   "genotype": "Lrp6-/-::TCF-LacZ vs Lrp6+/+::TCF-LacZ",
   "assay": "in situ X-gal beta-galactosidase staining at E9.5",
-  "notes": "Figure 4D: Lrp6-/- embryos without the TCF-LacZ transgene showed no visible beta-galactosidase activity at 30 minutes."
+  "notes": "Figure 4D: Lrp6-/- embryos without the TCF-LacZ transgene showed no visible beta-galactosidase activity at 30 minutes. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP/GO/UBERON/CL), UniProtKB, and Cellosaurus; RTX-KG2 TRAPI helper unavailable (No module named 'literature.rtx_kg2'). Triple: UniProtKB:O88572 (mouse LRP6 protein; SRI Node Normalizer maps to NCBIGene:16974) ACTIVATES GO:0060070 (canonical Wnt signaling pathway); Lrp5 (NCBIGene:16973) in related_nodes; context: NCBITaxon:10090, UBERON:0001049 (neural tube).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001049"
 }

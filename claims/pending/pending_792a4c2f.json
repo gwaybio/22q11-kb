@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:27470",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008762",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16974",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "792a4c2f",
@@ -32,5 +53,6 @@
   "organism": "Mus musculus",
   "genotype": "Lrp6+/+ (C3H/HeJ)",
   "assay": "implantation resorption scoring and chi-square test at E13",
-  "notes": "Table 3: wild-type intercross resorption rate was 18% (9 litters, 71 implantations) on 2 ppm FA vs 10% (8 litters, 71 implantations) on 10 ppm FA (not significant)."
+  "notes": "Table 3: wild-type intercross resorption rate was 18% (9 litters, 71 implantations) on 2 ppm FA vs 10% (8 litters, 71 implantations) on 10 ppm FA (not significant). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP/GO/UBERON/CL), UniProtKB, and Cellosaurus; RTX-KG2 TRAPI helper unavailable (No module named 'literature.rtx_kg2'). Claim-only (semantic_triple: null): null statistical finding for maternal folic acid (CHEBI:27470) on wild-type (Lrp6+/+, NCBIGene:16974) fetal resorption/viability (MP:0008762).",
+  "organism_id": "NCBITaxon:10090"
 }

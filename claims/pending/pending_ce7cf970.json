@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16974",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:27470",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006915",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "ce7cf970",
@@ -33,5 +54,7 @@
   "tissue": "rostral neural tube (dorsal midbrain)",
   "genotype": "Lrp6+/+, Lrp6+/-, and Lrp6-/- (C3H/HeJ)",
   "assay": "TUNEL apoptosis labeling at E10",
-  "notes": "Qualitative evaluation only; authors explicitly note cell counts were not performed."
+  "notes": "Qualitative evaluation only; authors explicitly note cell counts were not performed. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP/GO/UBERON/CL), UniProtKB, and Cellosaurus; RTX-KG2 TRAPI helper unavailable (No module named 'literature.rtx_kg2'). Claim-only (semantic_triple: null): null qualitative finding for Lrp6 (NCBIGene:16974) and folic acid (CHEBI:27470) on apoptotic process (GO:0006915); context: NCBITaxon:10090, UBERON:0001049 (neural tube).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001049"
 }

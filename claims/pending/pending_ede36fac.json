@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16974",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:27470",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002151",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "ede36fac",
@@ -32,5 +53,6 @@
   "organism": "Mus musculus",
   "genotype": "Lrp6-/- (C3H/HeJ)",
   "assay": "embryonic neural tube defect phenotyping at E10 and E13 with Fisher's exact test",
-  "notes": "Table 4: 15/22 (68%) viable Lrp6-/- embryos with NTDs on 2 ppm FA vs 15/15 (100%) on 10 ppm FA."
+  "notes": "Table 4: 15/22 (68%) viable Lrp6-/- embryos with NTDs on 2 ppm FA vs 15/15 (100%) on 10 ppm FA. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP/GO/UBERON/CL), UniProtKB, and Cellosaurus; RTX-KG2 TRAPI helper unavailable (No module named 'literature.rtx_kg2'). Claim-only (semantic_triple: null): genotype-specific gene-by-diet interaction of folic acid (CHEBI:27470) exacerbating neural tube defects (MP:0002151) in Lrp6-/- (NCBIGene:16974).",
+  "organism_id": "NCBITaxon:10090"
 }
