@@ -13,11 +13,34 @@
   "source_date": "2012-02-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007018",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007743",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Attention deficit hyperactivity disorder",
+    "object_id": "HP:0007018",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "Of the 32 children with 22q11.2DS on whom we had information about ADHD status, 15 (47%) met DSM-IV criteria for ADHD.",
   "curation_history": [
@@ -25,11 +48,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
   "assay": "parent-rated Swanson, Nolan, and Pelham IV Rating Scale (SNAP-IV) DSM-IV ADHD criteria",
-  "notes": "Subgroup with ADHD assessment (n=32/46): 12/24 (50%) younger children and 3/8 (37.5%) older children met DSM-IV criteria. Strength 2 due to modest subgroup sample size."
+  "notes": "Subgroup with ADHD assessment (n=32/46): 12/24 (50%) younger children and 3/8 (37.5%) older children met DSM-IV criteria. Strength 2 due to modest subgroup sample size. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0007018 (Attention deficit hyperactivity disorder), MONDO:0007743 (attention deficit-hyperactivity disorder), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }
