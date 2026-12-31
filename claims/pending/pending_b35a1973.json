@@ -8,7 +8,38 @@
   "source_date": "2017-10-08",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012290",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0006989",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002126",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0030892",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000609",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,12 +51,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "variant": {
     "text": "c.85C>T (p.Arg29X)",
     "reference_sequence": "not stated"
@@ -35,6 +72,8 @@
   "claim_text": "In the patient with CEDNIK syndrome caused by homozygous SNAP29 c.85C>T (p.Arg29X), brain MRI at 3 years of age demonstrated corpus callosum dysgenesis, bilateral frontoparietal polymicrogyria with abnormal cortical folding, diffuse white matter T2 hyperintensity predominantly in the centrum semiovale, and hypoplastic intraconal optic nerves.",
   "source_quote": "Brain MRI at 3 years of age showed dysgenesis of the corpus callosum, bilateral frontoparietal polymicrogyria with abnormal cortical folding, diffuse white matter T2 hyperintensity predominately in the centrum semi ovale (Figure 2A-C), and hypoplastic intraconal optic nerves (Figure 2D and E).",
   "tissue": "brain",
+  "tissue_id": "UBERON:0000955",
   "assay": "brain magnetic resonance imaging",
-  "notes": "Single case report (n=1) of homozygous SNAP29 c.85C>T (p.Arg29X). Figure 2 legend notes the splenium of the corpus callosum was hypoplastic while the optic chiasm, intracranial optic nerves, and optic tracts were normal."
+  "assay_id": "OBI:0002985",
+  "notes": "Single case report (n=1) of homozygous SNAP29 c.85C>T (p.Arg29X). Figure 2 legend notes the splenium of the corpus callosum was hypoplastic while the optic chiasm, intracranial optic nerves, and optic tracts were normal. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (khepri batch-ground) and JAX HPO: NCBIGene:9342 (SNAP29), MONDO:0012290 (CEDNIK syndrome), HP:0006989 (Dysplastic corpus callosum), HP:0002126 (Polymicrogyria), HP:0030892 (Deep cerebral white matter hyperintensities), HP:0000609 (Optic nerve hypoplasia); context NCBITaxon:9606, UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging); variant not normalized (reference_sequence: 'not stated'); claim-only (semantic_triple: null, DESIGN.md A7: multi-phenotype n=1 MRI observation). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

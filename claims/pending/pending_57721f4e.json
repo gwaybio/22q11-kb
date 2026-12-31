@@ -8,7 +8,38 @@
   "source_date": "2017-10-08",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012290",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002061",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001276",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001252",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0008936",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,12 +51,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "variant": {
     "text": "c.85C>T (p.Arg29X)",
     "reference_sequence": "not stated"
@@ -35,5 +72,5 @@
   "claim_text": "At 10 years of age, the patient with CEDNIK syndrome carrying homozygous SNAP29 c.85C>T (p.Arg29X) demonstrated increased lower-extremity muscle tone with hamstring and adductor spasticity, decreased right upper-extremity muscle tone, and truncal hypotonia.",
   "source_quote": "Neurologic examination revealed increased muscle tone in his lower extremities with significant spasticity in his hamstrings and adductors, decreased muscle tone in his right upper extremity, and truncal hypotonia.",
   "assay": "neurologic clinical examination",
-  "notes": "Single case report (n=1) of homozygous SNAP29 c.85C>T (p.Arg29X). Deep tendon reflexes were 2/4 in upper extremities and 3/4 in lower limbs with no clonus; muscle bulk and sensation were preserved."
+  "notes": "Single case report (n=1) of homozygous SNAP29 c.85C>T (p.Arg29X). Deep tendon reflexes were 2/4 in upper extremities and 3/4 in lower limbs with no clonus; muscle bulk and sensation were preserved. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (khepri batch-ground) and JAX HPO: NCBIGene:9342 (SNAP29), MONDO:0012290 (CEDNIK syndrome), HP:0002061 (Lower limb spasticity), HP:0001276 (Hypertonia), HP:0001252 (Hypotonia), HP:0008936 (Axial hypotonia); context NCBITaxon:9606; variant not normalized (reference_sequence: 'not stated'); claim-only (semantic_triple: null, DESIGN.md A7: multi-phenotype n=1 neurologic observation). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

@@ -8,11 +8,33 @@
   "source_date": "2017-10-08",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012290",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002474",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "CEDNIK syndrome",
+    "subject_id": "MONDO:0012290",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Expressive language delay",
+    "object_id": "HP:0002474"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,12 +42,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "variant": {
     "text": "c.85C>T (p.Arg29X)",
     "reference_sequence": "not stated"
@@ -35,5 +63,5 @@
   "claim_text": "The patient with CEDNIK syndrome carrying homozygous SNAP29 c.85C>T (p.Arg29X) exhibited severe expressive language delay, speaking his first word at 2 years and remaining essentially nonverbal at 10 years while maintaining more advanced receptive abilities including picture-board communication.",
   "source_quote": "The patient did not speak his first word until 2 years. At present, he is still essentially nonverbal but has slightly more advanced receptive abilities, including communication by picture board and understanding of simple learning games.",
   "assay": "clinical neurodevelopmental assessment",
-  "notes": "Single case report (n=1) of homozygous SNAP29 c.85C>T (p.Arg29X). Also had severe gross and fine motor developmental delay (nonambulatory at 4 years, started crawling at 5 years)."
+  "notes": "Single case report (n=1) of homozygous SNAP29 c.85C>T (p.Arg29X). Also had severe gross and fine motor developmental delay (nonambulatory at 4 years, started crawling at 5 years). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (khepri batch-ground): MONDO:0012290 (CEDNIK syndrome) HAS_PHENOTYPE HP:0002474 (Expressive language delay); additional node NCBIGene:9342 (SNAP29); context NCBITaxon:9606; variant not normalized (reference_sequence: 'not stated'). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
