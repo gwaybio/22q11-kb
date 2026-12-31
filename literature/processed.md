@@ -495,3 +495,4 @@
 | Mears 1995 | 7668296 | 3 | 2026-12-30 | 26695bc7,59a15b31,db02df83 |
 | Warburton 1991 | 1928105 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Lindblom 1994 | 8178827 | 3 | 2026-12-30 | 69067fc5, b9ff24a3, c4c817c2 |
+| Hirotani 1994 | 7949642 | 6 | 2026-12-30 | 476898c9, a2b4f635, db25ca3f, b67cfa4e, fe30bee6, e4eea8da |
