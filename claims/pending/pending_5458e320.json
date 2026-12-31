@@ -8,22 +8,47 @@
   "source_date": "2013-10-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral cortex morphology",
+    "object_id": "HP:0002538",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "3T T1-weighted structural MRI (FreeSurfer v5.0, Desikan atlas)",
+  "assay_id": "OBI:0002985",
   "pending_id": "5458e320",
   "claim_text": "Relative to typically developing controls (n = 34), individuals with 22q11.2 deletion syndrome (n = 31) have significantly increased cortical thickness bilaterally in the insula, paracentral, middle frontal, and medial orbitofrontal cortices, as well as right middle temporal, lingual, and supramarginal regions and left frontal pole, inferior frontal, and pericalcarine cortices.",
   "claim_type": "phenotype_association",
@@ -31,6 +56,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "tissue": "cerebral cortex",
+  "tissue_id": "UBERON:0000956",
   "source_quote": "In comparison to controls, individuals with 22q11DS had increased CT in bilateral regions of the insula, paracentral, middle frontal, and medial orbitofrontal cortices, as well as right middle temporal, lingual, and supramarginal regions, and the left frontal pole, inferior frontal, pericalcarine cortices. The greatest effect sizes were observed for the middle frontal cortices (left partial η2 = .24; right: partial η2 = .31), medial orbitofrontal regions (left partial η2 = .19; right: partial η2 = .24), and insula (left partial η2 = .24; right: partial η2 = .31).",
-  "notes": "Table 2 and Figure 2; FDR q < 0.05. Largest cortical thickness increase effect sizes: middle frontal (left partial eta^2 = 0.24; right = 0.31), insula (left = 0.24; right = 0.31), and medial orbitofrontal cortices (left = 0.19; right = 0.24)."
+  "notes": "Table 2 and Figure 2; FDR q < 0.05. Largest cortical thickness increase effect sizes: middle frontal (left partial eta^2 = 0.24; right = 0.31), insula (left = 0.24; right = 0.31), and medial orbitofrontal cortices (left = 0.19; right = 0.24). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0002538 (Abnormal cerebral cortex morphology); context NCBITaxon:9606 (Homo sapiens), UBERON:0000956 (cerebral cortex), OBI:0002985 (magnetic resonance imaging assay); RTX-KG2 helper unavailable locally (No module named 'literature.rtx_kg2')."
 }
