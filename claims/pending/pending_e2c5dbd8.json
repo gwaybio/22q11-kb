@@ -10,7 +10,28 @@
   "source_date": "2017-10-27",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8940",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005258",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010528",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -23,16 +44,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "e2c5dbd8",
   "claim_text": "In a family carrying both a nested 22q11.2 LCR-B to D duplication and a distal LCR-E to F duplication encompassing TOP3B, the sole BD/CD proband with ASD and her sibling with the same LCR-B to D duplication both showed impaired face processing on the Benton Facial Recognition Test, while a sibling carrying the TOP3B duplication had a history of ASD diagnosis.",
   "claim_type": "phenotype_association",
   "knowledge_level": "observation",
   "assay": "SNP microarray or MLPA, clinical neuropsychiatric evaluation, and Benton Facial Recognition Test",
   "source_quote": "The only individual in our analyses with autism in the BD/CD group carried a duplication of LCR-B to D. She had one sibling with the same LCR-B to D duplication and two siblings with a duplication of TOP3B (in a small region between LCR-E and F). One of the siblings with the TOP3B duplication had a history of an autism diagnosis but did not currently present with significant autism symptoms. Furthermore, the proband and the sibling with LCR-B to D duplication both showed decreased face processing abilities on the Benton Facial Recognition Test (mildly impaired in the proband, clinically impaired in the sibling).",
-  "notes": "Single family case study (Case study 2) illustrating potential background genetic contributions to ASD in the sole BD/CD duplication proband with ASD."
+  "notes": "Single family case study (Case study 2) illustrating potential background genetic contributions to ASD in the sole BD/CD duplication proband with ASD. Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer and OLS4 HPO (MONDO:0012020, NCBIGene:8940 TOP3B, MONDO:0005258, HP:0010528 Prosopagnosia, NCBITaxon:9606); claim-only (semantic_triple: null) per DESIGN.md A7 (single-family case report with multiple segregating duplications and phenotypes)."
 }

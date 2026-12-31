@@ -10,7 +10,18 @@
   "source_date": "2017-10-27",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -23,16 +34,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "fe4d46d6",
   "claim_text": "Individuals with nested 22q11.2 deletions or duplications spanning LCR-A to LCR-B or LCR-B to LCR-D exhibit rates of multisystem medical comorbidities (including cardiac, palatal, endocrine, gastrointestinal, immune, audiologic, renal, and spinal anomalies) comparable to individuals with classic LCR-A to LCR-D deletions or duplications.",
   "claim_type": "clinical_outcome",
   "knowledge_level": "observation",
   "assay": "Structured medical record and clinical screening review (echocardiogram, audiogram, bloodwork, palatal evaluation, renal ultrasound, spine X-ray, brain MRI)",
   "source_quote": "Overall, we observed rates of each of the medical comorbidities in the LCR-A to LCR-B and LCR-B to LCR-D subgroups that are comparable to rates in individuals with full LCR-A to LCR-D deletions or duplications.",
-  "notes": "Based on medical chart review of n=43 participants with nested deletions/duplications (Table 6). Authors conclude there is insufficient evidence to limit standard 22q11.2 medical screening in nested deletion or duplication carriers."
+  "notes": "Based on medical chart review of n=43 participants with nested deletions/duplications (Table 6). Authors conclude there is insufficient evidence to limit standard 22q11.2 medical screening in nested deletion or duplication carriers. Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer (MONDO:0018923, MONDO:0012020, NCBITaxon:9606); claim-only (semantic_triple: null) per DESIGN.md A7 (multisystem clinical comorbidity comparison across nested vs classic deletions and duplications)."
 }

@@ -10,7 +10,23 @@
   "source_date": "2017-10-27",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005258",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000729",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -23,16 +39,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "efa52241",
   "claim_text": "Among unrelated probands with nested 22q11.2 deletions, deletions involving LCR-A to LCR-B (AB/AC) show a higher rate of autism spectrum disorder (41.7%, 5/12) than deletions sparing LCR-A to LCR-B (BD/CD; 0%, 0/8; one-tailed Fisher's exact test p = 0.051), with a similar trend in size-matched LCR-A to B (44.4%, 4/9) versus LCR-B to D (0%, 0/6; p = 0.092) deletions.",
   "claim_type": "genetic_association",
   "knowledge_level": "statistical_association",
   "assay": "SNP microarray (Affymetrix 6.0) or MLPA (SALSA P250), clinical record review, SCQ, and ADOS/ADOS-2",
   "source_quote": "We observed a trend toward a higher rate of ASD among probands with deletions in the AB/AC group (41.7%, or 5 in 12 individuals with LCR-A to B, or LCR-A to C) compared to the BD/CD group (0%, or 0 in 8 individuals with LCR-B to D, or LCR-C to D; χ = 4.4, p = 0.051, CI 0.99, Inf; see Table 3). In a more conservative analysis that matched groups on approximate size of deleted region, we continued to observe similar rates of ASD within each group (44.4%, or 4 of 9 individuals with deletions of LCR-A to B, and 0%, or 0 in 6 individuals with deletions of LCR-B to D; χ = 3.64, p = 0.092, CI 0.702, Inf).",
-  "notes": "Single-site small nested deletion cohort (n=20 unrelated probands); borderline significance (one-tailed Fisher's exact test p=0.051 for AB/AC vs BD/CD; p=0.092 for size-matched A-B vs B-D); authors note replication is needed."
+  "notes": "Single-site small nested deletion cohort (n=20 unrelated probands); borderline significance (one-tailed Fisher's exact test p=0.051 for AB/AC vs BD/CD; p=0.092 for size-matched A-B vs B-D); authors note replication is needed. Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer and OLS4 HPO (MONDO:0018923, MONDO:0005258, HP:0000729, NCBITaxon:9606); claim-only (semantic_triple: null) per DESIGN.md A7 (nested breakpoint subgroup comparison with borderline p-values and no single gene/mutation CURIE for LCR-A to LCR-B)."
 }
