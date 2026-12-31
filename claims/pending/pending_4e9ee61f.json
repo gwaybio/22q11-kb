@@ -8,30 +8,61 @@
   "source_date": "1998-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "name": "22q11.2 deletion syndrome",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "name": "Pulmonary artery hypoplasia",
+      "identifier": "HP:0004971",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "name": "pulmonary atresia with ventricular septal defect",
+      "identifier": "MONDO:0008343",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Hopital Necker/Enfants Malades Paris cohort (Chessa M et al. 1998; 94 consecutive infants: 54 tetralogy of Fallot, 40 PA-VSD; 25 del22q confirmed by FISH or PCR)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Pulmonary artery hypoplasia",
+    "object_id": "HP:0004971",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "pulmonary vessels",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0003512",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -45,5 +76,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "The mean (SD) difference between the measured and theoretical Nakata index was -373 (94) for PA-VSD del22q v -245 (93) in PA-VSD non-del22q (p = 0.0002).",
-  "notes": "Full text unavailable, extracted from abstract. 40 infants with PA-VSD (16 del22q, 24 non-del22q) assessed by ultrasound and cardiac catheterisation. Strength capped at 3 (abstract-only)."
+  "notes": "Full text unavailable, extracted from abstract. 40 infants with PA-VSD (16 del22q, 24 non-del22q) assessed by ultrasound and cardiac catheterisation. Strength capped at 3 (abstract-only). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0004971 (Pulmonary artery hypoplasia; normalizes to MONDO:0020419 in Node Normalizer, kept as HP:0004971 Phenotype for HAS_PHENOTYPE), MONDO:0008343 (pulmonary atresia with ventricular septal defect); context NCBITaxon:9606 (Homo sapiens), UBERON:0003512 (lung blood vessel); composite assay left ungrounded. Triple: MONDO:0018923 HAS_PHENOTYPE HP:0004971 (positive). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

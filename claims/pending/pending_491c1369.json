@@ -8,7 +8,26 @@
   "source_date": "1998-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "name": "22q11.2 deletion syndrome",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "name": "Tetralogy of Fallot",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "name": "Pulmonary artery hypoplasia",
+      "identifier": "HP:0004971",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,17 +40,22 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "pulmonary vessels",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0003512",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -45,5 +69,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "In tetralogy of Fallot patients with and without del22q, the size of the pulmonary arteries was similar (p = 0.6).",
-  "notes": "Full text unavailable, extracted from abstract. Negative finding (no statistically significant difference) in 54 TOF infants (9 del22q, 45 non-del22q); strength 2 due to small del22q subgroup (n = 9) and abstract-only extraction."
+  "notes": "Full text unavailable, extracted from abstract. Negative finding (no statistically significant difference) in 54 TOF infants (9 del22q, 45 non-del22q); strength 2 due to small del22q subgroup (n = 9) and abstract-only extraction. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001636 (Tetralogy of Fallot; normalizes to MONDO:0008542, kept as HP:0001636 Phenotype for repo consistency), HP:0004971 (Pulmonary artery hypoplasia); context NCBITaxon:9606 (Homo sapiens), UBERON:0003512 (lung blood vessel); composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding on pulmonary artery size within TOF subgroup (p = 0.6). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
