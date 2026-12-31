@@ -574,3 +574,4 @@
 | Pinault 2008 | 18022604 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Belforte 2010 | 19915563 | 17 | 2026-12-30 | b642fe64, be23a090, 4b04f489, 249a3ee9, f0db6db9, 345bc811, 37f7ee24, f477f867, f46b20a3, eb780c8f, 37fb2726, a14e1a08, f0507b1b, e14c6197, f4b5399f, b6d65110, af0056a8 |
 | Sohal 2009 | 19396159 | 9 | 2026-12-30 | pending_df767689,pending_94675ed4,pending_5ad938f4,pending_f0debc25,pending_5d84a0ad,pending_e3d55628,pending_1f58f9c5,pending_90c24f63,pending_ec53d47b |
+| Hakami 2009 | 19707548 | 0 | 2026-12-30 | out of scope (0 claims) |
