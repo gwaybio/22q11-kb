@@ -13,11 +13,39 @@
   "source_date": "2010-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004113",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14179",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006126",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal aortic arch morphology",
+    "object_id": "MP:0004113",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "In particular, 19 Tbx1Fgf8/+ embryos (66%) exhibited aortic arch artery abnormalities but no OFT defects (consistent with previously reported data (6)).",
   "curation_history": [
@@ -25,23 +53,28 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "aortic arch arteries",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001508",
   "genotype": "Tbx1Fgf8/+",
   "genotype_id": null,
   "construct": null,
   "assay": "embryonic dissection and histological analysis",
   "assay_id": null,
   "variant": null,
-  "notes": "From Tbx1Fgf8/Dp1 x Tbx1neo2/+ cross (n = 97 E18.5 embryos total: 18 Tbx1Fgf8/neo2, 29 Tbx1Fgf8/+, 19 Tbx1neo2/Dp1, 31 Tbx1+/Dp1). Replicates Vitelli et al. 2006 (PMID:16696966)."
+  "notes": "From Tbx1Fgf8/Dp1 x Tbx1neo2/+ cross (n = 97 E18.5 embryos total: 18 Tbx1Fgf8/neo2, 29 Tbx1Fgf8/+, 19 Tbx1neo2/Dp1, 31 Tbx1+/Dp1). Replicates Vitelli et al. 2006 (PMID:16696966). Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090), EBI OLS4 (MP/GO/UBERON/CL/OBI), and UniProtKB reviewed Mus musculus."
 }
