@@ -8,17 +8,45 @@
   "source_date": "2008-09-26",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18514",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0010402",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002633",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Pbx1",
+    "subject_id": "NCBIGene:18514",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "ventricular septal defect",
+    "object_id": "MP:0010402",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,6 +60,8 @@
   "genotype": "Pbx1-/- (C57BL/6)",
   "tissue": "heart",
   "assay": "histology",
-  "source_quote": "A large ventricular septal defect was present in Pbx1−/− hearts (data not shown). Furthermore, a single heart valve was present at the base of the truncus (Figure 2H to 2K) and contained 3 valve leaflets and cusps: the right anterior, left anterior, and posterior cusps, representing the most common valve configuration seen in human PTA.5",
-  "notes": "Observed in Pbx1-/- mouse embryos on a C57BL/6 background."
+  "source_quote": "A large ventricular septal defect was present in Pbx1\u2212/\u2212 hearts (data not shown). Furthermore, a single heart valve was present at the base of the truncus (Figure 2H to 2K) and contained 3 valve leaflets and cusps: the right anterior, left anterior, and posterior cusps, representing the most common valve configuration seen in human PTA.5",
+  "notes": "Observed in Pbx1-/- mouse embryos on a C57BL/6 background. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090 for mouse genes), EBI OLS4 (MP/UBERON/CL/OBI), and UniProtKB; RTX-KG2 TRAPI check unavailable locally (No module named literature.rtx_kg2). Triple: NCBIGene:18514 (Pbx1, mouse) GENE_ASSOCIATED_WITH_CONDITION MP:0010402 (ventricular septal defect), with MP:0002633 (persistent truncus arteriosus) for the associated truncal valve context; context: NCBITaxon:10090, UBERON:0000948 (heart); assay_id/genotype_id left unset.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000948"
 }

@@ -8,7 +8,28 @@
   "source_date": "2008-09-26",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18514",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18515",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0010402",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0010484",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,6 +58,8 @@
   "genotype": "Pbx1+/-;Pbx2-/- (C57BL/6)",
   "tissue": "aortic valve",
   "assay": "histology",
-  "source_quote": "A ventricular septal defect underlying the aortic valve was present in Pbx1+/−;Pbx2−/− hearts (Figures 3C and 5H). Furthermore, in contrast to the normal trileaflet valves (Figure 4A, 4C, and 4G), the aortic valve was bicuspid in Pbx1+/−;Pbx2−/− mice, containing only the right and left coronary cusps (Figures 4B, 4D, 4H, and 5K) that gave rise to the right and left coronary arteries, respectively (Figure 4B).",
-  "notes": "Bicuspid aortic valve leaflets also failed to form commissures at their anchoring points along the aortic wall."
+  "source_quote": "A ventricular septal defect underlying the aortic valve was present in Pbx1+/\u2212;Pbx2\u2212/\u2212 hearts (Figures 3C and 5H). Furthermore, in contrast to the normal trileaflet valves (Figure 4A, 4C, and 4G), the aortic valve was bicuspid in Pbx1+/\u2212;Pbx2\u2212/\u2212 mice, containing only the right and left coronary cusps (Figures 4B, 4D, 4H, and 5K) that gave rise to the right and left coronary arteries, respectively (Figure 4B).",
+  "notes": "Bicuspid aortic valve leaflets also failed to form commissures at their anchoring points along the aortic wall. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090 for mouse genes), EBI OLS4 (MP/UBERON/CL/OBI), and UniProtKB; RTX-KG2 TRAPI check unavailable locally (No module named literature.rtx_kg2). Claim-only (semantic_triple: null per DESIGN.md A7, compound Pbx1+/-;Pbx2-/- digenic mutant). Entities: NCBIGene:18514 (Pbx1), NCBIGene:18515 (Pbx2), MP:0010402 (ventricular septal defect), MP:0010484 (bicuspid aortic valve); context: NCBITaxon:10090, UBERON:0002137 (aortic valve); assay_id/genotype_id left unset.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002137"
 }

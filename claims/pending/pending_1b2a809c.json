@@ -8,17 +8,40 @@
   "source_date": "2008-09-26",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18514",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002633",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Pbx1",
+    "subject_id": "NCBIGene:18514",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "persistent truncus arteriosus",
+    "object_id": "MP:0002633",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +56,7 @@
   "tissue": "cardiac outflow tract",
   "assay": "histology",
   "source_quote": "Embryos deficient for Pbx1 manifested a failure in septation of the cardiac OFT, resulting in a single arterial trunk (termed persistent truncus arteriosus or PTA) that emerged from the right ventricle (N=28) (Figure 2A through 2D).",
-  "notes": "Resembles human type II PTA (Collett and Edwards classification); parental lines backcrossed >=8 generations onto C57BL/6."
+  "notes": "Resembles human type II PTA (Collett and Edwards classification); parental lines backcrossed >=8 generations onto C57BL/6. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090 for mouse genes), EBI OLS4 (MP/UBERON/CL/OBI), and UniProtKB; RTX-KG2 TRAPI check unavailable locally (No module named literature.rtx_kg2). Triple: NCBIGene:18514 (Pbx1, mouse) GENE_ASSOCIATED_WITH_CONDITION MP:0002633 (persistent truncus arteriosus); context: NCBITaxon:10090, UBERON:0004145 (outflow tract); assay_id/genotype_id left unset.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0004145"
 }

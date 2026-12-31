@@ -8,7 +8,28 @@
   "source_date": "2008-09-26",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18514",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18515",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002058",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002623",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,6 +58,8 @@
   "genotype": "Pbx1+/-;Pbx2-/- (C57BL/6)",
   "tissue": "cardiac outflow tract",
   "assay": "vascular casting and histology",
-  "source_quote": "Pbx1+/−;Pbx2−/− mice died within 24 hours after birth. Angiography of newborn mice showed an abnormal connection of the right ventricle with the ascending aorta (Figure 3A) and an overriding aorta that straddled both the right and left ventricles (Figure 3B), defects that were also evident by histological analysis (N=17) (Figure 3C and 3D).",
-  "notes": "Confirmed by neonatal vascular casting/angiography and histological analysis (N=17)."
+  "source_quote": "Pbx1+/\u2212;Pbx2\u2212/\u2212 mice died within 24 hours after birth. Angiography of newborn mice showed an abnormal connection of the right ventricle with the ascending aorta (Figure 3A) and an overriding aorta that straddled both the right and left ventricles (Figure 3B), defects that were also evident by histological analysis (N=17) (Figure 3C and 3D).",
+  "notes": "Confirmed by neonatal vascular casting/angiography and histological analysis (N=17). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090 for mouse genes), EBI OLS4 (MP/UBERON/CL/OBI), and UniProtKB; RTX-KG2 TRAPI check unavailable locally (No module named literature.rtx_kg2). Claim-only (semantic_triple: null per DESIGN.md A7, compound Pbx1+/-;Pbx2-/- digenic mutant cannot be reduced to a single-gene triple). Entities: NCBIGene:18514 (Pbx1), NCBIGene:18515 (Pbx2), MP:0002058 (neonatal lethality), HP:0002623 (Overriding aorta); context: NCBITaxon:10090, UBERON:0004145 (outflow tract); composite assay_id and compound genotype_id left unset.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0004145"
 }
