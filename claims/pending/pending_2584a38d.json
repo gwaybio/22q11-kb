@@ -12,15 +12,48 @@
   "source_date": "2007-03-28",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Robo2",
+    "subject_id": "NCBIGene:268902",
+    "predicate": "PART_OF",
+    "object": "axon guidance",
+    "object_id": "GO:0007411",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:268902",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0035385",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19876",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "source_quote": "DiI injections in the dorsal thalamus of control, Robo1 and Robo2 mutants confirmed that numerous thalamocortical axons failed to enter the telencephalon and instead invaded the hypothalamus in Robo2 mutants (Fig. 5I), whereas no major defects were observed in the guidance of thalamocortical axons in Robo1 mutants compared with wild-type control brains (n = 4) (Fig. 5G,H).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -28,6 +61,8 @@
   "organism": "Mus musculus",
   "tissue": "dorsal thalamus",
   "assay": "DiI axon tracing",
-  "notes": "Confirmed by both calretinin immunohistochemistry (n=4) and DiI tracing from dorsal thalamus (n=4) at E18.5; demonstrates a non-redundant role for Robo2 in preventing ventral invasion of thalamocortical axons into the hypothalamus.",
-  "genotype": "Robo2-/-"
+  "notes": "Confirmed by both calretinin immunohistochemistry (n=4) and DiI tracing from dorsal thalamus (n=4) at E18.5; demonstrates a non-redundant role for Robo2 in preventing ventral invasion of thalamocortical axons into the hypothalamus. [Grounder 2026-12-30: grounded via SRI Name Resolver / Node Normalizer (NCBITaxon:10090) and UniProtKB/GO/UBERON; RTX-KG2 TRAPI endpoint returned HTTP 404.]",
+  "genotype": "Robo2-/-",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0004703"
 }

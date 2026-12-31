@@ -12,15 +12,48 @@
   "source_date": "2007-03-28",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Slit2",
+    "subject_id": "UniProtKB:Q9R1B9",
+    "predicate": "ACTIVATES",
+    "object": "chemorepulsion of axon",
+    "object_id": "GO:0061643",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q9R1B9",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0061643",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20563",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "source_quote": "In contrast, axon length was significantly shorter on the side of explants facing COS cells aggregates expressing Slit2 (Fig. 3B,D) (n = 22). Moreover, we observed many axons turning away from COS cells aggregates expressing Slit2 (Fig. 3B, arrow). These results suggest that, as in the case of cortical axons, Slits proteins also repel the growth of dorsal thalamic axons.",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -28,5 +61,7 @@
   "organism": "Mus musculus",
   "tissue": "dorsal thalamus",
   "assay": "three-dimensional collagen gel explant coculture",
-  "notes": "E13.5 dorsal thalamic explants from GFP transgenic wild-type mice cocultured for 4 days in vitro with Slit2-transfected (n=22) vs mock-transfected (n=19) COS cell aggregates. Note: Figure 3D legend contains an apparent typographical error ('*p > 0.001' for significant proximal reduction)."
+  "notes": "E13.5 dorsal thalamic explants from GFP transgenic wild-type mice cocultured for 4 days in vitro with Slit2-transfected (n=22) vs mock-transfected (n=19) COS cell aggregates. Note: Figure 3D legend contains an apparent typographical error ('*p > 0.001' for significant proximal reduction). [Grounder 2026-12-30: grounded via SRI Name Resolver / Node Normalizer (NCBITaxon:10090) and UniProtKB/GO/UBERON; RTX-KG2 TRAPI endpoint returned HTTP 404.]",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0004703"
 }

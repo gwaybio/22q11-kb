@@ -12,15 +12,48 @@
   "source_date": "2007-03-28",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Robo2",
+    "subject_id": "NCBIGene:268902",
+    "predicate": "PART_OF",
+    "object": "axon guidance",
+    "object_id": "GO:0007411",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:268902",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0035385",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19876",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "source_quote": "Analysis of the cerebral peduncle at the level of the diencephalon demonstrated that corticospinal axons develop normally in the absence of Robo1 function compared with wild-type controls (n = 4) (Figs. 4J,K, 5J,K). In contrast, the cerebral peduncle appears to be ventrally displaced in all Robo2 mutants examined (n = 4) (Figs. 4L, 5L). Moreover, DiI-labeled corticofugal axons were observed to abnormally defasciculate from the cerebral peduncle in some Robo2 mutants (n = 3 of 4 brains) (data not shown).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -28,6 +61,8 @@
   "organism": "Mus musculus",
   "tissue": "cerebral peduncle",
   "assay": "calretinin immunohistochemistry and DiI axon tracing",
-  "notes": "Evaluated at the diencephalic level in E18.5 Robo1-/- and Robo2-/- single-mutant mice compared with wild-type littermates.",
-  "genotype": "Robo2-/-"
+  "notes": "Evaluated at the diencephalic level in E18.5 Robo1-/- and Robo2-/- single-mutant mice compared with wild-type littermates. [Grounder 2026-12-30: grounded via SRI Name Resolver / Node Normalizer (NCBITaxon:10090) and UniProtKB/GO/UBERON; RTX-KG2 TRAPI endpoint returned HTTP 404.]",
+  "genotype": "Robo2-/-",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002623"
 }
