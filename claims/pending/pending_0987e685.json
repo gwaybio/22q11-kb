@@ -13,17 +13,44 @@
   "source_date": "2013-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal heart morphology",
+    "object_id": "HP:0001627"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +59,6 @@
   "tissue": "heart",
   "assay": "clinical cardiology evaluation and FISH",
   "source_quote": "Congenital heart diseases were found in 22 patients, with a predominance of conotruncal heart defects; all of them also had other associated phenotypic features (Table 1).",
-  "notes": "Per Table 1, 17 of 22 patients with congenital heart disease had conotruncal defects, including tetralogy of Fallot (n=7, including pulmonary atresia/agenesis or absent supraventricular crest variants), pulmonary stenosis with VSD (n=2), truncus arteriosus (n=2), pulmonary atresia with MAPCAs (n=2), interrupted aortic arch with VSD (n=1), aortic coarctation with PDA (n=1), ASD with right aortic arch (n=1), and supracristal VSD (n=1)."
+  "notes": "Per Table 1, 17 of 22 patients with congenital heart disease had conotruncal defects, including tetralogy of Fallot (n=7, including pulmonary atresia/agenesis or absent supraventricular crest variants), pulmonary stenosis with VSD (n=2), truncus arteriosus (n=2), pulmonary atresia with MAPCAs (n=2), interrupted aortic arch with VSD (n=1), aortic coarctation with PDA (n=1), ASD with right aortic arch (n=1), and supracristal VSD (n=1). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and HPO (JAX API); RTX-KG2 TRAPI v1.4 unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:9606"
 }

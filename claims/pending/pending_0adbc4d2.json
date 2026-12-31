@@ -13,17 +13,39 @@
   "source_date": "2013-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002650",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Scoliosis",
+    "object_id": "HP:0002650"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +54,6 @@
   "tissue": "spine",
   "assay": "clinical evaluation and FISH",
   "source_quote": "In addition, thymic hypoplasia-agenesis or recurrent infections were observed in 10 patients; a cleft palate was observed in 5, three of them were cases of submucous cleft palate; velopalatal insufficiency was found in 8; scoliosis in 4; craniosynostosis in 2; and systemic rheumathoid arthritis in 2.",
-  "notes": "Small affected count (n=4/32) in a retrospective cohort. Note paper typo \"rheumathoid\" in source_quote."
+  "notes": "Small affected count (n=4/32) in a retrospective cohort. Note paper typo \"rheumathoid\" in source_quote. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and HPO (JAX API); RTX-KG2 TRAPI v1.4 unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:9606"
 }
