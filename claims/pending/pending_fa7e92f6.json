@@ -8,7 +8,13 @@
   "source_date": "2025-04-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +25,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +54,5 @@
   "knowledge_level": "observation",
   "assay": "fiber-FISH optical mapping",
   "source_quote": "In 13 out of 15 families, recombination occurs within a 160 kb locus (RL-AD1), whereas in the other two families, the recombination was restricted to a 20 kb (RL-AD2) interval within RL-AD1. All LCR22 recombination loci identified are part of the larger RL-AD1 locus (Table 1).",
-  "notes": "hg38 coordinates from Table 1: RL-AD1 proximal Chr 22:18,729,876-18,891,257 (cnv) and distal Chr 22:21,162,204-21,325,236 (cnv); RL-AD2 proximal Chr 22:18,838,944-18,859,182 (cnv) and distal Chr 22:21,115,387-21,137,124 (cnv)."
+  "notes": "hg38 coordinates from Table 1: RL-AD1 proximal Chr 22:18,729,876-18,891,257 (cnv) and distal Chr 22:21,162,204-21,325,236 (cnv); RL-AD2 proximal Chr 22:18,838,944-18,859,182 (cnv) and distal Chr 22:21,115,387-21,137,124 (cnv). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, NCBITaxon:9606). Claim-only (semantic_triple: null, DESIGN.md A7): LCR22-A/D recombination breakpoint localization observation."
 }

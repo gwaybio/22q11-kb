@@ -8,7 +8,18 @@
   "source_date": "2025-04-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006303",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +30,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +59,5 @@
   "knowledge_level": "observation",
   "assay": "ultra-long-read ONT sequencing and PacBio SMRT long-read sequencing",
   "source_quote": "Using ultra-long-read sequencing (patients AB001 and AB002) and SMRT long-read sequencing (patient AB004), we revealed that the crossover occurred within a palindromic AT-rich repeat (PATRR). In addition, in family AB001, a 50 bp LINE element, which was not present on either parental allele, was inserted at the recombination site between two PATRRs.",
-  "notes": "In these 3 of 5 LCR22-A/B deletions, fiber-FISH showed transition from LCR22-A to -B in the absence of >20 kb SDs capable of supporting NAHR; the PATRR crossover and de novo LINE insertion provide evidence for NHEJ as a cause of 22q11.2DS."
+  "notes": "In these 3 of 5 LCR22-A/B deletions, fiber-FISH showed transition from LCR22-A to -B in the absence of >20 kb SDs capable of supporting NAHR; the PATRR crossover and de novo LINE insertion provide evidence for NHEJ as a cause of 22q11.2DS. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, GO:0006303 double-strand break repair via nonhomologous end joining, NCBITaxon:9606; RTX-KG2 unavailable: literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7): no Pathway->Disease predicate in edge_constraints.yaml."
 }
