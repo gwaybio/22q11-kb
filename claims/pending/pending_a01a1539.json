@@ -13,7 +13,28 @@
   "source_date": "2003-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0014044",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003872",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003105",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,12 +46,20 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "tissue": "heart",
+  "tissue_id": "UBERON:0000948",
   "genotype": "isl1 mutant",
-  "notes": "Full text unavailable, extracted from abstract (PMC5578462 XML download restricted by publisher; PMC/Europe PMC web pages gated). Evidence strength capped at 3 per rubric."
+  "genotype_id": null,
+  "notes": "Full text unavailable, extracted from abstract (PMC5578462 XML download restricted by publisher; PMC/Europe PMC web pages gated). Evidence strength capped at 3 per rubric. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090) and EBI OLS4 (MP/UBERON): NCBIGene:16392 (Isl1), MP:0014044 (absent cardiac outflow tract), MP:0003872 (absent heart right ventricle), MP:0003105 (abnormal heart atrium morphology); context NCBITaxon:10090 (Mus musculus), UBERON:0000948 (heart), genotype_id null (specific MGI allele not stated in abstract). Claim-only (semantic_triple: null per DESIGN.md A7): composite multi-structure knockout phenotype spanning three distinct cardiac defects. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
