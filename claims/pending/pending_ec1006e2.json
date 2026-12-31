@@ -8,17 +8,40 @@
   "source_date": "2007-02-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009806",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal otic vesicle morphology",
+    "object_id": "MP:0009806",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +57,7 @@
   "genotype": "TgCAGG-CreER^TM; Tbx1^flox/lacZ vs Tbx1^flox/lacZ",
   "assay": "tamoxifen-inducible conditional deletion and X-gal cell counting",
   "source_quote": "In contrast to Tbx1 −/− otocysts, blue cells were present in the otocyst of most TgCAGG-CreER ™ ; Tbx1 flox/lacZ embryos (hereafter referred to as Tbx1 timed mutants), but there were fewer compared to Tbx1 flox/lacZ controls ( Fig. 1F , compare to 1E). Cell counts in the otocysts of 4 embryos (two time-deleted and two controls) indicated that the number of blue cells in timed mutants is 16% (±9%) of controls.",
-  "notes": "Cell counts from 4 E10.5 embryos (2 timed mutants, 2 controls). Tamoxifen induction at E7.5 recapitulated the germline null phenotype with complete loss of β-gal+ cells in the otic epithelium (Fig. S1B, B')."
+  "notes": "Cell counts from 4 E10.5 embryos (2 timed mutants, 2 controls). Tamoxifen induction at E7.5 recapitulated the germline null phenotype with complete loss of β-gal+ cells in the otic epithelium (Fig. S1B, B'). Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090) and OLS (UBERON/MP/OBI); RTX-KG2 helper unavailable in local khepri package (literature.rtx_kg2 missing).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0003051"
 }

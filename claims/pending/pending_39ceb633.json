@@ -8,17 +8,45 @@
   "source_date": "2007-02-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008063",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12367",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "increased otic epithelial cell apoptosis",
+    "object_id": "MP:0008063",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +62,8 @@
   "genotype": "TgCAGG-CreER^TM; Tbx1^flox/lacZ vs control",
   "assay": "anti-cleaved caspase-3 immunohistochemistry",
   "source_quote": "Using an anti cleaved-caspase3 antibody we observed a small domain of apoptotic cells in the ventral region of E10.5 control otocysts (in average 48±9 cells) ( Fig. S1G ). This region was expanded in timed mutants (97±9 cells) ( Fig. S1H ).",
-  "notes": "Authors note that the limited extent of this apoptotic domain suggests reduced cell survival plays a minor role in otocyst growth failure compared to reduced proliferation."
+  "notes": "Authors note that the limited extent of this apoptotic domain suggests reduced cell survival plays a minor role in otocyst growth failure compared to reduced proliferation. Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090) and OLS (UBERON/MP/OBI); RTX-KG2 helper unavailable in local khepri package (literature.rtx_kg2 missing).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0003051",
+  "assay_id": "OBI:0001986"
 }

@@ -8,17 +8,40 @@
   "source_date": "2007-02-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009806",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal otic vesicle morphology",
+    "object_id": "MP:0009806",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +57,7 @@
   "genotype": "Tbx1^mcm/ΔE5; R26R vs Tbx1^mcm/+; R26R",
   "assay": "tamoxifen-inducible Cre-loxP cell fate mapping and X-gal staining",
   "source_quote": "Tbx1 -traced cells populated the otocyst extensively, sparing only an anterior region abutting the VIII ganglion (the neurogenic area), and a dorsal region that includes the endolymphatic duct. Tbx1 -traced cells were also present in the VIII-X ganglia (discussed later) ( Fig. 1B, B′ ). In contrast, E10.5 Tbx1 mcm/ΔE5 ; R26R embryos ( Tbx1 null) exposed to ™ at E8.5 exhibited very few Tbx1 -traced cells in the otocyst, mostly located in a latero-ventral region ( Fig. 1C, C′ ).",
-  "notes": "Demonstrates that Tbx1 is required for contribution of a large Tbx1-traced cell population to the otic epithelium; single 75 mg/kg tamoxifen dose administered at E8.5."
+  "notes": "Demonstrates that Tbx1 is required for contribution of a large Tbx1-traced cell population to the otic epithelium; single 75 mg/kg tamoxifen dose administered at E8.5. Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090) and OLS (UBERON/MP/OBI); RTX-KG2 helper unavailable in local khepri package (literature.rtx_kg2 missing).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0003051"
 }

@@ -8,17 +8,50 @@
   "source_date": "2007-02-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004310",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003703",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000026",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "small otic vesicle",
+    "object_id": "MP:0004310",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +67,8 @@
   "genotype": "TgFgf15Cre; Tbx1^flox/lacZ",
   "assay": "conditional knockout, X-gal staining, immunohistochemistry (Neurofilament, Tubulin-beta III, Isl1, cleaved Notch1), and Ngn1 RNA in situ hybridization",
   "source_quote": "Ablation of Tbx1 by TgFgf15Cre resulted in a small otocyst ( Fig. 4C, C′ , compare with Fig. 4A, A′ ), an ectopic ganglion at E10.5 ( Fig. 4C, C′ , 5E , compare with Fig. 4A, A′ , 5A ) and dysplasia of otocyst derivatives at E12.5 ( Fig. 4D ).",
-  "notes": "TgFgf15Cre drives recombination in pharyngeal ectoderm, endoderm, and otic epithelium starting around E9.0, sparing periotic mesenchyme. Expanded Neurofilament+, Tubulin-beta III+, Isl1+, Ngn1+, and activated Notch1 domains at E10.5 were indistinguishable from E8.5 timed mutants, while the endolymphatic duct remained well formed at E12.5."
+  "notes": "TgFgf15Cre drives recombination in pharyngeal ectoderm, endoderm, and otic epithelium starting around E9.0, sparing periotic mesenchyme. Expanded Neurofilament+, Tubulin-beta III+, Isl1+, Ngn1+, and activated Notch1 domains at E10.5 were indistinguishable from E8.5 timed mutants, while the endolymphatic duct remained well formed at E12.5. Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090) and OLS (UBERON/MP/OBI); RTX-KG2 helper unavailable in local khepri package (literature.rtx_kg2 missing).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0003051",
+  "assay_id": "OBI:0001986"
 }
