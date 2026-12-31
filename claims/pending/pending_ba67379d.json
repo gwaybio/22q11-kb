@@ -11,12 +11,43 @@
   "knowledge_level": "observation",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:57246",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14463",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21388",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "ba67379d",
@@ -29,5 +60,7 @@
   "cell_line": "HeLa",
   "construct": "Isl1; Myc-Tbx20; Myc-Tbx1; FLAG-Tbx5; FLAG-Gata4",
   "assay": "co-immunoprecipitation",
-  "notes": "Fig. 9I; demonstrates specificity of Isl1 physical interaction with Tbx20 over Tbx1 and Tbx5."
+  "notes": "Fig. 9I; demonstrates specificity of Isl1 physical interaction with Tbx20 over Tbx1 and Tbx5. Grounded 2026-12-30 via SRI Name Resolver (NCBITaxon:10090), SRI Node Normalizer, EBI OLS4 (MP/UBERON/CL/OBI), and Cellosaurus; RTX-KG2 unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 (co-IP protein-protein interaction specificity panel; no Protein-Protein physical interaction predicate in edge_constraints.yaml). Entities: NCBIGene:16392 (Isl1), NCBIGene:57246 (Tbx20), NCBIGene:14463 (Gata4), NCBIGene:21380 (Tbx1), NCBIGene:21388 (Tbx5), CVCL_0030 (HeLa), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_0030"
 }

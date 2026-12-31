@@ -9,14 +9,37 @@
   "source_tier": "primary",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx20",
+    "subject_id": "NCBIGene:57246",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "absent atrioventricular cushions",
+    "object_id": "MP:0000298",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:57246",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000298",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "e558b846",
@@ -29,5 +52,7 @@
   "genotype": "Tbx20 shRNA knockdown (lines b12, a6)",
   "tissue": "atrioventricular endocardial cushion; outflow tract endocardial cushion",
   "assay": "in vivo transgenic RNAi; histology",
-  "notes": "Fig. 5C,F,K at E9.5; main text (pp. 2467-2468) states that both b12 and a6 knockdown embryos had a complete lack of endocardial cushion formation."
+  "notes": "Fig. 5C,F,K at E9.5; main text (pp. 2467-2468) states that both b12 and a6 knockdown embryos had a complete lack of endocardial cushion formation. Grounded 2026-12-30 via SRI Name Resolver (NCBITaxon:10090), SRI Node Normalizer, EBI OLS4 (MP/UBERON/CL/OBI), and Cellosaurus; RTX-KG2 unavailable (literature.rtx_kg2 absent). Entities: NCBIGene:57246 (Tbx20), MP:0000298 (absent atrioventricular cushions), UBERON:0002062 (endocardial cushion), NCBITaxon:10090 (Mus musculus).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002062"
 }
