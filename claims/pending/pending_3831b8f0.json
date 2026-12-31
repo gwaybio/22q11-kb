@@ -12,7 +12,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "curation_history": [
@@ -20,10 +26,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "3831b8f0",
   "claim_type": "clinical_outcome",
   "knowledge_level": "statistical_association",
@@ -33,5 +45,5 @@
   "claim_text": "Among 202 unrelated Canadian adults with 22q11.2 deletion syndrome, non-European ethnicity was significantly associated with a longer time to molecular diagnosis in multivariable regression analysis.",
   "source_quote": "Also, non-European ethnicity was significantly associated with a longer time to molecular diagnosis (Table 1).",
   "assay": "multivariable linear regression on retrospective clinical records",
-  "notes": "Ethnicity categorized as European (n=159, 78.7%) vs non-European descent (n=43, 21.3%: Asian n=14, African n=7, other/mixed n=22)."
+  "notes": "Ethnicity categorized as European (n=159, 78.7%) vs non-European descent (n=43, 21.3%: Asian n=14, African n=7, other/mixed n=22). Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (MONDO:0018923, NCBITaxon:9606); claim-only (semantic_triple: null, DESIGN.md A7 measured clinical outcome)."
 }

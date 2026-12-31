@@ -12,7 +12,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "curation_history": [
@@ -20,10 +26,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "648adbe9",
   "claim_type": "clinical_outcome",
   "knowledge_level": "observation",
@@ -34,5 +46,5 @@
   "claim_text": "Even among 22q11.2 deletion syndrome patients born in the molecular testing era (1994 and thereafter) at major North American specialty centers, only a minority received a molecular diagnosis during the first year of life: 31.7% (13/41) in the Canadian adult cohort, 39.2% (20/51) in the US adult cohort, and 42.6% (26/61) in the US pediatric cohort.",
   "source_quote": "Notably, only a minority of patients at either center born in the molecular era were diagnosed in their first year of life (13/41 (31.7%) and 20/51 (39.2%) for the Canadian and US adult birth cohorts (Group 3), respectively; 26/61 (42.6%) for the US pediatric birth cohort (Group 4); Supplemental Figure 1).",
   "assay": "retrospective clinical cohort record review",
-  "notes": "Group 3: born 1994-1997; Group 4: US pediatric cohort born 1998 and thereafter."
+  "notes": "Group 3: born 1994-1997; Group 4: US pediatric cohort born 1998 and thereafter. Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (MONDO:0018923, NCBITaxon:9606); claim-only (semantic_triple: null, DESIGN.md A7 measured clinical outcome)."
 }

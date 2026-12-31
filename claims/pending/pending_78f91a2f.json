@@ -12,7 +12,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0010383",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "curation_history": [
@@ -20,10 +31,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "78f91a2f",
   "claim_type": "clinical_outcome",
   "knowledge_level": "observation",
@@ -33,5 +50,5 @@
   "claim_text": "Among 100 Canadian adults with 22q11.2 deletion syndrome, diagnostic molecular testing was ordered primarily by genetics specialists (62%), followed by cardiologists (15%) and pediatricians/family doctors (12%), and 26% (26/100) had one or more of 9 other genetic syndromes (most commonly Fragile X syndrome, n=9) suspected before 22q11.2DS confirmation.",
   "source_quote": "Molecular testing that led to a diagnosis of 22q11.2DS was ordered primarily by genetics specialists (n=62, 62%) followed by cardiologists (n=15, 15%), paediatricians/family doctors (n=12, 12%) and other specialists (Supplemental Table 1). For 26 of these 100 subjects, one or more of 9 other genetic syndromes was documented as being considered prior to the molecular diagnosis of 22q11.2DS: Fragile X (n=9), cri-du-chat (n=2), Down (n=2), Rubinstein-Taybi (n=2), Turner (n=2), and one each of Marfan, Noonan, Pierre-Robin, and Williams; five individuals were said to have an “indeterminate” genetic condition.",
   "assay": "retrospective clinical pathway review",
-  "notes": "Also five individuals were documented as having an 'indeterminate' genetic condition prior to 22q11.2DS confirmation."
+  "notes": "Also five individuals were documented as having an 'indeterminate' genetic condition prior to 22q11.2DS confirmation. Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (MONDO:0018923, MONDO:0010383, NCBITaxon:9606); claim-only (semantic_triple: null, DESIGN.md A7 measured clinical outcome)."
 }

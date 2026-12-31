@@ -12,7 +12,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000174",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001263",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "curation_history": [
@@ -20,10 +46,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "3425796b",
   "claim_type": "clinical_outcome",
   "knowledge_level": "observation",
@@ -34,5 +66,5 @@
   "claim_text": "Among 22q11.2 deletion syndrome patients born in the molecular testing era, diagnostic delays exceeding two years affected 45.5% (10/22) of Canadian and 33.8% (23/68) of US patients with congenital heart disease, and 92.9% (13/14) of Canadian and 73.5% (25/34) of US patients with palatal anomalies and/or developmental delay/intellectual disability without congenital heart disease.",
   "source_quote": "Even for those with CHD (with or without palatal anomalies or DD/ID), a substantial minority had diagnostic delays of over two years (10/22, 45.5%) and (23/68, 33.8%) in the Canadian and US molecular era (Group 3) cohorts, respectively). For those born in the molecular era with palatal anomalies and/or DD/ID, but without CHD, the majority had diagnostic delays of over two years, (13/14, 92.9% and 25/34, 73.5% in the Canadian and US Group cohorts, respectively).",
   "assay": "retrospective clinical cohort record review",
-  "notes": "Note minor extra closing parenthesis in source text '(Group 3) cohorts, respectively)'; quoted verbatim."
+  "notes": "Note minor extra closing parenthesis in source text '(Group 3) cohorts, respectively)'; quoted verbatim. Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (MONDO:0018923, HP:0001627, HP:0000174, HP:0001263, HP:0001249, NCBITaxon:9606); claim-only (semantic_triple: null, DESIGN.md A7 measured clinical outcome)."
 }
