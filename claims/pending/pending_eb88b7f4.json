@@ -13,33 +13,66 @@
   "source_date": "2009-09-22",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Extracted from PMC2752572 full text (Results, Fig. 1A-F).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0020394",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13813",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Extracted from PMC2752572 full text (Results, Fig. 1A-F). Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (taxon NCBITaxon:10090) and EBI OLS4 (MP/CL/UBERON/OBI); RTX-KG2 TRAPI helper module unavailable in local env.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "decreased neuronal precursor proliferation",
+    "object_id": "MP:0020394",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "source_quote": "We found reduced frequency of mitotic basal progenitors, identified by phosphohistone 3 labeling (PH3; a G 2 /M-phase cell-cycle marker) as well as SVZ location, throughout the embryonic day (E)13.5 LgDel cortex (79% of WT, P = 0.05, n = 5 per genotype) ( Fig. 1 A–C ; Fig. S1 ). Analysis of dual BrdU (90-min exposure; S-phase marker) and Tbr2 labeling (basal progenitors) confirms this deficit (76% of WT, t test, P = 0.049, n = 5) ( Fig. 1 D–F ).",
+  "source_quote": "We found reduced frequency of mitotic basal progenitors, identified by phosphohistone 3 labeling (PH3; a G 2 /M-phase cell-cycle marker) as well as SVZ location, throughout the embryonic day (E)13.5 LgDel cortex (79% of WT, P = 0.05, n = 5 per genotype) ( Fig. 1 A\u2013C ; Fig. S1 ). Analysis of dual BrdU (90-min exposure; S-phase marker) and Tbr2 labeling (basal progenitors) confirms this deficit (76% of WT, t test, P = 0.049, n = 5) ( Fig. 1 D\u2013F ).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "basal progenitor",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0011020",
   "tissue": "embryonic day 13.5 cerebral cortex subventricular zone",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0014940",
   "genotype": "LgDel (hemizygous deletion from Idd to Hira on C57BL/6J)",
-  "genotype_id": null,
+  "genotype_id": "MGI:3702642",
   "construct": null,
   "assay": "PH3 and dual 90-min BrdU/Tbr2 immunofluorescence confocal cell counting",
   "assay_id": null,

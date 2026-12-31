@@ -13,12 +13,40 @@
   "source_date": "2009-09-22",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Negative finding for Prodh-/- (Pro/ReJ); split from Tbx1+/- into separate genotype-specific claim.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19125",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0020394",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13813",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Negative finding for Prodh-/- (Pro/ReJ); split from Tbx1+/- into separate genotype-specific claim. Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (taxon NCBITaxon:10090) and EBI OLS4 (MP/CL/UBERON/OBI); RTX-KG2 TRAPI helper module unavailable in local env.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Prodh",
+    "subject_id": "NCBIGene:19125",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "decreased neuronal precursor proliferation",
+    "object_id": "MP:0020394",
+    "result_polarity": "negative"
+  },
   "bel_notation": null,
   "source_quote": "Nevertheless, we found no differences in basal progenitor frequency in either hemizygous Tbx1 or homozygous Prodh hypomorphic mice ( Fig. 1 C and F ) (embryonic gene expression; Fig. S2 ).",
   "curation_history": [
@@ -26,18 +54,23 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "basal progenitor",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0011020",
   "tissue": "embryonic day 13.5 cerebral cortex subventricular zone",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0014940",
   "genotype": "Pro/ReJ (Prodh-/- hypomorph on C57BL/6J)",
   "genotype_id": null,
   "construct": null,
