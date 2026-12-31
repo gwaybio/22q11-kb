@@ -9,7 +9,48 @@
   "source_date": "2014-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0975905",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002023",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000365",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000821",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001643",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,11 +61,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "TREC multiplex qPCR newborn screening assay",
+  "assay_id": "OBI:0000893",
   "pending_id": "3b9edd42",
   "claim_text": "In New York State TREC newborn screening, a newborn with the DiGeorge phenotype lacking a chromosome 22q11 deletion carried a 46,XY,del(10)(p13) deletion at the DGS2 locus and presented with imperforate anus, bilateral deafness, hypothyroidism, hypocalcemia, and patent ductus arteriosus.",
   "claim_type": "genetic_association",
@@ -32,5 +80,5 @@
   "knowledge_level": "observation",
   "genotype": "46,XY,del(10)(p13)",
   "source_quote": "Two patients with the DiGeorge phenotype did not carry the chromosome 22q11 deletion. One was identified with a DiGeorge anomaly (absent thymus) secondary to diabetic embryopathy, which has been reported in other patients [22]. The second case was found to carry a deletion at the second DiGeorge syndrome locus (DGS2): 46,XY,del(10)(p13) and had clinical findings of imperforate anus, bilateral deafness, hypothyroidism, hypocalcemia and patent ductus arteriosus.",
-  "notes": "Single case of DGS2 (10p13 deletion) DiGeorge phenocopy identified via TREC newborn screening."
+  "notes": "Single case of DGS2 (10p13 deletion) DiGeorge phenocopy identified via TREC newborn screening. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground), JAX HPO API, and EBI OLS4 (OBI): MONDO:0975905 (10p13-p14 deletion syndrome; DGS2), MONDO:0008564 (DiGeorge syndrome), MONDO:0018923 (22q11.2 deletion syndrome, excluded phenocopy anchor), HP:0002023 (Anal atresia), HP:0000365 (Hearing impairment), HP:0000821 (Hypothyroidism), HP:0002901 (Hypocalcemia), HP:0001643 (Patent ductus arteriosus); context NCBITaxon:9606 (Homo sapiens), OBI:0000893 (real time polymerase chain reaction assay), genotype_id left null (human cytogenetic karyotype, not MGI allele). Claim-only (semantic_triple: null per DESIGN.md A7): multi-phenotype single-case description (5 phenotypes). RTX-KG2 check N/A (claim-only)."
 }

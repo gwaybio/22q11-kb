@@ -9,7 +9,23 @@
   "source_date": "2014-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0015974",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005403",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,16 +36,23 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "TREC multiplex qPCR newborn screening assay",
+  "assay_id": "OBI:0000893",
   "pending_id": "2199f239",
   "claim_text": "In New York State TREC-based newborn screening for SCID, 22q11 deletion syndrome was the most common syndrome with T-cell impairment identified, occurring in approximately 1 in 27,000 newborns referred for immunologic evaluation due to low TREC copy numbers.",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "knowledge_level": "observation",
   "source_quote": "The most common syndrome with T-cell impairment identified by the TREC assay was 22q11 deletion syndrome (Table V). This diagnosis was established either clinically by phenotype or by a molecular cytogenetic study. Approximately 1 in 27,000 newborns were referred for immunologic evaluation based on low TREC copy numbers and also had 22q11 deletion syndrome.",
-  "notes": "Prospective population-based newborn screening cohort of 485,912 infants in New York State (2010-2012); 18 of 27 infants with a non-SCID syndrome with T-cell impairment had 22q11 deletion/DiGeorge syndrome."
+  "notes": "Prospective population-based newborn screening cohort of 485,912 infants in New York State (2010-2012); 18 of 27 infants with a non-SCID syndrome with T-cell impairment had 22q11 deletion/DiGeorge syndrome. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground), JAX HPO API, and EBI OLS4 (OBI): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0015974 (severe combined immunodeficiency), HP:0005403 (Decreased total T cell count); context NCBITaxon:9606 (Homo sapiens), OBI:0000893 (real time polymerase chain reaction assay). Claim-only (semantic_triple: null per DESIGN.md A7): population screening incidence and relative ranking observation. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

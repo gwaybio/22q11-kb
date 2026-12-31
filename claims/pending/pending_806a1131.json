@@ -9,7 +9,28 @@
   "source_date": "2014-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000104",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005403",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,16 +41,23 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "TREC multiplex qPCR newborn screening assay",
+  "assay_id": "OBI:0000893",
   "pending_id": "806a1131",
   "claim_text": "Among newborns with 22q11 deletion syndrome referred for immunologic evaluation based on low TREC copy numbers in New York State newborn screening, ten had congenital heart defects and two had an absent kidney.",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "knowledge_level": "observation",
   "source_quote": "Approximately 1 in 27,000 newborns were referred for immunologic evaluation based on low TREC copy numbers and also had 22q11 deletion syndrome. Congenital heart defects were present in ten and two had an absent kidney.",
-  "notes": "N=18 newborns with 22q11 deletion syndrome identified among 485,912 infants screened in New York State (Table V)."
+  "notes": "N=18 newborns with 22q11 deletion syndrome identified among 485,912 infants screened in New York State (Table V). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground), JAX HPO API, and EBI OLS4 (OBI): MONDO:0018923 (22q11.2 deletion syndrome), HP:0001627 (Abnormal heart morphology; congenital heart defects), HP:0000104 (Renal agenesis; absent kidney), HP:0005403 (Decreased total T cell count; low TRECs); context NCBITaxon:9606 (Homo sapiens), OBI:0000893 (real time polymerase chain reaction assay). Claim-only (semantic_triple: null per DESIGN.md A7): multi-object subgroup phenotype counts (congenital heart defects and absent kidney in the same claim). RTX-KG2 check N/A (claim-only)."
 }

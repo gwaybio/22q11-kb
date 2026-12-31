@@ -9,7 +9,23 @@
   "source_date": "2014-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002715",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,16 +36,23 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "TREC multiplex qPCR newborn screening assay",
+  "assay_id": "OBI:0000893",
   "pending_id": "2ca0df8e",
   "claim_text": "Relative to an estimated 1 in 4,000 birth incidence of DiGeorge syndrome, New York State TREC newborn screening identified approximately 14.8% of individuals with DiGeorge syndrome and therefore does not detect all infants with immune involvement related to DiGeorge syndrome.",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "knowledge_level": "knowledge_assertion",
   "source_quote": "The incidence of DiGeorge syndrome is estimated at 1 in 4,000 [28, 29]. In NYS, we can infer that the TREC assay identified approximately 14.8 % of individuals with DiGeorge syndrome. Previous estimates suggest that 80 % of individuals with DiGeorge syndrome have some immune system involvement [28, 29]. Therefore, we conclude that the TREC assay will not identify all infants with immune involvement related to DiGeorge syndrome.",
-  "notes": "Inferred from 18 DiGeorge syndrome cases detected among 485,912 newborns screened in NYS (2010-2012) compared with the published 1 in 4,000 incidence and ~80% immune involvement estimates."
+  "notes": "Inferred from 18 DiGeorge syndrome cases detected among 485,912 newborns screened in NYS (2010-2012) compared with the published 1 in 4,000 incidence and ~80% immune involvement estimates. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground), JAX HPO API, and EBI OLS4 (OBI): MONDO:0008564 (DiGeorge syndrome), MONDO:0018923 (22q11.2 deletion syndrome, project anchor), HP:0002715 (Abnormality of the immune system); context NCBITaxon:9606 (Homo sapiens), OBI:0000893 (real time polymerase chain reaction assay). Claim-only (semantic_triple: null per DESIGN.md A7): newborn screening sensitivity and diagnostic detection limitation. RTX-KG2 check N/A (claim-only)."
 }

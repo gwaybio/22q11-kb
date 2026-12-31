@@ -9,7 +9,23 @@
   "source_date": "2014-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005403",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,16 +36,23 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "TREC multiplex qPCR newborn screening assay",
+  "assay_id": "OBI:0000893",
   "pending_id": "2b5a675c",
   "claim_text": "A newborn with 22q11 deletion syndrome identified with low TRECs on newborn screening lacked major syndrome-associated congenital defects at birth, had mild T-cell lymphopenia, and was not diagnosed with DiGeorge syndrome until 10 months of age.",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "knowledge_level": "observation",
   "source_quote": "One patient did not have major defects associated with 22q11 deletion syndrome at birth, had mild T-cell lymphopenia and was not diagnosed with DiGeorge syndrome until 10 months of age.",
-  "notes": "Single case (Table V, Case 14; initial TREC average 113 TRECs/uL; diagnosed at 10 months when evaluated for feeding problems and developmental delay)."
+  "notes": "Single case (Table V, Case 14; initial TREC average 113 TRECs/uL; diagnosed at 10 months when evaluated for feeding problems and developmental delay). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground), JAX HPO API, and EBI OLS4 (OBI): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008564 (DiGeorge syndrome), HP:0005403 (Decreased total T cell count; mild T-cell lymphopenia); context NCBITaxon:9606 (Homo sapiens), OBI:0000893 (real time polymerase chain reaction assay). Claim-only (semantic_triple: null per DESIGN.md A7): composite single-case clinical presentation and delayed-diagnosis natural history observation. RTX-KG2 check N/A (claim-only)."
 }

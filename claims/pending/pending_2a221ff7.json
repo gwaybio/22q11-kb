@@ -9,27 +9,62 @@
   "source_date": "2014-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0016018",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005359",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "diabetic embryopathy",
+    "subject_id": "MONDO:0016018",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Aplasia of the thymus",
+    "object_id": "HP:0005359",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "TREC multiplex qPCR newborn screening assay",
+  "assay_id": "OBI:0000893",
   "pending_id": "2a221ff7",
   "claim_text": "In New York State TREC newborn screening, a newborn presenting with a DiGeorge anomaly phenotype (absent thymus) without a chromosome 22q11 deletion had DiGeorge anomaly secondary to diabetic embryopathy.",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "knowledge_level": "observation",
   "source_quote": "Two patients with the DiGeorge phenotype did not carry the chromosome 22q11 deletion. One was identified with a DiGeorge anomaly (absent thymus) secondary to diabetic embryopathy, which has been reported in other patients [22].",
-  "notes": "Single case of non-22q11.2 deletion DiGeorge phenocopy identified via TREC newborn screening."
+  "notes": "Single case of non-22q11.2 deletion DiGeorge phenocopy identified via TREC newborn screening. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground), JAX HPO API, and EBI OLS4 (OBI): triple MONDO:0016018 (diabetic embryopathy) HAS_PHENOTYPE HP:0005359 (Aplasia of the thymus), plus related_nodes MONDO:0008564 (DiGeorge syndrome) and MONDO:0018923 (22q11.2 deletion syndrome, excluded phenocopy anchor); context NCBITaxon:9606 (Homo sapiens), OBI:0000893 (real time polymerase chain reaction assay). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
