@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +35,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "d20b0f5f",
   "claim_text": "In longitudinal mixed-model analyses of individuals with 22q11.2 deletion syndrome (N = 56), performance IQ (p = 0.011) and perceptual organization index (p = 0.033) remain stable with age in both groups but show significantly lower intercepts in individuals with positive psychotic symptoms at follow-up (N = 26) than in those without psychotic symptoms (N = 30).",
   "claim_type": "phenotype_association",
@@ -31,5 +53,5 @@
   "knowledge_level": "statistical_association",
   "assay": "longitudinal WISC-III/WAIS-III assessments with BIC-selected mixed-model regression and likelihood ratio test",
   "source_quote": "Other domains were stable with age, with a significant interecept difference in favour of patients without psychotic symptoms. This was the case for performance IQ (p = 0.011) and the perceptual organization index (p = 0.033).",
-  "notes": "Verbatim quote preserves paper spelling 'interecept'. Table 3 T1->T2 means (without vs with psychotic symptoms): Performance IQ 73.73->72.97 vs 67.85->65.12; Perceptual Organization Index 74.50->73.10 vs 69.08->67.08."
+  "notes": "Verbatim quote preserves paper spelling 'interecept'. Table 3 T1->T2 means (without vs with psychotic symptoms): Performance IQ 73.73->72.97 vs 67.85->65.12; Perceptual Organization Index 74.50->73.10 vs 69.08->67.08. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): within-cohort longitudinal performance IQ and perceptual organization trajectory comparison between 22q11.2DS subgroups with vs without psychotic symptoms. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

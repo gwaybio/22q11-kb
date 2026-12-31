@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +30,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "78a76e20",
   "claim_text": "Among individuals with 22q11.2 deletion syndrome followed longitudinally (N = 56), emerging positive psychotic symptoms occur significantly more often in participants under 18 years of age (9 under 18 vs. 2 above 18; one-tailed binomial p = 0.033), whereas no significant under-18 enrichment is seen for absent, transient, or enduring symptom trajectories.",
   "claim_type": "clinical_outcome",
@@ -31,5 +48,5 @@
   "knowledge_level": "statistical_association",
   "assay": "longitudinal BPRS positive symptom assessment and binomial test",
   "source_quote": "A binomial test revealed that patients with emerging symptoms were significantly more often under the age of 18 years (9 patients under the age of 18 vs. 2 patients above the age of 18: one-tail p = 0.033). This was not the case for patients with no positive psychotic symptoms (one-tail p = 0.166), transient symptoms (one-tail p = 0.500), or enduring symptoms (one-tail p = 0.304).",
-  "notes": "Subgroup with emerging symptoms N=11 (9 <18 y [82%] vs 2 >18 y). Strength 2 due to small subgroup size (N=11) and one-tailed binomial test."
+  "notes": "Subgroup with emerging symptoms N=11 (9 <18 y [82%] vs 2 >18 y). Strength 2 due to small subgroup size (N=11) and one-tailed binomial test. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): longitudinal age-of-onset natural-history enrichment test across psychotic symptom trajectory subgroups. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

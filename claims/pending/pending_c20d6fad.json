@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000738",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000746",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +40,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "c20d6fad",
   "claim_text": "In a cross-sectional cohort of 104 individuals with 22q11.2 deletion syndrome, subthreshold hallucinations and/or delusions occur in 26% (27/104) of participants overall and do not differ significantly in prevalence across children, adolescents, and adults (chi-square = 5.055, df = 2, p = 0.080).",
   "claim_type": "phenotype_association",
@@ -31,5 +58,5 @@
   "knowledge_level": "statistical_association",
   "assay": "K-SADS-PL psychotic disorders supplement",
   "source_quote": "The frequency of individuals experiencing subthreshold hallucinations and/or delusions in the total sample was 26 %. The prevalence was not significantly different in the three age groups (χ2 = 5.055, df = 2, p = 0.080).",
-  "notes": "Table 2 age breakdown for any subthreshold psychotic symptom: children 7/45 (16%), adolescents 12/39 (31%), adults 8/20 (40%), total 27/104 (26%). Note: for definite psychotic symptoms in the same paragraph, prose reports '20 % (see Table 1)' whereas Table 2 reports 16/104 (15%; chi-square = 15.866, df = 2, p < 0.001); that inconsistent overall percentage is omitted from claim_text."
+  "notes": "Table 2 age breakdown for any subthreshold psychotic symptom: children 7/45 (16%), adolescents 12/39 (31%), adults 8/20 (40%), total 27/104 (26%). Note: for definite psychotic symptoms in the same paragraph, prose reports '20 % (see Table 1)' whereas Table 2 reports 16/104 (15%; chi-square = 15.866, df = 2, p < 0.001); that inconsistent overall percentage is omitted from claim_text. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000738 (Hallucinations), HP:0000746 (Delusion), HP:0000709 (Psychosis), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): compound phenotype prevalence (hallucinations and/or delusions) with null age-group comparison. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

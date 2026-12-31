@@ -8,9 +8,32 @@
   "source_date": "2014-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Delusion",
+    "object_id": "HP:0000746",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000746",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5200415",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +42,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "e5207077",
   "claim_text": "In individuals with 22q11.2 deletion syndrome (N = 104), subthreshold delusions appear from age 10 years whereas definite delusions occur only from adolescence (youngest age 15 years), with ideas of reference (6.73%) and subthreshold persecutory delusions (3.85%) being the most frequent subthreshold delusional themes across all ages.",
   "claim_type": "phenotype_association",
@@ -31,5 +60,5 @@
   "knowledge_level": "observation",
   "assay": "K-SADS-PL psychotic disorders supplement",
   "source_quote": "As for hallucinations, subthreshold delusions were observed in few children aged 10 years or higher, whereas definite delusions were rarer and seen from adolescence only (the youngest participant with definite delusions was aged 15) (see Fig. 1b). Ideas of reference (i.e. subthreshold delusions with a referential theme) and subthreshold persecutory delusions were the most frequent forms of subthreshold delusions at all ages (6.73 and 3.85 % of the total sample, respectively).",
-  "notes": "Delusions of reference and definite persecutory delusions were also the most frequent definite delusional themes (each 1.92% of total sample); other themes (e.g., grandiose) always co-occurred with a referential or persecutory theme."
+  "notes": "Delusions of reference and definite persecutory delusions were also the most frequent definite delusional themes (each 1.92% of total sample); other themes (e.g., grandiose) always co-occurred with a referential or persecutory theme. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0000746 (Delusion); also linked HP:5200415 (Persecutory delusion), NCBITaxon:9606 (Homo sapiens). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

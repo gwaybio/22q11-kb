@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002354",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +40,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "b4cec018",
   "claim_text": "In longitudinal mixed-model analyses of individuals with 22q11.2 deletion syndrome (N = 56), cognitive trajectories do not differ significantly between participants with (N = 26) and without (N = 30) positive psychotic symptoms at follow-up for auditory immediate memory, auditory delayed memory, visual immediate memory, visual delayed memory (all stable with age), or verbal IQ and verbal comprehension index (both declining with age).",
   "claim_type": "phenotype_association",
@@ -31,5 +58,5 @@
   "knowledge_level": "statistical_association",
   "assay": "longitudinal WISC-III/WAIS-III and CMS/WMS-III cognitive assessments with BIC-selected mixed-model regression and likelihood ratio test",
   "source_quote": "The trajectories in the remaining cognitive domains did not significantly differ between the two groups. Some domains were stable with age (auditory immediate memory index, auditory delayed memory index, visual immediate memory index, and visual delayed memory index), whereas other declined with age (verbal IQ and verbal comprehension index).",
-  "notes": "Null between-group finding across six cognitive domains (four age-stable memory indices and two age-declining verbal indices); also no significant trajectory shape differences in any cognitive domain."
+  "notes": "Null between-group finding across six cognitive domains (four age-stable memory indices and two age-declining verbal indices); also no significant trajectory shape differences in any cognitive domain. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis), HP:0100543 (Cognitive impairment), HP:0002354 (Memory impairment), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding across six longitudinal cognitive domains comparing 22q11.2DS subgroups with vs without psychotic symptoms. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
