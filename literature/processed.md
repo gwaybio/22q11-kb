@@ -540,3 +540,4 @@
 | Qian 2012 | 22522929 | 15 | 2026-12-30 | 3cb6181b,43c5a5c2,40cf7ac9,b3cfe3ba,0be74719,c00fe30a,98ac50d8,7793ca75,5a0781ab,0fcb9004,4c692e88,7958cbc5,61b4b04c,e4f42bba,442a1242 |
 | Rada-Iglesias 2011 | 21160473 | 15 | 2026-12-30 | cd189f08, 0dc30d46, c7afc888, 2fab2eff, 57ac1015, 1bfeb689, a8565445, a4a09aa0, 6c490e5a, 6da745ca, c993102d, e1375f7c, 11307aed, db1b8e81, f49c264f |
 | Blundon 2011 | 22049443 | 0 | 2026-12-30 | out of scope (0 claims) |
+| Song K et al. (2012) Nature | 22660318 | 0 | 2026-12-30 | 0 claims |
