@@ -8,11 +8,34 @@
   "source_date": "2013-09-11",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002207",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal long-term potentiation",
+    "object_id": "MP:0002207",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
@@ -34,5 +62,9 @@
   "cell_type": "layer 5 pyramidal neuron",
   "assay": "extracellular field EPSP (fEPSP) electrophysiology",
   "source_quote": "At the end of the first 50 Hz train (1st asterisk), the level of STP is significantly lower in the Df(16)A +/− mice [at 14.5 min: WT, 1.57 ± 0.14 vs Df(16)A +/− , 1.23 ± 0.06; post hoc test, p < 0.05]. Similarly, after the four consecutive 50 Hz trains (4 asterisks), post hoc testing revealed that the difference in potentiation lasts for the entire duration of the remaining testing period, affecting both STP and LTP [at 60 min: WT, 1.61 ± 0.12 vs Df(16)A +/− : 1.30 ± 0.05; post hoc test, p < 0.05].",
-  "notes": "Two-way repeated-measures ANOVA p = 0.0215 for genotype and p < 0.0001 for time x genotype interaction. Unlike Dgcr8+/- mice (which show STP deficit without LTP deficit), Df(16)A+/- mice show impairment in both STP and LTP."
+  "notes": "Two-way repeated-measures ANOVA p = 0.0215 for genotype and p < 0.0001 for time x genotype interaction. Unlike Dgcr8+/- mice (which show STP deficit without LTP deficit), Df(16)A+/- mice show impairment in both STP and LTP. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and OLS (MP, UBERON, CL, GO); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:3798964",
+  "tissue_id": "UBERON:4450000",
+  "cell_type_id": "CL:0000598"
 }

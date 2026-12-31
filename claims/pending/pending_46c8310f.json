@@ -8,7 +8,23 @@
   "source_date": "2013-09-11",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001458",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
@@ -32,5 +53,7 @@
   "genotype": "Df(16)A+/-",
   "assay": "one-trial novel object recognition (NOR) test",
   "source_quote": "In the NOR test, Df(16)A +/− mice and their WT littermates spent a similar amount of time exploring novel objects relative to familiar objects to which they had been exposed to 1 or 4 h before testing [ n = 14 WT, 14 Df(16)A +/− ; all p > 0.05].",
-  "notes": "Negative result (no deficit in non-PFC-dependent hippocampal recognition memory). Note minor internal paper discrepancy: Methods and Figure 1A state 1 h and 4 h delays, whereas Results text writes '1 or 24 h'."
+  "notes": "Negative result (no deficit in non-PFC-dependent hippocampal recognition memory). Note minor internal paper discrepancy: Methods and Figure 1A state 1 h and 4 h delays, whereas Results text writes '1 or 24 h'. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and OLS (MP, UBERON, CL, GO); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:3798964"
 }

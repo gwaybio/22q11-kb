@@ -8,7 +8,23 @@
   "source_date": "2013-09-11",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:11938",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
@@ -33,5 +54,7 @@
   "tissue": "prefrontal cortex and hippocampus",
   "assay": "TaqMan qRT-PCR and synaptosomal Western blotting",
   "source_quote": "In contrast, we failed to observe any upregulation in the levels of Atp2a2 , another recently proposed target of 22q11.2-associated miRNA dysregulation ( Earls et al., 2012 ). Atp2a2 is not included in the list of top upregulated genes, and we could not detect elevation of either the transcript levels or protein levels in synaptosomal extracts ( Fig. 6 C–F ; see Materials and Methods).",
-  "notes": "Direct negative replication of Earls et al. (2012, PMID:23055483). Exact p values from Fig. 6C-F: qRT-PCR p = 0.59 (PFC, n=10 each) and p = 0.73 (HPC, n=7 mutant, n=5 WT); synaptosomal Western blot p = 0.27 (PFC, n=5 each) and p = 0.87 (HPC, n=5 each)."
+  "notes": "Direct negative replication of Earls et al. (2012, PMID:23055483). Exact p values from Fig. 6C-F: qRT-PCR p = 0.59 (PFC, n=10 each) and p = 0.73 (HPC, n=7 mutant, n=5 WT); synaptosomal Western blot p = 0.27 (PFC, n=5 each) and p = 0.87 (HPC, n=5 each). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and OLS (MP, UBERON, CL, GO); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:3798964"
 }

@@ -8,11 +8,34 @@
   "source_date": "2013-09-11",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009936",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal dendritic spine morphology",
+    "object_id": "MP:0009936",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
@@ -34,5 +62,8 @@
   "cell_type": "layer 5 pyramidal neuron",
   "assay": "in vivo transcranial two-photon microscopy",
   "source_quote": "We found that the rate of spine formation and spine elimination over the course of 2 d were both significantly higher in Df(16)A +/− ;Thy1–YFP/H +/− mice compared with the age-matched WT Thy1-YFP/H +/− littermates. The formation and elimination rate were 15.1 ± 0.9 and 14.8 ± 0.2%, respectively, in Df(16)A +/− ;Thy1–YFP/H +/− mice ( n = 5) compared with 9.0 ± 0.6 and 9.9 ± 0.6% in WT littermates ( n = 4; p < 0.02; Fig. 5 A ).",
-  "notes": "In vivo two-photon imaging in validated Df(16)A+/- mouse model (small sample size: n=5 mutant, n=4 WT). Figure 5A reports t test p = 0.0009 for spine formation and p = 0.003 for spine elimination."
+  "notes": "In vivo two-photon imaging in validated Df(16)A+/- mouse model (small sample size: n=5 mutant, n=4 WT). Figure 5A reports t test p = 0.0009 for spine formation and p = 0.003 for spine elimination. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and OLS (MP, UBERON, CL, GO); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:3798964",
+  "cell_type_id": "CL:0000598"
 }

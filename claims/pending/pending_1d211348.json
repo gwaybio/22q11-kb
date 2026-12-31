@@ -8,11 +8,34 @@
   "source_date": "2013-09-11",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002915",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal synaptic depression",
+    "object_id": "MP:0002915",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
@@ -34,5 +62,9 @@
   "cell_type": "layer 5 pyramidal neuron",
   "assay": "extracellular field EPSP (fEPSP) electrophysiology",
   "source_quote": "At 20 and 40 Hz, both genotypes show a similar facilitation between the first two pulses, but the subsequent STD is significantly greater in Df(16)A +/− mice ( N = 9, n = 18) compared with their WT controls ( N = 9, n = 18; 2-way repeated-measures ANOVA, p < 0.0001 for 20 Hz × genotype interaction; p < 0.0004 for 40 Hz × genotype interaction).",
-  "notes": "At 50 Hz (WT N=10, n=20; Df(16)A+/- N=9, n=20), initial facilitation was similar (p > 0.05) followed by significantly greater STD (p = 0.0003). Mirrors the high-frequency STD deficit previously reported in Dgcr8+/- mice (Fenelon et al., 2011)."
+  "notes": "At 50 Hz (WT N=10, n=20; Df(16)A+/- N=9, n=20), initial facilitation was similar (p > 0.05) followed by significantly greater STD (p = 0.0003). Mirrors the high-frequency STD deficit previously reported in Dgcr8+/- mice (Fenelon et al., 2011). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and OLS (MP, UBERON, CL, GO); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:3798964",
+  "tissue_id": "UBERON:4450000",
+  "cell_type_id": "CL:0000598"
 }

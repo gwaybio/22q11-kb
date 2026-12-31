@@ -8,7 +8,38 @@
   "source_date": "2013-09-11",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006334",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:319173",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:319167",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:15077",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +51,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
@@ -33,5 +69,8 @@
   "tissue": "frontal cortex",
   "assay": "Affymetrix Gene 1.1 ST microarray and WGCNA coexpression network analysis",
   "source_quote": "Among a total of 54 modules identified, we detected 13 modules whose eigengenes were highly correlated with genotypes ( p < 0.05; Table 1 ). The top module (“pink module”) consists of 468 known genes and shows a highly significant enrichment for the genes residing within the deleted region as well as miRNA genes ( Fig. 7 A ).",
-  "notes": "Additional genotype-correlated modules (Table 1) were enriched for ribonucleoprotein complex (darkgrey, r=-0.530, p=7.77E-3), biopolymer glycosylation/Golgi apparatus part (plum1, r=-0.527, p=8.12E-3), cellular protein localization/mitochondrion (purple, r=-0.522, p=8.94E-3), RNA/ncRNA processing (violet, r=-0.489, p=1.54E-2), and protein-DNA complex/chromatin assembly (darkmagenta, r=-0.464, p=2.24E-2; GO p < 2.45E-09)."
+  "notes": "Additional genotype-correlated modules (Table 1) were enriched for ribonucleoprotein complex (darkgrey, r=-0.530, p=7.77E-3), biopolymer glycosylation/Golgi apparatus part (plum1, r=-0.527, p=8.12E-3), cellular protein localization/mitochondrion (purple, r=-0.522, p=8.94E-3), RNA/ncRNA processing (violet, r=-0.489, p=1.54E-2), and protein-DNA complex/chromatin assembly (darkmagenta, r=-0.464, p=2.24E-2; GO p < 2.45E-09). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and OLS (MP, UBERON, CL, GO); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:3798964",
+  "tissue_id": "UBERON:0001870"
 }
