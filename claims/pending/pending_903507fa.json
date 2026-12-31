@@ -8,17 +8,45 @@
   "source_date": "2006-07-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14179",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000351",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Fgf8",
+    "subject_id": "NCBIGene:14179",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "increased cell proliferation",
+    "object_id": "MP:0000351",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +61,8 @@
   "genotype": "Tbx1Fgf8/+",
   "assay": "phosphorylated histone H3 immunohistochemistry",
   "source_quote": "Although proliferation seemed slightly altered in all of the Tbx1 Fgf8 / + tissues examined, we detected statistically significant increase in proliferation only in the pharyngeal arch mesenchyme of Tbx1 Fgf8 / + embryos ( P = 0.04, Figs. 1J, K, N ).",
-  "notes": "Assayed by counting phosphorylated histone H3-positive cells (at least 1300 total cells per tissue) across 4 stage-matched E9.5 (23 somites) Tbx1Fgf8/+ and WT mouse embryos; Student t-test."
+  "notes": "Assayed by counting phosphorylated histone H3-positive cells (at least 1300 total cells per tissue) across 4 stage-matched E9.5 (23 somites) Tbx1Fgf8/+ and WT mouse embryos; Student t-test. Grounded via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (2026-12-30; mouse NCBITaxon:10090, MP/UBERON/GO/OBI).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0009494",
+  "assay_id": "OBI:0001986"
 }

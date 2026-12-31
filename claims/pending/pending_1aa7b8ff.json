@@ -8,17 +8,45 @@
   "source_date": "2006-07-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002633",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:15400",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "persistent truncus arteriosus",
+    "object_id": "MP:0002633",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,6 +60,8 @@
   "tissue": "cardiac outflow tract",
   "genotype": "Hoxa3Cre/+;Tbx1flox/-",
   "assay": "Cre-LoxP conditional deletion and embryonic cardiovascular examination",
-  "source_quote": "Therefore, we obtained Hoxa3 Cre / + ; Tbx1 flox /− embryos at E18.5 and examined their outflow tract phenotype. Embryos exhibited PTA, which is also seen in Tbx1 −/− animals ( Figs. 5A–B ).",
-  "notes": "Hoxa3Cre is active in pharyngeal ectoderm from E8.25 (10 somites) and endoderm from E8.5 (12 somites). Contrasts with Hoxa3Cre-driven Fgf8 ablation (Macatee et al. 2003), which causes aortic arch but not outflow tract defects."
+  "source_quote": "Therefore, we obtained Hoxa3 Cre / + ; Tbx1 flox /\u2212 embryos at E18.5 and examined their outflow tract phenotype. Embryos exhibited PTA, which is also seen in Tbx1 \u2212/\u2212 animals ( Figs. 5A\u2013B ).",
+  "notes": "Hoxa3Cre is active in pharyngeal ectoderm from E8.25 (10 somites) and endoderm from E8.5 (12 somites). Contrasts with Hoxa3Cre-driven Fgf8 ablation (Macatee et al. 2003), which causes aortic arch but not outflow tract defects. Grounded via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (2026-12-30; mouse NCBITaxon:10090, MP/UBERON/GO/OBI).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0004145"
 }

@@ -8,17 +8,45 @@
   "source_date": "2006-07-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14179",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004113",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Fgf8",
+    "subject_id": "NCBIGene:14179",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal aortic arch morphology",
+    "object_id": "MP:0004113",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,6 +60,8 @@
   "tissue": "aortic arch",
   "genotype": "Tbx1mcm/+;Fgf8fl/+",
   "assay": "tamoxifen-inducible Cre-LoxP conditional deletion and embryonic cardiovascular examination",
-  "source_quote": "The conditional deletion of a single copy of Fgf8 in Tbx1 mcm / + ; Fgf8 fl / + compound mutants at E18.5 exposed to Tamoxifen at E9.5 caused a significant increase in the penetrance of aortic arch defects compared to Tbx1 mcm / + ; Fgf8 + / + embryos ( Table 3 ; 63% vs. 37%, P = 0.04). The penetrance of these defects in E18.5 Tbx1 mcm / + ;Fgf8 fl / + (TM E9.5) embryos is statistically not different from that observed in Tbx1 mcm / + ;Fgf8 + /− animals (63% vs. 78%, P = 0.2).",
-  "notes": "Table 3 counts: Tbx1mcm/+;Fgf8+/+ 16/41 (39%, stated as 37% in body text), Tbx1mcm/+;Fgf8+/- 29/37 (78%, P=0.006 vs Tbx1mcm/+;Fgf8+/+), Tbx1mcm/+;Fgf8fl/+ TM E9.5 19/31 (63%, P=0.04 vs control; TM E7.5 16/31 [52%], TM E8.5 10/31 [32%])."
+  "source_quote": "The conditional deletion of a single copy of Fgf8 in Tbx1 mcm / + ; Fgf8 fl / + compound mutants at E18.5 exposed to Tamoxifen at E9.5 caused a significant increase in the penetrance of aortic arch defects compared to Tbx1 mcm / + ; Fgf8 + / + embryos ( Table 3 ; 63% vs. 37%, P = 0.04). The penetrance of these defects in E18.5 Tbx1 mcm / + ;Fgf8 fl / + (TM E9.5) embryos is statistically not different from that observed in Tbx1 mcm / + ;Fgf8 + /\u2212 animals (63% vs. 78%, P = 0.2).",
+  "notes": "Table 3 counts: Tbx1mcm/+;Fgf8+/+ 16/41 (39%, stated as 37% in body text), Tbx1mcm/+;Fgf8+/- 29/37 (78%, P=0.006 vs Tbx1mcm/+;Fgf8+/+), Tbx1mcm/+;Fgf8fl/+ TM E9.5 19/31 (63%, P=0.04 vs control; TM E7.5 16/31 [52%], TM E8.5 10/31 [32%]). Grounded via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (2026-12-30; mouse NCBITaxon:10090, MP/UBERON/GO/OBI).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001508"
 }
