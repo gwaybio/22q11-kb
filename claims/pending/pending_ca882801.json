@@ -16,7 +16,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:11475",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -28,10 +39,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "notes": "Demonstrates active Isl1 expression in differentiated/differentiating outflow tract myocardial cells at E11.5 (Fig. 4A-H).",
+  "notes": "Demonstrates active Isl1 expression in differentiated/differentiating outflow tract myocardial cells at E11.5 (Fig. 4A-H). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090). Claim-only (semantic_triple: null): protein co-expression observation with no matching edge_constraints predicate (no RTX-KG2 triple applicable). Isl1 -> NCBIGene:16392, Acta2 (alpha-SMA) -> NCBIGene:11475 (MF20 targets sarcomeric MyHC class, not a single gene); cell_type_id CL:0000746 (cardiac muscle cell); tissue_id UBERON:0004265 (outflow tract myocardium).",
   "cell_type": "cardiomyocyte",
   "tissue": "cardiac outflow tract myocardium",
-  "assay": "immunofluorescence co-staining for Isl1, MF20 (myosin heavy chain), and alpha-smooth muscle actin at E11.5"
+  "assay": "immunofluorescence co-staining for Isl1, MF20 (myosin heavy chain), and alpha-smooth muscle actin at E11.5",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000746",
+  "tissue_id": "UBERON:0004265",
+  "assay_id": null
 }

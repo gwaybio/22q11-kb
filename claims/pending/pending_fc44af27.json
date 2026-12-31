@@ -16,7 +16,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18613",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -28,10 +39,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "notes": "Confirms active Isl1 protein expression in arterial/outflow tract endothelial populations (Fig. 5A-I).",
+  "notes": "Confirms active Isl1 protein expression in arterial/outflow tract endothelial populations (Fig. 5A-I). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090). Claim-only (semantic_triple: null): protein co-expression observation with no matching edge_constraints predicate (no RTX-KG2 triple applicable). Isl1 -> NCBIGene:16392, Pecam1 -> NCBIGene:18613; cell_type_id CL:0000115 (endothelial cell); tissue_id left null (composite outflow tract, aorta, and pulmonary artery).",
   "cell_type": "endothelial cell",
   "tissue": "cardiac outflow tract, aorta, and pulmonary artery",
-  "assay": "immunofluorescence co-staining for Isl1 and PECAM-1 at E11.5 and E12.5"
+  "assay": "immunofluorescence co-staining for Isl1 and PECAM-1 at E11.5 and E12.5",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000115",
+  "tissue_id": null,
+  "assay_id": null
 }

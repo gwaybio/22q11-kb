@@ -16,7 +16,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:11475",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -28,10 +39,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "notes": "Consistent with second/anterior heart field contribution to smooth muscle of the proximal great arteries (Fig. 6A-D).",
+  "notes": "Consistent with second/anterior heart field contribution to smooth muscle of the proximal great arteries (Fig. 6A-D). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090). Claim-only (semantic_triple: null): protein co-localization observation with no matching edge_constraints predicate (no RTX-KG2 triple applicable). Isl1 -> NCBIGene:16392, Acta2 (alpha-SMA) -> NCBIGene:11475; cell_type_id CL:0000359 (vascular associated smooth muscle cell); tissue_id left null (composite aorta and pulmonary artery).",
   "cell_type": "vascular smooth muscle cell",
   "tissue": "proximal aorta and pulmonary artery",
-  "assay": "immunofluorescence co-staining for Isl1 and alpha-smooth muscle actin at E12.5"
+  "assay": "immunofluorescence co-staining for Isl1 and alpha-smooth muscle actin at E12.5",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000359",
+  "tissue_id": null,
+  "assay_id": null
 }

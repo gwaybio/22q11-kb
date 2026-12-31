@@ -16,7 +16,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18091",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -28,10 +39,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "notes": "Demonstrates persistent Isl1 expression in differentiated atrial septal myocytes at E13.5 (Fig. 4U-B').",
+  "notes": "Demonstrates persistent Isl1 expression in differentiated atrial septal myocytes at E13.5 (Fig. 4U-B'). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090). Claim-only (semantic_triple: null): protein co-expression observation with no matching edge_constraints predicate (no RTX-KG2 triple applicable). Isl1 -> NCBIGene:16392, Nkx2-5 -> NCBIGene:18091 (alpha-actinin is a multi-gene family); cell_type_id CL:0000746 (cardiac muscle cell); tissue_id UBERON:0002085 (interatrial septum).",
   "cell_type": "cardiomyocyte",
   "tissue": "atrial septum",
-  "assay": "immunofluorescence co-staining for Isl1, Nkx2.5, and alpha-actinin at E13.5"
+  "assay": "immunofluorescence co-staining for Isl1, Nkx2.5, and alpha-actinin at E13.5",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000746",
+  "tissue_id": "UBERON:0002085",
+  "assay_id": null
 }

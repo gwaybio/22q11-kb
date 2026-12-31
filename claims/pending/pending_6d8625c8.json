@@ -16,7 +16,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -28,10 +34,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "notes": "Confirms Isl1 expression in cardiac ganglia derived from cardiac neural crest (Fig. 7E-H).",
+  "notes": "Confirms Isl1 expression in cardiac ganglia derived from cardiac neural crest (Fig. 7E-H). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090). Claim-only (semantic_triple: null): protein co-localization observation with no matching edge_constraints predicate (no RTX-KG2 triple applicable). Isl1 -> NCBIGene:16392 (neurofilament is a multi-gene family); cell_type_id CL:0000107 (autonomic neuron); tissue_id UBERON:0014463 (cardiac ganglion).",
   "cell_type": "autonomic neuron",
   "tissue": "cardiac ganglia",
-  "assay": "immunofluorescence co-staining for Isl1 and neurofilament at E13.5"
+  "assay": "immunofluorescence co-staining for Isl1 and neurofilament at E13.5",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000107",
+  "tissue_id": "UBERON:0014463",
+  "assay_id": null
 }

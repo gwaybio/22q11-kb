@@ -16,7 +16,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:22408",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -28,11 +39,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "notes": "Separates Isl1+ second heart field outflow tract domains from the majority of Wnt1-cre-labeled cardiac neural crest cells in the outflow tract (Fig. 7A-D).",
+  "notes": "Separates Isl1+ second heart field outflow tract domains from the majority of Wnt1-cre-labeled cardiac neural crest cells in the outflow tract (Fig. 7A-D). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090). Claim-only (semantic_triple: null): negative co-localization observation with no matching edge_constraints predicate (no RTX-KG2 triple applicable). Isl1 -> NCBIGene:16392, Wnt1 -> NCBIGene:22408; cell_type_id CL:2000073 (migratory cardiac neural crest cell); tissue_id UBERON:0004145 (outflow tract); genotype_id left null (compound Cre-loxP genotype).",
   "cell_type": "cardiac neural crest cell",
   "tissue": "cardiac outflow tract",
   "genotype": "Wnt1-cre/+;R26R-lacZ/+",
-  "assay": "immunofluorescence co-staining for Isl1 and beta-galactosidase in Wnt1-cre;R26R-lacZ embryos at E12.5"
+  "assay": "immunofluorescence co-staining for Isl1 and beta-galactosidase in Wnt1-cre;R26R-lacZ embryos at E12.5",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:2000073",
+  "tissue_id": "UBERON:0004145",
+  "genotype_id": null,
+  "assay_id": null
 }

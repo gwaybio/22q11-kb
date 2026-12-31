@@ -16,7 +16,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:11475",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -28,11 +39,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "notes": "Demonstrates genetic heterogeneity of coronary vascular smooth muscle, with an Isl1-lineage contribution independent of epicardial labeling (Fig. 6E-L).",
+  "notes": "Demonstrates genetic heterogeneity of coronary vascular smooth muscle, with an Isl1-lineage contribution independent of epicardial labeling (Fig. 6E-L). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090). Claim-only (semantic_triple: null): developmental lineage-tracing observation with no matching edge_constraints predicate (no RTX-KG2 triple applicable). Isl1 -> NCBIGene:16392, Acta2 (alpha-SMA) -> NCBIGene:11475; cell_type_id CL:0000359 (vascular associated smooth muscle cell); tissue_id/genotype_id left null (composite tissues, compound Cre-loxP genotype).",
   "cell_type": "vascular smooth muscle cell",
   "tissue": "coronary vasculature and epicardium",
   "genotype": "isl1-cre/+;R26R-lacZ/+",
-  "assay": "Cre-loxP genetic lineage tracing and immunofluorescence co-staining for beta-galactosidase and alpha-smooth muscle actin at postnatal day 0"
+  "assay": "Cre-loxP genetic lineage tracing and immunofluorescence co-staining for beta-galactosidase and alpha-smooth muscle actin at postnatal day 0",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000359",
+  "tissue_id": null,
+  "genotype_id": null,
+  "assay_id": null
 }

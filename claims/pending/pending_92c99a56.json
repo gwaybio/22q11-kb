@@ -16,7 +16,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:11475",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -28,11 +39,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "notes": "Identifies Isl1-expressing cells as a developmental source of the myocardialized proximal outflow tract septum (Fig. 4I-P).",
+  "notes": "Identifies Isl1-expressing cells as a developmental source of the myocardialized proximal outflow tract septum (Fig. 4I-P). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090). Claim-only (semantic_triple: null): lineage-tracing and marker co-expression observation with no matching edge_constraints predicate (no RTX-KG2 triple applicable). Isl1 -> NCBIGene:16392, Acta2 (alpha-SMA) -> NCBIGene:11475 (MF20 targets sarcomeric MyHC class); cell_type_id CL:0000746 (cardiac muscle cell); tissue_id UBERON:0004145 (outflow tract).",
   "cell_type": "cardiomyocyte",
   "tissue": "proximal outflow tract septum",
   "genotype": "isl1-nlacZ/+",
-  "assay": "immunofluorescence co-staining for beta-galactosidase, alpha-smooth muscle actin, and MF20 at E14.5"
+  "assay": "immunofluorescence co-staining for beta-galactosidase, alpha-smooth muscle actin, and MF20 at E14.5",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000746",
+  "tissue_id": "UBERON:0004145",
+  "genotype_id": null,
+  "assay_id": null
 }

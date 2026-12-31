@@ -16,7 +16,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -28,11 +34,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "notes": "Inducible lineage tracing in doubly heterozygous isl1-MerCreMer;R26R-lacZ embryos (Fig. 1B-D); left ventricular and left atrial tissues were relatively less populated.",
+  "notes": "Inducible lineage tracing in doubly heterozygous isl1-MerCreMer;R26R-lacZ embryos (Fig. 1B-D); left ventricular and left atrial tissues were relatively less populated. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090). Claim-only (semantic_triple: null): developmental lineage-tracing observation with no matching edge_constraints predicate (no RTX-KG2 triple applicable). Isl1 -> NCBIGene:16392; cell_type_id CL:0002664 (cardioblast); tissue_id UBERON:0005498 (primitive heart tube); genotype_id/assay_id left null (compound Cre-loxP genotype, composite lineage-tracing assay).",
   "cell_type": "cardiac progenitor cell",
   "tissue": "linear heart tube (myocardium and endocardium)",
   "genotype": "isl1-MerCreMer/+;R26R-lacZ/+",
-  "assay": "tamoxifen-inducible Cre-loxP genetic lineage tracing and X-gal staining at E8 after E6 induction"
+  "assay": "tamoxifen-inducible Cre-loxP genetic lineage tracing and X-gal staining at E8 after E6 induction",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0002664",
+  "tissue_id": "UBERON:0005498",
+  "genotype_id": null,
+  "assay_id": null
 }
