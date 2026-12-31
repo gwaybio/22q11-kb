@@ -8,7 +8,18 @@
   "source_date": "2020-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,6 +32,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +50,8 @@
   "source_quote": "No significant associations were detected between psychotropic medications at the time of MRI scan and either CT or SA (Supplementary Table S17a,b) in any cortical regions.",
   "tissue": "cerebral cortex",
   "assay": "T1-weighted structural MRI FreeSurfer 5.3.0 regional cortical thickness and surface area GLM",
-  "notes": "Negative/null finding (Grounder: result_polarity negative). Secondary confounder analysis (Supplementary Table S17a,b); within 22q11DS+Psychosis, antipsychotic medication also showed minimal effects (Table S18a,b)."
+  "notes": "Negative/null finding (Grounder: result_polarity negative). Secondary confounder analysis (Supplementary Table S17a,b); within 22q11DS+Psychosis, antipsychotic medication also showed minimal effects (Table S18a,b). Grounded via SRI Name Resolver + Node Normalizer (2026-12-30).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000956",
+  "assay_id": "OBI:0002985"
 }

@@ -8,19 +8,42 @@
   "source_date": "2020-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0006891",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "ENIGMA 22q11.2 Working Group multisite cohort (10 centers, N=474 22q11DS, N=315 controls); overlaps with single-site cohorts from UCLA, UC Davis, UPenn, SUNY Upstate, Toronto, Cardiff, London IoP, Maastricht, Newcastle, and Utrecht"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Thick cerebral cortex",
+    "object_id": "HP:0006891",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +57,8 @@
   "source_quote": "First, compared to healthy controls, individuals with 22q11DS showed: (1) widespread thicker cortex bilaterally (left/right hemisphere d = 0.614/0.648), with the notable exception of thinner superior temporal, cingulate, and parahippocampal cortex and (2) widespread reductions in cortical SA; almost double the size of the effects observed for CT (left/right hemisphere d = −1.014/−1.021), with effects of greatest magnitude in parieto-occipital regions and the anterior cingulate.",
   "tissue": "cerebral cortex",
   "assay": "T1-weighted structural MRI processed with FreeSurfer 5.3.0 vertex-wise and Desikan-Killiany ROI cortical thickness analysis",
-  "notes": "ENIGMA 22q11.2 Working Group case-control analysis across 11 datasets from 9 sites (n=386 22q11DS, n=315 controls), GLM adjusted for site, sex, age, and age^2 (FDR q=0.05)."
+  "notes": "ENIGMA 22q11.2 Working Group case-control analysis across 11 datasets from 9 sites (n=386 22q11DS, n=315 controls), GLM adjusted for site, sex, age, and age^2 (FDR q=0.05). Grounded via SRI Name Resolver + Node Normalizer (2026-12-30).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000956",
+  "assay_id": "OBI:0002985"
 }
