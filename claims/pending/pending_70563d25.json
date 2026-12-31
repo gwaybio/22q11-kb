@@ -15,7 +15,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001300",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -27,9 +38,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
   "assay": "Movement Disorders Society Unified Parkinson's Disease Rating Scale (MDS-UPDRS) Parts I and II",
-  "notes": "Extracted from White Rose OA submitted manuscript (PMID:28574926, issue #161)."
+  "notes": "Extracted from White Rose OA submitted manuscript (PMID:28574926, issue #161). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and OLS4 (HPO): MONDO:0018923 (22q11.2 deletion syndrome), HP:0001300 (Parkinsonism; normalizes to MONDO:0021095, kept as HP Phenotype consistent with C8432/C8434), NCBITaxon:9606. Claim-only (semantic_triple: null per DESIGN.md A7: composite measured MDS-UPDRS Parts I and II clinical rating scale scores, consistent with C8432). RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606"
 }

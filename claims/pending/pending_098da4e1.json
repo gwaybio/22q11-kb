@@ -13,9 +13,27 @@
   "source_date": "2017-08-02",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hyposmia",
+    "object_id": "HP:0004409",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004409",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -27,9 +45,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
   "assay": "University of Pennsylvania Smell Identification Test (UPSIT)",
-  "notes": "Extracted from White Rose OA submitted manuscript (PMID:28574926, issue #161). Note: published PubMed abstract reports P=0.024 for hyposmia prevalence and 14 matched controls, whereas the submitted manuscript Results report 0/13 controls and Fisher's exact p=0.0024."
+  "notes": "Extracted from White Rose OA submitted manuscript (PMID:28574926, issue #161). Note: published PubMed abstract reports P=0.024 for hyposmia prevalence and 14 matched controls, whereas the submitted manuscript Results report 0/13 controls and Fisher's exact p=0.0024. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer: MONDO:0018923 (22q11.2 deletion syndrome), HP:0004409 (Hyposmia), NCBITaxon:9606. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606"
 }

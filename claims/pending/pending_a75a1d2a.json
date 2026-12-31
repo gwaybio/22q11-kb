@@ -13,9 +13,37 @@
   "source_date": "2017-08-02",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Rigidity",
+    "object_id": "HP:0002063",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002063",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001300",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -27,9 +55,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
   "assay": "Movement Disorders Society Unified Parkinson's Disease Rating Scale (MDS-UPDRS) Part III neurological examination",
-  "notes": "Extracted from White Rose OA submitted manuscript Discussion (PMID:28574926, issue #161). Results confirm none of these 4 individuals (DGS1, DGS30, DGS46, DGS47) had used antipsychotic medication; co-occurrence with non-motor prodromal markers was also observed (1/50 had hyposmia + RBD screen positivity + abnormal motor exam; 5/50 had hyposmia + RBD screen positivity; 2/50 had hyposmia + abnormal motor exam)."
+  "notes": "Extracted from White Rose OA submitted manuscript Discussion (PMID:28574926, issue #161). Results confirm none of these 4 individuals (DGS1, DGS30, DGS46, DGS47) had used antipsychotic medication; co-occurrence with non-motor prodromal markers was also observed (1/50 had hyposmia + RBD screen positivity + abnormal motor exam; 5/50 had hyposmia + RBD screen positivity; 2/50 had hyposmia + abnormal motor exam). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and OLS4 (HPO): MONDO:0018923 (22q11.2 deletion syndrome), HP:0002063 (Rigidity), HP:0001300 (Parkinsonism; normalizes to MONDO:0021095, kept as HP Phenotype consistent with C8432/C8434), MONDO:0005180 (Parkinson disease), NCBITaxon:9606. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606"
 }
