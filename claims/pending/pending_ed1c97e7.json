@@ -8,7 +8,23 @@
   "source_date": "2011-12-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2033",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1387",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007507",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,8 +50,11 @@
   "evidence_type": "ECO:0000178",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "heart",
+  "tissue_id": "UBERON:0000948",
   "assay": "p300/CBP ChIP-seq",
+  "assay_id": "OBI:0000716",
   "source_quote": "Massively parallel sequencing and enrichment analysis 19 of the aligned sequences from fetal heart tissue identified 5,047 p300/CBP-bound regions (peaks) genome-wide that were located at least 2.5kb from the nearest transcript start site (Fig. 1a/c, Supplementary Table 1, Supplementary Fig. 1, Methods). Likewise, 2,233 regions were identified from adult human heart.",
-  "notes": "Fetal heart sample from gestational week 16; adult heart sample from ischemic failing male heart (age 45y, EF 31%) removed at transplant. Peaks called from intersection of MACS 1.4 and Grizzly Peak Fitting (hg18, GEO GSE32587)."
+  "notes": "Fetal heart sample from gestational week 16; adult heart sample from ischemic failing male heart (age 45y, EF 31%) removed at transplant. Peaks called from intersection of MACS 1.4 and Grizzly Peak Fitting (hg18, GEO GSE32587). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBITaxon:9606) and OLS4; claim-only (semantic_triple: null, DESIGN.md A7)."
 }
