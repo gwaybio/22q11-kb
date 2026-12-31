@@ -8,30 +8,73 @@
   "source_date": "2015-09-18",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0008358",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5625",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17203",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:28300",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:16349",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "UC Davis MIND Institute cohort (11 children with 22q11.2DS, ages 8-15, 10 with 3-Mb and 1 with 1.5-Mb deletion; 13 age- and sex-matched typically developing controls, ages 6-13)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hyperprolinemia",
+    "object_id": "HP:0008358",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "blood plasma",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001969",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -44,6 +87,6 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
-  "source_quote": "Consistent with PRODH haploinsufficiency, hyperprolinemia (1.47-fold control levels; Table 2 ) was observed in 22qDS samples, accompanied by increases in the urea cycle metabolites Gln and citrulline. The phenotypic diversity in 22qDS carriers with identical PRODH haploinsufficiency, the lack of hyperprolinemia across all 22qDS patients (36% versus 7.7% in 22qDS and controls, respectively; test for one proportion, Z = 3.52, p = 0.0004, 95% confidence interval = 10.71–68.90), and the role of the HIF-1α pathway mentioned above suggest that PRODH activity, modulated by either polymorphisms in the remaining allele ( 69 ) or as a p53 downstream target ( 70 ), may affect the Glu/αKG levels, which in turn modulate the HIF-1α signaling pathway ( 68 ).",
-  "notes": "Paper text contains a typo stating '1.47-fold control levels; Table 2': in Table 2, 1.47 is the PLS-DA VIP score for proline whereas 2.22 +/- 1.02 is the 22qDS/control ratio of means. Quote preserved verbatim without silent correction."
+  "source_quote": "Consistent with PRODH haploinsufficiency, hyperprolinemia (1.47-fold control levels; Table 2 ) was observed in 22qDS samples, accompanied by increases in the urea cycle metabolites Gln and citrulline. The phenotypic diversity in 22qDS carriers with identical PRODH haploinsufficiency, the lack of hyperprolinemia across all 22qDS patients (36% versus 7.7% in 22qDS and controls, respectively; test for one proportion, Z = 3.52, p = 0.0004, 95% confidence interval = 10.71\u201368.90), and the role of the HIF-1\u03b1 pathway mentioned above suggest that PRODH activity, modulated by either polymorphisms in the remaining allele ( 69 ) or as a p53 downstream target ( 70 ), may affect the Glu/\u03b1KG levels, which in turn modulate the HIF-1\u03b1 signaling pathway ( 68 ).",
+  "notes": "Paper text contains a typo stating '1.47-fold control levels; Table 2': in Table 2, 1.47 is the PLS-DA VIP score for proline whereas 2.22 +/- 1.02 is the 22qDS/control ratio of means. Quote preserved verbatim without silent correction. Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (NCBITaxon:9606 where applicable); RTX-KG2 TRAPI v1.4 endpoint returned HTTP 404."
 }

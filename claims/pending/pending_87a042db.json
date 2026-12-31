@@ -8,7 +8,18 @@
   "source_date": "2015-09-18",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1431",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,17 +32,22 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "peripheral blood mononuclear cell",
-  "cell_type_id": null,
+  "cell_type_id": "CL:2000001",
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -45,5 +61,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "To complement the above studies, PBMCs from five controls and four children with 22qDS (sex- and age-matched) were used to obtain more detailed information on bioenergetics. PBMCs from 22qDS showed an increased activity of citrate synthase and mtDNA copy number/cell ( Table 4 ) with no changes in Complex IV activity when normalized by citrate synthase.",
-  "notes": "Evidence strength 2 due to small PBMC bioenergetics subsample (n = 4 22q11.2DS vs. n = 5 controls). Raw Complex IV activity was also unchanged (138 +/- 42 vs. 122 +/- 23 nmol/min/mg protein, p = 0.379)."
+  "notes": "Evidence strength 2 due to small PBMC bioenergetics subsample (n = 4 22q11.2DS vs. n = 5 controls). Raw Complex IV activity was also unchanged (138 +/- 42 vs. 122 +/- 23 nmol/min/mg protein, p = 0.379). Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (NCBITaxon:9606 where applicable); RTX-KG2 TRAPI v1.4 endpoint returned HTTP 404."
 }

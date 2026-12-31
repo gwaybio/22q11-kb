@@ -8,30 +8,63 @@
   "source_date": "2015-09-18",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0032653",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:78320",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:32816",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "UC Davis MIND Institute cohort (11 children with 22q11.2DS, ages 8-15, 10 with 3-Mb and 1 with 1.5-Mb deletion; 13 age- and sex-matched typically developing controls, ages 6-13)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Elevated lactate:pyruvate ratio",
+    "object_id": "HP:0032653",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "blood plasma",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001969",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -44,6 +77,6 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
-  "source_quote": "Considering that the plasma molar L/P ratio is <18.4 in defects of the pyruvate dehydrogenase complex and is >23.3 for hypoxia and primary (or secondary) respiratory chain defects ( 36 – 38 ), the high molar L/P ratio in 22qDS plasma samples (>50) sets it clearly within the last category ( Table 4 ). High ratios of L/P as well as high Ala-to-pyruvate ratios (Ala is the transamination product of pyruvate) were obtained by GC-MS, confirming lower OXPHOS in 22qDS.",
-  "notes": "Table 4 also shows Ala/pyruvate ratio 796 +/- 203 vs 415 +/- 92 (p = 0.054) and estimated % ATP from glycolysis 25 +/- 12% vs 17 +/- 7% (p = 0.068, 1.47-fold)."
+  "source_quote": "Considering that the plasma molar L/P ratio is <18.4 in defects of the pyruvate dehydrogenase complex and is >23.3 for hypoxia and primary (or secondary) respiratory chain defects ( 36 \u2013 38 ), the high molar L/P ratio in 22qDS plasma samples (>50) sets it clearly within the last category ( Table 4 ). High ratios of L/P as well as high Ala-to-pyruvate ratios (Ala is the transamination product of pyruvate) were obtained by GC-MS, confirming lower OXPHOS in 22qDS.",
+  "notes": "Table 4 also shows Ala/pyruvate ratio 796 +/- 203 vs 415 +/- 92 (p = 0.054) and estimated % ATP from glycolysis 25 +/- 12% vs 17 +/- 7% (p = 0.068, 1.47-fold). Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (NCBITaxon:9606 where applicable); RTX-KG2 TRAPI v1.4 endpoint returned HTTP 404."
 }

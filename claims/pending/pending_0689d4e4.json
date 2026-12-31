@@ -8,7 +8,23 @@
   "source_date": "2015-09-18",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:32816",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:143269",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,17 +37,22 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "blood plasma",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001969",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -45,5 +66,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Gas chromatography followed by time-of-flight mass spectrometry (GC-MS) was used to analyze plasma metabolites from control and 22qDS children. A total of 148 metabolites were identified, of which 34 were significantly different between children with 22qDS and controls (accounting for 23% of the ones identified). The majority of metabolites (94%) in 22qDS plasma samples were found at higher concentrations than controls ( Table 2 ).",
-  "notes": "Table 2 lists all 34 significantly different plasma metabolites (Student's t-test p <= 0.05, VIP >= 0.8): 32 higher abundance and 2 lower abundance (pyruvic acid ratio 0.58 +/- 0.16, N-methylalanine ratio 0.76 +/- 0.06)."
+  "notes": "Table 2 lists all 34 significantly different plasma metabolites (Student's t-test p <= 0.05, VIP >= 0.8): 32 higher abundance and 2 lower abundance (pyruvic acid ratio 0.58 +/- 0.16, N-methylalanine ratio 0.76 +/- 0.06). Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (NCBITaxon:9606 where applicable); RTX-KG2 TRAPI v1.4 endpoint returned HTTP 404."
 }
