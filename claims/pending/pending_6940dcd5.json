@@ -13,25 +13,44 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "CD4 T cell",
+  "cell_type_id": "CL:0000624",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "assay": "flow cytometry, TCRBV CDR3-length spectratyping, and Bayesian MCMC stochastic population-dynamic modeling",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "6940dcd5",
   "claim_text": "At one year after postnatal thymus transplantation in three infants with complete DiGeorge anomaly, model-estimated thymic T-cell emigration rates are 93, 44, and 198 cells per day, several orders of magnitude lower than rates estimated for healthy human infants.",
   "source_quote": "These rates, estimated for the three subjects at one year post-transplantation, are 93, 44, and 198 cells per day, respectively. These rates are several orders of magnitude smaller than those estimated for healthy humans infants.",
   "knowledge_level": "statistical_association",
-  "notes": "Estimated from Bayesian MCMC fitting of peripheral blood T-cell concentration and CD4+ TCRBV spectratype diversity over 2-3 years post-transplantation in 3 complete DiGeorge anomaly infants. Note verbatim typo 'healthy humans infants' in source text."
+  "notes": "Estimated from Bayesian MCMC fitting of peripheral blood T-cell concentration and CD4+ TCRBV spectratype diversity over 2-3 years post-transplantation in 3 complete DiGeorge anomaly infants. Note verbatim typo 'healthy humans infants' in source text. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground): MONDO:0008564 (DiGeorge syndrome), MONDO:0018923 (22q11.2 deletion syndrome, project anchor); context NCBITaxon:9606, CL:0000624 (CD4-positive, alpha-beta T cell), UBERON:0000178 (blood); composite assay left ungrounded; claim-only (semantic_triple: null per DESIGN.md A7, quantitative clinical outcome; RTX-KG2 triple check N/A)."
 }

@@ -13,25 +13,44 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "CD4 T cell",
+  "cell_type_id": "CL:0000624",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "assay": "flow cytometry, TCRBV CDR3-length spectratyping, and Bayesian MCMC stochastic population-dynamic modeling",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "ee16ad84",
   "claim_text": "In infants with complete DiGeorge anomaly undergoing thymus transplantation, the peripheral T-cell carrying capacity for TCR-specific resources is approximately 1000-fold larger than for TCR-nonspecific resources (rho = 1.4e-4 to 2.7e-3), indicating that steady-state peripheral T-cell pool size is governed primarily by TCR-nonspecific mechanisms.",
   "source_quote": "We find, through statistical analysis based on a novel stochastic population-dynamic T-cell model, that the carrying capacity corresponding to TCR-specific resources is approximately 1000-fold larger than that of TCR-nonspecific resources, implying that the size of the peripheral T-cell pool at steady state is determined almost entirely by TCR-nonspecific mechanisms.",
   "knowledge_level": "statistical_association",
-  "notes": "Longitudinal study of 3 infants with complete DiGeorge anomaly (13-17 peripheral blood samples per subject over 2-3 years post-unrelated unmatched thymus transplantation). Table 2 MLEs (95% credible intervals) for carrying capacity ratio rho: Subject 1 = 6.2e-4 (5.2e-4, 7.7e-4), Subject 2 = 27e-4 (25e-4, 58e-4), Subject 3 = 1.4e-4 (1.4e-4, 3.4e-4). Constrained fits fixing rho 10-fold higher or lower worsened log-likelihood ratio by ~8 (Table 3)."
+  "notes": "Longitudinal study of 3 infants with complete DiGeorge anomaly (13-17 peripheral blood samples per subject over 2-3 years post-unrelated unmatched thymus transplantation). Table 2 MLEs (95% credible intervals) for carrying capacity ratio rho: Subject 1 = 6.2e-4 (5.2e-4, 7.7e-4), Subject 2 = 27e-4 (25e-4, 58e-4), Subject 3 = 1.4e-4 (1.4e-4, 3.4e-4). Constrained fits fixing rho 10-fold higher or lower worsened log-likelihood ratio by ~8 (Table 3). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground): MONDO:0008564 (DiGeorge syndrome), MONDO:0018923 (22q11.2 deletion syndrome, project anchor); context NCBITaxon:9606, CL:0000624 (CD4-positive, alpha-beta T cell), UBERON:0000178 (blood); composite assay left ungrounded; claim-only (semantic_triple: null per DESIGN.md A7, quantitative population-dynamic modeling outcome; RTX-KG2 triple check N/A)."
 }
