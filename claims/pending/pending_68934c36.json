@@ -8,7 +8,23 @@
   "source_date": "2008-12-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "EFO:0004798",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,6 +37,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,7 +52,9 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Affymetrix GeneChip Human Mapping 250K NspI SNP array",
+  "assay_id": "OBI:0002031",
   "source_quote": "We found no evidence for an excess of CNVs or any specific targeted CNV regions in subjects with 22q11.2DS and schizophrenia, or in 22q11.2DS overall compared with controls.",
-  "notes": "Table 2 stringent dataset (called by >1 algorithm among dChip, CNAG, GEMCA), excluding the 22q11.2 deletion itself. Schizophrenia n=42 (91 stringent CNVs; 2.2/genome; 18 novel [19.8%]) vs non-psychotic n=53 (125 stringent CNVs; 2.4/genome; 21 novel [16.8%])."
+  "notes": "Table 2 stringent dataset (called by >1 algorithm among dChip, CNAG, GEMCA), excluding the 22q11.2 deletion itself. Schizophrenia n=42 (91 stringent CNVs; 2.2/genome; 18 novel [19.8%]) vs non-psychotic n=53 (125 stringent CNVs; 2.4/genome; 21 novel [16.8%]). Claim-only (semantic_triple: null per DESIGN.md A7: null statistical comparison of genome-wide CNV burden between schizophrenia and non-psychotic subgroups within 22q11.2DS). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, MONDO:0005090, EFO:0004798) and EBI OLS4 (NCBITaxon:9606, OBI:0002031); RTX-KG2 helper unavailable in local environment."
 }

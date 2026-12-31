@@ -8,7 +8,18 @@
   "source_date": "2008-12-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "EFO:0004798",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,6 +32,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,7 +47,9 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Affymetrix GeneChip Human Mapping 250K NspI SNP array",
+  "assay_id": "OBI:0002031",
   "source_quote": "We were also able to compare the CNV content between 65 unaffected parents in whom de novo 22q11.2 deletions were confirmed not to have arisen and 53 unaffected parents on whose chromosome 22 the 22q11.2 deletions were confirmed to have arisen as de novo events. These analyses showed no significant differences between these two groups of parents in number, size and proportion of losses of genome-wide CNVs (Supplementary Material, Table S1).",
-  "notes": "Supports the conclusion that parental genome-wide CNV burden does not predispose to de novo 22q11.2 deletion formation. Similarly, no CNV within the 22q11.2 region showed general evidence of predisposing to 22q11.2 deletion events."
+  "notes": "Supports the conclusion that parental genome-wide CNV burden does not predispose to de novo 22q11.2 deletion formation. Similarly, no CNV within the 22q11.2 region showed general evidence of predisposing to 22q11.2 deletion events. Claim-only (semantic_triple: null per DESIGN.md A7: null statistical comparison of parental genome-wide CNV burden). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, EFO:0004798) and EBI OLS4 (NCBITaxon:9606, OBI:0002031); RTX-KG2 helper unavailable in local environment."
 }

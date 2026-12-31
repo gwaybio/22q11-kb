@@ -8,7 +8,23 @@
   "source_date": "2008-12-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "EFO:0004798",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,6 +37,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,7 +52,8 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Affymetrix GeneChip Human Mapping 250K NspI SNP array and qPCR validation",
   "source_quote": "There was only one confirmed de novo CNV outside the 22q11.2 region (a 636 kb gain at 4q35.1) that occurred in a non-psychotic 22q11.2DS proband. This is within the expected rates, given a de novo mutation rate of approximately 1% at this resolution of analysis in control populations (15).",
-  "notes": "All de novo and potentially interesting novel CNVs were validated by inheritance patterns and qPCR (NCBI Build 35)."
+  "notes": "All de novo and potentially interesting novel CNVs were validated by inheritance patterns and qPCR (NCBI Build 35). Claim-only (semantic_triple: null per DESIGN.md A7: observational/null rate of de novo CNVs outside 22q11.2 in 22q11.2DS). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, MONDO:0005090, EFO:0004798) and EBI OLS4 (NCBITaxon:9606); RTX-KG2 helper unavailable in local environment."
 }
