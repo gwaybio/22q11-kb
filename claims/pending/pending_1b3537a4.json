@@ -12,8 +12,24 @@
   "source_year": 2015,
   "source_date": "2015-05-07",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Screened via Affymetrix Genome-Wide Human SNP Array 6.0 (filtering for deletions >=400 kb, >=200 markers, <1% frequency) and validated by TaqMan qPCR. Table 2 reports chr22: 18.8-21.6 Mb (hg19), 3/1,366 GGE vs 0/5,234 controls, OR = Inf (95% CI: 1.6-Inf), P = 8.85E-03 (Fisher's exact test). GGE patients with severe intellectual disability or severe major psychiatric disorders were excluded by ascertainment criteria.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0100575",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002197",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Screened via Affymetrix Genome-Wide Human SNP Array 6.0 (filtering for deletions >=400 kb, >=200 markers, <1% frequency) and validated by TaqMan qPCR. Table 2 reports chr22: 18.8-21.6 Mb (hg19), 3/1,366 GGE vs 0/5,234 controls, OR = Inf (95% CI: 1.6-Inf), P = 8.85E-03 (Fisher's exact test). GGE patients with severe intellectual disability or severe major psychiatric disorders were excluded by ascertainment criteria. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923 22q11.2 deletion syndrome, MONDO:0100575 genetic generalized epilepsy, HP:0002197 Generalized-onset seizure; NCBITaxon:9606). Claim-only (semantic_triple: null) per DESIGN.md A7: statistical CNV-disease burden association between Disease entities MONDO:0018923 and MONDO:0100575 has no Disease->Disease predicate in edge_constraints.yaml. RTX-KG2 TRAPI endpoint unreachable during grounding.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,10 +42,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Affymetrix Genome-Wide Human SNP Array 6.0 and TaqMan qPCR"
 }
