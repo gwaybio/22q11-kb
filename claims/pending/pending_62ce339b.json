@@ -10,7 +10,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +25,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +42,6 @@
   "organism": "zebrafish",
   "assay": "UniProtKB blastp reciprocal best hits analysis",
   "source_quote": "The zebrafish also exhibited a high degree of gene conservation to the human 22q11.2DS region. In total, 37 (80.4 %) of the 46 protein-coding human homologues had putative homologues in the zebrafish (Table 1, Fig. 2).",
-  "notes": "Reciprocal best-hit blastp against UniProtKB (Swiss-Prot and TrEMBL, E-value <= 1e-6, >= 50% coverage; accessed 1 Dec 2014)."
+  "notes": "Reciprocal best-hit blastp against UniProtKB (Swiss-Prot and TrEMBL, E-value <= 1e-6, >= 50% coverage; accessed 1 Dec 2014). Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer. Claim-only (semantic_triple: null) per DESIGN.md A7: aggregate zebrafish cross-species gene conservation percentage across 46 human 22q11.2 genes. Entities: MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:7955 (Danio rerio).",
+  "organism_id": "NCBITaxon:7955"
 }

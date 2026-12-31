@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8218",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:79680",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:85359",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +57,6 @@
   "organism": "mouse",
   "assay": "UniProtKB blastp reciprocal best hits analysis and NCBI Gene comparative mapping",
   "source_quote": "The well-studied mouse syntenic region of the human proximal (1.5 Mb) deletion located on chromosome 16 (MMU 16qA13; Fig. 2) contained 27 of the 30 human protein-coding genes localized to the human proximal deletion region (Fig. 1), the exceptions being clathrin, heavy chain-like 1 (CLTCL1), chromosome 22 open reading frame 29 (C22orf29), and DiGeorge syndrome critical region-6-like (DGCR6L). With respect to the typical 2.5 Mb deletion, 40 of the 46 protein-coding genes are conserved in the mouse (Fig. 2).",
-  "notes": "Reciprocal best-hit blastp against UniProtKB (Swiss-Prot and TrEMBL, E-value <= 1e-6, >= 50% coverage; accessed 1 Dec 2014)."
+  "notes": "Reciprocal best-hit blastp against UniProtKB (Swiss-Prot and TrEMBL, E-value <= 1e-6, >= 50% coverage; accessed 1 Dec 2014). Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer. Claim-only (semantic_triple: null) per DESIGN.md A7: aggregate mouse synteny/conservation count across 46 human 22q11.2 genes plus three absent genes. Entities: MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:8218 (CLTCL1), NCBIGene:79680 (RTL10, formerly C22orf29), NCBIGene:85359 (DGCR6L), NCBITaxon:10090 (Mus musculus).",
+  "organism_id": "NCBITaxon:10090"
 }
