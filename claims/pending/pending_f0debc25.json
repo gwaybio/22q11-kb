@@ -8,7 +8,23 @@
   "source_date": "2009-06-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19293",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0051932",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0060080",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,11 +50,14 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "PV::Cre",
   "construct": "Cre-dependent double-floxed ChR2-eYFP AAV5",
   "cell_type": "fast-spiking parvalbumin interneuron",
+  "cell_type_id": "CL:4023018",
   "tissue": "prefrontal cortex",
+  "tissue_id": "UBERON:0000451",
   "assay": "acute brain slice dynamic-clamp and optogenetic feedback inhibition electrophysiology",
   "source_quote": "Notably, during responses to entirely non-rhythmic sEPSC trains (Fig. 2d), PV interneuron-mediated feedback inhibition by itself markedly enhanced power in the gamma range, but not at other frequencies (representative cell in Fig. 2e; population data in Fig. 2f; n = 4 cells, P < 0.05 by two-tailed t-test here and in other figures). Quantitatively comparable levels of feedback inhibition delivered with dynamic clamp to PY cells rather than with PV interneuron stimulation were not effective at enhancing gamma power (n = 4 cells; Supplementary Tables 1 and 2), pointing to a specialized role of PV interneurons in generating emergent gamma oscillations within neocortical microcircuits.",
-  "notes": "Delay between PY spike detection and onset of inhibitory postsynaptic responses was ~3 ms, with light predicted to drive ~2-4 PV interneurons per field. Two-tailed t-test, n = 4 cells per condition."
+  "notes": "Delay between PY spike detection and onset of inhibitory postsynaptic responses was ~3 ms, with light predicted to drive ~2-4 PV interneurons per field. Two-tailed t-test, n = 4 cells per condition. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090) and OLS4: NCBIGene:19293 (Pvalb), GO:0051932 (synaptic transmission, GABAergic), GO:0060080 (inhibitory postsynaptic potential), NCBITaxon:10090, CL:4023018, UBERON:0000451; claim-only (cell-type optogenetic microcircuit physiology)."
 }

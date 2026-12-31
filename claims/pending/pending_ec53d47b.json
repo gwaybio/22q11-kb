@@ -8,7 +8,18 @@
   "source_date": "2009-06-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21838",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007268",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,11 +45,14 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "Thy1::ChR2",
   "construct": "Thy1::ChR2",
   "cell_type": "regular-spiking interneuron",
+  "cell_type_id": "CL:0000099",
   "tissue": "layer V neocortex",
+  "tissue_id": "UBERON:0005394",
   "assay": "acute brain slice patch-clamp electrophysiology with optogenetic population stimulation and mutual information analysis",
   "source_quote": "We probed regular-spiking interneurons as well (regular-spiking here refers to non-fast-spiking neurons not directly activated by light; n = 9), and found surprising specificity of information effects to fast-spiking neurons; specifically, theta oscillations actually decreased information transmission through regular-spiking neurons (Fig. 4g, h, P < 0.001) and gamma oscillations exerted little effect on longer timescales (125 ms; P = 0.82, n = 9 cells).",
-  "notes": "Negative/contrasting cell-type specificity control comparing regular-spiking non-ChR2 neurons (n = 9) against fast-spiking PV interneurons (n = 7) in layer V neocortex."
+  "notes": "Negative/contrasting cell-type specificity control comparing regular-spiking non-ChR2 neurons (n = 9) against fast-spiking PV interneurons (n = 7) in layer V neocortex. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090) and OLS4: NCBIGene:21838 (Thy1), GO:0007268 (chemical synaptic transmission), NCBITaxon:10090, CL:0000099, UBERON:0005394; claim-only (circuit-level cell-type specificity control)."
 }

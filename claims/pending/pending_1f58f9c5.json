@@ -8,7 +8,18 @@
   "source_date": "2009-06-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Pathway",
+      "identifier": "GO:0060079",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0019228",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,9 +45,12 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "cell_type": "pyramidal neuron",
+  "cell_type_id": "CL:0000598",
   "tissue": "neocortex",
+  "tissue_id": "UBERON:0001950",
   "assay": "acute brain slice dynamic-clamp electrophysiology and integrate-and-fire neuronal simulation",
   "source_quote": "Information transmission changes could be accounted for entirely by decreased noise entropy (Supplementary Information; no increase in response entropy was observed), and this informational response to gamma-modulated input was not simply an effect of temporal summation, because simulated integrate-and-fire neurons receiving identical sEPSC trains did not enhance sEPSC spike rate information in response to gamma oscillations (Fig. 3e); instead, informational effects probably depend on specialized active conductances influencing native PY cells, as illustrated by biophysical models (Supplementary Fig. 8).",
-  "notes": "Compares native mouse cortical pyramidal neuron dynamic-clamp recordings against integrate-and-fire neuron simulations receiving identical sEPSC trains."
+  "notes": "Compares native mouse cortical pyramidal neuron dynamic-clamp recordings against integrate-and-fire neuron simulations receiving identical sEPSC trains. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090) and OLS4: GO:0060079 (excitatory postsynaptic potential), GO:0019228 (neuronal action potential), NCBITaxon:10090, CL:0000598, UBERON:0001950; claim-only (electrophysiological noise-entropy mechanism vs integrate-and-fire simulation)."
 }
