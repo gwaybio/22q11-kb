@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C9423",
   "resurrected_from": null,
   "source_pmid": "PMID:28383675",
   "source_doi": "DOI:10.1093/cercor/bhx076",
@@ -7,7 +7,7 @@
   "source_year": 2017,
   "source_date": "2017-06-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
@@ -49,6 +49,11 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -65,7 +70,7 @@
   "construct": null,
   "assay_id": "OBI:0002985",
   "variant": null,
-  "pending_id": "b9079366",
+  "pending_id": null,
   "claim_text": "Within 22q11.2DS participants, none of the resting-state ICN classifiers trained to distinguish high versus low psychosis risk accurately classified comorbid ADHD (n = 11) or autism spectrum disorder (n = 14) in either the UCLA training or Syracuse testing cohorts, indicating specificity of these ICN signatures to psychosis risk.",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
@@ -73,6 +78,9 @@
   "knowledge_level": "statistical_association",
   "assay": "resting-state functional MRI (rs-fMRI) with L1-regularized logistic regression (lassoglm)",
   "source_quote": "These follow-up analyses revealed that none of the ICN-derived HR versus LR classifiers were able to accurately distinguish between 22q11DS subjects with ADHD and those without an ADHD diagnosis, nor those with or without an ASD diagnosis, in the training and testing cohorts.",
-  "independence_flags": [],
+  "independence_flags": [
+    "71% (47/66) of UCLA cohort overlaps with Schreiner et al. 2014 (PMID:23912681)",
+    "Partially overlapping Syracuse cohort with Mattiaccio et al. 2016 (PMID:26855683)"
+  ],
   "notes": "Sensitivity analysis for psychiatric comorbidities (ADHD n=11, ASD n=14 among 22q11.2DS participants with SIPS data) across both UCLA and Syracuse cohorts. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0007743 (attention deficit-hyperactivity disorder), MONDO:0005258 (autism spectrum disorder), HP:0000709 (Psychosis), HP:0012638 (Abnormal nervous system physiology), NCBITaxon:9606 (Homo sapiens), UBERON:0000956 (cerebral cortex), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null) per DESIGN.md A7 because null cross-classification sensitivity analysis for comorbid ADHD and ASD has no exact Biolink predicate; RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
