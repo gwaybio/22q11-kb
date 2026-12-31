@@ -10,9 +10,36 @@
   "source_date": "2015-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "clozapine",
+    "subject_id": "CHEBI:3766",
+    "predicate": "HAS_ADVERSE_EVENT",
+    "object": "myoclonus",
+    "object_id": "HP:0001336"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:3766",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001336",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -26,11 +53,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "7555924b",
   "claim_type": "drug_response",
   "claim_text": "In an adult with 22q11.2 deletion syndrome and schizophrenia (Patient 2), clozapine induced dose-dependent myoclonic jerks that nearly disappeared upon lowering the dose from 150 mg/day to 125 mg/day and returned at full intensity upon increasing back to 150 mg/day.",
   "source_quote": "Clozapine was lowered to 125 mg/day and the myoclonic jerks nearly disappeared. However, psychotic symptoms and agitation prompted an increase of the dosage to 150 mg/day and the myoclonic jerks initially returned with the same intensity, supporting a diagnosis of clozapine-induced myoclonus.",
-  "notes": "Patient 2: 45-year-old man with 22q11.2DS, schizophrenia, and intellectual disability. Myoclonic jerks of face and upper limbs began ~3 months after clozapine initiation (mean plasma level 0.20 mg/L), lasted 1-60 s, and occasionally caused falls; serum calcium and PTH were repeatedly normal."
+  "notes": "Patient 2: 45-year-old man with 22q11.2DS, schizophrenia, and intellectual disability. Myoclonic jerks of face and upper limbs began ~3 months after clozapine initiation (mean plasma level 0.20 mg/L), lasted 1-60 s, and occasionally caused falls; serum calcium and PTH were repeatedly normal. Grounded via SRI Name Resolver + Node Normalizer (2026-12-30).",
+  "organism_id": "NCBITaxon:9606"
 }

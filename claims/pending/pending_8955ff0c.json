@@ -10,9 +10,46 @@
   "source_date": "2015-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "gabapentin",
+    "subject_id": "CHEBI:42797",
+    "predicate": "TREATS",
+    "object": "tremor",
+    "object_id": "HP:0001337"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:42797",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001337",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002174",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002345",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:8499",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -26,11 +63,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "8955ff0c",
   "claim_type": "drug_response",
   "claim_text": "In an adult with 22q11.2 deletion syndrome and bilateral postural/action tremor (Patient 4), worsening tremor that did not improve with increased propranolol dosage improved greatly after switching to gabapentin (400-600 mg/day).",
   "source_quote": "A recent worsening of the tremor was not improved by an increase of the propranolol, but was greatly improved by a change to gabapentin (400–600 mg/day).",
-  "notes": "Patient 4 (antipsychotic-naive woman with 22q11.2DS) had previously shown considerable tremor improvement on propranolol (40-60 mg/day) before later worsening became refractory to propranolol dose increase."
+  "notes": "Patient 4 (antipsychotic-naive woman with 22q11.2DS) had previously shown considerable tremor improvement on propranolol (40-60 mg/day) before later worsening became refractory to propranolol dose increase. Grounded via SRI Name Resolver + Node Normalizer (2026-12-30).",
+  "organism_id": "NCBITaxon:9606"
 }

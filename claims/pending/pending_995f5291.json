@@ -10,9 +10,41 @@
   "source_date": "2015-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "olanzapine",
+    "subject_id": "CHEBI:7735",
+    "predicate": "HAS_ADVERSE_EVENT",
+    "object": "oculogyric crisis",
+    "object_id": "MONDO:0000483"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:7735",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0000483",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0001071",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -26,11 +58,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "995f5291",
   "claim_type": "drug_response",
   "claim_text": "An adult with 22q11.2 deletion syndrome, schizophrenia, and mild intellectual disability (Patient 5) developed persistent intermittent oculogyric movements during olanzapine treatment.",
   "source_quote": "This 38-year-old man meeting DSM-IV criteria for schizophrenia and mild intellectual disability developed persistent intermittent oculogyric movements while on olanzapine.",
-  "notes": "Patient 5 developed mild extrapyramidal symptoms within 1 month of starting olanzapine (12.5 mg/day) at age 21 and periodic oculogyric movements (~2-4 times/month) after 8 months; continued olanzapine (17.5 mg/day at age 38) due to good psychiatric response, with occasional oculogyric episodes managed with lorazepam as needed."
+  "notes": "Patient 5 developed mild extrapyramidal symptoms within 1 month of starting olanzapine (12.5 mg/day) at age 21 and periodic oculogyric movements (~2-4 times/month) after 8 months; continued olanzapine (17.5 mg/day at age 38) due to good psychiatric response, with occasional oculogyric episodes managed with lorazepam as needed. Grounded via SRI Name Resolver + Node Normalizer (2026-12-30).",
+  "organism_id": "NCBITaxon:9606"
 }
