@@ -13,29 +13,62 @@
   "source_date": "2013-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q4H342",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:F6S2V8",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:778926",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:778566",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "NK4",
+    "subject_id": "UniProtKB:Q4H342",
+    "predicate": "INHIBITS",
+    "object": "COE",
+    "object_id": "UniProtKB:F6S2V8",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Ciona intestinalis",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:7719",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "trunk ventral cell derivatives (second heart precursors and atrial siphon muscle precursors)",
   "cell_type_id": null,
   "tissue": "cardiopharyngeal mesoderm",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0036146",
   "genotype": null,
   "genotype_id": null,
   "construct": "FoxF>dnNK4, Mesp>nls:lacZ",
@@ -43,5 +76,5 @@
   "assay_id": null,
   "variant": null,
   "source_quote": "Targeted expression of dnNK4 increased the number of COE+ cells to 6.3±0.31, at the expense of COE− cells (2.8±0.25 per half, n = 40; Figure 2B,D). The total number of βgal+ TVC-derived cells in dnNK4-expressing larvae did not significantly change by 20 hpf, indicating that COE was ectopically expressed in cells that do not normally activate it (Figure 2D).",
-  "notes": "Control 20 hpf larvae averaged 3.8±0.01 COE+ and 5.7±0.17 COE- cells per half (n=34); dnNK4 n=40. NK4 overexpression conversely reduced COE+ cells to 2.2±0.4 (n=29) and abolished COE in 24% (7/29) of larvae."
+  "notes": "Control 20 hpf larvae averaged 3.8±0.01 COE+ and 5.7±0.17 COE- cells per half (n=34); dnNK4 n=40. NK4 overexpression conversely reduced COE+ cells to 2.2±0.4 (n=29) and abolished COE in 24% (7/29) of larvae. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, UniProt, and OLS (NCBITaxon:7719, UBERON:0036146; RTX-KG2 v1.4 API returned 404)."
 }

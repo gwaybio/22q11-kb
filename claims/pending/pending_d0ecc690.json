@@ -13,29 +13,62 @@
   "source_date": "2013-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q4H342",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q95YF5",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:778926",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:445623",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "NK4",
+    "subject_id": "UniProtKB:Q4H342",
+    "predicate": "INHIBITS",
+    "object": "Tbx1/10",
+    "object_id": "UniProtKB:Q95YF5",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Ciona intestinalis",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:7719",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "second heart precursors and trunk ventral cell derivatives",
   "cell_type_id": null,
   "tissue": "cardiopharyngeal mesoderm",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0036146",
   "genotype": null,
   "genotype_id": null,
   "construct": "FoxF>dnNK4, FoxF>NK4",
@@ -43,5 +76,5 @@
   "assay_id": null,
   "variant": null,
   "source_quote": "DnNK4 overexpression in the TVC progenitors significantly increased the numbers of Tbx1/10+ cells, from 3.4±0.1 cells per side in control larvae to 4.3±0.2 (p = 0.0027, Figure 3E,F,K). We confirmed these data using intron-specific probes that showed active Tbx1/10 transcription in the SHPs of FoxF>dnNK4-expressing, but not in control 16.5 hpf larvae (Figure 3M–P). Notably, Tbx1/10 expression did not expand to the FHPs in response to dnNK4, indicating that the restriction of Tbx1/10 activation to the secondary TVCs is independent of NK4 activity (Figure 3J,N,P). Conversely, NK4 overexpression completely suppressed TVC-specific expression of Tbx1/10 in 74% (23/31) of the larvae, thus reducing the average number of Tbx1/10+ cells to 0.3±0.1 per side (Figure 3K,L).",
-  "notes": "Demonstrates that NK4 activity is required to repress Tbx1/10 maintenance specifically in second heart precursors."
+  "notes": "Demonstrates that NK4 activity is required to repress Tbx1/10 maintenance specifically in second heart precursors. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, UniProt, and OLS (NCBITaxon:7719, UBERON:0036146; RTX-KG2 v1.4 API returned 404)."
 }

@@ -13,29 +13,62 @@
   "source_date": "2013-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q95YF5",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q4H3F6",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:445623",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:445777",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1/10",
+    "subject_id": "UniProtKB:Q95YF5",
+    "predicate": "INHIBITS",
+    "object": "GATAa",
+    "object_id": "UniProtKB:Q4H3F6",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Ciona intestinalis",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:7719",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "trunk ventral cell derivatives (heart precursors)",
   "cell_type_id": null,
   "tissue": "cardiopharyngeal mesoderm",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0036146",
   "genotype": null,
   "genotype_id": null,
   "construct": "FoxF>Tbx1/10",
@@ -43,5 +76,5 @@
   "assay_id": null,
   "variant": null,
   "source_quote": "Tbx1/10 mis-expression eliminated all TVC-specific expression of GATAa in 57% (28/49) of the larvae, causing the average number of GATAa+ cells to significantly decrease from 2.5±0.2 to 0.75±0.15 cells per side (t test p = 3.3×10−11; Figure 5F–J). Intron-specific probes indicated that Tbx1/10 mis-expression inhibited GATAa transcription in 18.5 hpf larvae (Figure 5I).",
-  "notes": "Demonstrates that Tbx1/10 is sufficient to inhibit GATAa transcriptional reactivation in all TVC derivatives."
+  "notes": "Demonstrates that Tbx1/10 is sufficient to inhibit GATAa transcriptional reactivation in all TVC derivatives. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, UniProt, and OLS (NCBITaxon:7719, UBERON:0036146; RTX-KG2 v1.4 API returned 404)."
 }
