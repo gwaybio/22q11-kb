@@ -8,16 +8,44 @@
   "source_date": "2005-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012443",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0034295",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal brain morphology",
+    "object_id": "HP:0012443",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +62,8 @@
     "CHOP 22q and You Center cohort (Simon TJ group; same MRI cohort reported in Simon, Ding et al. 2005 NeuroImage PMID:15734353)"
   ],
   "source_quote": "However, also consistent with previous reports, we found that the total brain volumes for children with DS22q11.2 were significantly lower than those of controls (by 8.9%). This difference is accounted for by reductions in the gray matter (9.9%) and white matter (11.07%) components, but not in CSF (1.08%).",
-  "notes": "18 children with 22q11.2DS and 18 typically developing controls aged 7-15 years; relative tissue proportions (~55% GM, ~27% WM, ~18% CSF) were similar between groups."
+  "notes": "18 children with 22q11.2DS and 18 typically developing controls aged 7-15 years; relative tissue proportions (~55% GM, ~27% WM, ~18% CSF) were similar between groups. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4; RTX-KG2 local check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0012443 (Abnormal brain morphology); additional node: HP:0034295 (Reduced cerebral white matter volume); context: NCBITaxon:9606 (Homo sapiens), UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000955",
+  "assay_id": "OBI:0002985"
 }

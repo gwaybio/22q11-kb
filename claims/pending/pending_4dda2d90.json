@@ -8,16 +8,44 @@
   "source_date": "2005-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001273",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral white matter morphology",
+    "object_id": "HP:0002500",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +62,8 @@
     "CHOP 22q and You Center cohort (Simon TJ group; same MRI cohort reported in Simon, Ding et al. 2005 NeuroImage PMID:15734353)"
   ],
   "source_quote": "Our primary diffusion tensor imaging results showed that the typically developing controls had a large cluster of higher FA values, compared to children with DS22q11.2, in an area that encompassed the corpus callosum, some cingulate white matter, and thalamic white matter in the area of the pulvinar nucleus ( Figure 10a ). By contrast, the children with DS22q11.2 had a pattern of increased FA that differed in terms of its location and extent. The main cluster encompassed the midline of the cingulate gyrus, from anterior to posterior, and extended into a wedge shaped cluster that included the splenium of the corpus callosum, the precuneus and large portions of the inferior parietal lobe. One smaller cluster, in the right lateral inferior parietal area of the supra-marginal gyrus, was also detected ( Figure 10b ).",
-  "notes": "18 children with 22q11.2DS vs 18 controls. Overlay with CSF VBM (Figure 11) indicates that lateral ventricular dilation displaces the corpus callosum and splenium superiorly and posteriorly, replacing the typical callosal location with CSF."
+  "notes": "18 children with 22q11.2DS vs 18 controls. Overlay with CSF VBM (Figure 11) indicates that lateral ventricular dilation displaces the corpus callosum and splenium superiorly and posteriorly, replacing the typical callosal location with CSF. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4; RTX-KG2 local check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002500 (Abnormal cerebral white matter morphology); additional node: HP:0001273 (Abnormal corpus callosum morphology); context: NCBITaxon:9606 (Homo sapiens), UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000955",
+  "assay_id": "OBI:0002985"
 }

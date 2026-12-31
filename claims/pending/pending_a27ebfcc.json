@@ -8,16 +8,44 @@
   "source_date": "2005-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0034295",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Reduced cerebral white matter volume",
+    "object_id": "HP:0034295",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +62,8 @@
     "CHOP 22q and You Center cohort (Simon TJ group; same MRI cohort reported in Simon, Ding et al. 2005 NeuroImage PMID:15734353)"
   ],
   "source_quote": "Although overall white matter volumes were reduced to a larger degree than were gray matter volumes in children with DS22q11.2, only a single significant cluster emerged from our voxel-based whole brain measures. This is probably because white matter reductions are more diffuse and widespread than those involving gray matter. Therefore, they were less likely to coalesce into statistically significant localized clusters given the strict thresholds that we employed. Thus, the one significant cluster, in the right middle and superior frontal gyral regions, likely represents the most concentrated area of white matter reduction ( Figure 9 ).",
-  "notes": "18 children with 22q11.2DS vs 18 controls. Complementary CSF VBM showed increased CSF in all ventricular areas, especially lateral ventricles (extending into caudate/anterior regions) and fourth ventricle (Figure 8); three additional white matter reduction clusters (cerebellar, midbrain/brainstem, inferior parietal/precuneus) trended toward significance."
+  "notes": "18 children with 22q11.2DS vs 18 controls. Complementary CSF VBM showed increased CSF in all ventricular areas, especially lateral ventricles (extending into caudate/anterior regions) and fourth ventricle (Figure 8); three additional white matter reduction clusters (cerebellar, midbrain/brainstem, inferior parietal/precuneus) trended toward significance. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4; RTX-KG2 local check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0034295 (Reduced cerebral white matter volume); additional node: HP:0002500 (Abnormal cerebral white matter morphology); context: NCBITaxon:9606 (Homo sapiens), UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000955",
+  "assay_id": "OBI:0002985"
 }

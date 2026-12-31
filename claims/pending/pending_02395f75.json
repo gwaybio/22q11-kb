@@ -8,16 +8,54 @@
   "source_date": "2005-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012443",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001317",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001273",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal brain morphology",
+    "object_id": "HP:0012443",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +72,8 @@
     "CHOP 22q and You Center cohort (Simon TJ group; same MRI cohort reported in Simon, Ding et al. 2005 NeuroImage PMID:15734353)"
   ],
   "source_quote": "In our sample, the gray matter analysis showed that the most extensive areas of reduced volume in the brains of children with DS22q11.2 were found in regions from the anterior aspects of the medial cerebellum through the parahippocampal, fusiform, and lingual regions, up through the cuneus, precuneus, posterior corpus callosum, posterior parietal lobes, and following the cingulum from posterior to a small medial region of its anterior aspect.",
-  "notes": "18 children with 22q11.2DS vs 18 typically developing controls (ages 7-15). Also found two regions of increased gray matter volume in right middle/superior frontal gyri and right insula and superior, middle, and transverse temporal gyrus (Figure 7b)."
+  "notes": "18 children with 22q11.2DS vs 18 typically developing controls (ages 7-15). Also found two regions of increased gray matter volume in right middle/superior frontal gyri and right insula and superior, middle, and transverse temporal gyrus (Figure 7b). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4; RTX-KG2 local check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0012443 (Abnormal brain morphology); additional nodes: HP:0002538 (Abnormal cerebral cortex morphology), HP:0001317 (Abnormal cerebellum morphology), HP:0001273 (Abnormal corpus callosum morphology); context: NCBITaxon:9606 (Homo sapiens), UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000955",
+  "assay_id": "OBI:0002985"
 }

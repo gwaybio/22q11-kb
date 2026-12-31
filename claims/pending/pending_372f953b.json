@@ -8,16 +8,39 @@
   "source_date": "2005-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Impaired executive functioning",
+    "object_id": "HP:0033051",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +56,6 @@
     "CHOP 22q and You Center cohort (Simon TJ group; same dataset published in detail in Bish et al. 2005 PMID:15647065)"
   ],
   "source_quote": "Evaluation of the executive system indicated that both groups had significantly more difficulty with incongruent flankers, but a significant ( p < .05) group by flanker interaction revealed that children with DS22q11.2 had significantly greater difficulties with incongruent flankers compared to controls ( Figure 5b ).",
-  "notes": "18 children with 22q11.2DS and 16 typically developing controls. Examination of the Gratton effect also showed a significant (p < 0.05) impairment on consecutive incongruent trials (condition II, Figure 6). Published in detail in Bish et al. (2005) PMID:15647065."
+  "notes": "18 children with 22q11.2DS and 16 typically developing controls. Examination of the Gratton effect also showed a significant (p < 0.05) impairment on consecutive incongruent trials (condition II, Figure 6). Published in detail in Bish et al. (2005) PMID:15647065. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4; RTX-KG2 local check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0033051 (Impaired executive functioning); context: NCBITaxon:9606 (Homo sapiens); assay_id left null (no exact OBI term for Attentional Networks Task).",
+  "organism_id": "NCBITaxon:9606"
 }
