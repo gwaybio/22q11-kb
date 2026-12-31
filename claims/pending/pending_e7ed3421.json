@@ -13,7 +13,28 @@
   "source_date": "2007-02-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,11 +46,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "DSM-IV psychiatric assessment",
-  "notes": "Full text extracted from PMC3139629. Adult 22q11.2DS cohort ascertained in Toronto (aged >=20 years)."
+  "notes": "Full text extracted from PMC3139629. Adult 22q11.2DS cohort ascertained in Toronto (aged >=20 years). Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer; RTX-KG2 unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a natural-history age-of-onset clinical observation; assay_id omitted for DSM-IV clinical assessment. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), MONDO:0005487 (schizoaffective disorder), HP:0000709 (Psychosis), NCBITaxon:9606."
 }

@@ -13,11 +13,38 @@
   "source_date": "2007-02-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5625",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "PRODH",
+    "subject_id": "NCBIGene:5625",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923"
+  },
   "bel_notation": null,
   "source_quote": "The PRODH gene was included in the deletions of 40 (91%) of the 44 subjects, including 19 (86%) with schizophrenia and 21 (95%) with no psychosis.",
   "curation_history": [
@@ -25,11 +52,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "real-time quantitative PCR (qPCR)",
-  "notes": "Full text extracted from PMC3139629. Three subjects with schizophrenia and one non-psychotic subject retained two copies of PRODH."
+  "assay_id": "OBI:0000893",
+  "notes": "Full text extracted from PMC3139629. Three subjects with schizophrenia and one non-psychotic subject retained two copies of PRODH. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (OBI); RTX-KG2 unavailable (literature.rtx_kg2 absent). Triple: NCBIGene:5625 (PRODH) GENE_ASSOCIATED_WITH_CONDITION MONDO:0018923 (22q11.2 deletion syndrome) reflecting 40/44 (91%) hemizygous deletion; additional related nodes: MONDO:0005090 (schizophrenia), HP:0000709 (Psychosis); context: NCBITaxon:9606, OBI:0000893."
 }

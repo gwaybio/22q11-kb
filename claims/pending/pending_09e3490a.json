@@ -13,7 +13,23 @@
   "source_date": "2007-02-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5413",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:421",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,11 +41,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "real-time quantitative PCR (qPCR)",
-  "notes": "Full text extracted from PMC3139629. Shared minimal deleted region across all 44 subjects includes TBX1 and COMT."
+  "assay_id": "OBI:0000893",
+  "notes": "Full text extracted from PMC3139629. Shared minimal deleted region across all 44 subjects includes TBX1 and COMT. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (OBI); RTX-KG2 unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a minimal overlapping genomic interval observation spanning SEPTIN5 (SEPT5) to ARVCF. Entities: MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:5413 (SEPTIN5/SEPT5), NCBIGene:421 (ARVCF), NCBITaxon:9606, OBI:0000893."
 }
