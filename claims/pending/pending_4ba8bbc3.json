@@ -15,21 +15,39 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Affymetrix Genome-Wide Human SNP 6.0 array",
+  "assay_id": "OBI:0002031",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "source_quote": "The model that best fit the observed data (where the sum of the absolute difference in observed and expected PRS was the lowest (0.005) across all 4 cohorts) estimated that the PRS contributes to 5.2% (range 4.9% to 5.5%) of the variance of liability for schizophrenia. This best-fit model also provided an estimate of the shift in liability attributable to the 22q11.2 deletion (1.0, range 0.2–1.9) from population-based expectations of schizophrenia prevalence (2.33, based on top 1% CI of the normal distribution). In comparison, an increase in the PRS by one standard deviation corresponds to a shift in liability of 0.23.",
-  "notes": "Additive liability threshold model fit across the 4 European cohorts (22q11.2DS-SCZ, 22q11.2DS-NP, CLOZUK-SCZ, WTCCC-controls); implies predicted schizophrenia prevalence in 22q11.2DS of 9.2% (range 1.7%-33.7%)."
+  "notes": "Additive liability threshold model fit across the 4 European cohorts (22q11.2DS-SCZ, 22q11.2DS-NP, CLOZUK-SCZ, WTCCC-controls); implies predicted schizophrenia prevalence in 22q11.2DS of 9.2% (range 1.7%-33.7%). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OLS4 OBI; claim-only (semantic_triple: null): quantitative liability threshold model estimate (DESIGN.md A7)."
 }

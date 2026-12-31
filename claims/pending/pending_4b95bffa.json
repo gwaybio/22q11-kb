@@ -15,21 +15,39 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "whole-genome sequencing",
+  "assay_id": "OBI:0002117",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "source_quote": "Using the PRS to analyze common variants collectively in 22q11.2DS showed that the PRS was significantly higher in those with schizophrenia than in those with no psychotic illness; significance was greatest using a p-value threshold (pT) of 0.05 to select individual SNPs from the training set (13) (Nagelkerke’s pseudo-R2 0.077, padjusted=6.73 × 10−6). The risk of schizophrenia in individuals with 22q11.2DS increased by 1.77-fold (95% CI 1.41–2.22) for every incremental standard deviation in PRS (Fig. 2a and 2b; Table S5 shows results for other pT values).",
-  "notes": "IBBC European subsample (n=432: 212 schizophrenia, 220 non-psychotic >=25y); PGC2 SCZ training set; logistic regression adjusted for sex and top 3 ancestry PCs; P_ACT adjustment across 13 pT thresholds. Excludes X chromosome, 22q11.2 deletion region, and MHC."
+  "notes": "IBBC European subsample (n=432: 212 schizophrenia, 220 non-psychotic >=25y); PGC2 SCZ training set; logistic regression adjusted for sex and top 3 ancestry PCs; P_ACT adjustment across 13 pT thresholds. Excludes X chromosome, 22q11.2 deletion region, and MHC. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OLS4 OBI; claim-only (semantic_triple: null): polygenic risk score composite association (no single Gene/Mutation/Drug triple)."
 }

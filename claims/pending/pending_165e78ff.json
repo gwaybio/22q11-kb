@@ -15,21 +15,39 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "whole-genome sequencing",
+  "assay_id": "OBI:0002117",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "source_quote": "The top four results (unadjusted p values 5.9×10−3 – 5.5×10−4) implicated the Kirov_ARC gene-set (11, 25). Though none remained significant after adjustment for multiple testing, one result was borderline significant (p=0.053) after correcting for 300 tests (Table 1).",
-  "notes": "Suggestive/preliminary result across 30 functional pathways (P_ACT-adjusted across 300 tests); adjusted for sex, top 3 PCs, total genome-wide variants, and WGS schizophrenia PRS."
+  "notes": "Suggestive/preliminary result across 30 functional pathways (P_ACT-adjusted across 300 tests); adjusted for sex, top 3 PCs, total genome-wide variants, and WGS schizophrenia PRS. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OLS4 OBI; claim-only (semantic_triple: null): borderline gene-set-level burden association (Kirov_ARC, adjusted p=0.053)."
 }
