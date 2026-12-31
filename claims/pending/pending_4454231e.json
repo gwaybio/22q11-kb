@@ -8,22 +8,46 @@
   "source_date": "2006-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:619587",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:399188",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "tbx1 (Xenopus tropicalis)",
+    "subject_id": "NCBIGene:619587",
+    "predicate": "HOMOLOGOUS_TO",
+    "object": "tbx1.S (Xenopus laevis)",
+    "object_id": "NCBIGene:399188",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Xenopus tropicalis",
+  "organism_id": "NCBITaxon:8364",
   "pending_id": "4454231e",
   "claim_text": "Xenopus tropicalis Tbx1 cDNA (3,065 bp; GenBank DQ124205) contains a 1,389-nucleotide open reading frame sharing 94% nucleotide sequence identity with Xenopus laevis Tbx1 and 89% identity in untranslated regions.",
   "claim_type": "molecular_function",
@@ -31,5 +55,5 @@
   "evidence_type": "ECO:0000044",
   "assay": "cDNA sequencing and BLAST sequence alignment",
   "source_quote": "The 1,389-nucleotide (nt) open reading frame within the 3,065-bp Tbx1 cDNA is 94% identical to that of Xenopus laevis Tbx1 (GenBank accession no. AF526274; 89% identity in untranslated regions).",
-  "notes": "GenBank accession no. DQ124205 (EST clone TNeu106g11). Table 1 additionally reports conceptually translated X. tropicalis Tbx1 protein identity (similarity) of 97% (98%) to X. laevis, 80% (87%) to Danio rerio, 71% (79%) to Mus musculus, and 69% (77%) to Homo sapiens."
+  "notes": "GenBank accession no. DQ124205 (EST clone TNeu106g11). Table 1 additionally reports conceptually translated X. tropicalis Tbx1 protein identity (similarity) of 97% (98%) to X. laevis, 80% (87%) to Danio rerio, 71% (79%) to Mus musculus, and 69% (77%) to Homo sapiens. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground), NCBI Gene (DQ124205 -> NCBIGene:619587 X. tropicalis tbx1; AF526274 -> NCBIGene:399188 X. laevis tbx1.S), and EBI OLS4 (NCBITaxon:8364). Triple: NCBIGene:619587 HOMOLOGOUS_TO NCBIGene:399188; assay_id left null (composite sequencing + BLAST assay); RTX-KG2 check unavailable locally (No module named literature.rtx_kg2)."
 }
