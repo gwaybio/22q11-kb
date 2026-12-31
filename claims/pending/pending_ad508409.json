@@ -8,22 +8,60 @@
   "source_date": "2016-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:6437",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001250",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0100574",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0015643",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Levetiracetam",
+    "subject_id": "CHEBI:6437",
+    "predicate": "TREATS",
+    "object": "Seizure",
+    "object_id": "HP:0001250",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +81,5 @@
   "knowledge_level": "observation",
   "assay": "clinical follow-up; EEG",
   "source_quote": "The deletion was inherited from her father, who was also reported to have had seizures as a child. The patient was successfully treated with levetiracetam.",
-  "notes": "Patient 5: female with paternally inherited atypical 1.14-Mb 22q11.2 deletion (aCGH), generalized tonic-clonic seizures with photosensitivity, normal brain MRI, and mild developmental delay."
+  "notes": "Patient 5: female with paternally inherited atypical 1.14-Mb 22q11.2 deletion (aCGH), generalized tonic-clonic seizures with photosensitivity, normal brain MRI, and mild developmental delay. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: CHEBI:6437 (Levetiracetam), HP:0001250 (Seizure), MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0100574 (generalized epilepsy), MONDO:0015643 (photosensitive epilepsy), NCBITaxon:9606 (Homo sapiens)."
 }
