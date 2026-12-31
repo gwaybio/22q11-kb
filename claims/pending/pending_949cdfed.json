@@ -8,7 +8,23 @@
   "source_date": "2017-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18951",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,19 +36,24 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000955",
   "genotype": "Df(16)A+/-",
-  "genotype_id": null,
+  "genotype_id": "MGI:3798964",
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0000470",
   "variant": null,
   "pending_id": "949cdfed",
   "claim_text": "Across shotgun LC-MSE proteomic profiling cohorts of 8-week-old male Df(16)A+/- mice, brain protein levels of the 22q11.2 critical-region gene product septin 5 (SEPT5) are consistently reduced by an average of 20% relative to wild-type littermates.",
@@ -43,5 +64,5 @@
   "tissue": "brain",
   "assay": "label-free LC-MSE quantitative proteomics",
   "source_quote": "Most consistently, we found an average decrease of 20% in septin 5 levels (Figure 1d), a protein encoded in the 22q11.2DS critical region.",
-  "notes": "Consistent across shotgun LC-MSE cohorts of PFC and HPC and corroborated by targeted SRM validation of 22q11.2 gene products (n=20 Df(16)A+/- vs n=20 WT)."
+  "notes": "Consistent across shotgun LC-MSE cohorts of PFC and HPC and corroborated by targeted SRM validation of 22q11.2 gene products (n=20 Df(16)A+/- vs n=20 WT). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and OLS4 (UBERON, OBI, MGI:3798964 Df(16)A); claim-only (semantic_triple: null per DESIGN.md A7); RTX-KG2 TRAPI check skipped for claim-only claims."
 }
