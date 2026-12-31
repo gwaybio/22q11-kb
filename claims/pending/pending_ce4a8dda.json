@@ -14,10 +14,33 @@
   "source_tier": "primary",
   "source_quote": "In the same population there were 53 cases of trisomy 21, 15 of whom had significant heart disease. The most common chromosomal cause of significant congenital heart disease remains trisomy 21, while the second most common chromosomal cause is deletion in chromosome band 22q11.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal heart morphology",
+    "object_id": "HP:0001627",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
-  "notes": "Full text unavailable, extracted from abstract. PMC1717723 is PDF-only behind a proof-of-work gate and publisher site is behind a Cloudflare challenge; evidence_strength capped at 3 per rubric.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008608",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Full text unavailable, extracted from abstract. PMC1717723 is PDF-only behind a proof-of-work gate and publisher site is behind a Cloudflare challenge; evidence_strength capped at 3 per rubric. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 MONDO/HPO: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001627 (Abnormal heart morphology, canonical repo HPO term for congenital heart disease), MONDO:0008608 (Down syndrome / trisomy 21), NCBITaxon:9606 (Homo sapiens); assay_id left null (no exact OBI term for general clinical chromosome analysis). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +49,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "knowledge_assertion",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,

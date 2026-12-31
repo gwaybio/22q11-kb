@@ -16,8 +16,14 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
-  "notes": "Full text unavailable, extracted from abstract. PMC1717723 is PDF-only behind a proof-of-work gate and publisher site is behind a Cloudflare challenge; evidence_strength capped at 3 per rubric.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Full text unavailable, extracted from abstract. PMC1717723 is PDF-only behind a proof-of-work gate and publisher site is behind a Cloudflare challenge; evidence_strength capped at 3 per rubric. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens); assay_id left null (no exact OBI term for general clinical chromosome analysis); claim-only (semantic_triple: null per DESIGN.md A7, population birth prevalence observation; RTX-KG2 triple check N/A).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +32,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,

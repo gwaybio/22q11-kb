@@ -14,10 +14,33 @@
   "source_tier": "primary",
   "source_quote": "Chromosome band 22q11 deletions were identified in nine infants in a population of 69,129 livebirths, giving a minimum prevalence of 13 per 100,000 (95% confidence interval 4.5 to 21.5). Six cases had significant heart disease, one of whom died before diagnosis.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal heart morphology",
+    "object_id": "HP:0001627",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
-  "notes": "Full text unavailable, extracted from abstract. Significant heart disease was defined as major structural malformation or cases where invasive investigation or intervention was required in infancy; evidence_strength set to 2 for small case count (n = 9) and abstract-only extraction.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001522",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Full text unavailable, extracted from abstract. Significant heart disease was defined as major structural malformation or cases where invasive investigation or intervention was required in infancy; evidence_strength set to 2 for small case count (n = 9) and abstract-only extraction. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001627 (Abnormal heart morphology, canonical repo HPO term for congenital heart disease), HP:0001522 (Death in infancy), NCBITaxon:9606 (Homo sapiens); assay_id left null (no exact OBI term for general clinical chromosome analysis). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +49,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
