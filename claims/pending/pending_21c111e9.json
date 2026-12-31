@@ -8,7 +8,23 @@
   "source_date": "2017-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000729",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +35,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "knowledge_level": "statistical_association",
   "assay": "Autism Diagnostic Interview-Revised (ADI-R) and K-SADS-PL",
   "source_quote": "Comparing ASD symptom severity at baseline between those with psychotic symptoms at follow-up (mean=22.8, SD=15.6) and those without (mean=23.9, SD=12.7) provided similar results (model 4; OR = 0.996, 95% CI = 0.995 – 1.038, p = 0.835).",
-  "notes": "Model 4 dimensional binary logistic regression adjusted for age, gender, and FSIQ (n = 89). Note: the published text reports 95% CI = 0.995 - 1.038 around OR = 0.996 (possible typo in the original paper for 0.955); reproduced verbatim in source_quote. Negative association (result_polarity: negative for Grounder)."
+  "notes": "Model 4 dimensional binary logistic regression adjusted for age, gender, and FSIQ (n = 89). Note: the published text reports 95% CI = 0.995 - 1.038 around OR = 0.996 (possible typo in the original paper for 0.955); reproduced verbatim in source_quote. Negative association (result_polarity: negative for Grounder). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 (null statistical association for measured clinical score ADI-R). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000729 (Autistic behavior), HP:0000709 (Psychosis), NCBITaxon:9606 (Homo sapiens)."
 }
