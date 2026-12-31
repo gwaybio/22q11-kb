@@ -14,22 +14,51 @@
   "status": "pending",
   "source_tier": "primary",
   "source_quote": "All cases previously diagnosed by FISH were confirmed on microarray. DiGeorge syndrome cases made up 4.5 % of the total sample and 6.8 % of all CNT cases.",
-  "related_nodes": [],
-  "notes": "Unselected cohort of 223 complete trios with conotruncal defects (CNT, n=148), hypoplastic left heart syndrome (HLHS, n=71), or both (n=4). All 10 probands with 22q11.2 DiGeorge deletions had CNT (10/148 = 6.8%; 0/71 HLHS; 0/4 HLHS+CNT).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0004933",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Unselected cohort of 223 complete trios with conotruncal defects (CNT, n=148), hypoplastic left heart syndrome (HLHS, n=71), or both (n=4). All 10 probands with 22q11.2 DiGeorge deletions had CNT (10/148 = 6.8%; 0/71 HLHS; 0/4 HLHS+CNT). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0001710 (Conotruncal defect), polarity positive; co-mentioned MONDO:0004933 (hypoplastic left heart syndrome); context NCBITaxon:9606 (Homo sapiens), composite CGH+FISH assay left ungrounded; RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Conotruncal defect",
+    "object_id": "HP:0001710",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "comparative genomic hybridization (NimbleGen HD2 2.1M) and fluorescence in situ hybridization (FISH)"
 }
