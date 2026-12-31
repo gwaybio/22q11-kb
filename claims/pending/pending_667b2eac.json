@@ -13,7 +13,28 @@
   "source_date": "2013-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:30696",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:558461",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "ZP:0008246",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "ZP:0100024",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -27,6 +48,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Danio rerio",
@@ -34,5 +60,8 @@
   "cell_type": "cardiomyocyte",
   "construct": "anti-nkx2.5 splice morpholino + full-length nkx2.5 mRNA (200 pg)",
   "assay": "mRNA rescue with anti-Eln2 immunostaining and Tg(cmlc2:dsRed2-nuc) confocal cardiomyocyte counting",
-  "notes": "Ventricular cardiomyocyte rescue n=4 per cohort, unpaired Student t-test *P<0.05 (Fig. 5N). Supports specificity of the nkx2.5 splice morpholino."
+  "notes": "Ventricular cardiomyocyte rescue n=4 per cohort, unpaired Student t-test *P<0.05 (Fig. 5N). Supports specificity of the nkx2.5 splice morpholino. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:7955) and EBI OLS4 (ZP/UBERON/CL/GO); RTX-KG2 helper unavailable locally (No module named literature.rtx_kg2). Claim-only (semantic_triple: null per DESIGN.md A7): mRNA co-injection rescue experiment confirming morpholino specificity across two quantitative SHF phenotypes (OFT Eln2 defect ZP:0008246 and ventricular cardiomyocyte deficit ZP:0100024; nkx2.5 mRNA is not a Drug for BENEFICIAL_IN_MODELS_OF). Entities: NCBIGene:30696 (nkx2-5), NCBIGene:558461 (elnb/Eln2), ZP:0008246, ZP:0100024. Context: NCBITaxon:7955, UBERON:0004145 (outflow tract), CL:0000746 (cardiac muscle cell).",
+  "organism_id": "NCBITaxon:7955",
+  "tissue_id": "UBERON:0004145",
+  "cell_type_id": "CL:0000746"
 }

@@ -13,11 +13,34 @@
   "source_date": "2013-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:30696",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "ZP:0008246",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:558461",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "nkx2-5",
+    "subject_id": "NCBIGene:30696",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "outflow tract morphogenesis decreased process quality, abnormal",
+    "object_id": "ZP:0008246",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "Whereas control embryos exhibited robust Eln2+ signals in the OFT, nkx2.5 morphants exhibited either reduced or absent Eln2 staining in the same region (Fig. 5G,H,J).",
   "agent_type": "text_mining_agent",
@@ -27,6 +50,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Danio rerio",
@@ -34,5 +62,7 @@
   "cell_type": "smooth muscle precursor cell",
   "construct": "anti-nkx2.5 splice morpholino (2.5-3.5 ng)",
   "assay": "whole-mount MF20 and anti-Eln2 double immunohistochemistry",
-  "notes": "72% of nkx2.5 morphant embryos exhibited reduced or absent OFT Eln2 staining at 72 hpf (Fig. 5G,H,J)."
+  "notes": "72% of nkx2.5 morphant embryos exhibited reduced or absent OFT Eln2 staining at 72 hpf (Fig. 5G,H,J). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:7955) and EBI OLS4 (ZP/UBERON/CL/GO); RTX-KG2 helper unavailable locally (No module named literature.rtx_kg2). Entities: NCBIGene:30696 (nkx2-5), ZP:0008246 (outflow tract morphogenesis decreased process quality, abnormal), NCBIGene:558461 (elnb/Eln2 marker). Context: NCBITaxon:7955, UBERON:0004145 (outflow tract); cell_type_id left unset (no exact CL term for smooth muscle precursor cell).",
+  "organism_id": "NCBITaxon:7955",
+  "tissue_id": "UBERON:0004145"
 }

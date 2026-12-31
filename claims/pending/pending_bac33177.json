@@ -13,7 +13,18 @@
   "source_date": "2013-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:30696",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006915",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -27,6 +38,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Danio rerio",
@@ -34,5 +50,8 @@
   "cell_type": "second heart field progenitor cell",
   "construct": "anti-nkx2.5 splice morpholino; Tg(tbp:GAL4; cmlc2:cerulean)f13; Tg(UAS:secA5-YFP; cmlc2:mcherry)f12",
   "assay": "in vivo secA5-YFP apoptosis reporter fluorescence imaging",
-  "notes": "Negative result ruling out apoptosis as the mechanism of SHF cell loss in nkx2.5 morphants (supplementary material Fig. S3)."
+  "notes": "Negative result ruling out apoptosis as the mechanism of SHF cell loss in nkx2.5 morphants (supplementary material Fig. S3). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:7955) and EBI OLS4 (ZP/UBERON/CL/GO); RTX-KG2 helper unavailable locally (No module named literature.rtx_kg2). Claim-only (semantic_triple: null per DESIGN.md A7): negative/null finding showing absence of SHF apoptosis in nkx2.5 morphants. Entities: NCBIGene:30696 (nkx2-5), GO:0006915 (apoptotic process). Context: NCBITaxon:7955, UBERON:0009889 (secondary heart field), CL:0002664 (cardioblast).",
+  "organism_id": "NCBITaxon:7955",
+  "tissue_id": "UBERON:0009889",
+  "cell_type_id": "CL:0002664"
 }
