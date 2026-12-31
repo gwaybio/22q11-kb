@@ -8,7 +8,28 @@
   "source_date": "2017-02-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5200037",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012433",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100851",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +40,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-31",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +69,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Results indicated significant differences in scores between individuals with 22q11.2DS and controls (F [1, 83] = 13.395, p < .0001). Therefore, parents/caregivers of individuals with 22q11.2DS rated them significantly lower than parents/caregivers of controls on three of the four facet scores of interest in this study; emotion regulation did not pass Bonferroni correction (Table 5).",
-  "notes": "MANCOVA (empathy, emotion perception, emotion regulation) and log-transformed ANCOVA (social awareness) covarying for FSIQ; Bonferroni-corrected threshold p < 0.007."
+  "notes": "MANCOVA (empathy, emotion perception, emotion regulation) and log-transformed ANCOVA (social awareness) covarying for FSIQ; Bonferroni-corrected threshold p < 0.007. Grounded 2026-12-31 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: claim-only (semantic_triple: null per DESIGN.md A7 — multi-facet composite TEIQue behavioral outcome including null emotion regulation comparison). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:5200037 (Lack of expressed empathy), HP:0012433 (Abnormal social behavior), HP:0100851 (Abnormal emotional state); context NCBITaxon:9606 (Homo sapiens). RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }

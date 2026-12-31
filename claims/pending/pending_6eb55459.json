@@ -8,33 +8,56 @@
   "source_date": "2017-02-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral white matter morphology",
+    "object_id": "HP:0002500",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-31",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "inferior longitudinal fasciculus",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0034743",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "3T diffusion tensor imaging with two-tensor tractography",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "6eb55459",
   "claim_text": "Young adults with 22q11.2 deletion syndrome (n = 57) exhibit significantly decreased radial diffusivity (F(1,85) = 11.332, p = 0.001) in the right inferior longitudinal fasciculus compared to unaffected controls (n = 30) on 3T two-tensor DTI.",
@@ -43,5 +66,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Compared to controls, participants with 22q11.2DS showed a significant increase in left FA, suggesting increased white matter integrity, and a significant decrease in left RD (suggesting decreased white matter integrity) within the IFOF; a significant increase in right hemisphere FA (increased white matter integrity) and a significant decrease in right RD (decreased white matter integrity) within the CB; a significant increase in right hemisphere FA (increased white matter integrity) and a significant decrease in right hemisphere RD (decreased white matter integrity) within the thalamo-frontal tract; and a significant decrease in right hemisphere RD for the ILF.",
-  "notes": "MANCOVA covarying for hemispheric white matter volume; Bonferroni-corrected threshold p < 0.004."
+  "notes": "MANCOVA covarying for hemispheric white matter volume; Bonferroni-corrected threshold p < 0.004. Grounded 2026-12-31 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002500 (Abnormal cerebral white matter morphology); context NCBITaxon:9606 (Homo sapiens), UBERON:0034743 (inferior longitudinal fasciculus), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }

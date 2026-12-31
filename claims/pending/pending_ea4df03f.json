@@ -8,7 +8,28 @@
   "source_date": "2017-02-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005485",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,22 +40,27 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-31",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "inferior fronto-occipital fasciculus",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0034753",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "3T diffusion tensor imaging with two-tensor tractography; SCID; SIPS",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "ea4df03f",
   "claim_text": "In an exploratory subgroup analysis of young adults with 22q11.2 deletion syndrome, individuals with overt psychotic disorder (n = 4) exhibit significantly higher right inferior fronto-occipital fasciculus fractional anisotropy (F(2,52) = 5.215, p = 0.009) and significantly lower radial diffusivity (F(2,52) = 5.790, p = 0.005) than those with prodromal psychosis (n = 10) or no psychosis (n = 43).",
@@ -43,5 +69,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Within the group of individuals with 22q11.2DS, our analysis of psychosis level, while exploratory, shows evidence of a possible biomarker for psychosis in that the right hemisphere IFOF FA was significantly increased, whereas right hemisphere IFOF RD was significantly decreased in individuals with overt psychosis, as compared to those with prodromal symptoms or no psychosis.",
-  "notes": "Exploratory MANOVA (Wilks' Lambda = 0.459, p = 0.005) with post-hoc Bonferroni-corrected comparisons; small overt psychosis subgroup (n = 4) warrants evidence_strength 2."
+  "notes": "Exploratory MANOVA (Wilks' Lambda = 0.459, p = 0.005) with post-hoc Bonferroni-corrected comparisons; small overt psychosis subgroup (n = 4) warrants evidence_strength 2. Grounded 2026-12-31 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: claim-only (semantic_triple: null per DESIGN.md A7 — exploratory within-22q11.2DS psychosis subgroup comparison of DTI metrics). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005485 (psychotic disorder), HP:0000709 (Psychosis), HP:0002500 (Abnormal cerebral white matter morphology); context NCBITaxon:9606, UBERON:0034753 (inferior occipitofrontal fasciculus), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }

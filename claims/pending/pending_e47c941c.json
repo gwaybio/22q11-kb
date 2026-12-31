@@ -8,7 +8,23 @@
   "source_date": "2017-02-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,22 +35,27 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-31",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "inferior fronto-occipital fasciculus",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0034753",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "3T diffusion tensor imaging with two-tensor tractography; Structured Interview for Prodromal Syndromes",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "e47c941c",
   "claim_text": "Among young adults with 22q11.2 deletion syndrome (n = 57), negative prodromal or overt psychosis symptoms on the Structured Interview for Prodromal Syndromes are significantly associated with right inferior fronto-occipital fasciculus radial diffusivity (z = -8.25, p < 0.0001) and fractional anisotropy (z = 7.50, p < 0.0001) in Bonferroni-corrected zero-inflated Poisson regression.",
@@ -43,5 +64,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Results indicated that, after Bonferroni correction, several DTI metrics were significantly associated with positive symptoms of prodromal/overt psychosis, including left IFOF FA (z = −3.41, p = .001) and right ILF RD (z = −4.86, p < .0001). DTI metrics that were significantly associated with negative symptoms of prodromal/overt psychosis (after Bonferroni correction) included the right IFOF RD (z = −8.25; p < .0001) and the right IFOF FA (z = 7.50, p < .0001).",
-  "notes": "ZIP regression predicting SIPS negative symptoms (SIPS NS)."
+  "notes": "ZIP regression predicting SIPS negative symptoms (SIPS NS). Grounded 2026-12-31 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: claim-only (semantic_triple: null per DESIGN.md A7 — within-22q11.2DS regression of SIPS negative psychosis symptoms on DTI metrics). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002500 (Abnormal cerebral white matter morphology), HP:0000709 (Psychosis); context NCBITaxon:9606, UBERON:0034753 (inferior occipitofrontal fasciculus), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }
