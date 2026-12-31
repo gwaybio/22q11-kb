@@ -106,3 +106,4 @@
 | Courtay 1994 | 7906515 | 12 | 2026-12-30 | cf86d7dc, a41b8f82, a86e31ba, 41fbebc0, 09a7a964, 4bb87a4e, 0bcacb56, a0251f5e, 17bb6586, e28788ef, ceb767ef, b4e66704 |
 | Kwan A et al. (2014) JAMA | 25138334 | 2 | 2026-12-30 | pending_9a40bcd3, pending_cc16c1c6 |
 | Clements 2017 | 29090080 | 9 | 2026-12-30 | efa52241, f298b70a, e94234f2, 63668700, b955f424, 574694fc, fe4d46d6, 7ac41487, e2c5dbd8 |
+| Heisterkamp 1991 | 1676842 | 4 | 2026-12-30 | 086a553a, 45aed8b7, c09794b0, 66b85344 |
