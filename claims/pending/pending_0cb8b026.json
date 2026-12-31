@@ -9,7 +9,13 @@
   "source_date": "2013-01-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,16 +26,22 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "multiplex ligation-dependent probe amplification (MLPA)",
   "pending_id": "0cb8b026",
   "claim_text": "In 55 clinically suspected Chinese velocardiofacial syndrome patients analyzed by MLPA, 80.0% (44/55) had 22q11.2 CNVs, including 78.2% (43/55) with heterozygous 22q11.2 deletions—93.0% (40/43) typical 3-Mb LCR A-D deletions, 7.0% (3/43) proximal 1.5-Mb LCR A-B deletions, and no atypical deletions.",
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "source_quote": "Of the 55 patients, 44 (80.0%) were confirmed with CNVs on 22q11.2 by MLPA analysis. Among them, 43 cases (78.2%) showed 22q11.2 heterozygous deletion, of whom 40 (93.0%) exhibited typical 3-Mb deletion with breakpoints between LCR A and D, while 3 (7.0%) displayed proximal 1.5-Mb deletion between LCR A and B; no case was found with atypical deletion on 22q11.2.",
-  "notes": "Tested in triplicate with SALSA MLPA KIT P250-B1 DiGeorge alongside 100 normal controls (0/100 controls had CNVs); 1/55 (1.8%) had a 3-Mb 22q11.2 duplication and 11/55 had no abnormality detected by the kit."
+  "notes": "Tested in triplicate with SALSA MLPA KIT P250-B1 DiGeorge alongside 100 normal controls (0/100 controls had CNVs); 1/55 (1.8%) had a 3-Mb 22q11.2 duplication and 11/55 had no abnormality detected by the kit. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer): claim-only (cohort CNV/deletion-size diagnostic yield); MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606."
 }
