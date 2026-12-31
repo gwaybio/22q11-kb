@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "6ab396d7",
+  "claim_id": "C11414",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Among investigated school-age children with chromosome 22q11 microdeletion in a 210-case British retrospective cohort, 42% had hypocalcaemia.",
+  "claim_text": "Among investigated school-age children with chromosome 22q11 microdeletion in a 210-case British retrospective cohort, 25% had abnormal findings on renal ultrasound.",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
@@ -13,7 +13,7 @@
   "source_date": "2003-06-01",
   "source_tier": "primary",
   "source_quote": "The yield of investigations remained high throughout all age groups with 42% of school age children shown to have hypocalcaemia and 25% abnormal findings on renal ultrasound.",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
@@ -22,7 +22,7 @@
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0002901",
+      "identifier": "HP:0000077",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -33,8 +33,8 @@
     "subject": "22q11.2 deletion syndrome",
     "subject_id": "MONDO:0018923",
     "predicate": "HAS_PHENOTYPE",
-    "object": "Hypocalcemia",
-    "object_id": "HP:0002901",
+    "object": "Abnormality of the kidney",
+    "object_id": "HP:0000077",
     "result_polarity": "positive"
   },
   "bel_notation": null,
@@ -42,8 +42,10 @@
   "knowledge_level": "observation",
   "organism": "human",
   "organism_id": "NCBITaxon:9606",
-  "assay": "serum calcium measurement",
-  "notes": "Full text unavailable, extracted from abstract. PMC1763124 has no XML full text and PDF download is behind an anti-bot challenge; evidence strength capped at 3. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome) -> HAS_PHENOTYPE -> HP:0002901 (Hypocalcemia), NCBITaxon:9606 (Homo sapiens); assay_id left null (no exact OBI term for serum calcium measurement). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
+  "tissue": "kidney",
+  "tissue_id": "UBERON:0002113",
+  "assay": "renal ultrasound scan",
+  "notes": "Full text unavailable, extracted from abstract. PMC1763124 has no XML full text and PDF download is behind an anti-bot challenge; evidence strength capped at 3. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome) -> HAS_PHENOTYPE -> HP:0000077 (Abnormality of the kidney), NCBITaxon:9606 (Homo sapiens), UBERON:0002113 (kidney); assay_id left null (no specific OBI term for renal ultrasound scan). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
   "curation_history": [
     {
       "event": "extracted",
@@ -54,6 +56,11 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ]
 }
