@@ -8,7 +8,23 @@
   "source_date": "2012-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002536",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,16 +35,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002021",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +64,5 @@
   "tissue": "occipital lobe",
   "assay": "Longitudinal 1.5 T structural MRI gyrification index (GI) and Scale of Prodromal Symptoms (SOPS)",
   "source_quote": "SOPS Positive Symptom score correlated significantly with GI scores in right temporal (p= 0.040), left frontal (p= 0.041), and left occipital (p= 0.002) lobes, while SOPS total scores correlated with right frontal (p= 0.008), right parietal (p= 0.007) and both occipital GI scores (right occipital region: p= 0.006, left occipital region: p= 0.018). When Bonferroni - corrected for multiple comparisons, the negative association between SOPS Positive symptoms and left occipital GI persisted.",
-  "notes": "Zero-inflated Poisson (ZIP) regression of GI change score (T2 - T1) against SOPS Positive symptom score in n = 57 VCFS participants (Table 4; Bonferroni threshold p < 0.006). Nominal uncorrected negative associations with SOPS Positive score were also observed in right temporal (Z = -2.05, p = 0.040) and left frontal (Z = -2.05, p = 0.041) lobes, but neither survived Bonferroni correction."
+  "notes": "Zero-inflated Poisson (ZIP) regression of GI change score (T2 - T1) against SOPS Positive symptom score in n = 57 VCFS participants (Table 4; Bonferroni threshold p < 0.006). Nominal uncorrected negative associations with SOPS Positive score were also observed in right temporal (Z = -2.05, p = 0.040) and left frontal (Z = -2.05, p = 0.041) lobes, but neither survived Bonferroni correction. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and khepri lookup-ids; RTX-KG2 check N/A. Claim-only (semantic_triple: null per DESIGN.md A7): within-cohort quantitative correlation between longitudinal lobar GI change and SOPS positive prodromal psychosis scores. Entities: MONDO:0018923, HP:0002536 (Abnormal cortical gyration), HP:0000709 (Psychosis); context: NCBITaxon:9606, UBERON:0002021 (occipital lobe); composite MRI+SOPS assay_id left null."
 }

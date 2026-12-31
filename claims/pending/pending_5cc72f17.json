@@ -8,31 +8,54 @@
   "source_date": "2012-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002536",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cortical gyration",
+    "object_id": "HP:0002536",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0016525",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "5cc72f17",
   "claim_text": "Youth with 22q11.2 deletion syndrome (n = 91 at baseline; n = 58 at 3-year follow-up) have significantly reduced bilateral frontal lobe gyrification index compared with unaffected siblings (n = 29/21) and community controls (n = 54/18) at both baseline (right F = 7.57, p = 0.0001; left F = 10.83, p < 0.0001) and 3-year follow-up (right F = 6.34, p = 0.0006; left F = 9.11, p < 0.0001).",
@@ -43,5 +66,5 @@
   "tissue": "frontal lobe",
   "assay": "1.5 T structural MRI with 3D Talairach lobar parcellation and semi-automated gyrification index (GI) calculation",
   "source_quote": "Individuals with VCFS had lower gyrification indices relative to age and sex-matched siblings and community controls in frontal and parietal (but not temporal) lobes. This pattern of lower baseline GI among individuals with VCFS was also noted in the same regions during the follow-up visit 3 years later.",
-  "notes": "Cross-sectional MANCOVA controlling for age and gender (Bonferroni threshold p < 0.006; Table 2 and Table 3). Baseline (ages 6-15 years): R frontal VCFS 3.09 (0.36) vs siblings 3.26 (0.34) and controls 3.28 (0.39); L frontal VCFS 3.07 (0.41) vs siblings 3.21 (0.41) and controls 3.30 (0.35). 3-year follow-up: R frontal VCFS 2.81 (0.35) vs siblings 3.04 (0.31) and controls 3.09 (0.34); L frontal VCFS 2.82 (0.38) vs siblings 3.08 (0.35) and controls 3.04 (0.31). Cohort overlaps with Kates et al. (2011) (PMID:21195387, PMID:21334567)."
+  "notes": "Cross-sectional MANCOVA controlling for age and gender (Bonferroni threshold p < 0.006; Table 2 and Table 3). Baseline (ages 6-15 years): R frontal VCFS 3.09 (0.36) vs siblings 3.26 (0.34) and controls 3.28 (0.39); L frontal VCFS 3.07 (0.41) vs siblings 3.21 (0.41) and controls 3.30 (0.35). 3-year follow-up: R frontal VCFS 2.81 (0.35) vs siblings 3.04 (0.31) and controls 3.09 (0.34); L frontal VCFS 2.82 (0.38) vs siblings 3.08 (0.35) and controls 3.04 (0.31). Cohort overlaps with Kates et al. (2011) (PMID:21195387, PMID:21334567). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and khepri lookup-ids; RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Triple: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002536 (Abnormal cortical gyration); context: NCBITaxon:9606, UBERON:0016525 (frontal lobe), OBI:0002985 (magnetic resonance imaging assay)."
 }

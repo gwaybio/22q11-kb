@@ -8,7 +8,18 @@
   "source_date": "2012-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002536",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,20 +30,25 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001871",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "d381cce6",
   "claim_text": "Bilateral temporal lobe gyrification index does not differ significantly between youth with 22q11.2 deletion syndrome (n = 91 at baseline; n = 58 at follow-up), unaffected siblings, and community controls at either baseline (right p = 0.2215; left p = 0.3843) or 3-year follow-up (right p = 0.1946; left p = 0.3826).",
@@ -43,5 +59,5 @@
   "tissue": "temporal lobe",
   "assay": "1.5 T structural MRI with 3D Talairach lobar parcellation and semi-automated gyrification index (GI) calculation",
   "source_quote": "Individuals with VCFS had lower gyrification indices relative to age and sex-matched siblings and community controls in frontal and parietal (but not temporal) lobes. This pattern of lower baseline GI among individuals with VCFS was also noted in the same regions during the follow-up visit 3 years later.",
-  "notes": "Cross-sectional MANCOVA controlling for age and gender (Table 3): R temporal T1 F = 1.48 (p = 0.2215), T2 F = 1.60 (p = 0.1946); L temporal T1 F = 1.02 (p = 0.3843), T2 F = 1.03 (p = 0.3826). Occipital lobe GI also did not differ significantly after Bonferroni correction (p < 0.006): R occipital T1 p = 0.0839, T2 p = 0.3499; L occipital T1 p = 0.0354, T2 p = 0.4796."
+  "notes": "Cross-sectional MANCOVA controlling for age and gender (Table 3): R temporal T1 F = 1.48 (p = 0.2215), T2 F = 1.60 (p = 0.1946); L temporal T1 F = 1.02 (p = 0.3843), T2 F = 1.03 (p = 0.3826). Occipital lobe GI also did not differ significantly after Bonferroni correction (p < 0.006): R occipital T1 p = 0.0839, T2 p = 0.3499; L occipital T1 p = 0.0354, T2 p = 0.4796. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and khepri lookup-ids; RTX-KG2 check N/A. Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding restricted to temporal lobe gyrification (HP:0002536 lacks lobar granularity). Entities: MONDO:0018923, HP:0002536; context: NCBITaxon:9606, UBERON:0001871 (temporal lobe), OBI:0002985 (magnetic resonance imaging assay)."
 }
