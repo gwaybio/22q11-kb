@@ -13,8 +13,24 @@
   "source_date": "2022-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Comparison of 22q11DS schizophrenia subgroup (n = 21 Purdue) vs no psychotic illness subgroup (n = 49 Purdue); Table 2 mean 15.70 vs 27.69, t-test p = 0.0002.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007010",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Comparison of 22q11DS schizophrenia subgroup (n = 21 Purdue) vs no psychotic illness subgroup (n = 49 Purdue); Table 2 mean 15.70 vs 27.69, t-test p = 0.0002. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), HP:0007010 (Poor fine motor coordination); context NCBITaxon:9606 (Homo sapiens), assay (Purdue Pegboard Test) left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): subgroup comparison of continuous motor dexterity outcomes within 22q11.2DS. RTX-KG2 check unavailable (literature.rtx_kg2 absent; ARAX TRAPI v1.4 returned 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -28,10 +44,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
-  "assay": "Purdue Pegboard Test (PPT)"
+  "assay": "Purdue Pegboard Test (PPT)",
+  "organism_id": "NCBITaxon:9606"
 }

@@ -13,8 +13,24 @@
   "source_date": "2022-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Table 1 within-family intraclass correlation coefficients: FSIQ ICC = 0.549 (n = 77 families, p = 9.9e-8), VIQ ICC = 0.496 (n = 77, p = 1.9e-6), PIQ ICC = 0.500 (n = 78, p = 1.3e-6).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Table 1 within-family intraclass correlation coefficients: FSIQ ICC = 0.549 (n = 77 families, p = 9.9e-8), VIQ ICC = 0.496 (n = 77, p = 1.9e-6), PIQ ICC = 0.500 (n = 78, p = 1.3e-6). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), HP:0100543 (Cognitive impairment); context NCBITaxon:9606 (Homo sapiens), assay (WASI-II) left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): within-family proband-parent intraclass correlation on continuous IQ measures. RTX-KG2 check unavailable (literature.rtx_kg2 absent; ARAX TRAPI v1.4 returned 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -28,10 +44,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
-  "assay": "Wechsler Abbreviated Scale of Intelligence, second edition (WASI-II)"
+  "assay": "Wechsler Abbreviated Scale of Intelligence, second edition (WASI-II)",
+  "organism_id": "NCBITaxon:9606"
 }
