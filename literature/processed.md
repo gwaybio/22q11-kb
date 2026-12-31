@@ -367,3 +367,4 @@
 | Indrieri 2019 | 30979712 | 0 | 2026-12-30 | 0 claims |
 | Poirsier 2016 | 26508576 | 14 | 2026-12-30 | b911cbd1,e1163514,f30fd663,41f80cc0,434e55b9,6e7d3646,4379439b,aa7f2c7e,2ba5c0b0,3549fced,a0430d46,74191ff5,f995926f,9bb1a653 |
 | Simon TJ et al. (2005) Cortex | 15714897 | 12 | 2026-12-30 | pending_9d6bca6c, pending_7f0043a7, pending_951ef55e, pending_b9081efb, pending_3bfc4aa6, pending_10aa1279, pending_bcc61bd5, pending_bdd1d028, pending_6734427c, pending_35d4af87, pending_2c9eda86, pending_4233a0c0 |
+| Sprecher 2005 | 15968592 | 13 | 2026-12-30 | 046a9bd4,6324452b,37a3338b,e944a53b,fef11af7,a6959ba9,48d57a54,8d6950d4,6cd7ea0b,f932c02b,4b2a9482,8c678297,701e77af |
