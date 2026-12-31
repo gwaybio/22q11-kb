@@ -8,9 +8,27 @@
   "source_date": "2011-10-05",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of visual evoked potentials",
+    "object_id": "HP:0000649",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000649",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -18,23 +36,28 @@
   "knowledge_level": "statistical_association",
   "evidence_type": "ECO:0000180",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "visual cortex",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000411",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002186",
   "variant": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "51e3a3c5",
@@ -43,5 +66,5 @@
   "evidence_strength": 3,
   "source_quote": "Ratio values of texture negativity/C1 amplitudes were significantly different between the 22q11DS group (0.65, SE .37) and the control group (1.9, SE .24; F(1,146) = 6.1, p<.05).",
   "assay": "Event-Related Potentials (ERPs) during a texture segregation task (texture negativity/C1 amplitude ratio)",
-  "notes": "Case-control ERP study (n=58 22q11.2DS vs n=100 age-matched controls). Texture negativity/C1 ratio: 22q11DS 0.65 (SE 0.37) vs controls 1.9 (SE 0.24), F(1,146)=6.1, p<0.05."
+  "notes": "Case-control ERP study (n=58 22q11.2DS vs n=100 age-matched controls). Texture negativity/C1 ratio: 22q11DS 0.65 (SE 0.37) vs controls 1.9 (SE 0.24), F(1,146)=6.1, p<0.05. Grounded 2026-12-30 via SRI Name Resolver (taxon NCBITaxon:9606) + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000649 (Abnormality of visual evoked potentials), NCBITaxon:9606 (Homo sapiens), UBERON:0000411 (visual cortex), OBI:0002186 (electroencephalography); RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

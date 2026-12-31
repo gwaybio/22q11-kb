@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005258",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000649",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -18,13 +34,13 @@
   "knowledge_level": "statistical_association",
   "evidence_type": "ECO:0000180",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "visual cortex",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000411",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -35,6 +51,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "08ef57b3",
@@ -43,5 +64,5 @@
   "evidence_strength": 2,
   "source_quote": "Within the 22q11DS group, those individuals diagnosed with ASD showed significantly lower ratio values (0.45, SE .17) than individuals without ASD (1.0, SE .18), (F(1,51) = 5.6, p = 0.022).",
   "assay": "Event-Related Potentials (ERPs) during a texture segregation task (texture negativity/C1 amplitude ratio); ADI-R and DSM-IV psychiatric diagnosis",
-  "notes": "Within-group subgroup comparison among 58 children with 22q11.2DS (30 with ASD vs 28 without ASD): F(1,51)=5.6, p=0.022 (ASD: 0.45, SE 0.17; non-ASD: 1.0, SE 0.18). No significant difference in feedback/feedforward ratio was found between 22q11DS children with psychosis (n=7) vs without psychosis (n=51)."
+  "notes": "Within-group subgroup comparison among 58 children with 22q11.2DS (30 with ASD vs 28 without ASD): F(1,51)=5.6, p=0.022 (ASD: 0.45, SE 0.17; non-ASD: 1.0, SE 0.18). No significant difference in feedback/feedforward ratio was found between 22q11DS children with psychosis (n=7) vs without psychosis (n=51). Grounded 2026-12-30 via SRI Name Resolver (taxon NCBITaxon:9606) + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005258 (autism spectrum disorder), HP:0000649 (Abnormality of visual evoked potentials), NCBITaxon:9606 (Homo sapiens), UBERON:0000411 (visual cortex); composite ERP + psychiatric diagnosis assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): within-22q11.2DS subgroup comparison (22q11.2DS+ASD vs 22q11.2DS-ASD) on a quantitative ERP ratio; RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

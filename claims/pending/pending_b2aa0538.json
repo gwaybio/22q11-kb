@@ -8,9 +8,27 @@
   "source_date": "2011-10-05",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of visual evoked potentials",
+    "object_id": "HP:0000649",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000649",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -18,23 +36,28 @@
   "knowledge_level": "statistical_association",
   "evidence_type": "ECO:0000180",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "visual cortex",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000411",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002186",
   "variant": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "b2aa0538",
@@ -43,5 +66,5 @@
   "evidence_strength": 3,
   "source_quote": "Similarly for C1 latencies, a Group main effect (F(1,152) = 8.3, p<.01) showed longer C1 latencies in the 22q11DS group (77 ms, SE 1.3) than in the control group (71 ms, SE .83), also corrected for TIQ.",
   "assay": "Event-Related Potentials (ERPs) during a texture segregation task (occipital electrodes O1, Oz, O2; 60-90 ms)",
-  "notes": "Case-control ERP study (n=58 22q11.2DS vs n=100 age-matched controls). Group main effect F(1,152)=8.3, p<0.01, corrected for TIQ (22q11DS: 77 ms, SE 1.3; controls: 71 ms, SE 0.83). No significant C1 latency differences were observed within 22q11DS by ASD or psychosis diagnosis."
+  "notes": "Case-control ERP study (n=58 22q11.2DS vs n=100 age-matched controls). Group main effect F(1,152)=8.3, p<0.01, corrected for TIQ (22q11DS: 77 ms, SE 1.3; controls: 71 ms, SE 0.83). No significant C1 latency differences were observed within 22q11DS by ASD or psychosis diagnosis. Grounded 2026-12-30 via SRI Name Resolver (taxon NCBITaxon:9606) + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000649 (Abnormality of visual evoked potentials), NCBITaxon:9606 (Homo sapiens), UBERON:0000411 (visual cortex), OBI:0002186 (electroencephalography); RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

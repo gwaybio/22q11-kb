@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000649",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17203",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -18,13 +39,13 @@
   "knowledge_level": "statistical_association",
   "evidence_type": "ECO:0000180",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "visual cortex",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000411",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -35,6 +56,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "bdac747f",
@@ -43,5 +69,5 @@
   "evidence_strength": 2,
   "source_quote": "Our analysis clearly demonstrated a significant effect of COMT 158 X proline level on this ratio, when corrected for TIQ (F(1,44) = 5.4, p = 0.024). A high proline level was associated with a significantly decreased feedback/feedforward ratio in the COMT met group (F(1,28) = 4.9, p = 0.036), but not in the COMT val group (F(1,16) = 0.01, p = 0.97, see Figure 3).",
   "assay": "Event-Related Potentials (ERPs) during a texture segregation task; TaqMan COMT158 genotyping; automated ion exchange chromatography for plasma proline",
-  "notes": "Negative result within the COMT158 x plasma proline analysis (overall interaction F(1,44)=5.4, p=0.024, TIQ-corrected): among hemizygous COMT val carriers with 22q11.2DS, high vs low plasma proline (split at 257 µM median) showed no effect on texture negativity/C1 feedback/feedforward ratio (F(1,16)=0.01, p=0.97). Grounder should consider result_polarity: negative."
+  "notes": "Negative result within the COMT158 x plasma proline analysis (overall interaction F(1,44)=5.4, p=0.024, TIQ-corrected): among hemizygous COMT val carriers with 22q11.2DS, high vs low plasma proline (split at 257 µM median) showed no effect on texture negativity/C1 feedback/feedforward ratio (F(1,16)=0.01, p=0.97). Grounder should consider result_polarity: negative. Grounded 2026-12-30 via SRI Name Resolver (taxon NCBITaxon:9606) + SRI Node Normalizer (khepri.core.batch_ground): NCBIGene:1312 (COMT), HP:0000649 (Abnormality of visual evoked potentials), MONDO:0018923 (22q11.2 deletion syndrome), CHEBI:17203 (Proline), NCBITaxon:9606 (Homo sapiens), UBERON:0000411 (visual cortex); multi-modality composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): allele-specific null statistical finding for COMT158 val carriers where only gene-level CURIE NCBIGene:1312 exists (a negative triple on NCBIGene:1312 -> HP:0000649 would falsely oppose pending_1f55fcc0 from the same genotype-by-proline interaction); RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
