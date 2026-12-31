@@ -8,7 +8,23 @@
   "source_date": "2012-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:93197",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:399188",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0048384",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +53,8 @@
   "tissue": "whole embryo",
   "assay": "quantitative real-time RT-PCR (QPCR)",
   "source_quote": "Time course experiments resolved this seemingly contradictory effect; the RAR-selective agonist TTNPB induced expression of Tbx1 prior to the late neurula (stage 18), but Tbx1 levels were downregulated at subsequent time points (Fig. 3A).",
-  "notes": "Fig. 3A; QPCR normalized to histone H4, Mann-Whitney test (P < 0.05). Resolves apparent discrepancy with prior late-stage studies reporting RA repression of Tbx1."
+  "notes": "Fig. 3A; QPCR normalized to histone H4, Mann-Whitney test (P < 0.05). Resolves apparent discrepancy with prior late-stage studies reporting RA repression of Tbx1. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (khepri batch-ground) and EBI OLS4 (NCBITaxon, UBERON, OBI): CHEBI:93197 (TTNPB), NCBIGene:399188 (X. laevis tbx1.S; .L homeolog NCBIGene:735223), GO:0048384 (retinoic acid receptor signaling pathway). Claim-only (semantic_triple: null, DESIGN.md A7): biphasic stage-dependent mRNA expression regulation (induction before stage 18, downregulation after stage 18). RTX-KG2 check N/A (claim-only).",
+  "organism_id": "NCBITaxon:8355",
+  "tissue_id": "UBERON:0000922",
+  "assay_id": "OBI:0000911"
 }
