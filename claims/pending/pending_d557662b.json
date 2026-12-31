@@ -9,7 +9,13 @@
   "source_date": "2019-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +26,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,7 +40,8 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Bionano Nt.BspQI optical mapping and fiber FISH",
   "source_quote": "For minimal configurations anchored upstream of LCR22A (Fig. 3A), the most common duplicon to follow the initial cluster of SD22-1, SD22-2, and flanking SD22-6 copies was an inverted copy of SD22-4 (Fig. 3A, configuration B), which accounted for 111/196 (57%) and 25/44 (57%) of the observed configurations in this group, in optical map and fiber FISH data sets, respectively. The next most common configuration was a copy of SD22-4 in the direct orientation (Fig. 3A, configuration A), which accounted for 66/196 (34%) of the observed configurations in the optical map data and 14/44 (32%) in the fiber FISH data.",
-  "notes": "Bionano optical mapping cohort: 154 phenotypically normal individuals from 26 populations across five superpopulations (AFR, AMR, EAS, EUR, SAS). Neither hg19 nor hg38 represents the major proximal LCR22A allele."
+  "notes": "Bionano optical mapping cohort: 154 phenotypically normal individuals from 26 populations across five superpopulations (AFR, AMR, EAS, EUR, SAS). Neither hg19 nor hg38 represents the major proximal LCR22A allele. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome, project anchor for LCR22A); context NCBITaxon:9606 (Homo sapiens); composite optical mapping + fiber FISH assay left ungrounded (assay_id null). Claim-only (semantic_triple: null, DESIGN.md A7): population structural allele frequency observation in LCR22A has no applicable predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }

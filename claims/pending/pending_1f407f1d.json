@@ -9,7 +9,28 @@
   "source_date": "2019-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5625",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:26220",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8214",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +41,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,8 +55,10 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "EBV-transformed lymphoblastoid cell line",
+  "cell_type_id": "CL:0017005",
   "assay": "fiber FISH and Bionano DLS optical mapping",
   "source_quote": "In all individuals, one copy of SD22-4 was present in LCR22D in a direct orientation (Supplemental Fig. S7), whereas it is found in variable copy numbers and orientations in LCR22A. In all seven rearranged alleles, SD22-5 was deleted, thereby generating hemizygosity for PRODH, DGCR5, and DGCR6.",
-  "notes": "Consistent with NAHR occurring within the 160-kb SD22-4/SD22-6 module upstream of SD22-5 in LCR22A and within LCR22D."
+  "notes": "Consistent with NAHR occurring within the 160-kb SD22-4/SD22-6 module upstream of SD22-5 in LCR22A and within LCR22D. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, taxon NCBITaxon:9606), HGNC REST API, and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:5625 (PRODH, HGNC:9453), NCBIGene:26220 (DGCR5, HGNC:16757), NCBIGene:8214 (DGCR6, HGNC:2846); context NCBITaxon:9606 (Homo sapiens), CL:0017005 (lymphoblast); composite fiber FISH + optical mapping assay left ungrounded (assay_id null). Claim-only (semantic_triple: null, DESIGN.md A7): multi-gene hemizygosity consequence of SD22-5 deletion across three genes in LCR22A-D 22q11.2DS probands; RTX-KG2 triple check N/A."
 }

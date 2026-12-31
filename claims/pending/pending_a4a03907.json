@@ -9,7 +9,18 @@
   "source_date": "2019-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:26080",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +31,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,7 +45,9 @@
   "evidence_type": "ECO:0007672",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "in silico hg38 reference sequence alignment",
+  "assay_id": "OBI:0002567",
   "source_quote": "The SD22-6 hg38 sequence contains paralogs of a lincRNA with sequence similarity to FAM230C. Each of these paralogs contains copies of the translocation breakpoint type A (TBTA, AB261997.1), which consists of an unstable palindromic AT-rich repeat (PATRR).",
-  "notes": "SD22-6 corresponds to a ~31 kb repeat present five times in hg38 LCR22A with >=97% sequence similarity, flanking every copy of SD22-2, -3, -4, and -5 in assembled alleles."
+  "notes": "SD22-6 corresponds to a ~31 kb repeat present five times in hg38 LCR22A with >=97% sequence similarity, flanking every copy of SD22-2, -3, -4, and -5 in assembled alleles. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, taxon NCBITaxon:9606), HGNC REST API, and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome, project anchor for LCR22A), NCBIGene:26080 (FAM230C, HGNC:24482); context NCBITaxon:9606 (Homo sapiens), OBI:0002567 (sequence alignment). Claim-only (semantic_triple: null, DESIGN.md A7): genomic repeat and lincRNA paralog sequence composition of SD22-6 has no applicable predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }

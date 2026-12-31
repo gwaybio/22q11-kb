@@ -9,7 +9,13 @@
   "source_date": "2019-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +26,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,8 +40,10 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "EBV-transformed lymphoblastoid cell line",
+  "cell_type_id": "CL:0017005",
   "assay": "fiber FISH",
   "source_quote": "Assembly of a second individual with an LCR22A-B deletion supports this breakpoint location distally in the fragment of duplicon SD22-6 (Supplemental Fig. S13). Thus, we have further refined the LCR22A-D deletion breakpoints in multiple 22q11DS patients within a 160-kb duplicon containing SD22-4 and SD22-6, and LCR22A-B deletion breakpoints within SD22-6, which contains the highly recombinogenic palindromic AT-rich repeats (PATRRs).",
-  "notes": "Strength 2 (preliminary) because n=2 probands with LCR22A-B deletions (Family 7 plus one additional individual in Supplemental Fig. S13)."
+  "notes": "Strength 2 (preliminary) because n=2 probands with LCR22A-B deletions (Family 7 plus one additional individual in Supplemental Fig. S13). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome); context NCBITaxon:9606 (Homo sapiens), CL:0017005 (lymphoblast); fiber FISH lacks an exact OBI term (assay_id left null). Claim-only (semantic_triple: null, DESIGN.md A7): LCR22A-LCR22B NAHR deletion breakpoint localization to duplicon SD22-6 has no applicable predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }
