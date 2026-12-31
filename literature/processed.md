@@ -211,3 +211,4 @@
 | Goldmuntz 1993 | 7901419 | 6 | 2026-12-30 | 2e0123a7, 959e3978, 84c4ac97, e13c9155, c4ee0643, 90d22090 |
 | Widdershoven 2013 | 23121717 | 4 | 2026-12-30 | 8be1d8c8, 31fbb0ef, 7a5fe17b, 832ce10a |
 | Blagojevic 2021 | 34404688 | 9 | 2026-12-30 | ba67b495, b93d5c42, 4283749d, 499d77de, e02884e4, acae3bc7, 496cb159, 3c51f048, b8e7fc4c |
+| Van L et al. (2020) EClinicalMedicine | 33089125 | 8 | 2026-12-30 | pending_d6a4ffa1, pending_ba6e4aa9, pending_92ff28ea, pending_4aa44a4b, pending_f6617a83, pending_46631915, pending_da0e4be0, pending_1af2410b |
