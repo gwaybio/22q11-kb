@@ -13,7 +13,18 @@
   "source_tier": "primary",
   "source_quote": "All eight of the translocations were found to be of paternal origin. The difference in paternal origin was significant (Fisher's exact test, P=0.00016).",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006310",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "supporting_dois": [],
@@ -24,11 +35,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "translocation-specific PCR, Sanger sequencing, and nested PCR genotyping",
-  "notes": "Extracted from PMC2987363 full text (Results). Eight de novo t(11;22)(q23;q11) families (families 1-8; family 1 previously reported in Macville et al. 2006, families 4 and 8 in Kurahashi et al. 2000; paternal DNA unavailable for family 5 but maternal exclusion confirmed paternal origin)."
+  "notes": "Extracted from PMC2987363 full text (Results). Eight de novo t(11;22)(q23;q11) families (families 1-8; family 1 previously reported in Macville et al. 2006, families 4 and 8 in Kurahashi et al. 2000; paternal DNA unavailable for family 5 but maternal exclusion confirmed paternal origin). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO, GO): HP:0031411 (Abnormal chromosome morphology; de novo constitutional t(11;22)(q23;q11) translocation), GO:0006310 (DNA recombination), NCBITaxon:9606 (Homo sapiens); composite PCR/Sanger/nested-PCR assay lacks a single exact OBI term (assay_id left null). PATRR11 and PATRR22 are non-coding palindromic AT-rich repeats with no canonical NCBIGene CURIEs. Claim-only (semantic_triple: null per DESIGN.md A7): parent-of-origin statistical association for t(11;22) translocation has no matching predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }

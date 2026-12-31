@@ -13,7 +13,18 @@
   "source_tier": "primary",
   "source_quote": "The break points of the eight families were within both the PATRRs but not identical to each other.",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006310",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "supporting_dois": [],
@@ -24,11 +35,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "translocation-specific PCR and Sanger sequencing",
-  "notes": "Extracted from PMC2987363 full text (Results). Direct sequencing of translocation-specific PCR products across all eight de novo t(11;22) families."
+  "notes": "Extracted from PMC2987363 full text (Results). Direct sequencing of translocation-specific PCR products across all eight de novo t(11;22) families. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO, GO): HP:0031411 (Abnormal chromosome morphology; de novo constitutional t(11;22)(q23;q11) translocation), GO:0006310 (DNA recombination), NCBITaxon:9606 (Homo sapiens); composite PCR+Sanger assay lacks a single exact OBI term (assay_id left null). PATRR11 and PATRR22 are non-coding palindromic AT-rich repeats with no canonical NCBIGene CURIEs. Claim-only (semantic_triple: null per DESIGN.md A7): translocation breakpoint localization and sequence heterogeneity observation within PATRR11/PATRR22 has no matching predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }

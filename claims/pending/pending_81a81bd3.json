@@ -13,7 +13,18 @@
   "source_tier": "primary",
   "source_quote": "The PATRR22 on the der(11) of the translocation carrier corresponded with one of the PATRR22s of the father but with neither of the mother. The PATRR22 on the normal chromosome 22 of the carrier harbored a small deletion at the center of the PATRR22. The mother, but not father, was also found to carry the deleted PATRR22, indicating that the translocated chromosomes are also of paternal origin (Figure 2 and Supplementary Table 3).",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006310",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "supporting_dois": [],
@@ -24,11 +35,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "PCR amplification, plasmid cloning, and Sanger sequencing",
-  "notes": "Extracted from PMC2987363 full text (Results, family 8). Single-family segregation observation demonstrating a maternally inherited central PATRR22 deletion on the non-translocated chromosome 22."
+  "notes": "Extracted from PMC2987363 full text (Results, family 8). Single-family segregation observation demonstrating a maternally inherited central PATRR22 deletion on the non-translocated chromosome 22. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO, GO): HP:0031411 (Abnormal chromosome morphology; de novo constitutional t(11;22)(q23;q11) translocation), GO:0006310 (DNA recombination), NCBITaxon:9606 (Homo sapiens); composite PCR/cloning/Sanger assay lacks a single exact OBI term (assay_id left null). PATRR22 is a non-coding palindromic AT-rich repeat with no canonical NCBIGene CURIE. Claim-only (semantic_triple: null per DESIGN.md A7): single-family allele segregation observation has no matching predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }
