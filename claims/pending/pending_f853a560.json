@@ -13,24 +13,65 @@
   "source_date": "2003-02-18",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19378",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002884",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006031",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004113",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Aldh1a2",
+    "subject_id": "NCBIGene:19378",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal pharyngeal arch morphology",
+    "object_id": "MP:0002884",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "Raldh2 hypomorph",
+  "genotype_id": null,
   "tissue": "posterior (third to sixth) branchial arches, aortic arches, and pharyngeal pouches",
+  "tissue_id": null,
   "source_quote": "Analysis of Raldh2 hypomorph embryos reveal selective defects of the posterior (third to sixth) branchial arches, including absence or hypoplasia of the corresponding aortic arches and pharyngeal pouches, and local down-regulation of RA-target genes.",
-  "notes": "Full text unavailable, extracted from abstract (PMC149907 XML restricted by publisher; PMC/Europe PMC web endpoints gated by bot challenges). Evidence strength capped at 3 per abstract-only rubric."
+  "notes": "Full text unavailable, extracted from abstract (PMC149907 XML restricted by publisher; PMC/Europe PMC web endpoints gated by bot challenges). Evidence strength capped at 3 per abstract-only rubric. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, NCBITaxon:10090) and OLS4: NCBIGene:19378 (Aldh1a2), MP:0002884 (abnormal pharyngeal arch morphology), MP:0006031 (abnormal pharyngeal pouch morphology), MP:0004113 (abnormal aortic arch morphology), MONDO:0018923 (22q11.2 deletion syndrome); context NCBITaxon:10090 (composite tissue spanning UBERON:0002539/UBERON:0001508/UBERON:0004117 and unverified MGI allele ID left null). RTX-KG2 TRAPI v1.4 returned HTTP 404."
 }
