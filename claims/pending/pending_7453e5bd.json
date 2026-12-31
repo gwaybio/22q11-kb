@@ -10,7 +10,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:37774",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:38541",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:36015",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:35246",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006914",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +45,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +63,7 @@
   "source_quote": "p62 aggregates accumulated in Syx17, usnp, and VAMP7 loss-of-function cells both in starved (Fig. 2, D–F and N) and well-fed larvae (Fig. S1, J–L and P), indicating impaired autophagic breakdown.",
   "tissue": "fat body",
   "assay": "p62 immunofluorescence microscopy in larval fat body clones",
-  "notes": "n = 10 per genotype (P < 0.001). Corroborated by Western blots showing increased p62 and lipidated Atg8a-II in starved Syx17 and VAMP7 mutant larvae (Fig. 2 G) and systemic Actin-Gal4 usnp RNAi larvae (Fig. S1 Q)."
+  "notes": "n = 10 per genotype (P < 0.001). Corroborated by Western blots showing increased p62 and lipidated Atg8a-II in starved Syx17 and VAMP7 mutant larvae (Fig. 2 G) and systemic Actin-Gal4 usnp RNAi larvae (Fig. S1 Q). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground), NCBI Gene, and EBI OLS4: NCBIGene:37774 (Drosophila Snap29/usnp), NCBIGene:38541 (Syx17), NCBIGene:36015 (Vamp7), NCBIGene:35246 (Drosophila ref(2)P/p62), GO:0006914 (autophagy); context NCBITaxon:7227, UBERON:0003917 (arthropod fat body). Claim-only (semantic_triple: null, DESIGN.md A7): multi-gene loss-of-function p62 cargo accumulation phenotype; RTX-KG2 triple check N/A.",
+  "organism_id": "NCBITaxon:7227",
+  "tissue_id": "UBERON:0003917"
 }

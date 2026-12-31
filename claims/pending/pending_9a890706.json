@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:37774",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:38541",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:36015",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0061909",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +58,7 @@
   "source_quote": "Ultrastructural analysis indeed revealed accumulation of double-membrane autophagosomes and impaired generation of autolysosomes in starved Syx17 mutant, usnp RNAi, and VAMP7 mutant fat body cells (Fig. 2, I–L and O).",
   "tissue": "fat body",
   "assay": "transmission electron microscopy",
-  "notes": "n = 4 animals per genotype (17-29 randomly taken 10,000x images per genotype, P < 0.001); usnp knockdown driven by collagen-Gal4 in L3 larvae."
+  "notes": "n = 4 animals per genotype (17-29 randomly taken 10,000x images per genotype, P < 0.001); usnp knockdown driven by collagen-Gal4 in L3 larvae. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4: NCBIGene:37774 (Drosophila Snap29/usnp), NCBIGene:38541 (Syx17), NCBIGene:36015 (Vamp7), GO:0061909 (autophagosome-lysosome fusion); context NCBITaxon:7227, UBERON:0003917 (arthropod fat body). Claim-only (semantic_triple: null, DESIGN.md A7): multi-gene loss-of-function ultrastructural autophagosome accumulation observation; RTX-KG2 triple check N/A.",
+  "organism_id": "NCBITaxon:7227",
+  "tissue_id": "UBERON:0003917"
 }

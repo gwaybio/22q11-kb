@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:38541",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:37774",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:36015",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0061909",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +58,7 @@
   "source_quote": "Finally, immuno-EM showed the presence of endogenous Syx17 in the outer membrane of autophagosomes (Fig. 4 F). Thus, Syx17 is recruited to autophagosomes to promote their fusion with late endosomes and lysosomes through its interactions with usnp and VAMP7.",
   "tissue": "fat body",
   "assay": "immunogold electron microscopy and immunofluorescence colocalization",
-  "notes": "Endogenous Syx17 colocalized with 30.5% (61/200) of endogenous Atg8a-positive autophagosomes and 43% (86/200) of GFP-Atg8a dots in starved fat body cells, but rarely with Atg5-positive phagophores (2.5%, 5/200), GFP-dLAMP late endosomes/lysosomes (6.8%, 16/236), or stalled Atg8a-positive phagophores in Atg2 mutants (2.8%, 9/322)."
+  "notes": "Endogenous Syx17 colocalized with 30.5% (61/200) of endogenous Atg8a-positive autophagosomes and 43% (86/200) of GFP-Atg8a dots in starved fat body cells, but rarely with Atg5-positive phagophores (2.5%, 5/200), GFP-dLAMP late endosomes/lysosomes (6.8%, 16/236), or stalled Atg8a-positive phagophores in Atg2 mutants (2.8%, 9/322). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4: NCBIGene:38541 (Drosophila Syx17), NCBIGene:37774 (Drosophila Snap29/usnp), NCBIGene:36015 (Drosophila Vamp7), GO:0061909 (autophagosome-lysosome fusion); context NCBITaxon:7227, UBERON:0003917 (arthropod fat body). Claim-only (semantic_triple: null, DESIGN.md A7): subcellular immuno-EM localization of endogenous Syx17 to autophagosome outer membrane; RTX-KG2 triple check N/A.",
+  "organism_id": "NCBITaxon:7227",
+  "tissue_id": "UBERON:0003917"
 }
