@@ -8,7 +8,13 @@
   "source_date": "2010-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:328572",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +25,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,8 +40,10 @@
   "evidence_type": "ECO:0007672",
   "knowledge_level": "observation",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "tissue": "embryonic day 11.5 heart",
+  "tissue_id": "UBERON:0000948",
   "assay": "30-way vertebrate sequence alignment conservation depth analysis",
   "source_quote": "Most (65%) predicted heart enhancers are detectably conserved only among placental mammals, whereas the majority (56%) of predicted forebrain enhancers are conserved between mammals and birds (Fig. 1a). Using the median divergence time of species with detectable conservation as an approximate measure of evolutionary conservation depth, predicted forebrain enhancers are almost three times as deeply conserved as predicted heart enhancers (310 million years and 105 million years, respectively, Fig. 1a).",
-  "notes": "Top 500 candidate distant-acting enhancers (>5 kb from TSS) per tissue analyzed using 100 bp peak-centered 30-way vertebrate alignments (Fig. 1a)."
+  "notes": "Top 500 candidate distant-acting enhancers (>5 kb from TSS) per tissue analyzed using 100 bp peak-centered 30-way vertebrate alignments (Fig. 1a). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090) and EBI OLS4 (UBERON): Ep300/p300 = NCBIGene:328572 (p300-bound candidate enhancers); context NCBITaxon:10090 (Mus musculus), UBERON:0000948 (heart), assay_id unset (no exact OBI term). Claim-only (semantic_triple: null) per DESIGN.md A7 (comparative evolutionary conservation depth observation); RTX-KG2 check N/A."
 }

@@ -8,7 +8,13 @@
   "source_date": "2010-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:328572",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +25,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,9 +40,11 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "tissue": "embryonic day 11.5 heart",
+  "tissue_id": "UBERON:0000948",
   "construct": "Hsp68-promoter-LacZ",
   "assay": "transgenic mouse enhancer assay",
   "source_quote": "To assess the in vivo activity of p300-based predictions of heart enhancers, we tested 130 candidate heart enhancers in a transgenic mouse enhancer assay13,23 (Supplementary Fig. 5). In total, 97 sequences (75%) were found to be reproducible tissue-specific enhancers in e11.5 embryos (the p300 ChIP-seq time-point), of which the vast majority (81/97, 84%) were active in the developing heart (Supplementary Table 6).",
-  "notes": "Represents a >29-fold increase in heart enhancer specificity compared to extreme-conservation-based selection (8/282, 3%; P < 10^-55, Fisher Exact Test; Fig. 2a). Reproducibility required staining in >=3 independent F0 transgenic embryos."
+  "notes": "Represents a >29-fold increase in heart enhancer specificity compared to extreme-conservation-based selection (8/282, 3%; P < 10^-55, Fisher Exact Test; Fig. 2a). Reproducibility required staining in >=3 independent F0 transgenic embryos. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090) and EBI OLS4 (UBERON): Ep300/p300 = NCBIGene:328572; context NCBITaxon:10090 (Mus musculus), UBERON:0000948 (heart), assay_id unset (no exact OBI term). Claim-only (semantic_triple: null) per DESIGN.md A7 (in vivo transgenic validation rate observation); RTX-KG2 check N/A."
 }
