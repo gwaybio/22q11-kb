@@ -14,9 +14,32 @@
   "source_tier": "primary",
   "source_quote": "22q11.2 del | 1.0×10–30 | 0.29 (56/19 084) | 0.00 (0/77 055) | NA (28.27-∞) | 4.4×10–40",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Schizophrenia",
+    "object_id": "HP:0100753",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,11 +48,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Illumina microarray CNV genotyping and case-control meta-analysis",
-  "notes": "Table 2 (Combined results of previous studies and the current data-set): columns are Locus | P-value in previous studies (1.0x10-30) | Case group % (n/N) | Control group % (n/N) | OR (95% CI) | P (2-tailed Fisher's exact test). Discussion states: 'It remains the most significantly associated CNV in schizophrenia: P = 4.4x10-40.' Surpasses the study's recurrent CNV multiple-testing threshold of P < 4.1x10-4."
+  "assay_id": "OBI:0002031",
+  "notes": "Table 2 (Combined results of previous studies and the current data-set): columns are Locus | P-value in previous studies (1.0x10-30) | Case group % (n/N) | Control group % (n/N) | OR (95% CI) | P (2-tailed Fisher's exact test). Discussion states: 'It remains the most significantly associated CNV in schizophrenia: P = 4.4x10-40.' Surpasses the study's recurrent CNV multiple-testing threshold of P < 4.1x10-4. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer + OLS4): MONDO:0018923 (22q11.2 deletion syndrome), HP:0100753 (Schizophrenia), MONDO:0005090 (schizophrenia), NCBITaxon:9606 (Homo sapiens), OBI:0002031 (genotyping by SNP array assay); RTX-KG2 query unavailable."
 }
