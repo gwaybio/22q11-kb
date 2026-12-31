@@ -263,3 +263,4 @@
 | Smith 2015 | 25480913 | 0 | 2026-12-30 | 0 claims |
 | Sivarao 2016 | 26837462 | 0 | 2026-12-30 | 0 claims |
 | Carlén M et al. (2012) Mol Psychiatry | 21468034 | 11 | 2026-12-30 | pending_c8fb5324, pending_5e9238d8, pending_aaf64118, pending_a6386dee, pending_d896f110, pending_72d222db, pending_4ab036eb, pending_39152738, pending_d0d06b7e, pending_6b5c120a, pending_98d39ce8 |
+| Guo 2011 | 21269513 | 11 | 2026-12-30 | db39873a, 980c59ae, a96d6158, 95dcea71, df5b065c, 16815166, f4bd9d31, 04533e94, 17a092fa, 5f5dd721, 9d3bef22 |
