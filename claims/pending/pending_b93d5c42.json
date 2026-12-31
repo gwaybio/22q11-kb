@@ -10,7 +10,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,17 +27,22 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -45,5 +56,5 @@
   "knowledge_level": "observation",
   "assay": "multiplex qPCR newborn dried blood spot screening with MLPA confirmation",
   "source_quote": "There were 14 samples that had screen-positive results on the primary qPCR assay and that had MLPA confirmation (Appendix 1, Supplemental results): 11 (79%) with the common LCR22A–LCR22D 22q11.2 deletion and 3 (21%) with proximal nested deletions (2 LCR22A–LCR22B and 1 LCR22A–LCR22C) (Figure 1).",
-  "notes": "Authors note that the 21% proportion of proximal nested deletions is higher than reported in large clinically ascertained samples, suggesting possible lower penetrance of typical anatomic features."
+  "notes": "Authors note that the 21% proportion of proximal nested deletions is higher than reported in large clinically ascertained samples, suggesting possible lower penetrance of typical anatomic features. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606, UBERON:0000178; claim-only (descriptive breakpoint distribution observation, DESIGN.md A7); compound multiplex qPCR + MLPA assay left ungrounded; RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

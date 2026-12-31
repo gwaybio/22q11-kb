@@ -10,7 +10,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,17 +27,22 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -45,5 +56,5 @@
   "knowledge_level": "statistical_association",
   "assay": "multiplex qPCR and MLPA newborn dried blood spot screening with clinical newborn screening registry data",
   "source_quote": "Median maternal age (with interquartile range [IQR]) was significantly younger for those with a 22q11.2 deletion (25.5 [IQR 24.0–29.5] yr v. 32.0 [IQR 28.0–35.0] yr; difference −6.5 yr, 95% CI −7 to −2 yr; Table 1).",
-  "notes": "Term singletons defined as >=37 weeks and <42 weeks gestational age. Maternal age data available for n = 12 in the 22q11.2 deletion group and n = 25,999 in the remaining population (1 outlier >60 yr excluded)."
+  "notes": "Term singletons defined as >=37 weeks and <42 weeks gestational age. Maternal age data available for n = 12 in the 22q11.2 deletion group and n = 25,999 in the remaining population (1 outlier >60 yr excluded). Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606, UBERON:0000178; claim-only (maternal age is a demographic covariate rather than an HPO proband phenotype, DESIGN.md A7); compound assay left ungrounded; RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
