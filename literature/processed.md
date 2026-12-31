@@ -425,3 +425,4 @@
 | Shashi 2012 | 22633947 | 7 | 2026-12-30 | 2e3e1639, 14bc84e3, c4244095, b8d82722, 5fde5085, 07b1ccdb, 3fd13cf2 |
 | Montojo 2015 | 24177988 | 11 | 2026-12-30 | 0da445be, ffe4594c, 5066a0d5, c97612b9, 32fa4a4c, 10b67b44, a57ef3f3, ff0cdacf, 9660d34c, 8589185c, 6184cdb4 |
 | Dufour 2008 | 18616958 | 3 | 2026-12-30 | pending_1c1c428e, pending_e583c0ba, pending_64cccd0b |
+| Maynard 2002 | 11804793 | 5 | 2026-12-30 | 2218b532, c778a5bb, eaface80, 038a9ac7, 7ca76b4b |
