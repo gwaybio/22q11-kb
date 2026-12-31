@@ -8,11 +8,44 @@
   "source_date": "2009-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P37237",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0140074",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007219",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:103806",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Fgf8",
+    "subject_id": "UniProtKB:P37237",
+    "predicate": "ACTIVATES",
+    "object": "cardiac endothelial to mesenchymal transition",
+    "object_id": "GO:0140074",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +53,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "3d4ac39a",
@@ -35,5 +73,8 @@
   "construct": "R26R-DNMAML-GFP",
   "assay": "E10.5 cardiac outflow tract collagen gel EMT explant rescue assay with recombinant mouse Fgf8b (50 ng/ml)",
   "source_quote": "While rFgf8 had little effect on wild-type explants (Figure 5, B and F), mutant explants showed a restoration of cellular morphology (Figure 5, D and H) and ability to invade the collagen matrix at both 48 and 72 hours (Figure 5, J and K).",
-  "notes": "Recombinant mouse Fgf8b (50 ng/ml, R&D Systems) added 24 hours after initial plating (Methods, p. 1995); authors note changes in proliferation cannot be excluded."
+  "notes": "Recombinant mouse Fgf8b (50 ng/ml, R&D Systems) added 24 hours after initial plating (Methods, p. 1995); authors note changes in proliferation cannot be excluded. [Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090 for mouse genes); RTX-KG2 unavailable in CLI.]",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002062",
+  "cell_type_id": "CL:0002350"
 }
