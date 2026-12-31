@@ -16,7 +16,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P24781",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:399275",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P20293",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20997",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,12 +46,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Xenopus",
+  "organism_id": "NCBITaxon:8355",
   "construct": "in vitro translated Xenopus T protein (pBP4.XeT from cDNA xt6)",
   "assay": "electrophoretic mobility shift assay (EMSA) with antibody supershift",
-  "notes": "Split by organism from zebrafish homologue per DESIGN.md A5. Confirmed by supershift with alpha-TN1-123 antiserum (Figure 3D)."
+  "assay_id": "OBI:0001671",
+  "notes": "Split by organism from zebrafish homologue per DESIGN.md A5. Confirmed by supershift with alpha-TN1-123 antiserum (Figure 3D). [Grounder 2026-12-30: Grounded via SRI Name Resolver/Node Normalizer, UniProtKB Swiss-Prot (UniProtKB:P24781 TBXT_XENLA -> NCBIGene:399275 tbxt.S; mouse reference UniProtKB:P20293 -> NCBIGene:20997), and OLS (NCBITaxon:8355 Xenopus laevis for cDNA xt6, OBI:0001671). Claim-only (semantic_triple: null, DESIGN.md A7): in vitro protein-DNA binding to synthetic BS.p palindrome has no predicate in edge_constraints.yaml; RTX-KG2 triple check N/A.]"
 }

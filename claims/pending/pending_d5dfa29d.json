@@ -16,7 +16,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P20293",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20997",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,12 +36,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "construct": "in vitro translated full-length mouse T protein (pBP4.T)",
   "assay": "depyrimidination (hydrazine) interference analysis",
-  "notes": "Consistent with weak binding of selected fragments BS.3-4 and BS.4-35, which carry a T-to-C substitution at position +6 (AGGTGT to AGGTGC)."
+  "notes": "Consistent with weak binding of selected fragments BS.3-4 and BS.4-35, which carry a T-to-C substitution at position +6 (AGGTGT to AGGTGC). [Grounder 2026-12-30: Grounded via SRI Name Resolver/Node Normalizer, UniProtKB Swiss-Prot (UniProtKB:P20293 TBXT_MOUSE -> NCBIGene:20997), and OLS (NCBITaxon:10090; assay_id omitted as no exact OBI term exists for depyrimidination interference). Claim-only (semantic_triple: null, DESIGN.md A7): nucleotide-level protein-DNA contact mapping has no predicate in edge_constraints.yaml; RTX-KG2 triple check N/A.]"
 }
