@@ -642,3 +642,4 @@
 | Wesseling 2017 | 27001617 | 23 | 2026-12-30 | 3d83a2e6, 949cdfed, 1bb76583, 1a142aa2, e962c397, 1d70664f, a7209124, 5284faf8, 1e81b942, 13d249bb, 82873803, f5f1e278, ea732e90, 8d2b452d, b3ce6473, bb750140, edada61d, 6d422cc8, af3107e5, 424c118a, 43403f36, 366a4a66, b7f05a8f |
 | McLysaght 2014 | 24368850 | 7 | 2026-12-30 | 54ea3dd6,dd7e469a,0cef360d,a8be12ef,86712b74,7f51c146,45ffd6ce |
 | McCabe 2014 | 25279014 | 9 | 2026-12-30 | pending_f1b30ce0, pending_0c716fb2, pending_bb53680b, pending_61b2266d, pending_a532f0e6, pending_e3b5db8b, pending_209613bf, pending_f1ce4fe7, pending_9d8df514 |
+| Lu 2017 | 28404750 | 10 | 2026-12-30 | 7f602216, 2518a338, eeae8005, 29b523d6, ab81f95f, a2b53ef5, 3d7f5343, 067a0ddd, c4afc660, 9fcc4974 |
