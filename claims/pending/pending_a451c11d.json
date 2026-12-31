@@ -13,7 +13,38 @@
   "source_date": "1997-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2928",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6576",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8218",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7290",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7122",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -24,12 +55,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "11-kb resolution physical mapping and breakpoint analysis in patient-derived somatic hybrid cell lines",
   "source_quote": "In some cases, we were able to map the chromosome breakpoints within a single cosmid. A 480-kb critical region for VCFS has been delineated, including the genes for GSCL, CTP, CLTD, HIRA, and TMVCF, as well as a number of novel ordered ESTs.",
-  "notes": "Full text unavailable, extracted from abstract. Historical 1997 gene symbols: GSCL (GSC2), CTP (SLC25A1), CLTD (CLTCL1), HIRA, TMVCF (CLDN5). PMC1715959 XML is publisher-restricted and PMC/Europe PMC PDF endpoints are gated by anti-bot challenges; evidence_strength capped at 3 per rubric."
+  "notes": "Full text unavailable, extracted from abstract. Historical 1997 gene symbols: GSCL (GSC2), CTP (SLC25A1), CLTD (CLTCL1), HIRA, TMVCF (CLDN5). PMC1715959 XML is publisher-restricted and PMC/Europe PMC PDF endpoints are gated by anti-bot challenges; evidence_strength capped at 3 per rubric. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome, canonical project anchor for VCFS), NCBIGene:2928 (GSC2/GSCL), NCBIGene:6576 (SLC25A1/CTP), NCBIGene:8218 (CLTCL1/CLTD), NCBIGene:7290 (HIRA), NCBIGene:7122 (CLDN5/TMVCF), NCBITaxon:9606 (Homo sapiens). RTX-KG2 check N/A for claim-only. Claim-only (semantic_triple: null, DESIGN.md A7): multi-gene physical breakpoint mapping delineating a 480-kb critical region has no single applicable Biolink predicate in edge_constraints.yaml; cell_line_id and assay_id left null (patient-derived somatic hybrid cell lines lack Cellosaurus IDs; combined physical/breakpoint mapping)."
 }

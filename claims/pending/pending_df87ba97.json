@@ -13,7 +13,13 @@
   "source_date": "1997-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -24,12 +30,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "genotyping and haplotype analysis using 15 consecutive polymorphic markers in 22q11",
   "source_quote": "To understand the molecular basis for chromosomal deletions, we defined the extent of the deletion, by genotyping 151 VCFS patients and performing haplotype analysis on 105, using 15 consecutive polymorphic markers in 22q11. We found that 83% had a deletion and >90% of these had a similar approximately 3 Mb deletion, suggesting that sequences flanking the common breakpoints are susceptible to rearrangement.",
-  "notes": "Full text unavailable, extracted from abstract. PMC1715959 XML is publisher-restricted and PMC/Europe PMC PDF endpoints are gated by anti-bot challenges; evidence_strength capped at 3 per rubric."
+  "notes": "Full text unavailable, extracted from abstract. PMC1715959 XML is publisher-restricted and PMC/Europe PMC PDF endpoints are gated by anti-bot challenges; evidence_strength capped at 3 per rubric. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (MONDO:0018923 = 22q11.2 deletion syndrome [canonical project anchor for VCFS], NCBITaxon:9606 = Homo sapiens). RTX-KG2 check N/A for claim-only. Claim-only (semantic_triple: null, DESIGN.md A7): cohort deletion prevalence (83%) and common ~3 Mb deletion size distribution (>90%) have no applicable Biolink predicate in edge_constraints.yaml; assay_id left null (combined genotyping and haplotype analysis)."
 }
