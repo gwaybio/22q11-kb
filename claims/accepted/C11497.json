@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "5610da7b",
+  "claim_id": "C11497",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "The PRODH2 exon 11 pseudogene-like missense variant Arg-453->Cys, which alters a highly conserved residue, is significantly enriched in European American childhood-onset schizophrenia patients (7.1% allele frequency, 3/21 carriers) compared with European American adult schizophrenia patients (0.5%, 1/102; P = 0.02) and European American controls (0.4%, 1/115; P = 0.015).",
+  "claim_text": "In U.S. adult and childhood-onset schizophrenia family samples, the rare T allele (12.3% frequency) and associated haplotypes of the 3'-UTR SNP DGCR6*959 (C->T), located 1,267 bp proximal to PRODH2*1945 and in strong linkage disequilibrium with it (P < 10^-6), show significant transmission disequilibrium with schizophrenia.",
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
@@ -12,12 +12,17 @@
   "source_year": 2002,
   "source_date": "2002-03-19",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Gene",
-      "identifier": "NCBIGene:5625",
+      "identifier": "NCBIGene:8214",
       "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Disease",
@@ -25,8 +30,8 @@
       "edge_type": "HAS_OBJECT"
     },
     {
-      "label": "Disease",
-      "identifier": "MONDO:0005090",
+      "label": "Gene",
+      "identifier": "NCBIGene:5625",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -34,11 +39,11 @@
   "confidence_score": null,
   "independence_flags": [],
   "semantic_triple": {
-    "subject": "PRODH",
-    "subject_id": "NCBIGene:5625",
+    "subject": "DGCR6",
+    "subject_id": "NCBIGene:8214",
     "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
-    "object": "childhood-onset schizophrenia",
-    "object_id": "MONDO:0957430",
+    "object": "schizophrenia",
+    "object_id": "MONDO:0005090",
     "result_polarity": "positive"
   },
   "bel_notation": null,
@@ -55,10 +60,15 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
-  "source_quote": "The Arg-453\u2192Cys change that affects a highly conserved amino acid seems to be enriched in the European American COS sample (7.1%) compared with both the AS sample (0.5%; P = 0.02) and the European American control sample (0.4%; P = 0.015).",
-  "assay": "PCR-RFLP and Sanger sequencing",
+  "source_quote": "Not surprisingly, both common variants ( DGCR6 *959, DGCR6 *in/del) were in LD with each other (not shown) and also in strong LD with PRODH2 *1945 ( P < 10 \u22126 ). Only the rare allele (T, 12.3%) and associated haplotypes of one of these variants ( DGCR6 *959, located at the 3\u2032 UTR of the DGCR6 gene, 1,267 bp proximal to PRODH2 *1945; Fig. 1 a ) demonstrated evidence for association (Fig. 1 b ).",
+  "assay": "SNP genotyping, linkage disequilibrium analysis, and family-based transmission disequilibrium testing",
   "notes": "Note for Grounder: In Liu et al. (2002), 'PRODH2' (also 'HsPOX2') refers to the chromosome 22q11.2 proline dehydrogenase gene (current HGNC symbol PRODH, NCBIGene:5625), not the chromosome 19 PRODH2 gene. Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:9606), HGNC REST API, and EBI OLS4 (HP); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
   "organism_id": "NCBITaxon:9606"
 }
