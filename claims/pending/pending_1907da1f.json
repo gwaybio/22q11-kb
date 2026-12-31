@@ -14,8 +14,26 @@
   "source_tier": "primary",
   "source_quote": "Twenty-two of the patients (15.2%) presented with epileptic seizures. The median age at seizure onset was 8 months (IQR=4-33), and 16 patients experienced their first seizures when they were younger than 2 years.",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001250",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Seizure",
+    "object_id": "HP:0001250",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "supporting_dois": [],
   "confidence_score": null,
@@ -23,7 +41,7 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -36,12 +54,17 @@
   "assay": "retrospective medical record review",
   "assay_id": null,
   "variant": null,
-  "notes": "Single-center Korean cohort (n=145, median follow-up 3.9 years, IQR 0.8-9.1 years).",
+  "notes": "Single-center Korean cohort (n=145, median follow-up 3.9 years, IQR 0.8-9.1 years). Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0001250 (positive). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001250 (Seizure), NCBITaxon:9606 (Homo sapiens).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }

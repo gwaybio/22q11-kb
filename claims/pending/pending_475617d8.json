@@ -14,7 +14,28 @@
   "source_tier": "primary",
   "source_quote": "The median age at diagnosis was 10.3 months (IQR=1-47 months), and a prenatal diagnosis was made in one case. The most common initial manifestation at diagnosis was CHD (n=105, 72.4%), followed by NP symptoms of developmental delay (n=13, 9.0%) and epileptic seizures (n=2, 1.4%).",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001263",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001250",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "supporting_dois": [],
@@ -23,7 +44,7 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -36,12 +57,17 @@
   "assay": "retrospective medical record review",
   "assay_id": null,
   "variant": null,
-  "notes": "Single-center Korean cohort of 145 children and adolescents with FISH- or MLPA-confirmed 22q11.2DS.",
+  "notes": "Single-center Korean cohort of 145 children and adolescents with FISH- or MLPA-confirmed 22q11.2DS. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 (multi-object presenting manifestation distribution at diagnosis). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005453 (congenital heart disease), HP:0001263 (Global developmental delay), HP:0001250 (Seizure), NCBITaxon:9606 (Homo sapiens).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }
