@@ -666,3 +666,4 @@
 | Guruharsha 2011 | 22036573 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Scales 2001 | 11762430 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Caldas 2015 | 26581576 | 0 | 2026-12-30 | out of scope (0 claims) |
+| Vidal 2010 | 20841381 | 0 | 2026-12-30 | out of scope (0 claims) |
