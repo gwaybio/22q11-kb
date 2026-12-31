@@ -12,17 +12,39 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004935",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001629",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "1b2cd1b8",
@@ -30,7 +52,9 @@
   "claim_type": "phenotype_association",
   "knowledge_level": "observation",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "assay": "Multiplex ligation-dependent probe amplification (MLPA; SALSA MLPA P250-A1 DiGeorge kit, 30 probes in 22q11 region)",
+  "assay_id": null,
   "source_quote": "Thirty-one of 479 (6.5%, 95% CI 4.6 to 9.1) patients with TOF had a 22q11.2 deletion and 13 of 79 (16.5%, 95% CI 9.7 to 26.3) patients with PA/VSD had a 22q11.2 deletion (table 1).",
-  "notes": "Table 1 additionally reports that 6 of the 13 (46%, 95% CI 23% to 71%) adult PA/VSD patients with 22q11.2DS were previously undiagnosed. Shared source_quote with TOF prevalence claim (pending_17703960)."
+  "notes": "Table 1 additionally reports that 6 of the 13 (46%, 95% CI 23% to 71%) adult PA/VSD patients with 22q11.2DS were previously undiagnosed. Shared source_quote with TOF prevalence claim (pending_17703960). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0004935 (Pulmonary artery atresia), HP:0001629 (Ventricular septal defect), NCBITaxon:9606, UBERON:0000178 (blood; peripheral blood); MLPA has no OBI term. Claim-only (semantic_triple: null per DESIGN.md A7): PA/VSD is a composite of two HPO phenotypes (HP:0004935 + HP:0001629; single-term match MONDO:0008343 is a Disease outside HAS_PHENOTYPE range [Phenotype]); RTX-KG2 check N/A for claim-only."
 }

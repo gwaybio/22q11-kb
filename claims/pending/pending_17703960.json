@@ -10,19 +10,43 @@
   "source_date": "2010-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Tetralogy of Fallot",
+    "object_id": "HP:0001636",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "17703960",
@@ -30,7 +54,9 @@
   "claim_type": "phenotype_association",
   "knowledge_level": "observation",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "assay": "Multiplex ligation-dependent probe amplification (MLPA; SALSA MLPA P250-A1 DiGeorge kit, 30 probes in 22q11 region)",
+  "assay_id": null,
   "source_quote": "Thirty-one of 479 (6.5%, 95% CI 4.6 to 9.1) patients with TOF had a 22q11.2 deletion and 13 of 79 (16.5%, 95% CI 9.7 to 26.3) patients with PA/VSD had a 22q11.2 deletion (table 1).",
-  "notes": "Table 1 additionally reports that 18 of the 31 (58%, 95% CI 41% to 74%) adult TOF patients with 22q11.2DS were previously undiagnosed. Shared source_quote with PA/VSD prevalence claim (pending_1b2cd1b8)."
+  "notes": "Table 1 additionally reports that 18 of the 31 (58%, 95% CI 41% to 74%) adult TOF patients with 22q11.2DS were previously undiagnosed. Shared source_quote with PA/VSD prevalence claim (pending_1b2cd1b8). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and OLS4: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0001636 (Tetralogy of Fallot; normalizes to MONDO:0008542 in Node Normalizer, kept as HP:0001636 Phenotype for HAS_PHENOTYPE and consistency with C8387), NCBITaxon:9606, UBERON:0000178 (blood; peripheral blood); MLPA has no OBI term. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
