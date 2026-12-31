@@ -470,3 +470,4 @@
 | Cai 2005 | 15843407 | 18 | 2026-12-30 | 000f8a7f, d033264d, 29108a89, 0398b51e, 88188af0, 0e88ba15, 72259639, 970284c8, 947aca7d, 14b81d71, 6f4b493e, a747af2b, 293055d1, 31cdeaa5, 351c1c2c, e024bb39, 5c6fc5df, bf7b79a4 |
 | Furuta 1998 | 9851982 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Habets 2002 | 12023302 | 12 | 2026-12-30 | 08ee57dd, bd3fdd1c, 9e0a1e4d, de217bd0, a3d629e4, 9fa5e7c9, c642efc5, cd608727, e603fc3b, 06fe28db, 20ccd3d7, 369c256a |
+| Bakrania 2008 | 18252212 | 10 | 2026-12-30 | pending_48df87f1,pending_e7b9a888,pending_ba85ed47,pending_15773371,pending_e9f68ac9,pending_0526afd9,pending_8784fc80,pending_28c49f7e,pending_cb66878c,pending_526baaa0 |
