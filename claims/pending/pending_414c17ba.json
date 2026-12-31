@@ -9,7 +9,28 @@
   "source_year": 2016,
   "source_date": "2016-01-21",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002354",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,21 +42,26 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000955",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "414c17ba",
   "claim_type": "phenotype_association",
@@ -43,5 +69,5 @@
   "source_quote": "No correlations between our neuropsychological measures (CVLT list A raw scores and BRIEF GEC scores) and ROI mean signal values passed correction for multiple comparisons, Bonferroni-corrected p ≤ 0.0014.",
   "tissue": "brain",
   "assay": "3T resting-state fMRI ROI mean signal correlation with California Verbal Learning Test Adult Version (CVLT-A) and BRIEF-A",
-  "notes": "Null/negative finding across all 34 ROIs extracted from the 9 resting-state networks showing significant 22q11DS vs control group differences."
+  "notes": "Null/negative finding across all 34 ROIs extracted from the 9 resting-state networks showing significant 22q11DS vs control group differences. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0012638 (Abnormal nervous system physiology), HP:0002354 (Memory impairment; CVLT-A verbal memory), HP:0033051 (Impaired executive functioning; BRIEF-A GEC), NCBITaxon:9606 (Homo sapiens), UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): null statistical correlation finding between resting-state fMRI ROI values and neuropsychological measures. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
