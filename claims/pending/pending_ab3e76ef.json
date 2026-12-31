@@ -10,7 +10,18 @@
   "source_tier": "primary",
   "evidence_type": "ECO:0000179",
   "evidence_strength": 3,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14472",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,14 +33,20 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "pending_id": "ab3e76ef",
   "claim_text": "Gbx2 expression is down-regulated in Tbx1(+/-) mouse embryos.",
   "claim_type": "molecular_function",
   "knowledge_level": "observation",
   "source_quote": "We found that Gbx2 expression is down-regulated in Tbx1(+/-) embryos and is restored to normal levels in Tbx1(+/-);Trp53(+/-) embryos.",
   "genotype": "Tbx1(+/-)",
-  "notes": "Full text unavailable, extracted from abstract. Evidence strength capped at 3 per abstract-only rule."
+  "notes": "Full text unavailable, extracted from abstract. Evidence strength capped at 3 per abstract-only rule. [Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090); claim-only (semantic_triple: null) because transcriptional down-regulation of Gbx2 in Tbx1(+/-) embryos is gene-expression level rather than Protein -> Protein/Pathway activity (ACTIVATES); RTX-KG2 module unavailable in batch_ground.]"
 }

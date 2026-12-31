@@ -10,7 +10,28 @@
   "source_tier": "primary",
   "evidence_type": "ECO:0000179",
   "evidence_strength": 3,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:22059",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001626",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,14 +43,20 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "pending_id": "ef9305a3",
   "claim_text": "Genetic ablation of Trp53 significantly rescues cardiovascular defects in Tbx1 heterozygous and hypomorphic mutant mouse models of DiGeorge syndrome.",
   "claim_type": "genetic_association",
   "knowledge_level": "knowledge_assertion",
   "source_quote": "Here we found a strong genetic interaction between Tbx1 and transformation related protein 53 (Trp53). Indeed, genetic ablation of Trp53, or pharmacological inhibition of its protein product p53, rescues significantly the cardiovascular defects of Tbx1 heterozygous and hypomorphic mutants.",
   "genotype": "Tbx1 heterozygous and hypomorphic mutants with Trp53 genetic ablation",
-  "notes": "Full text unavailable, extracted from abstract. Evidence strength capped at 3 per abstract-only rule."
+  "notes": "Full text unavailable, extracted from abstract. Evidence strength capped at 3 per abstract-only rule. [Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090) and OLS4 (HPO/MONDO); claim-only (semantic_triple: null) because epistatic genetic rescue between Trp53 and Tbx1 cannot be compressed into a single binary edge_constraints.yaml predicate; RTX-KG2 module unavailable in batch_ground.]"
 }

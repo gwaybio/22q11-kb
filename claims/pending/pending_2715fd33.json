@@ -10,7 +10,23 @@
   "source_tier": "primary",
   "evidence_type": "ECO:0000179",
   "evidence_strength": 3,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P02340",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001626",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,14 +38,20 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "pending_id": "2715fd33",
   "claim_text": "Pharmacological inhibition of p53 significantly rescues cardiovascular defects in Tbx1 heterozygous and hypomorphic mutant mice.",
   "claim_type": "genetic_association",
   "knowledge_level": "knowledge_assertion",
   "source_quote": "Indeed, genetic ablation of Trp53, or pharmacological inhibition of its protein product p53, rescues significantly the cardiovascular defects of Tbx1 heterozygous and hypomorphic mutants.",
   "genotype": "Tbx1 heterozygous and hypomorphic mutants",
-  "notes": "Full text unavailable, extracted from abstract; specific pharmacological p53 inhibitor not named in abstract. Evidence strength capped at 3 per abstract-only rule."
+  "notes": "Full text unavailable, extracted from abstract; specific pharmacological p53 inhibitor not named in abstract. Evidence strength capped at 3 per abstract-only rule. [Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090), UniProtKB, and OLS4 (HPO); claim-only (semantic_triple: null) per DESIGN.md A7 because the pharmacological p53 inhibitor is unnamed; RTX-KG2 module unavailable in batch_ground.]"
 }
