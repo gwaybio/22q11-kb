@@ -8,30 +8,58 @@
   "source_date": "2014-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:65078",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Overlapping cohort with Radoeva et al. 2012 (PMID:22853778): 48 of 99 adolescents from SUNY Upstate longitudinal 22q11.2DS study (Kates lab) were previously reported."
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "RTN4R",
+    "subject_id": "NCBIGene:65078",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Abnormal cerebral white matter morphology",
+    "object_id": "HP:0002500",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0014526",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -45,5 +73,5 @@
   "tissue": "anterior limb of the internal capsule",
   "assay": "diffusion tensor imaging tractography and Sanger sequencing genotyping",
   "source_quote": "Only the Wilks’ Lambda for the ALIC approached significance (0.695; p = 0.055). Accordingly, this SNP accounted for variability in ALIC’s left FA (F=4.44, p<0.042, partial eta squared=0.107) and left RD (F=4.33, p<0.045, partial eta squared=0.105), such that FA was higher and RD was lower in individuals who were hemizygous for the G allele.",
-  "notes": "Preliminary (strength 2): small genetic subgroups within n = 52 22q11.2DS, borderline omnibus MANOVA (Wilks' Lambda p = 0.055), and 9 of 52 rs701428 genotypes imputed via linkage disequilibrium. Variant rs701428 is an rsID (not HGVS), so variant field is left null."
+  "notes": "Preliminary (strength 2): small genetic subgroups within n = 52 22q11.2DS, borderline omnibus MANOVA (Wilks' Lambda p = 0.055), and 9 of 52 rs701428 genotypes imputed via linkage disequilibrium. Variant rs701428 is an rsID (not HGVS), so variant field is left null. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: NCBIGene:65078 (RTN4R, Homo sapiens), HP:0002500 (Abnormal cerebral white matter morphology), MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens), UBERON:0014526 (anterior limb of internal capsule); assay_id left null (combined DTI + Sanger sequencing). RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404 (not corroborated via RTX-KG2)."
 }
