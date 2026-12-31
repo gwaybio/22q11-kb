@@ -8,7 +8,23 @@
   "source_date": "2008-01-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0019499",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +37,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +66,5 @@
   "knowledge_level": "statistical_association",
   "assay": "Magnitude comparison (distance effect) task (blocks and Arabic digits)",
   "source_quote": "Results indicated that slopes were significantly smaller in the control group than either the DS22q11.2 or 45X, TS groups, F (2,60) = 8.12, p =.001. As illustrated in Fig. 4A , slopes for both the DS22q11.2 (97.86ms/distance) and 45,X TS (94.40ms/distance) groups were steeper than those of the TD group (45.43ms/distance) in the block condition.",
-  "notes": "In the Arabic digits condition (Fig. 4B), slopes for distances 1-5 were 100.29 ms/distance for DS22q11.2, 72.07 ms/distance for 45,X TS, and 30.88 ms/distance for TD controls."
+  "notes": "In the Arabic digits condition (Fig. 4B), slopes for distances 1-5 were 100.29 ms/distance for DS22q11.2, 72.07 ms/distance for 45,X TS, and 30.88 ms/distance for TD controls. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HPO): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0019499 (Turner syndrome), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): measured magnitude comparison (distance effect) reaction-time slope comparing 22q11.2DS, 45,X TS, and TD (no exact HPO term for distance-effect slope). RTX-KG2 check unavailable (literature.rtx_kg2 absent; TRAPI v1.4 HTTP 404)."
 }

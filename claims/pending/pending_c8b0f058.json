@@ -8,7 +8,23 @@
   "source_date": "2008-01-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0019499",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +37,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +66,5 @@
   "knowledge_level": "statistical_association",
   "assay": "WISC-III/IV Processing Speed Index",
   "source_quote": "Interestingly, despite global intellectual differences, processing speed scores did not differ between children with 45,X TS (mean = 74.85, sd = 11.63) and those with DS22q11.2 (mean = 82.55, sd = 13.19), Cohen’s d′ = .61.",
-  "notes": "Across all three groups including typically developing controls, one-way ANOVA for Processing Speed was F(2,63) = 10.23, p < 0.001; both clinical groups scored significantly lower than TD controls."
+  "notes": "Across all three groups including typically developing controls, one-way ANOVA for Processing Speed was F(2,63) = 10.23, p < 0.001; both clinical groups scored significantly lower than TD controls. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HPO): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0019499 (Turner syndrome), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): null cross-syndrome comparison on measured WISC-III/IV processing speed scores. RTX-KG2 check unavailable (literature.rtx_kg2 absent; TRAPI v1.4 HTTP 404)."
 }
