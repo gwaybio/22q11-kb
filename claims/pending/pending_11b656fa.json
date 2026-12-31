@@ -13,8 +13,19 @@
   "source_date": "2007-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Cross-sectional cohort of n = 10 healthy male volunteers aged 25-51 years homozygous for the common long PATRR11 allele (L/L), including 5 samples previously reported in Kato et al. (2006, PMID:16484486), 2 in Kurahashi & Emanuel (2001, PMID:11586296), and 3 newly analyzed donors (ages 40, 51, and 51). Small cohort (strength 2); null/negative finding for paternal age effect on de novo t(11;22) frequency.",
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006310",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Cross-sectional cohort of n = 10 healthy male volunteers aged 25-51 years homozygous for the common long PATRR11 allele (L/L), including 5 samples previously reported in Kato et al. (2006, PMID:16484486), 2 in Kurahashi & Emanuel (2001, PMID:11586296), and 3 newly analyzed donors (ages 40, 51, and 51). Small cohort (strength 2); null/negative finding for paternal age effect on de novo t(11;22) frequency. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer and EBI OLS4 (HPO, GO, CL, OBI): HP:0031411 (Abnormal chromosome morphology; de novo constitutional t(11;22) translocation), GO:0006310 (DNA recombination), NCBITaxon:9606 (Homo sapiens), CL:0000019 (sperm), OBI:0000415 (polymerase chain reaction). Claim-only (semantic_triple: null per DESIGN.md A7): null statistical correlation between donor age and de novo t(11;22) translocation frequency in non-coding PATRR11 L/L homozygotes has no matching predicate in edge_constraints.yaml; RTX-KG2 triple check N/A.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,11 +37,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "sperm",
-  "assay": "translocation-specific polymerase chain reaction on sperm DNA"
+  "cell_type_id": "CL:0000019",
+  "assay": "translocation-specific polymerase chain reaction on sperm DNA",
+  "assay_id": "OBI:0000415"
 }
