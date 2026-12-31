@@ -11,7 +11,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005359",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:50943",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:920",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,9 +47,14 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "notes": "Extracted from PMC3694544 full text (issue #157). Complete DiGeorge anomaly (cDGA) is a severe manifestation of 22q11.2 deletion syndrome/congenital athymia.",
+  "notes": "Extracted from PMC3694544 full text (issue #157). Complete DiGeorge anomaly (cDGA) is a severe manifestation of 22q11.2 deletion syndrome/congenital athymia. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4 (RTX-KG2 check unavailable: literature.rtx_kg2 module absent). Claim-only (semantic_triple: null, DESIGN.md A7: cellular immunophenotype observation of extrathymic FoxP3+ CD4+ T cells in congenital athymia). Entities: MONDO:0008564, MONDO:0018923, HP:0005359, NCBIGene:50943 (FOXP3), NCBIGene:920 (CD4); compound assay left ungrounded.",
   "organism": "human",
   "tissue": "peripheral blood",
   "pending_id": "d182193e",
@@ -31,7 +62,11 @@
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "knowledge_level": "observation",
-  "source_quote": "Five of seven subjects had FoxP3+ CD4+ T cells present prior to allogeneic thymus transplantation. FoxP3 mRNA expression was identified in CD4+ T cells of subject DIG113 at 0·3 months pretransplantation, subject DIG411 at 6 and 0·6 months pretransplantation and subject DIG416 at 18 months pretransplantation (Table 1).",
+  "source_quote": "Five of seven subjects had FoxP3+ CD4+ T cells present prior to allogeneic thymus transplantation. FoxP3 mRNA expression was identified in CD4+ T cells of subject DIG113 at 0\u00b73 months pretransplantation, subject DIG411 at 6 and 0\u00b76 months pretransplantation and subject DIG416 at 18 months pretransplantation (Table 1).",
   "cell_type": "FoxP3+ CD4+ T cell",
-  "assay": "quantitative real-time RT-PCR and intracellular FoxP3 flow cytometry"
+  "assay": "quantitative real-time RT-PCR and intracellular FoxP3 flow cytometry",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178",
+  "cell_type_id": "CL:0000624",
+  "assay_id": null
 }

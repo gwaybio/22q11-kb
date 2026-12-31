@@ -9,9 +9,46 @@
   "source_date": "2013-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "DiGeorge syndrome",
+    "subject_id": "MONDO:0008564",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Decreased naive T cell proportion",
+    "object_id": "HP:0031397"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031397",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005359",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5788",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6402",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,9 +58,14 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "notes": "Extracted from PMC3694544 full text (issue #157). Complete DiGeorge anomaly (cDGA) is a severe manifestation of 22q11.2 deletion syndrome/congenital athymia.",
+  "notes": "Extracted from PMC3694544 full text (issue #157). Complete DiGeorge anomaly (cDGA) is a severe manifestation of 22q11.2 deletion syndrome/congenital athymia. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4 (RTX-KG2 check unavailable: literature.rtx_kg2 module absent). Triple: MONDO:0008564 (DiGeorge syndrome) HAS_PHENOTYPE HP:0031397 (Decreased naive T cell proportion); related_nodes include MONDO:0018923 (22q11.2DS anchor), HP:0005359 (Aplasia of the thymus), NCBIGene:5788 (PTPRC/CD45RA), NCBIGene:6402 (SELL/CD62L).",
   "organism": "human",
   "tissue": "peripheral blood",
   "pending_id": "96acf506",
@@ -33,5 +75,9 @@
   "knowledge_level": "observation",
   "source_quote": "Despite significant numbers of T cells, none of the subjects had greater than 50 naive (CD45RA+CD62L+) T cells/mm3; all had naive T cell percentages less than 5% of total T cells (Fig. 1a).",
   "cell_type": "naive T cell",
-  "assay": "flow cytometry"
+  "assay": "flow cytometry",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178",
+  "cell_type_id": "CL:0000898",
+  "assay_id": "OBI:0000916"
 }
