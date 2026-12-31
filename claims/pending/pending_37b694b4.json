@@ -16,7 +16,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,11 +41,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Sanger resequencing of TBX1 coding exons, exon-intron boundaries, UTRs, and conserved non-coding regions",
-  "notes": "Results identified 3 missense SNPs among 71 QC-passed variants in N=360 resequenced 22q11.2DS patients: rs41298838 (G310S, 1 self-reported Asian patient with normal heart), rs72646967 (N397H, common, n=63), and rs4819522 (T350M in TBX1 isoform A, common). Note minor internal paper discrepancy: Discussion mentions two missense changes while Results reports three."
+  "notes": "Results identified 3 missense SNPs among 71 QC-passed variants in N=360 resequenced 22q11.2DS patients: rs41298838 (G310S, 1 self-reported Asian patient with normal heart), rs72646967 (N397H, common, n=63), and rs4819522 (T350M in TBX1 isoform A, common). Note minor internal paper discrepancy: Discussion mentions two missense changes while Results reports three. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and HPO/MONDO; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a null statistical finding for TBX1 missense SNPs on the remaining allele within 22q11.2DS. Entities: MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:6899 (TBX1), HP:0001627 (Abnormal heart morphology), NCBITaxon:9606 (Homo sapiens)."
 }

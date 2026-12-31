@@ -16,7 +16,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,11 +41,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Sanger resequencing of TBX1 coding exons, exon-intron boundaries, UTRs, and conserved non-coding regions",
-  "notes": "Six synonymous SNPs (rs72646967, rs41298814, rs2301558, rs41298840, rs13054377, and rs72646968) were identified in N=360 resequenced 22q11.2DS patients. Note that the paper lists rs72646967 in both the missense and synonymous paragraphs in Results (alternative isoform context or listing overlap)."
+  "notes": "Six synonymous SNPs (rs72646967, rs41298814, rs2301558, rs41298840, rs13054377, and rs72646968) were identified in N=360 resequenced 22q11.2DS patients. Note that the paper lists rs72646967 in both the missense and synonymous paragraphs in Results (alternative isoform context or listing overlap). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and HPO/MONDO; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a null statistical finding for TBX1 synonymous SNPs on the remaining allele within 22q11.2DS. Entities: MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:6899 (TBX1), HP:0001627 (Abnormal heart morphology), NCBITaxon:9606 (Homo sapiens)."
 }

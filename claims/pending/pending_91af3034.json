@@ -16,7 +16,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001631",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001629",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,11 +41,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "echocardiogram and cardiology summary reports; pairwise chi-square contingency analysis with Cramer's phi",
-  "notes": "Tested pairwise co-occurrence across phenotype enrichment groups (PTA, ASD, TOF, VSD, IAAB, RAA, PS) in N=1,022 22q11.2DS probands (Table 1). ASD-VSD was the only specific phenotype-phenotype correlation highlighted as significant."
+  "notes": "Tested pairwise co-occurrence across phenotype enrichment groups (PTA, ASD, TOF, VSD, IAAB, RAA, PS) in N=1,022 22q11.2DS probands (Table 1). ASD-VSD was the only specific phenotype-phenotype correlation highlighted as significant. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and HPO/MONDO; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a pairwise phenotype-phenotype co-occurrence correlation within 22q11.2DS. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001631 (Atrial septal defect), HP:0001629 (Ventricular septal defect), NCBITaxon:9606 (Homo sapiens)."
 }
