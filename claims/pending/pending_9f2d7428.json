@@ -13,12 +13,35 @@
   "source_date": "2019-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Table 2 reports exact rate 11.1% (12/108) vs 0% (0/60), Fisher's exact test P = 0.004. Mean age 13.6 years (SD 3.3, range 6.2-20.5) for deletion carriers and 13.1 years (SD 3.2) for control siblings.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001250",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005027",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Table 2 reports exact rate 11.1% (12/108) vs 0% (0/60), Fisher's exact test P = 0.004. Mean age 13.6 years (SD 3.3, range 6.2-20.5) for deletion carriers and 13.1 years (SD 3.2) for control siblings. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0001250 (Seizure; normalizes to MONDO:0005027 epilepsy), MONDO:0005027 (epilepsy), NCBITaxon:9606 (Homo sapiens); RTX-KG2 TRAPI unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Seizure",
+    "object_id": "HP:0001250",
+    "result_polarity": "positive"
+  },
   "source_quote": "Eleven percent (12/108) of deletion carriers had an epilepsy diagnosis (controls 0%, P = 0.004).",
   "bel_notation": null,
   "curation_history": [
@@ -26,12 +49,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,

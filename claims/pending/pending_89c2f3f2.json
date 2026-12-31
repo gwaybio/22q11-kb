@@ -13,12 +13,35 @@
   "source_date": "2019-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Overall 'any positive' on the ESQ was 63.9% (69/108) in deletion carriers vs 13.3% (8/60) in controls (OR = 12, P < 0.001). Age, gender, preterm birth, cardiovascular problems, and psychotropic/antiepileptic medication use did not influence these findings.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001250",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005027",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Overall 'any positive' on the ESQ was 63.9% (69/108) in deletion carriers vs 13.3% (8/60) in controls (OR = 12, P < 0.001). Age, gender, preterm birth, cardiovascular problems, and psychotropic/antiepileptic medication use did not influence these findings. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0001250 (Seizure), MONDO:0005027 (epilepsy), NCBITaxon:9606 (Homo sapiens); RTX-KG2 TRAPI unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Seizure",
+    "object_id": "HP:0001250",
+    "result_polarity": "positive"
+  },
   "source_quote": "Of deletion carriers, 11.1% (12/108) had an epilepsy diagnosis, yet when excluding these cases 59.4% (57/96) had “any positive excluding epilepsy” compared to 13.3% (8/60) of controls (b = 2.27, z = 5.15, OR 9.66, P < 0.001).",
   "bel_notation": null,
   "curation_history": [
@@ -26,12 +49,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,

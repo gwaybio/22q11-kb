@@ -13,8 +13,24 @@
   "source_date": "2019-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Subsample validation (n = 31 interviewed out of 57 screen-positive without prior epilepsy diagnosis; 26 underwent prolonged ambulatory EEG, of whom 3/26 [11.5%] had epileptiform discharges). Two of the 16 met criteria for epilepsy and two had possible nonmotor absence seizures; 0/4 interviewed controls had epileptic seizures.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001250",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005027",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Subsample validation (n = 31 interviewed out of 57 screen-positive without prior epilepsy diagnosis; 26 underwent prolonged ambulatory EEG, of whom 3/26 [11.5%] had epileptiform discharges). Two of the 16 met criteria for epilepsy and two had possible nonmotor absence seizures; 0/4 interviewed controls had epileptic seizures. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer): MONDO:0018923 (22q11.2 deletion syndrome), HP:0001250 (Seizure), MONDO:0005027 (epilepsy), NCBITaxon:9606 (Homo sapiens); claim-only (diagnostic validation rate in screen-positive subsample, DESIGN.md A7); RTX-KG2 TRAPI unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +42,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
