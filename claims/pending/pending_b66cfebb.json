@@ -8,7 +8,33 @@
   "source_date": "2017-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:6430609",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P23818",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14799",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:52897",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,19 +45,24 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "dorsal striatum",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0005382",
   "genotype": "Df(h22q11)/+",
-  "genotype_id": null,
+  "genotype_id": "MGI:6430609",
   "construct": "1.13 Mb hemizygous deletion (Dgcr2-Hira, chr16:17,840,564-18,970,580 GRCm38/mm10) on C57BL/6N background",
   "assay": "Peggy Simple Western protein analysis",
   "assay_id": null,
@@ -43,5 +74,5 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "source_quote": "Df(h22q11)/+ showed decreased PFC NeuN and increased DStr GluR1 levels (Figure 3g). In a replication study using pooled samples from WT and Df(h22q11)/+ mice, respectively, the DStr GluR1 increase was confirmed while the PFC NeuN signal failed to replicate. There were no effects of genotype on levels of the 14 additional markers measured (Table 2).",
-  "notes": "Cohort 8 (WT N = 11, Df(h22q11)/+ N = 11; Figure 3g: DStr GluR1 t20 = 2.99, p = 0.007; initial PFC NeuN t20 = 2.92, p = 0.009 failed to replicate in pooled replication). Unchanged markers in PFC, DStr, and hippocampus (Table 2): PSD-95, synaptophysin, synapsin 1, drebrin, gephyrin, GFAP, GluR2, NR2A, NR2B, VGluT1, GABAA alpha1, KCC2, VGAT, GAD 65/67. Note: Discussion text contains a typo stating 'reduction of DStr GluR1', whereas Abstract, Results, Table 2, and Figure 3g consistently show increased DStr GluR1."
+  "notes": "Cohort 8 (WT N = 11, Df(h22q11)/+ N = 11; Figure 3g: DStr GluR1 t20 = 2.99, p = 0.007; initial PFC NeuN t20 = 2.92, p = 0.009 failed to replicate in pooled replication). Unchanged markers in PFC, DStr, and hippocampus (Table 2): PSD-95, synaptophysin, synapsin 1, drebrin, gephyrin, GFAP, GluR2, NR2A, NR2B, VGluT1, GABAA alpha1, KCC2, VGAT, GAD 65/67. Note: Discussion text contains a typo stating 'reduction of DStr GluR1', whereas Abstract, Results, Table 2, and Figure 3g consistently show increased DStr GluR1. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (NCBITaxon:10090 for mouse genes); RTX-KG2 TRAPI endpoint unavailable (HTTP 404). Claim-only (regional protein expression profiling: increased dorsal striatal GluR1/Gria1 with 14 unchanged markers and unconfirmed NeuN/Rbfox3 change)."
 }

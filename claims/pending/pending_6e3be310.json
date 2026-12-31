@@ -8,22 +8,55 @@
   "source_date": "2017-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:3766",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009142",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:6430609",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "clozapine",
+    "subject_id": "CHEBI:3766",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "decreased prepulse inhibition",
+    "object_id": "MP:0009142",
+    "result_polarity": "negative"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -31,7 +64,7 @@
   "tissue": null,
   "tissue_id": null,
   "genotype": "Df(h22q11)/+",
-  "genotype_id": null,
+  "genotype_id": "MGI:6430609",
   "construct": "1.13 Mb hemizygous deletion (Dgcr2-Hira, chr16:17,840,564-18,970,580 GRCm38/mm10) on C57BL/6N background",
   "assay": "prepulse inhibition of acoustic startle response",
   "assay_id": null,
@@ -43,5 +76,5 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "source_quote": "Clozapine did not rescue the PPI deficit (n=13/group) (2-way ANOVA; genotype: F1,87 = 46.3, p < 0.001; dose: F3,87 = 4.87, p = 0.004; genotype×dose: F3,87 = 6.14, p < 0.001).",
-  "notes": "The genotype x dose interaction reflects clozapine impairing PPI in WT mice at the highest dose tested (2 mg/kg) rather than rescuing Df(h22q11)/+ PPI. In the same cohort, clozapine decreased ASR in both genotypes without selectively attenuating the Df(h22q11)/+ ASR elevation (Figure 2f; genotype x dose: F3,87 = 1.49, p = 0.22)."
+  "notes": "The genotype x dose interaction reflects clozapine impairing PPI in WT mice at the highest dose tested (2 mg/kg) rather than rescuing Df(h22q11)/+ PPI. In the same cohort, clozapine decreased ASR in both genotypes without selectively attenuating the Df(h22q11)/+ ASR elevation (Figure 2f; genotype x dose: F3,87 = 1.49, p = 0.22). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (NCBITaxon:10090 for mouse genes); RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }

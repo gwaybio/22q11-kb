@@ -8,22 +8,50 @@
   "source_date": "2017-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001488",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:6430609",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "increased startle reflex",
+    "object_id": "MP:0001488",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -31,7 +59,7 @@
   "tissue": null,
   "tissue_id": null,
   "genotype": "Df(h22q11)/+",
-  "genotype_id": null,
+  "genotype_id": "MGI:6430609",
   "construct": "1.13 Mb hemizygous deletion (Dgcr2-Hira, chr16:17,840,564-18,970,580 GRCm38/mm10) on C57BL/6N background",
   "assay": "acoustic startle response",
   "assay_id": null,
@@ -43,5 +71,5 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "source_quote": "Df(h22q11)/+ mice had increased ASR. The increased ASR was found in 6 independent cohorts 6-21 weeks of age (n = 12-24/group) (t-test was conducted for each week; W6: T = 418, p = 0.004; W9: T = 204, p = 0.025; W15: T = 340, p<0.001; W17: T = 79, p<0.001; W19: t22 = -4.51, p<0.001; W21: T = 101, p = 0.005).",
-  "notes": "Evidence strength 4 based on replication across 6 independent cohorts (W6-W21) and consistency with prior 22q11.2DS mouse models."
+  "notes": "Evidence strength 4 based on replication across 6 independent cohorts (W6-W21) and consistency with prior 22q11.2DS mouse models. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (NCBITaxon:10090 for mouse genes); RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }

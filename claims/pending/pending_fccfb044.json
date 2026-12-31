@@ -8,30 +8,58 @@
   "source_date": "2017-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0006958",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:6430609",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal auditory evoked potentials",
+    "object_id": "HP:0006958",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "auditory cortex",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001393",
   "genotype": "Df(h22q11)/+",
-  "genotype_id": null,
+  "genotype_id": "MGI:6430609",
   "construct": "1.13 Mb hemizygous deletion (Dgcr2-Hira, chr16:17,840,564-18,970,580 GRCm38/mm10) on C57BL/6N background",
   "assay": "loudness dependent auditory evoked potentials (LDAEP) EEG",
   "assay_id": null,
@@ -43,5 +71,5 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "source_quote": "The Df(h22q11)/+ mice showed increased LDAEPs in AuC (Figure 4d-e). There was significant increase in P1/N1 and N1/P2 amplitudes. The Df(h22q11)/+ mice showed increased LDAEP at higher sound intensities, the N1/P2 amplitudes were increased at 90 dB (p < 0.001) and 100 dB (p < 0.001).",
-  "notes": "Cohort 4 (WT N = 22, Df(h22q11)/+ N = 23; Figure 4d-e: P1/N1 genotype F1,43 = 22.6, p < 0.001, genotype x intensity F4,43 = 13.7, p < 0.001; N1/P2 genotype F1,43 = 9.89, p = 0.003, genotype x intensity F4,43 = 9.76, p < 0.001; collapsed LDAEP slope t43 = -3.896, p < 0.001)."
+  "notes": "Cohort 4 (WT N = 22, Df(h22q11)/+ N = 23; Figure 4d-e: P1/N1 genotype F1,43 = 22.6, p < 0.001, genotype x intensity F4,43 = 13.7, p < 0.001; N1/P2 genotype F1,43 = 9.89, p = 0.003, genotype x intensity F4,43 = 9.76, p < 0.001; collapsed LDAEP slope t43 = -3.896, p < 0.001). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (NCBITaxon:10090 for mouse genes); RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }

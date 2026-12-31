@@ -8,7 +8,23 @@
   "source_date": "2017-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:6430609",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:8058",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,19 +35,24 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "medial prefrontal cortex",
-  "tissue_id": null,
+  "tissue_id": "UBERON:4450000",
   "genotype": "Df(h22q11)/+",
-  "genotype_id": null,
+  "genotype_id": "MGI:6430609",
   "construct": "1.13 Mb hemizygous deletion (Dgcr2-Hira, chr16:17,840,564-18,970,580 GRCm38/mm10) on C57BL/6N background",
   "assay": "in vivo electrophysiology of cortical low-frequency oscillations (LFO)",
   "assay_id": null,
@@ -43,5 +64,5 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "source_quote": "PCP caused similar decrease of cortical LFOs in WT and Df(h22q11)/+ mice (n = 9/group) (2-way ANOVA; genotype: F1,48 = 2.40, p = 0.13; condition: F2,48 = 3.44, p = 0.040; genotype×condition: F2,24 = 0.013, p = 0.99).",
-  "notes": "Cohort 7 (WT N = 9, Df(h22q11)/+ N = 9; Figure 4b). Negative/null genotype finding."
+  "notes": "Cohort 7 (WT N = 9, Df(h22q11)/+ N = 9; Figure 4b). Negative/null genotype finding. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (NCBITaxon:10090 for mouse genes); RTX-KG2 TRAPI endpoint unavailable (HTTP 404). Claim-only (null genotype finding on baseline and PCP-attenuated medial prefrontal cortex LFOs)."
 }

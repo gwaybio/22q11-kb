@@ -8,7 +8,48 @@
   "source_date": "2017-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:6430609",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13356",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:15260",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:22114",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:22363",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12544",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:80733",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,19 +60,24 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "frontal cortex",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001870",
   "genotype": "Df(h22q11)/+",
-  "genotype_id": null,
+  "genotype_id": "MGI:6430609",
   "construct": "1.13 Mb hemizygous deletion (Dgcr2-Hira, chr16:17,840,564-18,970,580 GRCm38/mm10) on C57BL/6N background",
   "assay": "Agilent 8x60K Whole Mouse Genome Oligo Microarray",
   "assay_id": null,
@@ -43,5 +89,5 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "source_quote": "Except for Tssk1, Vpreb2, and Cdc45 expression of all detected genes in the deleted region were significantly reduced to roughly 50% of the expression in WT mice. Absolute expression levels assessed by RNAseq analysis of cortex in WT mice showed that Tssk1, Vpreb2, and Cdc45 along with the undetected Tssk2 and Gsc2 genes were very lowly expressed suggesting that the apparent unchanged expression of these genes are due to very low signal-to-noise ratio in the microarray detection (data not shown). Expression of the flanking gene Car15 was also reduced by 50% in the Df(h22q11)/+ mouse, while expressions of other flanking genes were unaltered.",
-  "notes": "Cohort 1 frontal cortex microarray (WT N = 12, Df(h22q11)/+ N = 5; Figure 1b, p < 0.001 for reduced deleted-region genes). Deletion spans chr16:17,840,564-18,970,580 (NC_000082.6, GRCm38/mm10) on congenic C57BL/6N background."
+  "notes": "Cohort 1 frontal cortex microarray (WT N = 12, Df(h22q11)/+ N = 5; Figure 1b, p < 0.001 for reduced deleted-region genes). Deletion spans chr16:17,840,564-18,970,580 (NC_000082.6, GRCm38/mm10) on congenic C57BL/6N background. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (NCBITaxon:10090 for mouse genes); RTX-KG2 TRAPI endpoint unavailable (HTTP 404). Claim-only (multi-gene cortical expression profile across deleted and flanking loci). Vpreb2 -> NCBIGene:22363 (Vpreb1b); Car15 -> NCBIGene:80733 (Ca15)."
 }

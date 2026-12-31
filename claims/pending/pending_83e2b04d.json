@@ -8,7 +8,28 @@
   "source_date": "2017-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:6430609",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:8058",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0031391",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +40,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -31,7 +57,7 @@
   "tissue": null,
   "tissue_id": null,
   "genotype": "Df(h22q11)/+",
-  "genotype_id": null,
+  "genotype_id": "MGI:6430609",
   "construct": "1.13 Mb hemizygous deletion (Dgcr2-Hira, chr16:17,840,564-18,970,580 GRCm38/mm10) on C57BL/6N background",
   "assay": "phencyclidine-induced locomotor activity",
   "assay_id": null,
@@ -43,5 +69,5 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "source_quote": "Age-dependent hypersensitivity to PCP-induced locomotion in Df(h22q11)/+ mice (n = 12/group) (t-test was conducted for each week; W7: t22 = 1.10, p = 0.28 at 2.5 mg/kg; t22 = -0.68, p = 0.50 at 5.0 mg/kg; W9: T = 90, p = 0.011 for vehicle; T = 187, p = 0.035 at 1.25 mg/kg; t22 = -2.33, p = 0.029 at 2.5 mg/kg; t22 = -0.91, p = 0.37 at 5.0 mg/kg).",
-  "notes": "Cohorts 15 and 16 (n = 12/group), subcutaneous PCP (1.25, 2.5, or 5.0 mg/kg, 10 mL/kg) following 60 min habituation. Note that at W9, vehicle also differed (T = 90, p = 0.011) and 5.0 mg/kg did not differ (p = 0.37)."
+  "notes": "Cohorts 15 and 16 (n = 12/group), subcutaneous PCP (1.25, 2.5, or 5.0 mg/kg, 10 mL/kg) following 60 min habituation. Note that at W9, vehicle also differed (T = 90, p = 0.011) and 5.0 mg/kg did not differ (p = 0.37). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (NCBITaxon:10090 for mouse genes); RTX-KG2 TRAPI endpoint unavailable (HTTP 404). Claim-only (age-dependent genotype x drug challenge hypersensitivity to PCP-induced hyperactivity)."
 }
