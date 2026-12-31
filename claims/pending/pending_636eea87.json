@@ -8,22 +8,55 @@
   "source_date": "2009-04-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5297",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "PI4KA",
+    "subject_id": "NCBIGene:5297",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "schizophrenia",
+    "object_id": "MONDO:0005090",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -33,7 +66,7 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0000435",
   "variant": null,
   "pending_id": "636eea87",
   "claim_text": "In 79 Caucasian adults with 22q11.2 deletion syndrome hemizygous for PIK4CA, the G-allele of the intronic PIK4CA SNP rs165793 is significantly associated with schizophrenia or schizoaffective disorder (32/32 cases vs 36/47 [77%] controls; P = 0.002).",
@@ -43,5 +76,5 @@
   "knowledge_level": "statistical_association",
   "assay": "KASPar allele-specific PCR assay",
   "source_quote": "The intronic SNP rs165793 was significantly associated with schizophrenia; the G-allele was found in all 32 cases and in 36/47 controls (77%), P = 0.002.",
-  "notes": "Bonferroni-corrected P = 0.006 (for 3 single-allele comparisons, Table I). Because no case carried the A-allele (empty cell), OR was estimated at 9.47 (95% CI: 1.16-77.56) by artificially attributing one rs165793-A call to the case group. Replicates the general-population association reported by Jungerius et al. (2007, PMID:17893707). Cohort: 32 cases (schizophrenia or schizoaffective disorder) and 47 controls without psychotic illness."
+  "notes": "Bonferroni-corrected P = 0.006 (for 3 single-allele comparisons, Table I). Because no case carried the A-allele (empty cell), OR was estimated at 9.47 (95% CI: 1.16-77.56) by artificially attributing one rs165793-A call to the case group. Replicates the general-population association reported by Jungerius et al. (2007, PMID:17893707). Cohort: 32 cases (schizophrenia or schizoaffective disorder) and 47 controls without psychotic illness. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): NCBIGene:5297 (PI4KA, alias PIK4CA) GENE_ASSOCIATED_WITH_CONDITION MONDO:0005090 (schizophrenia); co-occurring conditions MONDO:0005487 (schizoaffective disorder), MONDO:0018923 (22q11.2 deletion syndrome); context NCBITaxon:9606 (Homo sapiens), OBI:0000435 (genotyping assay). RTX-KG2 check unavailable locally (No module named literature.rtx_kg2)."
 }

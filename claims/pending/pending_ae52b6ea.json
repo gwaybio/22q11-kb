@@ -8,7 +8,28 @@
   "source_date": "2009-04-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5297",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +40,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -33,7 +59,7 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0000435",
   "variant": null,
   "pending_id": "ae52b6ea",
   "claim_text": "In 79 Caucasian adults with 22q11.2 deletion syndrome hemizygous for PIK4CA, the G-allele of PIK4CA SNP rs165862 was not significantly associated with schizophrenia or schizoaffective disorder (22/32 [69%] cases vs 22/47 [47%] controls; P = 0.054).",
@@ -43,5 +69,5 @@
   "knowledge_level": "statistical_association",
   "assay": "KASPar allele-specific PCR assay",
   "source_quote": "The G-allele of rs165862 was found in 22/32 (69%) cases versus 22/47 (47%) controls ( P = 0.054).",
-  "notes": "Borderline trend that did not reach statistical significance (uncorrected P = 0.054; Bonferroni-corrected P = 0.162 for 3 single-allele comparisons; OR = 2.50, 95% CI: 0.98-6.41, Table I)."
+  "notes": "Borderline trend that did not reach statistical significance (uncorrected P = 0.054; Bonferroni-corrected P = 0.162 for 3 single-allele comparisons; OR = 2.50, 95% CI: 0.98-6.41, Table I). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): NCBIGene:5297 (PI4KA, alias PIK4CA), MONDO:0005090 (schizophrenia), MONDO:0005487 (schizoaffective disorder), MONDO:0018923 (22q11.2 deletion syndrome); context NCBITaxon:9606 (Homo sapiens), OBI:0000435 (genotyping assay). Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding for specific SNP rs165862 (P = 0.054); RTX-KG2 check N/A."
 }
