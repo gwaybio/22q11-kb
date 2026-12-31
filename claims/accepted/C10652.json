@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C10652",
   "resurrected_from": null,
   "source_pmid": "PMID:20439995",
   "source_doi": "DOI:10.1083/jcb.200912037",
@@ -7,7 +7,7 @@
   "source_year": 2010,
   "source_date": "2010-05-03",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Protein",
@@ -15,18 +15,13 @@
       "edge_type": "HAS_SUBJECT"
     },
     {
-      "label": "Protein",
-      "identifier": "UniProtKB:P35916",
+      "label": "Pathway",
+      "identifier": "GO:0001935",
       "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Gene",
       "identifier": "NCBIGene:6899",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Gene",
-      "identifier": "NCBIGene:2324",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -37,8 +32,8 @@
     "subject": "TBX1",
     "subject_id": "UniProtKB:O43435",
     "predicate": "ACTIVATES",
-    "object": "FLT4",
-    "object_id": "UniProtKB:P35916",
+    "object": "endothelial cell proliferation",
+    "object_id": "GO:0001935",
     "result_polarity": "positive"
   },
   "bel_notation": null,
@@ -52,21 +47,25 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
-  "pending_id": "4f9ba78c",
-  "claim_text": "siRNA-mediated knockdown of endogenous TBX1 (~80% mRNA reduction) in cultured HUVECs reduces VEGFR3 mRNA expression by 40% across multiple experiments.",
+  "pending_id": null,
+  "claim_text": "Overexpression of human TBX1 (3 ug expression vector) in cultured HUVECs increases endothelial cell proliferation >1.8-fold above empty-vector controls, as measured by anti-phosphohistone H3 immunocytofluorescence.",
   "claim_type": "molecular_function",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000178",
   "knowledge_level": "observation",
   "organism": "human",
   "cell_type": "human umbilical vein endothelial cell (HUVEC)",
-  "assay": "siRNA knockdown and qRT-PCR",
-  "source_quote": "Because HUVECs express endogenous TBX1, we knocked it down using siRNA to test whether VEGFR3 expression responds to it. We obtained an ∼80% reduction in TBX1 expression and a 40% reduction in VEGFR3 expression in multiple experiments (Fig. 4 I).",
-  "notes": "Normalized to GAPDH relative to control siRNA; reduced TBX1 protein expression was confirmed by Western blotting. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground), EBI OLS4 (MP/GO/CL/UBERON/OBI), Cellosaurus, and UniProtKB; RTX-KG2 helper unavailable locally. Triple: UniProtKB:O43435 (TBX1) ACTIVATES UniProtKB:P35916 (FLT4/VEGFR3), supported by TBX1 siRNA knockdown reducing VEGFR3 mRNA by 40% in HUVECs.",
+  "assay": "anti-phosphohistone H3 immunocytofluorescence",
+  "source_quote": "We evaluated cell proliferation by immunocytofluorescence with anti\u2013phosphohistone H3. In HUVECs transfected with 3 \u00b5g human TBX1 expression vector, cell proliferation increased >1.8-fold above that of control cultures (Fig. 4 G).",
+  "notes": "Increased TBX1 protein expression after transfection was confirmed by Western blotting. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground), EBI OLS4 (MP/GO/CL/UBERON/OBI), Cellosaurus, and UniProtKB; RTX-KG2 helper unavailable locally. Triple: UniProtKB:O43435 (TBX1) ACTIVATES GO:0001935 (endothelial cell proliferation). assay_id left null (no exact OBI term for anti-pHH3 immunocytofluorescence).",
   "organism_id": "NCBITaxon:9606",
-  "cell_type_id": "CL:0002618",
-  "assay_id": "OBI:0000911"
+  "cell_type_id": "CL:0002618"
 }
