@@ -8,7 +8,28 @@
   "source_date": "2010-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004994",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008428",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +40,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "Df(16)A+/-",
+  "genotype_id": "MGI:3798964",
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
@@ -31,7 +59,9 @@
   "pending_id": "44e7f47a",
   "claim_text": "Pre-training hippocampal-prefrontal theta (4-12 Hz) coherence measured during habituation significantly and inversely predicts the number of days required to reach T-maze working memory learning criterion across genotypes (ANCOVA main effect of coherence P = 0.0097) and within Df(16)A+/- mice alone (r = -0.75, P = 0.02, n = 9), whereas the correlation does not reach significance in wild-type mice alone (P = 0.49, n = 10).",
   "tissue": "medial prefrontal cortex and dorsal CA1 region of the hippocampus",
+  "tissue_id": null,
   "assay": "simultaneous local field potential (LFP) electrophysiological recording during T-maze habituation and discrete non-match-to-sample spatial working memory acquisition",
+  "assay_id": "OBI:0002189",
   "source_quote": "As shown in Fig. 3c, animals with stronger theta coherence before training took fewer days to reach criterion (genotype-by-coherence analysis of covariance, P = 0.0097 for a main effect of coherence). This relationship could also be observed in the Df(16)A+/− mice alone (correlation coefficient, r = −0.75, P = 0.02) but did not reach significance in wild-type mice (P = 0.49).",
-  "notes": "Criterion defined as 3 consecutive days with >=70% correct choices; similar results held with a 2-day criterion (Supplementary Fig. 4). Pre-training coherence was computed during continuous movement (>10 cm/s)."
+  "notes": "Criterion defined as 3 consecutive days with >=70% correct choices; similar results held with a 2-day criterion (Supplementary Fig. 4). Pre-training coherence was computed during continuous movement (>10 cm/s). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and Alliance/MGI (MGI:3798964 Del(16Dgcr2-Hira)3Aam, synonym Df(16)A); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7) because claim reports a quantitative predictive correlation between two phenotypes (pre-training theta coherence and days to learning criterion). tissue_id left null because recording spans two regions: medial prefrontal cortex (UBERON:4450000) and CA1 field of hippocampus (UBERON:0003881)."
 }

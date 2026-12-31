@@ -8,22 +8,57 @@
   "source_date": "2010-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008428",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004994",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal spatial working memory",
+    "object_id": "MP:0008428",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "Df(16)A+/-",
+  "genotype_id": "MGI:3798964",
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
@@ -31,7 +66,9 @@
   "pending_id": "e7a59ae2",
   "claim_text": "During T-maze spatial working memory training, wild-type mice (n = 10) significantly increase hippocampal-prefrontal theta coherence (P = 0.012) and choice accuracy (P = 0.005) from early (trials 1-5) to middle (trials 26-30) training phases, whereas Df(16)A+/- mice (n = 9) show no significant early-to-middle change (coherence P = 0.26; accuracy P = 0.086) and only increase both in the late phase at criterion (coherence P = 0.0008; accuracy P = 0.016).",
   "tissue": "medial prefrontal cortex and dorsal CA1 region of the hippocampus",
+  "tissue_id": null,
   "assay": "simultaneous local field potential (LFP) electrophysiological recording during discrete non-match-to-sample T-maze spatial working memory training",
+  "assay_id": "OBI:0002189",
   "source_quote": "In wild-type mice, both theta coherence (P = 0.012, paired t-test) and choice accuracy (P = 0.005) improved between early (trials 1–5) and middle (trials 26–30) phases of training. In contrast, neither theta coherence (P = 0.26) nor choice accuracy (P = 0.086) changed between early and middle training phases in Df(16)A+/− mice, but both increased in the late phase (when animals reached criterion performance; P = 0.0008 and 0.016 for coherence and behaviour, respectively).",
-  "notes": "Results were robust to alternative definitions of trial phases (Supplementary Fig. 5)."
+  "notes": "Results were robust to alternative definitions of trial phases (Supplementary Fig. 5). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and Alliance/MGI (MGI:3798964 Del(16Dgcr2-Hira)3Aam, synonym Df(16)A); RTX-KG2 check unavailable (literature.rtx_kg2 absent). tissue_id left null because recording spans two regions: medial prefrontal cortex (UBERON:4450000) and CA1 field of hippocampus (UBERON:0003881)."
 }
