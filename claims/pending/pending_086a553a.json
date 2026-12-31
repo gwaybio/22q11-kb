@@ -14,10 +14,27 @@
   "source_tier": "primary",
   "source_quote": "The deduced amino acid sequence of this cDNA, GGT-rel, exhibited an overall similarity of 39.5% with human GGT. Sequences that could represent a heavy and a light chain, analogous to GGT, as well as a putative transmembrane region were identified in GGT-rel.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "GGT5",
+    "subject_id": "NCBIGene:2687",
+    "predicate": "HOMOLOGOUS_TO",
+    "object": "GGT1",
+    "object_id": "NCBIGene:2678"
+  },
   "bel_notation": null,
-  "related_nodes": [],
-  "notes": "Full text unavailable, extracted from abstract. PMC52071 XML does not allow full-text download and PMC/Europe PMC HTML/PDF pages are gated by anti-bot/reCAPTCHA challenges; no local PDF available.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2687",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2678",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Full text unavailable, extracted from abstract. PMC52071 XML does not allow full-text download and PMC/Europe PMC HTML/PDF pages are gated by anti-bot/reCAPTCHA challenges; no local PDF available. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606; RTX-KG2 TRAPI unavailable). GGT-rel = GGT5 (NCBIGene:2687), human GGT = GGT1 (NCBIGene:2678), placenta = UBERON:0001987. Triple: NCBIGene:2687 HOMOLOGOUS_TO NCBIGene:2678 (biolink:homologous_to).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,11 +43,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "placenta",
+  "tissue_id": "UBERON:0001987",
   "assay": "cDNA cloning and deduced amino acid sequence comparison"
 }

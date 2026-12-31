@@ -16,8 +16,24 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
-  "notes": "Full text unavailable, extracted from abstract. PMC52071 XML does not allow full-text download and PMC/Europe PMC HTML/PDF pages are gated by anti-bot/reCAPTCHA challenges; no local PDF available.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2687",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:16978",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:28666",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Full text unavailable, extracted from abstract. PMC52071 XML does not allow full-text download and PMC/Europe PMC HTML/PDF pages are gated by anti-bot/reCAPTCHA challenges; no local PDF available. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606; RTX-KG2 TRAPI unavailable). Entities: GGT5/GGT-rel (NCBIGene:2687), leukotriene C4 (CHEBI:16978), leukotriene D4 (CHEBI:28666); context: NCBITaxon:9606. Claim-only (semantic_triple: null, DESIGN.md A7): enzymatic substrate-to-product conversion has no applicable predicate in edge_constraints.yaml.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,10 +42,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "transfectant overexpression leukotriene C4 conversion assay"
 }
