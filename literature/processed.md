@@ -494,3 +494,4 @@
 | van Amelsvoort 2001 | 11331556 | 9 | 2026-12-30 | a5beb6a0, cc0b23e6, bbbc026e, fea02325, 985b1b01, e8ec36f4, 0a4c1fb8, c74c59d6, a8a2dbc3 |
 | Mears 1995 | 7668296 | 3 | 2026-12-30 | 26695bc7,59a15b31,db02df83 |
 | Warburton 1991 | 1928105 | 0 | 2026-12-30 | out of scope (0 claims) |
+| Lindblom 1994 | 8178827 | 3 | 2026-12-30 | 69067fc5, b9ff24a3, c4c817c2 |
