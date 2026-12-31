@@ -442,3 +442,4 @@
 | Deciphering Developmental Disorders Study 2015 | 25533962 | 0 | 2026-12-30 | 0 claims |
 | Iossifov 2014 | 25363768 | 0 | 2026-12-30 | 0 claims |
 | Marshall 2008 | 18252227 | 5 | 2026-12-30 | 393ae615, adb3e214, 03bdb97a, 7c2f2f04, cdae2375 |
+| Talkowski 2012 | 22521361 | 0 | 2026-12-30 | out of scope (0 claims) |
