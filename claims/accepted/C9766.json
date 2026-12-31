@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "19394a95",
+  "claim_id": "C9766",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Co-treatment with the NF-kappaB inhibitor IMD-0354 significantly decreases complement component 4 (C4) secretion from human iPSC-derived astrocytes under basal and pro-inflammatory (IFN-gamma and poly(I:C)) conditions.",
+  "claim_text": "Co-treatment with the BET bromodomain inhibitor JQ1 blocks IFN-gamma- and poly(I:C)-induced complement component 4 (C4) secretion and reduces secreted C4 below baseline in human iPSC-derived astrocytes (1016A and Mito234 lines).",
   "claim_type": "drug_response",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000178",
@@ -12,14 +12,14 @@
   "source_year": 2023,
   "source_date": "2023-01-10",
   "source_tier": "primary",
-  "source_quote": "When we challenged the astrocytes with inflammatory stimuli and co-treated with IMD-0354, we observed a significant decrease in C4 secretion under all conditions tested (Figure S5J).",
-  "status": "pending",
+  "source_quote": "We then asked if JQ1 could reduce the effects of two different inflammatory stimuli, IFN-\u03b3 and poly(I:C), both of which increased the secretion of C4. C4 secretion was blocked and returned below baseline when 1016A- and Mito234-hASTROs were co-treated with pro-inflammatory stimuli and JQ1 (Figure 5C).",
+  "status": "accepted",
   "semantic_triple": null,
   "bel_notation": null,
   "related_nodes": [
     {
       "label": "Drug",
-      "identifier": "CHEBI:93310",
+      "identifier": "CHEBI:137113",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -56,6 +56,11 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -67,5 +72,5 @@
   "cell_type_id": "CL:0000127",
   "assay": "anti-human C4 ELISA",
   "assay_id": "OBI:0000661",
-  "notes": "Figure S5J. IMD-0354 also inhibited poly(I:C)-induced p65 nuclear translocation (Figures S5G-S5H) and reduced C4B mRNA at 48 h in 1016A-hASTROs (Figure S5I). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (CHEBI:93310 IMD-0354, UniProtKB:P01579 IFNG, CHEBI:84491 poly(I:C), UniProtKB:P0C0L4 Complement C4-A, UniProtKB:P0C0L5 Complement C4-B; NCBITaxon:9606, CL:0000127, OBI:0000661 ELISA). Claim-only (semantic_triple: null, DESIGN.md A7): co-treatment reduction of total C4 (C4A+C4B) protein secretion under basal and inflammatory conditions has no single-target INHIBITS predicate in edge_constraints.yaml. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
+  "notes": "Figure 5C. Unpaired t test (p <= 0.005, n=4 wells per condition). JQ1 also blocked IFN-gamma-induced CXCL10 and IL-6 secretion (Figure 5D). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (CHEBI:137113 JQ1, UniProtKB:P01579 IFNG, CHEBI:84491 poly(I:C), UniProtKB:P0C0L4 Complement C4-A, UniProtKB:P0C0L5 Complement C4-B; NCBITaxon:9606, CL:0000127, OBI:0000661 ELISA). Claim-only (semantic_triple: null, DESIGN.md A7): co-treatment reduction of total C4 (C4A+C4B) protein secretion below baseline under IFN-gamma/poly(I:C) stimuli has no single-target INHIBITS predicate in edge_constraints.yaml. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
