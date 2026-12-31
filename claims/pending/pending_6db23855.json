@@ -12,7 +12,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18951",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002063",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002062",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +37,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +53,7 @@
   "source_quote": "In contrast, Sept5 deficiency in 129E mice delayed and facilitated this behavior in KO mice and HT mice, respectively, at early sessions only (genotype, F2,457 = 1.22, n.s.; genotype×session, F10,2285 = 3.64, P < 0.01).",
   "genotype": "Sept5-/- (KO), Sept5+/- (HT), and Sept5+/+ (WT) on 129X1/SvJ-backcrossed F2 (129E) genetic background",
   "assay": "L-maze rewarded goal approach (6 trials/day for 6 days)",
-  "notes": "Male mice aged 3-7 months under food deprivation (86-96% free-feeding body weight, equal across genotypes). Split from M genetic background claim per A5."
+  "notes": "Male mice aged 3-7 months under food deprivation (86-96% free-feeding body weight, equal across genotypes). Split from M genetic background claim per A5. Grounding (2026-12-30): SRI Name Resolver + Node Normalizer + OLS4 (NCBIGene:18951 Septin5 [NCBITaxon:10090], OBI:0003712 assay of organismal behavior). Claim-only (semantic_triple: null per A7): genotype x session interaction on 129E background with opposite early-session effects in KO (delayed) vs HT (facilitated) and null main effect.",
+  "organism_id": "NCBITaxon:10090",
+  "assay_id": "OBI:0003712"
 }

@@ -10,9 +10,27 @@
   "source_date": "2009-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Sept5",
+    "subject_id": "NCBIGene:18951",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "increased prepulse inhibition",
+    "object_id": "MP:0009141",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18951",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009141",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +39,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +55,7 @@
   "source_quote": "PPI increased as the prepulse intensity was increased (F3,405 = 51.53, P < 0.01) (Fig. 3B). KO mice showed higher levels of PPI than WT or HT mice (F2,135 = 4.27, P < 0.05).",
   "genotype": "Sept5-/- (KO), Sept5+/- (HT), and Sept5+/+ (WT) on mixed (M) and 129X1/SvJ-backcrossed (129E) genetic backgrounds",
   "assay": "prepulse inhibition of acoustic startle response (4, 8, 12, and 16 dB above 65 dB background; 120 dB pulse)",
-  "notes": "Male mice aged 3-5 months; M group: WT n = 20, HT n = 25, KO n = 16; 129E group: WT n = 28, HT n = 27, KO n = 25. Consistent with Paylor et al. (2006, PMID:16684884) showing normal PPI in Sept5+/- mice, and extending to increased PPI in Sept5-/- mice."
+  "notes": "Male mice aged 3-5 months; M group: WT n = 20, HT n = 25, KO n = 16; 129E group: WT n = 28, HT n = 27, KO n = 25. Consistent with Paylor et al. (2006, PMID:16684884) showing normal PPI in Sept5+/- mice, and extending to increased PPI in Sept5-/- mice. Grounding (2026-12-30): SRI Name Resolver + Node Normalizer + OLS4 (NCBIGene:18951 Septin5 [NCBITaxon:10090], OBI:0003712 assay of organismal behavior). RTX-KG2 PloverDB (2026-12-30): 0 existing edges for subject-object pair.",
+  "organism_id": "NCBITaxon:10090",
+  "assay_id": "OBI:0003712"
 }
