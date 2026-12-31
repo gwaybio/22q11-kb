@@ -8,7 +8,20 @@
   "source_date": "2011-12-15",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "name": "Tbx1",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001362",
+      "name": "abnormal anxiety-related response",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,16 +33,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
   "tissue_id": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0003712",
   "variant": null,
   "pending_id": "87489295",
   "claim_text": "Congenic Tbx1 heterozygous mice do not differ from wild-type mice in elevated plus maze anxiety-related behavior, measured by relative time spent in open arms (t(19) = 0.052, P = 0.9587) and open-arm visit frequency (t(19) = 0.192, P = 0.8498).",
@@ -43,5 +61,5 @@
   "tissue": null,
   "cell_type": null,
   "assay": "elevated plus maze",
-  "notes": "Negative finding (Fig. 1D); 2-month-old male mice, WT n = 8, HT n = 13. Authors note both genotypes spent low relative time (~4%) in open arms."
+  "notes": "Negative finding (Fig. 1D); 2-month-old male mice, WT n = 8, HT n = 13. Authors note both genotypes spent low relative time (~4%) in open arms. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:10090 for mouse genes) and EBI OLS4; RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding in elevated plus maze (P = 0.9587, P = 0.8498); genotype_id left null."
 }

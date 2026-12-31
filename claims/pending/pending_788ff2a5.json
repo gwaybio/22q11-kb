@@ -8,11 +8,31 @@
   "source_date": "2011-12-15",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "name": "Tbx1",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001529",
+      "name": "abnormal vocalization",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal vocalization",
+    "object_id": "MP:0001529",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,16 +40,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
   "tissue_id": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0003712",
   "variant": null,
   "pending_id": "788ff2a5",
   "claim_text": "Congenic Tbx1 heterozygous mouse pups emit specific ultrasonic vocalization call categories less frequently (genotype F1,28 = 7.03, P = 0.013) and for shorter durations (genotype F1,28 = 7.92, P = 0.0088) during maternal separation than wild-type pups.",
@@ -43,5 +68,5 @@
   "tissue": null,
   "cell_type": null,
   "assay": "ultrasonic vocalization assay",
-  "notes": "Fig. 2; female congenic Tbx1+/- pups tested at P7-8 during 5 min maternal separation (WT n = 9, HT n = 21). Reduced frequency in complex, two-syllable, composite, frequency steps, and flat calls; shorter duration in harmonics, two-syllable, composite, and frequency steps calls; simple calls (upward, downward, hump, short) were unaffected. Note: Figure 2 caption prints F 1,252 for genotype x category interaction (likely df typo for F 9,252)."
+  "notes": "Fig. 2; female congenic Tbx1+/- pups tested at P7-8 during 5 min maternal separation (WT n = 9, HT n = 21). Reduced frequency in complex, two-syllable, composite, frequency steps, and flat calls; shorter duration in harmonics, two-syllable, composite, and frequency steps calls; simple calls (upward, downward, hump, short) were unaffected. Note: Figure 2 caption prints F 1,252 for genotype x category interaction (likely df typo for F 9,252). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:10090 for mouse genes) and EBI OLS4; RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 absent). Triple: NCBIGene:21380 (Tbx1) GENE_ASSOCIATED_WITH_CONDITION MP:0001529 (abnormal vocalization); genotype_id left null."
 }

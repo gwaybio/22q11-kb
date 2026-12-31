@@ -8,11 +8,31 @@
   "source_date": "2011-12-15",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "name": "Tbx1",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002557",
+      "name": "abnormal social/conspecific interaction behavior",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal social/conspecific interaction behavior",
+    "object_id": "MP:0002557",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,16 +40,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
   "tissue_id": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0003712",
   "variant": null,
   "pending_id": "c60a517e",
   "claim_text": "Congenic Tbx1 heterozygous mice exhibit reduced active and passive affiliative social interaction compared with wild-type mice.",
@@ -43,5 +68,5 @@
   "tissue": null,
   "cell_type": null,
   "assay": "social interaction test",
-  "notes": "Male congenic Tbx1+/- mice (backcrossed 10 generations to C57BL/6J) tested at 2 months of age with age-matched C57BL/6J stimulus mice across two 5-min sessions (Fig. 1A; genotype F1,18 = 18.23, P = 0.0005; genotype x form F2,36 = 6.67, P = 0.0034; genotype x form x session F2,36 = 10.71, P = 0.0002; WT n = 7, HT n = 13)."
+  "notes": "Male congenic Tbx1+/- mice (backcrossed 10 generations to C57BL/6J) tested at 2 months of age with age-matched C57BL/6J stimulus mice across two 5-min sessions (Fig. 1A; genotype F1,18 = 18.23, P = 0.0005; genotype x form F2,36 = 6.67, P = 0.0034; genotype x form x session F2,36 = 10.71, P = 0.0002; WT n = 7, HT n = 13). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:10090 for mouse genes) and EBI OLS4; RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 absent). Triple: NCBIGene:21380 (Tbx1) GENE_ASSOCIATED_WITH_CONDITION MP:0002557 (abnormal social/conspecific interaction behavior); genotype_id left null (specific MGI allele symbol not stated in claim)."
 }

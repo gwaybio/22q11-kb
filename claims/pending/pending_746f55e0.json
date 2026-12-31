@@ -8,7 +8,20 @@
   "source_date": "2011-12-15",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "name": "Tbx1",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003107",
+      "name": "abnormal response to novelty",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,16 +33,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
   "tissue_id": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0003712",
   "variant": null,
   "pending_id": "746f55e0",
   "claim_text": "Congenic Tbx1 heterozygous mice show no reduction in novel non-mouse object contact compared with wild-type mice, instead showing a non-significant trend toward higher contact in the first session (genotype F1,22 = 2.89, P = 0.103; genotype x session F1,22 = 4.01, P = 0.0576).",
@@ -43,5 +61,5 @@
   "tissue": null,
   "cell_type": null,
   "assay": "novel object contact test",
-  "notes": "Fig. 1C; WT n = 9, HT n = 15 (2-month-old male mice, two 5-min sessions with a modified Falcon tube). Overall genotype and genotype x session ANOVA terms were non-significant trends, with Newman-Keuls post hoc P < 0.01 in session 1."
+  "notes": "Fig. 1C; WT n = 9, HT n = 15 (2-month-old male mice, two 5-min sessions with a modified Falcon tube). Overall genotype and genotype x session ANOVA terms were non-significant trends, with Newman-Keuls post hoc P < 0.01 in session 1. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:10090 for mouse genes) and EBI OLS4; RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): non-significant statistical finding for novel non-mouse object contact (P = 0.103); genotype_id left null."
 }

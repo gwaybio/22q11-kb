@@ -8,11 +8,31 @@
   "source_date": "2011-12-15",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "name": "Tbx1",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002797",
+      "name": "increased thigmotaxis",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "increased thigmotaxis",
+    "object_id": "MP:0002797",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,16 +40,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
   "tissue_id": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0003712",
   "variant": null,
   "pending_id": "96b89263",
   "claim_text": "Congenic Tbx1 heterozygous mice exhibit increased thigmotaxis, spending significantly more time in the margin of an inescapable open field than wild-type mice (genotype F1,27 = 6.33, P = 0.0181).",
@@ -43,5 +68,5 @@
   "tissue": null,
   "cell_type": null,
   "assay": "open field test",
-  "notes": "Fig. 1E; 2-month-old male mice during a 30-min inescapable open field session, WT n = 10, HT n = 19."
+  "notes": "Fig. 1E; 2-month-old male mice during a 30-min inescapable open field session, WT n = 10, HT n = 19. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:10090 for mouse genes) and EBI OLS4; RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 absent). Triple: NCBIGene:21380 (Tbx1) GENE_ASSOCIATED_WITH_CONDITION MP:0002797 (increased thigmotaxis); genotype_id left null."
 }
