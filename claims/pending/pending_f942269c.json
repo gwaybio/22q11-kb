@@ -11,9 +11,27 @@
   "source_year": 2006,
   "source_date": "2006-05-15",
   "status": "pending",
-  "related_nodes": [],
-  "notes": null,
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003703",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (mouse NCBITaxon:10090, MP/UBERON/OBI); RTX-KG2 lookup unavailable.",
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal vestibulocochlear ganglion morphology",
+    "object_id": "MP:0003703",
+    "result_polarity": "positive"
+  },
   "source_quote": "As in the Tbx1 \u2212/\u2212 mutants, the CVG at E11.5 is duplicated around the OV anterior\u2013posterior midline in both Foxg1-Cre and Pax2-Cre conditional mutants ( Fig. 4E and F).",
   "bel_notation": null,
   "curation_history": [
@@ -21,6 +39,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -28,5 +51,8 @@
   "organism": "mouse",
   "tissue": "cochleovestibular ganglion, otic vesicle",
   "genotype": "Tbx1 null/flox; Foxg1-Cre/+",
-  "assay": "immunohistochemistry with m2H3 anti-neurofilament antibody"
+  "assay": "immunohistochemistry with m2H3 anti-neurofilament antibody",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002827",
+  "assay_id": "OBI:0001986"
 }

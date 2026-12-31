@@ -11,9 +11,32 @@
   "source_year": 2006,
   "source_date": "2006-05-15",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Small ABR sample size (n = 5); incomplete penetrance matches E17.5 inner ear histology (12/16 ears affected).",
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001967",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004738",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Small ABR sample size (n = 5); incomplete penetrance matches E17.5 inner ear histology (12/16 ears affected). Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (mouse NCBITaxon:10090, MP/UBERON/OBI); RTX-KG2 lookup unavailable.",
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "deafness",
+    "object_id": "MP:0001967",
+    "result_polarity": "positive"
+  },
   "source_quote": "To assess adult Pax2-Cre KO mutants for hearing defects, we performed auditory brainstem response (ABR) testing. As predicted, based on the loss of sensory structures, 3/5 mutants analyzed ( n = 5) have no hearing on either the left or right side as compared with control littermates (Supplementary Material, Fig. S2).",
   "bel_notation": null,
   "curation_history": [
@@ -21,6 +44,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -28,5 +56,7 @@
   "organism": "mouse",
   "tissue": "inner ear",
   "genotype": "Tbx1 null/flox; Pax2-Cre tg",
-  "assay": "auditory brainstem response (ABR) testing"
+  "assay": "auditory brainstem response (ABR) testing",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001846"
 }
