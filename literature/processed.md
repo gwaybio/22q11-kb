@@ -409,3 +409,4 @@
 | Scutt 2001 | 11803519 | 10 | 2026-12-30 | 1a3992cb, 172689a0, 842ba222, 4e70f1b4, 331658b8, ab8b5183, 72002979, 13f27716, e2693779, a429360a |
 | Liu 2002 | 11891283 | 14 | 2026-12-30 | 6fcf4499, 9ac538e9, 0c48065f, c7407c25, 913b051a, 0e908f6b, 08026ca4, d7c44ab2, 88978d01, 5610da7b, 0a22f087, 5330745e, 9df082ce, 92b430b7 |
 | Gogos 1998 | 9707588 | 16 | 2026-12-30 | 6134750d, bc96c76c, 16290a99, 38aa8439, 881387aa, 16828080, 3b35024e, 7032fe6c, c9b09066, 8358e7cf, 4debd767, 70b04e87, 3745fdc7, b81127ee, 5a6c21b4, c58edefc |
+| Karpinski BA et al. (2014) Dis Model Mech | 24357327 | 15 | 2026-12-30 | pending_36beead8, pending_5de4d004, pending_9b0f1d3b, pending_62b1b6bf, pending_b55eccea, pending_e1efef40, pending_b36277f2, pending_a6e6550c, pending_3f584e82, pending_1e7e3189, pending_3efe3a3c, pending_9b8513f2, pending_d395690d, pending_362219c7, pending_a0f522bc |
