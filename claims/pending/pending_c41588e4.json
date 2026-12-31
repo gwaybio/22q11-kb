@@ -14,9 +14,42 @@
   "source_tier": "primary",
   "source_quote": "Children with 22q11.2DS had a higher mean age of learning to ride a bike and do up buttons compared with control siblings (difference of 14.26 months for learning to ride a bike; 22.21 months for doing up buttons, Table 2). Developmental coordination problems correlated with age of attainment of doing up buttons (r = −0.51, P < 0.001); but not tying shoelaces (r = −0.43, P = 0.060) or riding a bike (r = −0.27, P = 0.086); whereas no associations were found for the siblings.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Motor delay",
+    "object_id": "HP:0001270",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001270",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010862",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002194",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002311",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -24,12 +57,18 @@
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
   "assay": "Parent-reported motor developmental milestones and DCDQ",
-  "notes": "Milestone comparisons in children who had attained each milestone: bike (40 22q11.2DS, 27 siblings), buttons (48 22q11.2DS, 25 siblings), shoelaces (20 22q11.2DS, 24 siblings).",
+  "notes": "Milestone comparisons in children who had attained each milestone: bike (40 22q11.2DS, 27 siblings), buttons (48 22q11.2DS, 25 siblings), shoelaces (20 22q11.2DS, 24 siblings). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001270 (Motor delay), HP:0010862 (Delayed fine motor development), HP:0002194 (Delayed gross motor development), HP:0002311 (Incoordination), NCBITaxon:9606 (Homo sapiens).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
-  ]
+  ],
+  "organism_id": "NCBITaxon:9606"
 }
