@@ -7,7 +7,28 @@
   "source_date": "2008-09-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000220",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +40,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -32,7 +58,7 @@
   "genotype": "chromosome 22q11.2 deletion (FISH Vysis N25 probe)",
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0003094",
   "variant": null,
   "pending_id": "9046c0b2",
   "claim_text": "Chromosome 22q11.2 deletion syndrome can present in adulthood (age 29 years) with late-onset symptomatic hypocalcemia due to hypoparathyroidism after a childhood history of transient neonatal hypocalcemia and velopharyngeal incompetence.",
@@ -42,5 +68,5 @@
   "knowledge_level": "observation",
   "source_quote": "We report a 29 year old female with mild dysmorphic facial features, presenting with late onset symptomatic hypocalcaemia in adulthood. The presence of hypoparathyroidism in association with a history of transient neonatal hypocalcaemia and velopharyngeal incompetence during childhood, prompted chromosomal analysis for DiGeorge Syndrome.",
   "assay": "fluorescence in situ hybridization (FISH) with Vysis N25 probe",
-  "notes": "Single-patient case report (29-year-old female with FISH-confirmed 22q11.2 deletion using Vysis N25 probe). Adult corrected serum calcium was 1.64 mmol/L (RR 2.10-2.60 mmol/L) with inappropriately normal PTH of 36 pg/mL (RR 10-65 pg/mL) and positive Trousseau's sign; neonatal hypocalcemia was 1.55 mmol/L at day 2 of life."
+  "notes": "Single-patient case report (29-year-old female with FISH-confirmed 22q11.2 deletion using Vysis N25 probe). Adult corrected serum calcium was 1.64 mmol/L (RR 2.10-2.60 mmol/L) with inappropriately normal PTH of 36 pg/mL (RR 10-65 pg/mL) and positive Trousseau's sign; neonatal hypocalcemia was 1.55 mmol/L at day 2 of life. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and project CURIE registry; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 because the claim describes a multi-phenotype clinical presentation and natural-history trajectory rather than a single binary predicate. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002901 (Hypocalcemia), HP:0000829 (Hypoparathyroidism), HP:0000220 (Velopharyngeal insufficiency), NCBITaxon:9606 (Homo sapiens), OBI:0003094 (fluorescence in situ hybridization)."
 }

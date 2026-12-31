@@ -7,7 +7,23 @@
   "source_date": "2008-09-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000220",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001611",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +35,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -42,5 +63,5 @@
   "knowledge_level": "observation",
   "source_quote": "Velopharyngeal incompetence was present in the form of nasal speech during childhood which subsequently resolved with speech and language therapy.",
   "assay": "clinical follow-up",
-  "notes": "Reported in a 29-year-old female with FISH-confirmed 22q11.2 deletion who also had childhood learning difficulties but achieved full-time employment in adulthood."
+  "notes": "Reported in a 29-year-old female with FISH-confirmed 22q11.2 deletion who also had childhood learning difficulties but achieved full-time employment in adulthood. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and project CURIE registry; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 because speech and language therapy is a behavioral intervention (non-Drug) and the claim describes a clinical outcome. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000220 (Velopharyngeal insufficiency), HP:0001611 (Hypernasal speech), NCBITaxon:9606 (Homo sapiens)."
 }

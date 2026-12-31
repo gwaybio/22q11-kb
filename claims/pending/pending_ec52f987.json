@@ -7,11 +7,49 @@
   "source_date": "2008-09-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000322",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000219",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000369",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000347",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal facial shape",
+    "object_id": "HP:0001999",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -19,10 +57,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -42,5 +85,5 @@
   "knowledge_level": "observation",
   "source_quote": "On examination there was mild facial dysmorphism with a short philtrum, thin upper lip, low set ears, and mild micrognathia (Figure 1). Her nose was not unduly prominent or ‘squared’ as in classic cases of 22q deletion syndrome.",
   "assay": "clinical physical examination",
-  "notes": "Observed in a 29-year-old female with FISH-confirmed 22q11.2 deletion (Vysis N25 probe)."
+  "notes": "Observed in a 29-year-old female with FISH-confirmed 22q11.2 deletion (Vysis N25 probe). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and project CURIE registry; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple MONDO:0018923 HAS_PHENOTYPE HP:0001999 captures the primary facial dysmorphism finding, with specific component features (HP:0000322 Short philtrum, HP:0000219 Thin upper lip vermilion, HP:0000369 Low-set ears, HP:0000347 Micrognathia) in related_nodes. Context: NCBITaxon:9606 (Homo sapiens)."
 }
