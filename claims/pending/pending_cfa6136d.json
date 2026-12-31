@@ -11,39 +11,62 @@
   "source_date": "2017-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Geneva 22q11DS longitudinal cohort (Eliez lab): recruited from the same Geneva longitudinal study as Padula et al. 2015 (PMID:26236404), Maeder et al. 2016 (PMID:27018204), and Scariati et al. 2016a (PMID:27371790)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral white matter morphology",
+    "object_id": "HP:0002500",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002437",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "cfa6136d",
   "claim_text": "Individuals with 22q11.2 deletion syndrome (n = 59 in DTI) exhibit widespread reductions in between-network white matter structural connectivity across CEN-SN (2 connections, FDR P < 0.001), CEN-DMN (5 connections, FDR P <= 0.01), and DMN-SN (2 connections, FDR P <= 0.02) compared with healthy controls (n = 68), whereas only one between-network connection (SN anterior to CEN left parietal) is relatively increased (FDR P < 0.001).",
   "tissue": "cerebral white matter",
   "assay": "3T diffusion tensor imaging (DTI) with FSL Probtrackx probabilistic tractography",
   "source_quote": "After correction for multiple comparisons, between‐networks structural connectivity was significantly reduced in patients with 22q11DS between CEN and SN (CEN right parietal‐SN cingulate, CEN left parietal‐SN left insula), between the CEN and the DMN (CEN left parietal‐DMN anterior, CEN left frontal‐DMN left angular, CEN left parietal‐DMN left MTL, CEN right frontal‐DMN posterior, CED right frontal‐DMN posterior), and between the DMN and the SN (Anterior SN and bilateral DMN angular gyrus) (Fig. 2 and Table 4 ). Only one connection between the CEN and the SN was significantly increased in the group of patients after multiple comparison correction, while no connections were significantly increased between DMN‐CEN and DMN‐SN.",
-  "notes": "Note minor typo in paper prose ('CED right frontal-DMN posterior' for 'DMN right angular-CEN right frontal', which is listed accurately in Table 4 with P_corrected < 0.001). Table 4 lists 9 reduced inter-network connections (DMN anterior-CEN left parietal P_corr < 0.001; DMN left angular-CEN left frontal P_corr = 0.01; DMN left MTL-CEN left parietal P_corr = 0.01; DMN posterior-CEN right frontal P_corr = 0.005; DMN right angular-CEN right frontal P_corr < 0.001; SN anterior-CEN right parietal P_corr < 0.001; SN anterior-DMN left angular P_corr = 0.002; SN left insula-CEN left parietal P_corr < 0.001; SN anterior-DMN right angular P_corr = 0.02) and 1 increased connection (SN anterior-CEN left parietal, 22q11DS > controls, P_corr < 0.001). FDR-corrected Wilcoxon rank sum test covarying for age and gender."
+  "notes": "Note minor typo in paper prose ('CED right frontal-DMN posterior' for 'DMN right angular-CEN right frontal', which is listed accurately in Table 4 with P_corrected < 0.001). Table 4 lists 9 reduced inter-network connections (DMN anterior-CEN left parietal P_corr < 0.001; DMN left angular-CEN left frontal P_corr = 0.01; DMN left MTL-CEN left parietal P_corr = 0.01; DMN posterior-CEN right frontal P_corr = 0.005; DMN right angular-CEN right frontal P_corr < 0.001; SN anterior-CEN right parietal P_corr < 0.001; SN anterior-DMN left angular P_corr = 0.002; SN left insula-CEN left parietal P_corr < 0.001; SN anterior-DMN right angular P_corr = 0.02) and 1 increased connection (SN anterior-CEN left parietal, 22q11DS > controls, P_corr < 0.001). FDR-corrected Wilcoxon rank sum test covarying for age and gender. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 HAS_PHENOTYPE HP:0002500 (Abnormal cerebral white matter morphology), NCBITaxon:9606 (Homo sapiens), UBERON:0002437 (cerebral hemisphere white matter), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

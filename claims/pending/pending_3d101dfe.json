@@ -11,39 +11,62 @@
   "source_date": "2017-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Geneva 22q11DS longitudinal cohort (Eliez lab): recruited from the same Geneva longitudinal study as Padula et al. 2015 (PMID:26236404), Maeder et al. 2016 (PMID:27018204), and Scariati et al. 2016a (PMID:27371790)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral white matter morphology",
+    "object_id": "HP:0002500",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002437",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "3d101dfe",
   "claim_text": "Individuals with 22q11.2 deletion syndrome (n = 59 in DTI) exhibit significantly increased relative normalized white matter structural connectivity within the default mode network between the posterior DMN node (PCC/precuneus) and the right medial temporal lobe compared with healthy controls (n = 68; P_uncorrected < 0.001, Bonferroni threshold 0.003).",
   "tissue": "cerebral white matter",
   "assay": "3T diffusion tensor imaging (DTI) with FSL Probtrackx probabilistic tractography",
   "source_quote": "DMN structural connectivity was significantly reduced in patients with 22q11DS between the left angular gyrus and the left MTL, while it was significantly increased between the posterior node of the DMN and the right MTL (Fig. 1 A, Table 4 ). However, it should be noted that this increase is relative, as the number of connections is normalized by the overall sum of connections in the connectivity matrix.",
-  "notes": "Table 4: DMN posterior-DMN right MTL 22q11DS > controls, P_uncorrected < 0.001, Bonferroni threshold = 0.003. Authors explicitly caution this increase is relative because each connection is normalized by the overall sum of connections in the connectivity matrix."
+  "notes": "Table 4: DMN posterior-DMN right MTL 22q11DS > controls, P_uncorrected < 0.001, Bonferroni threshold = 0.003. Authors explicitly caution this increase is relative because each connection is normalized by the overall sum of connections in the connectivity matrix. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 HAS_PHENOTYPE HP:0002500 (Abnormal cerebral white matter morphology), NCBITaxon:9606 (Homo sapiens), UBERON:0002437 (cerebral hemisphere white matter), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

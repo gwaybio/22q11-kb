@@ -11,7 +11,23 @@
   "source_date": "2017-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -24,26 +40,31 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002437",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "9c9f58a4",
   "claim_text": "In individuals with 22q11.2 deletion syndrome, reduced white matter structural connectivity between the anterior salience network node and right parietal CEN node, and between the anterior DMN node and left parietal CEN node, correlates with a reduced Stroop task interference index indicating impaired cognitive inhibition.",
   "tissue": "cerebral white matter",
   "assay": "3T DTI probabilistic tractography correlated with Stroop task",
   "source_quote": "Furthermore, reduced structural connectivity in two networks (SN anterior–CEN right parietal and DMN anterior–CEN left parietal) was related to reduced interference index of the Stroop task, which is an indicator of inhibition difficulties (Fig. 3 G, H).",
-  "notes": "Spearman correlations covarying for age and gender among connections that differed significantly between groups (Fig. 3 G-H). Exact per-connection rho/p values are plotted in Fig. 3."
+  "notes": "Spearman correlations covarying for age and gender among connections that differed significantly between groups (Fig. 3 G-H). Exact per-connection rho/p values are plotted in Fig. 3. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002500 (Abnormal cerebral white matter morphology), HP:0033051 (Impaired executive functioning), NCBITaxon:9606 (Homo sapiens), UBERON:0002437 (cerebral hemisphere white matter), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): within-cohort brain-behavior statistical correlation between white matter structural connectivity and Stroop task interference index. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

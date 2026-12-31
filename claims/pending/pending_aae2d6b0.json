@@ -11,7 +11,28 @@
   "source_date": "2017-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -24,26 +45,31 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000955",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "aae2d6b0",
   "claim_text": "In individuals with 22q11.2 deletion syndrome (assessed with SIPS in patients older than 12 years), altered triple-network structural and resting-state functional connectivity measures do not significantly correlate with either positive or negative psychotic symptom scores.",
   "tissue": "brain",
   "assay": "3T DTI probabilistic tractography and resting-state fMRI correlated with Structured Interview for Prodromal Syndromes (SIPS)",
   "source_quote": "No significant correlation was observed between connectivity measures and either positive or negative symptoms scores in the group of patients with 22q11DS.",
-  "notes": "Negative finding: Spearman correlations covarying for age and gender between significantly altered within- and between-network connectivity measures and SIPS positive (5 subscales) and negative (6 subscales) scores in patients >12 years old. Consistent with Padula et al. 2015 (PMID:26236404, C9417). Only 3/63 patients in this cohort met criteria for schizophrenia."
+  "notes": "Negative finding: Spearman correlations covarying for age and gender between significantly altered within- and between-network connectivity measures and SIPS positive (5 subscales) and negative (6 subscales) scores in patients >12 years old. Consistent with Padula et al. 2015 (PMID:26236404, C9417). Only 3/63 patients in this cohort met criteria for schizophrenia. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002500 (Abnormal cerebral white matter morphology), HP:0012638 (Abnormal nervous system physiology), HP:0000709 (Psychosis; normalizes to MONDO:0005485, kept as HP Phenotype consistent with C9417), NCBITaxon:9606 (Homo sapiens), UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): null within-cohort statistical correlation between triple-network connectivity and SIPS positive/negative psychotic symptom scores. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
