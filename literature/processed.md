@@ -549,3 +549,4 @@
 | Kim 2001 | 11152640 | 11 | 2026-12-30 | f51710a6,0df11a5a,b67f9bd9,2faea02c,b8c7fcca,ebaf47cf,f1901dfb,b341a71c,109a43e0,dbb63b7b,d426269f |
 | Stefansson 2008 | 18668039 | 1 | 2026-12-30 | b5214237 |
 | Vorstman 2009 | 18646052 | 8 | 2026-12-30 | d0244a06, 636eea87, ae52b6ea, 983b083f, 9040ed0e, 4e4e040f, b0b63b56, 3324ed82 |
+| International Schizophrenia Consortium 2008 | 18668038 | 3 | 2026-12-30 | b1c735be, 887f3753, 736509b3 |
