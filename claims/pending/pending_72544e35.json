@@ -11,25 +11,55 @@
   "source_date": "2011-06-08",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001631",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Atrial septal defect",
+    "object_id": "HP:0001631",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "72544e35",
   "claim_text": "Among two adolescents with FISH-confirmed chromosome 22q11.2 deletion and partial DiGeorge syndrome, one had a repaired atrial septal defect while the other had no cardiac abnormality.",
   "source_quote": "Our first patient had no cardiac abnormality, whereas the second one had an ASD.",
   "tissue": "heart",
-  "notes": "Patient 1 (13.6-year-old boy) had no cardiac defects; Patient 2 (14.2-year-old boy) had an atrial septal defect (ASD) repaired at age 6 years."
+  "tissue_id": "UBERON:0000948",
+  "notes": "Patient 1 (13.6-year-old boy) had no cardiac defects; Patient 2 (14.2-year-old boy) had an atrial septal defect (ASD) repaired at age 6 years. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (MONDO/HPO/UBERON): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008564 (DiGeorge syndrome), HP:0001631 (Atrial septal defect), UBERON:0000948 (heart), NCBITaxon:9606 (Homo sapiens). RTX-KG2 TRAPI v1.4 unavailable (HTTP 404)."
 }
