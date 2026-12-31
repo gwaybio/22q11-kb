@@ -13,8 +13,29 @@
   "source_date": "2013-03-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Patient 9 from a cohort of 200 Central European families with idiopathic short stature screened against 820 controls (maternally inherited from a likewise affected parent, absent in controls; confirmed by MLPA). Table 2 details: locus 22q11.22 (chr22:22.3-22.5 Mb, hg19), 259 kb maternal loss affecting 1 gene with breakpoint disrupting TOP3B (1 gene with growth function, 2 overlapping Decipher short-stature cases, 0 of 1 gene significantly differentially expressed in lymphocyte RNA expression array, GIANT GWAS min p=4.29e-2).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012740",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004322",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Patient 9 from a cohort of 200 Central European families with idiopathic short stature screened against 820 controls (maternally inherited from a likewise affected parent, absent in controls; confirmed by MLPA). Table 2 details: locus 22q11.22 (chr22:22.3-22.5 Mb, hg19), 259 kb maternal loss affecting 1 gene with breakpoint disrupting TOP3B (1 gene with growth function, 2 overlapping Decipher short-stature cases, 0 of 1 gene significantly differentially expressed in lymphocyte RNA expression array, GIANT GWAS min p=4.29e-2). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and khepri lookup-ids: MONDO:0018923 (22q11.2 deletion syndrome, project anchor), MONDO:0012740 (chromosome 22q11.2 deletion syndrome, distal), HP:0004322 (Short stature), HP:0001999 (Abnormal facial shape); Table 2 gene TOP3B resolves to NCBIGene:8940 (not added to related_nodes as absent from claim_text); context NCBITaxon:9606 (Homo sapiens), assay_id left null for composite SNP array + MLPA assay. Claim-only (semantic_triple: null per DESIGN.md A7): multi-phenotype single-patient clinical profile combining short stature, mild facial features, and absence of cardiac defects; RTX-KG2 check unavailable locally (No module named literature.rtx_kg2) and N/A for claim-only.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,10 +47,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "assay": "Genome-Wide Human SNP 6.0 and CytoScan HD arrays; MLPA"
+  "organism_id": "NCBITaxon:9606",
+  "assay": "Genome-Wide Human SNP 6.0 and CytoScan HD arrays; MLPA",
+  "assay_id": null
 }
