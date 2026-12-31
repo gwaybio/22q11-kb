@@ -8,19 +8,53 @@
   "source_date": "2011-01-24",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "SMARCB1",
+    "subject_id": "NCBIGene:6598",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Schwannoma",
+    "object_id": "HP:0100008",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6598",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100008",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002858",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4771",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "b6b64ec9",
@@ -35,5 +69,5 @@
     "reference_sequence": "NM_003073"
   },
   "source_quote": "Using the MaxEnt program, maximum entropy of -5.62 was computed compared to 0.87 with the normal sequence. Considering the existence of a rare long isoform, as a 51-bp extension at the 3' end of exon 4, this variant also encoded c.505G > T was expected to produce a p.Gly169X truncated protein lacking the two highly conserved regions Rpt1 and Rpt2 and the coiled-coil domain.",
-  "notes": "Patient N00328 (male, age 27, 1 facial nerve schwannoma, 7 spinal schwannomas, 2 meningiomas; Table 2). Also predicted to abolish exon 4 donor splice site (p.Arg121_Cys167delinsSer, lacking DNA-binding domain). Paper cites SMARCB1 reference sequences NM_003073 and NG_009303.1."
+  "notes": "Patient N00328 (male, age 27, 1 facial nerve schwannoma, 7 spinal schwannomas, 2 meningiomas; Table 2). Also predicted to abolish exon 4 donor splice site (p.Arg121_Cys167delinsSer, lacking DNA-binding domain). Paper cites SMARCB1 reference sequences NM_003073 and NG_009303.1. Grounding (2026-12-30, SRI Name Resolver + Node Normalizer): NCBIGene:6598 (SMARCB1, NCBITaxon:9606) GENE_ASSOCIATED_WITH_CONDITION HP:0100008 (Schwannoma, result_polarity=positive; SRI Node Normalizer maps HP:0100008 to MONDO:0002546); related_nodes also include HP:0002858 (Meningioma; SRI Node Normalizer maps HP:0002858 to MONDO:0016642) and NCBIGene:4771 (NF2, NCBITaxon:9606); organism_id=NCBITaxon:9606; assay_id left null (composite assay); variant normalization skipped because paper cites unversioned NM_003073. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
