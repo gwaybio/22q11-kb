@@ -10,7 +10,23 @@
   "source_date": "2013-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005258",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000729",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,12 +37,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "evidence_strength": 3,
   "assay": "genotyping microarray CNV analysis",
   "source_quote": "Among the fully penetrant clinically significant deletions, losses of 15q13.2-q13.3 (BP4-BP5) were the most frequent, followed by single cases of 3q29, 5q35 (Sotos syndrome region) and 22q11.2 (DiGeorge syndrome region) deletions.",
-  "notes": "Table 3 (hg18 coordinates chr22:17.4-18.67 Mb): SSC 1 (1 de novo) / 1,124; AGP 0 / 996; AGRE 0 / 1,835; Total 1 (1 de novo) / 3,955 (1 in 3,955) vs 0/13,696 controls; two-tailed Fisher's exact test OR = infinity, P = 0.22. Authors note that ASD-only case-control testing misses this clinically pathogenic 22q11.2 deletion due to small ASD sample size."
+  "notes": "Table 3 (hg18 coordinates chr22:17.4-18.67 Mb): SSC 1 (1 de novo) / 1,124; AGP 0 / 996; AGRE 0 / 1,835; Total 1 (1 de novo) / 3,955 (1 in 3,955) vs 0/13,696 controls; two-tailed Fisher's exact test OR = infinity, P = 0.22. Authors note that ASD-only case-control testing misses this clinically pathogenic 22q11.2 deletion due to small ASD sample size. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005258 (autism spectrum disorder), HP:0000729 (Autistic behavior), NCBITaxon:9606 (Homo sapiens); assay_id left null (multiple genotyping microarray platforms). Claim-only (semantic_triple: null per DESIGN.md A7): underpowered non-significant statistical finding (1/3,955 vs 0/13,696, P = 0.22). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
