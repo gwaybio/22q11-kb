@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C8927",
   "resurrected_from": null,
   "source_pmid": "PMID:31740674",
   "source_doi": "DOI:10.1038/s41398-019-0643-y",
@@ -7,15 +7,10 @@
   "source_year": 2019,
   "source_date": "2019-11-18",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "semantic_triple": null,
   "bel_notation": null,
   "related_nodes": [
-    {
-      "label": "Gene",
-      "identifier": "NCBIGene:64976",
-      "edge_type": "HAS_OBJECT"
-    },
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
@@ -24,6 +19,11 @@
     {
       "label": "Disease",
       "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006754",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -40,6 +40,11 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -48,13 +53,13 @@
   "organism_id": "NCBITaxon:9606",
   "cell_type": "iPSC-derived forebrain-like excitatory neuron",
   "cell_type_id": "CL:0000679",
-  "pending_id": "ecce48b4",
-  "claim_text": "Human iPSC-derived excitatory neurons from patients with 22q11.2 deletion syndrome and schizophrenia (N=4 lines) show significantly reduced MRPL40 protein and mRNA expression compared with healthy control neurons (N=5 lines, p < 0.05).",
-  "claim_type": "molecular_function",
+  "pending_id": null,
+  "claim_text": "Human iPSC-derived forebrain-like excitatory neurons from patients with 22q11.2 deletion syndrome and schizophrenia (22qSZ; N=4 lines) exhibit an approximately 50% reduction in intracellular ATP levels at differentiation day 21 compared with healthy control neurons (N=5 lines, p < 0.05).",
+  "claim_type": "pathway_interaction",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000178",
-  "source_quote": "As expected, MRPL40 was reduced at the protein (Fig. 3a) and at the mRNA (Fig. 3e) levels17.",
+  "source_quote": "We first examined ATP production, finding a roughly 50% reduction in the 22qSZ neurons (Fig. 2a).",
   "genotype": "22q11.2 3 Mb A-D hemizygous deletion",
-  "assay": "western blot and quantitative PCR",
-  "notes": "Measured in day-21 Ngn2-induced neurons relative to beta-actin. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBIGene:64976, MONDO:0018923, MONDO:0005090; context NCBITaxon:9606, CL:0000679); claim-only (semantic_triple: null) as differential expression measurement in 22qSZ neurons."
+  "assay": "ATP bioluminescence assay",
+  "notes": "Measured at differentiation day 21 in Ngn2-induced neurons from 4 22qSZ patient iPSC lines vs 5 healthy control iPSC lines. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, MONDO:0005090, GO:0006754; context NCBITaxon:9606, CL:0000679); claim-only (semantic_triple: null) as no Disease->Pathway edge exists in edge_constraints.yaml."
 }
