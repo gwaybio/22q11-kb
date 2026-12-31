@@ -8,31 +8,54 @@
   "source_date": "2010-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002060",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral morphology",
+    "object_id": "HP:0002060",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001893",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "f75fb01d",
   "claim_text": "Individuals with 22q11.2 deletion syndrome (n = 61) exhibit a 12.4% reduction in total cerebral volume compared to age- and sex-matched typically developing controls (n = 80; 939,831 vs 1,072,287 mm3, F = 52.7, p < 0.001).",
@@ -42,6 +65,6 @@
   "knowledge_level": "statistical_association",
   "tissue": "cerebrum",
   "assay": "structural T1-weighted 3D volumetric MRI (1.5-T) with FreeSurfer cortical parcellation",
-  "source_quote": "A 12.4% reduction in cerebral volume was observed in patients with 22q11DS compared to controls (see Table 2), the regional distribution of which is further depicted in Fig. 1.",
-  "notes": "Cross-sectional 1.5-T MRI cohort of 61 individuals with confirmed 22q11.2 deletion (mean age 15.6 +/- 8.9 y) vs 80 typically developing controls (mean age 15.9 +/- 8.4 y). Total cerebral volume = cortical gray + white matter excluding cerebellum and subcortical gray matter (Table 2)."
+  "source_quote": "A 12.4% reduction in cerebral volume was observed in patients with 22q11DS compared to controls (see Table\u00a02), the regional distribution of which is further depicted in Fig.\u00a01.",
+  "notes": "Cross-sectional 1.5-T MRI cohort of 61 individuals with confirmed 22q11.2 deletion (mean age 15.6 +/- 8.9 y) vs 80 typically developing controls (mean age 15.9 +/- 8.4 y). Total cerebral volume = cortical gray + white matter excluding cerebellum and subcortical gray matter (Table 2). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and OLS4 (khepri.core.batch_ground); RTX-KG2 TRAPI endpoint unavailable (HTTP 404). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002060 (Abnormal cerebral morphology; HPO lacks a total cerebral volume subterm), NCBITaxon:9606 (Homo sapiens), UBERON:0001893 (telencephalon/cerebrum), OBI:0002985 (magnetic resonance imaging assay)."
 }
