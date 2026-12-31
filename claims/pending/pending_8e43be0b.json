@@ -8,31 +8,54 @@
   "source_date": "2007-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002119",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Ventriculomegaly",
+    "object_id": "HP:0002119",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0004086",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "8e43be0b",
   "tissue": "cerebral ventricle",
@@ -43,5 +66,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Also, in line with our previous reports, we found an increase in adjusted frontal lobe GM and WM and ventricular CSF volumes in the 22q11.2DS group and decreased adjusted parietal lobe GM volumes.",
-  "notes": "Baseline T1 ANCOVA adjusting for total cranial tissue volume (n = 29 vs n = 29; Table 2 ventricular CSF 16.3 +/- 8.9 vs 12.2 +/- 7.0 mL, p = 0.005)."
+  "notes": "Baseline T1 ANCOVA adjusting for total cranial tissue volume (n = 29 vs n = 29; Table 2 ventricular CSF 16.3 +/- 8.9 vs 12.2 +/- 7.0 mL, p = 0.005). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer + EBI OLS4 (NCBITaxon:9606; RTX-KG2 TRAPI endpoint returned HTTP 404)."
 }
