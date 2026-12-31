@@ -571,3 +571,4 @@
 | Ravasi 2010 | 20211142 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Cardin 2009 | 19396156 | 0 | 2026-12-30 | 0 claims |
 | Bush 2011 | 21778190 | 0 | 2026-12-30 | out of scope (0 claims) |
+| Pinault 2008 | 18022604 | 0 | 2026-12-30 | out of scope (0 claims) |
