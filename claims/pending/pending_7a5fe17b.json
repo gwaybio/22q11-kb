@@ -10,7 +10,118 @@
   "source_date": "2013-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:875",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2099",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2247",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2248",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2252",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2255",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2260",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2263",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2261",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:3664",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4524",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4548",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4552",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5818",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:23314",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7341",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7039",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7043",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000174",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000175",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,16 +132,24 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "palate",
+  "tissue_id": "UBERON:0001716",
   "pending_id": "7a5fe17b",
   "claim_text": "Common SNPs (MAF > 0.05) across 19 tested cleft palate candidate genes (CBS, ESR1, FGF2, FGF3, FGF7, FGF10, FGFR1, FGFR2, FGFR3, IRF6, MSX1, MTHFR, MTR, MTRR, PVRL1, SATB2, SUMO1, TGFA, and TGFB3) do not retain experiment-wise statistically significant association with palatal anomalies in 101 Caucasian 22q11.2 deletion syndrome patients after Bonferroni correction (p <= 0.002).",
   "claim_type": "genetic_association",
   "knowledge_level": "statistical_association",
   "assay": "Affymetrix genome-wide human SNP array 6.0",
+  "assay_id": "OBI:0002031",
   "source_quote": "Of these SNPs, 11 SNPs remained significant after correcting for multiple testing for the number of SNPs in each gene by means of permutation analysis. However, this significance was not retained when multiple testing for all genes was accounted for using the Bonferroni correction (threshold for experiment-wise significance p ≤ 0.002).",
-  "notes": "39 SNPs across 10 genes (CBS, ESR1, FGF3, FGF10, FGFR2, IRF6, MTRR, PVRL1, SATB2, TGFA) had nominal p <= 0.05 and 11 remained significant after per-gene permutation analysis, but none survived Bonferroni correction across all genes. Two additional candidate genes (CHRD and TBX1) had no SNPs passing QC on the array. Negative association (rules out common SNPs in these candidate genes as major modifiers)."
+  "notes": "39 SNPs across 10 genes (CBS, ESR1, FGF3, FGF10, FGFR2, IRF6, MTRR, PVRL1, SATB2, TGFA) had nominal p <= 0.05 and 11 remained significant after per-gene permutation analysis, but none survived Bonferroni correction across all genes. Two additional candidate genes (CHRD and TBX1) had no SNPs passing QC on the array. Negative association (rules out common SNPs in these candidate genes as major modifiers). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (HPO/UBERON/OBI): 19 human genes (CBS NCBIGene:875, ESR1 NCBIGene:2099, FGF2 NCBIGene:2247, FGF3 NCBIGene:2248, FGF7 NCBIGene:2252, FGF10 NCBIGene:2255, FGFR1 NCBIGene:2260, FGFR2 NCBIGene:2263, FGFR3 NCBIGene:2261, IRF6 NCBIGene:3664, MSX1 NCBIGene:4487, MTHFR NCBIGene:4524, MTR NCBIGene:4548, MTRR NCBIGene:4552, PVRL1/NECTIN1 NCBIGene:5818, SATB2 NCBIGene:23314, SUMO1 NCBIGene:7341, TGFA NCBIGene:7039, TGFB3 NCBIGene:7043), MONDO:0018923 (22q11.2 deletion syndrome), HP:0000174 (Abnormal palate morphology), HP:0000175 (Cleft palate); context NCBITaxon:9606, UBERON:0001716 (secondary palate), OBI:0002031 (genotyping by SNP array assay). Claim-only (semantic_triple: null, DESIGN.md A7): multi-gene panel null statistical association after Bonferroni correction. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
