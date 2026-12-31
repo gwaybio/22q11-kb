@@ -16,7 +16,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008644",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005258",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,11 +41,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Affymetrix GeneChip Human Mapping 500K SNP array, qPCR validation, and clinical dysmorphology assessment",
-  "notes": "Note paper typographical error in Results text: 'SK0289' refers to family SK0297 (proband SK0297-003) in Tables 2 and 3 (both SK0297-003 and SK0091-004 carry 4,281,262 bp 22q11.2 gains encompassing >50 genes)."
+  "notes": "Note paper typographical error in Results text: 'SK0289' refers to family SK0297 (proband SK0297-003) in Tables 2 and 3 (both SK0297-003 and SK0091-004 carry 4,281,262 bp 22q11.2 gains encompassing >50 genes). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), MONDO:0008644 (velocardiofacial syndrome), MONDO:0005258 (autism spectrum disorder), NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): negative disease-to-disease non-causation observation between 4.3 Mb 22q11.2 duplication and VCFS without a Mutation CURIE; RTX-KG2 triple check N/A."
 }
