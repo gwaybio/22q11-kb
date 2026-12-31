@@ -13,11 +13,34 @@
   "source_date": "2009-07-17",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:15205",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000352",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17345",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Hes1",
+    "subject_id": "NCBIGene:15205",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "decreased cell proliferation",
+    "object_id": "MP:0000352",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
@@ -27,11 +50,20 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "source_quote": "A reduction in the number of phospho-Histone H3 positive (mitotic) Mlc1v-nlacZ-24 positive cells was observed, from 13.7% in wildtype embryos to 5.7% in Hes1 −/− embryos (p<0.001; Fig. 7B, 7C). Moreover, 11.7% of Mlc1v-nlacZ-24 positive cells were Ki67-negative (non-proliferating) in mutant embryos compared to 5.7% in wildtype embryos (p<0.001; data not shown).",
   "genotype": "Hes1-/-; Mlc1v-nlacZ-24",
   "cell_type": "second heart field progenitor cell",
   "tissue": "dorsal pericardial wall and pharyngeal mesenchyme",
-  "assay": "phospho-Histone H3 and Ki67 immunohistochemistry"
+  "assay": "phospho-Histone H3 and Ki67 immunohistochemistry",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0009889",
+  "assay_id": "OBI:0001986",
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090) and EBI OLS4: NCBIGene:15205 (Hes1), MP:0000352 (decreased cell proliferation), NCBIGene:17345 (Mki67/Ki67); context NCBITaxon:10090, UBERON:0009889 (secondary heart field), OBI:0001986 (immunohistochemistry; cell_type_id and genotype_id left null). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
