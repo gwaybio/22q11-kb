@@ -262,3 +262,4 @@
 | Piotrowski 2014 | 24362817 | 7 | 2026-12-30 | 67619951, fd195e74, d4792b87, 8c53d349, 16b7ccef, e6e06f9e, 88a10a6d |
 | Smith 2015 | 25480913 | 0 | 2026-12-30 | 0 claims |
 | Sivarao 2016 | 26837462 | 0 | 2026-12-30 | 0 claims |
+| Carlén M et al. (2012) Mol Psychiatry | 21468034 | 11 | 2026-12-30 | pending_c8fb5324, pending_5e9238d8, pending_aaf64118, pending_a6386dee, pending_d896f110, pending_72d222db, pending_4ab036eb, pending_39152738, pending_d0d06b7e, pending_6b5c120a, pending_98d39ce8 |
