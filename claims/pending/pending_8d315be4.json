@@ -8,21 +8,45 @@
   "source_date": "2005-03-22",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:30253",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "ZP:0017469",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "tbx2b",
+    "subject_id": "NCBIGene:30253",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "camera-type eye photoreceptor cell differentiation arrested, abnormal",
+    "object_id": "ZP:0017469",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "zebrafish (Danio rerio)",
+  "organism_id": "NCBITaxon:7955",
   "pending_id": "8d315be4",
   "claim_text": "In Tbx2b-SP zebrafish morphants at 72 hpf, rod photoreceptor marker 1d1 and red/green double cone photoreceptor marker zpr-1 are absent from the dorsal retina while remaining present in the ventral retina.",
   "claim_type": "genetic_association",
@@ -32,7 +56,9 @@
   "source_quote": "Photoreceptor differentiation was assayed by using the 1d1 antigen, which is expressed by rods ( Fig. 4 C ), and the zpr-1 antigen, which is expressed by red/green double cones ( Fig. 4 D ). Both antigens were present throughout the dorsal and ventral retina of control embryos, but neither was expressed in the dorsal retina of Tbx2b-SP morphants, indicating that these photoreceptor subtypes were also absent.",
   "tissue": "dorsal retina",
   "cell_type": "retinal photoreceptor cell",
+  "cell_type_id": "CL:0000287",
   "genotype": "Oregon AB; Tbx2b-SP morphant",
   "assay": "immunohistochemistry",
-  "notes": "Fig. 4C-D; identical results obtained in Tbx2b-ATG morphants (data not shown)."
+  "assay_id": "OBI:0001986",
+  "notes": "Fig. 4C-D; identical results obtained in Tbx2b-ATG morphants (data not shown). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:7955) and EBI OLS4 ZP/CL/OBI: NCBIGene:30253 (tbx2b), ZP:0017469 (camera-type eye photoreceptor cell differentiation arrested, abnormal); context NCBITaxon:7955 (Danio rerio), CL:0000287 (eye photoreceptor cell), OBI:0001986 (immunohistochemistry). RTX-KG2 helper unavailable locally (No module named literature.rtx_kg2)."
 }

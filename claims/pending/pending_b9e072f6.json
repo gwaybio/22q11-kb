@@ -8,21 +8,45 @@
   "source_date": "2005-03-22",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:30253",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "ZP:0011242",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "tbx2b",
+    "subject_id": "NCBIGene:30253",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "otic vesicle development decreased process quality, abnormal",
+    "object_id": "ZP:0011242",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "zebrafish (Danio rerio)",
+  "organism_id": "NCBITaxon:7955",
   "pending_id": "b9e072f6",
   "claim_text": "Morpholino antisense knockdown of Tbx2b in zebrafish embryos produces obvious defects in otic development.",
   "claim_type": "genetic_association",
@@ -31,7 +55,8 @@
   "knowledge_level": "observation",
   "source_quote": "Obvious defects in otic development were also observed (data not shown), but other aspects of development and morphogenesis in Tbx2b morphants appeared indistinguishable from controls ( Fig. 2 I ).",
   "tissue": "otic vesicle",
+  "tissue_id": "UBERON:0003051",
   "genotype": "Oregon AB; Tbx2b-ATG or Tbx2b-SP morphant",
   "assay": "morpholino antisense oligonucleotide knockdown and morphological analysis",
-  "notes": "Data not shown; evidence_strength capped at 2."
+  "notes": "Data not shown; evidence_strength capped at 2. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:7955) and EBI OLS4 ZP/UBERON: NCBIGene:30253 (tbx2b), ZP:0011242 (otic vesicle development decreased process quality, abnormal); context NCBITaxon:7955 (Danio rerio), UBERON:0003051 (ear vesicle / otic vesicle). RTX-KG2 helper unavailable locally (No module named literature.rtx_kg2)."
 }

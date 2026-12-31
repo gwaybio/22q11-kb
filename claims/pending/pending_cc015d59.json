@@ -8,21 +8,55 @@
   "source_date": "2005-03-22",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:30253",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:30732",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:30737",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "ZP:0010680",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "tbx2b",
+    "subject_id": "NCBIGene:30253",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "amacrine cell differentiation disrupted, abnormal",
+    "object_id": "ZP:0010680",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "zebrafish (Danio rerio)",
+  "organism_id": "NCBITaxon:7955",
   "pending_id": "cc015d59",
   "claim_text": "In Tbx2b-SP zebrafish morphants at 72 hpf, amacrine cell differentiation markers HuC/D and 5e11 are restricted to the ventral retina and absent from amacrine cell bodies in the dorsal retina.",
   "claim_type": "genetic_association",
@@ -32,7 +66,9 @@
   "source_quote": "Similar to HuC/D, 5e11 was only expressed in the amacrine cells of the ventral retina. No dorsal cellular expression was observed, although faint expression within the dorsal IPL patches could be seen ( Fig. 4 B ).",
   "tissue": "dorsal retina",
   "cell_type": "amacrine cell",
+  "cell_type_id": "CL:0000561",
   "genotype": "Oregon AB; Tbx2b-SP morphant",
   "assay": "immunohistochemistry",
-  "notes": "Fig. 4A-B; Islet 1 expression in differentiating amacrine, bipolar, and horizontal cells was likewise restricted to the ventral retina (data not shown)."
+  "assay_id": "OBI:0001986",
+  "notes": "Fig. 4A-B; Islet 1 expression in differentiating amacrine, bipolar, and horizontal cells was likewise restricted to the ventral retina (data not shown). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:7955) and EBI OLS4 ZP/CL/OBI: NCBIGene:30253 (tbx2b), NCBIGene:30732 (elavl3/HuC), NCBIGene:30737 (elavl4/HuD), ZP:0010680 (amacrine cell differentiation disrupted, abnormal); context NCBITaxon:7955 (Danio rerio), CL:0000561 (amacrine cell), OBI:0001986 (immunohistochemistry). RTX-KG2 helper unavailable locally (No module named literature.rtx_kg2)."
 }

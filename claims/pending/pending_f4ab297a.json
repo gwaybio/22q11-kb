@@ -8,21 +8,50 @@
   "source_date": "2005-03-22",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:30253",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "ZP:0000048",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "ZP:0141728",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "tbx2b",
+    "subject_id": "NCBIGene:30253",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "retina morphology, abnormal",
+    "object_id": "ZP:0000048",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "zebrafish (Danio rerio)",
+  "organism_id": "NCBITaxon:7955",
   "pending_id": "f4ab297a",
   "claim_text": "Morpholino knockdown of Tbx2b (Tbx2b-ATG or Tbx2b-SP) in zebrafish embryos blocks overt morphological differentiation of neurons in the dorsal retina at 72 hpf while leaving neuronal differentiation in the ventral retina largely intact.",
   "claim_type": "genetic_association",
@@ -33,5 +62,5 @@
   "tissue": "dorsal retina",
   "genotype": "Oregon AB; Tbx2b-ATG or Tbx2b-SP morphant",
   "assay": "retinal histology",
-  "notes": "Fig. 3A-C; Tbx2b-SP morphants also showed a slightly larger undifferentiated region at the ventral retinal periphery and recovered by 4-6 dpf as morpholino levels declined."
+  "notes": "Fig. 3A-C; Tbx2b-SP morphants also showed a slightly larger undifferentiated region at the ventral retinal periphery and recovered by 4-6 dpf as morpholino levels declined. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:7955) and EBI OLS4 ZP: NCBIGene:30253 (tbx2b), ZP:0000048 (retina morphology, abnormal), ZP:0141728 (retina process characteristic cell differentiation, abnormal); context NCBITaxon:7955 (Danio rerio); tissue_id left null (no exact UBERON term for dorsal retina). RTX-KG2 helper unavailable locally (No module named literature.rtx_kg2)."
 }
