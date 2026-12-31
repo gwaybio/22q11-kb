@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:116500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:60562",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:65134",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:94189",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +42,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "7bb1b699",
@@ -32,5 +58,7 @@
   "tissue": "liver",
   "assay": "coimmunoprecipitation and immunoblot analysis",
   "source_quote": "As shown in Figure 13 , anti-GS32 antibodies immunoprecipitate both GS32 (A) and syntaxin 6 (C) but not syntaxin 5 (B). On the other hand, anti-GS28 antibodies immunoprecipitate only syntaxin 5 (Figure 13 , B) and not GS32 (A) or syntaxin 6 (C).",
-  "notes": "Figures 12 and 13. Figure 12 also shows preferential retention of GS32 from rat liver Golgi extracts by immobilized GST-syntaxin 6 compared with GST-syntaxins 3, 4, and 5 (much weaker retention by GST-syntaxin 5). Control rabbit IgG immunoprecipitated none of GS32, syntaxin 5, or syntaxin 6."
+  "notes": "Figures 12 and 13. Figure 12 also shows preferential retention of GS32 from rat liver Golgi extracts by immobilized GST-syntaxin 6 compared with GST-syntaxins 3, 4, and 5 (much weaker retention by GST-syntaxin 5). Control rabbit IgG immunoprecipitated none of GS32, syntaxin 5, or syntaxin 6. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and OLS4: NCBIGene:116500 (rat Snap29/GS32), NCBIGene:60562 (rat Stx6/syntaxin 6), NCBIGene:65134 (rat Stx5/syntaxin 5), NCBIGene:94189 (rat Gosr1/GS28); context NCBITaxon:10116 (Rattus norvegicus), UBERON:0002107 (liver). Claim-only (semantic_triple: null per DESIGN.md A7): endogenous coimmunoprecipitation interaction observation (no protein-protein binding predicate in edge_constraints.yaml); RTX-KG2 triple check N/A.",
+  "organism_id": "NCBITaxon:10116",
+  "tissue_id": "UBERON:0002107"
 }

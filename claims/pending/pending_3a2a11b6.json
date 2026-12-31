@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:116500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:25478",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:34892",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:48080",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +42,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "3a2a11b6",
@@ -34,5 +60,9 @@
   "tissue": "lung",
   "assay": "digitonin permeabilization and indirect immunofluorescence microscopy",
   "source_quote": "As shown in Figure 7 B, GS32 (panel A) is colocalized perfectly with Golgi mannosidase II (panel B) in the Golgi apparatus of untreated digitonin-permeabilized L2 cells. Nocodazole treatment that fragments the Golgi apparatus marked by mannosidase II (Figure 7 B, panel D) also caused an effect similar to GS32 (panel C), and GS32 is associated with the fragmented-Golgi structures. BFA treatment redistributes both the GS32 and mannosidase II to the ER-like structures (Figure 7 B, panels E and F).",
-  "notes": "Figure 7A and 7B. Digitonin permeabilization (25 ug/ml, 5 min on ice) and PBS washes selectively removed cytosolic GS32 while preserving endosomal membrane-associated EEA1 as a control."
+  "notes": "Figure 7A and 7B. Digitonin permeabilization (25 ug/ml, 5 min on ice) and PBS washes selectively removed cytosolic GS32 while preserving endosomal membrane-associated EEA1 as a control. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and Cellosaurus: NCBIGene:116500 (rat Snap29/GS32), NCBIGene:25478 (rat Man2a1/Golgi mannosidase II), CHEBI:34892 (nocodazole), CHEBI:48080 (brefeldin A); context NCBITaxon:10116 (Rattus norvegicus), CVCL_0383 (L2), CL:0000066 (epithelial cell), UBERON:0002048 (lung). Claim-only (semantic_triple: null per DESIGN.md A7): subcellular Golgi localization and drug-induced redistribution observation; RTX-KG2 triple check N/A.",
+  "organism_id": "NCBITaxon:10116",
+  "cell_line_id": "CVCL_0383",
+  "cell_type_id": "CL:0000066",
+  "tissue_id": "UBERON:0002048"
 }

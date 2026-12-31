@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:116500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:25478",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:34892",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:48080",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +42,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "3c8532bc",
@@ -32,5 +58,7 @@
   "cell_line": "NRK",
   "assay": "indirect immunofluorescence microscopy",
   "source_quote": "Figure 6 B, panels A and B, shows that the perinuclear labeling of GS32 colocalized well with that of Golgi mannosidase II. Colocalization of GS32 with Golgi mannosidase II could still be seen on punctate structures after treatment of cells with nocodazole (Figure 6 B, panels C and D). In BFA-treated cells, both GS32 and Golgi mannosidase II are redistributed to the ER-like structures (Figure 6 B, panels E and F), a typical characteristic of protein localized to the Golgi apparatus.",
-  "notes": "Figure 6A and 6B. Antibody specificity was confirmed by preincubation with recombinant GS32 (abolished staining) vs recombinant syntaxin 6 (no effect). Cells were treated with 10 ug/ml nocodazole or BFA for 60 min at 37 C."
+  "notes": "Figure 6A and 6B. Antibody specificity was confirmed by preincubation with recombinant GS32 (abolished staining) vs recombinant syntaxin 6 (no effect). Cells were treated with 10 ug/ml nocodazole or BFA for 60 min at 37 C. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and Cellosaurus: NCBIGene:116500 (rat Snap29/GS32), NCBIGene:25478 (rat Man2a1/Golgi mannosidase II), CHEBI:34892 (nocodazole), CHEBI:48080 (brefeldin A); context NCBITaxon:10116 (Rattus norvegicus), CVCL_3758 (NRK). Claim-only (semantic_triple: null per DESIGN.md A7): subcellular Golgi localization and drug-induced redistribution observation; RTX-KG2 triple check N/A.",
+  "organism_id": "NCBITaxon:10116",
+  "cell_line_id": "CVCL_3758"
 }
