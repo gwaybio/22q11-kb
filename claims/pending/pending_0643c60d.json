@@ -8,17 +8,50 @@
   "source_date": "2009-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003499",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17292",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21869",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "thyroid gland hypoplasia",
+    "object_id": "MP:0003499",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,9 +62,10 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "tissue": "pharyngeal mesoderm and thyroid",
   "genotype": "Mesp1cre/+;Tbx1ΔE5/fl",
   "assay": "anti-Nkx2-1 immunohistochemistry",
   "source_quote": "We examined the thyroid size in Mesp1cre/+;Tbx1ΔE5/fl embryos (M-ko mutants) at two embryonic stage, E9.5–10 and E18.5, using Nkx2-1 as a marker. At both stages, we found a strong reduction of organ size, similar to Tbx1−/− embryos (Fig. 3b’,c’).",
-  "notes": "Demonstrates that mesodermal expression of Tbx1 is required for early and late thyroid organ size."
+  "notes": "Demonstrates that mesodermal expression of Tbx1 is required for early and late thyroid organ size. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090): NCBIGene:21380 (mouse Tbx1), MP:0003499 (thyroid gland hypoplasia), NCBIGene:17292 (mouse Mesp1), NCBIGene:21869 (mouse Nkx2-1); tissue_id left null (spans pharyngeal mesoderm and thyroid). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

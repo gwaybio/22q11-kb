@@ -8,7 +8,23 @@
   "source_date": "2009-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21687",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003499",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,10 +50,12 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "tissue": "endothelium and thyroid gland",
   "cell_type": "endothelial cell",
+  "cell_type_id": "CL:0000115",
   "genotype": "Tie2-Cre; Tbx1flox/−",
   "assay": "conditional deletion and histological analysis",
   "source_quote": "In order to exclude a role of Tbx1 in the endothelium adjacent to the primordium, we ablated the gene in endothelial cells using the Tie2-Cre driver. Results showed that the thyroid of Tie2-Cre; Tbx1flox/− embryos at E18.5 was of normal size (Supplementary Fig. 5).",
-  "notes": "Negative result excluding endothelial Tbx1 as the driver of early thyroid hypoplasia."
+  "notes": "Negative result excluding endothelial Tbx1 as the driver of early thyroid hypoplasia. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090): NCBIGene:21380 (mouse Tbx1), NCBIGene:21687 (mouse Tek / Tie2), MP:0003499 (thyroid gland hypoplasia), CL:0000115 (endothelial cell); tissue_id left null (spans endothelium and thyroid gland); claim-only (semantic_triple: null per DESIGN.md A7: tissue-specific null exclusion finding). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
