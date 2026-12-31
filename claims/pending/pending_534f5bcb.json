@@ -8,7 +8,18 @@
   "source_date": "2015-09-17",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005371",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +30,23 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "534f5bcb",
   "claim_text": "In Danish 22q11.2 deletion carriers aged 12 years or older without schizophrenia-spectrum disorder, affective disorder prevalence was 7% in health registries (4.5% current on M.I.N.I./M.I.N.I.-kid) among recruited carriers (n = 44) and 4.3% in non-recruited carriers (n = 92), versus 0% in controls (n = 48).",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "assay": "Danish National Health Registries (ICD-8/ICD-10) and M.I.N.I./M.I.N.I.-kid",
   "source_quote": "Recruited controls (n = 48)Recruited 22q11 carriers (n = 44)Non-recruited 22q11 carriers (n = 92)Mean age (age span)20.3 (12–48)20.3 (12–48)22.6(12–54)Male:female ratio28: 2025:1941:51Caucasian ancestry a4744n.a.3 megabase deletion (%)0 (0 %)41 (93 %)n.a.Segregation (%)0 (0 %)5 (11 %)4 (4 %)RIST general intelligence (S.D)b107.7 (11.1)78.9 (17.4)n.a.Diagnoses % (current state disorder)cAlcohol and psychoactive substance dependence0 (0)0(0)1.6(n.a.)Schizophrenia Spectrum disorders0 (0)0(0)0 (n.a.)Affective disorders0 (0)7 (4.5)4.3(n.a.)",
-  "notes": "Baseline registry and current diagnostic interview prevalence from Table 2 (eligible Danish carriers aged >=12 years, alive, and without schizophrenia-spectrum disorder; n = 136 total)."
+  "notes": "Baseline registry and current diagnostic interview prevalence from Table 2 (eligible Danish carriers aged >=12 years, alive, and without schizophrenia-spectrum disorder; n = 136 total). Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 because affective/mood disorder is grounded as a Disease (MONDO:0005371) and edge_constraints.yaml has no Disease-to-Disease comorbidity predicate. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005371 (mood disorder), NCBITaxon:9606 (Homo sapiens)."
 }
