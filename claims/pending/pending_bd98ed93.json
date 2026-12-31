@@ -8,9 +8,37 @@
   "source_date": "2007-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "FGF8",
+    "subject_id": "UniProtKB:P55075",
+    "predicate": "INHIBITS",
+    "object": "TBX2",
+    "object_id": "UniProtKB:A0A8V1AJI8",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P55075",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:A0A8V1AJI8",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:373990",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:396313",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +47,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,7 +63,9 @@
   "evidence_type": "ECO:0000179",
   "source_quote": "To test this possibility, we implanted beads soaked in Fgf8, normally expressed throughout the AER, into the anterior or posterior margin mesoderm of HH stage 22 limbs and examined for changes in the expression of Tbx2 after 24 hours. We observed that Tbx2 expression was downregulated immediately around the Fgf8 bead ( Fig. 6H, I ; n = 7/7 anterior, n=7/7 posterior).",
   "organism": "chick",
+  "organism_id": "NCBITaxon:9031",
   "tissue": "limb bud mesoderm",
+  "tissue_id": "UBERON:0010328",
   "assay": "Fgf8-soaked Affi-Gel Blue bead implantation and whole mount in situ hybridization",
-  "notes": "Beads were soaked in 1.0 mg/mL human Fgf8 protein; demonstrates that AER-secreted Fgf8 excludes Tbx2 from subapical mesoderm."
+  "notes": "Beads were soaked in 1.0 mg/mL human Fgf8 protein; demonstrates that AER-secreted Fgf8 excludes Tbx2 from subapical mesoderm. [Grounder 2026-12-30: SRI Name Resolver/Node Normalizer, UniProtKB (UniProtKB:P55075 human FGF8 protein used on beads; UniProtKB:A0A8V1AJI8 full-length Gallus gallus TBX2 protein mapped to NCBIGene:373990; NCBIGene:396313 Gallus gallus FGF8), and EBI OLS4 (NCBITaxon:9031, UBERON:0010328 limb bud mesenchyme). Triple: UniProtKB:P55075 INHIBITS UniProtKB:A0A8V1AJI8 (positive). assay_id left null (no exact OBI term). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).]"
 }
