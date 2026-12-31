@@ -13,14 +13,37 @@
   "source_date": "2011-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Prospective longitudinal VBM (1.5T T1 MRI, SPM5/VBM5.1, follow-up 4.9 ± 0.7 yr in 22q11.2DS vs 4.9 ± 0.9 yr in TD; FISH-confirmed 22q11.2DS). Repeated-measures ANCOVA covarying age and total GMV (p=0.01 corrected for non-stationary cluster extent); results unchanged after controlling for VIQ. No group-by-time interaction for GMV.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012443",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001317",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Prospective longitudinal VBM (1.5T T1 MRI, SPM5/VBM5.1, follow-up 4.9 ± 0.7 yr in 22q11.2DS vs 4.9 ± 0.9 yr in TD; FISH-confirmed 22q11.2DS). Repeated-measures ANCOVA covarying age and total GMV (p=0.01 corrected for non-stationary cluster extent); results unchanged after controlling for VIQ. No group-by-time interaction for GMV. Grounding (2026-12-30): SRI Name Resolver/Node Normalizer & OLS4 (MONDO:0018923, HP:0012443, HP:0001317, NCBITaxon:9606, UBERON:0000955, OBI:0002985); RTX-KG2 query unavailable.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "overlapping Stanford 22q11.2DS longitudinal cohort with Gothelf et al. 2005 (PMID:16234808) and Gothelf et al. 2007 (PMID:17804201)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal brain morphology",
+    "object_id": "HP:0012443",
+    "result_polarity": "positive"
+  },
   "source_quote": "Differences in regional GMV between 22q11.2DS and TD groups were very similar at Time1 and Time 2 with the 22q11.2DS group showing significantly reduced GMV in posterior medial parieto-occipital and cerebellar regions (posterior vermis, inferior semi-lunar lobule, uvula and pyramis, and anterior culmen), inferior / middle occipital, lingual, parahippocampal, posterior cingulate gyri, (pre)cuneus, and midbrain.",
   "bel_notation": null,
   "curation_history": [
@@ -28,22 +51,27 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "parieto-occipital cortex, cerebellum, and midbrain",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000955",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "longitudinal structural T1 MRI voxel-based morphometry",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null
 }

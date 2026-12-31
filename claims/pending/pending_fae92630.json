@@ -13,14 +13,37 @@
   "source_date": "2011-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Repeated-measures ANCOVA covarying total WMV and age (p=0.01 corrected; n=19 22q11.2DS vs n=18 TD).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001317",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Repeated-measures ANCOVA covarying total WMV and age (p=0.01 corrected; n=19 22q11.2DS vs n=18 TD). Grounding (2026-12-30): SRI Name Resolver/Node Normalizer & OLS4 (MONDO:0018923, HP:0002500, HP:0001317, NCBITaxon:9606, UBERON:0002316, OBI:0002985); RTX-KG2 query unavailable.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "overlapping Stanford 22q11.2DS longitudinal cohort with Gothelf et al. 2005 (PMID:16234808) and Gothelf et al. 2007 (PMID:17804201)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral white matter morphology",
+    "object_id": "HP:0002500",
+    "result_polarity": "positive"
+  },
   "source_quote": "Both at Time1 and Time2, the 22q11.2DS group showed significantly lower regional WMV in the parieto-occipital and midline cerebellar regions. This was no longer significant when VIQ was included in the model. On the other hand, the 22q11.2DS group had significantly greater regional WMV in frontal and subcortical regions (results unchanged when VIQ was regressed out).",
   "bel_notation": null,
   "curation_history": [
@@ -28,22 +51,27 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "cerebral and cerebellar white matter",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002316",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "longitudinal structural T1 MRI voxel-based morphometry",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null
 }

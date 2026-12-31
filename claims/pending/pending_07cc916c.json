@@ -13,14 +13,37 @@
   "source_date": "2011-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Prospective longitudinal VBM (1.5T T1 MRI, SPM5/VBM5.1; n=19 22q11.2DS vs n=18 TD). Repeated-measures ANCOVA covarying age and total GMV (p=0.01 corrected); unchanged when VIQ controlled. Reflects an anterior-posterior gradient of regional GMV in 22q11.2DS.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012443",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Prospective longitudinal VBM (1.5T T1 MRI, SPM5/VBM5.1; n=19 22q11.2DS vs n=18 TD). Repeated-measures ANCOVA covarying age and total GMV (p=0.01 corrected); unchanged when VIQ controlled. Reflects an anterior-posterior gradient of regional GMV in 22q11.2DS. Grounding (2026-12-30): SRI Name Resolver/Node Normalizer & OLS4 (MONDO:0018923, HP:0012443, HP:0002538, NCBITaxon:9606, UBERON:0000955, OBI:0002985); RTX-KG2 query unavailable.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "overlapping Stanford 22q11.2DS longitudinal cohort with Gothelf et al. 2005 (PMID:16234808) and Gothelf et al. 2007 (PMID:17804201)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal brain morphology",
+    "object_id": "HP:0012443",
+    "result_polarity": "positive"
+  },
   "source_quote": "In contrast, the 22q11.2DS group showed significantly greater GMV compared to TD in anterior medial cortical and sub-cortical regions: bilateral rectal, orbital, inferior / middle / superior / medial frontal, subcallosal, inferior / middle / superior / transverse temporal, supramarginal (and inferior parietal lobule), fusiform, parahippocampal gyri, anterior cingulate, insula, claustrum, thalamus, putamen, lateral global pallidus, caudate, uncus, hippocampus and midbrain red nucleus.",
   "bel_notation": null,
   "curation_history": [
@@ -28,22 +51,27 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "anterior medial cerebral cortex and subcortical structures",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000955",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "longitudinal structural T1 MRI voxel-based morphometry",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null
 }
