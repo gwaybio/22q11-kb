@@ -12,7 +12,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001486",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003088",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,17 +37,23 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "acoustic startle prepulse inhibition (PPI) paradigm with photoelectric cell eyeblink recording (100 msec lead interval, 70 dB prepulse, 104 dB pulse)",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "a3cdfa3a",
   "evidence_strength": 3,
   "claim_text": "Acoustic startle latency facilitation (difference in peak latency between pulse and prepulse trials at a 100 msec lead interval) does not differ significantly between children with 22q11.2 deletion syndrome (n=25) and unaffected sibling comparison subjects (n=23; diagnosis F=1.70, df=3,44, p=0.20; diagnosis-by-gender interaction F=0.01, p=0.94), while showing a significant effect of gender only (F=6.04, p=0.02).",
   "source_quote": "An ANOVA was used to compare the latency difference in the children with 22q11 deletion syndrome and the sibling comparison subjects by gender. There was a significant effect only for gender (F=6.04, df=3, 44, p=0.02) and no effect for diagnosis (F=1.70, df=3, 44, p=0.20) or the interaction of gender and diagnosis (F=0.01, df=3, 44, p=0.94); latency facilitation was apparent in the boys but not in the girls.",
-  "notes": "Negative result for diagnostic group effect on startle latency facilitation; mean latency difference was 0.22 msec (SD=14.71) in 22q11.2DS vs 3.80 msec (SD=10.28) in sibling comparison subjects."
+  "notes": "Negative result for diagnostic group effect on startle latency facilitation; mean latency difference was 0.22 msec (SD=14.71) in 22q11.2DS vs 3.80 msec (SD=10.28) in sibling comparison subjects. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MP:0001486 (abnormal startle reflex), MP:0003088 (abnormal prepulse inhibition), NCBITaxon:9606 (Homo sapiens); assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding for diagnostic group on acoustic startle latency facilitation. RTX-KG2 check N/A."
 }

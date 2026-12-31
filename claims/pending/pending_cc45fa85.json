@@ -12,7 +12,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009142",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,17 +32,23 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "acoustic startle prepulse inhibition (PPI) paradigm with photoelectric cell eyeblink recording (100 msec lead interval, 70 dB prepulse, 104 dB pulse)",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "cc45fa85",
   "evidence_strength": 2,
   "claim_text": "Among children with 22q11.2 deletion syndrome aged 6 to 13 years (n=25), percentage prepulse inhibition does not increase with age in linear regression (slope=-0.243, t=-0.08, df=23, p=0.94), suggesting that lower prepulse inhibition reflects persistent impairment rather than simple developmental delay.",
   "source_quote": "Using linear regression, we attempted to predict the percentage of prepulse inhibition from age in our 25 children with 22q11 deletion syndrome. The slope of the regression line was not significantly greater than zero and did not indicate an association between age and prepulse inhibition in the 22q11 deletion group (slope=−0.243, t=−0.08, df=23, p=0.94).",
-  "notes": "Cross-sectional regression in n=25 children with 22q11.2DS; for comparison, unaffected sibling controls (n=23) showed a non-significant trend toward increasing prepulse inhibition with age (slope=4.44, t=1.96, df=21, p=0.07)."
+  "notes": "Cross-sectional regression in n=25 children with 22q11.2DS; for comparison, unaffected sibling controls (n=23) showed a non-significant trend toward increasing prepulse inhibition with age (slope=4.44, t=1.96, df=21, p=0.07). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MP:0009142 (decreased prepulse inhibition), NCBITaxon:9606 (Homo sapiens); assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): null statistical association between age and prepulse inhibition within 22q11.2DS. RTX-KG2 check N/A."
 }

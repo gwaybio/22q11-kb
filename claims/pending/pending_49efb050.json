@@ -12,7 +12,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003088",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002025",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007743",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0001942",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,17 +47,23 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "acoustic startle prepulse inhibition (PPI) paradigm with photoelectric cell eyeblink recording (100 msec lead interval, 70 dB prepulse, 104 dB pulse)",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "49efb050",
   "evidence_strength": 2,
   "claim_text": "Among children with 22q11.2 deletion syndrome (n=25), percentage prepulse inhibition does not differ significantly between children meeting full DSM-IV diagnostic criteria (n=4: 3 ADHD, 1 generalized anxiety disorder) and those without a DSM-IV diagnosis (n=21; mean difference 7.16%, t=0.48, df=23, p=0.64).",
   "source_quote": "We first compared the percentages of prepulse inhibition in children who did and did not meet DSM criteria ( Table 1 ) and found no significant difference (difference between means=7.16%, t=0.48, df=23, p=0.64).",
-  "notes": "Secondary exploratory comparison using NIMH Diagnostic Interview Schedule for Children version IV (DISC-IV) following Child Symptom Inventory screening; small subgroup with full DSM-IV diagnosis (n=4 of 25)."
+  "notes": "Secondary exploratory comparison using NIMH Diagnostic Interview Schedule for Children version IV (DISC-IV) following Child Symptom Inventory screening; small subgroup with full DSM-IV diagnosis (n=4 of 25). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MP:0003088 (abnormal prepulse inhibition), MONDO:0002025 (psychiatric disorder), MONDO:0007743 (attention deficit-hyperactivity disorder), MONDO:0001942 (generalized anxiety disorder), NCBITaxon:9606 (Homo sapiens); assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): null within-cohort subgroup comparison by DSM-IV diagnosis status. RTX-KG2 check N/A."
 }

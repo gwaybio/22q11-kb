@@ -12,7 +12,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001486",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,17 +32,23 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "acoustic startle prepulse inhibition (PPI) paradigm with photoelectric cell eyeblink recording (100 msec lead interval, 70 dB prepulse, 104 dB pulse)",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "7daf6b61",
   "evidence_strength": 3,
   "claim_text": "Baseline acoustic startle reactivity—including pulse-alone maximum peak amplitude (3170.35 vs 2947.20 mV, t=0.58, df=46) and prestimulus trial-start millivolt levels—does not differ significantly between children with 22q11.2 deletion syndrome (n=25) and unaffected sibling comparison subjects (n=23).",
   "source_quote": "No differences were found between the 22q11 deletion syndrome group and the sibling comparison group; the mean millivolt levels at the start of the pulse trials were 190.97 (SD=87.30) and 199.32 (SD=82.40), respectively (t=0.34, df=46), the millivolt levels at the start of the prepulse trials were 192.03 (SD=78.77) and 181.78 (SD=72.16), respectively (t=0.47, df=46), and the mean maximum amplitudes of the peaks in the pulse trials were 3170.35 (SD=1435.42) and 2947.20 (SD=1237.38), respectively (t=0.58, df=46).",
-  "notes": "Negative control finding demonstrating that lower prepulse inhibition in children with 22q11.2DS is not confounded by baseline startle amplitude or pre-trial baseline eye-blink activity."
+  "notes": "Negative control finding demonstrating that lower prepulse inhibition in children with 22q11.2DS is not confounded by baseline startle amplitude or pre-trial baseline eye-blink activity. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MP:0001486 (abnormal startle reflex; consistent with C12199), NCBITaxon:9606 (Homo sapiens); assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding across baseline acoustic startle reactivity measures. RTX-KG2 check N/A."
 }

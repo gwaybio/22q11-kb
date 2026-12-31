@@ -10,9 +10,27 @@
   "source_date": "2005-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "decreased prepulse inhibition",
+    "object_id": "MP:0009142",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009142",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,17 +39,23 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "acoustic startle prepulse inhibition (PPI) paradigm with photoelectric cell eyeblink recording (100 msec lead interval, 70 dB prepulse, 104 dB pulse)",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "f61a63d4",
   "evidence_strength": 3,
   "claim_text": "Children with FISH-confirmed 22q11.2 deletion syndrome (n=25, ages 6.0-13.5 years) exhibit significantly lower acoustic startle prepulse inhibition than unaffected sibling comparison subjects (n=23), with mean prepulse inhibition of 26.06% versus 46.41% (mean difference 20.35%, 95% CI 4.35-36.35; diagnosis effect F=7.83, eta=0.39, df=3,44, p=0.008).",
   "source_quote": "The effect of diagnosis was significant (F=7.83, η=0.39, df=3, 44, p=0.008) and suggested that, overall, the children with 22q11 deletion syndrome had significantly less prepulse inhibition than the comparison subjects. The mean percentages of prepulse inhibition were 26.06% and 46.41%, respectively, and the difference between these values is 20.35%, with a 95% confidence interval of 4.35–36.35 (Fisher’s protected least significant difference test, critical difference=15.82, p=0.02).",
-  "notes": "Primary hypothesized group-by-gender ANOVA in children with FISH-confirmed 22q11.2DS (n=25; 13 boys, 12 girls; normal hearing confirmed) and unaffected sibling comparison subjects (n=23; 9 boys, 14 girls). Rockefeller University cohort (overlaps with PMID:15456687 and PMID:15520831)."
+  "notes": "Primary hypothesized group-by-gender ANOVA in children with FISH-confirmed 22q11.2DS (n=25; 13 boys, 12 girls; normal hearing confirmed) and unaffected sibling comparison subjects (n=23; 9 boys, 14 girls). Rockefeller University cohort (overlaps with PMID:15456687 and PMID:15520831). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE MP:0009142 (decreased prepulse inhibition; consistent with C12198), NCBITaxon:9606 (Homo sapiens); assay_id left null. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
