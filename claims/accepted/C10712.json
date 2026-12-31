@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C10712",
   "resurrected_from": null,
   "source_pmid": "PMID:27892953",
   "source_doi": "DOI:10.1038/nm.4240",
@@ -7,11 +7,11 @@
   "source_year": 2017,
   "source_date": "2017-01-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "semantic_triple": {
-    "subject": "22q11.2 deletion syndrome",
-    "subject_id": "MONDO:0018923",
-    "predicate": "HAS_PHENOTYPE",
+    "subject": "Mir338",
+    "subject_id": "NCBIGene:723844",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
     "object": "abnormal CNS synaptic transmission",
     "object_id": "MP:0002206",
     "result_polarity": "positive"
@@ -19,8 +19,8 @@
   "bel_notation": null,
   "related_nodes": [
     {
-      "label": "Disease",
-      "identifier": "MONDO:0018923",
+      "label": "Gene",
+      "identifier": "NCBIGene:723844",
       "edge_type": "HAS_SUBJECT"
     },
     {
@@ -30,7 +30,17 @@
     },
     {
       "label": "Phenotype",
+      "identifier": "MP:0014252",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
       "identifier": "MP:0002910",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -45,23 +55,28 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
-  "pending_id": "ab0f971c",
-  "claim_text": "In Df(16)1/+ 22q11.2 deletion syndrome model mice, basal excitatory synaptic transmission at auditory thalamocortical projections to layer 3/4 pyramidal neurons of the auditory cortex is deficient in mature (4-month-old) mice but not in young (2-month-old) mice compared to wild-type littermates.",
+  "pending_id": null,
+  "claim_text": "Four-month-old miR-338+/- mice exhibit selective presynaptic deficits in basal excitatory synaptic transmission and paired-pulse ratio at electrically and optogenetically evoked auditory thalamocortical projections, while postsynaptic NMDAR/AMPAR ratios and corticocortical transmission remain normal.",
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "The input\u2013output relationship between stimulation intensity and TC EPSC, a measure of basal synaptic transmission at TC projections, was deficient in older but not younger mutant mice compared to WT controls (Fig. 1c,d).",
+  "source_quote": "The input\u2013output relations and PPR (but not the NMDAR/AMPAR ratio) of optically evoked EPSCs were substantially decreased in 4-month-old miR-338+/\u2212 mice compared to that in WT littermates (Fig. 4o\u2013q), which recapitulated the TC disruption in 22q11DS mouse models.",
   "organism": "mouse",
-  "genotype": "Df(16)1/+",
+  "genotype": "miR-338+/-",
   "tissue": "auditory cortex",
   "cell_type": "layer 3/4 pyramidal neuron",
-  "assay": "whole-cell voltage-clamp electrophysiology",
+  "construct": "AAV-CamKII\u03b1-ChR2-YFP",
+  "assay": "whole-cell voltage-clamp electrophysiology; optogenetics",
   "organism_id": "NCBITaxon:10090",
   "tissue_id": "UBERON:0001393",
   "cell_type_id": "CL:0000598",
-  "assay_id": "OBI:0002178",
   "notes": "Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090/NCBITaxon:9606), Cellosaurus, and 22q11-kb CURIE conventions."
 }
