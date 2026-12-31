@@ -193,3 +193,4 @@
 | Pietiläinen O et al. (2023) Cell Rep | 36640364 | 0 | 2026-12-30 | 0 claims |
 | Purcell 2023 | 37585521 | 0 | 2026-12-30 | 0 claims |
 | Rapino F et al. (2023) Stem Cell Reports | 36563689 | 8 | 2026-12-30 | pending_12fdae8e, pending_37781892, pending_b6c321f4, pending_b130250d, pending_6cf974f5, pending_19394a95, pending_f946edf7, pending_86daf4f8 |
+| Tegtmeyer 2024 | 38184653 | 0 | 2026-12-30 | 0 claims |
