@@ -8,34 +8,57 @@
   "source_date": "2015-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "SUNY Upstate Medical University longitudinal 22q11.2DS cohort; subset overlaps with Radoeva et al. 2012 (PMID:22853778; 32 22q11.2DS, 16 controls) and Perlstein et al. 2014 (PMID:24321711; 95/97 participants)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral white matter morphology",
+    "object_id": "HP:0002500",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0003961",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "1.5T diffusion tensor imaging (DTI) one-tensor streamline tractography (DTIStudio)",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "971e15e9",
   "claim_text": "Relative to age- and gender-matched controls (n = 46), youths and young adults with FISH-confirmed 22q11.2 deletion syndrome (n = 51) exhibit significantly reduced bilateral (left and right) axial diffusivity (AD) and reduced right radial diffusivity (RD) in the superior cingulum bundle.",
@@ -45,5 +68,5 @@
   "knowledge_level": "statistical_association",
   "tissue": "superior cingulum bundle",
   "source_quote": "Relative to the combined group of siblings and controls, participants with 22q11.2DS demonstrated significant alterations in the three subregions of the CB (See Supplementary Table 1; Supplementary Figure 2). Individuals with 22q11.2DS demonstrated reductions in left FA, and left and right AD in the anterior CB; reductions in left and right AD, and right RD in the superior CB; and increases in left and right FA, and decreases in left and right RD in the posterior CB.",
-  "notes": "MANOVA comparing 51 22q11.2DS vs 46 combined sibling and community controls; superior subregion was not reconstructed in 1 control in each hemisphere."
+  "notes": "MANOVA comparing 51 22q11.2DS vs 46 combined sibling and community controls; superior subregion was not reconstructed in 1 control in each hemisphere. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002500 (Abnormal cerebral white matter morphology); context NCBITaxon:9606 (Homo sapiens), UBERON:0003961 (cingulum of brain), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 TRAPI v1.4 unavailable (HTTP 404)."
 }

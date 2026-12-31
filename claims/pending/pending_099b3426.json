@@ -8,7 +8,28 @@
   "source_date": "2015-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:35476",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:35471",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,21 +42,26 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0003961",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "1.5T diffusion tensor imaging (DTI) one-tensor streamline tractography (DTIStudio)",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "099b3426",
   "claim_text": "Youths and young adults with 22q11.2 deletion syndrome with a current or past history of antipsychotic or mood stabilizer use (n = 11) exhibit significantly higher fractional anisotropy (FA) in the left superior cingulum bundle than non-medicated 22q11.2DS peers (n = 40) when covarying for full-scale IQ or SOPS-Positive Symptom scores, attenuating to trend level (p = 0.08) when covarying for age.",
@@ -45,5 +71,5 @@
   "knowledge_level": "statistical_association",
   "tissue": "left superior cingulum bundle",
   "source_quote": "Left FA of the superior CB remained significantly higher in 22q11.2DS + A/MS group when FSIQ or SOPS-Positive Symptom scores were added as covariates. When age was entered into the model, significance dropped to trend level (p = .08), possibly due to the fact that the 22q11.2DS + A/MS group is slightly, but not significantly, older than the 22q11.2DS − A/MS group.",
-  "notes": "Three-group MANOVA/MANCOVA (Table 2: F = 4.877, p = 0.010, eta^2 = 0.096; C > 22q-A/MS, C = 22q+A/MS, 22q+A/MS > 22q-A/MS). Strength capped at 2 (preliminary) due to small medicated subgroup (n = 11) and partially retrospective medication history. Note: Section 3.2 paragraph 1 contains a prose typo referring to 'right FA', whereas Table 2 (right FA p = 0.149 NS; left FA p = 0.010), the Section 3.2 summary sentence, the MANCOVA paragraph, and the Discussion all confirm left superior CB FA."
+  "notes": "Three-group MANOVA/MANCOVA (Table 2: F = 4.877, p = 0.010, eta^2 = 0.096; C > 22q-A/MS, C = 22q+A/MS, 22q+A/MS > 22q-A/MS). Strength capped at 2 (preliminary) due to small medicated subgroup (n = 11) and partially retrospective medication history. Note: Section 3.2 paragraph 1 contains a prose typo referring to 'right FA', whereas Table 2 (right FA p = 0.149 NS; left FA p = 0.010), the Section 3.2 summary sentence, the MANCOVA paragraph, and the Discussion all confirm left superior CB FA. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: claim-only (DESIGN.md A7: generic drug classes — antipsychotic/mood stabilizer — predicting measured DTI fractional anisotropy). Entities: CHEBI:35476 (antipsychotic agent), CHEBI:35471 (psychotropic drug), MONDO:0018923 (22q11.2 deletion syndrome), HP:0002500 (Abnormal cerebral white matter morphology); context NCBITaxon:9606, UBERON:0003961 (cingulum of brain), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 TRAPI v1.4 unavailable (HTTP 404)."
 }

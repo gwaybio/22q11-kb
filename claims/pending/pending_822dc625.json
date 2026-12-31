@@ -8,7 +8,28 @@
   "source_date": "2015-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002354",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,21 +42,26 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0003961",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "1.5T diffusion tensor imaging (DTI) one-tensor streamline tractography (DTIStudio)",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "822dc625",
   "claim_text": "In youths and young adults with 22q11.2 deletion syndrome (n = 51), cingulum bundle DTI metrics are not significantly associated with behavioral measures of executive function (WCST perseverative errors) or verbal learning and memory (CVLT List A) after Benjamini-Hochberg FDR correction.",
@@ -45,5 +71,5 @@
   "knowledge_level": "statistical_association",
   "tissue": "cingulum bundle",
   "source_quote": "Despite functional imaging studies that have reported impairments in cingulate activation during tasks of working memory (Kates et al., 2007), however, in youth with 22q11.2DS, we did not find the expected association with behavioral tests of executive function or verbal learning/working memory in our participants with 22q11.2DS.",
-  "notes": "Negative brain-behavior correlation in 22q11.2DS (Section 3.3); by contrast, in controls (n = 46), fewer WCST perseverative errors correlated with higher left anterior CB FA (r = 0.54, FDR p = 0.004) and right superior CB FA (r = 0.523, FDR p = 0.004), and higher CVLT List A scores correlated with higher left superior CB FA (r = 0.504, FDR p = 0.04). Stroop scores were not significantly associated with CB DTI indices in either group."
+  "notes": "Negative brain-behavior correlation in 22q11.2DS (Section 3.3); by contrast, in controls (n = 46), fewer WCST perseverative errors correlated with higher left anterior CB FA (r = 0.54, FDR p = 0.004) and right superior CB FA (r = 0.523, FDR p = 0.004), and higher CVLT List A scores correlated with higher left superior CB FA (r = 0.504, FDR p = 0.04). Stroop scores were not significantly associated with CB DTI indices in either group. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: claim-only (DESIGN.md A7: null within-group statistical correlation between DTI metrics and neuropsychological scores). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002500 (Abnormal cerebral white matter morphology), HP:0033051 (Impaired executive functioning), HP:0002354 (Memory impairment); context NCBITaxon:9606, UBERON:0003961 (cingulum of brain), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 TRAPI v1.4 unavailable (HTTP 404)."
 }
