@@ -8,7 +8,13 @@
   "source_date": "2018-12-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +25,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +54,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "Five CNVs produced an average effect size change of over one SD for the 16 phenotypes: deletions at 16p11.2 and 22q11.2, and duplications at 3q29, the Williams-Beuren and Potocki-Lupski regions.",
   "assay": "Affymetrix BiLEVE and Axiom microarray CNV calling (PennCNV) with linear regression across 16 physical measurements",
-  "notes": "UK Biobank white British or Irish adults aged 40-69 years (n = 396,725, excluding first-degree relatives); 22q11.2 deletion n = 10 carriers. Linear regression adjusted for sex, age, array type, Townsend deprivation index, and first 15 genetic PCs. Table 2 reports an average absolute normalized difference (B) of 1.35 SD across the 16 traits, with significant associations (FDR = 0.1) for decreased height, reduced hand grip strength, increased fat percentage, increased pulse rate, reduced peak expiratory flow, reduced heel bone mineral density, and increased waist-to-hip ratio."
+  "notes": "UK Biobank white British or Irish adults aged 40-69 years (n = 396,725, excluding first-degree relatives); 22q11.2 deletion n = 10 carriers. Linear regression adjusted for sex, age, array type, Townsend deprivation index, and first 15 genetic PCs. Table 2 reports an average absolute normalized difference (B) of 1.35 SD across the 16 traits, with significant associations (FDR = 0.1) for decreased height, reduced hand grip strength, increased fat percentage, increased pulse rate, reduced peak expiratory flow, reduced heel bone mineral density, and increased waist-to-hip ratio. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), context NCBITaxon:9606 (Homo sapiens); composite microarray/regression assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): composite summary metric (average absolute effect size > 1 SD across 16 physical traits). RTX-KG2 triple check N/A."
 }

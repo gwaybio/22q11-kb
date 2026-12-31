@@ -8,22 +8,55 @@
   "source_date": "2018-12-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012743",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031418",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031819",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "chromosome 22q11.2 microduplication syndrome",
+    "subject_id": "MONDO:0012020",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abdominal obesity",
+    "object_id": "HP:0012743",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +76,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "We report on a much larger sample (266 carriers) and observe that central obesity (increased BMI and waist-to-hip ratio) is the leading feature in duplication carriers, making this CNV potentially highly pathogenic in relation to health-related outcomes [18, 26].",
   "assay": "Affymetrix BiLEVE and Axiom microarray CNV calling (PennCNV) with linear regression of anthropometric measurements",
-  "notes": "In the Discussion paragraph immediately preceding this quote, the CNV is explicitly identified as 22q11.2 duplications (associated with 10 of 16 physical trait measures at FDR = 0.1 in 396,725 UK Biobank white British or Irish adults). BMI (weight/height^2) and waist-to-hip ratio (waist/hip circumference) were measured at UK Biobank assessment centres."
+  "notes": "In the Discussion paragraph immediately preceding this quote, the CNV is explicitly identified as 22q11.2 duplications (associated with 10 of 16 physical trait measures at FDR = 0.1 in 396,725 UK Biobank white British or Irish adults). BMI (weight/height^2) and waist-to-hip ratio (waist/hip circumference) were measured at UK Biobank assessment centres. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO): MONDO:0012020 (chromosome 22q11.2 microduplication syndrome) HAS_PHENOTYPE HP:0012743 (Abdominal obesity, exact synonym central obesity), also linked HP:0031418 (Increased body mass index) and HP:0031819 (Increased waist to hip ratio); context NCBITaxon:9606 (Homo sapiens); composite microarray/anthropometric regression assay left ungrounded. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }

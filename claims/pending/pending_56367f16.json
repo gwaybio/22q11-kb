@@ -8,22 +8,50 @@
   "source_date": "2018-12-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0700092",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Intellectual disability",
+    "object_id": "HP:0001249",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +71,5 @@
   "knowledge_level": "observation",
   "source_quote": "The effect sizes remained essentially identical, apart from some fluctuations on three of the rarest CNVs where a high proportion of carriers were diagnosed with neurodevelopmental disorders: two out of nine carriers of 3q29 deletions had schizophrenia, and two cases of “mental retardation” were found in both Potocki-Lupski Syndrome duplications (out of five carriers) and 22q11.2 deletions (out of 10 carriers).",
   "assay": "Affymetrix BiLEVE and Axiom microarray CNV calling (PennCNV) with sensitivity linear regression excluding neurodevelopmental diagnoses",
-  "notes": "Sensitivity analysis excluded 1,179 UK Biobank participants (0.3% of 396,725) with diagnoses of schizophrenia, autism, or 'mental retardation' (source text term for intellectual disability). Authors note healthy-volunteer selection bias in UK Biobank (ages 40-69 at recruitment)."
+  "notes": "Sensitivity analysis excluded 1,179 UK Biobank participants (0.3% of 396,725) with diagnoses of schizophrenia, autism, or 'mental retardation' (source text term for intellectual disability). Authors note healthy-volunteer selection bias in UK Biobank (ages 40-69 at recruitment). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0001249 (Intellectual disability; normalizes to MONDO:0001071 in Node Normalizer, kept as HP:0001249 Phenotype for HAS_PHENOTYPE), also linked MONDO:0700092 (neurodevelopmental disorder); context NCBITaxon:9606 (Homo sapiens); composite microarray/sensitivity regression assay left ungrounded. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }
