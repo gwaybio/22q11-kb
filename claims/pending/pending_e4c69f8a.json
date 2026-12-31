@@ -9,9 +9,32 @@
   "source_date": "2007-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Small cerebral cortex",
+    "object_id": "HP:0002472",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002472",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0034295",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,6 +45,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +62,8 @@
   "source_quote": "At the lobar level, the GM deficit was highly significant across all lobes (frontal: 11.6 %, parietal: 16.3%, temporal: 8.8%, occipital: 17.2%; Fig. 1 b ), although there was only a trend-level reduction in WM volumes in the occipital lobe in 22q11DS patients (by 10.2%, P < 0.06; Fig. 1 c ).",
   "tissue": "cerebral cortex",
   "assay": "structural magnetic resonance imaging (1.5-T Siemens MRI)",
-  "notes": "Note minor panel-label swap in paper text vs Fig. 1 caption (caption lists (b) lobar WM and (c) lobar GM); percentages quoted verbatim from Results text."
+  "notes": "Note minor panel-label swap in paper text vs Fig. 1 caption (caption lists (b) lobar WM and (c) lobar GM); percentages quoted verbatim from Results text. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002472 (Small cerebral cortex; lobar gray matter volume reductions across all four lobes); also linked HP:0034295 (Reduced cerebral white matter volume, occipital trend); context NCBITaxon:9606, UBERON:0000956 (cerebral cortex), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000956",
+  "assay_id": "OBI:0002985"
 }

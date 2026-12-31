@@ -9,9 +9,27 @@
   "source_date": "2007-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral cortex morphology",
+    "object_id": "HP:0002538",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +57,7 @@
   "source_quote": "Correcting for multiple comparisons, both the RH and LH decreases were highly significant (respectively, P = 0.025 and P = 0.0075, corrected). These differences were also significant after multiple comparisons correction when a parietooccipital ROI was specifically examined (right: P = 0.005 and left: P = 0.018, corrected).",
   "tissue": "parietooccipital cortex",
   "assay": "structural magnetic resonance imaging (1.5-T Siemens MRI) with cortical pattern matching",
-  "notes": "Permutation-corrected statistical significance for whole-hemisphere and a priori parietooccipital ROI cortical thickness reductions."
+  "notes": "Permutation-corrected statistical significance for whole-hemisphere and a priori parietooccipital ROI cortical thickness reductions. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002538 (Abnormal cerebral cortex morphology; HPO has no cerebral cortical thinning subterm, matching repo corpus); context NCBITaxon:9606, OBI:0002985 (magnetic resonance imaging assay); tissue_id left null because composite parietooccipital cortex ROI has no exact UBERON term. RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0002985"
 }

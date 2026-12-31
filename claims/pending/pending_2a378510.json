@@ -11,7 +11,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001629",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,6 +43,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +60,8 @@
   "source_quote": "Consistent with other samples of patients with this syndrome (e.g., Moss et al. 1999 ; Minier et al. 2005 ), 71% of our sample had a cardiac defect, most commonly ventroseptal defect, which was present in 43% of the total sample ( N = 9). We found no differences in cortical thickness between 22q11DS patients with ( N = 15) and without ( N = 6) a cardiac defect ( F 1,20 = 0.29, P = 0.59).",
   "tissue": "cerebral cortex",
   "assay": "structural magnetic resonance imaging (1.5-T Siemens MRI) with cortical pattern matching",
-  "notes": "Strength 2 (small subgroup comparison, N=15 vs N=6; note F1,20 df as reported in paper for N=21 total)."
+  "notes": "Strength 2 (small subgroup comparison, N=15 vs N=6; note F1,20 df as reported in paper for N=21 total). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002538 (Abnormal cerebral cortex morphology), HP:0001627 (Abnormal heart morphology / cardiac defect, matching repo corpus), HP:0001629 (Ventricular septal defect, matching repo corpus); context NCBITaxon:9606, UBERON:0000956 (cerebral cortex), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7: null within-22q11.2DS subgroup statistical comparison by cardiac defect status; RTX-KG2 triple check N/A).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000956",
+  "assay_id": "OBI:0002985"
 }

@@ -9,9 +9,27 @@
   "source_date": "2007-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral cortex morphology",
+    "object_id": "HP:0002538",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +57,8 @@
   "source_quote": "Cortical thinning in the LH was of lesser magnitude, and somewhat more anterior, encompassing portions of the angular and supramarginal gyri and posterior temporal lobe, including the middle and inferior temporal gyrus (BAs 21 and 37). No significant increases in thickness compared with controls were observed in any cortical location.",
   "tissue": "cerebral cortex",
   "assay": "structural magnetic resonance imaging (1.5-T Siemens MRI) with cortical pattern matching",
-  "notes": "Notable contrast with later larger-cohort studies that reported cortical thickening in some regions; in this pediatric cohort (N=21 vs N=13) no significant cortical thickening was detected anywhere."
+  "notes": "Notable contrast with later larger-cohort studies that reported cortical thickening in some regions; in this pediatric cohort (N=21 vs N=13) no significant cortical thickening was detected anywhere. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002538 (Abnormal cerebral cortex morphology; left-hemisphere cortical thinning with no cortical thickening); context NCBITaxon:9606, UBERON:0000956 (cerebral cortex), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000956",
+  "assay_id": "OBI:0002985"
 }
