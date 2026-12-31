@@ -13,8 +13,33 @@
   "source_date": "2012-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Single-center retrospective chart review (Table 2 denominators: 4/44 [9%] tested in CTD and 1/14 [7%] tested in LSO; 0 positive in SD, SV, RSO, and Other groups).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "name": "22q11.2 deletion syndrome",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "name": "congenital heart disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "name": "Conotruncal defect",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "name": "Left ventricular outflow tract obstruction",
+      "identifier": "HP:0032092",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Single-center retrospective chart review (Table 2 denominators: 4/44 [9%] tested in CTD and 1/14 [7%] tested in LSO; 0 positive in SD, SV, RSO, and Other groups). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005453 (congenital heart disease), HP:0001710 (Conotruncal defect), HP:0032092 (Left ventricular outflow tract obstruction, closest HPO match for left-sided obstructive lesions); context NCBITaxon:9606 (Homo sapiens), OBI:0003094 (fluorescence in situ hybridization assay). Claim-only (semantic_triple: null per DESIGN.md A7): multi-category stratified prevalence observation across CHD diagnostic groups. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,10 +51,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "assay": "FISH for 22q11.2 deletion"
+  "organism_id": "NCBITaxon:9606",
+  "assay": "FISH for 22q11.2 deletion",
+  "assay_id": "OBI:0003094"
 }
