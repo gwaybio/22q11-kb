@@ -8,9 +8,67 @@
   "source_date": "2021-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "bezafibrate",
+    "subject_id": "CHEBI:47612",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:47612",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:10891",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4536",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4519",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4512",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006120",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006754",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007005",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +78,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "fb0851b1",
@@ -32,5 +95,7 @@
   "cell_type": "iPSC-derived excitatory neuron",
   "assay": "ATP bioluminescence assay, complex I enzyme activity assay, and RT-qPCR",
   "source_quote": "Bezafibrate (5 μm) or dimethyl sulfoxide only was added to the iNrn culture media on differentiation day 21 to 26. The same measures elevated by the miR-181a/b antagomir were elevated by bezafibrate.",
-  "notes": "Bezafibrate (5 uM; Sigma 72516) treated at DD 21 and DD 24, harvested at DD 26 (Figure 5G-L, eFigures 4-5). Demonstrates pharmacological reversibility of the 22q+Sz neuronal mitochondrial deficit via PGC1alpha activation."
+  "notes": "Bezafibrate (5 uM; Sigma 72516) treated at DD 21 and DD 24, harvested at DD 26 (Figure 5G-L, eFigures 4-5). Demonstrates pharmacological reversibility of the 22q+Sz neuronal mitochondrial deficit via PGC1alpha activation. Preclinical in vitro rescue of 22q+Sz neuronal ATP/complex I deficit mapped to BENEFICIAL_IN_MODELS_OF (CHEBI:47612 -> MONDO:0018923; schizophrenia MONDO:0005090 also linked). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and EBI OLS4 (CL/OBI); RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404 (unavailable).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000679"
 }
