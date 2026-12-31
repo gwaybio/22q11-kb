@@ -13,15 +13,33 @@
   "source_date": "1998-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal heart morphology",
+    "object_id": "HP:0001627"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "FISH",
   "source_quote": "In the total group of patients with a del22q11, 81 of the 151 patients (54%) have a symptomatic congenital heart defect (CHD), compared to 37 of the 51 patients (72.5%) born during the last five years. This confirms the clinical experience that the diagnosis is delayed in patients without a heart defect.",
   "curation_history": [
@@ -29,7 +47,12 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "notes": "Extracted from scanned PMC1051442 full text (J Med Genet 1998;35:789-790). Total cohort comprises 151 Flemish patients diagnosed by FISH across all four regional genetic centres (94 born before 1992, 51 born 1992-1996, 6 born in 1997)."
+  "notes": "Extracted from scanned PMC1051442 full text (J Med Genet 1998;35:789-790). Total cohort comprises 151 Flemish patients diagnosed by FISH across all four regional genetic centres (94 born before 1992, 51 born 1992-1996, 6 born in 1997). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0001627 (Abnormal heart morphology); context NCBITaxon:9606 (Homo sapiens); generic FISH assay left ungrounded (no exact OBI term); RTX-KG2 TRAPI v1.4 returned HTTP 404 (unavailable)."
 }

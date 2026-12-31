@@ -15,13 +15,35 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001263",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000750",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "FISH",
   "source_quote": "In contrast, patients without a heart defect were diagnosed at a mean age of 25.9 months (SD 17 months), when developmental delay or speech delay becomes evident.",
   "curation_history": [
@@ -29,7 +51,12 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "notes": "Extracted from scanned PMC1051442 full text (J Med Genet 1998;35:789-790). Subgroup without CHD in the 1992-1996 Flemish birth cohort (14/51 patients); evidence_strength set to 2 given small subgroup sample size (n=14)."
+  "notes": "Extracted from scanned PMC1051442 full text (J Med Genet 1998;35:789-790). Subgroup without CHD in the 1992-1996 Flemish birth cohort (14/51 patients); evidence_strength set to 2 given small subgroup sample size (n=14). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0001627 (Abnormal heart morphology), HP:0001263 (Global developmental delay), HP:0000750 (Delayed speech and language development); context NCBITaxon:9606 (Homo sapiens); generic FISH assay left ungrounded (no exact OBI term); claim-only (semantic_triple: null per DESIGN.md A7, clinical outcome / delayed age-at-diagnosis observation; RTX-KG2 N/A)."
 }
