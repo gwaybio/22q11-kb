@@ -14,9 +14,37 @@
   "source_tier": "primary",
   "status": "pending",
   "source_quote": "In mutant embryos, the heart tube did not undergo rightward looping (Fig. 2, C to F), and there was no morphologic evidence of the future right ventricle. Rather, a single hypoplastic ventricular chamber was fused directly to an enlarged atrial chamber.",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Mef2c",
+    "subject_id": "NCBIGene:17260",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal heart looping",
+    "object_id": "MP:0000269",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17260",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000269",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003872",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008725",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -27,11 +55,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
   "genotype": "Mef2c-/-",
   "assay": "gross morphology and scanning electron microscopy",
-  "notes": "Observed at E9.0 (Fig. 2C-F); linear heart tube stage at E8.0-E8.25 was microscopically indistinguishable from wild-type.",
-  "tissue": "embryonic heart"
+  "notes": "Observed at E9.0 (Fig. 2C-F); linear heart tube stage at E8.0-E8.25 was microscopically indistinguishable from wild-type. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (mouse NCBIGene/MP, UBERON, OBI); RTX-KG2 helper unavailable (literature.rtx_kg2 absent).",
+  "tissue": "embryonic heart",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000948"
 }

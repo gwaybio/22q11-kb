@@ -14,9 +14,32 @@
   "source_tier": "primary",
   "status": "pending",
   "source_quote": "The atrioventricular (AV) demarcation was apparent in the mutant, but the AV canal did not elongate. Also, the sinus venosus, which normally forms from the posterior portion of the atrial chamber, did not form in the mutant.",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Mef2c",
+    "subject_id": "NCBIGene:17260",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal fetal atrioventricular canal morphology",
+    "object_id": "MP:0006107",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17260",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006107",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0010562",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -27,11 +50,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
   "genotype": "Mef2c-/-",
   "assay": "gross morphology and scanning electron microscopy",
-  "notes": "Observed in E9.0 Mef2c-/- embryos.",
-  "tissue": "embryonic heart"
+  "notes": "Observed in E9.0 Mef2c-/- embryos. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (mouse NCBIGene/MP, UBERON, OBI); RTX-KG2 helper unavailable (literature.rtx_kg2 absent).",
+  "tissue": "embryonic heart",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000948"
 }

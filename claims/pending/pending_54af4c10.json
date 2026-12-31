@@ -14,9 +14,32 @@
   "source_tier": "primary",
   "status": "pending",
   "source_quote": "However, the mutants developed no more than 20 somites and showed retarded growth after E9.0. No viable mutants were observed by E10.5, indicating that the lethality of the MEF2C mutation was fully penetrant by that stage.",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Mef2c",
+    "subject_id": "NCBIGene:17260",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "embryonic lethality during organogenesis, complete penetrance",
+    "object_id": "MP:0011098",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17260",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0011098",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003984",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -27,10 +50,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
   "genotype": "Mef2c-/- (coding exon 2 deletion, amino acids 18-86)",
   "assay": "Southern blot and PCR genotyping",
-  "notes": "Two independent targeted ES cell clones transmitted the Mef2c null allele through the germline; 0/189 neonates from heterozygous intercrosses were homozygous null, while Mendelian ratios were observed at E6.5-E9.5."
+  "notes": "Two independent targeted ES cell clones transmitted the Mef2c null allele through the germline; 0/189 neonates from heterozygous intercrosses were homozygous null, while Mendelian ratios were observed at E6.5-E9.5. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (mouse NCBIGene/MP, UBERON, OBI); RTX-KG2 helper unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:10090"
 }
