@@ -16,21 +16,38 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005260",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "assay": "Illumina HumanHap550 version 3 SNP array with PennCNV calling",
-  "notes": "From Table 1 (CNVs >500 kb on 16p11, 15q11-13, and 22q11 in AGRE families) in a genome-wide analysis of 912 multiplex AGRE families (3,832 individuals). Inheritance status and affected-sibling sharing were NA for AU1555302. Large (>500 kb) CNVs in known ASD regions including 22q11.21 showed 100% concordance with Affymetrix 5.0 calls in overlapping AGRE samples.",
+  "assay_id": "OBI:0001274",
+  "notes": "From Table 1 (CNVs >500 kb on 16p11, 15q11-13, and 22q11 in AGRE families) in a genome-wide analysis of 912 multiplex AGRE families (3,832 individuals). Inheritance status and affected-sibling sharing were NA for AU1555302. Large (>500 kb) CNVs in known ASD regions including 22q11.21 showed 100% concordance with Affymetrix 5.0 calls in overlapping AGRE samples. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and khepri lookup-ids: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005260 (autism), NCBITaxon:9606 (Homo sapiens), OBI:0001274 (genotyping by array assay). Claim-only (semantic_triple: null) per DESIGN.md A7: single-case observational 601 kb 22q11.21 deletion finding in an autism proband with no single Gene/Mutation CURIE and no Disease->Disease predicate in edge_constraints.yaml. RTX-KG2 check unavailable locally (literature.rtx_kg2 absent).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }
