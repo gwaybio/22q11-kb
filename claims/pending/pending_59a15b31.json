@@ -12,12 +12,30 @@
   "source_date": "1995-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Full text unavailable, extracted from abstract (PMC1801256 is a scanned archive article without XML full text and PDF download is gated). Single-patient dosage/FISH mapping of five 22q11.2 loci.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:529",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007276",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Full text unavailable, extracted from abstract (PMC1801256 is a scanned archive article without XML full text and PDF download is gated). Single-patient dosage/FISH mapping of five 22q11.2 loci. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground): NCBIGene:529 (ATP6V1E1, historical symbol ATP6E) GENE_ASSOCIATED_WITH_CONDITION MONDO:0007276 (cat-eye syndrome), polarity positive; anonymous STS markers D22S9, D22S43, D22S57, and D22S181 have no canonical gene CURIEs; context NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded; RTX-KG2 check unavailable in khepri.core.batch_ground (missing literature.rtx_kg2 module).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "ATP6V1E1",
+    "subject_id": "NCBIGene:529",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "cat-eye syndrome",
+    "object_id": "MONDO:0007276",
+    "result_polarity": "positive"
+  },
   "source_quote": "The probes to the loci D22S9, D22S43, and ATP6E were present in four copies, whereas D22S57 and D22S181 were present in two copies. This finding further delineates the distal boundary of the critical region of CES, with ATP6E being the most distal duplicated locus identified.",
   "bel_notation": null,
   "curation_history": [
@@ -25,10 +43,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "assay": "DNA dosage analysis and FISH analysis"
+  "organism_id": "NCBITaxon:9606",
+  "assay": "DNA dosage analysis and FISH analysis",
+  "assay_id": null
 }
