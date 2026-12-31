@@ -14,21 +14,45 @@
   "source_tier": "primary",
   "source_quote": "Nine percent of patients had cleft palate and 32% had velopharyngeal insufficiency, 60% of patients were hypocalcaemic, 75% of patients had cardiac problems, and 36% of patients who had abdominal ultrasound had a renal abnormality.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hypocalcemia",
+    "object_id": "HP:0002901",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "notes": "Full text unavailable, extracted from abstract. European collaborative cohort of 558 patients with deletions within the DiGeorge syndrome critical region of chromosome 22q11; evidence_strength capped at 3 for abstract-only extraction.",
+  "notes": "Full text unavailable, extracted from abstract. European collaborative cohort of 558 patients with deletions within the DiGeorge syndrome critical region of chromosome 22q11; evidence_strength capped at 3 for abstract-only extraction. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer + OLS4 HPO/MONDO (MONDO:0018923 22q11.2 deletion syndrome -> HAS_PHENOTYPE -> HP:0002901 Hypocalcemia, NCBITaxon:9606). RTX-KG2 TRAPI v1.4 returned HTTP 404 (unavailable).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
-  ]
+  ],
+  "organism_id": "NCBITaxon:9606"
 }
