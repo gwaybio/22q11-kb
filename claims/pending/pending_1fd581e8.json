@@ -8,22 +8,55 @@
   "source_date": "2009-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008965",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:55636",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hypocalcemia",
+    "object_id": "HP:0002901",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +76,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "We found a surprisingly high incidence of hypocalcemia in our CHARGE syndrome population (72%), compared to 26% in the 22q11.2 deletion cohort (Tables 1 and 2).",
-  "notes": "CHOP 22q11.2DS cohort n=357 (93/357, 26% per Table 2); CHD7-mutation-positive CHARGE cohort n=25 (18/25, 72% per Table 1). Authors note potential tertiary-center referral bias toward more severely affected CHARGE patients."
+  "notes": "CHOP 22q11.2DS cohort n=357 (93/357, 26% per Table 2); CHD7-mutation-positive CHARGE cohort n=25 (18/25, 72% per Table 1). Authors note potential tertiary-center referral bias toward more severely affected CHARGE patients. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4 HPO (RTX-KG2 TRAPI unavailable). Entities: MONDO:0018923, HP:0002901, MONDO:0008965, NCBIGene:55636; context: NCBITaxon:9606."
 }
