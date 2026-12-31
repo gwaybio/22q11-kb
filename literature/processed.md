@@ -572,3 +572,4 @@
 | Cardin 2009 | 19396156 | 0 | 2026-12-30 | 0 claims |
 | Bush 2011 | 21778190 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Pinault 2008 | 18022604 | 0 | 2026-12-30 | out of scope (0 claims) |
+| Belforte 2010 | 19915563 | 17 | 2026-12-30 | b642fe64, be23a090, 4b04f489, 249a3ee9, f0db6db9, 345bc811, 37f7ee24, f477f867, f46b20a3, eb780c8f, 37fb2726, a14e1a08, f0507b1b, e14c6197, f4b5399f, b6d65110, af0056a8 |
