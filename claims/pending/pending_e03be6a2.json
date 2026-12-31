@@ -8,7 +8,23 @@
   "source_date": "2012-03-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P70323",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q8VHL1",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_L981",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,6 +52,9 @@
   "organism": "mouse",
   "cell_line": "P19Cl6",
   "assay": "co-immunoprecipitation",
-  "notes": "Endogenous Tbx1 immunoprecipitated from P19Cl6 nuclear extracts and blotted with anti-Setd7 antibody (Figure 8B).",
-  "source_quote": "Under the experimental conditions tested, we found that Baf60a and Setd7, but not Baf60c, Baf155 and p300, co-immunoprecipitated with Tbx1 (Figure 8 and Figure S4A))."
+  "notes": "Endogenous Tbx1 immunoprecipitated from P19Cl6 nuclear extracts and blotted with anti-Setd7 antibody (Figure 8B). Grounded 2026-12-30 via UniProtKB (P70323 Tbx1, Q8VHL1 Setd7), Cellosaurus CVCL_L981, OBI:0001700; claim-only (protein-protein physical interaction; no interaction predicate in edge_constraints.yaml).",
+  "source_quote": "Under the experimental conditions tested, we found that Baf60a and Setd7, but not Baf60c, Baf155 and p300, co-immunoprecipitated with Tbx1 (Figure 8 and Figure S4A)).",
+  "organism_id": "NCBITaxon:10090",
+  "cell_line_id": "CVCL_L981",
+  "assay_id": "OBI:0001700"
 }

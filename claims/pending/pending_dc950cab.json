@@ -8,7 +8,18 @@
   "source_date": "2012-03-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P70323",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q61466",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,6 +48,9 @@
   "tissue": "embryo",
   "genotype": "wild type",
   "assay": "co-immunoprecipitation",
-  "notes": "Nuclear extracts from E9.5 WT embryos immunoprecipitated with anti-Baf60a and blotted for Tbx1, with E9.5 Tbx1-/- embryos as negative control (Figure 9A).",
-  "source_quote": "Co-IP experiment showing interaction of the Tbx1 and Baf60a endogenous proteins in embryo tissues. The first lane on the left contains nuclear extracts from E9.5 WT embryos. The second and third lanes contains nuclear extracts from E9.5 Tbx1 −/− and WT embryos immunoprecipitated with an anti-Baf60a antibody. Western blot with an anti-Tbx1 antibody clearly show co-immunoprecipitation in the WT sample."
+  "notes": "Nuclear extracts from E9.5 WT embryos immunoprecipitated with anti-Baf60a and blotted for Tbx1, with E9.5 Tbx1-/- embryos as negative control (Figure 9A). Grounded 2026-12-30 via UniProtKB (P70323 Tbx1, Q61466 Smarcd1/Baf60a), UBERON:0000922, OBI:0001700; claim-only (protein-protein physical interaction; no interaction predicate in edge_constraints.yaml).",
+  "source_quote": "Co-IP experiment showing interaction of the Tbx1 and Baf60a endogenous proteins in embryo tissues. The first lane on the left contains nuclear extracts from E9.5 WT embryos. The second and third lanes contains nuclear extracts from E9.5 Tbx1 −/− and WT embryos immunoprecipitated with an anti-Baf60a antibody. Western blot with an anti-Tbx1 antibody clearly show co-immunoprecipitation in the WT sample.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000922",
+  "assay_id": "OBI:0001700"
 }

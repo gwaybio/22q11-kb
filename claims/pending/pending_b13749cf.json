@@ -8,7 +8,23 @@
   "source_date": "2012-03-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:22418",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0363",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,6 +53,9 @@
   "cell_line": "JEG3",
   "construct": "mouse Wnt5a TBE1-2 and TBE3 luciferase reporter constructs (WT and GTG->AAA mutants)",
   "assay": "luciferase reporter assay",
-  "notes": "Core GTG mutated to AAA in TBE1 (intron 3-4: AAGGGGTGAA), TBE2 (intron 3-4: GTAGGTGCCAGG), and TBE3 (3'-UTR: AGAGGTGTTGCA); TBE1 mutation had a milder but still statistically significant effect (Figure 6).",
-  "source_quote": "Mutation of the TBEs, indicated as TBE Δ1, Δ2, Δ3, individually or combined, significantly reduced the ability of Tbx1 to activate the Wnt5a luciferase reporters in JEG3 cells. Note that the TBE Δ1 mutation has a relatively mild effect but still significant."
+  "notes": "Core GTG mutated to AAA in TBE1 (intron 3-4: AAGGGGTGAA), TBE2 (intron 3-4: GTAGGTGCCAGG), and TBE3 (3'-UTR: AGAGGTGTTGCA); TBE1 mutation had a milder but still statistically significant effect (Figure 6). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, Cellosaurus, and OBI (NCBIGene:21380 Tbx1, NCBIGene:22418 Wnt5a, CVCL_0363 JEG-3, OBI:0002082); claim-only (cis-regulatory TBE mutagenesis in luciferase reporter assay).",
+  "source_quote": "Mutation of the TBEs, indicated as TBE Δ1, Δ2, Δ3, individually or combined, significantly reduced the ability of Tbx1 to activate the Wnt5a luciferase reporters in JEG3 cells. Note that the TBE Δ1 mutation has a relatively mild effect but still significant.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_0363",
+  "assay_id": "OBI:0002082"
 }

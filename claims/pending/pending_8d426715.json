@@ -8,7 +8,18 @@
   "source_date": "2012-03-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P70323",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:22418",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,6 +48,8 @@
   "tissue": "embryo trunk",
   "genotype": "wild type",
   "assay": "q-ChIP",
-  "notes": "Pools of 5 E9.5 mouse embryo trunks per ChIP experiment; values from 3 experiments (Figure 7C).",
-  "source_quote": "Next, we repeated the same assay using chromatin from E9.5 wild type embryos and again we could demonstrate enrichment at the Wnt5a TBE loci (Figure 7C)."
+  "notes": "Pools of 5 E9.5 mouse embryo trunks per ChIP experiment; values from 3 experiments (Figure 7C). Grounded 2026-12-30 via UniProtKB, SRI Name Resolver/Node Normalizer, and OBI (UniProtKB:P70323 Tbx1, NCBIGene:22418 Wnt5a, OBI:0001956); claim-only (protein-DNA chromatin occupancy; no binding predicate in edge_constraints.yaml).",
+  "source_quote": "Next, we repeated the same assay using chromatin from E9.5 wild type embryos and again we could demonstrate enrichment at the Wnt5a TBE loci (Figure 7C).",
+  "organism_id": "NCBITaxon:10090",
+  "assay_id": "OBI:0001956"
 }
