@@ -8,22 +8,55 @@
   "source_date": "2004-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:26462",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:10587",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002169",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Txnrd2",
+    "subject_id": "NCBIGene:26462",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923",
+    "result_polarity": "negative"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +76,5 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
   "source_quote": "Hallmarks of VCS/DGS have not been noticed in hemizygous/homozygous or in cardiac tissue-restricted TrxR2 KO mice (data not shown).",
-  "notes": "Negative finding directly linking TrxR2 (Txnrd2) to 22q11.2 deletion syndrome (VCS/DGS); reported as data not shown (evidence_strength capped at 2)."
+  "notes": "Negative finding directly linking TrxR2 (Txnrd2) to 22q11.2 deletion syndrome (VCS/DGS); reported as data not shown (evidence_strength capped at 2). Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer and EBI OLS4 (NCBIGene, MONDO, MP, CHEBI, GO, NCBITaxon, CL, UBERON, OBI); RTX-KG2 unavailable in local runtime."
 }

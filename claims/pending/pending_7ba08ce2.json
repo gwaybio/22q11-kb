@@ -8,28 +8,56 @@
   "source_date": "2004-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:26462",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002652",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000280",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Txnrd2",
+    "subject_id": "NCBIGene:26462",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "thin myocardium",
+    "object_id": "MP:0002652",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "embryonic heart",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000948",
   "genotype": "TrxR2-/-",
   "genotype_id": null,
   "construct": null,
@@ -43,5 +71,5 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
   "source_quote": "The ventricular myocardium, the ventricular septum, and the trabeculae were thinner compared to WT siblings (Fig. 3A and B). No abnormalities of the valves and outflow tract were noticeable in TrxR2−/− hearts.",
-  "notes": "Heart histology performed on transversal sections of E13.0 embryos."
+  "notes": "Heart histology performed on transversal sections of E13.0 embryos. Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer and EBI OLS4 (NCBIGene, MONDO, MP, CHEBI, GO, NCBITaxon, CL, UBERON, OBI); RTX-KG2 unavailable in local runtime."
 }
