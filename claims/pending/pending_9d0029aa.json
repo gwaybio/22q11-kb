@@ -14,9 +14,41 @@
   "source_tier": "primary",
   "source_quote": "While none of the control animals displayed an Emo phenotype (n=77), 93% of the snap-29(RNAi);rrf-1 animals were Emo (n=82; Fig. 2C). In contrast, snap-29(RNAi); ppw-1 animals did not show any Emo phenotype (n=67, 61, 30, and 52 for control ppw-1(pk1425), snap-29(RNAi) ppw-1(pk1425), control ppw-1(pk2505) and snap-29(RNAi) ppw-1(pk2505), respectively; Fig 2C). The ovulation rate of the control rrf-1 animals was 2.41 ovulation/hr (n=29; Fig. 2D), while snap-29(RNAi);rrf-1 animals produced only 0.26 ovulation/hr (n=28; Fig 2D).",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "snap-29",
+    "subject_id": "NCBIGene:176233",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "endomitotic oocytes",
+    "object_id": "WBPhenotype:0000668"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:176233",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "WBPhenotype:0000668",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "WBPhenotype:0000666",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:172523",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:172013",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,13 +57,22 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Caenorhabditis elegans",
+  "organism_id": "NCBITaxon:6239",
   "tissue": "gonad",
+  "tissue_id": "UBERON:0000991",
   "cell_type": "germ cell",
+  "cell_type_id": "CL:0000586",
   "genotype": "rrf-1(pk1417); ppw-1(pk1425); ppw-1(pk2505)",
-  "assay": "tissue-specific feeding RNAi and ovulation rate assay"
+  "assay": "tissue-specific feeding RNAi and ovulation rate assay",
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver, NCBI Gene, SRI Node Normalizer, and EBI OLS4 (WBPhenotype): NCBIGene:176233 (C. elegans snap-29), NCBIGene:172523 (rrf-1), NCBIGene:172013 (ppw-1), WBPhenotype:0000668 (endomitotic oocytes), WBPhenotype:0000666 (ovulation variant), NCBITaxon:6239, UBERON:0000991 (gonad), CL:0000586 (germ cell); genotype_id omitted (WormBase alleles, not MGI)."
 }

@@ -16,7 +16,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:176233",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:179010",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:3559",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,14 +41,23 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Caenorhabditis elegans",
+  "organism_id": "NCBITaxon:6239",
   "tissue": "intestine",
+  "tissue_id": "UBERON:0000160",
   "cell_type": "intestinal epithelial cell",
+  "cell_type_id": "CL:0002563",
   "genotype": "rme-1(b1045)",
   "construct": "Pvha-6::hTAC::GFP",
-  "assay": "genetic epistasis with feeding RNAi and fluorescence microscopy"
+  "assay": "genetic epistasis with feeding RNAi and fluorescence microscopy",
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver, NCBI Gene, and SRI Node Normalizer. Claim-only (semantic_triple: null) per DESIGN.md A7: genetic epistasis in cargo trafficking order. Entities: NCBIGene:176233 (C. elegans snap-29), NCBIGene:179010 (C. elegans rme-1), NCBIGene:3559 (human IL2RA/hTAC cargo), NCBITaxon:6239, UBERON:0000160 (intestine), CL:0002563 (intestinal epithelial cell); genotype_id omitted (WormBase allele, not MGI)."
 }
