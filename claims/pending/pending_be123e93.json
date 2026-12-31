@@ -8,9 +8,27 @@
   "source_date": "2021-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral cortex morphology",
+    "object_id": "HP:0002538",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,11 +38,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "cerebral cortex",
+  "tissue_id": "UBERON:0000956",
   "assay": "longitudinal structural T1-weighted MRI with FreeSurfer vertex-wise mixed-models regression",
+  "assay_id": "OBI:0002985",
   "pending_id": "be123e93",
   "claim_text": "Across ages 5-35 years, individuals with 22q11.2 deletion syndrome show widespread reductions in cortical surface area compared to healthy controls, except for focal increases in precentral areas, and exhibit a significant group-by-age interaction in the left superior parietal region where surface area remains constant in 22q11.2DS while gradually declining in controls.",
   "claim_type": "phenotype_association",
@@ -32,5 +58,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "SA was reduced in most cortical areas in 22q11DS, except for precentral areas showing focal increases (Fig. S11). One significant group by age interaction effect was evident in the left superior parietal region, where controls showed a gradual SA decline, while SA levels remained constant in individuals with 22q11DS (Fig. S12).",
-  "notes": "Vertex-wise mixed-model regression of cortical surface area covaried for sex, scanner, and intracranial volume (ICV); 148 22q11DS (334 scans) vs 176 controls (302 scans)."
+  "notes": "Vertex-wise mixed-model regression of cortical surface area covaried for sex, scanner, and intracranial volume (ICV); 148 22q11DS (334 scans) vs 176 controls (302 scans). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and OLS4 (MONDO:0018923, HP:0002538, NCBITaxon:9606, UBERON:0000956, OBI:0002985); HPO has no cortical surface area subterm so mapped to HP:0002538 (Abnormal cerebral cortex morphology). RTX-KG2 TRAPI endpoint unavailable at grounding time."
 }

@@ -8,9 +8,27 @@
   "source_date": "2021-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral cortex morphology",
+    "object_id": "HP:0002538",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,11 +38,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "cerebral cortex",
+  "tissue_id": "UBERON:0000956",
   "assay": "longitudinal structural T1-weighted MRI with FreeSurfer vertex-wise mixed-models regression",
+  "assay_id": "OBI:0002985",
   "pending_id": "218115f8",
   "claim_text": "Despite widespread cortical thickening across most of the cortex, individuals with 22q11.2 deletion syndrome exhibit focal cortical thickness reductions in the bilateral posterior cingulate cortex and superior temporal gyrus compared to healthy controls across ages 5-35 years (cluster-wise p < 0.05).",
   "claim_type": "phenotype_association",
@@ -32,5 +58,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Notable exceptions were observed in the bilateral posterior cingulate cortex (PCC) and STG, where CT was significantly lower in participants with 22q11DS compared to controls.",
-  "notes": "Focal group intercept reductions in bilateral PCC and STG in longitudinal vertex-wise mixed-model regression (148 22q11DS, 334 scans; 176 controls, 302 scans; cluster-wise p < 0.05)."
+  "notes": "Focal group intercept reductions in bilateral PCC and STG in longitudinal vertex-wise mixed-model regression (148 22q11DS, 334 scans; 176 controls, 302 scans; cluster-wise p < 0.05). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and OLS4 (MONDO:0018923, HP:0002538, NCBITaxon:9606, UBERON:0000956, OBI:0002985); HPO has no cerebral cortical thinning subterm so mapped to HP:0002538 (Abnormal cerebral cortex morphology). RTX-KG2 TRAPI endpoint unavailable at grounding time."
 }

@@ -8,9 +8,27 @@
   "source_date": "2021-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral cortex morphology",
+    "object_id": "HP:0002538",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,11 +38,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "cerebral cortex",
+  "tissue_id": "UBERON:0000956",
   "assay": "longitudinal structural T1-weighted MRI with FreeSurfer vertex-wise mixed-models regression",
+  "assay_id": "OBI:0002985",
   "pending_id": "428221b8",
   "claim_text": "Individuals with 22q11.2 deletion syndrome exhibit altered cortical thickness trajectories (group-by-age interaction, cluster-wise p < 0.05) with abnormally higher childhood thickness followed by accelerated adolescent thinning, predominantly in frontotemporal regions (left rostral middle, superior frontal, lateral orbitofrontal, middle temporal, fusiform, parahippocampal; right paracentral, inferior temporal; bilateral precentral).",
   "claim_type": "phenotype_association",
@@ -32,5 +58,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "In these regions, participants with 22q11DS displayed abnormally higher CT values during childhood, followed by accelerated rates of cortical thinning, such that trajectories either converged towards normative development in adulthood or continued decreasing. Cluster peaks of altered developmental trajectories were predominantly found in frontotemporal regions including the left rostral middle, superior frontal, lateral orbitofrontal gyri, right paracentral, and bilateral precentral gyri as well left middle temporal, fusiform, and parahippocampal regions and the right inferior temporal gyrus.",
-  "notes": "Group-by-age interaction (curve shape) in longitudinal vertex-wise mixed-model regression (ages 5-35 years, 636 scans; additional significant clusters in left superior parietal and right insula, lateral occipital, and lingual regions)."
+  "notes": "Group-by-age interaction (curve shape) in longitudinal vertex-wise mixed-model regression (ages 5-35 years, 636 scans; additional significant clusters in left superior parietal and right insula, lateral occipital, and lingual regions). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and OLS4 (MONDO:0018923, HP:0002538, NCBITaxon:9606, UBERON:0000956, OBI:0002985); mapped cortical thickness trajectory abnormality to HP:0002538 (Abnormal cerebral cortex morphology). RTX-KG2 TRAPI endpoint unavailable at grounding time."
 }
