@@ -8,9 +8,37 @@
   "source_date": "2019-10-11",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Snap29",
+    "subject_id": "NCBIGene:67474",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal retina morphology",
+    "object_id": "MP:0001325",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:67474",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001325",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008515",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008511",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +48,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "4d7c3a5a",
@@ -33,5 +66,7 @@
   "genotype": "Snap29-/- (CD1;FvB)",
   "tissue": "retina",
   "assay": "retinal histology and layer thickness morphometry",
-  "notes": "Thinning of ONL and INL was also observed in 3 of 5 Snap29-/- mice that had normal ERG waveforms."
+  "notes": "Thinning of ONL and INL was also observed in 3 of 5 Snap29-/- mice that had normal ERG waveforms. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP/UBERON/OBI), and UniProtKB; RTX-KG2 helper unavailable in worktree.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000966"
 }

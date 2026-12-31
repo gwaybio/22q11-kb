@@ -8,9 +8,27 @@
   "source_date": "2019-10-11",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Snap29",
+    "subject_id": "NCBIGene:67474",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "scaly skin",
+    "object_id": "MP:0001192",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:67474",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001192",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +38,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "0c7f2168",
@@ -33,5 +56,7 @@
   "genotype": "Snap29-/- (CD1;FvB)",
   "tissue": "skin",
   "assay": "longitudinal postnatal morphological phenotyping",
-  "notes": "40 Snap29-/- pups from 18 litters followed from birth to weaning; 12 of 33 pups with early skin defects died between P3 and P7 while 21 survived and recovered fur coats."
+  "notes": "40 Snap29-/- pups from 18 litters followed from birth to weaning; 12 of 33 pups with early skin defects died between P3 and P7 while 21 survived and recovered fur coats. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP/UBERON/OBI), and UniProtKB; RTX-KG2 helper unavailable in worktree.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002097"
 }

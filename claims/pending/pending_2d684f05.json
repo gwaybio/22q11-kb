@@ -8,9 +8,32 @@
   "source_date": "2019-10-11",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Snap29",
+    "subject_id": "NCBIGene:67474",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal gait",
+    "object_id": "MP:0001406",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:67474",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001406",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001405",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "2d684f05",
@@ -32,5 +60,6 @@
   "organism": "Mus musculus",
   "genotype": "Snap29-/- (CD1;FvB)",
   "assay": "CatWalk automated gait analysis",
-  "notes": "Assessed at 6 weeks of age compared with sex- and age-matched littermates; newborn Snap29-/- pups also showed impaired righting reflex (6/11 vs. 0/13 WT) and 5-week males showed shorter rotarod latency to fall (n = 3/group)."
+  "notes": "Assessed at 6 weeks of age compared with sex- and age-matched littermates; newborn Snap29-/- pups also showed impaired righting reflex (6/11 vs. 0/13 WT) and 5-week males showed shorter rotarod latency to fall (n = 3/group). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP/UBERON/OBI), and UniProtKB; RTX-KG2 helper unavailable in worktree.",
+  "organism_id": "NCBITaxon:10090"
 }

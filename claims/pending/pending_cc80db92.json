@@ -8,9 +8,32 @@
   "source_date": "2019-10-11",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Snap29",
+    "subject_id": "NCBIGene:67474",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal spermatogenesis",
+    "object_id": "MP:0001156",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:67474",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001156",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002216",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "cc80db92",
@@ -33,5 +61,7 @@
   "genotype": "Snap29-/- (CD1;FvB)",
   "tissue": "testis",
   "assay": "testis morphometry and hematoxylin and eosin histology",
-  "notes": "Testis/body ratio was 0.29 x 10^-2 in Snap29-/- vs. 0.50 x 10^-2 in Snap29+/- and 0.54 x 10^-2 in WT (p <= 0.05, Kruskal-Wallis ANOVA); epididymis, seminal vesicles, coagulating glands, and prostate weights were unchanged."
+  "notes": "Testis/body ratio was 0.29 x 10^-2 in Snap29-/- vs. 0.50 x 10^-2 in Snap29+/- and 0.54 x 10^-2 in WT (p <= 0.05, Kruskal-Wallis ANOVA); epididymis, seminal vesicles, coagulating glands, and prostate weights were unchanged. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP/UBERON/OBI), and UniProtKB; RTX-KG2 helper unavailable in worktree.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000473"
 }

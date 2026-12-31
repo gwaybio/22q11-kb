@@ -8,9 +8,37 @@
   "source_date": "2019-10-11",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Snap29",
+    "subject_id": "NCBIGene:67474",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal skeleton morphology",
+    "object_id": "MP:0005508",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:67474",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0005508",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008271",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000480",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +48,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "23e809fd",
@@ -33,5 +66,6 @@
   "genotype": "Snap29-/- (CD1;FvB)",
   "tissue": "skull and rib cage",
   "assay": "Alcian blue and Alizarin red skeletal staining",
-  "notes": "Mineralization of parietal and occipital bones was delayed in 3/14 and precocious in 6/14 Snap29-/- mutants across E14.5, E16.5, P1, and P3."
+  "notes": "Mineralization of parietal and occipital bones was delayed in 3/14 and precocious in 6/14 Snap29-/- mutants across E14.5, E16.5, P1, and P3. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP/UBERON/OBI), and UniProtKB; RTX-KG2 helper unavailable in worktree.",
+  "organism_id": "NCBITaxon:10090"
 }

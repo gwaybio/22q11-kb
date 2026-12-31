@@ -8,9 +8,27 @@
   "source_date": "2019-10-11",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Snap29",
+    "subject_id": "NCBIGene:67474",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "hyperkeratosis",
+    "object_id": "MP:0001242",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:67474",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001242",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +38,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "d0ae5110",
@@ -33,5 +56,7 @@
   "genotype": "Snap29-/- (CD1;FvB)",
   "tissue": "dorsal skin epidermis",
   "assay": "hematoxylin and eosin histology and transmission electron microscopy",
-  "notes": "No histological differences were observed at E16.5; epidermal defects emerged by P1 prior to gross skin peeling."
+  "notes": "No histological differences were observed at E16.5; epidermal defects emerged by P1 prior to gross skin peeling. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP/UBERON/OBI), and UniProtKB; RTX-KG2 helper unavailable in worktree.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001003"
 }

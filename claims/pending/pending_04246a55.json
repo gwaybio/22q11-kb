@@ -8,9 +8,32 @@
   "source_date": "2019-10-11",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Snap29",
+    "subject_id": "NCBIGene:67474",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "hypotonia",
+    "object_id": "MP:0004144",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:67474",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004144",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0010053",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "04246a55",
@@ -32,5 +60,7 @@
   "organism": "Mus musculus",
   "genotype": "Snap29-/- (CD1;FvB)",
   "assay": "grip strength meter",
-  "notes": "Tested at 7 weeks (n = 9–10/group) and retested in females at 14 weeks, where both hindlimb (p < 0.0124) and forelimb (p < 0.0291) grip strength were significantly reduced vs. wild-type."
+  "notes": "Tested at 7 weeks (n = 9–10/group) and retested in females at 14 weeks, where both hindlimb (p < 0.0124) and forelimb (p < 0.0291) grip strength were significantly reduced vs. wild-type. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP/UBERON/OBI), and UniProtKB; RTX-KG2 helper unavailable in worktree.",
+  "organism_id": "NCBITaxon:10090",
+  "assay_id": "OBI:0003711"
 }
