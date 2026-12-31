@@ -8,11 +8,34 @@
   "source_date": "2002-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14179",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000860",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0008211",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Fgf8",
+    "subject_id": "NCBIGene:14179",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Parathyroid hypoplasia",
+    "object_id": "HP:0000860",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "e44e87cd",
@@ -33,5 +61,7 @@
   "genotype": "Fgf8 H/- (Fgf8 tm2Mrc / Fgf8 tm1Mrc)",
   "assay": "H&E histology of serial cervical paraffin sections",
   "source_quote": "The parathyroid glands were aplastic or hypoplastic in 50% of mutants ( Fig. 5D-F ).",
-  "notes": "Consistent between main text and Fig. 5 legend (50% parathyroid hypo/aplasia; ectopic hypoplastic parathyroid observed adjacent to internal carotid vessel in Fig. 5F)."
+  "notes": "Consistent between main text and Fig. 5 legend (50% parathyroid hypo/aplasia; ectopic hypoplastic parathyroid observed adjacent to internal carotid vessel in Fig. 5F). Grounded 2026-12-30 via SRI Name Resolver (taxon NCBITaxon:10090 for mouse genes), SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON/CL/GO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: NCBIGene:14179 (Fgf8) GENE_ASSOCIATED_WITH_CONDITION HP:0000860 (Parathyroid hypoplasia); also tagged HP:0008211 (Parathyroid agenesis). Context: UBERON:0001132 (parathyroid gland), NCBITaxon:10090.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001132"
 }

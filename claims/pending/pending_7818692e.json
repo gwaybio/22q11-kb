@@ -8,11 +8,29 @@
   "source_date": "2002-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14179",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0030340",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Fgf8",
+    "subject_id": "NCBIGene:14179",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "absent fourth pharyngeal arch artery",
+    "object_id": "MP:0030340",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +38,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "7818692e",
@@ -33,5 +56,7 @@
   "genotype": "Fgf8 H/- (Fgf8 tm2Mrc / Fgf8 tm1Mrc)",
   "assay": "intracardiac ink injection and PECAM-1 immunohistochemistry",
   "source_quote": "The fourth PAA is not patent to ink injection in E10.0 to E11.5 mutants ( Fig. 3C-F ). All mutants display abnormal fourth PAA formation bilaterally at E10.5 ( Table 2 ).",
-  "notes": "Table 2: controls (n=9) 100% normal bilaterally; mutants (n=9) 0% normal bilaterally (right: 44% small/atretic, 56% absent; left: 33% small/atretic, 67% absent). PECAM-1 staining shows disorganized endothelial cells without a patent lumen on the left and a vessel failing to connect to the dorsal aorta on the right (Fig. 3H,J)."
+  "notes": "Table 2: controls (n=9) 100% normal bilaterally; mutants (n=9) 0% normal bilaterally (right: 44% small/atretic, 56% absent; left: 33% small/atretic, 67% absent). PECAM-1 staining shows disorganized endothelial cells without a patent lumen on the left and a vessel failing to connect to the dorsal aorta on the right (Fig. 3H,J). Grounded 2026-12-30 via SRI Name Resolver (taxon NCBITaxon:10090 for mouse genes), SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON/CL/GO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: NCBIGene:14179 (Fgf8) GENE_ASSOCIATED_WITH_CONDITION MP:0030340 (absent fourth pharyngeal arch artery). Context: UBERON:0003121 (pharyngeal arch artery 4), NCBITaxon:10090.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0003121"
 }

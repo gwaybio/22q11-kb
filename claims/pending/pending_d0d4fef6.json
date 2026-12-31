@@ -8,11 +8,29 @@
   "source_date": "2002-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14179",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010515",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Fgf8",
+    "subject_id": "NCBIGene:14179",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Aplasia/Hypoplasia of the thymus",
+    "object_id": "HP:0010515",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +38,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "d0d4fef6",
@@ -33,5 +56,7 @@
   "genotype": "Fgf8 H/- (Fgf8 tm2Mrc / Fgf8 tm1Mrc)",
   "assay": "gross dissection and histological sectioning",
   "source_quote": "We analyzed mutants by gross dissection and in sections, and found that 50% of mutants had no detectable thymus, while in another 50% the thymus was hypoplastic with small single or double lobes or strands of thymic tissue ectopically located in the rostral region of the neck ( Fig. 5A-C ).",
-  "notes": "Note minor internal discrepancy in paper: main text states 50% aplasia + 50% hypoplasia (100% affected), whereas Fig. 5 legend states 'eighty percent of mutants had thymic (Ty) hypo/aplasia'. Rarely, ectopic thymic tissue penetrated into the oropharynx of E18.5 mutants (data not shown)."
+  "notes": "Note minor internal discrepancy in paper: main text states 50% aplasia + 50% hypoplasia (100% affected), whereas Fig. 5 legend states 'eighty percent of mutants had thymic (Ty) hypo/aplasia'. Rarely, ectopic thymic tissue penetrated into the oropharynx of E18.5 mutants (data not shown). Grounded 2026-12-30 via SRI Name Resolver (taxon NCBITaxon:10090 for mouse genes), SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON/CL/GO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: NCBIGene:14179 (Fgf8) GENE_ASSOCIATED_WITH_CONDITION HP:0010515 (Aplasia/Hypoplasia of the thymus). Context: UBERON:0002370 (thymus), NCBITaxon:10090.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002370"
 }

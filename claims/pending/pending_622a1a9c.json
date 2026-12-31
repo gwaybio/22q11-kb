@@ -8,11 +8,44 @@
   "source_date": "2002-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14179",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001626",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000961",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002878",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0003811",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Fgf8",
+    "subject_id": "NCBIGene:14179",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Abnormality of the cardiovascular system",
+    "object_id": "HP:0001626",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +53,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "622a1a9c",
@@ -33,5 +71,6 @@
   "genotype": "Fgf8 H/- (Fgf8 tm2Mrc / Fgf8 tm1Mrc)",
   "assay": "neonatal cardiac dissection and vascular corrosion casting",
   "source_quote": "Multiple, severe developmental defects contribute to the neonatal demise of some mutants; however, most die a cardiovascular death, with progressive cyanosis and respiratory failure. We discovered cardiovascular defects in 95% of 60 term mutants, most of which were lethal malformations ( Fig. 2 , summarized in Table 1 ).",
-  "notes": "Table 1 (n=60 term Fgf8 H/- mutants): abnormal subclavian branching 46/60 (78%), right aortic arch 36/60 (60%), VSD 33/60 (55%), TGA 21/60 (36%), IAAB 14/60 (24%), DORV/TOF 12/60 (21%), truncus arteriosus 4/60 (7%), right pulmonary isomerism 2/60 (3%), normal 2/60 (3%)."
+  "notes": "Table 1 (n=60 term Fgf8 H/- mutants): abnormal subclavian branching 46/60 (78%), right aortic arch 36/60 (60%), VSD 33/60 (55%), TGA 21/60 (36%), IAAB 14/60 (24%), DORV/TOF 12/60 (21%), truncus arteriosus 4/60 (7%), right pulmonary isomerism 2/60 (3%), normal 2/60 (3%). Grounded 2026-12-30 via SRI Name Resolver (taxon NCBITaxon:10090 for mouse genes), SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON/CL/GO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: NCBIGene:14179 (Fgf8) GENE_ASSOCIATED_WITH_CONDITION HP:0001626 (Abnormality of the cardiovascular system). Additional entities: HP:0000961 (Cyanosis), HP:0002878 (Respiratory failure), HP:0003811 (Neonatal death), NCBITaxon:10090.",
+  "organism_id": "NCBITaxon:10090"
 }
