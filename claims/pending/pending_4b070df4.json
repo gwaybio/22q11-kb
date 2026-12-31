@@ -8,7 +8,23 @@
   "source_date": "2014-08-11",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000220",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002870",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -32,5 +53,6 @@
   "tissue": "velopharynx",
   "assay": "polysomnography",
   "source_quote": "OSA was confirmed with polysomnography in 4 of the 21 patients (19%) who required surgery. Fortunately, those identified with OSA were all in the mild to moderate range (AHI <10 events/h).",
-  "notes": "Only 6 of 21 surgical patients underwent post-operative polysomnography (those with severe snoring/clinical suspicion), and only 1 of the 4 confirmed OSA patients had a pre-operative polysomnogram; true incidence may differ."
+  "notes": "Only 6 of 21 surgical patients underwent post-operative polysomnography (those with severe snoring/clinical suspicion), and only 1 of the 4 confirmed OSA patients had a pre-operative polysomnogram; true incidence may differ. Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer + project CURIE conventions (MONDO:0018923, HP:0000220, HP:0002870, NCBITaxon:9606; tissue_id left null as UBERON lacks velopharynx). Claim-only (semantic_triple: null, DESIGN.md A7: post-operative OSA incidence).",
+  "organism_id": "NCBITaxon:9606"
 }
