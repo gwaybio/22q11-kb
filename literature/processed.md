@@ -265,3 +265,4 @@
 | Carlén M et al. (2012) Mol Psychiatry | 21468034 | 11 | 2026-12-30 | pending_c8fb5324, pending_5e9238d8, pending_aaf64118, pending_a6386dee, pending_d896f110, pending_72d222db, pending_4ab036eb, pending_39152738, pending_d0d06b7e, pending_6b5c120a, pending_98d39ce8 |
 | Guo 2011 | 21269513 | 11 | 2026-12-30 | db39873a, 980c59ae, a96d6158, 95dcea71, df5b065c, 16815166, f4bd9d31, 04533e94, 17a092fa, 5f5dd721, 9d3bef22 |
 | Fuchs 2015 | 25452432 | 12 | 2026-12-30 | a4a974f7, 67054c61, c2b605e9, c9609219, c56176bd, 58812bbe, 7e9e7007, 27163e12, 7356b6f9, 230a92ca, fe7aab23, a77bc8f2 |
+| Fuchs 2013 | 24244619 | 10 | 2026-12-30 | 8e18b04f,feb9c43f,0116d01b,fe943ed4,88d7b289,934d6cab,2682e1b0,dd07846c,9e8f2906,48368d8e |
