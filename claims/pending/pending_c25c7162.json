@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:368206",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:30696",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:562912",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:30592",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +40,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "zebrafish",
+  "organism_id": "NCBITaxon:7955",
   "pending_id": "c25c7162",
   "claim_text": "In early zebrafish embryos (8 somite-stage through 24 hpf linear heart tube), tbx1 transcripts are expressed in the developing pharyngeal arches and are non-overlapping with nkx2.5+ cardiac progenitor cells, ltbp3+ second heart field progenitors, and cmlc2+ differentiated cardiomyocytes.",
   "claim_type": "molecular_function",
@@ -33,5 +60,5 @@
   "tissue": "heart tube and pharyngeal arches",
   "assay": "double whole-mount in situ hybridization and cryosectioning",
   "source_quote": "Finally, after establishment of the linear heart tube (24hpf), tbx1 transcripts were absent from the heart tube proper (Fig. 1H) and the arterial pole of the heart tube inhabited by SHF progenitor cells (Fig. 1H, inset) (Hami et al., 2011; Lazic and Scott, 2011; Zhou et al., 2011). Taken together, these data suggest that zebrafish tbx1 transcripts are non-overlapping with CPC markers of the first or second heart fields or differentiated cardiomyocytes that comprise the early zebrafish heart tube.",
-  "notes": "Assessed by double in situ hybridization and cryosectioning at 8ss (13 hpf, with nkx2.5), 16ss (17 hpf, with cmlc2), 23ss (20.5 hpf, with cmlc2 and ltbp3), and 24 hpf; suggests a cell non-autonomous role for Tbx1 in zebrafish SHF development."
+  "notes": "Assessed by double in situ hybridization and cryosectioning at 8ss (13 hpf, with nkx2.5), 16ss (17 hpf, with cmlc2), 23ss (20.5 hpf, with cmlc2 and ltbp3), and 24 hpf; suggests a cell non-autonomous role for Tbx1 in zebrafish SHF development. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:7955): NCBIGene:368206 (tbx1), NCBIGene:30696 (nkx2-5), NCBIGene:562912 (ltbp3), NCBIGene:30592 (myl7/cmlc2); context NCBITaxon:7955 (composite cell_type/tissue/assay left ungrounded). Claim-only (semantic_triple: null per DESIGN.md A7: spatial expression/non-overlap observation; RTX-KG2 triple check N/A)."
 }

@@ -8,9 +8,32 @@
   "source_date": "2013-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "tbx1",
+    "subject_id": "NCBIGene:368206",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "smooth muscle cell bulbus arteriosus decreased amount, abnormal",
+    "object_id": "ZP:0144190",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:368206",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "ZP:0144190",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:558461",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +42,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "zebrafish",
+  "organism_id": "NCBITaxon:7955",
   "pending_id": "4ff23a96",
   "claim_text": "In homozygous zebrafish tbx1 null (vgotu285) mutant embryos at 72 hpf, Elastin2-positive (Eln2+) outflow tract smooth muscle precursor cells are severely diminished or absent compared to control siblings.",
   "claim_type": "genetic_association",
@@ -31,8 +60,11 @@
   "knowledge_level": "observation",
   "genotype": "tbx1-/- (vgotu285)",
   "cell_type": "outflow tract smooth muscle precursor cell",
+  "cell_type_id": "CL:0000514",
   "tissue": "cardiac outflow tract",
+  "tissue_id": "UBERON:0004145",
   "assay": "Elastin-2 (Eln2) immunohistochemistry",
+  "assay_id": "OBI:0001986",
   "source_quote": "Moreover, OFT smooth muscle precursors that are marked by Elastin2 (Eln2) (Miao et al., 2007) were severely diminished or absent in vgo embryos compared to control siblings (Fig. 2H–J).",
-  "notes": "Assessed at 72 hpf in homozygous vgotu285 tbx1 null zebrafish embryos alongside ventricular hypoplasia."
+  "notes": "Assessed at 72 hpf in homozygous vgotu285 tbx1 null zebrafish embryos alongside ventricular hypoplasia. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:7955) and EBI OLS4 (ZP/CL/UBERON/OBI): NCBIGene:368206 (tbx1) GENE_ASSOCIATED_WITH_CONDITION ZP:0144190 (smooth muscle cell bulbus arteriosus decreased amount, abnormal), plus NCBIGene:558461 (elnb/Eln2); context NCBITaxon:7955, CL:0000514 (smooth muscle myoblast), UBERON:0004145 (outflow tract), OBI:0001986 (immunohistochemistry); genotype_id left null (zebrafish allele). RTX-KG2 helper unavailable locally."
 }

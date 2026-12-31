@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:368206",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:30696",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "ZP:0102597",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006915",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +40,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "zebrafish",
+  "organism_id": "NCBITaxon:7955",
   "pending_id": "97a3e9d3",
   "claim_text": "Loss of tbx1 in homozygous zebrafish vgotu285 mutant embryos does not induce apoptosis in the nkx2.5:ZsY+ second heart field domain at the 23-somite stage, with no TUNEL-positive cells detected in either mutant or control SHF domains.",
   "claim_type": "genetic_association",
@@ -32,7 +59,8 @@
   "genotype": "tbx1-/- (vgotu285); Tg(nkx2.5::ZsYellow)",
   "cell_type": "second heart field progenitor cell",
   "tissue": "second heart field",
+  "tissue_id": "UBERON:0009889",
   "assay": "TUNEL apoptosis assay",
   "source_quote": "Although TUNEL+ apoptotic cells were observed throughout the bodies of both control and vgo embryos, no TUNEL+ cells were detected in the ZsY+ SHF domain (data not shown).",
-  "notes": "Preclinical animal model evidence (ECO:0000179, strength 3); note that TUNEL negative finding in the SHF domain is reported as data not shown (collected at 23ss in Tg(nkx2.5:ZsYellow) vgotu285 mutant and control embryos)."
+  "notes": "Preclinical animal model evidence (ECO:0000179, strength 3); note that TUNEL negative finding in the SHF domain is reported as data not shown (collected at 23ss in Tg(nkx2.5:ZsYellow) vgotu285 mutant and control embryos). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:7955) and EBI OLS4 (ZP/GO/UBERON): NCBIGene:368206 (tbx1), NCBIGene:30696 (nkx2-5), ZP:0102597 (heart increased occurrence apoptotic process, abnormal), GO:0006915 (apoptotic process); context NCBITaxon:7955, UBERON:0009889 (secondary heart field); cell_type_id/assay_id/genotype_id left null. Claim-only (semantic_triple: null per DESIGN.md A7: null/negative SHF-specific TUNEL finding where whole-heart ZP apoptosis terms lack SHF granularity; RTX-KG2 triple check N/A)."
 }

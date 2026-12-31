@@ -8,9 +8,37 @@
   "source_date": "2013-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "tbx1",
+    "subject_id": "NCBIGene:368206",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "cardiac muscle cell proliferation decreased occurrence, abnormal",
+    "object_id": "ZP:0010620",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:368206",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "ZP:0010620",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:30696",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0003266",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +47,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "zebrafish",
+  "organism_id": "NCBITaxon:7955",
   "pending_id": "1ee79647",
   "claim_text": "Homozygous zebrafish tbx1 null (vgotu285) embryos exhibit a significant decrease in the number of proliferative EdU-positive nkx2.5:ZsY+ second heart field progenitor cells at the arterial pole between 20 and 26 somites (19-22 hpf) compared to sibling controls.",
   "claim_type": "genetic_association",
@@ -33,6 +67,7 @@
   "cell_type": "second heart field progenitor cell",
   "tissue": "arterial pole of cardiac cone",
   "assay": "Click-iT EdU proliferation assay with anti-ZsYellow immunofluorescence",
+  "assay_id": "OBI:0002947",
   "source_quote": "However, while cardiac development appeared similar between vgo and sibling controls (Fig 5A,B; insets), a significant decrease in the number of proliferative EdU+ SHF progenitors was observed in vgo mutants (Fig. 5C–E).",
-  "notes": "Embryos were pulsed with 10 mM EdU at 20ss (19 hpf) and collected at 26ss (22 hpf); supports a model in which Tbx1 stimulates proliferation/self-renewal of ltbp3+; nkx2.5+ SHF progenitors."
+  "notes": "Embryos were pulsed with 10 mM EdU at 20ss (19 hpf) and collected at 26ss (22 hpf); supports a model in which Tbx1 stimulates proliferation/self-renewal of ltbp3+; nkx2.5+ SHF progenitors. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:7955) and EBI OLS4 (ZP/GO/OBI): NCBIGene:368206 (tbx1) GENE_ASSOCIATED_WITH_CONDITION ZP:0010620 (cardiac muscle cell proliferation decreased occurrence, abnormal), plus NCBIGene:30696 (nkx2-5) and GO:0003266 (regulation of secondary heart field cardioblast proliferation); context NCBITaxon:7955, OBI:0002947 (fluorescence imaging-based cell proliferation assay); cell_type_id/tissue_id/genotype_id left null. RTX-KG2 helper unavailable locally."
 }
