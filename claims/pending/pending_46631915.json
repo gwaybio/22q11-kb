@@ -16,7 +16,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "EFO:0004340",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:35476",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -25,13 +41,19 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Anthropometric BMI measurement and medication review",
-  "notes": "Table 1 univariate logistic regression: mean BMI 29.6 (SD 8.1) in 22q11.2DS vs 27.1 (SD 5.7) in weighted Canadian population (p < 0.0001); antipsychotic use 37.3% (117/314, of whom 87.2% had schizophrenia or related psychotic illness) vs 1.2% in population (p < 0.0001).",
+  "notes": "Table 1 univariate logistic regression: mean BMI 29.6 (SD 8.1) in 22q11.2DS vs 27.1 (SD 5.7) in weighted Canadian population (p < 0.0001); antipsychotic use 37.3% (117/314, of whom 87.2% had schizophrenia or related psychotic illness) vs 1.2% in population (p < 0.0001). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4 (RTX-KG2 TRAPI v1.4/v1.5 unavailable, HTTP 404). Claim-only (DESIGN.md A7: multi-object univariate comparison combining quantitative BMI and medication exposure). Entities: MONDO:0018923, EFO:0004340 (body mass index), CHEBI:35476 (antipsychotic agent); context NCBITaxon:9606.",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }

@@ -14,9 +14,27 @@
   "source_tier": "primary",
   "source_quote": "The results of the main analysis using an adjusted model, controlling for multiple covariates, were however highly significant (χ2 = 1317·65, df = 7, p < 0·0001; Table 2); consistent with our hypothesis, the 22q11.2 deletion was a significant independent predictor of risk of T2D (OR=2·44, 95% CI = 1·39–4·31).",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Type II diabetes mellitus",
+    "object_id": "HP:0005978",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005978",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -25,13 +43,19 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Clinical diagnosis of type 2 diabetes and HbA1c measurement",
-  "notes": "Clinical cohort of 314 adults with 22q11.2DS (25 with T2D, 8.0%) compared with weighted Canadian Health Measures Survey (CHMS) population sample (n = 11,874; 5.5% with T2D), aged 17-69 years. Crude T2D prevalence difference was non-significant (p = 0.07) before adjusting for younger age of the 22q11.2DS cohort (mean 30.8 vs 42.3 years).",
+  "notes": "Clinical cohort of 314 adults with 22q11.2DS (25 with T2D, 8.0%) compared with weighted Canadian Health Measures Survey (CHMS) population sample (n = 11,874; 5.5% with T2D), aged 17-69 years. Crude T2D prevalence difference was non-significant (p = 0.07) before adjusting for younger age of the 22q11.2DS cohort (mean 30.8 vs 42.3 years). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4 (RTX-KG2 TRAPI v1.4/v1.5 unavailable, HTTP 404). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0005978 (positive; HP:0005978 normalizes to MONDO:0005148); context NCBITaxon:9606.",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }
