@@ -9,7 +9,13 @@
   "source_date": "2011-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:30147",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +27,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Danio rerio",
@@ -34,5 +45,8 @@
   "cell_type": "secondary heart field progenitor",
   "genotype": "Tg(cmlc2::GFP)",
   "assay": "whole-mount and sagittal section immunolabeling (anti-Isl1 39.4D5)",
-  "notes": "Isl1 is largely absent from the arterial pole myocardium by 72 hpf (Fig. 5D,D')."
+  "notes": "Isl1 is largely absent from the arterial pole myocardium by 72 hpf (Fig. 5D,D'). Grounded 2026-12-30 via SRI Name Resolver (taxon NCBITaxon:7955 for zebrafish genes), SRI Node Normalizer, and EBI OLS4 (OBI); RTX-KG2 check unavailable locally (No module named 'literature.rtx_kg2'). Entities: NCBIGene:30147 (zebrafish isl1a/Isl1); context NCBITaxon:7955 (Danio rerio), CL:0002664 (cardioblast), OBI:0001986 (immunohistochemistry); tissue_id left null for composite anatomical phrase. Claim-only (semantic_triple: null per DESIGN.md A7): spatial/temporal expression domain observation (no expression-domain predicate in edge_constraints.yaml).",
+  "organism_id": "NCBITaxon:7955",
+  "cell_type_id": "CL:0002664",
+  "assay_id": "OBI:0001986"
 }

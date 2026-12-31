@@ -9,11 +9,34 @@
   "source_date": "2011-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:368206",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0031544",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000269",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "tbx1",
+    "subject_id": "NCBIGene:368206",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "decreased heart ventricle size",
+    "object_id": "MP:0031544",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -21,6 +44,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Danio rerio",
@@ -33,5 +61,8 @@
   "tissue": "heart",
   "genotype": "tbx1^tu285 (van gogh)",
   "assay": "whole-mount immunolabeling (MF20, S46)",
-  "notes": null
+  "notes": "Grounded 2026-12-30 via SRI Name Resolver (taxon NCBITaxon:7955 for zebrafish genes), SRI Node Normalizer, and EBI OLS4 (OBI); RTX-KG2 check unavailable locally (No module named 'literature.rtx_kg2'). Entities: NCBIGene:368206 (zebrafish tbx1), MP:0031544 (decreased heart ventricle size), MP:0000269 (abnormal heart looping); context NCBITaxon:7955 (Danio rerio), UBERON:0000948 (heart), OBI:0001986 (immunohistochemistry).",
+  "organism_id": "NCBITaxon:7955",
+  "tissue_id": "UBERON:0000948",
+  "assay_id": "OBI:0001986"
 }
