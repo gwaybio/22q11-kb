@@ -8,7 +8,18 @@
   "source_date": "2014-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +30,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "mail survey",
   "pending_id": "b482d167",
   "claim_text": "Among caregivers of adults with 22q11.2 deletion syndrome (n = 48-53 per item), the majority reported feeling more responsible than they should be for managing care (58.0%, 29/50), needing to advocate for required services (61.2%, 30/49), and initially being unprepared to care for an adult with 22q11.2DS (65.3%, 32/49), with no significant differences across individual major patient clinical features such as intellectual disability.",
@@ -31,5 +48,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "The majority of caregivers reported feeling more responsible that they should be for managing the adult’s care ( n = 29, 58.0%), needing to advocate for required services ( n = 30, 61.2%), and initially being unprepared to care for an adult with 22q11.2DS ( n = 32, 65.3%) ( Fig. 1a ). No significant differences were noted for any of the five burden-related items by any individual major associated feature of the corresponding patient (e.g. ID; data not shown).",
-  "notes": "Verbatim source_quote preserves the paper typographical error (\"more responsible that they should be\")."
+  "notes": "Verbatim source_quote preserves the paper typographical error (\"more responsible that they should be\"). Grounded 2026-12-30 via SRI Name Resolver / Node Normalizer (MONDO:0018923, HP:0001249; NCBITaxon:9606). Claim-only (semantic_triple: null): caregiver burden survey outcome with null subgroup differences."
 }
