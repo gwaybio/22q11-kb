@@ -541,3 +541,4 @@
 | Rada-Iglesias 2011 | 21160473 | 15 | 2026-12-30 | cd189f08, 0dc30d46, c7afc888, 2fab2eff, 57ac1015, 1bfeb689, a8565445, a4a09aa0, 6c490e5a, 6da745ca, c993102d, e1375f7c, 11307aed, db1b8e81, f49c264f |
 | Blundon 2011 | 22049443 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Song K et al. (2012) Nature | 22660318 | 0 | 2026-12-30 | 0 claims |
+| Chun 2013 | 23616541 | 0 | 2026-12-30 | out of scope (0 claims) |
