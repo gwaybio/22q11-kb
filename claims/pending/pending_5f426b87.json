@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008678",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100851",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,9 +36,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "5f426b87",
   "claim_text": "Children with 22q11.2 deletion syndrome are rated significantly higher on EAS Emotionality than typically developing controls, similar to children with Williams syndrome (group main effect F(2,368) = 15.4, P < 0.0001).",
   "claim_type": "phenotype_association",
@@ -31,5 +53,5 @@
   "knowledge_level": "statistical_association",
   "assay": "Emotionality, Activity, Sociability (EAS) Temperament Survey for Children: Parental Ratings",
   "source_quote": "As hypothesized, we also found a significant main effect of group on Emotionality (F(2,368) = 15.4, P <0.0001). Children in both syndrome groups were rated as significantly more emotional than the TD control group (Table 2).",
-  "notes": "Table 2 mean (SD) Emotionality scores: 22q11.2DS (n=55) 3.17 (1.19), WS (n=36) 3.49 (1.01), TD controls (n=280) 2.74 (0.77); post-hoc TD < 22q11.2DS (P < 0.01) and TD < WS (P < 0.001)."
+  "notes": "Table 2 mean (SD) Emotionality scores: 22q11.2DS (n=55) 3.17 (1.19), WS (n=36) 3.49 (1.01), TD controls (n=280) 2.74 (0.77); post-hoc TD < 22q11.2DS (P < 0.01) and TD < WS (P < 0.001). Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (MONDO/HP/NCBITaxon); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7: quantitative parent-rated EAS Emotionality temperament subscale comparison across syndrome groups with no exact HPO term (linked to nearest parent HP:0100851 Abnormal emotional state). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008678 (Williams syndrome), HP:0100851 (Abnormal emotional state), NCBITaxon:9606 (Homo sapiens)."
 }
