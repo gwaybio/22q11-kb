@@ -10,7 +10,53 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0017138",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000316",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002015",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0410030",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000175",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000047",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000028",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +65,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "3bdcf1f8",
   "claim_text": "Patients with 22q11.2 deletion syndrome carrying hemizygous SNAP29 mutations exhibit a constellation of features overlapping Opitz G/BBB syndrome, including hypertelorism (4/4), laryngo-tracheal-oesophageal abnormalities (3/4), severe swallowing difficulties or oesophageal dysmotility (3/4), cleft lip and palate (1/4), and male genitourinary anomalies (hypospadias or cryptorchidism in 2/2 males).",
   "claim_type": "phenotype_association",
@@ -31,5 +83,5 @@
   "knowledge_level": "observation",
   "assay": "clinical phenotyping and sequencing",
   "source_quote": "These individuals typically present with laryngo-tracheal-oesophageal abnormities, as seen in three of our four patients reported here with SNAP29 mutations in combination with a 22q11.2 deletion, as well as: cleft lip and palate in one of four; hypertelorism in all four; severe swallowing difficulties/oesophageal dysmotility in three of four; and genitourinary abnormalities such as hypospadias in one of the two males and cryptorchidism in the other. Thus, SNAP29 mutations in association with a 22q11.2 deletion may also elicit a set of symptoms previously described in association with Opitz G/BBB syndrome, and perhaps unmask an autosomal recessive phenocopy.",
-  "notes": "Typo 'abnormities' preserved verbatim from source text. Synthesizes Patients 1-4."
+  "notes": "Typo 'abnormities' preserved verbatim from source text. Synthesizes Patients 1-4. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4 (MONDO/HPO): NCBIGene:9342 (SNAP29), MONDO:0018923, MONDO:0017138 (Opitz G/BBB syndrome), HP:0000316 (Hypertelorism), HP:0002015 (Dysphagia), HP:0410030 (Cleft lip), HP:0000175 (Cleft palate), HP:0000047 (Hypospadias), HP:0000028 (Cryptorchidism); context NCBITaxon:9606; claim-only (semantic_triple: null, DESIGN.md A7: multi-phenotype overlap constellation across two syndromes). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

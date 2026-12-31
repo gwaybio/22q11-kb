@@ -8,9 +8,56 @@
   "source_date": "2013-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "SNAP29",
+    "subject_id": "NCBIGene:9342",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "CEDNIK syndrome",
+    "object_id": "MONDO:0012290"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012290",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002126",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0008064",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000966",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001047",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000982",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +66,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "a5360dd4",
   "claim_text": "A hemizygous frameshift mutation in SNAP29 combined with a 22q11.2 deletion unmasks CEDNIK syndrome in 22q11.2 deletion syndrome, producing diffuse polymicrogyria, ichthyosiform dermatitis with secondary hypohidrosis, atopic dermatitis, and palmoplantar keratoderma.",
   "claim_type": "phenotype_association",
@@ -31,5 +84,5 @@
   "knowledge_level": "observation",
   "assay": "clinical phenotyping, brain MRI, whole exome sequencing, and Sanger sequencing",
   "source_quote": "In light of this finding, we concluded that the SNAP29 mutation, in conjunction with the 22q11.2 deletion, unmasked the symptoms of CEDNIK syndrome in this patient, including diffuse polymicrogyria (similar to the 2011 Fuchs-Telem et al report14), an ichthyosiform dermatitis with secondary hypohidrosis, atopic dermatitis, and palmoplantar keratoderma.",
-  "notes": "Patient 1 (hemizygous SNAP29 c.388_389insGA / c.387_388dup, p.T130fs)."
+  "notes": "Patient 1 (hemizygous SNAP29 c.388_389insGA / c.387_388dup, p.T130fs). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4 (MONDO/HPO): NCBIGene:9342 (SNAP29) GENE_ASSOCIATED_WITH_CONDITION MONDO:0012290 (CEDNIK syndrome); additional nodes MONDO:0018923, HP:0002126 (Polymicrogyria), HP:0008064 (Ichthyosis), HP:0000966 (Hypohidrosis), HP:0001047 (Atopic dermatitis), HP:0000982 (Palmoplantar keratoderma); context NCBITaxon:9606. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +30,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "713da343",
   "claim_text": "A paternally inherited novel frameshift insertion in SNAP29 (c.388_389insGA; p.T130fs), absent from dbSNP, 1000 Genomes Project, and EVS, occurred hemizygously on the non-deleted 22q11.2 chromosome of a 22q11.2 deletion syndrome patient with a de novo maternal deletion.",
   "claim_type": "genetic_association",
@@ -35,5 +52,5 @@
     "reference_sequence": "not stated"
   },
   "source_quote": "The homozygous frameshift insertion within SNAP29, c.388_389insGA (p.T130fs), has not previously been seen in dbSNP, 1000 Genomes Project or EVS, and was subsequently confirmed by Sanger sequencing (figure 2A–C). Sanger sequencing of parental blood DNA revealed a heterozygous insertion in the father at the same position (figure 2C), suggesting that the proband was hemizygous for the 22q11.2 chromosome, as determined by fluorescence in situ hybridisation. (FISH), and inherited a non-functional SNAP29 gene from the father and by inference a de novo deletion on the 22q11.2 chromosome inherited from his mother.",
-  "notes": "Patient 1. Figure 2B legend notes that BWA placed the insertion at c.383_384, whereas the correct HGVS notation is c.387_388dup (genomic position chr22:21224770 on hg19); predicted to produce a truncated protein of 129 SNAP29 amino acids plus 17 novel amino acids before a premature stop codon. Minor punctuation typo 'hybridisation. (FISH)' preserved verbatim in source_quote."
+  "notes": "Patient 1. Figure 2B legend notes that BWA placed the insertion at c.383_384, whereas the correct HGVS notation is c.387_388dup (genomic position chr22:21224770 on hg19); predicted to produce a truncated protein of 129 SNAP29 amino acids plus 17 novel amino acids before a premature stop codon. Minor punctuation typo 'hybridisation. (FISH)' preserved verbatim in source_quote. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and OLS4: NCBIGene:9342 (SNAP29), MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606; variant not normalized because reference_sequence is 'not stated'; claim-only (semantic_triple: null, DESIGN.md A7: single-patient variant inheritance and population-absence observation). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
