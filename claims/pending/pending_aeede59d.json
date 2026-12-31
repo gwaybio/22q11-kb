@@ -10,7 +10,43 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002475",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002144",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0006989",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0030048",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001331",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002308",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +55,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -34,7 +75,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "magnetic resonance imaging (MRI) of spine and brain",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "aeede59d",
   "claim_text": "In the proband with an atypical ~751 kb 22q11.21 LCR B-D microdeletion, spine and brain MRI showed a lumbosacral myelomeningocele with tethered cord, callosal dysgenesis, colpocephaly, and partial absence of the septum pellucidum without Chiari malformation.",
@@ -43,5 +84,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "A magnetic resonance image (MRI) of the spine confirmed a myelomeningocele at the lumbosacral junction with tethered cord that required surgical intervention the day after birth. An MRI of the brain showed callosal dysgenesis, colpocephaly, partial absence of the septum pellucidum, but no signs of a Chiari malformation.",
-  "notes": "Proband carried arr 22q11.21 (20,754,222-21,505,558x1)(hg19) (~751 kb, distal to TBX1 between LCR B and LCR D). Echocardiogram showed patent foramen ovale and patent ductus arteriosus without major cardiovascular malformations; neurogenic bladder developed secondary to myelomeningocele."
+  "notes": "Proband carried arr 22q11.21 (20,754,222-21,505,558x1)(hg19) (~751 kb, distal to TBX1 between LCR B and LCR D). Echocardiogram showed patent foramen ovale and patent ductus arteriosus without major cardiovascular malformations; neurogenic bladder developed secondary to myelomeningocele. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 HPO/OBI: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002475 (Myelomeningocele), HP:0002144 (Tethered cord), HP:0006989 (Dysplastic corpus callosum), HP:0030048 (Colpocephaly), HP:0001331 (Absent septum pellucidum), HP:0002308 (Chiari malformation); context NCBITaxon:9606, OBI:0002985 (magnetic resonance imaging assay), tissue_id left null for compound 'brain and spine'. Claim-only (semantic_triple: null, DESIGN.md A7): multi-phenotype neuroimaging case report including absent Chiari malformation; RTX-KG2 check N/A (literature.rtx_kg2 module absent)."
 }
