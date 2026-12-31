@@ -11,17 +11,36 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "name": "Psychosis",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "agent_type": "text_mining_agent",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "ff96f390",
@@ -31,5 +50,5 @@
   "assay": "Structured Interview for Psychosis-Risk Syndromes (SIPS)",
   "claim_text": "In a two-site cohort of 89 non-psychotic individuals with 22q11.2 deletion syndrome (aged 8-30 years), 36.0% (32/89) reported at least one ultra high risk (UHR) symptom and 24.7% (22/89) met full UHR criteria at baseline.",
   "source_quote": "Altogether, 32 (36.0%) participants reported at least one UHR symptom (APS or BLIPS) regardless of the frequency and onset/worsening requirements. Twenty-two of them (24.7%) fully met UHR criteria (i.e., including frequency and onset/worsening requirements).",
-  "notes": "Two-site cohort (Geneva N=56, Rome N=33; mean age 16.1±4.7 years). Among the 22 UHR+ participants, APS was most frequent (N=15, 68.2%), followed by GRFD (N=6, 27.3%) and BLIPS (N=2, 9.1%), with 1 participant meeting both APS and GRFD (paper reports 4.2%, though 1/22 is 4.5%). Extracted from UCL Discovery OA repository PDF."
+  "notes": "Two-site cohort (Geneva N=56, Rome N=33; mean age 16.1±4.7 years). Among the 22 UHR+ participants, APS was most frequent (N=15, 68.2%), followed by GRFD (N=6, 27.3%) and BLIPS (N=2, 9.1%), with 1 participant meeting both APS and GRFD (paper reports 4.2%, though 1/22 is 4.5%). Extracted from UCL Discovery OA repository PDF. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): baseline natural-history prevalence of subthreshold UHR criteria in a non-psychotic cohort. RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }

@@ -11,17 +11,48 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005485",
+      "name": "psychotic disorder",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "name": "Psychosis",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:35476",
+      "name": "antipsychotic agent",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "agent_type": "text_mining_agent",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "cc4e5a42",
@@ -31,5 +62,5 @@
   "assay": "Structured Interview for Psychosis-Risk Syndromes (SIPS); clinical medication records",
   "claim_text": "In a naturalistic 22q11.2 deletion syndrome cohort, 5 of 22 (22.7%) baseline UHR-positive participants (and 0 of 67 UHR-negative participants) were receiving antipsychotic medication at baseline, and 3 of those 5 (60%) still converted to psychosis at follow-up.",
   "source_quote": "Five participants (all UHR+) were receiving antipsychotic medication at baseline; three of them converted to psychosis at follow-up.",
-  "notes": "Evidence strength 2 due to very small medicated subgroup (n=5) and naturalistic non-interventional design. Baseline antipsychotic use differed significantly between UHR+ (5/22, 22.7%) and UHR- (0/67, 0%), chi2=16.134, p<0.001 (Table 1)."
+  "notes": "Evidence strength 2 due to very small medicated subgroup (n=5) and naturalistic non-interventional design. Baseline antipsychotic use differed significantly between UHR+ (5/22, 22.7%) and UHR- (0/67, 0%), chi2=16.134, p<0.001 (Table 1). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005485 (psychotic disorder), HP:0000709 (Psychosis), CHEBI:35476 (antipsychotic agent), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): naturalistic clinical observation involving a generic drug class (antipsychotic medication). RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }

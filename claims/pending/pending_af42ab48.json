@@ -11,17 +11,48 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005618",
+      "name": "anxiety disorder",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005485",
+      "name": "psychotic disorder",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "name": "Psychosis",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "agent_type": "text_mining_agent",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "af42ab48",
@@ -31,5 +62,5 @@
   "assay": "WISC-III/WAIS-III; SCID-I/DICA-IV/K-SADS-PL; SIPS",
   "claim_text": "In 22q11.2 deletion syndrome, neither baseline verbal IQ nor the presence of an anxiety disorder significantly increases the predictive value of a Cox regression model for transition to psychosis once baseline UHR status is included.",
   "source_quote": "Yet, contrary to other findings in 22q11DS19,20, baseline verbal IQ and presence of an anxiety disorder did not increase the predictive value of the model.",
-  "notes": "Negative/null incremental predictive finding relative to UHR status in multivariable Cox regression (N=89, 9 conversion events). Authors note earlier 22q11DS studies (Gothelf et al. 2013, Vorstman et al. 2015) did not include UHR status as a baseline predictor."
+  "notes": "Negative/null incremental predictive finding relative to UHR status in multivariable Cox regression (N=89, 9 conversion events). Authors note earlier 22q11DS studies (Gothelf et al. 2013, Vorstman et al. 2015) did not include UHR status as a baseline predictor. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005618 (anxiety disorder), MONDO:0005485 (psychotic disorder), HP:0000709 (Psychosis), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): null incremental prognostic finding in multivariable Cox regression. RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }

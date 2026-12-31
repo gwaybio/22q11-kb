@@ -11,17 +11,42 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005485",
+      "name": "psychotic disorder",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "name": "Psychosis",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "agent_type": "text_mining_agent",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "d035389b",
@@ -31,5 +56,5 @@
   "assay": "Structured Interview for Psychosis-Risk Syndromes (SIPS)",
   "claim_text": "Among UHR-positive individuals with 22q11.2 deletion syndrome, transition to psychosis occurred in 100% (2/2) of those meeting BLIPS criteria, 20.0% (3/15) of those meeting APS criteria, and 16.7% (1/6) of those meeting GRFD criteria.",
   "source_quote": "The six UHR+ converters included three of those diagnosed with APS (out of 15, 20.0%), both of those diagnosed with BLIPS (100%), and one of those diagnosed with GRFD (out of six, 16.7%).",
-  "notes": "Evidence strength 2 due to very small subgroup sample sizes (BLIPS n=2, GRFD n=6, APS n=15)."
+  "notes": "Evidence strength 2 due to very small subgroup sample sizes (BLIPS n=2, GRFD n=6, APS n=15). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005485 (psychotic disorder), HP:0000709 (Psychosis), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): natural-history psychosis transition rates stratified by UHR subtype (BLIPS, APS, GRFD). RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }
