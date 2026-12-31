@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C9463",
   "resurrected_from": null,
   "source_pmid": "PMID:24217989",
   "source_doi": "DOI:10.1093/cercor/bht308",
@@ -7,12 +7,12 @@
   "source_year": 2015,
   "source_date": "2015-05-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
-      "edge_type": "HAS_OBJECT"
+      "edge_type": "HAS_SUBJECT"
     },
     {
       "label": "Phenotype",
@@ -20,8 +20,8 @@
       "edge_type": "HAS_OBJECT"
     },
     {
-      "label": "Phenotype",
-      "identifier": "MP:0002802",
+      "label": "Gene",
+      "identifier": "NCBIGene:52897",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -33,7 +33,14 @@
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "decreased cerebral cortex pyramidal cell number",
+    "object_id": "MP:0009974",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -46,21 +53,26 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "organism": "Mus musculus",
   "genotype": "LgDel (C57BL/6N)",
-  "pending_id": "06923184",
-  "claim_text": "Medial anterior frontal cortex (mAFC) layer 2/3 projection neuron frequency is significantly negatively correlated with reversal learning sessions in LgDel 22q11.2DS model mice alone (Pearson r = -0.66, P = 0.03; Spearman rs = -0.72, P = 0.03) and in LgDel and wild-type mice combined (Pearson r = -0.71, P = 0.002; Spearman rs = -0.59, P = 0.02).",
+  "pending_id": null,
+  "claim_text": "Poorly performing LgDel 22q11.2DS model mice exhibit significantly reduced superficial layer 2/3 (bin 1) NeuN-labeled projection neuron density in the medial anterior frontal cortex (mAFC) compared with both normally performing LgDel mice (P < 0.01) and wild-type littermates (P < 0.01).",
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "tissue": "medial anterior frontal cortex",
   "cell_type": "layer 2/3 projection neuron",
-  "assay": "NeuN immunofluorescence histology and Pearson/Spearman behavioral correlation analysis",
-  "source_quote": "Moreover, there is a relationship between reversal learning sessions and mAFC layer 2/3 projection neuron frequency. The number of learning sessions is significantly correlated in LgDel mice (Pearson product r = −0.66, P = 0.03; Spearman rs = −0.72, P = 0.03) as well as LgDel and WT mice combined (Pearson product r = −0.71, P = 0.002; Spearman rs = −0.59, P = 0.02).",
-  "notes": "10 LgDel and 6 WT behaviorally tested mice analyzed histologically. Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (taxon NCBITaxon:10090) and OLS4 (MP/CL/UBERON); RTX-KG2 TRAPI module unavailable in environment.",
+  "assay": "NeuN immunofluorescence histology and laminar bin counting",
+  "source_quote": "Poorly performing LgDel animals displayed reduced superficial layer neuronal density (bin 1) relative to normally performing LgDel (**P < 0.01) and WT animals (**P < 0.01).",
+  "notes": "From Fig. 4E caption and Results (10 LgDel, 6 WT behaviorally tested mice); NeuN-labeled cells in bin 1 (layer 2/3) of mAFC represent predominantly projection neurons. Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (taxon NCBITaxon:10090) and OLS4 (MP/CL/UBERON); RTX-KG2 TRAPI module unavailable in environment.",
   "organism_id": "NCBITaxon:10090",
   "genotype_id": "MGI:3702642",
   "tissue_id": "UBERON:0001870",
