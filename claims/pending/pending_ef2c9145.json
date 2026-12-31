@@ -8,17 +8,50 @@
   "source_date": "2012-09-11",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:244349",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0010402",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002623",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0010403",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Kat6a",
+    "subject_id": "NCBIGene:244349",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "ventricular septal defect",
+    "object_id": "MP:0010402",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +66,7 @@
   "genotype": "MozΔ/Δ",
   "assay": "ink injection, resin casting, and serial histology",
   "source_quote": "Ink injection into the inferior vena cava and resin casts of the heart cavities (Figures 1K–1M) showed that 95% of MozΔ/Δ mutant newborns lacked separation of the left and right side of the heart at the level of the ventricles (n = 19 MozΔ/Δ, 16 MozΔ/+, and 17 Moz+/+ newborn pups). Some MozΔ/Δ mutant newborns showed atrial septal defects in addition (Table 1). Serial histological sections showed overriding aorta and ventricular septal defects (VSDs) of varying severity affecting either large parts of the septum (Figures 1N and 1O) or the superior, membranous part of the ventricular septum (Figure S1).",
-  "notes": "VSDs affected either large parts of the ventricular septum or the superior membranous septum (18 of 19 MozΔ/Δ newborns)."
+  "notes": "VSDs affected either large parts of the ventricular septum or the superior membranous septum (18 of 19 MozΔ/Δ newborns). Grounded via SRI Name Resolver + SRI Node Normalizer on 2026-12-30.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000948"
 }
