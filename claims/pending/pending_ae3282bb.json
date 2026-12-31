@@ -8,7 +8,23 @@
   "source_date": "2012-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033687",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,6 +51,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "assay": "University of Maryland Letter Number Sequencing (LNS)",
-  "notes": "Significant Age-by-Group interaction in one-way ANOVA for working memory in cross-sectional cohort (ages 10-25, N=31 22qDS vs N=31 controls).",
-  "source_quote": "Controls showed a significant positive relationship between age and working memory performance (r=.75, p<.001), while this relationship was not significant in 22qDS participants (r=.29, p=.12). Fisher’s test for the equivalence of correlations showed that the strength of this correlation was significantly greater in controls relative to 22qDS participants (z=2.5, p=.01)."
+  "notes": "Significant Age-by-Group interaction in one-way ANOVA for working memory in cross-sectional cohort (ages 10-25, N=31 22qDS vs N=31 controls). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as an age-by-group developmental trajectory and null within-group correlation finding for working memory. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0033687 (Short term memory impairment), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens).",
+  "source_quote": "Controls showed a significant positive relationship between age and working memory performance (r=.75, p<.001), while this relationship was not significant in 22qDS participants (r=.29, p=.12). Fisher’s test for the equivalence of correlations showed that the strength of this correlation was significantly greater in controls relative to 22qDS participants (z=2.5, p=.01).",
+  "organism_id": "NCBITaxon:9606"
 }
