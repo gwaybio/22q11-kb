@@ -14,9 +14,27 @@
   "source_tier": "primary",
   "source_quote": "The position of C3 knockout labelled neurons across the width of the cortex differed significantly from that found in the wild type (Fig. 1l,m). In the C3 knockout brains more GFP labelled neurons were found in deeper bins (closer to the VZ) and less were found in the superficial layers of the CP suggesting neuronal migration impairment.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "C3",
+    "subject_id": "NCBIGene:12266",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal neuronal migration",
+    "object_id": "MP:0006009",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12266",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006009",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -27,11 +45,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "notes": "Extracted from PMC5418580 full text (auto-queued from 22q11.2DS complement study PMID:32152940, issue #28).",
+  "notes": "Extracted from PMC5418580 full text (auto-queued from 22q11.2DS complement study PMID:32152940, issue #28). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, OLS4 (MP/UBERON/CL/GO), and UniProtKB (Mus musculus, NCBITaxon:10090); RTX-KG2 endpoint unavailable during grounding.",
   "organism": "mouse",
   "tissue": "developing cortex",
   "genotype": "C3 knockout",
-  "assay": "in utero electroporation"
+  "assay": "in utero electroporation",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000956"
 }

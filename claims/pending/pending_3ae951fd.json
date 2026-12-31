@@ -16,7 +16,38 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "UMLS:C0537700",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "PUBCHEM.COMPOUND:91933514",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O09047",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P30993",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12266",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006009",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -27,11 +58,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "notes": "Extracted from PMC5418580 full text (auto-queued from 22q11.2DS complement study PMID:32152940, issue #28).",
+  "notes": "Extracted from PMC5418580 full text (auto-queued from 22q11.2DS complement study PMID:32152940, issue #28). Claim-only (compound claim covering two peptide agonists: dual C3aR/C5aR agonist YSFKPMPLaR/EP54 [UMLS:C0537700; GTOPDB:5776] and selective C3aR agonist WWGKKYRASKLGLAR [PUBCHEM.COMPOUND:91933514] per PMC5418580 Methods). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, OLS4 (MP/UBERON/CL/GO), and UniProtKB (Mus musculus, NCBITaxon:10090); RTX-KG2 endpoint unavailable during grounding.",
   "organism": "mouse",
   "tissue": "developing cortex",
   "construct": "C3 shRNA",
-  "assay": "in utero electroporation and intraventricular agonist injection"
+  "assay": "in utero electroporation and intraventricular agonist injection",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000956"
 }

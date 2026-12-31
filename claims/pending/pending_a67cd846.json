@@ -12,11 +12,34 @@
   "source_year": 2017,
   "source_date": "2017-05-02",
   "source_tier": "primary",
-  "source_quote": "The width of Masp1 knockout cortices was similar to that of wild-type, whereas Masp2 knockout cortices exhibited an 8% reduction in width as compared to wild-type (92±2.6% versus 100±1.9% respectively, n=5, Student's t-test, P=0.04).",
+  "source_quote": "The width of Masp1 knockout cortices was similar to that of wild-type, whereas Masp2 knockout cortices exhibited an 8% reduction in width as compared to wild-type (92\u00b12.6% versus 100\u00b11.9% respectively, n=5, Student's t-test, P=0.04).",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Masp2",
+    "subject_id": "NCBIGene:17175",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "thin cerebral cortex",
+    "object_id": "MP:0006254",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17175",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006254",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17174",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -27,11 +50,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "notes": "Extracted from PMC5418580 full text (auto-queued from 22q11.2DS complement study PMID:32152940, issue #28).",
+  "notes": "Extracted from PMC5418580 full text (auto-queued from 22q11.2DS complement study PMID:32152940, issue #28). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, OLS4 (MP/UBERON/CL/GO), and UniProtKB (Mus musculus, NCBITaxon:10090); RTX-KG2 endpoint unavailable during grounding.",
   "organism": "mouse",
   "tissue": "cortex",
   "genotype": "Masp2 knockout",
-  "assay": "immunostaining"
+  "assay": "immunostaining",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000956"
 }
