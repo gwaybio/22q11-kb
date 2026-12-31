@@ -12,8 +12,19 @@
   "source_date": "1992-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Full text unavailable, extracted from abstract (PMC1682857 is a scanned non-OA Elsevier article without downloadable XML and PDF endpoints are gated by anti-bot challenges). Evidence strength capped at 3 per abstract-only rule.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Full text unavailable, extracted from abstract (PMC1682857 is a scanned non-OA Elsevier article without downloadable XML and PDF endpoints are gated by anti-bot challenges). Evidence strength capped at 3 per abstract-only rule. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4: MONDO:0008564 (DiGeorge syndrome), MONDO:0018923 (22q11.2 deletion syndrome, project anchor), NCBITaxon:9606 (Homo sapiens); assay_id left null (unspecified 22q11 DNA marker method in abstract). Claim-only (semantic_triple: null per DESIGN.md A7): prospective cohort frequency of 22q11 hemizygosity in DiGeorge syndrome without a single gene/variant or HPO phenotype endpoint (RTX-KG2 triple check N/A).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,10 +36,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "DNA marker analysis of chromosome 22q11"
 }
