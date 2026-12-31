@@ -9,17 +9,40 @@
   "source_date": "2017-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal facial shape",
+    "object_id": "HP:0001999",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +55,7 @@
   "tissue": "face",
   "assay": "3D facial surface scanning with spatially dense geometric morphometrics and partial least square regression",
   "source_quote": "The lower part of the face and the eye region were retruded in subjects with 22q11.2DS compared to control subjects while the uppermost part of the face had a more protruded position.",
-  "notes": "Study group: n = 20 Western European children with genetically confirmed 22q11.2DS (8 girls, 12 boys; age 5–14 y, mean 9.75 ± 2.95 y) vs n = 32 nonsyndromic age-, sex-, and ethnicity-matched controls (16 girls, 16 boys; mean age 8.4 ± 1.83 y). PLSR with 10,000 permutations on ~7,150 quasi-landmarks (Fig. 2–4; P < 0.05 in lower face, eye region, and uppermost face)."
+  "notes": "Study group: n = 20 Western European children with genetically confirmed 22q11.2DS (8 girls, 12 boys; age 5–14 y, mean 9.75 ± 2.95 y) vs n = 32 nonsyndromic age-, sex-, and ethnicity-matched controls (16 girls, 16 boys; mean age 8.4 ± 1.83 y). PLSR with 10,000 permutations on ~7,150 quasi-landmarks (Fig. 2–4; P < 0.05 in lower face, eye region, and uppermost face). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, EBI OLS4 (HPO/UBERON), and JAX HPO API; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001999 (Abnormal facial shape), NCBITaxon:9606 (Homo sapiens), UBERON:0001456 (face).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0001456"
 }

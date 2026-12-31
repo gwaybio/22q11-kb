@@ -9,7 +9,23 @@
   "source_date": "2017-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005289",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +53,7 @@
   "tissue": "face",
   "assay": "clinical craniofacial examination and 2D extraoral photography",
   "source_quote": "Clinical examination and evaluation of extraoral photographs revealed that the facial profile was convex in 12 patients and straight in 8 patients. The nasolabial angle was obtuse in 18 subjects.",
-  "notes": "Additional clinical facial findings in the same cohort: habitual open mouth posture in 13/20 (65%), enlarged lower facial height in 10/20 (50%), tubular nose with narrow alar base and broad nasal bridge, and small mouth."
+  "notes": "Additional clinical facial findings in the same cohort: habitual open mouth posture in 13/20 (65%), enlarged lower facial height in 10/20 (50%), tubular nose with narrow alar base and broad nasal bridge, and small mouth. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, EBI OLS4 (HPO/UBERON), and JAX HPO API; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7: multi-phenotype descriptive clinical summary (convex vs straight facial profile and obtuse nasolabial angle). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001999 (Abnormal facial shape), HP:0005289 (Abnormal nasolabial region morphology), NCBITaxon:9606 (Homo sapiens), UBERON:0001456 (face).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0001456"
 }

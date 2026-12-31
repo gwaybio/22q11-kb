@@ -9,7 +9,28 @@
   "source_date": "2017-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011079",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000691",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011069",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +41,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +58,7 @@
   "tissue": "dentition",
   "assay": "panoramic radiography, intraoral photography, and dental casts",
   "source_quote": "Other individual tooth abnormalities in this group included impaction of upper canines (n = 3), hypoplasia of upper lateral incisors (n = 2), and supernumerary teeth (n = 1). One patient presented with a double tooth transposition (i.e., 2 neighboring teeth having switched positions at 2 different locations in the mouth).",
-  "notes": "Descriptive findings in n = 20 children with 22q11.2DS (2 primary dentition, 16 mixed dentition, 2 permanent dentition)."
+  "notes": "Descriptive findings in n = 20 children with 22q11.2DS (2 primary dentition, 16 mixed dentition, 2 permanent dentition). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, EBI OLS4 (HPO/UBERON), and JAX HPO API; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7: multi-phenotype descriptive summary of four distinct dental anomalies (double tooth transposition has no exact HPO term). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0011079 (Impacted tooth), HP:0000691 (Microdontia), HP:0011069 (Supernumerary tooth), NCBITaxon:9606 (Homo sapiens), UBERON:0003672 (dentition).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0003672"
 }
