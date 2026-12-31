@@ -13,7 +13,33 @@
   "source_date": "1994-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011840",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:952",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7037",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,13 +51,21 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "cell_type": "T cell",
+  "cell_type_id": "CL:0000084",
   "assay": "lymphocyte surface marker phenotyping and mitogen-stimulated T cell blastogenesis (PHA, ConA, PWM)",
-  "notes": "Case report (n=1) immunological evaluation at age 30 (Table 2): CD38+ 26.5% (ref 3.0-14.4%), OKT9+ 3.0% (ref <0.5%), CD1+ 0.0% (ref <0.5%), CD3+ 62.8% (ref 54.4-73.0%), CD4+ 39.3% (ref 32.3-48.7%), CD8+ 37.0% (ref 18.8-32.6%), CD2+ 86.6% (ref 68.0-81.8%); PHA SI 240, ConA SI 170, PWM SI 30; IgA low at 83 mg/dl (ref 230+/-76). Authors interpret elevated CD38+ and OKT9+ with normal CD1/CD4 as peripheral Early Thymocyte stage cells indicating disturbed maturation from Early to Common Thymocyte stage."
+  "notes": "Case report (n=1) immunological evaluation at age 30 (Table 2): CD38+ 26.5% (ref 3.0-14.4%), OKT9+ 3.0% (ref <0.5%), CD1+ 0.0% (ref <0.5%), CD3+ 62.8% (ref 54.4-73.0%), CD4+ 39.3% (ref 32.3-48.7%), CD8+ 37.0% (ref 18.8-32.6%), CD2+ 86.6% (ref 68.0-81.8%); PHA SI 240, ConA SI 170, PWM SI 30; IgA low at 83 mg/dl (ref 230+/-76). Authors interpret elevated CD38+ and OKT9+ with normal CD1/CD4 as peripheral Early Thymocyte stage cells indicating disturbed maturation from Early to Common Thymocyte stage. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and JAX HPO API: MONDO:0008564 (DiGeorge syndrome), MONDO:0018923 (22q11.2 deletion syndrome, project anchor), HP:0011840 (Abnormal T cell physiology), NCBIGene:952 (CD38), NCBIGene:7037 (TFRC / OKT9 transferrin receptor); context NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), CL:0000084 (T cell); composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): specific immunophenotypic observation of circulating immature T cells despite normal mitogen proliferation. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

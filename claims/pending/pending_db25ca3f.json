@@ -13,11 +13,49 @@
   "source_date": "1994-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:31186",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002199",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Alfacalcidol",
+    "subject_id": "CHEBI:31186",
+    "predicate": "TREATS",
+    "object": "Hypoparathyroidism",
+    "object_id": "HP:0000829",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "He was administered oral 1α-hydroxyvitamin D3, an active form of vitamin D, at a dose of 2.0 to 5.0 µg per day (final dose; 2.5 µg per day), resulting in normalization of his serum levels of calcium and inorganic phosphate within one month (Fig. 2). Since then, he has had no seizures, although there was no recovery of the psychomotor retardation.",
   "curation_history": [
@@ -25,10 +63,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "notes": "Case report (n=1). Prior antiepileptic therapy from age 9 and oral calcium lactate (5-12 g/day) from age 16 had failed to control seizures or hypocalcemia. Serum calcium and phosphate remained near-normal on maintenance oral 1α-hydroxyvitamin D3 at age 30 (Table 1)."
+  "organism_id": "NCBITaxon:9606",
+  "notes": "Case report (n=1). Prior antiepileptic therapy from age 9 and oral calcium lactate (5-12 g/day) from age 16 had failed to control seizures or hypocalcemia. Serum calcium and phosphate remained near-normal on maintenance oral 1α-hydroxyvitamin D3 at age 30 (Table 1). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and JAX HPO API: CHEBI:31186 (Alfacalcidol / 1-alpha-hydroxyvitamin D3), HP:0000829 (Hypoparathyroidism), HP:0002199 (Hypocalcemic seizures), HP:0001249 (Intellectual disability), MONDO:0008564 (DiGeorge syndrome), MONDO:0018923 (22q11.2 deletion syndrome, project anchor); context NCBITaxon:9606 (Homo sapiens). Triple CHEBI:31186 TREATS HP:0000829 (positive). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
