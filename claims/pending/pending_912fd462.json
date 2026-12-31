@@ -8,7 +8,18 @@
   "source_date": "2010-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0975905",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,21 +30,26 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002031",
   "variant": null,
   "pending_id": "912fd462",
   "claim_text": "No chromosome 10p13 deletions were detected by Affymetrix Genome-Wide Human SNP Array 6.0 in the cohort of 382 surgical congenital heart disease patients.",
@@ -43,5 +59,5 @@
   "knowledge_level": "observation",
   "assay": "Affymetrix Genome-Wide Human SNP Array 6.0",
   "source_quote": "Chromosome 10p13 deletions have also been implicated in phenotypes associated with DGS (10). In the study population, microarray analysis did not detect deletions at this locus.",
-  "notes": "Negative finding for the 10p13 (DGS2) locus across all 382 CHD surgery patients."
+  "notes": "Negative finding for the 10p13 (DGS2) locus across all 382 CHD surgery patients. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OLS4 HPO/MONDO; RTX-KG2 TRAPI v1.4 HTTP 404."
 }

@@ -8,7 +8,23 @@
   "source_date": "2010-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,21 +35,26 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0000893",
   "variant": null,
   "pending_id": "f3f56621",
   "claim_text": "In the 382-patient congenital heart disease cohort, molecular screening with TBX1 MQPCR and SNP microarray excluded 22q11.2 deletion in 1 of 21 subjects with a prior clinical non-FISH-confirmed DiGeorge syndrome diagnosis and identified a previously undiagnosed 22q11.2 deletion in 1 subject without a prior clinical diagnosis.",
@@ -43,5 +64,5 @@
   "knowledge_level": "observation",
   "assay": "multiplexed quantitative real-time PCR, Affymetrix Genome-Wide Human SNP Array 6.0, and FISH",
   "source_quote": "One of 21 subjects with a prior clinical (not genetically confirmed) DGS1 diagnosis was found not to carry the deletion, while another subject, not previously identified as DGS1, was detected as deleted and subsequently confirmed via microarray.",
-  "notes": "Subject 179 (clinically diagnosed 'partial DiGeorge' without prior FISH) tested negative by MQPCR and Affymetrix 6.0 SNP array; subject 382 (no prior clinical DGS1 diagnosis) tested positive by MQPCR and was confirmed by both microarray and subsequent FISH (Results, Fig. 3)."
+  "notes": "Subject 179 (clinically diagnosed 'partial DiGeorge' without prior FISH) tested negative by MQPCR and Affymetrix 6.0 SNP array; subject 382 (no prior clinical DGS1 diagnosis) tested positive by MQPCR and was confirmed by both microarray and subsequent FISH (Results, Fig. 3). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OLS4 HPO/MONDO; RTX-KG2 TRAPI v1.4 HTTP 404."
 }

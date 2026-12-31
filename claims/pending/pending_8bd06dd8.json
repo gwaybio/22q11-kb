@@ -8,32 +8,70 @@
   "source_date": "2010-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8214",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:150221",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "chromosome 22q11.2 microduplication syndrome",
+    "subject_id": "MONDO:0012020",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal heart morphology",
+    "object_id": "HP:0001627",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002031",
   "variant": null,
   "pending_id": "8bd06dd8",
   "claim_text": "Two congenital heart disease patients without a clinical DiGeorge syndrome diagnosis (subjects 170 and 315) carried a 2.6-Mb microduplication encompassing the 22q11.2 typical deleted region from DGCR6 to the proximal side of RIMBP3C.",
@@ -43,5 +81,5 @@
   "knowledge_level": "observation",
   "assay": "Affymetrix Genome-Wide Human SNP Array 6.0",
   "source_quote": "Two subjects, subjects 170 and 315, were discovered to harbor a 2.6-Mb duplication encompassing the TDR (8). The duplication was defined by the DiGeorge syndrome critical region 6 (DGCR6) gene on the 5′-end and spanned to the proximal side of the RIMBP 3C gene on the 3′-end, within the TDR.",
-  "notes": "n=2 subjects in the 382-patient CHD cohort. Subject 315 had flat facies, developmental delay, and chronic infections but also carried a 14-Mb 11q23.3-q25 duplication. On TBX1 MQPCR, both duplications fell outside the 95% CI of nondeleted subjects but were intermixed with normal-copy outliers."
+  "notes": "n=2 subjects in the 382-patient CHD cohort. Subject 315 had flat facies, developmental delay, and chronic infections but also carried a 14-Mb 11q23.3-q25 duplication. On TBX1 MQPCR, both duplications fell outside the 95% CI of nondeleted subjects but were intermixed with normal-copy outliers. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OLS4 HPO/MONDO; RTX-KG2 TRAPI v1.4 HTTP 404."
 }
