@@ -8,7 +8,18 @@
   "source_date": "2013-11-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031353",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +50,9 @@
   "cell_type": "ciliated epithelial cell",
   "assay": "scanning electron microscopy (SEM)",
   "source_quote": "Comparing the density and distribution of cilia next to the opening of the ET, we observed that WT and Df1/+ mice without infiltrated cells in the MEC displayed a thick lawn of evenly distributed cilia adjacent to a border region of unciliated epithelium (Figure 3D). In Df1/+ mice with OME, however, cilia density was reduced and the cilia were rarefied and shortened; in addition, the MEC epithelium was swollen and partly covered in exudate (Figure 3H).",
-  "notes": "Scanning electron microscopy of dissected temporal bones / middle ear mucosa in adult Df1/+ and WT mice."
+  "notes": "Scanning electron microscopy of dissected temporal bones / middle ear mucosa in adult Df1/+ and WT mice. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (khepri batch_ground) and EBI OLS4 (HPO/MONDO/MP/UBERON/CL/OBI); RTX-KG2 local client unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7): ultrastructural SEM observation of reduced/shortened mucociliary epithelium cilia in OME-affected Df1/+ subgroup. Entities: MONDO:0018923, HP:0031353; context: NCBITaxon:10090, MGI:3623881 (Df1), UBERON:0005026 (mucosa of middle ear), CL:0000067 (ciliated epithelial cell).",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:3623881",
+  "tissue_id": "UBERON:0005026",
+  "cell_type_id": "CL:0000067"
 }

@@ -8,7 +8,23 @@
   "source_date": "2013-11-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0006958",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031353",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +54,8 @@
   "tissue": "middle ear cavity",
   "assay": "click-evoked ABR measurement and blinded middle ear histology",
   "source_quote": "Thus both the severity of effusion and the severity of mucosa thickening were significantly correlated with elevation of click ABR thresholds across the Df1/+ ears (Table 1; Spearman's correlation test: rho=0.88, p=0.0007 for severity of effusion; rho=0.75, p=0.013 for severity of mucosa thickening). The two ears from the WT animal (2* in Table 1), for which both ABR thresholds were normal, had no effusion (Figure 4A) and normal ME mucosa (Figure 4E).",
-  "notes": "Quantified in 6 8-week-old littermates (5 Df1/+, 1 WT; 12 ears total) blinded to genotype; confirmed in 5 additional mice. Severe cases (>70 dB SPL) had >50% infiltrated cells in effusion and mucosal thickness up to 23x WT."
+  "notes": "Quantified in 6 8-week-old littermates (5 Df1/+, 1 WT; 12 ears total) blinded to genotype; confirmed in 5 additional mice. Severe cases (>70 dB SPL) had >50% infiltrated cells in effusion and mucosal thickness up to 23x WT. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (khepri batch_ground) and EBI OLS4 (HPO/MONDO/MP/UBERON/CL/OBI); RTX-KG2 local client unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7): within-model quantitative phenotype-to-phenotype Spearman correlation between ABR threshold elevation and effusion/mucosal thickening severity. Entities: MONDO:0018923, HP:0006958, HP:0031353; context: NCBITaxon:10090, MGI:3623881 (Df1), UBERON:0004114 (tympanic cavity).",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:3623881",
+  "tissue_id": "UBERON:0004114"
 }

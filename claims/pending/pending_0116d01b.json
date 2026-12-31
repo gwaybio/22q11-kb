@@ -8,7 +8,23 @@
   "source_date": "2013-11-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0006958",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000365",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +54,8 @@
   "tissue": "auditory system",
   "assay": "click-evoked auditory brainstem response (ABR) measurement",
   "source_quote": "However, among the Df1/+ mice, 16 (52%) had no significant click ABR deficit in either ear, 9 (29%) had a significant deficit in one ear, and 6 (19%) had deficits in both ears. Thus, 48% of the Df1/+ mice had a click ABR deficit in at least one of the two ears, and the deficit was monolateral in 60% of those affected animals.",
-  "notes": "Bilaterally tested subset: 31 Df1/+ and 23 WT mice (0% of WT exceeded 55 dB SPL). Left-right ear ABR correlation was r=0.49 (p=0.006) in Df1/+ vs r=0.68 (p=0.0004) in WT."
+  "notes": "Bilaterally tested subset: 31 Df1/+ and 23 WT mice (0% of WT exceeded 55 dB SPL). Left-right ear ABR correlation was r=0.49 (p=0.006) in Df1/+ vs r=0.68 (p=0.0004) in WT. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (khepri batch_ground) and EBI OLS4 (HPO/MONDO/MP/UBERON/CL/OBI); RTX-KG2 local client unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7): quantitative penetrance and monolateral vs bilateral laterality breakdown of click ABR deficits. Entities: MONDO:0018923, HP:0006958, HP:0000365; context: NCBITaxon:10090, MGI:3623881 (Df1), UBERON:0016490 (auditory system).",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:3623881",
+  "tissue_id": "UBERON:0016490"
 }
