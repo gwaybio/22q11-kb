@@ -9,21 +9,45 @@
   "source_date": "2018-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Intellectual disability",
+    "object_id": "HP:0001249",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "2a13e0e6",
   "claim_text": "In a cohort of 66 individuals with 22q11.2 deletion syndrome assessed by Wechsler Intelligence Scale for Children, 43.9% (29/66) had intellectual disability (FSIQ < 70), 36.4% (24/66) had below-average IQ (FSIQ 70-100), and 19.7% (13/66) had average IQ (FSIQ > 100).",
   "claim_type": "phenotype_association",
@@ -31,5 +55,5 @@
   "knowledge_level": "observation",
   "source_quote": "Based on the cognitive assessment, individuals were divided into three categories: average IQ (FSIQ > 100), below-average IQ (FSIQ between 70 and 100), and intellectual disability (FSIQ < 70). Using these definitions, we observed that 13 individuals (19.7%) had an average IQ, 24 individuals (36.4%) had a below-average IQ, and 29 individuals (43.9%) had intellectual disability.",
   "assay": "Wechsler Intelligence Scale for Children",
-  "notes": "Results section reports 36.4% (24/66) below-average IQ and 43.9% (29/66) ID; Discussion contains minor rounding/arithmetic discrepancy (36.2% and 44.8%)."
+  "notes": "Results section reports 36.4% (24/66) below-average IQ and 43.9% (29/66) ID; Discussion contains minor rounding/arithmetic discrepancy (36.2% and 44.8%). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923) and EBI OLS4 (HP:0001249, NCBITaxon:9606); RTX-KG2 helper unavailable locally."
 }
