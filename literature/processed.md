@@ -669,3 +669,4 @@
 | Vidal 2010 | 20841381 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Luftman 2009 | 19159614 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Proux-Gillardeaux 2005 | 15851685 | 0 | 2026-12-30 | out of scope (0 claims) |
+| Goldenberg 2012 | 22170773 | 8 | 2026-12-30 | pending_6f59c8c1, pending_e3f3b6ac, pending_dfd0d219, pending_8bffaeda, pending_7a0551a5, pending_a12c1ff3, pending_4be079fe, pending_50fe0b84 |
