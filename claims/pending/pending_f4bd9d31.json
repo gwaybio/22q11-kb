@@ -8,7 +8,13 @@
   "source_date": "2011-01-26",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,9 +26,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "f4bd9d31",
   "claim_text": "Among the 339 Alu repeats immediately adjacent (+/-10 bp) to human 22q11.2 segmental duplication subunits, AluSx (30%), AluY (28%), AluJo (11%), AluSq (8%), and AluSg (6%) are each significantly enriched above random expectation (p < 0.001).",
   "claim_type": "molecular_function",
@@ -31,5 +43,5 @@
   "knowledge_level": "statistical_association",
   "assay": "RepeatMasker breakpoint-flanking (+/-10 bp) sequence annotation with 1,000-iteration random simulation",
   "source_quote": "Of all the 339 Alu repeats next to the subunits, 30% of them were AluSx and 28% were AluY, followed by AluJo (11%), AluSq (8%), and AluSg (6%). A random simulation indicated that the associations of subunits with each of these different Alu types were significantly more than expected (p < 0.001).",
-  "notes": "Alu was the most prevalent repeat immediately adjacent to 22q11.2 SD subunits, present next to 32% of the 523 subunits; Alu/SINE elements were also more frequently associated with subunit families spanning multiple LCR22 blocks."
+  "notes": "Alu was the most prevalent repeat immediately adjacent to 22q11.2 SD subunits, present next to 32% of the 523 subunits; Alu/SINE elements were also more frequently associated with subunit families spanning multiple LCR22 blocks. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome, 22q11.2 locus anchor), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): statistical enrichment of Alu repeat subfamilies adjacent to 22q11.2 SD subunits has no applicable edge_constraints.yaml predicate (RTX-KG2 triple check N/A)."
 }

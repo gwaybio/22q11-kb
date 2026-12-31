@@ -8,7 +8,13 @@
   "source_date": "2011-01-26",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,9 +26,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "df5b065c",
   "claim_text": "Hierarchical reconstruction of intra-22q11.2 segmental duplications identifies three large-scale duplication events: a 162 kb event (40 subunits) between LCR22-2' and LCR22-4', and two events involving the largest ~64 kb subunit between LCR22-3a' and LCR22-4' and within the distal half of LCR22-4'.",
   "claim_type": "molecular_function",
@@ -31,5 +43,5 @@
   "knowledge_level": "observation",
   "assay": "A-Bruijn graph subunit decomposition and hierarchical duplication locus alignment",
   "source_quote": "The largest one (involving 40 subunits and containing 162 kb sequence) occurred between LCR22-2' and LCR22-4' (first box in Figure 2B). The other two large-scale duplications involved the largest subunit (~64 kb, second box in Figure 2); one occurred between LCR22-3a' and LCR22-4', and the other at the distal half of LCR22-4' (Figure 3C).",
-  "notes": "Derived from grouping 523 subunits into 122 paralogous families and 147 duplication loci across 33 duplication groups in human 22q11.2."
+  "notes": "Derived from grouping 523 subunits into 122 paralogous families and 147 duplication loci across 33 duplication groups in human 22q11.2. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome, 22q11.2 locus anchor), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): evolutionary reconstruction of large-scale intra-22q11.2 segmental duplication events between LCR22 blocks has no applicable edge_constraints.yaml predicate (RTX-KG2 triple check N/A)."
 }

@@ -8,7 +8,28 @@
   "source_date": "2011-01-26",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "EFO:0004798",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:25774",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:653399",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,9 +41,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "5f5dd721",
   "claim_text": "A 54.3 kb deletion CNV in human 22q11.2 (chr22:22,673,453-22,727,704, hg18) is flanked by paralogous duplication subunits belonging to two non-processed pseudogenes derived from the glutathione S-transferase theta (GSTT) gene.",
   "claim_type": "molecular_function",
@@ -31,5 +58,5 @@
   "knowledge_level": "observation",
   "assay": "FASTA alignment of GenBank large-insert clone AP000352 to reference human 22q11.2",
   "source_quote": "More interestingly, we found that the generation of one CNV (chr22:22,673,453-22,727,704) may have been mediated by paralogous subunits. These subunits are part of two non-processed pseudogenes derived from glutathione S-transferase theta (GSTT) gene.",
-  "notes": "Identified from clone AP000352 (Table 3, ID 28; 54,251 bp loss, breakpoint feature Subunit/GSTTP at chr22:22673143-22673594 and 22727394-22727845, hg18)."
+  "notes": "Identified from clone AP000352 (Table 3, ID 28; 54,251 bp loss, breakpoint feature Subunit/GSTTP at chr22:22673143-22673594 and 22727394-22727845, hg18). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and HGNC REST API: MONDO:0018923 (22q11.2 deletion syndrome, 22q11.2 locus anchor), EFO:0004798 (copy number variation), NCBIGene:25774 (GSTT4, HGNC:26930, former symbol GSTTP1 on 22q11.23), NCBIGene:653399 (GSTTP2, HGNC:33606 on 22q11.23), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): structural genomic breakpoint characterization of a 54.3 kb deletion CNV flanked by GSTT-derived pseudogene subunits has no applicable edge_constraints.yaml predicate (RTX-KG2 triple check N/A)."
 }
