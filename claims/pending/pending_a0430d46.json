@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1399",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +41,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
@@ -31,5 +57,7 @@
   "knowledge_level": "observation",
   "assay": "array comparative genomic hybridization (aCGH)",
   "source_quote": "Of the 15 patients diagnosed using aCGH, 3 had a CHD (including 2 with a deletion encompassing the TBX1 gene that is strongly suspected to be involved in CHDs 18 ) and the third patient (patient 15) had a distal deletion encompassing CRKL (also suspected to be involved in CHDs 23 ) ( Figure 3 ).",
-  "notes": "Strength 2: small subgroup observation (3 CHD cases among 15 aCGH-diagnosed patients). Patient 15 had an atypical LCR22-B to LCR22-D deletion not detectable by standard proximal LCR22-A–B FISH probes."
+  "notes": "Strength 2: small subgroup observation (3 CHD cases among 15 aCGH-diagnosed patients). Patient 15 had an atypical LCR22-B to LCR22-D deletion not detectable by standard proximal LCR22-A\u2013B FISH probes. Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7: small-subgroup multi-gene deletion breakdown (2 TBX1 deletions, 1 distal LCR22-B\u2013D CRKL deletion among 3 CHD cases). Entities: MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:6899 (TBX1), NCBIGene:1399 (CRKL), HP:0001627 (Abnormal heart morphology), OBI:0001393 (array comparative genomic hybridization), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0001393"
 }

@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +31,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
@@ -31,5 +47,6 @@
   "knowledge_level": "statistical_association",
   "assay": "FISH or array comparative genomic hybridization (aCGH) and prenatal ultrasound",
   "source_quote": "With respect to our previously reported data on prenatal diagnoses, 10 CHDs are more frequent in fetuses than in postnatally diagnosed patients (83.8 vs 48.5%, respectively; P <0.0001; Table 4 ). The frequencies of CHDs in fetuses and newborns are similar (83.8 and 78.6%, respectively 10 ).",
-  "notes": "Comparison of 688 postnatally diagnosed 22q11.2DS patients (Table 4) with 272 prenatally diagnosed fetuses from the companion French multicenter study (Besseau-Ayasse et al. 2014, PMID:24395195; combined n=960)."
+  "notes": "Comparison of 688 postnatally diagnosed 22q11.2DS patients (Table 4) with 272 prenatally diagnosed fetuses from the companion French multicenter study (Besseau-Ayasse et al. 2014, PMID:24395195; combined n=960). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7: comparative prenatal vs postnatal vs newborn CHD frequency analysis. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001627 (Abnormal heart morphology), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }
