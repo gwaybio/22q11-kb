@@ -15,16 +15,38 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
-  "notes": "Full text unavailable, extracted from abstract",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20423",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007224",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Full text unavailable, extracted from abstract. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer: Tbx1 (NCBIGene:21380, mouse), Shh (NCBIGene:20423, mouse), smoothened signaling pathway (GO:0007224), organism NCBITaxon:10090. Claim-only (semantic_triple: null): enhancer responsiveness to Shh signaling has no valid predicate in edge_constraints.yaml.",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }

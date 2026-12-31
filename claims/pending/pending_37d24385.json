@@ -15,17 +15,40 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
-  "notes": "Full text unavailable, extracted from abstract",
+  "related_nodes": [
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007224",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20423",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:15376",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Full text unavailable, extracted from abstract. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer + OLS (UBERON): smoothened signaling pathway (GO:0007224), Shh (NCBIGene:20423, mouse), Foxa2 (NCBIGene:15376, mouse), organism NCBITaxon:10090, tissue UBERON:0007690 (early pharyngeal endoderm). Claim-only (semantic_triple: null): signaling pathway requirement for gene expression has no valid predicate in edge_constraints.yaml.",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "tissue": "pharyngeal endoderm"
+  "tissue": "pharyngeal endoderm",
+  "tissue_id": "UBERON:0007690"
 }
