@@ -9,9 +9,27 @@
   "source_date": "2014-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal heart morphology",
+    "object_id": "HP:0001627",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "94e10d17",
@@ -30,5 +53,6 @@
   "evidence_strength": 3,
   "knowledge_level": "observation",
   "source_quote": "The presence of CHDs was identified in 47 patients (77%) and surgical correction was performed in 34 of these, the most frequent of which were tetralogy of Fallot, ventricular septal defect and pulmonary artery atresy, as described in Table 1 and Graph 1.",
-  "notes": "47/60 is 78.3% (reported as 77% in text); 34/47 (72.3%) underwent surgical correction. Cohort of 60 Brazilian patients (34 males, age 14 days to 20 years 3 months) confirmed by FISH (n=18) and/or MLPA (n=42)."
+  "notes": "47/60 is 78.3% (reported as 77% in text); 34/47 (72.3%) underwent surgical correction. Cohort of 60 Brazilian patients (34 males, age 14 days to 20 years 3 months) confirmed by FISH (n=18) and/or MLPA (n=42). Grounded 2026-12-30 via SRI Name Resolver, SRI Node Normalizer, and OLS4 HPO/UBERON (RTX-KG2 TRAPI unavailable).",
+  "organism_id": "NCBITaxon:9606"
 }
