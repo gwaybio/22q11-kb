@@ -13,8 +13,19 @@
   "source_date": "1993-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Full text unavailable, extracted from abstract. Cohort comprised 76 patients referred with a diagnosis of either DiGeorge syndrome (DGS) or velocardiofacial syndrome (VCFS); exact subgroup denominators are not stated in the abstract. Evidence strength capped at 3 per abstract-only rule.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Full text unavailable, extracted from abstract. Cohort comprised 76 patients referred with a diagnosis of either DiGeorge syndrome (DGS) or velocardiofacial syndrome (VCFS); exact subgroup denominators are not stated in the abstract. Evidence strength capped at 3 per abstract-only rule. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground): MONDO:0008564 (DiGeorge syndrome), MONDO:0018923 (22q11.2 deletion syndrome, project anchor); context NCBITaxon:9606 (Homo sapiens); composite assay (DNA dosage analysis and/or FISH) left ungrounded. Claim-only (semantic_triple: null, DESIGN.md A7): cohort microdeletion prevalence observation has no applicable Biolink predicate in edge_constraints.yaml; RTX-KG2 triple check N/A.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,10 +37,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "DNA dosage analysis and/or fluorescence in situ hybridisation (FISH) using DiGeorge critical region (DGCR) probes and cosmids"
 }
