@@ -13,8 +13,19 @@
   "source_year": 2012,
   "source_date": "2012-08-01",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "11 left-hemisphere tracts (bilateral SCR, PCR, CGC, IFO, SLF, SCP, PTR plus left ACR, RLIC, EC, SS) vs 7 right-hemisphere tracts (pFDR < 0.05 in both MANOVA and Mann-Whitney U).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "11 left-hemisphere tracts (bilateral SCR, PCR, CGC, IFO, SLF, SCP, PTR plus left ACR, RLIC, EC, SS) vs 7 right-hemisphere tracts (pFDR < 0.05 in both MANOVA and Mann-Whitney U). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0002500 (Abnormal cerebral white matter morphology); context NCBITaxon:9606 (Homo sapiens), UBERON:0003544 (brain white matter), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): hemispheric lateralization / anatomical distribution comparison across white matter tracts. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,22 +37,27 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "brain white matter",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0003544",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "1.5T diffusion tensor imaging (DTI) atlas-based white matter analysis",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null
 }
