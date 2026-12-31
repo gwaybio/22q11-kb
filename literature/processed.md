@@ -116,3 +116,4 @@
 | Jalali 2008 | 18033723 | 8 | 2026-12-30 | ea906cd5, 61f52c58, c14370dd, 99ee786b, 244917eb, 9e2ba555, 4485b4d9, 1854152d |
 | Marcos-Mondéjar 2012 | 22457488 | 5 | 2026-12-30 | 11ee41a8, ac540972, c1cadb71, e8701bfe, b176c4f3 |
 | Kim 2023 | 37824646 | 0 | 2026-12-30 | 0 claims |
+| Oskarsdóttir 2004 | 14736631 | 5 | 2026-12-30 | pending_44bf152d, pending_d4297690, pending_786fd31e, pending_23fe9f26, pending_e460df86 |
