@@ -8,9 +8,27 @@
   "source_date": "2005-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx20",
+    "subject_id": "NCBIGene:57246",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal apoptosis",
+    "object_id": "MP:0001648",
+    "result_polarity": "negative"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:57246",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001648",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +38,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "14b81d71",
@@ -33,5 +56,6 @@
   "tissue": "cardiac crescent and heart tube",
   "genotype": "Tbx20-/-",
   "assay": "whole-mount TUNEL assay",
-  "notes": "Negative finding ruling out increased apoptosis as the cause of cardiac hypoplasia in Tbx20-null embryos."
+  "notes": "Negative finding ruling out increased apoptosis as the cause of cardiac hypoplasia in Tbx20-null embryos. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (NCBITaxon:10090), UniProtKB, MP, UBERON, and Cellosaurus.",
+  "organism_id": "NCBITaxon:10090"
 }
