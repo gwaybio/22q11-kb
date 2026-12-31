@@ -121,3 +121,4 @@
 | López-Bendito 2007 | 17392456 | 11 | 2026-12-30 | ca6d6c1f,8bb302f1,2584a38d,979b8129,f10bf70e,22c07f5b,80dd0cca,2061124a,458831fe,fbf5146b,e0a30163 |
 | Fromer 2016 | 27668389 | 0 | 2026-12-30 | 0 claims |
 | Reginia 2018 | 30538645 | 0 | 2026-12-30 | 0 claims |
+| Trubetskoy V et al. (2022) Nature | 35396580 | 0 | 2026-12-30 | 0 claims |
