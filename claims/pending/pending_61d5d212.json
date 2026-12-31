@@ -7,8 +7,36 @@
   "source_date": "2013-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:15765",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001300",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "Levodopa",
+    "subject_id": "CHEBI:15765",
+    "predicate": "TREATS",
+    "object": "Parkinson disease",
+    "object_id": "MONDO:0005180",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -16,6 +44,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -27,5 +60,6 @@
   "knowledge_level": "observation",
   "assay": "clinical neurological evaluation of motor symptoms and L-dopa response",
   "source_quote": "However, the early onset of typical motor symptoms and progressive course, despite reduction or discontinuation of antipsychotics and/or the use of atypical agents (eg, clozapine), together with a characteristic response to L-dopa supported the consideration of PD in all cases.",
-  "notes": "Motor onset ranged from 39 to 48 years across the 4 Toronto cohort cases (Table 1); all 4 were L-dopa responsive."
+  "notes": "Motor onset ranged from 39 to 48 years across the 4 Toronto cohort cases (Table 1); all 4 were L-dopa responsive. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer & EBI OLS4 (HPO/UBERON/CL).",
+  "organism_id": "NCBITaxon:9606"
 }
