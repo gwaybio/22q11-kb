@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001518",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001622",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +42,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -36,7 +62,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "neonatal dried blood spot SNP microarray CNV calling and Danish Psychiatric Central Research Register linkage",
-  "assay_id": null,
+  "assay_id": "OBI:0001274",
   "variant": null,
   "evidence_type": "ECO:0000180",
   "pending_id": "516c1410",
@@ -45,5 +71,5 @@
   "evidence_strength": 3,
   "knowledge_level": "observation",
   "source_quote": "In addition, deletion carriers had lower average gestational age and birthweight, whereas duplication carriers were at population levels (eTable2).",
-  "notes": "Perinatal anthropometric comparison from Danish nationwide register linkage (eTable 2)."
+  "notes": "Perinatal anthropometric comparison from Danish nationwide register linkage (eTable 2). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO, HPO, NCBITaxon) and OLS4 (OBI:0001274). Claim-only (multi-outcome comparative perinatal claim across deletion and duplication carriers, DESIGN.md A7)."
 }

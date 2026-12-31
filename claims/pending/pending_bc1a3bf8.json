@@ -10,7 +10,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005258",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007743",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +47,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -36,7 +67,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "neonatal dried blood spot SNP microarray CNV calling and Danish Psychiatric Central Research Register linkage",
-  "assay_id": null,
+  "assay_id": "OBI:0001274",
   "variant": null,
   "evidence_type": "ECO:0000180",
   "pending_id": "bc1a3bf8",
@@ -44,6 +75,6 @@
   "claim_type": "phenotype_association",
   "evidence_strength": 4,
   "knowledge_level": "statistical_association",
-  "source_quote": "The probability of having Autism or Attention-Deficit/Hyperactivity Disorder alone was higher among duplication carriers compared to individuals with the deletion who were more often comorbid with Intellectual Disability. While approximately 6% of all deletion carriers had a medical history of Intellectual Disability and Autism or Attention-Deficit/Hyperactivity Disorder, only 1·8 % of those with the duplication had Intellectual Disability with ASD or Attention-Deficit/Hyperactivity Disorder by 32 years of age (Figure 1).",
-  "notes": "IPS-weighted multistate survival trajectory comparison of comorbid vs isolated neurodevelopmental diagnoses by age 32 (Figure 1)."
+  "source_quote": "The probability of having Autism or Attention-Deficit/Hyperactivity Disorder alone was higher among duplication carriers compared to individuals with the deletion who were more often comorbid with Intellectual Disability. While approximately 6% of all deletion carriers had a medical history of Intellectual Disability and Autism or Attention-Deficit/Hyperactivity Disorder, only 1\u00b78 % of those with the duplication had Intellectual Disability with ASD or Attention-Deficit/Hyperactivity Disorder by 32 years of age (Figure 1).",
+  "notes": "IPS-weighted multistate survival trajectory comparison of comorbid vs isolated neurodevelopmental diagnoses by age 32 (Figure 1). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO, HPO, NCBITaxon) and OLS4 (OBI:0001274). Claim-only (comparative comorbidity probabilities between deletion and duplication carriers, DESIGN.md A7)."
 }
