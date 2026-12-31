@@ -16,22 +16,41 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5625",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "notes": "UC Davis MIND Institute cohort: n=80 22q11.2DS (48M/32F, ages 7-15) and n=15 typically developing controls (8M/7F, ages 8-14). 74/80 = 92.5% (reported as 92%), 3/80 = 3.75% (reported as 4%) each for 1.5 Mb and atypical deletions.",
+  "organism_id": "NCBITaxon:9606",
+  "notes": "UC Davis MIND Institute cohort: n=80 22q11.2DS (48M/32F, ages 7-15) and n=15 typically developing controls (8M/7F, ages 8-14). 74/80 = 92.5% (reported as 92%), 3/80 = 3.75% (reported as 4%) each for 1.5 Mb and atypical deletions. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, NCBIGene:5625 PRODH, NCBITaxon:9606, UBERON:0000178, CL:0000738); D22S936 is an STS marker with no gene CURIE; claim-only (DESIGN.md A7: cohort deletion-size/breakpoint distribution).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "cell_type": "peripheral blood leukocyte",
+  "cell_type_id": "CL:0000738",
   "assay": "TaqMan droplet digital PCR (ddPCR)"
 }
