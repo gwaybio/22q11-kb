@@ -8,17 +8,60 @@
   "source_date": "2007-05-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "UMLS:C5558533",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007699",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005359",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002925",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031507",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "allogeneic processed thymus tissue-agdc",
+    "subject_id": "UMLS:C5558533",
+    "predicate": "HAS_ADVERSE_EVENT",
+    "object": "Hashimoto thyroiditis",
+    "object_id": "MONDO:0007699",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -43,5 +86,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Five infants (one of whom had nephrotic syndrome earlier) developed Hashimoto thyroiditis in the first 2 years after transplantation. The 5 subjects had elevated levels of thyroid-stimulating hormone (TSH) and low thyroxine levels.",
-  "notes": "4 of 5 tested positive for antithyroperoxidase and antithyroglobulin antibodies; all 5 were treated with thyroxine. Separately, 6 of the 54 enrolled subjects developed thyroid disease prior to transplantation."
+  "notes": "4 of 5 tested positive for antithyroperoxidase and antithyroglobulin antibodies; all 5 were treated with thyroxine. Separately, 6 of the 54 enrolled subjects developed thyroid disease prior to transplantation. [Grounder 2026-12-30: grounded via SRI Name Resolver/Node Normalizer & EBI OLS4 (MONDO/HP/CHEBI/UMLS); RTX-KG2 helper module unavailable locally.]"
 }
