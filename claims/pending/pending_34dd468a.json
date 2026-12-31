@@ -8,7 +8,18 @@
   "source_year": 2017,
   "source_date": "2017-03-09",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005268",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,17 +33,25 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "chorionic villi",
+  "tissue_id": "UBERON:0007106",
   "assay": "Illumina CytoSNP-12b SNP-based microarray",
+  "assay_id": "OBI:0001204",
   "pending_id": "34dd468a",
   "claim_text": "In miscarriage product-of-conception specimens, the incidence of 22q11.2 deletions is significantly lower in karyotypically abnormal samples (>10 Mb abnormalities; 3/13,053, 1/4,351) than in karyotypically normal samples (12/9,398, 1/783; p < 0.01).",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "knowledge_level": "statistical_association",
   "source_quote": "In this study, we found the incidence of 22q11.2 deletions in samples with additional abnormalities was significantly lower than its incidence in samples without them (incidence, 1/4351 vs. 1/783; p < 0.01).",
-  "notes": "Independent two-sample t-test comparing 12/9,398 (1/783) karyotypically normal POC samples vs. 3/13,053 (1/4,351) karyotypically abnormal (>10 Mb) POC samples. The 3 abnormal cases co-occurred with 47,XXY, trisomy 15, and trisomy 16; 1 of the 12 normal cases had maternal heterodisomic UPD17, and 11/15 had isolated 22q11.2 deletions with no other CNVs >0.5 Mb."
+  "notes": "Independent two-sample t-test comparing 12/9,398 (1/783) karyotypically normal POC samples vs. 3/13,053 (1/4,351) karyotypically abnormal (>10 Mb) POC samples. The 3 abnormal cases co-occurred with 47,XXY, trisomy 15, and trisomy 16; 1 of the 12 normal cases had maternal heterodisomic UPD17, and 11/15 had isolated 22q11.2 deletions with no other CNVs >0.5 Mb. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (HPO/UBERON/OBI): MONDO:0018923 (22q11.2 deletion syndrome), HP:0005268 (Miscarriage); context NCBITaxon:9606, UBERON:0007106 (chorionic villus), OBI:0001204 (SNP microarray); claim-only (semantic_triple: null per DESIGN.md A7, comparative subgroup incidence between karyotypically abnormal and normal miscarriage specimens); RTX-KG2 check N/A."
 }

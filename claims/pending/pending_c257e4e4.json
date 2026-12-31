@@ -8,7 +8,23 @@
   "source_year": 2017,
   "source_date": "2017-03-09",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:91179",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005268",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,17 +38,25 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "chorionic villi",
+  "tissue_id": "UBERON:0007106",
   "assay": "Illumina CytoSNP-12b SNP-based microarray",
+  "assay_id": "OBI:0001204",
   "pending_id": "c257e4e4",
   "claim_text": "Across all 15 miscarriage product-of-conception specimens carrying a 22q11.2 deletion, a 190 kb minimal overlapping interval between LCR-B and LCR-C was commonly deleted, with SCARF2 as the sole known gene in this shared region.",
   "claim_type": "genetic_association",
   "evidence_strength": 2,
   "knowledge_level": "observation",
   "source_quote": "There is one small region (190 Kb) between LCR-B and LCR-C that is common to all 15 cases (Fig. 2). The only gene in this region is SCARF2.",
-  "notes": "Small subgroup (n = 15 deletion cases, coordinates mapped on NCBI36/hg18 and lifted to GRCh38/hg38 in Table 1 / Fig. 2). SCARF2 is associated with autosomal recessive Van Den Ende-Gupta syndrome; causal role in miscarriage was not established."
+  "notes": "Small subgroup (n = 15 deletion cases, coordinates mapped on NCBI36/hg18 and lifted to GRCh38/hg38 in Table 1 / Fig. 2). SCARF2 is associated with autosomal recessive Van Den Ende-Gupta syndrome; causal role in miscarriage was not established. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:9606) and EBI OLS4 (HPO/UBERON/OBI): MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:91179 (SCARF2), HP:0005268 (Miscarriage); context NCBITaxon:9606, UBERON:0007106 (chorionic villus), OBI:0001204 (SNP microarray); claim-only (semantic_triple: null per DESIGN.md A7, minimal overlapping deleted genomic interval observation without established causal gene-phenotype association); RTX-KG2 check N/A."
 }

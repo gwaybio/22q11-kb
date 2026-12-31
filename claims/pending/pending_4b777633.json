@@ -8,7 +8,18 @@
   "source_year": 2017,
   "source_date": "2017-03-09",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005268",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,17 +33,25 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "chorionic villi",
+  "tissue_id": "UBERON:0007106",
   "assay": "Illumina CytoSNP-12b SNP-based microarray",
+  "assay_id": "OBI:0001204",
   "pending_id": "4b777633",
   "claim_text": "Mean maternal age does not differ significantly between miscarriage product-of-conception cases with a fetal 22q11.2 deletion (mean 32.6 years, SD 5.9; n = 15) and the full miscarriage cohort (mean 35.0 years, SD 5.3; n = 22,451; p = 0.38).",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "knowledge_level": "statistical_association",
   "source_quote": "There was no significant difference in mean maternal age (32.6 years; range, 19.0–41.3 years; standard deviation [SD], 5.9) for the 15 cases with the deletion compared with the entire analysis cohort (35.0 year; range, 15.0–52.0 year; SD, 5.3) (p = 0.38).",
-  "notes": "Independent two-sample t-test comparing maternal age of 15 deletion cases (range 19.0–41.3 years) vs. entire analysis cohort (range 15.0–52.0 years). Strength 2 because deletion group n = 15 provides limited statistical power."
+  "notes": "Independent two-sample t-test comparing maternal age of 15 deletion cases (range 19.0–41.3 years) vs. entire analysis cohort (range 15.0–52.0 years). Strength 2 because deletion group n = 15 provides limited statistical power. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (HPO/UBERON/OBI): MONDO:0018923 (22q11.2 deletion syndrome), HP:0005268 (Miscarriage); context NCBITaxon:9606, UBERON:0007106 (chorionic villus), OBI:0001204 (SNP microarray); claim-only (semantic_triple: null per DESIGN.md A7, null statistical finding for maternal age difference); RTX-KG2 check N/A."
 }
