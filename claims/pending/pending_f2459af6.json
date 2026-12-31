@@ -10,7 +10,28 @@
   "source_date": "2005-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000708",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012433",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,11 +42,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-31",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +69,5 @@
   "knowledge_level": "statistical_association",
   "claim_text": "In children with 22q11.2 deletion syndrome with available CBCL competence data (n=28; 16 Val/-, 12 Met/-), hemizygous COMT Val158/108Met genotype is not significantly associated with CBCL Total Competence scores, although Val/- carriers show numerically lower (worse) scores than Met/- hemizygotes (mean 35.25 +/- 5.25 vs. 40.75 +/- 10.31; F(1,26) = 3.41, p < 0.08, eta^2 = 0.12).",
   "source_quote": "Although Val genotype was also associated with lower (i.e., worse) scores on the Total Competence scale, this difference did not reach statistical significance [F(1, 26) = 3.41; p < .08]. Due to missing data for one or more of the competence scales, only 28 patients (16 with the Val genotype, 12 with Met variant) were available for this analysis.",
-  "notes": "Negative/non-significant trend (Grounder should consider result_polarity: negative). Note minor arithmetic typo in Table 1 footnote e ('N = 26 (12 Met, 16 Val)' whereas 12 + 16 = 28 as stated in Results text and consistent with ANOVA df(1,26))."
+  "notes": "Negative/non-significant trend (Grounder should consider result_polarity: negative). Note minor arithmetic typo in Table 1 footnote e ('N = 26 (12 Met, 16 Val)' whereas 12 + 16 = 28 as stated in Results text and consistent with ANOVA df(1,26)). Grounded 2026-12-31 via SRI Name Resolver + Node Normalizer + OLS4 HPO (NCBITaxon:9606, MONDO:0018923, NCBIGene:1312); RTX-KG2 TRAPI endpoint returned HTTP 404. Claim-only (semantic_triple: null, DESIGN.md A7) because CBCL Total Competence is a quantitative competence composite without a matching HPO phenotype term and showed no statistically significant association (p < 0.08)."
 }

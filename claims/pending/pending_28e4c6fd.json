@@ -10,22 +10,50 @@
   "source_date": "2005-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012433",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "COMT",
+    "subject_id": "NCBIGene:1312",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Abnormal social behavior",
+    "object_id": "HP:0012433",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-31",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +71,5 @@
   "knowledge_level": "statistical_association",
   "claim_text": "In non-psychotic children with 22q11.2 deletion syndrome (n=38; 22 Val/-, 16 Met/-), hemizygous COMT Val158/108Met Val allele carriers have significantly higher (worse) parent-reported CBCL Social Problems subscale scores (Scale 4) than Met/- hemizygotes (mean 73.00 +/- 8.38 vs. 65.81 +/- 12.02; eta^2 = 0.12, p <= 0.05).",
   "source_quote": "Mean scores were higher for Val hemizygous patients on all individual CBCL subscales comprising these composite scores, with the largest differences between groups observed on Withdrawal (CBCL Scale 1; η2= 0.11), Social Problems (CBCL Scale 4; η2= .12) and Delinquency (CBCL Scale 7; η2=.12) (see Table 1).",
-  "notes": "Single small clinical cohort at CHOP (n=38). Table 1 reports Social Problems mean 73.00 +/- 8.38 (Val/-) vs 65.81 +/- 12.02 (Met/-), eta^2 = 0.12, p <= 0.05."
+  "notes": "Single small clinical cohort at CHOP (n=38). Table 1 reports Social Problems mean 73.00 +/- 8.38 (Val/-) vs 65.81 +/- 12.02 (Met/-), eta^2 = 0.12, p <= 0.05. Grounded 2026-12-31 via SRI Name Resolver + Node Normalizer + OLS4 HPO (NCBITaxon:9606, MONDO:0018923, NCBIGene:1312); RTX-KG2 TRAPI endpoint returned HTTP 404. Mapped CBCL Social Problems (Scale 4) to HP:0012433 (Abnormal social behavior)."
 }

@@ -10,22 +10,50 @@
   "source_date": "2005-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000708",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "COMT",
+    "subject_id": "NCBIGene:1312",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Atypical behavior",
+    "object_id": "HP:0000708",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-31",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +71,5 @@
   "knowledge_level": "statistical_association",
   "claim_text": "In non-psychotic children with FISH-confirmed 22q11.2 deletion syndrome (n=38; 22 Val/-, 16 Met/-), hemizygous COMT Val158/108Met Val allele carriers have significantly higher (worse) parent-reported CBCL Externalizing Problems scores than Met/- hemizygotes (mean 57.59 +/- 5.86 vs. 51.44 +/- 11.03; F(1,36) = 4.96, p = 0.03, eta^2 = 0.12).",
   "source_quote": "Val genotype was associated with significantly higher scores on Total Problems [F(1, 36) = 8.56; p = .006], Internalizing Problems [F(1, 36) = 6.67; p = .01] and Externalizing Problems scales [F(1, 36) = 4.96; p = .03].",
-  "notes": "Single small clinical cohort at CHOP (n=38: 22 Val/-, 16 Met/-; none with psychotic disorder diagnosis). Table 1 reports Externalizing Symptoms mean 57.59 +/- 5.86 (Val/-) vs 51.44 +/- 11.03 (Met/-), eta^2 = 0.12 (p <= 0.05); exact p = 0.03 from Figure 1 caption."
+  "notes": "Single small clinical cohort at CHOP (n=38: 22 Val/-, 16 Met/-; none with psychotic disorder diagnosis). Table 1 reports Externalizing Symptoms mean 57.59 +/- 5.86 (Val/-) vs 51.44 +/- 11.03 (Met/-), eta^2 = 0.12 (p <= 0.05); exact p = 0.03 from Figure 1 caption. Grounded 2026-12-31 via SRI Name Resolver + Node Normalizer + OLS4 HPO (NCBITaxon:9606, MONDO:0018923, NCBIGene:1312); RTX-KG2 TRAPI endpoint returned HTTP 404. Mapped CBCL Externalizing Problems to HP:0000708 (Atypical behavior)."
 }

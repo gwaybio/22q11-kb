@@ -10,22 +10,50 @@
   "source_date": "2005-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000708",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "COMT",
+    "subject_id": "NCBIGene:1312",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Atypical behavior",
+    "object_id": "HP:0000708",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-31",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +71,5 @@
   "knowledge_level": "statistical_association",
   "claim_text": "Among non-psychotic children with FISH-confirmed 22q11.2 deletion syndrome (n=38; 22 Val/-, 16 Met/-), hemizygous COMT Val158/108Met Val allele status is associated with a greater-than-four-fold increased risk of clinically elevated CBCL Total Problems scores (T-score >= 63) compared to Met/- hemizygotes (OR = 4.29, chi^2 = 4.47, df = 1, p <= 0.05).",
   "source_quote": "In addition, 24 of the 38 children with 22q11.2 DS (63.2%) had total problem scores within the “clinically significant” range (T-score ≥ 63). Children with the Val/- genotype were significantly more likely to have clinically elevated problem scores [OR= 4.29; χ2= 4.47, df = 1, p ≤ .05].",
-  "notes": "Single small clinical cohort at CHOP (n=38: 22 Val/-, 16 Met/-; none with psychotic disorder diagnosis). Non-parametric chi-square/odds ratio analysis of clinically significant CBCL Total Problems scores."
+  "notes": "Single small clinical cohort at CHOP (n=38: 22 Val/-, 16 Met/-; none with psychotic disorder diagnosis). Non-parametric chi-square/odds ratio analysis of clinically significant CBCL Total Problems scores. Grounded 2026-12-31 via SRI Name Resolver + Node Normalizer + OLS4 HPO (NCBITaxon:9606, MONDO:0018923, NCBIGene:1312); RTX-KG2 TRAPI endpoint returned HTTP 404. Mapped clinically elevated CBCL Total Problems to HP:0000708 (Atypical behavior)."
 }

@@ -10,22 +10,50 @@
   "source_date": "2005-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025769",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "COMT",
+    "subject_id": "NCBIGene:1312",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Disordered formal thought process",
+    "object_id": "HP:0025769",
+    "result_polarity": "negative"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-31",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +71,5 @@
   "knowledge_level": "statistical_association",
   "claim_text": "In non-psychotic children with 22q11.2 deletion syndrome (n=38; 22 Val/-, 16 Met/-), parent-reported CBCL Thought Problems (Thought Disorder) scores do not differ significantly between hemizygous COMT Val158/108Met Val and Met allele carriers (mean 65.05 +/- 9.23 vs. 60.63 +/- 10.45; eta^2 = 0.05, non-significant).",
   "source_quote": "While Thought Disorder scores were also higher in Val hemizygous patients, this difference did not reach statistical significance.",
-  "notes": "Negative/null result (Grounder should consider result_polarity: negative). Table 1 reports Thought Problems mean 65.05 +/- 9.23 (Val/-) vs 60.63 +/- 10.45 (Met/-), eta^2 = 0.05 (NS). Four other individual CBCL subscales in Table 1 also did not reach statistical significance: Somatic Complaints (eta^2 = 0.05), Anxiety/Depression (eta^2 = 0.08), Attention Problems (eta^2 = 0.03), and Aggressive Behavior (eta^2 = 0.00)."
+  "notes": "Negative/null result (Grounder should consider result_polarity: negative). Table 1 reports Thought Problems mean 65.05 +/- 9.23 (Val/-) vs 60.63 +/- 10.45 (Met/-), eta^2 = 0.05 (NS). Four other individual CBCL subscales in Table 1 also did not reach statistical significance: Somatic Complaints (eta^2 = 0.05), Anxiety/Depression (eta^2 = 0.08), Attention Problems (eta^2 = 0.03), and Aggressive Behavior (eta^2 = 0.00). Grounded 2026-12-31 via SRI Name Resolver + Node Normalizer + OLS4 HPO (NCBITaxon:9606, MONDO:0018923, NCBIGene:1312); RTX-KG2 TRAPI endpoint returned HTTP 404. Mapped CBCL Thought Problems (Thought Disorder) to HP:0025769 (Disordered formal thought process) with result_polarity: negative for non-significant difference."
 }
