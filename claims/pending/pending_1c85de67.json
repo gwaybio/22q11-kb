@@ -8,7 +8,13 @@
   "source_date": "2017-01-06",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,18 +27,26 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "evidence_type": "ECO:0000180",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "1c85de67",
   "claim_type": "genetic_association",
   "evidence_strength": 2,
   "knowledge_level": "statistical_association",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "assay": "droplet digital PCR (ddPCR)",
+  "assay_id": null,
   "claim_text": "Carrying two or more copies per genome of a lower-fluorescence L9 (AK129567) pseudogene amplicon detected by ddPCR occurred in 37.50% (3/8) of DGS/VCFS parents-of-origin versus 66.67% (14/21) of controls, a difference that did not reach statistical significance (Fisher exact test, P = 0.218).",
   "source_quote": "66.67% of control individuals (14 of 21) presented two or more copies per genome of the L9 pseudogene, while in DGS/VCFS parents-of-origin this figure reached only 37.50% (3 of 8) (Fig. 3A). However, these differences did not reach statistical significance (Fisher exact test, P = 0.218).",
-  "notes": "The L9 ddPCR assay (116 bp amplicon in AK129567) resolved a lower-fluorescence droplet cluster attributed to a pseudogene sequence; underpowered exploratory sample (n=8 cases vs n=21 controls)."
+  "notes": "The L9 ddPCR assay (116 bp amplicon in AK129567) resolved a lower-fluorescence droplet cluster attributed to a pseudogene sequence; underpowered exploratory sample (n=8 cases vs n=21 controls). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); assay_id left null (ddPCR). Claim-only (semantic_triple: null, DESIGN.md A7): null statistical comparison of an unmapped L9 pseudogene amplicon copy number between parents-of-origin and controls (RTX-KG2 triple check N/A)."
 }
