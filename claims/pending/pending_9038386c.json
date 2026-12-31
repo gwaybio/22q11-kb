@@ -8,17 +8,40 @@
   "source_date": "2013-09-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral white matter morphology",
+    "object_id": "HP:0002500",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +55,8 @@
   "knowledge_level": "statistical_association",
   "tissue": "brain white matter",
   "source_quote": "The one tailed t-test comparison between the number of fibers contained in the patients' network and the controls' network revealed a significant loss of 10% of fibers (p < 0.001). The same test was applied between the patients' and the simulated network revealing that the significance was no longer preserved (p = 0.59). Although the simulated network didn't show any difference in the number of fibers compared to the patient group, the number of edges demonstrated a connectivity reduction of 6% (p < 0.005).",
-  "notes": "Table 1 exact values: fibers 42087 +/- 6608 (22q11.2DS) vs 46764 +/- 7343 (controls, p = 0.0005) vs 42385 +/- 5098 (simulated, p = 0.59); edges 1269.8 +/- 167.5 vs 1354.5 +/- 132.4 (controls and simulated, p = 0.0038). Cohort aged 6-26 years."
+  "notes": "Table 1 exact values: fibers 42087 +/- 6608 (22q11.2DS) vs 46764 +/- 7343 (controls, p = 0.0005) vs 42385 +/- 5098 (simulated, p = 0.59); edges 1269.8 +/- 167.5 vs 1354.5 +/- 132.4 (controls and simulated, p = 0.0038). Cohort aged 6-26 years. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) + EBI OLS4 (UBERON/OBI): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002500 (Abnormal cerebral white matter morphology); context NCBITaxon:9606 (Homo sapiens), UBERON:0003544 (brain white matter), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0003544",
+  "assay_id": "OBI:0002985"
 }

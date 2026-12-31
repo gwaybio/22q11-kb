@@ -8,7 +8,18 @@
   "source_date": "2013-09-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +48,8 @@
   "knowledge_level": "statistical_association",
   "tissue": "right supramarginal gyrus",
   "source_quote": "Only one node showed an increased degree in the patients' networks: the right supramarginal region.",
-  "notes": "Reported alongside FDR-corrected nodal degree comparisons (pFDR = 0.0149) across 82 gray matter regions in 46 patients vs 48 controls."
+  "notes": "Reported alongside FDR-corrected nodal degree comparisons (pFDR = 0.0149) across 82 gray matter regions in 46 patients vs 48 controls. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) + EBI OLS4 (UBERON/OBI): MONDO:0018923 (22q11.2 deletion syndrome), HP:0002500 (Abnormal cerebral white matter morphology); context NCBITaxon:9606 (Homo sapiens), UBERON:0002688 (supramarginal gyrus; laterality in tissue text), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): regional quantitative connectome nodal degree increase in right supramarginal gyrus. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0002688",
+  "assay_id": "OBI:0002985"
 }

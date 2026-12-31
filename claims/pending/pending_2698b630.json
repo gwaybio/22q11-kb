@@ -8,7 +8,18 @@
   "source_date": "2013-09-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +48,8 @@
   "knowledge_level": "statistical_association",
   "tissue": "cerebral cortex and subcortical gray matter",
   "source_quote": "The results demonstrated that 26 nodes out of 82 (33%) in the patients' networks have a significantly reduced degree after FDR correction (pFDR = 0.0149).",
-  "notes": "Paper text prints 33% for 26/82 (exact 31.7%). Strongest FDR-corrected reductions in Table 2 include left fusiform (p = 2.04e-7), left precentral (p = 6.14e-6), left caudate (p = 0.00026), right hippocampus (p = 0.00051), and left hippocampus (p = 0.00062)."
+  "notes": "Paper text prints 33% for 26/82 (exact 31.7%). Strongest FDR-corrected reductions in Table 2 include left fusiform (p = 2.04e-7), left precentral (p = 6.14e-6), left caudate (p = 0.00026), right hippocampus (p = 0.00051), and left hippocampus (p = 0.00062). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) + EBI OLS4 (UBERON/OBI): MONDO:0018923 (22q11.2 deletion syndrome), HP:0002500 (Abnormal cerebral white matter morphology); context NCBITaxon:9606 (Homo sapiens), UBERON:0003528 (brain gray matter), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): quantitative regional structural connectome nodal degree across 82 parcels. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0003528",
+  "assay_id": "OBI:0002985"
 }
