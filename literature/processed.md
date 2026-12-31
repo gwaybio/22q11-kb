@@ -615,3 +615,4 @@
 | Sheridan et al. (2010) Am J Hum Genet | 20673865 | 10 | 2026-12-30 | pending_5e572fc1, pending_8b24f4ff, pending_af6c3691, pending_78a9ca55, pending_cda78850, pending_a1a4f578, pending_a1231d57, pending_9928e48f, pending_0c692ef6, pending_8d4ed675 |
 | Kurahashi 2004 | 15208332 | 10 | 2026-12-30 | fff377e4, a77cb0dd, e16ce2bd, 2733ca85, 17c9aa82, ff9d40c5, 9435c839, f1b89fb3, 1160e481, ca84823c |
 | Kurahashi 2007 | 17267815 | 10 | 2026-12-30 | 8454a738, 5bc22b2e, 2eacf443, b8a158ce, c650adb0, 20574f13, cc453312, b669c8a1, 8054b7e7, 87b97cd7 |
+| Vergés 2014 | 25435913 | 6 | 2026-12-30 | 81e81b43, 6a87c2fc, e5f3c88a, 28601214, 300af798, 1d3e64ed |
