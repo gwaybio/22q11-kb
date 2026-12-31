@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C11369",
   "resurrected_from": null,
   "source_pmid": "PMID:9538314",
   "source_doi": "DOI:10.1136/hrt.79.2.186",
@@ -7,24 +7,24 @@
   "source_year": 1998,
   "source_date": "1998-02-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
       "name": "22q11.2 deletion syndrome",
       "identifier": "MONDO:0018923",
-      "edge_type": "HAS_SUBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "name": "Aortopulmonary collateral arteries",
-      "identifier": "HP:0031834",
       "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Disease",
       "name": "pulmonary atresia with ventricular septal defect",
       "identifier": "MONDO:0008343",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "name": "Tetralogy of Fallot",
+      "identifier": "HP:0001636",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -33,14 +33,7 @@
   "independence_flags": [
     "Hopital Necker/Enfants Malades Paris cohort (Chessa M et al. 1998; 94 consecutive infants: 54 tetralogy of Fallot, 40 PA-VSD; 25 del22q confirmed by FISH or PCR)"
   ],
-  "semantic_triple": {
-    "subject": "22q11.2 deletion syndrome",
-    "subject_id": "MONDO:0018923",
-    "predicate": "HAS_PHENOTYPE",
-    "object": "Aortopulmonary collateral arteries",
-    "object_id": "HP:0031834",
-    "result_polarity": "positive"
-  },
+  "semantic_triple": null,
   "bel_notation": null,
   "curation_history": [
     {
@@ -52,6 +45,11 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -69,12 +67,12 @@
   "assay": "ultrasound, cardiac catheterisation, fluorescent in situ hybridisation (FISH), and PCR genotyping",
   "assay_id": null,
   "variant": null,
-  "pending_id": "90e185ef",
-  "claim_text": "In infants with pulmonary atresia-ventricular septal defect (PA-VSD), major aortopulmonary collateral arteries (MAPCAs) are significantly more common in patients with chromosome 22q11 deletion than in non-deleted patients (p < 0.03), identified in 10 del22q patients versus 3 non-del22q patients (p < 0.001).",
-  "claim_type": "phenotype_association",
+  "pending_id": null,
+  "claim_text": "In a consecutive cohort of 94 infants (40 with pulmonary atresia-ventricular septal defect [PA-VSD] and 54 with tetralogy of Fallot), chromosome 22q11 deletion was significantly more frequent in PA-VSD (16/40, 40%) than in tetralogy of Fallot (9/54, 17%; p < 0.02), with 25 deleted patients overall.",
+  "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
-  "source_quote": "Major aortopulmonary collateral arteries was more common in patients with PA-VSD-del22q (p < 0.03). Such collaterals were identified in 13 patients: 10 del22q and three non-del22q (p < 0.001).",
-  "notes": "Full text unavailable, extracted from abstract. Cohort of 94 consecutive infants (40 PA-VSD, 54 TOF; 16 PA-VSD del22q). Strength capped at 3 (abstract-only). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0031834 (Aortopulmonary collateral arteries), MONDO:0008343 (pulmonary atresia with ventricular septal defect); context NCBITaxon:9606 (Homo sapiens), UBERON:0003512 (lung blood vessel); composite assay left ungrounded. Triple: MONDO:0018923 HAS_PHENOTYPE HP:0031834 (positive). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
+  "source_quote": "25 patients were del22q (16/40 (40%) PA-VSD v 9/54 (17%) tetralogy of Fallot; p < 0.02).",
+  "notes": "Full text unavailable, extracted from abstract. Consecutive cohort of 94 infants (54 TOF, 40 PA-VSD); 22q11 deletion confirmed by FISH or PCR genotyping. Strength capped at 3 (abstract-only). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008343 (pulmonary atresia with ventricular septal defect), HP:0001636 (Tetralogy of Fallot; normalizes to MONDO:0008542, kept as HP:0001636 Phenotype for repo consistency); context NCBITaxon:9606 (Homo sapiens), UBERON:0003512 (lung blood vessel); composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): comparative deletion frequency across two congenital heart disease groups (PA-VSD vs TOF). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
