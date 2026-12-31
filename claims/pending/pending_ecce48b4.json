@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:64976",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +35,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "iPSC-derived forebrain-like excitatory neuron",
+  "cell_type_id": "CL:0000679",
   "pending_id": "ecce48b4",
   "claim_text": "Human iPSC-derived excitatory neurons from patients with 22q11.2 deletion syndrome and schizophrenia (N=4 lines) show significantly reduced MRPL40 protein and mRNA expression compared with healthy control neurons (N=5 lines, p < 0.05).",
   "claim_type": "molecular_function",
@@ -33,5 +56,5 @@
   "source_quote": "As expected, MRPL40 was reduced at the protein (Fig. 3a) and at the mRNA (Fig. 3e) levels17.",
   "genotype": "22q11.2 3 Mb A-D hemizygous deletion",
   "assay": "western blot and quantitative PCR",
-  "notes": "Measured in day-21 Ngn2-induced neurons relative to beta-actin."
+  "notes": "Measured in day-21 Ngn2-induced neurons relative to beta-actin. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBIGene:64976, MONDO:0018923, MONDO:0005090; context NCBITaxon:9606, CL:0000679); claim-only (semantic_triple: null) as differential expression measurement in 22qSZ neurons."
 }

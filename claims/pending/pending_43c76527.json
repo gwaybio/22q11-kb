@@ -10,7 +10,38 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:64976",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4535",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4519",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4512",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7416",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6389",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +50,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "iPSC-derived forebrain-like excitatory neuron",
+  "cell_type_id": "CL:0000679",
   "pending_id": "43c76527",
   "claim_text": "In human iPSC-derived excitatory neurons carrying a CRISPR-engineered heterozygous loss-of-function mutation in MRPL40 (MRPL40+/mut), protein levels of mitochondrial DNA-encoded MT-ND1, cytochrome b, and COX1 are significantly reduced relative to isogenic controls (p < 0.05) without changes in their mRNA levels or in nuclear-encoded mitochondrial proteins VDAC and SDHA.",
   "claim_type": "molecular_function",
@@ -34,5 +72,5 @@
   "genotype": "MRPL40+/mut heterozygous exon 2 loss-of-function",
   "construct": "CRISPR-Cas9n MRPL40 exon 2 heterozygous mutation",
   "assay": "western blot and quantitative PCR",
-  "notes": "Isogenic control comparison at differentiation day 21; Western blot N=5-8 (MT-ND1 N=8, cytochrome b N=6, COX1 N=5, VDAC1 N=5, SDHA N=3); qPCR N=3."
+  "notes": "Isogenic control comparison at differentiation day 21; Western blot N=5-8 (MT-ND1 N=8, cytochrome b N=6, COX1 N=5, VDAC1 N=5, SDHA N=3); qPCR N=3. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBIGene:64976 MRPL40, NCBIGene:4535 MT-ND1, NCBIGene:4519 MT-CYB, NCBIGene:4512 MT-CO1, NCBIGene:7416 VDAC1, NCBIGene:6389 SDHA; context NCBITaxon:9606, CL:0000679); claim-only (semantic_triple: null) as multi-target perturbation expression profile."
 }

@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:64976",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0042775",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006119",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +35,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "iPSC-derived forebrain-like excitatory neuron",
+  "cell_type_id": "CL:0000679",
   "pending_id": "2d883294",
   "claim_text": "Human iPSC-derived excitatory neurons heterozygous for a loss-of-function mutation in MRPL40 (MRPL40+/mut) exhibit significantly reduced mitochondrial electron transport chain complex I (N=6) and complex IV (N=5) enzymatic activities relative to isogenic controls (p < 0.05), while complex II (N=6) and complex III (N=5) activities are unaffected.",
   "claim_type": "pathway_interaction",
@@ -34,5 +57,5 @@
   "genotype": "MRPL40+/mut heterozygous exon 2 loss-of-function",
   "construct": "CRISPR-Cas9n MRPL40 exon 2 heterozygous mutation",
   "assay": "mitochondrial OXPHOS complex enzymatic activity assay",
-  "notes": "Spectrophotometric cuvette assays on lysates from isogenic MRPL40+/mut vs control Ngn2-induced neurons."
+  "notes": "Spectrophotometric cuvette assays on lysates from isogenic MRPL40+/mut vs control Ngn2-induced neurons. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBIGene:64976 MRPL40, GO:0042775, GO:0006119; context NCBITaxon:9606, CL:0000679); claim-only (semantic_triple: null) as multi-complex perturbation enzymatic profile."
 }

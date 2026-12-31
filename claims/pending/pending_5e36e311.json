@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0042775",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006119",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +40,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "iPSC-derived forebrain-like excitatory neuron",
+  "cell_type_id": "CL:0000679",
   "pending_id": "5e36e311",
   "claim_text": "In human iPSC-derived excitatory neurons from patients with 22q11.2 deletion syndrome and schizophrenia (N=4 lines vs N=5 controls) at differentiation day 21, enzymatic activities of mitochondrial electron transport chain complexes I and IV are significantly reduced (p < 0.05), whereas complexes II, III, and V (ATP synthase) activities are unchanged.",
   "claim_type": "pathway_interaction",
@@ -33,5 +61,5 @@
   "source_quote": "Both complexes I and IV exhibited significantly reduced activity in 22qSZ neurons (Fig. 2b, c); however, complexes II, III, and V (ATP synthase) enzyme activity was unchanged (Fig. 2d, e and Fig. S2).",
   "genotype": "22q11.2 3 Mb A-D hemizygous deletion",
   "assay": "mitochondrial OXPHOS complex enzymatic activity assay",
-  "notes": "Spectrophotometric cuvette assays (complexes I-IV) and microplate assay (complex V) on freeze-thawed lysates of day-21 Ngn2-induced neurons."
+  "notes": "Spectrophotometric cuvette assays (complexes I-IV) and microplate assay (complex V) on freeze-thawed lysates of day-21 Ngn2-induced neurons. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, MONDO:0005090, GO:0042775, GO:0006119; context NCBITaxon:9606, CL:0000679); claim-only (semantic_triple: null) as multi-complex enzymatic profile with no Disease->Pathway edge."
 }

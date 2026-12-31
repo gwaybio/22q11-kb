@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006754",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +35,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "iPSC-derived forebrain-like excitatory neuron",
+  "cell_type_id": "CL:0000679",
   "pending_id": "67cec145",
   "claim_text": "Human iPSC-derived forebrain-like excitatory neurons from patients with 22q11.2 deletion syndrome and schizophrenia (22qSZ; N=4 lines) exhibit an approximately 50% reduction in intracellular ATP levels at differentiation day 21 compared with healthy control neurons (N=5 lines, p < 0.05).",
   "claim_type": "pathway_interaction",
@@ -33,5 +56,5 @@
   "source_quote": "We first examined ATP production, finding a roughly 50% reduction in the 22qSZ neurons (Fig. 2a).",
   "genotype": "22q11.2 3 Mb A-D hemizygous deletion",
   "assay": "ATP bioluminescence assay",
-  "notes": "Measured at differentiation day 21 in Ngn2-induced neurons from 4 22qSZ patient iPSC lines vs 5 healthy control iPSC lines."
+  "notes": "Measured at differentiation day 21 in Ngn2-induced neurons from 4 22qSZ patient iPSC lines vs 5 healthy control iPSC lines. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, MONDO:0005090, GO:0006754; context NCBITaxon:9606, CL:0000679); claim-only (semantic_triple: null) as no Disease->Pathway edge exists in edge_constraints.yaml."
 }

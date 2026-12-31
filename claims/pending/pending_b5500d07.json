@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7416",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6389",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +40,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "iPSC-derived forebrain-like excitatory neuron",
+  "cell_type_id": "CL:0000679",
   "pending_id": "b5500d07",
   "claim_text": "In human iPSC-derived excitatory neurons from patients with 22q11.2 deletion syndrome and schizophrenia (N=4 lines vs N=5 controls), expression of nuclear-encoded mitochondrial proteins VDAC (protein and mRNA) and SDHA (protein) as well as mitochondrial DNA copy number are unaltered, indicating no gross reduction in mitochondrial mass or mtDNA.",
   "claim_type": "molecular_function",
@@ -33,5 +61,5 @@
   "source_quote": "Importantly, neither protein (Fig. 3a) nor mRNA (Fig. 3e) levels of the nuclear encoded voltage-dependent anion channel (VDAC) were altered in neurons from the 22qSZ group. The nuclear encoded complex II protein SDHA was also unaltered (Fig. 3b), as was the mtDNA copy number (Fig. 3f).",
   "genotype": "22q11.2 3 Mb A-D hemizygous deletion",
   "assay": "western blot, quantitative PCR, and mtDNA copy number qPCR",
-  "notes": "Measured at differentiation day 21; supports normal mitochondrial mass and mtDNA abundance in 22qSZ neurons."
+  "notes": "Measured at differentiation day 21; supports normal mitochondrial mass and mtDNA abundance in 22qSZ neurons. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (NCBIGene:7416 VDAC1, NCBIGene:6389 SDHA, MONDO:0018923, MONDO:0005090; context NCBITaxon:9606, CL:0000679); claim-only (semantic_triple: null) per DESIGN.md A7 (null finding across multiple targets)."
 }

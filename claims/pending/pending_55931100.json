@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +30,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "iPSC-derived forebrain-like excitatory neuron",
+  "cell_type_id": "CL:0000679",
   "pending_id": "55931100",
   "claim_text": "In human iPSC-derived excitatory neurons co-cultured with rat astrocytes for 5 weeks, 22q11.2 deletion syndrome with schizophrenia (22qSZ) neurons show a significant difference in action potential cutoff frequency compared with healthy control neurons, whereas resting membrane potential, input resistance, action potential half-width, and maximal steady-state firing frequency are unchanged.",
   "claim_type": "model_validation",
@@ -33,5 +51,6 @@
   "source_quote": "Multiple parameters that could be indicative of neuronal maturational state were unchanged between the 22qSZ and controls, including resting membrane potential (Rm), input resistance, action potential half-width and max steady-state firing frequency (Table S1). On the other hand, measures of parameters thought to test bioenergetics, such as cutoff frequency, show significant difference in 22qSZ versus controls.",
   "genotype": "22q11.2 3 Mb A-D hemizygous deletion",
   "assay": "whole-cell patch-clamp electrophysiology",
-  "notes": "Data from 7-10 cells per line recorded after 5 weeks in vitro on rat astrocytes in Brainphys media."
+  "assay_id": "OBI:0002178",
+  "notes": "Data from 7-10 cells per line recorded after 5 weeks in vitro on rat astrocytes in Brainphys media. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, MONDO:0005090; context NCBITaxon:9606, CL:0000679, OBI:0002178); claim-only (semantic_triple: null) as multi-parameter electrophysiological characterization of patient-derived iPSC neurons."
 }
