@@ -670,3 +670,4 @@
 | Luftman 2009 | 19159614 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Proux-Gillardeaux 2005 | 15851685 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Goldenberg 2012 | 22170773 | 8 | 2026-12-30 | pending_6f59c8c1, pending_e3f3b6ac, pending_dfd0d219, pending_8bffaeda, pending_7a0551a5, pending_a12c1ff3, pending_4be079fe, pending_50fe0b84 |
+| Bearden 2005 | 15846854 | 10 | 2026-12-30 | pending_701256bc, pending_48bb4981, pending_283048aa, pending_4fa1d0be, pending_28e4c6fd, pending_7861a76a, pending_2d13ea2d, pending_f2459af6, pending_06477291, pending_6b330603 |
