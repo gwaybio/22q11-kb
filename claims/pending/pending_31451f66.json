@@ -17,19 +17,36 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004408",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "University of Pennsylvania Smell Identification Test",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "notes": "Full text unavailable, extracted from abstract (PMC2753868 XML restricted by publisher; PMC HTML gated by reCAPTCHA). Posthoc error analysis of UPSIT odor identification in children with 22q11.2 deletion syndrome (n = 39, ages 5.3 to 14.8 years)."
+  "notes": "Full text unavailable, extracted from abstract (PMC2753868 XML restricted by publisher; PMC HTML gated by reCAPTCHA). Posthoc error analysis of UPSIT odor identification in children with 22q11.2 deletion syndrome (n = 39, ages 5.3 to 14.8 years). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0004408 (Abnormality of the sense of smell); context NCBITaxon:9606 (Homo sapiens); UPSIT assay left ungrounded (no OBI ID). Claim-only (semantic_triple: null per DESIGN.md A7: posthoc error analysis of specific odor categories—fumes and smoke—with no specific HPO term; RTX-KG2 triple check N/A)."
 }

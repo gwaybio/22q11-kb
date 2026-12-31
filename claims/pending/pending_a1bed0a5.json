@@ -15,21 +15,45 @@
   "source_tier": "primary",
   "source_quote": "Substantially more children with 22q11 deletion syndrome (68%) as compared with neurotypical control subjects (13%) had University of Pennsylvania Smell Identification Test scores > or = 2 SDs below the standardization sample mean.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of the sense of smell",
+    "object_id": "HP:0004408",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004408",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "University of Pennsylvania Smell Identification Test",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
-  "notes": "Full text unavailable, extracted from abstract (PMC2753868 XML restricted by publisher; PMC HTML gated by reCAPTCHA). Cohort: 62 children aged 5.3 to 14.8 years (39 with 22q11.2 deletion syndrome and 23 neurotypical control siblings)."
+  "notes": "Full text unavailable, extracted from abstract (PMC2753868 XML restricted by publisher; PMC HTML gated by reCAPTCHA). Cohort: 62 children aged 5.3 to 14.8 years (39 with 22q11.2 deletion syndrome and 23 neurotypical control siblings). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0004408 (Abnormality of the sense of smell); context NCBITaxon:9606 (Homo sapiens); UPSIT assay left ungrounded (no OBI ID). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
