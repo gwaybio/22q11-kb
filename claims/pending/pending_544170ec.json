@@ -7,7 +7,28 @@
   "source_year": 2007,
   "source_date": "2007-09-19",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12846",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:18243",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0014046",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:2178542",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +59,8 @@
   "knowledge_level": "statistical_association",
   "tissue": "prefrontal cortex",
   "source_quote": "Peak dopamine concentrations in response to stimulation at different frequencies ( Fig. 2 c , d ) were also different between genotypes in the prefrontal cortex, so that COMT KO mice showed again slightly higher stimulated dopamine release ( Fig. 2 d ), which was significant at low (20–30 Hz), but not at the high (50 and 60 Hz) frequencies of stimulations ( F (1) = 12.08; p < 0.001).",
-  "notes": "Frequency-dependent peak dopamine overflow in prefrontal cortex (20-60 Hz, 2 s MFB stimulation; n = 7 male mice per group; Fig. 2d)."
+  "notes": "Frequency-dependent peak dopamine overflow in prefrontal cortex (20-60 Hz, 2 s MFB stimulation; n = 7 male mice per group; Fig. 2d). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090) and MGI (MGI:2178542 Comt<tm1Kara>); RTX-KG2 check N/A. Claim-only (semantic_triple: null per DESIGN.md A7): frequency-dependent evoked dopamine release profile (higher at 20-30 Hz, unchanged at 50-60 Hz).",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:2178542",
+  "tissue_id": "UBERON:0000451"
 }
