@@ -8,7 +8,18 @@
   "source_date": "2016-03-09",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,12 +32,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "evidence_type": "ECO:0000180",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "assay": "SNP microarray (Illumina 300K HumanCytoSNP-12 BeadChip or Affymetrix CytoScan 750K) and interphase FISH (RP5-882J5 PAC clone probe)",
   "pending_id": "ab02c90c",
   "claim_type": "clinical_outcome",
@@ -34,5 +52,5 @@
   "knowledge_level": "observation",
   "claim_text": "SNP microarray provided an incremental diagnostic yield of approximately 2% above targeted RP5-882J5 FISH for specific 22q11.2 copy number variants by detecting two small atypical CNVs outside the FISH probe hybridization region.",
   "source_quote": "In fact, it was unexpected from FISH to identify small atypical deletions outside the region of hybridization in two cases (database numbers 48 and 191), which were identified by microarray. Thus, microarray contributed actual improvement by ~2% above FISH for specific 22q11.2 deletions.",
-  "notes": "DBN 48 had a 0.38 Mb deletion (chr22:19405537-19792353) and DBN 191 had a 0.18 Mb duplication (chr22:18844632-19033532); both were <=0.5 Mb and outside the RP5-882J5 PAC clone FISH probe hybridization interval."
+  "notes": "DBN 48 had a 0.38 Mb deletion (chr22:19405537-19792353) and DBN 191 had a 0.18 Mb duplication (chr22:18844632-19033532); both were <=0.5 Mb and outside the RP5-882J5 PAC clone FISH probe hybridization interval. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, MONDO:0012020, NCBITaxon:9606, UBERON:0000178). Claim-only (semantic_triple: null): incremental diagnostic yield comparison."
 }

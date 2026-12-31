@@ -8,7 +8,13 @@
   "source_date": "2016-03-09",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,12 +27,19 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "evidence_type": "ECO:0000180",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "assay": "SNP microarray (Illumina 300K HumanCytoSNP-12 BeadChip or Affymetrix CytoScan 750K) and interphase FISH (RP5-882J5 PAC clone probe)",
   "pending_id": "f65c40d7",
   "claim_type": "clinical_outcome",
@@ -34,5 +47,5 @@
   "knowledge_level": "observation",
   "claim_text": "Among 101 FISH-negative or noninformative patients with clinically suspected 22q11.2 microdeletion syndrome, SNP microarray identified alternative chromosomal abnormalities in 6 cases (5.9%).",
   "source_quote": "This SNP microarray study identified 6 cases of chromosomal abnormalities (Table 1). Clinical feature in brief is presented in Table 7 (Figure 1).",
-  "notes": "The 6 chromosomal abnormalities (Tables 1 and 7) were trisomy 18 (n=1), trisomy 21 (n=1), mosaic triploidy (n=2, confirmed by FISH), partial 18q monosomy (n=1), and partial 11q trisomy (n=1)."
+  "notes": "The 6 chromosomal abnormalities (Tables 1 and 7) were trisomy 18 (n=1), trisomy 21 (n=1), mosaic triploidy (n=2, confirmed by FISH), partial 18q monosomy (n=1), and partial 11q trisomy (n=1). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO:0018923, NCBITaxon:9606, UBERON:0000178). Claim-only (semantic_triple: null): diagnostic yield / clinical outcome observation."
 }
