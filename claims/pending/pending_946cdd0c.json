@@ -13,12 +13,40 @@
   "source_date": "2013-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "SSD was broadly defined to include SCID-I schizophrenia, schizoaffective disorder, or psychotic disorder NOS, and SIPS schizotypal personality disorder or clinical high-risk (CHR) syndromes.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005485",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005487",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "SSD was broadly defined to include SCID-I schizophrenia, schizoaffective disorder, or psychotic disorder NOS, and SIPS schizotypal personality disorder or clinical high-risk (CHR) syndromes. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0000709 (Psychosis, positive; chosen over narrow HP:0100753 Schizophrenia because cases were schizoaffective disorder n=3 and CHR prodromal psychosis n=7). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis), MONDO:0005485 (psychotic disorder), MONDO:0005487 (schizoaffective disorder), NCBITaxon:9606 (Homo sapiens).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Psychosis",
+    "object_id": "HP:0000709",
+    "result_polarity": "positive"
+  },
   "source_quote": "Of 31 participants, 32% (n = 10) met criteria for an SSD, which includes those who met criteria for schizoaffective disorder and CHR syndromes.",
   "bel_notation": null,
   "curation_history": [
@@ -26,12 +54,17 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
