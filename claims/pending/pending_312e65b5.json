@@ -13,8 +13,14 @@
   "source_date": "2007-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Evidence strength 2 because primate FISH results are reported as data not shown. Tested three nonhuman hominoid species: Pongo pygmaeus, Gorilla gorilla (CRL 1854), and Pan paniscus.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Evidence strength 2 because primate FISH results are reported as data not shown. Tested three nonhuman hominoid species: Pongo pygmaeus, Gorilla gorilla (CRL 1854), and Pan paniscus. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome, project anchor for 22q11.2-associated HSAT I repeat), OBI:0003094 (fluorescence in situ hybridization assay); organism_id left null (multi-species nonhuman hominoid panel); cell_type_id left null (lymphoblastoid cell line lacks an exact CL term). Claim-only (semantic_triple: null per DESIGN.md A7): negative comparative FISH hybridization of non-coding HSAT I repeat on nonhuman hominoid Y chromosomes; RTX-KG2 triple check N/A.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,6 +32,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -42,6 +53,6 @@
   "genotype_id": null,
   "construct": null,
   "assay": "metaphase fluorescence in situ hybridization (FISH)",
-  "assay_id": null,
+  "assay_id": "OBI:0003094",
   "variant": null
 }
