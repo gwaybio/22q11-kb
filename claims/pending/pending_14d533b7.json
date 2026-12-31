@@ -8,7 +8,13 @@
   "source_date": "2007-10-24",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:34725",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +25,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "rat",
+  "organism_id": "NCBITaxon:10116",
   "tissue": "medial prefrontal cortex",
+  "tissue_id": "UBERON:4450000",
   "assay": "extracellular single-unit electrophysiology in freely moving rats",
   "pending_id": "14d533b7",
   "claim_text": "Systemic administration of the use-dependent NMDA receptor antagonist MK801 (dizocilpine maleate, 0.1 mg/kg, i.p.) increases the spontaneous firing rate of 86% of putative regular-spiking (RS) pyramidal neurons recorded in the medial prefrontal cortex of awake, freely moving rats (n = 229 RS units across 16 sessions in 13 rats).",
@@ -32,6 +45,7 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
   "cell_type": "regular-spiking pyramidal neuron",
+  "cell_type_id": "CL:0000598",
   "source_quote": "FS neurons primarily displayed an inhibitory response whereas the majority of RS neurons had a profound excitatory response to MK801. As shown in Figure 2 C, ∼69% of FS neurons decreased their firing rate whereas 86% of RS, recorded during the same sessions, increased their firing rate after MK801.",
-  "notes": "Fig. 2C; split from FS interneuron claim per cell-type context separation. Pooled from 13 freely moving rats (16 sessions; 10 rats vehicle-pretreated, 6 rats no pretreatment, p > 0.05). Spike waveforms remained stable after MK801 administration (Fig. 1D)."
+  "notes": "Fig. 2C; split from FS interneuron claim per cell-type context separation. Pooled from 13 freely moving rats (16 sessions; 10 rats vehicle-pretreated, 6 rats no pretreatment, p > 0.05). Spike waveforms remained stable after MK801 administration (Fig. 1D). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground). Claim-only (semantic_triple: null per DESIGN.md A7): physiological firing-rate response in a cell type has no valid Drug->CellType/firing-rate predicate in edge_constraints.yaml. Entities: CHEBI:34725 (dizocilpine / MK801); context: NCBITaxon:10116 (Rattus norvegicus), UBERON:4450000 (medial prefrontal cortex), CL:0000598 (pyramidal neuron); assay_id left null. RTX-KG2 N/A (claim-only)."
 }
