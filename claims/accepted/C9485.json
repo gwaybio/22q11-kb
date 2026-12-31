@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "c4c7f66f",
+  "claim_id": "C9485",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "In embryonic day 13.5 LgDel mice, the deficit in S-phase (Tbr2+/BrdU+) cortical basal progenitor frequency is regionally selective, with a significant 32% reduction in medial cortex (P = 0.045, n = 5), a nonsignificant 20% reduction in lateral cortex, and normal frequency in dorsal cortex.",
+  "claim_text": "At postnatal day 5, LgDel mice exhibit a 20% decrease in Cux1+ layer 2-4 projection neuron frequency in the medial cerebral cortex compared to wild-type littermates (t test, P = 0.02, n = 5 per genotype), whereas Tbr1+ layer 5/6 projection neuron frequency is unchanged across all cortical locations.",
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
@@ -12,7 +12,7 @@
   "source_year": 2009,
   "source_date": "2009-09-22",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
@@ -21,7 +21,7 @@
     },
     {
       "label": "Phenotype",
-      "identifier": "MP:0020394",
+      "identifier": "MP:0009974",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -31,11 +31,16 @@
     },
     {
       "label": "Gene",
-      "identifier": "NCBIGene:13813",
+      "identifier": "NCBIGene:13047",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21375",
       "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "Regional sampling across dorsal, medial, and lateral cortical probes (Fig. 1F Middle). Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (taxon NCBITaxon:10090) and EBI OLS4 (MP/CL/UBERON/OBI); RTX-KG2 TRAPI helper module unavailable in local env.",
+  "notes": "Fig. 4D also reports significant Cux1+ decreases at dorsomedial, medial, and mediolateral locations (*, P <= 0.05). Grounded 2026-12-30 via SRI Name Resolver & Node Normalizer (taxon NCBITaxon:10090) and EBI OLS4 (MP/CL/UBERON/OBI); RTX-KG2 TRAPI helper module unavailable in local env.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -43,12 +48,12 @@
     "subject": "22q11.2 deletion syndrome",
     "subject_id": "MONDO:0018923",
     "predicate": "HAS_PHENOTYPE",
-    "object": "decreased neuronal precursor proliferation",
-    "object_id": "MP:0020394",
+    "object": "decreased cerebral cortex pyramidal cell number",
+    "object_id": "MP:0009974",
     "result_polarity": "positive"
   },
   "bel_notation": null,
-  "source_quote": "When systematically sampled at dorsal, medial, and lateral cortical locations, LgDel S-phase basal progenitor frequency was diminished by 32% in medial cortex ( n = 5; t test, P = 0.045) ( Fig. 1 F Middle ), 20% laterally (nonsignificant), and similar to normal dorsally.",
+  "source_quote": "There was a 20% decrease in the frequency of neurons labeled for Cux1, a layer 2\u20134 selective marker ( 23 ), in the medial LgDel cortex ( n = 5 per genotype; t test, P = 0.02) ( Fig. 4 D ). In contrast, the frequency of neurons labeled for Tbr1, a layer 5/6 selective marker ( 24 ), is unchanged ( Fig. 4 D ).",
   "curation_history": [
     {
       "event": "extracted",
@@ -59,6 +64,11 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -67,14 +77,14 @@
   "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type": "basal progenitor",
-  "cell_type_id": "CL:0011020",
-  "tissue": "embryonic day 13.5 medial cerebral cortex subventricular zone",
-  "tissue_id": "UBERON:0014940",
+  "cell_type": "layer 2-4 projection neuron",
+  "cell_type_id": "CL:0020139",
+  "tissue": "postnatal day 5 medial cerebral cortex",
+  "tissue_id": "UBERON:0000956",
   "genotype": "LgDel (hemizygous deletion from Idd to Hira on C57BL/6J)",
   "genotype_id": "MGI:3702642",
   "construct": null,
-  "assay": "dual 90-min BrdU/Tbr2 immunofluorescence confocal cell counting",
+  "assay": "Cux1/NeuN and Tbr1/NeuN immunofluorescence confocal cell counting",
   "assay_id": null,
   "variant": null
 }
