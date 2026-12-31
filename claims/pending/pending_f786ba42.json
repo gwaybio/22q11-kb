@@ -11,17 +11,39 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005618",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "f786ba42",
@@ -31,5 +53,5 @@
   "knowledge_level": "observation",
   "assay": "Behavior Assessment System for Children, 2nd edition (BASC-2) and Spence Children's Anxiety Scale (SCAS) Parent Rating Scales",
   "source_quote": "Based on qualitative report from parents, 19% of the 22q11.2DS group had a prior diagnosis of an anxiety disorder from a medical or mental health professional. A far greater percentage (58%; n=46) of the children with 22q11.2DS had elevated (t-score > 60) BASC-2 or SCAS anxiety scores.",
-  "notes": "Demonstrates under-identification of anxiety disorders in children with 22q11.2DS (ages 7-15 years, n=78)."
+  "notes": "Demonstrates under-identification of anxiety disorders in children with 22q11.2DS (ages 7-15 years, n=78). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000739 (Anxiety), MONDO:0005618 (anxiety disorder); context NCBITaxon:9606 (Homo sapiens), composite BASC-2/SCAS assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): clinical observation comparing elevated screening rate vs prior clinical diagnosis rate; RTX-KG2 check N/A."
 }

@@ -9,19 +9,43 @@
   "source_date": "2012-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Anxiety",
+    "object_id": "HP:0000739",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "ed81861c",
@@ -31,5 +55,5 @@
   "knowledge_level": "statistical_association",
   "assay": "Behavior Assessment System for Children, 2nd edition (BASC-2) Parent Rating Scales",
   "source_quote": "Mean BASC-2 anxiety scores were significantly higher in the children with 22q11.2DS compared to TD children by 7.3 points, 55.6 +12.5 vs. 48.3 +10 (p=0.003). BASC-2 anxiety scores were in the average range for both groups, although a significantly greater portion of children with 22q11.2DS (29 of 78; 37%) had elevated (>60) BASC-2 anxiety scores compared to typical children (5 of 36; 14%; p=0.01).",
-  "notes": "Cross-sectional clinical cohort (FISH-confirmed 22q11.2DS, n=78; age-, gender-, and SES-matched TD controls, n=36). Note: paper uses '+' for '+/-' in PMC XML text."
+  "notes": "Cross-sectional clinical cohort (FISH-confirmed 22q11.2DS, n=78; age-, gender-, and SES-matched TD controls, n=36). Note: paper uses '+' for '+/-' in PMC XML text. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0000739 (Anxiety); context NCBITaxon:9606 (Homo sapiens), BASC-2 assay left ungrounded; RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

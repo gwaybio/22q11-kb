@@ -11,17 +11,39 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "1ebb1dc2",
@@ -31,5 +53,5 @@
   "knowledge_level": "statistical_association",
   "assay": "Behavior Assessment System for Children, 2nd edition (BASC-2) and Wechsler Intelligence Scale for Children, 4th edition (WISC-IV)",
   "source_quote": "There was no relationship between BASC-2 anxiety and FSIQ in the 22q11.2DS group (r=0.06, p=0.62).",
-  "notes": "Null/negative finding in n=78 children with 22q11.2DS (mean FSIQ 76.0 +/- 12.9)."
+  "notes": "Null/negative finding in n=78 children with 22q11.2DS (mean FSIQ 76.0 +/- 12.9). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000739 (Anxiety), HP:0100543 (Cognitive impairment); context NCBITaxon:9606 (Homo sapiens), composite BASC-2/WISC-IV assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): null within-cohort statistical correlation between anxiety scores and FSIQ; RTX-KG2 check N/A."
 }

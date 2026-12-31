@@ -11,17 +11,49 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0001247",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0001942",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0001098",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000708",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "7c62ff25",
@@ -31,5 +63,5 @@
   "knowledge_level": "statistical_association",
   "assay": "Spence Children's Anxiety Scale (SCAS) and Adaptive Behavior Assessment System, 2nd edition (ABAS-II)",
   "source_quote": "Separation anxiety (r=−0.32, p=0.07) trended towards significance. Social phobia (r=0.006, p=0.97) and generalized anxiety disorder (r=−0.05, p=0.78) were not related to ABAS-II GAC.",
-  "notes": "Analysis 2 prospective subgroup (n=33 children with 22q11.2DS); null/negative findings for social phobia and generalized anxiety disorder subscales vs. ABAS-II GAC."
+  "notes": "Analysis 2 prospective subgroup (n=33 children with 22q11.2DS); null/negative findings for social phobia and generalized anxiety disorder subscales vs. ABAS-II GAC. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0001247 (social phobia), MONDO:0001942 (generalized anxiety disorder), MONDO:0001098 (separation anxiety disorder), HP:0000708 (Atypical behavior); context NCBITaxon:9606 (Homo sapiens), composite SCAS/ABAS-II assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): null within-cohort statistical correlations between anxiety subscales and adaptive functioning; RTX-KG2 check N/A."
 }
