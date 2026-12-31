@@ -8,7 +8,18 @@
   "source_date": "2001-11-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q9Z2P6",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:116500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +31,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "4f0a48c4",
@@ -32,5 +48,7 @@
   "organism": "rat",
   "tissue": "cerebral synaptosomes",
   "assay": "sucrose density gradient centrifugation and immunoblotting",
-  "notes": "Purity verified with LDH (cytosol) and Na+/K+-ATPase (plasma membrane) markers. Independently confirmed by anti-synaptotagmin-1 affinity purification of synaptic vesicles, which contained SNAP-29, VAMP-2, syntaxin-1, and SNAP-25 without Golgi (syntaxin-6), endosome (transferrin), or plasma membrane (Na+/K+-ATPase) markers (Fig. 1B)."
+  "notes": "Purity verified with LDH (cytosol) and Na+/K+-ATPase (plasma membrane) markers. Independently confirmed by anti-synaptotagmin-1 affinity purification of synaptic vesicles, which contained SNAP-29, VAMP-2, syntaxin-1, and SNAP-25 without Golgi (syntaxin-6), endosome (transferrin), or plasma membrane (Na+/K+-ATPase) markers (Fig. 1B). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground), UniProtKB, OLS4, and Cellosaurus. Entities: UniProtKB:Q9Z2P6 / NCBIGene:116500 (rat Snap29); context NCBITaxon:10116 (Rattus norvegicus), UBERON:0000955 (brain; synaptosome subcellular fraction); compound assay left ungrounded. Claim-only (semantic_triple: null, DESIGN.md A7: subcellular localization observation; no LOCALIZED_TO predicate in edge_constraints.yaml). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:10116",
+  "tissue_id": "UBERON:0000955"
 }

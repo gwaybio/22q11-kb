@@ -8,7 +8,23 @@
   "source_date": "2001-11-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O95721",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007268",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "88df6b12",
@@ -33,5 +54,6 @@
   "cell_type": "superior cervical ganglion neuron",
   "construct": "full-length recombinant SNAP-29 (170 μM) and heat-denatured SNAP-29",
   "assay": "intracellular electrophysiological recording (EPSP)",
-  "notes": "Contrasted with SNAP-25 C-terminal peptide (aa 194-206, 2.5 mM), which inhibited EPSPs rapidly (5-10 min latency) even at 0.01 Hz (13 ± 6.3% at 30 min, n = 5), showing SNAP-29 acts via activity-dependent SNARE recycling rather than blocking SNARE assembly."
+  "notes": "Contrasted with SNAP-25 C-terminal peptide (aa 194-206, 2.5 mM), which inhibited EPSPs rapidly (5-10 min latency) even at 0.01 Hz (13 ± 6.3% at 30 min, n = 5), showing SNAP-29 acts via activity-dependent SNARE recycling rather than blocking SNARE assembly. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground), UniProtKB, OLS4, and Cellosaurus. Entities: UniProtKB:O95721 / NCBIGene:9342 (SNAP29), GO:0007268 (chemical synaptic transmission); context NCBITaxon:10116 (Rattus norvegicus); cell_type_id left null (CL lacks generic SCG neuron term). Claim-only (semantic_triple: null, DESIGN.md A7: low-frequency 0.02 Hz and heat-denatured negative control showing activity-dependence). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:10116"
 }

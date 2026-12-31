@@ -8,11 +8,34 @@
   "source_date": "2001-11-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O95721",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007268",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "SNAP-29",
+    "subject_id": "UniProtKB:O95721",
+    "predicate": "INHIBITS",
+    "object": "chemical synaptic transmission",
+    "object_id": "GO:0007268",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "7cf2a08f",
@@ -33,5 +61,6 @@
   "cell_type": "superior cervical ganglion neuron",
   "construct": "full-length recombinant SNAP-29 (170 μM)",
   "assay": "intracellular electrophysiological recording (EPSP)",
-  "notes": "Cultured SCG neurons from 7-day-old postnatal rats. At 0.05 Hz stimulation, SNAP-29 caused a smaller reversible decrease with maximum reduction of 29 ± 6.6% (n = 6) at 45-60 min after a 15-20 min latency (Fig. 6A, C)."
+  "notes": "Cultured SCG neurons from 7-day-old postnatal rats. At 0.05 Hz stimulation, SNAP-29 caused a smaller reversible decrease with maximum reduction of 29 ± 6.6% (n = 6) at 45-60 min after a 15-20 min latency (Fig. 6A, C). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground), UniProtKB, OLS4, and Cellosaurus. Triple: UniProtKB:O95721 (SNAP-29) INHIBITS GO:0007268 (chemical synaptic transmission); additional entity NCBIGene:9342 (SNAP29); context NCBITaxon:10116 (Rattus norvegicus); cell_type_id left null (CL only has neurotransmitter-subtype-specific SCG neuron terms). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:10116"
 }

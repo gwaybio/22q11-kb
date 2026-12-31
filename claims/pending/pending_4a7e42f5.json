@@ -8,7 +8,33 @@
   "source_date": "2001-11-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P54920",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8775",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O95721",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007268",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +46,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "4a7e42f5",
@@ -33,5 +64,6 @@
   "cell_type": "superior cervical ganglion neuron",
   "construct": "recombinant SNAP-29 (170 μM) and recombinant α-SNAP (68 μM)",
   "assay": "intracellular electrophysiological recording (EPSP)",
-  "notes": "Lower concentration of α-SNAP (43 μM) did not reverse inhibition (36 ± 5.0%, n = 4 at 50 min, 0.2 Hz vs 34 ± 13% for SNAP-29 alone); 68 μM α-SNAP alone was tested at 0.05 Hz (n = 7)."
+  "notes": "Lower concentration of α-SNAP (43 μM) did not reverse inhibition (36 ± 5.0%, n = 4 at 50 min, 0.2 Hz vs 34 ± 13% for SNAP-29 alone); 68 μM α-SNAP alone was tested at 0.05 Hz (n = 7). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground), UniProtKB, OLS4, and Cellosaurus. Entities: UniProtKB:P54920 / NCBIGene:8775 (alpha-SNAP/NAPA), UniProtKB:O95721 / NCBIGene:9342 (SNAP29), GO:0007268 (chemical synaptic transmission); context NCBITaxon:10116 (Rattus norvegicus); cell_type_id left null (CL lacks generic SCG neuron term). Claim-only (semantic_triple: null, DESIGN.md A7: three-way coinjection rescue/reversal of SNAP-29-mediated synaptic inhibition by alpha-SNAP, with alpha-SNAP alone showing no effect). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:10116"
 }

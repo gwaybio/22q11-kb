@@ -8,7 +8,33 @@
   "source_date": "2001-11-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O95721",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q16623",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6804",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0063",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +46,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "23ce1ff3",
@@ -33,5 +64,7 @@
   "cell_line": "HEK293 T",
   "construct": "His-tagged SNAP-29 and syntaxin-1A cDNAs",
   "assay": "co-immunoprecipitation and immunoblotting",
-  "notes": "Normal rabbit IgG used as negative control (Fig. 3A)."
+  "notes": "Normal rabbit IgG used as negative control (Fig. 3A). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground), UniProtKB, OLS4, and Cellosaurus. Entities: UniProtKB:O95721 / NCBIGene:9342 (SNAP29), UniProtKB:Q16623 / NCBIGene:6804 (STX1A), CVCL_0063 (HEK293T); context NCBITaxon:9606 (Homo sapiens), CVCL_0063 (HEK293T); compound assay left ungrounded. Claim-only (semantic_triple: null, DESIGN.md A7: co-immunoprecipitation physical interaction; no Protein-Protein binding predicate in edge_constraints.yaml). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_0063"
 }
