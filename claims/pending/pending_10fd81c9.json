@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:176233",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:180781",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +32,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-31",
+      "agent": "grounder"
     }
   ],
   "pending_id": "10fd81c9",
@@ -35,5 +51,10 @@
   "genotype": "snap-29(RNAi)",
   "construct": "YP170-GFP",
   "assay": "confocal fluorescence microscopy in living animals; feeding RNAi",
-  "notes": "In wild-type animals YP170-GFP is secreted basolaterally from the intestine and taken up by oocytes."
+  "notes": "In wild-type animals YP170-GFP is secreted basolaterally from the intestine and taken up by oocytes. Grounded 2026-12-31 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:6239) and NCBI Gene: NCBIGene:176233 (snap-29), NCBIGene:180781 (vit-2, encoding YP170); context NCBITaxon:6239, CL:0002563 (intestinal epithelial cell), UBERON:0000160 (intestine), genotype_id/assay_id null (RNAi/compound assay). Claim-only (semantic_triple: null per DESIGN.md A7: RNAi perturbation of protein secretion).",
+  "organism_id": "NCBITaxon:6239",
+  "cell_type_id": "CL:0002563",
+  "tissue_id": "UBERON:0000160",
+  "genotype_id": null,
+  "assay_id": null
 }

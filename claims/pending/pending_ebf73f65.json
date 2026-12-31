@@ -10,7 +10,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:176233",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +27,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-31",
+      "agent": "grounder"
     }
   ],
   "pending_id": "ebf73f65",
@@ -35,5 +46,10 @@
   "genotype": "snap-29(RNAi)",
   "construct": null,
   "assay": "transmission electron microscopy; feeding RNAi",
-  "notes": "Authors note in Discussion that autophagy induction and abnormal mitochondrial morphology may be direct or indirect (e.g. starvation-mediated) consequences of SNAP-29 depletion."
+  "notes": "Authors note in Discussion that autophagy induction and abnormal mitochondrial morphology may be direct or indirect (e.g. starvation-mediated) consequences of SNAP-29 depletion. Grounded 2026-12-31 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:6239): NCBIGene:176233 (snap-29); context NCBITaxon:6239, CL:0002563 (intestinal epithelial cell), UBERON:0000160 (intestine), genotype_id/assay_id null (RNAi/compound assay). Claim-only (semantic_triple: null per DESIGN.md A7: ultrastructural autophagosome/mitochondrial morphology observation).",
+  "organism_id": "NCBITaxon:6239",
+  "cell_type_id": "CL:0002563",
+  "tissue_id": "UBERON:0000160",
+  "genotype_id": null,
+  "assay_id": null
 }
