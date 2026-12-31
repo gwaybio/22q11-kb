@@ -8,11 +8,29 @@
   "source_date": "2020-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001317",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebellum morphology",
+    "object_id": "HP:0001317",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +38,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -32,5 +55,8 @@
   "knowledge_level": "statistical_association",
   "tissue": "cerebellum",
   "source_quote": "We also found significant overall decreases of mean volume in 22q11.2DS compared with controls in frontal lobe (g = −0.47; 95% CI, −0.68 to −0.25, p < 0.001), temporal lobe (g = −0.84; 95% CI, −1.19 to −0.48, p < 0.001), parietal lobe (g = −0.73; 95% CI, −1.46 to 0.01, p = 0.053), cerebellum (g = −1.25; 95% CI, −1.56 to −0.95, p < 0.001) and hippocampus (g = −0.90; 95% CI, −1.10 to −0.70, p < 0.001).",
-  "notes": "Largest regional mean volume reduction in the meta-analysis (n=988 22q11.2DS, n=873 controls)."
+  "notes": "Largest regional mean volume reduction in the meta-analysis (n=988 22q11.2DS, n=873 controls). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO/HPO/UBERON/NCBITaxon/OBI); RTX-KG2 TRAPI unavailable. Used HP:0001317 (HP:0001321 normalizes to Disease MONDO:0008939).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0002037",
+  "assay_id": "OBI:0002985"
 }

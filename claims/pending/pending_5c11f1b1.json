@@ -8,7 +8,23 @@
   "source_date": "2020-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007333",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002119",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -32,5 +53,8 @@
   "knowledge_level": "statistical_association",
   "tissue": "brain",
   "source_quote": "Interestingly, we found that sex was associated with the magnitude of mean volume differences in frontal lobe (z = −2.38, p = 0.017) and lateral ventricles (z = 3.12, p = 0.013), with studies containing a greater proportion of females showing greater reductions in brain volumes (see Supplementary Fig. 2). In addition, IQ was associated with lateral ventricles mean volume. Studies with greater differences in IQ between 22q11.2DS and healthy controls showed larger increase of lateral ventricle volume for the 22q11.2DS group (z = 3.12, p = 0.002) (see Supplementary Fig. 3).",
-  "notes": "Exploratory univariate mixed-effects meta-regression without multiple-comparison correction; age was not associated with regional mean volume differences (all p > 0.05)."
+  "notes": "Exploratory univariate mixed-effects meta-regression without multiple-comparison correction; age was not associated with regional mean volume differences (all p > 0.05). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO/HPO/UBERON/NCBITaxon/OBI); RTX-KG2 TRAPI unavailable. Claim-only (semantic_triple: null per DESIGN.md A7: exploratory multi-object meta-regression).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000955",
+  "assay_id": "OBI:0002985"
 }

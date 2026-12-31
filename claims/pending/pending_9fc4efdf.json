@@ -8,7 +8,13 @@
   "source_date": "2020-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +26,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -32,5 +43,8 @@
   "knowledge_level": "statistical_association",
   "tissue": "lateral ventricle",
   "source_quote": "In the brain regions we examined, we found significantly increased variability in 22q11.2DS individuals compared with controls for the hippocampus (VR, 1.15; 95% CI, 1.01–1.31; p = 0.036) and lateral ventricles (VR, 1.56; 95% CI, 1.15–2.13; p = 0.004).",
-  "notes": "When controlling for mean volume via coefficient of variation ratio, lateral ventricle variability was not significantly elevated (CVR = 0.89, 95% CI 0.71-1.11, p = 0.304)."
+  "notes": "When controlling for mean volume via coefficient of variation ratio, lateral ventricle variability was not significantly elevated (CVR = 0.89, 95% CI 0.71-1.11, p = 0.304). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (MONDO/HPO/UBERON/NCBITaxon/OBI); RTX-KG2 TRAPI unavailable. Claim-only (semantic_triple: null per DESIGN.md A7: quantitative volumetric variability/VR metric).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0002285",
+  "assay_id": "OBI:0002985"
 }
