@@ -8,7 +8,28 @@
   "source_date": "2011-05-18",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:91179",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001684",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,9 +41,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "9d156a02",
   "claim_text": "A patient with a de novo typical 3-Mb 22q11.21 microdeletion and hemizygous SCARF2 c.854+1G>T mutation exhibited 22q11.2DS-typical ostium secundum atrial septal defect and transient neonatal hypocalcemia (7.8 mg/dl at day 2), without velopharyngeal insufficiency, thymic hypoplasia, or immunodeficiency.",
   "claim_type": "phenotype_association",
@@ -31,5 +58,5 @@
   "knowledge_level": "observation",
   "assay": "cardiac ultrasound scan and neonatal serum calcium measurement",
   "source_quote": "In addition to the ocular anomalies, she showed some typical clinical features of the 22q deletion phenotype such as ostium secundum atrial septal defect and transient neonatal hypocalcemia [McDonald-McGinn and Sullivan, 2011].",
-  "notes": "Single case report (n=1). Transient hypocalcemia (7.8 mg/dl) occurred on day 2 of life; cardiac ultrasound showed ostium secundum ASD. Velopharyngeal insufficiency, thymic hypoplasia, and immunodeficiency were absent."
+  "notes": "Single case report (n=1). Transient hypocalcemia (7.8 mg/dl) occurred on day 2 of life; cardiac ultrasound showed ostium secundum ASD. Velopharyngeal insufficiency, thymic hypoplasia, and immunodeficiency were absent. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4 HPO (MONDO:0018923 22q11.2 deletion syndrome, NCBIGene:91179 SCARF2 [NCBITaxon:9606], HP:0001684 Secundum atrial septal defect, HP:0002901 Hypocalcemia; NCBITaxon:9606). Claim-only (semantic_triple: null, DESIGN.md A7): multi-phenotype case report combining two present 22q11.2DS phenotypes and three absent findings. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

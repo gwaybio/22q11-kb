@@ -8,11 +8,34 @@
   "source_date": "2011-05-18",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:91179",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0010959",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "SCARF2",
+    "subject_id": "NCBIGene:91179",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "van den Ende-Gupta syndrome",
+    "object_id": "MONDO:0010959",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,9 +43,15 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "8612b6d1",
   "claim_text": "Compound heterozygosity for a de novo typical 3-Mb 22q11.21 microdeletion (LCR-A to LCR-D, hg18 chr22:17.08-19.89 Mb) and a maternally inherited hemizygous SCARF2 intron 4 splice-site mutation (c.854+1G>T) causes Van den Ende-Gupta syndrome by unmasking the recessive SCARF2 allele.",
   "claim_type": "genetic_association",
@@ -35,5 +64,5 @@
     "reference_sequence": "not stated"
   },
   "source_quote": "Subsequent sequencing of SCARF2 in our patient revealed indeed a maternally inherited splice site mutation in addition to the 22q11.2 microdeletion and hence absence of a functional SCARF2 gene.",
-  "notes": "First reported VDEGS patient due to compound heterozygosity for the common de novo 3-Mb 22q11.21 deletion (hg18 17.08-17.27 Mb to 19.83-19.89 Mb, LCR-A to LCR-D, >=39 genes) and hemizygous maternal SCARF2 c.854+1G>T (intron 4; father wild-type). Note: paper text refers to c.854+1G>T as a 'splice acceptor mutation' though +1G>T is a canonical splice donor position. Authors note Sanger sequencing alone can falsely suggest homozygosity and that recurrence risk drops from 25% to ~0.5% if the 22q11.2 deletion is de novo (~1% germline mosaicism risk)."
+  "notes": "First reported VDEGS patient due to compound heterozygosity for the common de novo 3-Mb 22q11.21 deletion (hg18 17.08-17.27 Mb to 19.83-19.89 Mb, LCR-A to LCR-D, >=39 genes) and hemizygous maternal SCARF2 c.854+1G>T (intron 4; father wild-type). Note: paper text refers to c.854+1G>T as a 'splice acceptor mutation' though +1G>T is a canonical splice donor position. Authors note Sanger sequencing alone can falsely suggest homozygosity and that recurrence risk drops from 25% to ~0.5% if the 22q11.2 deletion is de novo (~1% germline mosaicism risk). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (NCBIGene:91179 SCARF2 [NCBITaxon:9606], MONDO:0010959 van den Ende-Gupta syndrome, MONDO:0018923 22q11.2 deletion syndrome; NCBITaxon:9606). Variant c.854+1G>T not normalized (reference_sequence 'not stated'). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
