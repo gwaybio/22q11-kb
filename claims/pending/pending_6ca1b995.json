@@ -7,11 +7,39 @@
   "source_year": 2008,
   "source_date": "2008-01-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18509",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0015071",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0015072",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17877",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Pax7",
+    "subject_id": "NCBIGene:18509",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal skeletal muscle satellite cell morphology",
+    "object_id": "MP:0015071",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "bel_notation": null,
   "curation_history": [
@@ -19,6 +47,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +67,8 @@
   "tissue": "skeletal muscle",
   "genotype": "Pax7-/-",
   "assay": "FACS, real-time RT-PCR, and immunocytochemistry",
-  "notes": "Satellite cell proportions were 3.7% (-/-) vs 7.6% (+/-) in Fig. 4c; n = 3 animals per group, P = 1.7 x 10^-5 for Myf5 and P = 2.9 x 10^-5 for Pax7 in Fig. 4d."
+  "notes": "Satellite cell proportions were 3.7% (-/-) vs 7.6% (+/-) in Fig. 4c; n = 3 animals per group, P = 1.7 x 10^-5 for Myf5 and P = 2.9 x 10^-5 for Pax7 in Fig. 4d. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090) and EBI OLS4 (MP): Pax7=NCBIGene:18509, Myf5=NCBIGene:17877, MP:0015071 (abnormal skeletal muscle satellite cell morphology), MP:0015072 (abnormal skeletal muscle satellite cell physiology); context NCBITaxon:10090, CL:0000594 (skeletal muscle satellite cell), UBERON:0001134 (skeletal muscle tissue); genotype_id left null (exact MGI allele not specified in claim). Triple: NCBIGene:18509 GENE_ASSOCIATED_WITH_CONDITION MP:0015071. RTX-KG2 check unavailable locally (No module named literature.rtx_kg2).",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000594",
+  "tissue_id": "UBERON:0001134"
 }
