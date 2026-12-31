@@ -11,7 +11,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000736",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +38,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "c43d0fcd",
@@ -31,5 +52,6 @@
   "assay": "Continuous Performance Test Identical Pairs (CPT-IP d-Prime)",
   "claim_text": "Over a ~3.5-year longitudinal interval from late childhood to early adolescence, children with 22q11.2 deletion syndrome show significantly slower age-related gains in attention regulation (CPT-IP d-Prime) compared to healthy controls, with no significant group-by-time differences on other neurocognitive measures.",
   "source_quote": "Examining the follow-up univariate ANOVAs for the group x time point interaction revealed the groups to be significantly different on CPT IP d Prime, with the individuals in the 22q11DS group showing slower gains than those in the Control Group (Figure 1). There were no other group differences noted with respect to changes in neurocognitive functioning over time.",
-  "notes": "Neurocognitive MANCOVA controlling for age showed trend interaction F(5,120)=1.80, p=0.11; univariate CPT-IP d-Prime group x time F(1,120)=6.06, p=0.01 (Table 1). Extracted from PMC3783943 full text."
+  "notes": "Neurocognitive MANCOVA controlling for age showed trend interaction F(5,120)=1.80, p=0.11; univariate CPT-IP d-Prime group x time F(1,120)=6.06, p=0.01 (Table 1). Extracted from PMC3783943 full text. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (MONDO/HPO/NCBITaxon); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a longitudinal measured neurocognitive trajectory (CPT-IP d-Prime) with null group-by-time effects on other domains. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000736 (Short attention span), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }

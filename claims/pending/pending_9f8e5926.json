@@ -11,7 +11,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001328",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +38,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "9f8e5926",
@@ -31,5 +52,6 @@
   "assay": "Wechsler Individual Achievement Test-II/III (WIAT-II/III)",
   "claim_text": "Children and adolescents with 22q11.2 deletion syndrome score significantly lower than healthy controls on WIAT academic achievement measures (reading, mathematics, and spelling) at both baseline and ~3.5-year follow-up, with moderate effect sizes for spelling and large effect sizes for reading and mathematics.",
   "source_quote": "Likewise, the 22q11DS group scored significantly lower than controls on the achievement measures of the WIAT. Effect sizes remained the same as at T1, ranging from moderate (spelling) to large (reading and math).",
-  "notes": "T1 MANOVA F(3,66)=18.99, p<0.001; T2 MANOVA F(3,65)=19.32, p<0.001 (22q11DS n=41 vs controls n=28-29). Extracted from PMC3783943 full text."
+  "notes": "T1 MANOVA F(3,66)=18.99, p<0.001; T2 MANOVA F(3,65)=19.32, p<0.001 (22q11DS n=41 vs controls n=28-29). Extracted from PMC3783943 full text. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (MONDO/HPO/NCBITaxon); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a measured psychoeducational academic achievement outcome across three WIAT subtests. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001328 (Specific learning disability), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }

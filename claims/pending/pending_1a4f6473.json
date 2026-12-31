@@ -11,7 +11,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +38,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "1a4f6473",
@@ -31,5 +52,6 @@
   "assay": "Computerized Diagnostic Interview Schedule for Children, Version IV (CDISC-IV)",
   "claim_text": "Over a ~3.5-year longitudinal interval from late childhood to early adolescence, children with 22q11.2 deletion syndrome show a significantly greater increase in schizophrenia symptom count on the CDISC compared to healthy controls (t(43) = 2.0, p < 0.05).",
   "source_quote": "We also examined change in the number of schizophrenia symptoms on the CDISC from T1 to T2 and found a significantly increased symptom count in children with 22q11DS over time, compared to control subjects, t (43)= 2.0, p<.05.",
-  "notes": "Longitudinal change in CDISC schizophrenia symptoms from T1 to T2. Extracted from PMC3783943 full text."
+  "notes": "Longitudinal change in CDISC schizophrenia symptoms from T1 to T2. Extracted from PMC3783943 full text. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (MONDO/HPO/NCBITaxon); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a longitudinal measured clinical outcome (change in CDISC schizophrenia symptom count). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), HP:0100753 (Schizophrenia), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }

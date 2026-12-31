@@ -11,7 +11,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000708",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012433",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008114",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000722",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +48,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "529fa03b",
@@ -31,5 +62,6 @@
   "assay": "CBCL, SSRS, and CDISC-IV",
   "claim_text": "In children with 22q11.2 deletion syndrome, female sex, higher baseline CBCL Total Problems, and higher baseline SSRS Problem Behaviors significantly predict higher Obsessive-Compulsive Disorder (OCD) symptom counts ~3.5 years later in multivariable linear regression.",
   "source_quote": "When the individual predictors were examined, female gender, higher CBCL Total Problem Behaviors and higher SSRS Problem Behaviors at T1 were significant predictors of higher OCD symptoms at T2.",
-  "notes": "Single-cohort multivariable linear regression within 22q11DS group (bivariate r: female gender 0.38 p<0.05, CBCL Total 0.40 p<0.05, SSRS Problem Behaviors 0.57 p<0.001; note Table 3 reports negative beta -0.60* for SSRS Problem Behaviors likely reflecting suppression/sign discrepancy vs text). Extracted from PMC3783943 full text."
+  "notes": "Single-cohort multivariable linear regression within 22q11DS group (bivariate r: female gender 0.38 p<0.05, CBCL Total 0.40 p<0.05, SSRS Problem Behaviors 0.57 p<0.001; note Table 3 reports negative beta -0.60* for SSRS Problem Behaviors likely reflecting suppression/sign discrepancy vs text). Extracted from PMC3783943 full text. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (MONDO/HPO/NCBITaxon); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a within-cohort multivariable regression predictor of longitudinal OCD symptom counts. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000708 (Atypical behavior), HP:0012433 (Abnormal social behavior), MONDO:0008114 (obsessive-compulsive disorder), HP:0000722 (Compulsive behaviors), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }

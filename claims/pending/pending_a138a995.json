@@ -11,7 +11,38 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005618",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012000",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002009",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007743",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +53,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "a138a995",
@@ -31,5 +67,6 @@
   "assay": "Computerized Diagnostic Interview Schedule for Children, Version IV (CDISC-IV)",
   "claim_text": "Over a ~3.5-year longitudinal interval from late childhood to early adolescence, children with 22q11.2 deletion syndrome do not exhibit significant changes in categorical psychiatric diagnoses for any anxiety disorder (p = 0.07), Specific Phobia (p = 0.10), Major Depression (p = 0.23), ADHD (p = 0.29), or Schizophrenia (p = 0.10) relative to controls.",
   "source_quote": "When individual psychiatric diagnoses were examined from T1 to T2, there were no significant changes noted for either group on any anxiety disorders, χ2(2) = 5.15, p = .07; Specific Phobia, χ2(2) = 4.55, p = .10; Major Depression, χ2(1) = 1.42, p = .23; ADHD, χ2(2) = 2.42, p = .29; or Schizophrenia χ2(2)= 2.7, p=.10.",
-  "notes": "Null/negative longitudinal finding on categorical diagnosis change (no change vs loss vs gain) over ~3.5 years; authors note small sample size and young T2 mean age (13.59 y). Extracted from PMC3783943 full text."
+  "notes": "Null/negative longitudinal finding on categorical diagnosis change (no change vs loss vs gain) over ~3.5 years; authors note small sample size and young T2 mean age (13.59 y). Extracted from PMC3783943 full text. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (MONDO/HPO/NCBITaxon); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a null longitudinal finding on categorical psychiatric diagnosis changes across five disorders. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005618 (anxiety disorder), MONDO:0012000 (specific phobia), MONDO:0002009 (major depressive disorder), MONDO:0007743 (attention deficit-hyperactivity disorder), MONDO:0005090 (schizophrenia), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }

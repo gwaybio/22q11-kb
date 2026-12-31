@@ -11,7 +11,38 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012000",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008114",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007743",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002009",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +53,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "fdad6a2e",
@@ -31,5 +67,6 @@
   "assay": "Computerized Diagnostic Interview Schedule for Children, Version IV (CDISC-IV)",
   "claim_text": "At ~3.5-year follow-up (mean age 13.59 years), parents rate children and adolescents with 22q11.2 deletion syndrome as having significantly higher symptom counts of Specific Phobia, Schizophrenia, Obsessive-Compulsive Disorder, ADHD, and Major Depression than healthy controls.",
   "source_quote": "With respect to group differences on the number of psychiatric symptoms reported by parents, an overall MANOVA was significant at T2, a different finding from T1. Children with 22q11DS were rated as having higher numbers of symptoms of Specific Phobia, Schizophrenia, OCD, ADHD, and Major Depression symptoms (Table1).",
-  "notes": "T2 CDISC symptom counts MANOVA F(5,60)=2.52, p=0.04 (effect sizes small, Table 2; note paper text has typo '(Table1)' referring to Table 2). Extracted from PMC3783943 full text."
+  "notes": "T2 CDISC symptom counts MANOVA F(5,60)=2.52, p=0.04 (effect sizes small, Table 2; note paper text has typo '(Table1)' referring to Table 2). Extracted from PMC3783943 full text. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (MONDO/HPO/NCBITaxon); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-object measured CDISC symptom-count comparison across five psychiatric disorders. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0012000 (specific phobia), MONDO:0005090 (schizophrenia), MONDO:0008114 (obsessive-compulsive disorder), MONDO:0007743 (attention deficit-hyperactivity disorder), MONDO:0002009 (major depressive disorder), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }

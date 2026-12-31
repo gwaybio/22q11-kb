@@ -9,9 +9,37 @@
   "source_date": "2013-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Anxiety",
+    "object_id": "HP:0000739",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005618",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012000",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,6 +50,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "2bd271a4",
@@ -31,5 +64,6 @@
   "assay": "Computerized Diagnostic Interview Schedule for Children, Version IV (CDISC-IV)",
   "claim_text": "At baseline (mean age 10.05 years), children with 22q11.2 deletion syndrome are significantly more likely than healthy controls to meet DSM-IV-TR criteria for any anxiety disorder (45.2% vs 13.5%, chi2(1) = 14.8, p < 0.001), driven specifically by Specific Phobia (chi2(1) = 13.13, p < 0.001).",
   "source_quote": "Looking at group differences on specific diagnoses, a significant difference did emerge when examining the presence of any anxiety disorder, χ2(1) = 14.8, p < .001, with 45.2% of the 22q11DS group meeting criteria for an anxiety disorder versus only 13.5% of controls. This was specifically due to the diagnosis of Specific Phobia, which was more likely in the 22q11DS group, χ2 (1) = 13.13, p < .001.",
-  "notes": "Baseline T1 CDISC-IV parent interview (22q11DS n=42 vs controls n=29). Controls were not excluded for ADHD. Extracted from PMC3783943 full text."
+  "notes": "Baseline T1 CDISC-IV parent interview (22q11DS n=42 vs controls n=29). Controls were not excluded for ADHD. Extracted from PMC3783943 full text. Grounded 2026-12-30 via SRI Name Resolver and SRI Node Normalizer (MONDO/HPO/NCBITaxon); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0000739 (positive); also linked MONDO:0005618 (anxiety disorder) and MONDO:0012000 (specific phobia) as related Disease nodes. Context: NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }
