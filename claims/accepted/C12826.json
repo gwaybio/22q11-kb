@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C12826",
   "resurrected_from": null,
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
@@ -8,12 +8,12 @@
   "source_title": "Selective overexpression of Comt in prefrontal cortex rescues schizophrenia-like phenotypes in a mouse model of 22q11 deletion syndrome.",
   "source_year": 2012,
   "source_date": "2012-08-07",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
-      "label": "Gene",
-      "identifier": "NCBIGene:13356",
-      "edge_type": "HAS_OBJECT"
+      "label": "Drug",
+      "identifier": "UNII:OSZ0E9DGOJ",
+      "edge_type": "HAS_SUBJECT"
     },
     {
       "label": "Phenotype",
@@ -26,8 +26,8 @@
       "edge_type": "HAS_OBJECT"
     },
     {
-      "label": "Drug",
-      "identifier": "CHEBI:131793",
+      "label": "AnimalModel",
+      "identifier": "MGI:3623881",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -39,7 +39,14 @@
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "bretazenil",
+    "subject_id": "UNII:OSZ0E9DGOJ",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "abnormal locomotor behavior",
+    "object_id": "MP:0001392",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "bel_notation": null,
   "curation_history": [
@@ -52,6 +59,11 @@
       "event": "grounded",
       "date": "2026-12-30",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2026-12-30",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -63,16 +75,16 @@
   "cell_type_id": null,
   "tissue": null,
   "tissue_id": null,
-  "genotype": "Dgcr2+/-",
-  "genotype_id": null,
+  "genotype": "Df1/+",
+  "genotype_id": "MGI:3623881",
   "construct": null,
   "assay": "open field test",
   "assay_id": null,
   "variant": null,
-  "pending_id": "11e26f2b",
-  "claim_text": "Heterozygous Dgcr2 knockout mice do not exhibit abnormal locomotor responses to either the NMDA receptor antagonist MK801 (0.32 mg/kg) or the dopamine D1 receptor agonist SKF38393 (12 mg/kg) in an open field test.",
-  "claim_type": "genetic_association",
+  "pending_id": null,
+  "claim_text": "The nonselective GABAA receptor partial agonist bretazenil (10 mg/kg) normalizes the enhanced MK801-induced locomotor response in Df1/+ mice without significantly altering locomotor distance in wild-type control mice.",
+  "claim_type": "drug_response",
   "knowledge_level": "observation",
-  "source_quote": "In an open field test, Dgcr2 KO heterozygous mice did not show any abnormalities in the locomotor responses to MK801 (0.32 mg kg−1, i.p.) and D1 agonist, SKF38393 (12 mg kg−1, subcutaneously; genotype-by-time interaction on the stereotypy count, MK801; F11, 253=1.14, n=11–14 per group, P=0.33, SKF38393; F11,  110=1.18, n=5–7 per group, P=0.31 (repeated two-way ANOVA; Figures 2e and f).",
-  "notes": "Negative result ruling out Dgcr2 haploinsufficiency alone for MK801 (P=0.33, n=11-14) and SKF38393 (P=0.31, n=5-7) hypersensitivity. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090 for mouse genes); RTX-KG2 local client unavailable in batch-ground."
+  "source_quote": "Bretazenil at 10\u2009mg\u2009kg\u22121 normalized the enhanced response of Df1/+ mice to MK801 (Df1/+ mice: MK801 and bretazenil treatment; 4553.00\u00b11307.28\u2009cm, MK801 treatment; 10825.50\u00b11372.96\u2009cm, n=6\u20137 per group, P=0.0071; Figures 1a\u2013c).",
+  "notes": "Df1/+ MK801+bretazenil vs MK801 alone: P=0.0071 (n=6-7/group); wild-type control mice unaffected (P=0.97, n=11-16/group). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090 for mouse genes); RTX-KG2 local client unavailable in batch-ground."
 }
