@@ -12,20 +12,43 @@
   "source_date": "2017-09-29",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "EFO:0004340",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001513",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "As a proof of concept, we looked at CNVs known to be associated with BMI or obesity39, 40. Only one CNV (22q11.21) outside the 16p11.2 region was confirmed (Supplementary Fig. 15, Supplementary Tables 24 and 25).",
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "SNP array genotyping (Illumina arrays and Affymetrix Axiom chip) with PennCNV probabilistic CNV calling and candidate-region probe-level meta-analysis",
-  "notes": "Proof-of-concept candidate-region evaluation of 48 testable previously reported BMI/obesity CNVs (from Petersen et al., PMID:24884913) and syndromic obesity genes (Kaur et al., PMID:28346723) in UK Biobank + 25 GIANT cohorts; only 16p11.2 and 22q11.21 were confirmed.",
+  "assay_id": "OBI:0002031",
+  "notes": "Proof-of-concept candidate-region evaluation of 48 testable previously reported BMI/obesity CNVs (from Petersen et al., PMID:24884913) and syndromic obesity genes (Kaur et al., PMID:28346723) in UK Biobank + 25 GIANT cohorts; only 16p11.2 and 22q11.21 were confirmed. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and khepri lookup-ids: MONDO:0018923 (22q11.2 deletion syndrome), EFO:0004340 (body mass index), HP:0001513 (Obesity); context NCBITaxon:9606 (Homo sapiens), OBI:0002031 (genotyping by SNP array assay). Claim-only (semantic_triple: null, DESIGN.md A7): multi-locus candidate-region CNV replication summary confirming 22q11.21 as the only locus outside 16p11.2; RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }

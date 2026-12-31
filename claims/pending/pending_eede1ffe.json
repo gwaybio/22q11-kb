@@ -12,20 +12,38 @@
   "source_date": "2017-09-29",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "EFO:0004340",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "Carriers of the 22q11.2 deletion have on average 3 kg/m2 higher BMI by the age of 2050, which is comparable to our estimated effect of 4 kg/m2.",
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "SNP array genotyping (Illumina arrays and Affymetrix Axiom chip) with PennCNV probabilistic CNV calling and probe-level meta-analysis",
-  "notes": "Meta-analysis of UK Biobank (N=119,873 for BMI) and 25 GIANT Consortium cohorts (N=71,288 for BMI; total N=191,161 unrelated European adults). The quote compares the authors' own estimated +4 kg/m2 BMI effect in 22q11.2 deletion carriers against prior clinical growth-chart data (ref 50, PMID:22711268). Exact summary statistics for 22q11.21 are in Supplementary Fig. 15 and Supplementary Tables 24-25.",
+  "assay_id": "OBI:0002031",
+  "notes": "Meta-analysis of UK Biobank (N=119,873 for BMI) and 25 GIANT Consortium cohorts (N=71,288 for BMI; total N=191,161 unrelated European adults). The quote compares the authors' own estimated +4 kg/m2 BMI effect in 22q11.2 deletion carriers against prior clinical growth-chart data (ref 50, PMID:22711268). Exact summary statistics for 22q11.21 are in Supplementary Fig. 15 and Supplementary Tables 24-25. Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and khepri lookup-ids: MONDO:0018923 (22q11.2 deletion syndrome), EFO:0004340 (body mass index); context NCBITaxon:9606 (Homo sapiens), OBI:0002031 (genotyping by SNP array assay). Claim-only (semantic_triple: null, DESIGN.md A7): quantitative continuous BMI effect size (+4 kg/m2) rather than a binary phenotype diagnosis; RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ]
 }
