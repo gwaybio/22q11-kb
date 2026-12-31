@@ -10,17 +10,34 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012176",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "5aece068",
@@ -30,6 +47,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "assay": "nested PCR",
+  "assay_id": "OBI:0002684",
   "source_quote": "We also utilized this PCR approach to confirm a diagnosis of supernumerary-der(22) syndrome in an individual with 47,XY,+mar (case 42) whose condition had been suspected on the basis of clinical features. In this case, both parents were karyotypically normal, with confirmed paternity, suggesting the occurrence of both the de novo translocation and 3:1 malsegregation events in the same meiosis.",
-  "notes": "Single clinical case (n=1, case 42, D9-61). Authors note in discussion that undetected low-level parental t(11;22) mosaicism is an alternative possibility."
+  "notes": "Single clinical case (n=1, case 42, D9-61). Authors note in discussion that undetected low-level parental t(11;22) mosaicism is an alternative possibility. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (MONDO, HPO, OBI): MONDO:0012176 (Emanuel syndrome / supernumerary-der(22) syndrome), HP:0031411 (Abnormal chromosome morphology; 47,XY,+mar / de novo der(22)t(11;22)), NCBITaxon:9606 (Homo sapiens), OBI:0002684 (nested polymerase chain reaction). Claim-only (semantic_triple: null per DESIGN.md A7): single-case cytogenetic origin / de novo translocation and 3:1 meiotic malsegregation mechanism has no matching predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }
