@@ -8,31 +8,64 @@
   "source_date": "2002-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002921",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012443",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebrospinal fluid morphology",
+    "object_id": "HP:0002921",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001359",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "1.5T structural MRI (coronal 3D SPGR, BrainImage v. 2.29)",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "2a06e729",
@@ -43,5 +76,5 @@
   "knowledge_level": "statistical_association",
   "tissue": "cerebrospinal fluid",
   "source_quote": "Sulcal volumes were significantly greater in the right occipital lobe before correction for ICV ( t = 3.13, p < .01), and after ICV correction in the right and left frontal lobes ( t = 2.29, p < .05 and t = 2.06, p < .05), right and left temporal lobes ( t = 2.91, p < .01 and t = 3.00, p < .01), right parietal lobe ( t = 2.6, p < .05), and right occipital lobe ( t = 3.65, p < .01).",
-  "notes": "Exploratory regional sulcal CSF volumetric analysis (n=13 per group)."
+  "notes": "Exploratory regional sulcal CSF volumetric analysis (n=13 per group). [Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer; RTX-KG2 TRAPI endpoint unavailable (HTTP 404/timeout).]"
 }

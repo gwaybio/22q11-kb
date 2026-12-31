@@ -8,31 +8,64 @@
   "source_date": "2002-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0034221",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal temporal lobe morphology",
+    "object_id": "HP:0034221",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001871",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "1.5T structural MRI (coronal 3D SPGR, BrainImage v. 2.29)",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "fe8e4ecc",
@@ -43,5 +76,5 @@
   "knowledge_level": "statistical_association",
   "tissue": "temporal lobe",
   "source_quote": "Gray matter volumes uncorrected for ICV were significantly smaller in the 22qDS-SZ group in right and left frontal lobes ( t = 2.63, p < .05 and t = 2.78, p < .01), right and left temporal lobes ( t = 2.56, p < .05 and t = 3.66, p < .01), left parietal lobe ( t = 3.71, p < .01), and left occipital lobes ( t = 2.32, p < .05). After correction for ICV, all differences remained significant except for those in the left occipital lobe.",
-  "notes": "Exploratory lobar gray matter analysis (n=13 per group). Table 1 uncorrected means: left temporal GM 61.7 (SD 6.8) vs 75.0 (SD 11.3) cc; right temporal GM 61.7 (SD 6.2) vs 70.1 (SD 10.2) cc."
+  "notes": "Exploratory lobar gray matter analysis (n=13 per group). Table 1 uncorrected means: left temporal GM 61.7 (SD 6.8) vs 75.0 (SD 11.3) cc; right temporal GM 61.7 (SD 6.2) vs 70.1 (SD 10.2) cc. [Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer; RTX-KG2 TRAPI endpoint unavailable (HTTP 404/timeout).]"
 }

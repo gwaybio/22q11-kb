@@ -8,31 +8,69 @@
   "source_date": "2002-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002472",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005487",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral cortex morphology",
+    "object_id": "HP:0002538",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0003528",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "1.5T structural MRI (coronal 3D SPGR, BrainImage v. 2.29)",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "e9a930a2",
@@ -43,5 +81,5 @@
   "knowledge_level": "statistical_association",
   "tissue": "brain gray matter",
   "source_quote": "Total gray matter volumes were significantly smaller in the 22qDS-SZ group than controls (mean = 612.2 [SD 68.5] cc vs. 705.5 (SD 94.7) cc, t = 2.88, p < .01). This finding persisted after correction for ICV ( t = 3.16, p < .01).",
-  "notes": "Pre-specified primary hypothesis in a blinded, age- and gender-matched quantitative MRI case-control study (n=13 per group; inter-rater ICC = 0.99 for gray matter)."
+  "notes": "Pre-specified primary hypothesis in a blinded, age- and gender-matched quantitative MRI case-control study (n=13 per group; inter-rater ICC = 0.99 for gray matter). [Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer; RTX-KG2 TRAPI endpoint unavailable (HTTP 404/timeout).]"
 }
