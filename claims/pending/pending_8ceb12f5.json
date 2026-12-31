@@ -9,7 +9,23 @@
   "source_year": 2017,
   "source_date": "2017-07-26",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,11 +37,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -34,7 +55,7 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "8ceb12f5",
   "claim_text": "In 22q11.2 deletion syndrome (N = 31 psy+ vs N = 31 psy-), multivariate classification using five binary structural connectome features—betweenness centrality in right amygdala, left posterior cingulate cortex, and left parahippocampal cortex, and clustering coefficient in right anterior and left posterior cingulate cortices—discriminates attenuated positive psychotic symptoms with 67.7% accuracy (95% CI 55.4-78.0%).",
@@ -43,5 +64,5 @@
   "tissue": "right amygdala, left posterior cingulate cortex, left parahippocampal cortex, and right anterior cingulate cortex",
   "assay": "diffusion tensor imaging (DTI) structural connectome graph theory",
   "source_quote": "Specifically, the maximum accuracy (67.7%, CI: 55.4–78.0%, sensitivity 67.7%, specificity 67.7%) was achieved with five features, which corresponded to the betweenness centrality in the right amygdala, left posterior cingulate (PCC) and the left parahippocampal cortices and the clustering coefficient in the right ACC and the left PCC (Fig. 4).",
-  "notes": "Primary positive finding: binary graph local features after point-biserial feature selection in LOOCV naive Bayes classifier (sensitivity 67.7%, specificity 67.7%); leave-one-out bootstrapping remained >50% in 100% of trials and statistically significant in 85% of trials. Unselected global/local binary graph measures alone did not reach significance."
+  "notes": "Primary positive finding: binary graph local features after point-biserial feature selection in LOOCV naive Bayes classifier (sensitivity 67.7%, specificity 67.7%); leave-one-out bootstrapping remained >50% in 100% of trials and statistically significant in 85% of trials. Unselected global/local binary graph measures alone did not reach significance. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis), HP:0002500 (Abnormal cerebral white matter morphology); context NCBITaxon:9606, OBI:0002985 (magnetic resonance imaging assay); tissue_id left null for composite multi-region tissue (right amygdala, left PCC, left parahippocampal cortex, right ACC). Claim-only (semantic_triple: null per DESIGN.md A7, multivariate classification accuracy outcome; RTX-KG2 helper unavailable locally)."
 }

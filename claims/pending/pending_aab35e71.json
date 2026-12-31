@@ -9,7 +9,23 @@
   "source_year": 2017,
   "source_date": "2017-07-26",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,20 +37,25 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0003544",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "aab35e71",
   "claim_text": "In patients with 22q11.2 deletion syndrome, multivariate classification using global and local graph theory measures computed on weighted white matter structural connectivity matrices fails to significantly discriminate patients with versus without attenuated positive psychotic symptoms.",
@@ -43,5 +64,5 @@
   "tissue": "brain white matter",
   "assay": "diffusion tensor imaging (DTI) structural connectome graph theory",
   "source_quote": "Contrarily, we did not observe significant discriminations when considering the weighted graph, thus suggesting that local network alterations in patients with higher positive symptoms are related to the core organization of the connections, independently from their strength.",
-  "notes": "N=31 psy+ vs N=31 psy- 22q11.2DS patients; LOOCV naive Bayes classification across global (characteristic path length, efficiency, mean clustering coefficient, modularity, small world index) and local (betweenness centrality, clustering coefficient, strength) weighted graph measures, with and without feature selection."
+  "notes": "N=31 psy+ vs N=31 psy- 22q11.2DS patients; LOOCV naive Bayes classification across global (characteristic path length, efficiency, mean clustering coefficient, modularity, small world index) and local (betweenness centrality, clustering coefficient, strength) weighted graph measures, with and without feature selection. Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis), HP:0002500 (Abnormal cerebral white matter morphology); context NCBITaxon:9606, UBERON:0003544 (brain white matter), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7, null multivariate classification finding; RTX-KG2 helper unavailable locally)."
 }
