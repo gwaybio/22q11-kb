@@ -274,3 +274,4 @@
 | Nogueira 2008 | 18342595 | 5 | 2026-12-30 | 591509a7,e34ee7c2,d1790025,299d4499,64f933b5 |
 | Gur 2017 | 28761081 | 0 | 2026-12-30 | 0 primary claims (consortium overview; 2 secondary leads: 58304c91, 9e9a6ad1) |
 | Gothelf 2011 | 20817203 | 10 | 2026-12-30 | 31d9c050,07cc916c,fae92630,ab0d755c,60eb5bc4,27df5344,c5cd24f4,c3695523,94009461,5470276f |
+| Demaerel W et al. (2019) Genome Res | 31481461 | 11 | 2026-12-30 | pending_d6932098, pending_575ffed8, pending_3b00449f, pending_a4a03907, pending_d557662b, pending_fa6832fa, pending_34996d2e, pending_2825bf97, pending_1f407f1d, pending_9b50a83e, pending_2e5bc9ab |
