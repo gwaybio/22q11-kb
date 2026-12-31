@@ -12,7 +12,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,10 +32,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "tissue": "caudal pharyngeal region",
   "pending_id": "d44188fb",
   "claim_text": "Homozygous inactivation of Tbx1 in mouse embryos downregulates expression of the second heart field marker Isl1 in the caudal pharyngeal region.",
@@ -33,5 +50,5 @@
   "knowledge_level": "observation",
   "genotype": "Tbx1(-/-)",
   "assay": "gene expression profiling",
-  "notes": "Full text unavailable, extracted from abstract (PMC2494702 XML download restricted by publisher; PMC/Europe PMC web pages gated). Evidence strength capped at 3 per rubric."
+  "notes": "Full text unavailable, extracted from abstract (PMC2494702 XML download restricted by publisher; PMC/Europe PMC web pages gated). Evidence strength capped at 3 per rubric. Grounded 2026-12-30 via SRI Name Resolver and Node Normalizer (taxon NCBITaxon:10090): Tbx1=NCBIGene:21380, Isl1=NCBIGene:16392; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7): gene-level transcriptional downregulation in knockout embryos lacks a direct Gene-to-Gene expression predicate in edge_constraints.yaml. tissue_id and genotype_id left null (no exact UBERON term for caudal pharyngeal region; specific MGI allele not stated in abstract)."
 }
