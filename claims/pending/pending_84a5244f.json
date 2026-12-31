@@ -8,7 +8,13 @@
   "source_date": "2021-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +25,16 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "84a5244f",
   "claim_text": "In an enriched clinical cohort with a 6.3% incidence of fetal 22q11.2 deletion (46/735 pregnancies), the targeted DANSR/FORTE cell-free DNA prenatal test achieved an observed positive predictive value of 100% and a negative predictive value of 98%.",
   "claim_type": "clinical_outcome",
@@ -30,7 +42,8 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "tissue": "maternal plasma",
+  "tissue_id": "UBERON:0001969",
   "assay": "targeted cell-free DNA (cfDNA) test using DANSR assays and FORTE algorithm (Harmony prenatal test)",
   "source_quote": "In our population, in which the incidence of 22q11.2 deletion was high (6.3%), the PPV was 100% and the NPV was 98%.",
-  "notes": "Observed predictive values reflect the high-risk enriched study population (32 true positives, 0 false positives, 14 false negatives, 689 true negatives)."
+  "notes": "Observed predictive values reflect the high-risk enriched study population (32 true positives, 0 false positives, 14 false negatives, 689 true negatives). Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (MONDO:0018923, NCBITaxon:9606, UBERON:0001969); claim-only (semantic_triple: null, DESIGN.md A7) for diagnostic PPV/NPV clinical outcome; RTX-KG2 TRAPI endpoint unavailable."
 }
