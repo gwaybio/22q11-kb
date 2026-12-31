@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5075",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0014254",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005352",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "f4af6c6a",
@@ -29,7 +50,9 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "thymus",
+  "tissue_id": "UBERON:0002370",
   "source_quote": "Finally, we have reported that HSCT, which was attempted in four of the six patients, failed to correct the T cell immunodeficiency, despite engraftment in three of them.",
-  "notes": "Extracted from PMC7189207 full text (issue #151). Full donor chimerism in P1 and P4, mixed chimerism in P3, graft failure in P2; demonstrates thymic-intrinsic SCID analogous to complete DiGeorge syndrome / 22q11.2DS."
+  "notes": "Extracted from PMC7189207 full text (issue #151). Full donor chimerism in P1 and P4, mixed chimerism in P3, graft failure in P2; demonstrates thymic-intrinsic SCID analogous to complete DiGeorge syndrome / 22q11.2DS. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4 (NCBIGene:5075, MONDO:0014254, HP:0005352, NCBITaxon:9606, UBERON:0002370); claim-only (semantic_triple: null, DESIGN.md A7) for clinical procedure outcome (HSCT failure); RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

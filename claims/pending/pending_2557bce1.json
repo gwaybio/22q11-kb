@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P15863",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5075",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0063",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "2557bce1",
@@ -29,8 +50,10 @@
   "evidence_type": "ECO:0000178",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "cell_line": "293T",
+  "cell_line_id": "CVCL_0063",
   "assay": "Western blot and confocal immunofluorescence",
   "source_quote": "As shown in Fig. 2A, all mutant proteins were expressed at similar levels as WT PAX1, with the p.Cys368* mutant migrating as a lower molecular weight (MW) product, as predicted. To check whether the identified variants altered the subcellular localization of the PAX1 protein, 293T cells were transfected with PAX1 constructs with an N-terminus HA tag, and immunofluorescence was performed with TRITC-conjugated anti-HA antibody. As shown in Fig. 2B, both wild-type (WT) and mutant PAX proteins were detected in the nucleus, indicating that these variants do not affect subcellular localization.",
-  "notes": "Extracted from PMC7189207 full text (issue #151). Transient transfection of pCMV-HA-N human WT or mutant PAX1 cDNAs in 293T cells."
+  "notes": "Extracted from PMC7189207 full text (issue #151). Transient transfection of pCMV-HA-N human WT or mutant PAX1 cDNAs in 293T cells. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer, UniProtKB, and Cellosaurus (UniProtKB:P15863 PAX1_HUMAN, NCBIGene:5075, CVCL_0063 HEK293T, NCBITaxon:9606; compound assay left ungrounded); claim-only (semantic_triple: null, DESIGN.md A7) for mutant-specific protein expression and nuclear localization observation; RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

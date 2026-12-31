@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5075",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0014254",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0015974",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005352",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +41,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "8f3ca224",
@@ -29,11 +55,12 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "whole exome sequencing and Sanger sequencing",
   "variant": {
     "text": "c.1104C>A",
     "reference_sequence": "not stated"
   },
   "source_quote": "Functional filtering of these revealed the PAX1 c.1104C>A variant, predicted to cause a premature termination at codon 368 (p.Cys368*), as the most likely cause of the disease.",
-  "notes": "Extracted from PMC7189207 full text (issue #151). P2 tested negative for 22q11 deletion by FISH; CADD-Phred 38 vs PAX1 MSC 12.06; Sanger sequencing confirmed homozygosity in P2 and P3."
+  "notes": "Extracted from PMC7189207 full text (issue #151). P2 tested negative for 22q11 deletion by FISH; CADD-Phred 38 vs PAX1 MSC 12.06; Sanger sequencing confirmed homozygosity in P2 and P3. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4 (NCBIGene:5075, MONDO:0014254, MONDO:0015974 severe combined immunodeficiency, HP:0005352 Severe T-cell immunodeficiency, NCBITaxon:9606; compound assay left ungrounded; variant not normalized because reference_sequence is not stated); claim-only (semantic_triple: null, DESIGN.md A7) for single-patient variant identification; RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

@@ -8,9 +8,32 @@
   "source_date": "2020-02-28",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "PAX1",
+    "subject_id": "NCBIGene:5075",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "otofaciocervical syndrome 2",
+    "object_id": "MONDO:0014254",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5075",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0014254",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005352",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "pending_id": "f1968d92",
@@ -29,7 +57,9 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "knowledge_assertion",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "thymus",
+  "tissue_id": "UBERON:0002370",
   "source_quote": "We have studied six patients from three unrelated families in whom biallelic, loss-of-function PAX1 variants underlie a clinical phenotype characterized by OTFCS2 and severe T cell immunodeficiency.",
-  "notes": "Extracted from PMC7189207 full text (issue #151, auto-queued from issue #30). Primary thymic-intrinsic SCID differential diagnosis for complete DiGeorge syndrome / 22q11.2DS."
+  "notes": "Extracted from PMC7189207 full text (issue #151, auto-queued from issue #30). Primary thymic-intrinsic SCID differential diagnosis for complete DiGeorge syndrome / 22q11.2DS. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer and EBI OLS4 (NCBIGene:5075 PAX1, MONDO:0014254 otofaciocervical syndrome 2, HP:0005352 Severe T-cell immunodeficiency, NCBITaxon:9606, UBERON:0002370); RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
