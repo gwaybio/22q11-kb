@@ -8,9 +8,42 @@
   "source_date": "2009-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "ISL1",
+    "subject_id": "UniProtKB:P50211",
+    "predicate": "INHIBITS",
+    "object": "skeletal muscle cell differentiation",
+    "object_id": "GO:0035914",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P50211",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0035914",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:396383",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:374048",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:374004",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +52,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,8 +68,10 @@
   "evidence_type": "ECO:0000178",
   "source_quote": "In culture, RT-PCR analysis showed that CPM explants underwent stepwise myogenic differentiation, as evidenced by the appearance of MyoD, Myogenin (Myog) and MyHC at day 3–4 of culture (Figure 6F). Isl1 overexpression in these CPM explants markedly blocked these myogenic differentiation genes (Figure 6G), indicating that Isl1 can repress myogenesis in vitro.",
   "organism": "Gallus gallus",
+  "organism_id": "NCBITaxon:9031",
   "tissue": "cranial paraxial mesoderm (CPM) explants",
+  "tissue_id": "UBERON:0009617",
   "construct": "RCAS-Isl1 retrovirus",
   "assay": "explant culture with RCAS-Isl1 vs RCAS-GFP retroviral infection and RT-PCR at day 3-4",
-  "notes": "Demonstrates that Isl1 acts as a repressor of skeletal myogenic differentiation in cranial paraxial mesoderm in vitro."
+  "notes": "Demonstrates that Isl1 acts as a repressor of skeletal myogenic differentiation in cranial paraxial mesoderm in vitro. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (NCBITaxon:9031), UniProtKB Swiss-Prot (P50211 ISL1_CHICK), and EBI OLS4 (GO:0035914 skeletal muscle cell differentiation, UBERON:0009617 head paraxial mesoderm). MyHC is a myosin heavy chain marker family without a single isoform CURIE. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

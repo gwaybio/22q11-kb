@@ -8,9 +8,37 @@
   "source_date": "2009-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "ISL1",
+    "subject_id": "UniProtKB:P50211",
+    "predicate": "INHIBITS",
+    "object": "skeletal muscle cell differentiation",
+    "object_id": "GO:0035914",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P50211",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0035914",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:396383",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:374004",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +47,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,8 +63,10 @@
   "evidence_type": "ECO:0000179",
   "source_quote": "Unlike in the control GFP infected BA1 (Figure 6I–K), Isl1 overexpression inhibited expression of the skeletal muscle differentiation markers Myogenin and MyHC (Figure 6N).",
   "organism": "Gallus gallus",
+  "organism_id": "NCBITaxon:9031",
   "tissue": "first branchial arch (BA1)",
+  "tissue_id": "UBERON:0004362",
   "construct": "RCAS-Isl1 retrovirus",
   "assay": "in vivo retroviral injection into St. 8 chick CPM followed by transverse BA1 immunostaining for Myogenin and MyHC at E5",
-  "notes": "Confirms in vivo that Isl1 negatively regulates branchiomeric skeletal muscle differentiation."
+  "notes": "Confirms in vivo that Isl1 negatively regulates branchiomeric skeletal muscle differentiation. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (NCBITaxon:9031), UniProtKB Swiss-Prot (P50211 ISL1_CHICK), and EBI OLS4 (GO:0035914 skeletal muscle cell differentiation, UBERON:0004362 pharyngeal arch 1). MyHC is a myosin heavy chain marker family without a single isoform CURIE. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

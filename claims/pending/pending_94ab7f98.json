@@ -8,9 +8,37 @@
   "source_date": "2009-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "BMP4",
+    "subject_id": "UniProtKB:Q90752",
+    "predicate": "ACTIVATES",
+    "object": "ISL1",
+    "object_id": "UniProtKB:P50211",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q90752",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P50211",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:396165",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:396383",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +47,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,7 +63,9 @@
   "evidence_type": "ECO:0000179",
   "source_quote": "In addition, BMP4 beads induced Isl1 expression in BA1 of the chick, in vivo (Figure 6A–D).",
   "organism": "Gallus gallus",
+  "organism_id": "NCBITaxon:9031",
   "tissue": "first branchial arch (BA1)",
+  "tissue_id": "UBERON:0004362",
   "assay": "BMP4 bead implantation in chick embryos in vivo followed by Isl1 expression analysis",
-  "notes": "Links BMP4 signaling upstream of Isl1 induction in pharyngeal arch mesoderm in vivo."
+  "notes": "Links BMP4 signaling upstream of Isl1 induction in pharyngeal arch mesoderm in vivo. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (NCBITaxon:9031), UniProtKB Swiss-Prot (Q90752 BMP4_CHICK, P50211 ISL1_CHICK), and EBI OLS4 (UBERON:0004362 pharyngeal arch 1). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

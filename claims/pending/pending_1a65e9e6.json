@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18509",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,9 +46,11 @@
   "evidence_type": "ECO:0000179",
   "source_quote": "The Isl1-derived cell lineage contributed to 100 and 90 percent of satellite cells in the anterior digastric and the masseter, respectively, but not to tongue or eye muscles (Figure 3W).",
   "organism": "Mus musculus",
+  "organism_id": "NCBITaxon:10090",
   "cell_type": "satellite cell",
+  "cell_type_id": "CL:0000594",
   "tissue": "anterior digastric, masseter, tongue, and extraocular muscles",
   "genotype": "Isl1Cre; RosaYFP",
   "assay": "Cre-loxP genetic lineage tracing with laminin, Pax7, DAPI, and YFP immunofluorescence on cryo-sections at P10",
-  "notes": "Quantification based on YFP+/Pax7+ cells positioned under the basal lamina relative to total Pax7+ satellite cells across at least 6 sections from at least two embryos/mice."
+  "notes": "Quantification based on YFP+/Pax7+ cells positioned under the basal lamina relative to total Pax7+ satellite cells across at least 6 sections from at least two embryos/mice. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (NCBITaxon:10090) and EBI OLS4 (CL:0000594). Claim-only (semantic_triple: null): developmental lineage-tracing quantification with no matching edge_constraints.yaml predicate; tissue_id left null due to multiple distinct muscles compared. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

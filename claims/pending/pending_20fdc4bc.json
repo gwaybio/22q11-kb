@@ -10,7 +10,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21412",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +25,11 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,9 +41,11 @@
   "evidence_type": "ECO:0000179",
   "source_quote": "While most of the tested genes display a similar pattern in both groups, the expression of TCF21 (Capsulin) in the branchiomeric-derived satellite cells was two orders of magnitude higher compared to trunk-derived cells, consistent with other studies (Sambasivan et al., 2009).",
   "organism": "Mus musculus",
+  "organism_id": "NCBITaxon:10090",
   "cell_type": "satellite cell",
+  "cell_type_id": "CL:0000594",
   "tissue": "branchiomeric skeletal muscles (digastric and masseter) and gastrocnemius",
   "genotype": "Myf5Cre; RosaYFP",
   "assay": "FACS isolation of YFP+ satellite cells from 3-4 week old mice followed by RT-qPCR",
-  "notes": "Demonstrates retention of the branchiomeric transcriptional regulator Tcf21 (Capsulin) in postnatal head muscle satellite cells."
+  "notes": "Demonstrates retention of the branchiomeric transcriptional regulator Tcf21 (Capsulin) in postnatal head muscle satellite cells. Grounded 2026-12-30 via SRI Name Resolver/Node Normalizer (NCBITaxon:10090) and EBI OLS4 (CL:0000594). Claim-only (semantic_triple: null): comparative gene expression observation across muscle compartments with no matching edge_constraints.yaml predicate; tissue_id left null due to multiple distinct muscles compared. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
