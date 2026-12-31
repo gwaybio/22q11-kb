@@ -13,8 +13,19 @@
   "source_date": "2009-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Full text unavailable, extracted from abstract (PMC2652202 XML download restricted by publisher, Europe PMC fullTextXML returned HTTP 500, Genome Research full text returned Access denied, and PMC HTML / Europe PMC PDF gated by CAPTCHA/Cloudflare).",
+  "related_nodes": [
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0045",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006310",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Full text unavailable, extracted from abstract (PMC2652202 XML download restricted by publisher, Europe PMC fullTextXML returned HTTP 500, Genome Research full text returned Access denied, and PMC HTML / Europe PMC PDF gated by CAPTCHA/Cloudflare). Grounded 2026-12-30 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and Cellosaurus/NCBI Taxonomy (khepri lookup-ids): CVCL_0045 (HEK293), GO:0006310 (DNA recombination; intermolecular PATRR rearrangement), NCBITaxon:9606 (Homo sapiens); custom plasmid-based PATRR rearrangement model lacks an exact OBI term (assay_id left null). Claim-only (semantic_triple: null per DESIGN.md A7): model_validation of a plasmid-based non-coding PATRR rearrangement assay in HEK293 cells has no matching predicate in edge_constraints.yaml; RTX-KG2 triple check N/A.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,11 +37,18 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_line": "HEK293",
+  "cell_line_id": "CVCL_0045",
   "assay": "plasmid-based PATRR intermolecular rearrangement model"
 }
