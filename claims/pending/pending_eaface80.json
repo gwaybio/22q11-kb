@@ -11,7 +11,13 @@
   "source_date": "2002-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19385",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,16 +28,23 @@
       "event": "extracted",
       "date": "2026-12-30",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2026-12-30",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "mouse (ICR)",
+  "organism_id": "NCBITaxon:10090",
   "pending_id": "eaface80",
   "claim_text": "In 25-um cryosections of E10.5 mouse embryos, RanBP1 mRNA localizes to the mesenchyme of the lateral frontonasal process, branchial arches, and limb buds, and to both the mesenchyme and epithelium of the aortic arch and otic placode.",
   "source_quote": "RanBP1 is found in the mesenchyme of the lateral frontonasal process (Fig. 2K), branchial arches (Fig. 2L–N), and limb buds (Fig. 2O). RanBP1 is also seen in the mesenchyme and epithelium of the aortic arch (Fig. 2P) and otic placode (Fig. 2Q).",
   "cell_type": "mesenchymal cell and epithelial cell",
   "tissue": "lateral frontonasal process, branchial arches, limb buds, aortic arch, and otic placode (E10.5)",
   "assay": "whole-mount RNA in situ hybridization with cryosectioning",
-  "notes": "Extracted from Unpaywall OA PDF (Fig. 2K-Q)."
+  "assay_id": "OBI:0001686",
+  "notes": "Extracted from Unpaywall OA PDF (Fig. 2K-Q). Grounded 2026-12-30 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090) and EBI OLS4 (OBI): NCBIGene:19385 (Ranbp1); context NCBITaxon:10090 (Mus musculus), OBI:0001686 (in-situ hybridization assay); cell_type_id left null (spans CL:0008019 mesenchymal cell and CL:0000066 epithelial cell) and tissue_id left null (five distinct embryonic structures). Claim-only (semantic_triple: null per DESIGN.md A7): spatial embryonic mRNA localization observation has no valid edge_constraints.yaml predicate; RTX-KG2 triple check N/A."
 }
