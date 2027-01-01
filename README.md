@@ -9,7 +9,7 @@ An agentic AI knowledge base compiling the primary biomedical literature of 22q1
 <!-- STATS_START -->
 | 🧬 Accepted claims | 🔗 Unique triples | ⏳ Pending claims | 📄 Papers processed | 🕐 Updated |
 |:-----------------:|:-----------------:|:-----------------:|:-------------------:|:----------:|
-| 5279 | 852 | 0 | 563 (~9.6%) | 2026-12-31 UTC |
+| 5279 | 852 | 0 | 563 (~9.6%) | 2027-01-01 UTC |
 <!-- STATS_END -->
 
 Papers processed is also shown as an approximate share of the PubMed literature for this disease (the NCBI count for `disease.pubmed_query` in `khepri.yaml`, cached in `literature/pubmed_total.json` and refreshed every 30 days).
