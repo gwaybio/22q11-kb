@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "71394c35",
+  "claim_id": "C14589",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Adult (2-3 month-old) male LgDel/+ mice modeling the human 22q11.2 deletion exhibit a 38% reduction in parvalbumin-immunoreactive interneurons surrounded by Wisteria floribunda agglutinin (WFA)-labeled perineuronal nets in the anterior cingulate cortex compared to wild-type controls (n = 7 per group).",
+  "claim_text": "Adult (2-3 month-old) male LgDel/+ mice modeling the human 22q11.2 deletion exhibit a 22% reduction in the number of parvalbumin-immunoreactive (PV-IR) inhibitory interneurons across all layers of the anterior cingulate cortex compared to wild-type control mice (n = 7 per group).",
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
@@ -12,16 +12,16 @@
   "source_year": 2017,
   "source_date": "2017-07-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
-      "edge_type": "HAS_OBJECT"
+      "edge_type": "HAS_SUBJECT"
     },
     {
       "label": "Phenotype",
-      "identifier": "MP:0003245",
+      "identifier": "MP:0003246",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -35,11 +35,18 @@
       "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "Blinded immunohistological quantification of PV-IR cells enwrapped with WFA-labeled perineuronal nets (PNN) across all layers of the anterior cingulate cortex (3-4 sections per animal) in 2-3 month-old male LgDel/+ mice vs wild-type controls (n = 7 animals per group; Dunnett's / Welch's test, Fig. 1a). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (UBERON/CL/MP): MONDO:0018923 (22q11.2 deletion syndrome), MP:0003245 (abnormal GABAergic neuron morphology), NCBIGene:19293 (Pvalb), MGI:3702642 (Del(16Dgcr2-Hira)1Rak, LgDel); context NCBITaxon:10090 (Mus musculus), CL:4023018 (pvalb GABAergic interneuron), UBERON:0009835 (anterior cingulate cortex); composite assay_id (IHC + WFA lectin labeling) left null. Claim-only (semantic_triple: null per DESIGN.md A7): no specific MP phenotype term exists for perineuronal net (GO:0072534) reduction around PV interneurons (RTX-KG2 check N/A).",
+  "notes": "Blinded immunohistological quantification of parvalbumin-immunoreactive (PV-IR) cells across all layers of the anterior cingulate cortex (3-4 sections per animal) in 2-3 month-old male LgDel/+ mice vs wild-type controls (n = 7 animals per group; Dunnett's / Welch's test, Fig. 1a). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (UBERON/CL/MP/OBI): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE MP:0003246 (loss of GABAergic neurons); marker gene NCBIGene:19293 (Pvalb); AnimalModel/genotype MGI:3702642 (Del(16Dgcr2-Hira)1Rak, LgDel); context NCBITaxon:10090 (Mus musculus), CL:4023018 (pvalb GABAergic interneuron), UBERON:0009835 (anterior cingulate cortex), OBI:0001986 (immunohistochemistry). RTX-KG2 check unavailable locally (No module named 'literature.rtx_kg2').",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "loss of GABAergic neurons",
+    "object_id": "MP:0003246",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "Our analysis shows that, relative to their control wild-type (WT) mice, adult LgDel/+ mice displayed higher oxidative stress (+125% 8-oxo-dG immunoreactivity intensity), decreased number of PV-IR cells (\u221222%), and PV-IR cells surrounded by WFA-labeled PNN (-38%).",
   "curation_history": [
@@ -52,6 +59,11 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -67,7 +79,7 @@
   "genotype": "LgDel/+",
   "genotype_id": "MGI:3702642",
   "construct": null,
-  "assay": "parvalbumin immunohistochemistry and Wisteria floribunda agglutinin (WFA) lectin labeling",
-  "assay_id": null,
+  "assay": "parvalbumin immunohistochemistry",
+  "assay_id": "OBI:0001986",
   "variant": null
 }
