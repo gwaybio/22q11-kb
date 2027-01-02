@@ -14,12 +14,43 @@
   "knowledge_level": "statistical_association",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005488",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0045202",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0043005",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0030054",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -36,6 +67,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "bfa1eb69",
@@ -43,5 +79,5 @@
   "claim_text": "Biological pathways enriched in the gene-network overlap between adolescent idiopathic scoliosis cohort 1 and schizophrenia exhibit 40% shared similarity (Jaccard's index) with biological pathways enriched in gene networks of the 22q11.2 region, specifically involving synapse, neuron projection, and cell junction pathways.",
   "assay": "GeneMANIA gene-network extraction; g:Profiler pathway enrichment analysis (p < 0.00005); Jaccard's index similarity",
   "source_quote": "Upon investigating the biological pathways of gene-network overlaps between AIS cohort 1 to SCZ, as well as with genes in 22q11.2 region, we discovered that the two overlaps exhibited a 40% shared similarity (Jaccard’s index) in biological pathways. Notably, these shared pathways were related to synapse, neuron projection, and cell junctions.",
-  "notes": "By contrast, the paper notes that AIS cohort 1 and SCZ gene-network overlaps without 22q11.2 showed a more specific association with system development and cell signaling."
+  "notes": "By contrast, the paper notes that AIS cohort 1 and SCZ gene-network overlaps without 22q11.2 showed a more specific association with system development and cell signaling. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7): multi-pathway Jaccard similarity between disease and 22q11.2 gene-network overlaps; no edge_constraints.yaml predicate applies. Entities: MONDO:0005488 (adolescent idiopathic scoliosis), MONDO:0005090 (schizophrenia), MONDO:0018923 (22q11.2 deletion syndrome), GO:0045202 (synapse), GO:0043005 (neuron projection), GO:0030054 (cell junction). Context: NCBITaxon:9606 (Homo sapiens)."
 }

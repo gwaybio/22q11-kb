@@ -14,12 +14,28 @@
   "knowledge_level": "statistical_association",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005488",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -36,6 +52,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "cccd5369",
@@ -43,5 +64,5 @@
   "claim_text": "In silico gene-network analysis focusing on the 47 genes in the 22q11.2 deletion region shows substantial overlap with top GWAS gene networks for both schizophrenia and adolescent idiopathic scoliosis cohort 2, whereas overlap with AIS cohort 1 attains statistical significance only when the gene list is expanded to 600 genes.",
   "assay": "GeneMANIA gene-gene interaction network expansion and GSEAPreranked enrichment analysis of 47 genes in the 22q11.2 region",
   "source_quote": "Interestingly, in the next tier of gene network overlap analysis that focused on the genes in the 22q11.2 region, a substantial overlap was observed between the 22q11.2-related networks and AIS cohort 2, as well as with the SCZ cohort. However, in the case of AIS cohort 1, the overlap only attained statistical significance when the gene list was expanded to include 600 genes.",
-  "notes": "Abstract reports 26-41% significant overlap between the AIS/SCZ GWAS-enriched gene networks and gene networks involving the 47 genes in the 22q11.2DS region (Supplementary Tables 2 and 3)."
+  "notes": "Abstract reports 26-41% significant overlap between the AIS/SCZ GWAS-enriched gene networks and gene networks involving the 47 genes in the 22q11.2DS region (Supplementary Tables 2 and 3). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7): in silico gene-network overlap between the 47-gene 22q11.2 deletion region and SCZ/AIS GWAS networks; no edge_constraints.yaml predicate applies. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), MONDO:0005488 (adolescent idiopathic scoliosis). Context: NCBITaxon:9606 (Homo sapiens)."
 }
