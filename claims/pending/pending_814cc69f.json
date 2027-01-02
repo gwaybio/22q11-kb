@@ -8,11 +8,34 @@
   "source_date": "2026-08-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0020508",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14281",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "decreased dendritic spine density",
+    "object_id": "MP:0020508",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,17 +43,22 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
-  "tissue_id": null,
+  "cell_type_id": "CL:0000598",
+  "tissue_id": "UBERON:0001393",
   "genotype": "Del(1.5 Mb)/+ (C57BL/6N × CBA/CaOlaHsd F1 hybrid)",
   "genotype_id": null,
-  "assay_id": null,
+  "assay_id": "OBI:0001986",
   "variant": null,
   "pending_id": "814cc69f",
   "claim_text": "In the auditory cortex of Del(1.5 Mb)/+ mice, c-fos–positive layer 2/3 pyramidal neurons exhibit significantly reduced excitatory dendritic spine density and lose the positive correlation between spine density and c-fos immunoreactivity observed in wild-type mice.",
@@ -43,5 +71,5 @@
   "tissue": "auditory cortex (layer 2/3)",
   "construct": "AAV9-CAG-FLEX-GFP and AAV1.CamK2.0.4.Cre.SV40",
   "assay": "sparse GFP viral labeling, anti-c-fos immunohistochemistry, and confocal dendritic spine density analysis",
-  "notes": "Linear mixed-effects model showed a significant c-fos × genotype interaction for spine density (P = 0.036) and a WT-specific interaction between genotype and c-fos/GFP ratio (P = 0.021) (Fig. 6, I–K). Overall c-fos+ cell density and Sholl dendritic complexity did not differ between genotypes."
+  "notes": "Linear mixed-effects model showed a significant c-fos × genotype interaction for spine density (P = 0.036) and a WT-specific interaction between genotype and c-fos/GFP ratio (P = 0.021) (Fig. 6, I–K). Overall c-fos+ cell density and Sholl dendritic complexity did not differ between genotypes. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (MP/UBERON/CL/OBI); RTX-KG2 local client unavailable (literature.rtx_kg2 absent); genotype_id left null (no verified MGI allele ID for Del(1.5 Mb)/+). Triple: MONDO:0018923 HAS_PHENOTYPE MP:0020508 (decreased dendritic spine density)."
 }

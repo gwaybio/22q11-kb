@@ -8,7 +8,23 @@
   "source_date": "2026-08-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14417",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14281",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,17 +36,22 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
-  "tissue_id": null,
+  "cell_type_id": "CL:0000598",
+  "tissue_id": "UBERON:0001393",
   "genotype": "Del(1.5 Mb)/+ (C57BL/6N × CBA/CaOlaHsd F1 hybrid)",
   "genotype_id": null,
-  "assay_id": null,
+  "assay_id": "OBI:0001986",
   "variant": null,
   "pending_id": "b95c4ee3",
   "claim_text": "In the auditory cortex of Del(1.5 Mb)/+ mice, the density and size of GAD65-positive perisomatic inhibitory presynaptic boutons on layer 2/3 pyramidal neurons are unaltered relative to wild-type controls regardless of c-fos expression.",
@@ -43,5 +64,5 @@
   "tissue": "auditory cortex (layer 2/3)",
   "construct": "AAV9-CAG-FLEX-GFP and AAV1.CamK2.0.4.Cre.SV40",
   "assay": "anti-GAD65 and anti-c-fos immunohistochemistry with confocal microscopy",
-  "notes": "Student's t test showed no significant differences in perisomatic GAD65+ puncta size or number between WT and Del(1.5 Mb)/+ mice for either c-fos(+) or c-fos(-) neurons (Fig. 6, L–N)."
+  "notes": "Student's t test showed no significant differences in perisomatic GAD65+ puncta size or number between WT and Del(1.5 Mb)/+ mice for either c-fos(+) or c-fos(-) neurons (Fig. 6, L–N). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (MP/UBERON/CL/OBI); RTX-KG2 local client unavailable (literature.rtx_kg2 absent); genotype_id left null (no verified MGI allele ID for Del(1.5 Mb)/+). Claim-only (null/unaltered finding for GAD65+ inhibitory presynaptic bouton density and size)."
 }

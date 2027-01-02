@@ -8,7 +8,18 @@
   "source_date": "2026-08-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001963",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,14 +31,19 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
-  "tissue_id": null,
+  "cell_type_id": "CL:0000540",
+  "tissue_id": "UBERON:0001393",
   "genotype": "Del(1.5 Mb)/+ (C57BL/6N × CBA/CaOlaHsd F1 hybrid)",
   "genotype_id": null,
   "assay_id": null,
@@ -43,5 +59,5 @@
   "tissue": "primary and secondary auditory cortex (A1 and A2)",
   "construct": "AAV9-hsyn-RiboL1-jGCaMP8m",
   "assay": "in vivo wide-field calcium imaging and vector error correction modeling (VECM)",
-  "notes": "Student's t test on VECM impulse-response transmission index between A1 (5×5 grid) and A2 at 32, 63, and 95 ms latencies (Fig. 7, B–D). No negative feedback was observed between A1 and AAF in either genotype."
+  "notes": "Student's t test on VECM impulse-response transmission index between A1 (5×5 grid) and A2 at 32, 63, and 95 ms latencies (Fig. 7, B–D). No negative feedback was observed between A1 and AAF in either genotype. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (MP/UBERON/CL/OBI); RTX-KG2 local client unavailable (literature.rtx_kg2 absent); genotype_id left null (no verified MGI allele ID for Del(1.5 Mb)/+). Claim-only (VECM feedforward vs delayed top-down feedback cortical propagation dynamics)."
 }

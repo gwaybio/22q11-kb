@@ -8,7 +8,28 @@
   "source_date": "2026-08-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0045202",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0098793",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0045211",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,17 +41,22 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
-  "tissue_id": null,
+  "cell_type_id": "CL:4023040",
+  "tissue_id": "UBERON:0000956",
   "genotype": "Del(1.5 Mb)/+ (C57BL/6N × CBA/CaOlaHsd F1 hybrid)",
   "genotype_id": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002631",
   "variant": null,
   "pending_id": "5acf960a",
   "claim_text": "Single-nucleus RNA sequencing of adult Del(1.5 Mb)/+ mouse cortex shows that differentially expressed genes are enriched in upper-layer excitatory neurons (L2/3 and L4/5 IT CTX) and significantly overrepresented for synaptic GO terms, including synapse (FDR = 1.254 × 10^-9), presynapse (FDR = 5.282 × 10^-7), and postsynaptic membrane (FDR = 1.289 × 10^-3).",
@@ -43,5 +69,5 @@
   "tissue": "cerebral cortex (auditory cortex, prefrontal cortex, and somatosensory cortex)",
   "construct": null,
   "assay": "single-nucleus RNA sequencing (10x Genomics Chromium v3.1) and g:Profiler GO enrichment analysis",
-  "notes": "n = 4 19-week-old male mice per genotype across AC, PFC, and SSC (60,412 post-QC nuclei total); DEGs defined as |log2FC| > 0.3 and Benjamini-Hochberg FDR < 0.01 via Welch's t test (Fig. 5, F and G)."
+  "notes": "n = 4 19-week-old male mice per genotype across AC, PFC, and SSC (60,412 post-QC nuclei total); DEGs defined as |log2FC| > 0.3 and Benjamini-Hochberg FDR < 0.01 via Welch's t test (Fig. 5, F and G). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (MP/UBERON/CL/OBI); RTX-KG2 local client unavailable (literature.rtx_kg2 absent); genotype_id left null (no verified MGI allele ID for Del(1.5 Mb)/+). Claim-only (snRNA-seq DEG and synaptic GO cellular component enrichment in upper-layer excitatory neurons)."
 }
