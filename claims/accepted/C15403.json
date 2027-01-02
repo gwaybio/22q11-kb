@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C15403",
   "resurrected_from": null,
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
@@ -9,26 +9,31 @@
   "source_year": 2026,
   "source_date": "2026-06-11",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
+    {
+      "label": "Pathway",
+      "identifier": "GO:0001963",
+      "edge_type": "HAS_OBJECT"
+    },
     {
       "label": "Pathway",
       "identifier": "GO:0007411",
       "edge_type": "HAS_OBJECT"
     },
     {
-      "label": "Pathway",
-      "identifier": "GO:0071875",
+      "label": "Gene",
+      "identifier": "NCBIGene:56637",
       "edge_type": "HAS_OBJECT"
     },
     {
-      "label": "Pathway",
-      "identifier": "GO:0007188",
+      "label": "Gene",
+      "identifier": "NCBIGene:13488",
       "edge_type": "HAS_OBJECT"
     },
     {
-      "label": "Pathway",
-      "identifier": "GO:0035249",
+      "label": "Gene",
+      "identifier": "NCBIGene:13489",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -57,6 +62,11 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -74,10 +84,10 @@
   "assay": "bulk RNA-seq",
   "assay_id": "OBI:0001271",
   "variant": null,
-  "notes": "Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) + EBI OLS4: GO:0007411 (axon guidance), GO:0071875 (adrenergic receptor signaling pathway), GO:0007188 (adenylate cyclase-modulating G protein-coupled receptor signaling pathway; GO:0019933 is obsolete), GO:0035249 (synaptic transmission, glutamatergic), MONDO:0018923 (22q11.2 deletion syndrome), MGI:3798964 (Df(16)A); context: NCBITaxon:10090 (Mus musculus), UBERON:0000451 (prefrontal cortex), OBI:0001271 (transcription profiling by RNA sequencing assay). Claim-only (semantic_triple: null per DESIGN.md A7): multi-pathway overrepresentation of 177 Genotype x Sex DEGs. RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
-  "pending_id": "f4e4c621",
+  "notes": "Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) + EBI OLS4: GO:0001963 (synaptic transmission, dopaminergic), GO:0007411 (axon guidance), NCBIGene:56637 (Gsk3b), NCBIGene:13488 (Drd1), NCBIGene:13489 (Drd2), MONDO:0018923 (22q11.2 deletion syndrome), MGI:3798964 (Df(16)A); context: NCBITaxon:10090 (Mus musculus), UBERON:0000451 (prefrontal cortex), OBI:0001271 (transcription profiling by RNA sequencing assay). Claim-only (semantic_triple: null per DESIGN.md A7): multi-pathway KEGG enrichment among P28 Genotype x Sex DEGs. RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
+  "pending_id": null,
   "claim_type": "pathway_interaction",
   "knowledge_level": "statistical_association",
-  "claim_text": "In the developing prefrontal cortex of Df(16)A+/- mice, 177 genes show significant Genotype x Sex interaction effects at both P7 and P28 and are significantly overrepresented in axon guidance, adrenergic signaling, cAMP signaling, and glutamatergic synapse pathways.",
-  "source_quote": "In total, 177 genes are significant at both timepoints P7 and P28 (A) that represent major GO pathways related to development biological process. B Specifically, the genes are significantly overrepresented in pathways related to axon guidance, adrenergic and cAMP signaling, as well as glutamatergic synapse and others."
+  "claim_text": "At P28 in the prefrontal cortex of Df(16)A+/- mice, the two most significantly enriched GSK3B-containing KEGG pathways among Genotype x Sex interaction DEGs are dopaminergic synapse (p.adj = 1.8e-10), including Drd1 (p.adj = 0.001) and Drd2 (p.adj = 0.009), and axon guidance (p.adj = 2.9e-06).",
+  "source_quote": "At P28 the two most significant KEGG pathways were the dopaminergic synapse (p.adj\u2009=\u20091.8e\u201310) and axon guidance (p.adj\u2009=\u20092.9e\u201306) pathways (Fig. 5A), with notable DEGs like Drd2 (p.adj\u2009=\u20090.009) and Drd1 (p.adj\u2009=\u20090.001; Supplementary Data 1 and 2)."
 }

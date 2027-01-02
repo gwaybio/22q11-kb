@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C15396",
   "resurrected_from": null,
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
@@ -9,7 +9,7 @@
   "source_year": 2026,
   "source_date": "2026-06-11",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Drug",
@@ -24,16 +24,6 @@
     {
       "label": "Phenotype",
       "identifier": "MP:0008428",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Disease",
-      "identifier": "MONDO:0018923",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "AnimalModel",
-      "identifier": "MGI:3798964",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -52,6 +42,11 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -63,16 +58,16 @@
   "cell_type_id": null,
   "tissue": null,
   "tissue_id": null,
-  "genotype": "Df(16)A+/-",
-  "genotype_id": "MGI:3798964",
+  "genotype": "wild-type (C57BL/6J)",
+  "genotype_id": null,
   "construct": null,
   "assay": "T-maze spatial delayed non-match-to-sample working memory task",
   "assay_id": null,
   "variant": null,
-  "notes": "Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) + PubChem: PUBCHEM.COMPOUND:135567205 (BRD3731), NCBIGene:56637 (Gsk3b), MP:0008428 (abnormal spatial working memory), MONDO:0018923 (22q11.2 deletion syndrome), MGI:3798964 (Df(16)A); context: NCBITaxon:10090 (Mus musculus), assay ungrounded in OBI. Claim-only (semantic_triple: null per DESIGN.md A7): sex-divergent drug response (rescues in males, fails to rescue in females). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
-  "pending_id": "a0747433",
+  "notes": "Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) + PubChem: PUBCHEM.COMPOUND:135567205 (BRD3731), NCBIGene:56637 (Gsk3b), MP:0008428 (abnormal spatial working memory); context: NCBITaxon:10090 (Mus musculus), wild-type genotype has no MGI mutant allele, assay ungrounded in OBI. Claim-only (semantic_triple: null per DESIGN.md A7): preclinical sex-specific cognitive impairment in wild-type female mice. RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
+  "pending_id": null,
   "claim_type": "drug_response",
   "knowledge_level": "observation",
-  "claim_text": "Developmental paralog-selective GSK3B inhibition with BRD3731 (3 mg/kg i.p., P7-P27) rescues adult spatial working memory acquisition deficits in male Df(16)A+/- mice (p = 0.04) but fails to rescue working memory performance in female Df(16)A+/- mice (p = 0.5).",
-  "source_quote": "Crucially, only male Df(16)A+/− mice showed improved performance (p = 0.04) following treatment with BRD3731. In contrast, BRD3731 treatment did not rescue performance in female Df(16)A+/− mice (p = 0.5)."
+  "claim_text": "Developmental paralog-selective GSK3B inhibition with BRD3731 (3 mg/kg i.p., P7-P27) significantly impairs adult spatial working memory task acquisition in wild-type female mice compared to vehicle-treated wild-type female controls (p = 0.03).",
+  "source_quote": "Moreover, BRD3731 treatment significantly impaired performance in WT female mice compared to vehicle-treated WT controls (p\u2009=\u20090.03)."
 }
