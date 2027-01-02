@@ -16,7 +16,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0032283",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "UMLS:C5558533",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -25,15 +41,23 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "T cell",
+  "cell_type_id": "CL:0000084",
   "tissue": "thymus",
+  "tissue_id": "UBERON:0002370",
   "assay": "flow cytometry and cultured thymus tissue biopsy histology",
-  "notes": "Observed across all three cDGA patients with disseminated NTM (Patient 1: infant of a diabetic mother, thymopoiesis on 2-month biopsy and naive T cells at 8 years; Patient 2: CHARGE syndrome, intact Hassall bodies and thymocytes at autopsy and detectable naive T cells at 3 months; Patient 3: chromosome 22q11.2 deletion, naive T cells from 6.8 months persisting over 6 years).",
+  "notes": "Observed across all three cDGA patients with disseminated NTM (Patient 1: infant of a diabetic mother, thymopoiesis on 2-month biopsy and naive T cells at 8 years; Patient 2: CHARGE syndrome, intact Hassall bodies and thymocytes at autopsy and detectable naive T cells at 3 months; Patient 3: chromosome 22q11.2 deletion, naive T cells from 6.8 months persisting over 6 years). Claim-only (semantic_triple: null, DESIGN.md A7 measured clinical outcome). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and EBI OLS4 (MONDO:0008564, HP:0032283, UMLS:C5558533, NCBITaxon:9606, CL:0000084, UBERON:0002370; assay_id omitted for composite assay).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ]
 }
