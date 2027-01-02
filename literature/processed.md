@@ -824,3 +824,4 @@
 | Brennand 2015 | 24686136 | 0 | 2027-01-01 | out of scope (0 claims) |
 | Roalf 2017 | 28865345 | 9 | 2027-01-01 | 3c67eeef, d0de015d, eed7748c, 8f464074, 19183176, db9e98d2, e0ce8276, 617e4438, 411fc304 |
 | Ursini 2018 | 29808008 | 0 | 2027-01-01 | out of scope (0 claims) |
+| Van Den Heuvel 2017 | 27690637 | 10 | 2027-01-01 | ac477569, 3ad971c6, c8d435a5, f39b68f8, fad3e9ab, 5bc0e268, f22dc291, 6aaee105, 8436848b, f4028b93 |
