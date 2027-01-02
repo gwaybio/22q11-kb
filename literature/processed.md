@@ -1060,3 +1060,4 @@
 | de Reuver 2025 | 39407041 | 6 | 2027-01-02 | pending_d92e2885, pending_c378bfb9, pending_c9b5c5ae, pending_cccd5369, pending_bfa1eb69, pending_68152515 |
 | Cilio Arroyuelo 2024 | 39336737 | 11 | 2027-01-02 | a13c4564, ccb7bc6d, eff7f2d6, 4ab6613e, 52cb8501, 7839fa12, 1a6eb7ca, 323becfc, d8149b51, 2b2ab97b, d700de6c |
 | Furukawa 2024 | 39189429 | 5 | 2027-01-02 | pending_1ddf7934, pending_f5aeadbf, pending_66e44081, pending_6fedc210, pending_7b509f84 |
+| Sahai 2024 | 39070380 | 0 | 2027-01-02 | out of scope (0 claims) |
