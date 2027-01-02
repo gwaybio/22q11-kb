@@ -15,9 +15,25 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005359",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "UMLS:C5558533",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "source_quote": "Cardiac surgery, if indicated, should not be delayed while awaiting CTTI. Of note, wound healing is normal in children with congenital athymia/cDGA.",
-  "notes": "Duke University Health System multidisciplinary clinical guidance (Cardiology section) based on institutional experience treating >100 children with congenital athymia/cDGA since 1993.",
+  "notes": "Duke University Health System multidisciplinary clinical guidance (Cardiology section) based on institutional experience treating >100 children with congenital athymia/cDGA since 1993. Claim-only (A7): natural-history observation of normal wound healing and surgical timing guidance. Grounded via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HP/CHEBI/UBERON/NCBITaxon; 2027-01-02).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,9 +42,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "organism": "human"
+  "organism": "human",
+  "organism_id": "NCBITaxon:9606"
 }

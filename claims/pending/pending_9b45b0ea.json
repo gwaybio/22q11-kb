@@ -15,9 +15,35 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0013730",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000988",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:4031",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:61049",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "source_quote": "The first-line treatments of the rash in children with aGVHD are topical moisturizers, steroid creams, and/or calcineurin inhibitor creams. If topical treatments are ineffective, low doses of a systemic calcineurin inhibitor (cyclosporine, tacrolimus) may be needed.",
-  "notes": "Duke University Health System multidisciplinary clinical guidance for managing autologous graft-versus-host disease (aGVHD) rash in children with congenital athymia/cDGA before and after cultured thymus tissue implantation (CTTI).",
+  "notes": "Duke University Health System multidisciplinary clinical guidance for managing autologous graft-versus-host disease (aGVHD) rash in children with congenital athymia/cDGA before and after cultured thymus tissue implantation (CTTI). Claim-only (A7): tiered multi-therapy clinical guidance combining generic drug classes and two alternative second-line systemic drugs (cyclosporine, tacrolimus). Grounded via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HP/CHEBI/UBERON/NCBITaxon; 2027-01-02).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,10 +52,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "knowledge_assertion",
   "organism": "human",
-  "tissue": "skin"
+  "tissue": "skin",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0002097"
 }
