@@ -8,7 +8,18 @@
   "source_date": "2014-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000119",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +31,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +59,5 @@
   "source_quote": "The smallest deleted segment in subjects with an urogenital anomaly was the region between LCR22-C and LCR22D.",
   "genotype": "central 22q11.2 deletion (LCR22-C to LCR22-D)",
   "assay": "oligonucleotide array CGH and SNP microarray mapping",
-  "notes": "Narrows the candidate locus for 22q11.2-associated renal and urinary tract malformations to the LCR22-C to LCR22-D interval (sparing TBX1; containing CRKL and LZTR1)."
+  "notes": "Narrows the candidate locus for 22q11.2-associated renal and urinary tract malformations to the LCR22-C to LCR22-D interval (sparing TBX1; containing CRKL and LZTR1). Claim-only (chromosomal smallest region of overlap LCR22-C to LCR22-D has no single gene/mutation CURIE). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:9606) and 22q11-kb entity registry (MONDO/HP/NCBIGene); RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }

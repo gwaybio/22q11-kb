@@ -8,7 +8,28 @@
   "source_date": "2014-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1399",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5594",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +41,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +69,5 @@
   "source_quote": "The recurrent central 22q11.2 deletion that overrides LCR22-D contains both the MAPK1 gene as well as the CRKL gene. Five of the six patients (83%) with this recurrent deletion presented with a congenital heart defect.",
   "genotype": "central-to-distal 22q11.2 deletion (LCR22-C to beyond LCR22-D; CRKL and MAPK1 deleted, TBX1 intact)",
   "assay": "cardiologic evaluation and microarray analysis",
-  "notes": "Combined cohort of 6 patients (3 newly reported in Families 6, 11, 13; 3 previously published; Table III): 5/6 (83%) had congenital heart defects (including VSD, ASD type 2, overriding aorta, and truncus arteriosus in 2 previously published cases), compared to 17% (8/46) in B-D/C-D deletions."
+  "notes": "Combined cohort of 6 patients (3 newly reported in Families 6, 11, 13; 3 previously published; Table III): 5/6 (83%) had congenital heart defects (including VSD, ASD type 2, overriding aorta, and truncus arteriosus in 2 previously published cases), compared to 17% (8/46) in B-D/C-D deletions. Claim-only (multi-gene deletion encompassing both CRKL and MAPK1; not attributable to a single gene CURIE). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:9606) and 22q11-kb entity registry (MONDO/HP/NCBIGene); RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }

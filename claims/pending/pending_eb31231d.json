@@ -8,11 +8,34 @@
   "source_date": "2014-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000079",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000077",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of the urinary system",
+    "object_id": "HP:0000079",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,10 +43,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +71,5 @@
   "source_quote": "Congenital anomalies of the kidneys or urinary tract were reported in 35% of the patients with a central 22q11.2 deletion.",
   "genotype": "central 22q11.2 deletion (LCR22-B to LCR22-D or LCR22-C to LCR22-D; CRKL deleted, TBX1 intact)",
   "assay": "renal ultrasound, clinical evaluation, and microarray analysis",
-  "notes": "Combined cohort of 46 patients (5/17 [29%] in B-D, 11/29 [38%] in C-D; Table III), matching the ~36% frequency reported in common 3 Mb 22q11.2 deletions. Anomalies in the new cohort included unilateral renal agenesis, dysplastic horseshoe kidney with cysts, ectopic ureter, vesicoureteral reflux, hydronephrosis, ureteropelvic junction stenosis, and IgM nephropathy."
+  "notes": "Combined cohort of 46 patients (5/17 [29%] in B-D, 11/29 [38%] in C-D; Table III), matching the ~36% frequency reported in common 3 Mb 22q11.2 deletions. Anomalies in the new cohort included unilateral renal agenesis, dysplastic horseshoe kidney with cysts, ectopic ureter, vesicoureteral reflux, hydronephrosis, ureteropelvic junction stenosis, and IgM nephropathy. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:9606) and 22q11-kb entity registry (MONDO/HP/NCBIGene); RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }
