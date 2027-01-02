@@ -13,12 +13,40 @@
   "source_date": "2017-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Blinded immunohistological quantification of parvalbumin-immunoreactive (PV-IR) cells across all layers of the anterior cingulate cortex (3-4 sections per animal) in 2-3 month-old male LgDel/+ mice vs wild-type controls (n = 7 animals per group; Dunnett's / Welch's test, Fig. 1a).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003246",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19293",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Blinded immunohistological quantification of parvalbumin-immunoreactive (PV-IR) cells across all layers of the anterior cingulate cortex (3-4 sections per animal) in 2-3 month-old male LgDel/+ mice vs wild-type controls (n = 7 animals per group; Dunnett's / Welch's test, Fig. 1a). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (UBERON/CL/MP/OBI): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE MP:0003246 (loss of GABAergic neurons); marker gene NCBIGene:19293 (Pvalb); AnimalModel/genotype MGI:3702642 (Del(16Dgcr2-Hira)1Rak, LgDel); context NCBITaxon:10090 (Mus musculus), CL:4023018 (pvalb GABAergic interneuron), UBERON:0009835 (anterior cingulate cortex), OBI:0001986 (immunohistochemistry). RTX-KG2 check unavailable locally (No module named 'literature.rtx_kg2').",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "loss of GABAergic neurons",
+    "object_id": "MP:0003246",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "Our analysis shows that, relative to their control wild-type (WT) mice, adult LgDel/+ mice displayed higher oxidative stress (+125% 8-oxo-dG immunoreactivity intensity), decreased number of PV-IR cells (\u221222%), and PV-IR cells surrounded by WFA-labeled PNN (-38%).",
   "curation_history": [
@@ -26,22 +54,27 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "parvalbumin-immunoreactive inhibitory interneuron",
-  "cell_type_id": null,
+  "cell_type_id": "CL:4023018",
   "tissue": "anterior cingulate cortex",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0009835",
   "genotype": "LgDel/+",
-  "genotype_id": null,
+  "genotype_id": "MGI:3702642",
   "construct": null,
   "assay": "parvalbumin immunohistochemistry",
-  "assay_id": null,
+  "assay_id": "OBI:0001986",
   "variant": null
 }
