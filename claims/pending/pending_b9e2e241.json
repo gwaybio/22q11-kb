@@ -8,7 +8,18 @@
   "source_date": "2019-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +30,18 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "genome-wide SNP genotyping array and polygenic risk scoring",
+  "assay_id": "OBI:0002031",
   "pending_id": "b9e2e241",
   "claim_text": "In European-ancestry schizophrenia cases from the Psychiatric Genomics Consortium (21,088 cases, 20,222 controls), carriers of previously implicated schizophrenia risk CNVs (n = 407, including 56 with 22q11.2 deletions) have a significantly lower mean schizophrenia polygenic risk score than non-carrier cases (PRS1 = 0.70 vs 0.97, p = 0.03), and this reduction strengthens with increasing CNV effect size.",
   "claim_type": "genetic_association",
@@ -31,5 +49,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "In cases, the mean polygenic risk score for CNV carriers is significantly lower than for noncarriers (PRS1=0.70 in carriers vs. 0.97 in non-carriers, p=0.03) (Table 2). This relationship is stronger with increasing risk from the specific CNVs.",
-  "notes": "From 33 European-ancestry Psychiatric Genomics Consortium case-control samples (21,088 schizophrenia cases, 20,222 controls; 407 case carriers and 115 control carriers of implicated CNVs, including 56 case carriers and 0 control carriers of 22q11.2 deletions in Table 1; Table 2 reports p = 0.027 for case carriers mean PRS1 = 0.70, SE = 0.120 vs non-carriers 0.97, SE = 0.017; controls non-carrier mean PRS1 = -1.01)."
+  "notes": "From 33 European-ancestry Psychiatric Genomics Consortium case-control samples (21,088 schizophrenia cases, 20,222 controls; 407 case carriers and 115 control carriers of implicated CNVs, including 56 case carriers and 0 control carriers of 22q11.2 deletions in Table 1; Table 2 reports p = 0.027 for case carriers mean PRS1 = 0.70, SE = 0.120 vs non-carriers 0.97, SE = 0.017; controls non-carrier mean PRS1 = -1.01). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer and OLS4 OBI (OBI:0002031, genotyping by SNP array assay); claim-only (semantic_triple: null): quantitative comparison of mean schizophrenia polygenic risk score across CNV carriers vs non-carrier cases (no valid Biolink triple in edge_constraints.yaml)."
 }
