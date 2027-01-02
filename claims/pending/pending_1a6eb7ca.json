@@ -11,7 +11,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,12 +41,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +69,5 @@
   "genotype": "22q11.2 rearrangements",
   "claim_text": "Among 21 deceased patients with 22q11.2 rearrangements, 85.71% (18/21) presented with extracardiac clinical signs and symptoms in addition to congenital heart disease—most frequently dysmorphic features (13 patients, 68.42%)—while 14.28% (3/21) presented with congenital heart disease alone.",
   "source_quote": "Additional signs and symptoms were identified in 18 out of the 21 patients (85.71%), while 3 individuals presented with CHD alone (14.28%). The most frequent phenotypic additional defects included dysmorphic features and it was present in 13 patients (68.42%).",
-  "notes": "Note: 13/19 = 68.42% (paper denominator appears to be 19 patients with available dysmorphology data rather than 21)."
+  "notes": "Note: 13/19 = 68.42% (paper denominator appears to be 19 patients with available dysmorphology data rather than 21). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & OLS4 (MONDO:0018923, MONDO:0012020, HP:0001627, HP:0001999; NCBITaxon:9606). Claim-only (semantic_triple: null): compound extracardiac/CHD phenotype frequency breakdown in deceased subgroup."
 }

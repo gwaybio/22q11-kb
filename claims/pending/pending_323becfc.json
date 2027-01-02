@@ -11,7 +11,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,12 +36,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "genotype": "22q11.2 rearrangements",
   "claim_text": "Among 21 deceased patients with 22q11.2 rearrangements, 13 (61.9%) underwent cardiac surgery, of whom 15.38% (2/13) died intraoperatively, 38.46% (5/13) died in the immediate postoperative period, and 38.46% (5/13) died later after surgery.",
   "source_quote": "In total, 13 out of 21 patients underwent cardiac surgery (61.9%). Of those 13 individuals, 2 died during surgery (15.38%), 5 died in the immediate postoperative period (38.46%), 5 died some days after surgery (38.46%), and in 1 patient, this information was not available.",
-  "notes": "Nine of the 13 surgical patients (69.23%) underwent cardiac surgery before 45 days of life and seven within the first month of life."
+  "notes": "Nine of the 13 surgical patients (69.23%) underwent cardiac surgery before 45 days of life and seven within the first month of life. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & OLS4 (MONDO:0018923, MONDO:0012020, HP:0001627; NCBITaxon:9606). Claim-only (semantic_triple: null): cardiac surgical mortality timing clinical outcome."
 }

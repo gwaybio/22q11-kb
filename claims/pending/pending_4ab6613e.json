@@ -11,7 +11,38 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001626",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002878",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100806",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,12 +51,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +79,5 @@
   "genotype": "22q11.2 rearrangements",
   "claim_text": "Cardiovascular causes are the leading cause of death in patients with 22q11.2 rearrangements, accounting for 71.42% (15/21) of deaths—as a single cause in 57.1% (12/21) and combined with respiratory, hematological, or septic causes in 14.28% (3/21).",
   "source_quote": "It was registered as a single cause of death in 12 patients (57.1%) or in combination with other causes in 3 patients (14.28%) (cardiovascular added to respiratory failure, cardiovascular plus hematological causes, and cardiac added to sepsis). Considering both groups together, mortality from cardiovascular causes accounts for up to 71.42%.",
-  "notes": "All 21 deceased patients in the cohort had congenital heart disease (CHD)."
+  "notes": "All 21 deceased patients in the cohort had congenital heart disease (CHD). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & OLS4 (MONDO:0018923, MONDO:0012020, HP:0001626, HP:0001627, HP:0002878, HP:0100806; NCBITaxon:9606). Claim-only (semantic_triple: null): cause-of-death clinical outcome breakdown."
 }

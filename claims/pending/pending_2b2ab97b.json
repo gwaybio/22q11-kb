@@ -11,7 +11,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000005",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,12 +36,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "genotype": "22q11.2 microdeletion and 22q11.2 microduplication",
   "claim_text": "In a cohort of 223 patients with 22q11.2 rearrangements, only 8.5% (17/198) of 22q11.2 microdeletions were inherited from a parent, whereas 57.89% (11/19) of 22q11.2 microduplications were inherited.",
   "source_quote": "In patients with deletions, 17 out of the 198 deletions were inherited (8.5%), while 11/19 of the duplications were inherited, representing more than half of the cases (57.89%).",
-  "notes": "Across the full cohort (n=223), 131 (58.74%) rearrangements were de novo, 29 (13%) were inherited, and 63 (28.25%) had unknown inheritance."
+  "notes": "Across the full cohort (n=223), 131 (58.74%) rearrangements were de novo, 29 (13%) were inherited, and 63 (28.25%) had unknown inheritance. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & OLS4 (MONDO:0018923, MONDO:0012020, HP:0000005; NCBITaxon:9606). Claim-only (semantic_triple: null): parental inheritance rate comparison between 22q11.2 microdeletions and microduplications."
 }

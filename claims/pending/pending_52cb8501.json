@@ -11,7 +11,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100806",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002878",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000083",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,12 +46,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +74,5 @@
   "genotype": "22q11.2 rearrangements",
   "claim_text": "Among 21 deceased patients with 22q11.2 rearrangements, sepsis is the second most frequent standalone cause of death (2/21, 9.52%), followed by respiratory failure (1/21, 4.76%) and renal failure (1/21, 4.76%).",
   "source_quote": "The second most frequent cause of death was sepsis in two patients (9.52%). One patient died from respiratory failure (4.76%) and one from renal failure (4.76%).",
-  "notes": "An additional patient died from combined cardiorespiratory arrest plus sepsis (total 3 sepsis-associated deaths); cause of death was unavailable in 2/21 (9.52%) patients."
+  "notes": "An additional patient died from combined cardiorespiratory arrest plus sepsis (total 3 sepsis-associated deaths); cause of death was unavailable in 2/21 (9.52%) patients. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & OLS4 (MONDO:0018923, MONDO:0012020, HP:0100806, HP:0002878, HP:0000083; NCBITaxon:9606). Claim-only (semantic_triple: null): multi-cause mortality clinical outcome breakdown."
 }
