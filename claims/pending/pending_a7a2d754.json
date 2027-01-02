@@ -14,7 +14,23 @@
   "source_tier": "primary",
   "source_quote": "Overall, S6 phosphorylation in patient lymphocytes did not differ from controls (Figure 2A). However, within the patient cohort, those with higher activation of PI3K pathway after PBMCs stimulation, as assessed by measure of S6 phosphorylation, tended to have higher percentages and absolute counts of B cells (Figure 1E).",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6194",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0043491",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "supporting_dois": [],
@@ -25,13 +41,22 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "peripheral blood mononuclear cell",
+  "cell_type_id": "CL:2000001",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "assay": "ex vivo PBMC stimulation (PMA-ionomycin or CD3/CD28 Dynabeads, 3h) and phospho-S6 flow cytometry",
-  "notes": "Null result for patient vs paired healthy control comparison (pS6 index); S6 phosphorylation was not performed in Pt10 (patient without DGCR8 deletion)."
+  "assay_id": "OBI:0000916",
+  "notes": "Null result for patient vs paired healthy control comparison (pS6 index); S6 phosphorylation was not performed in Pt10 (patient without DGCR8 deletion). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (GO/CL/UBERON/OBI): MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:6194 (RPS6), GO:0043491 (phosphatidylinositol 3-kinase/protein kinase B signal transduction); context NCBITaxon:9606 (Homo sapiens), CL:2000001 (peripheral blood mononuclear cell), UBERON:0000178 (blood), OBI:0000916 (flow cytometry assay). Claim-only (semantic_triple: null per DESIGN.md A7): null patient-control comparison for ex vivo S6 phosphorylation with within-cohort trend; RTX-KG2 triple check N/A."
 }

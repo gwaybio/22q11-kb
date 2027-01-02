@@ -14,7 +14,23 @@
   "source_tier": "primary",
   "source_quote": "Overall, correlation values of ≥ 0.5 or ≥ -0.5 were noted for CD3 (cor = -0.50, p = 0.09), RTE (cor = -0.50, p = 0.08), CD4 (cor = -0.50, p = 0.07), and CD16/CD56 (cor = 0.51, p = 0.07; Figure 1A) when considering cell populations as a percentage in the patient group.",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:54487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0040088",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "supporting_dois": [],
@@ -25,13 +41,22 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "lymphocyte",
+  "cell_type_id": "CL:0000542",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "assay": "TaqMan quantitative real-time PCR and peripheral whole-blood flow cytometry",
-  "notes": "Exploratory Pearson correlations using pre-specified threshold |r| >= 0.5 and p < 0.1 for rare-disease small sample size (n=13); none reached p < 0.05 for cell percentages."
+  "assay_id": null,
+  "notes": "Exploratory Pearson correlations using pre-specified threshold |r| >= 0.5 and p < 0.1 for rare-disease small sample size (n=13); none reached p < 0.05 for cell percentages. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HP/CL/UBERON): MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:54487 (DGCR8), HP:0040088 (Abnormal lymphocyte count); context NCBITaxon:9606 (Homo sapiens), CL:0000542 (lymphocyte), UBERON:0000178 (blood), assay_id left null (composite qRT-PCR + flow cytometry). Claim-only (semantic_triple: null per DESIGN.md A7): exploratory non-significant (p >= 0.05) correlations across multiple lymphocyte subpopulations; RTX-KG2 triple check N/A."
 }

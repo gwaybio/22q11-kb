@@ -14,7 +14,28 @@
   "source_tier": "primary",
   "source_quote": "We thus represented results as the ratio between the value obtained in the patient and that obtained in the paired healthy donor in each experimental condition (STAT1 index). We showed that there are no substantial differences between patients and healthy controls as evidenced by a STAT1 index close to 1 both after 48h and 72 h of stimulation (Figure 2C).",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6772",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:3440",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0060337",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "supporting_dois": [],
@@ -25,13 +46,22 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "peripheral blood mononuclear cell",
+  "cell_type_id": "CL:2000001",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "assay": "ex vivo IFN2alpha (300 U/mL, 48h and 72h) PBMC stimulation and intracellular STAT1 flow cytometry",
-  "notes": "Null result (STAT1 index close to 1 at 48h and 72h) in pediatric 22q11.2DS patients vs paired healthy controls (control group 1)."
+  "assay_id": "OBI:0000916",
+  "notes": "Null result (STAT1 index close to 1 at 48h and 72h) in pediatric 22q11.2DS patients vs paired healthy controls (control group 1). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (GO/CL/UBERON/OBI): MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:6772 (STAT1), NCBIGene:3440 (IFNA2), GO:0060337 (type I interferon-mediated signaling pathway); context NCBITaxon:9606 (Homo sapiens), CL:2000001 (peripheral blood mononuclear cell), UBERON:0000178 (blood), OBI:0000916 (flow cytometry assay). Claim-only (semantic_triple: null per DESIGN.md A7): null finding of no substantial difference in ex vivo type I interferon responsiveness; RTX-KG2 triple check N/A."
 }

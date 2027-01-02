@@ -14,7 +14,23 @@
   "source_tier": "primary",
   "source_quote": "The expression of Siglec-1 on monocytes was increased in 5 patients, three of whom exhibited symptoms consistent with a viral infection at the time of the sample collection.",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6614",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005108",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "supporting_dois": [],
@@ -25,13 +41,22 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "monocyte",
+  "cell_type_id": "CL:0000576",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "assay": "peripheral whole-blood flow cytometry",
-  "notes": "Overall monocyte Siglec-1 expression did not differ significantly between patients and controls (Discussion); elevations in 3/5 positive patients coincided with clinical viral infection symptoms."
+  "assay_id": "OBI:0000916",
+  "notes": "Overall monocyte Siglec-1 expression did not differ significantly between patients and controls (Discussion); elevations in 3/5 positive patients coincided with clinical viral infection symptoms. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (CL/UBERON/OBI): MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:6614 (SIGLEC1), MONDO:0005108 (viral infectious disease); context NCBITaxon:9606 (Homo sapiens), CL:0000576 (monocyte), UBERON:0000178 (blood), OBI:0000916 (flow cytometry assay). Claim-only (semantic_triple: null per DESIGN.md A7): descriptive cohort observation of monocyte Siglec-1 elevation without overall patient-control difference; RTX-KG2 triple check N/A."
 }
