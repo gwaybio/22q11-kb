@@ -1248,3 +1248,4 @@
 | Annerén 1989 | 2711536 | 7 | 2027-01-02 | pending_e15bed58, pending_d3f8004d, pending_58f06d79, pending_9803e021, pending_a709bbed, pending_5f3c4c1f, pending_874556f0 |
 | Maeder 2022 | 34453525 | 13 | 2027-01-02 | 9a703ec1,ff8dcb2c,6cdc088a,17bbf690,55423c4e,9a6db970,70c4e927,06ffe987,97e1df7f,2ce9d8f9,6851f04e,29e1db16,d4b688cb |
 | Oluwafemi 2021 | 34356046 | 10 | 2027-01-02 | 0b9adce9, d5e046d9, c7a999d2, 7d82b97b, bfd7020a, c91b9563, ffc03ba3, b98729d0, bd468938, a9d4cc29 |
+| Choi 2021 | 34220691 | 6 | 2027-01-02 | c603b10c, 235a971b, a21630c3, 0efa4137, 5f6b866e, 76d8b026 |
