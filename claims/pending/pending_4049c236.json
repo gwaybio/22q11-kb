@@ -10,7 +10,13 @@
   "source_year": 2023,
   "source_date": "2023-12-04",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,12 +28,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +54,5 @@
   "pending_id": "4049c236",
   "claim_text": "Among 44 Polish caregivers of children with 22q11.2 deletion syndrome, family (65.9%, 29/44) and Internet/Facebook support groups (34.1%, 15/44) were the most frequently reported sources of support, whereas only 18.1% (8/44) could often or always count on physician support and 11.4% (5/44) on other medical personnel.",
   "source_quote": "Among the sources of support in general, the family turned out to be the most frequently indicated (29 respondents – 65.9%), followed by Internet/Facebook support groups (selected by 15 respondents – 34.1%). At the same time, only 8 respondents (18.1%) reported being (always or often) able to count on the support of their physician, and 5 (11.4%) – on the support of other medical personnel.",
-  "notes": "Cross-sectional online survey of 44 Polish caregivers of children with 22q11.2DS. Matches Table 5 combined 'often' and 'always' responses; note 93.2% of respondents were recruited via a 22q11DS support group."
+  "notes": "Cross-sectional online survey of 44 Polish caregivers of children with 22q11.2DS. Matches Table 5 combined 'often' and 'always' responses; note 93.2% of respondents were recruited via a 22q11DS support group. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer: MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens); survey assay ungrounded in OBI. Claim-only (semantic_triple: null per DESIGN.md A7): caregiver social and medical support-source observation; RTX-KG2 triple check N/A."
 }
