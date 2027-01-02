@@ -8,7 +8,23 @@
   "source_date": "2010-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O43435",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0045",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,13 +35,18 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": "HEK293",
-  "cell_line_id": null,
+  "cell_line_id": "CVCL_0045",
   "cell_type": null,
   "cell_type_id": null,
   "tissue": null,
@@ -34,7 +55,7 @@
   "genotype_id": null,
   "construct": "c.129_185del57 TBX1-pcDNA3",
   "assay": "cycloheximide chase and western blot",
-  "assay_id": null,
+  "assay_id": "OBI:0000854",
   "variant": {
     "text": "c.129_185del57 (p.Pro43_Pro61del)",
     "reference_sequence": "not stated"
@@ -46,5 +67,5 @@
   "evidence_type": "ECO:0000178",
   "knowledge_level": "statistical_association",
   "source_quote": "There was no significant difference in the basal level of TBX1 protein expressed in cells transfected with the wild-type TBX1 or mutated TBX1 construct in three independent experiments (p=0.549). There was a significant difference in the rate at which intracellular TBX1 levels decreased after treatment with cycloheximide with the mutant protein being less stable in three independent experiments (p=0.003; figure 3).",
-  "notes": "HEK293 cells treated with 25 ug/ml cycloheximide 24 h post-transfection and lysed at 2 h intervals over 0–6 h; TBX1 normalized to nucleolin loading control. Regression slopes across three replicates: -4.6% (wild-type TBX1) vs. -17.8% (p.Pro43_Pro61del TBX1), p=0.003."
+  "notes": "HEK293 cells treated with 25 ug/ml cycloheximide 24 h post-transfection and lysed at 2 h intervals over 0–6 h; TBX1 normalized to nucleolin loading control. Regression slopes across three replicates: -4.6% (wild-type TBX1) vs. -17.8% (p.Pro43_Pro61del TBX1), p=0.003. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri batch-ground), UniProtKB, Cellosaurus, and EBI OLS4 OBI: NCBIGene:6899 (TBX1), UniProtKB:O43435 (TBX1_HUMAN), CVCL_0045 (HEK293); context NCBITaxon:9606, CVCL_0045, OBI:0000854; variant not normalized because reference_sequence is 'not stated'. Claim-only (semantic_triple: null, DESIGN.md A7): mutant-specific intracellular protein stability assay without a valid edge_constraints.yaml predicate; RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

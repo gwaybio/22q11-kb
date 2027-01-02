@@ -8,7 +8,23 @@
   "source_date": "2010-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008542",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +35,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -34,7 +55,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "haplotype-tagging SNP genotyping and UNPHASED association analysis",
-  "assay_id": null,
+  "assay_id": "OBI:0000435",
   "variant": null,
   "pending_id": "cee98901",
   "claim_text": "In 356 patients with non-syndromic tetralogy of Fallot, common TBX1 haplotype-tagging SNPs show no statistically significant association with tetralogy of Fallot susceptibility after correction for multiple testing, with only nominal uncorrected associations at rs739374, rs6518580, and rs5993820 (p=0.016–0.025).",
@@ -43,5 +64,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Three SNPs (rs739374, rs6518580 and rs5993820) showed borderline significant association (p=0.016–0.025) with TOF in 356 cases. However, this seems unlikely to reflect true association as these results do not withstand correction for multiple testing.",
-  "notes": "Negative association result; 20 htSNPs across TBX1 (16 HapMap CEU htSNPs with MAF > 0.05 and r2 > 0.8 plus 4 sequencing-identified SNPs) genotyped in 356 White European non-syndromic TOF probands (203 trios, 80 duos, 67 singletons, 6 multiplex probands) and 182 healthy controls. Study had >80% power at p < 10^-5 to detect OR > 2.0, but low power for relative risks < 2.0."
+  "notes": "Negative association result; 20 htSNPs across TBX1 (16 HapMap CEU htSNPs with MAF > 0.05 and r2 > 0.8 plus 4 sequencing-identified SNPs) genotyped in 356 White European non-syndromic TOF probands (203 trios, 80 duos, 67 singletons, 6 multiplex probands) and 182 healthy controls. Study had >80% power at p < 10^-5 to detect OR > 2.0, but low power for relative risks < 2.0. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri batch-ground), JAX HPO, and EBI OLS4 OBI: NCBIGene:6899 (TBX1), HP:0001636 (Tetralogy of Fallot), MONDO:0008542 (tetralogy of fallot); context NCBITaxon:9606, OBI:0000435. Claim-only (semantic_triple: null, DESIGN.md A7): null statistical association finding restricted to common TBX1 haplotype-tagging SNPs (not a gene-level negation); RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
