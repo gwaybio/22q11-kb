@@ -10,17 +10,42 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5625",
+      "name": "PRODH",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:400892",
+      "name": "BCRP2",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "f1dd1422",
@@ -31,5 +56,5 @@
   "knowledge_level": "observation",
   "source_quote": "Two patients” with deletions characterised as “typical deletions” with P250, turned out to be shorter after analysis with P324 (from PRODH to FLJ42953) compared with the remaining 52.",
   "assay": "MLPA (P250 and P324 kits)",
-  "notes": "Verbatim quote retains stray closing quotation mark after patients from the published PMC text. Combined P250 + P324 testing identified these 2 shorter atypical deletions (3% of n=63)."
+  "notes": "Verbatim quote retains stray closing quotation mark after patients from the published PMC text. Combined P250 + P324 testing identified these 2 shorter atypical deletions (3% of n=63). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:9606) and NCBI Gene: MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:5625 (PRODH), NCBIGene:400892 (BCRP2; MLPA probe FLJ42953 is an NCBI Gene clone name for BCRP2/HGNC:1015 at 22q11.21), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): diagnostic MLPA kit comparison and atypical deletion breakpoint reclassification. RTX-KG2 check N/A for claim-only."
 }
