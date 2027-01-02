@@ -8,7 +8,28 @@
   "source_date": "2022-10-23",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:54487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q8WYQ5",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_A4DR",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0057",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,21 +40,26 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": "HVRDe009-A-1",
-  "cell_line_id": null,
+  "cell_line_id": "CVCL_A4DR",
   "cell_type": "human embryonic stem cell",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0002322",
   "tissue": null,
   "tissue_id": null,
   "genotype": null,
   "genotype_id": null,
   "construct": "DGCR8+/- (CRISPR-Cas9 monoallelic donor DNA insertion in exon 3 of DGCR8 in HuES9)",
-  "assay_id": null,
+  "assay_id": "OBI:0000854",
   "variant": null,
   "pending_id": "c5b01a10",
   "claim_text": "Heterozygous disruption of DGCR8 in human embryonic stem cell clones (HVRDe009-A-1-A11, -B3, -C4, and -E9) reduces DGCR8 protein levels by at least 40-50% in each clone compared to the parental wild-type HuES9 cell line, as measured by Western blot.",
@@ -43,5 +69,5 @@
   "knowledge_level": "observation",
   "assay": "Western blot",
   "source_quote": "On the other hand, DGCR8 protein levels were decreased by at least 40–50% based on Western blot detections in each clone (Figure 4b,c and Supplementary Figure S7b).",
-  "notes": "Western blot densitometry normalized to beta-actin and parental HuES9 levels across all four DGCR8+/- single-cell clones."
+  "notes": "Western blot densitometry normalized to beta-actin and parental HuES9 levels across all four DGCR8+/- single-cell clones. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer (NCBIGene:54487, UniProtKB:Q8WYQ5), Cellosaurus (CVCL_A4DR, CVCL_0057), and OLS (CL:0002322, OBI:0000854); claim-only (semantic_triple: null) for quantitative protein abundance measurement."
 }

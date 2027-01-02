@@ -8,7 +8,23 @@
   "source_date": "2022-10-23",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:54487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_A4DR",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0057",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,21 +35,26 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": "HVRDe009-A-1",
-  "cell_line_id": null,
+  "cell_line_id": "CVCL_A4DR",
   "cell_type": "human embryonic stem cell",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0002322",
   "tissue": null,
   "tissue_id": null,
   "genotype": null,
   "genotype_id": null,
   "construct": "DGCR8+/- (CRISPR-Cas9 monoallelic donor DNA insertion in exon 3 of DGCR8 in HuES9)",
-  "assay_id": null,
+  "assay_id": "OBI:0000911",
   "variant": null,
   "pending_id": "4c55a593",
   "claim_text": "In four human embryonic stem cell single-cell clones carrying a heterozygous CRISPR-Cas9 exon 3 disruption of DGCR8 (HVRDe009-A-1-A11, -B3, -C4, and -E9), DGCR8 mRNA levels measured by RT-qPCR fluctuate slightly but do not differ considerably from the parental wild-type HuES9 cell line.",
@@ -43,5 +64,5 @@
   "knowledge_level": "observation",
   "assay": "RT-qPCR (TaqMan gene expression assay)",
   "source_quote": "When determining the DGCR8 mRNA levels by real-time quantitative PCR, the clones showed slightly fluctuating but not considerably different levels when compared with their HuES9 stem-cell ancestor (homozygous to the wild-type DGCR8 allele).",
-  "notes": "Consistent with autoregulatory homeostatic control of DGCR8 mRNA despite monoallelic gene disruption; normalized to RPLP0 or PolR2A."
+  "notes": "Consistent with autoregulatory homeostatic control of DGCR8 mRNA despite monoallelic gene disruption; normalized to RPLP0 or PolR2A. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer (NCBIGene:54487), Cellosaurus (CVCL_A4DR, CVCL_0057), and OLS (CL:0002322, OBI:0000911); claim-only (semantic_triple: null) for null/homeostatic mRNA expression observation."
 }
