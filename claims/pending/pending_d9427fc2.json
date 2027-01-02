@@ -8,7 +8,18 @@
   "source_date": "2025-08-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:47612",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,14 +30,19 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
-  "tissue_id": null,
+  "cell_type_id": "CL:2000044",
+  "tissue_id": "UBERON:0000120",
   "genotype_id": null,
   "construct": null,
   "assay_id": null,
@@ -43,5 +59,5 @@
   "assay": "transendothelial electrical resistance (TEER) via ECIS",
   "claim_text": "Treatment with 100 uM bezafibrate significantly increases transendothelial electrical resistance (TEER) in human 22q11.2 deletion syndrome iBMEC monolayers compared to untreated 22q11.2 deletion syndrome iBMECs (P < 0.05).",
   "source_quote": "Through the transendothelial electrical resistance assay (TEER), we found that treatment with bezafibrate enhanced resistance of the monolayer in 22qDS iBMECs relative to untreated (Fig. 2, D and E; *P < 0.05), indicating improved barrier function.",
-  "notes": "100 uM bezafibrate added 2-3 hours prior to confluency; maximal TEER assessed 36 hours later; n = 4 lines; Fig. 2D-E."
+  "notes": "100 uM bezafibrate added 2-3 hours prior to confluency; maximal TEER assessed 36 hours later; n = 4 lines; Fig. 2D-E. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (NCBITaxon:9606); RTX-KG2 TRAPI check unavailable in khepri batch-ground (missing literature.rtx_kg2 module). Claim-only (measured cellular TEER assay in human 22q11.2DS iBMEC monolayers)."
 }

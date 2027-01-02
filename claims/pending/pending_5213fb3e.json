@@ -8,7 +8,28 @@
   "source_date": "2025-08-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:47612",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:28939",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0072593",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,14 +40,19 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
-  "tissue_id": null,
+  "cell_type_id": "CL:2000044",
+  "tissue_id": "UBERON:0000120",
   "genotype_id": null,
   "construct": null,
   "assay_id": null,
@@ -43,5 +69,5 @@
   "assay": "CellRox/MitoSox ROS assay and TEER barrier assay",
   "claim_text": "In human 22q11.2 deletion syndrome iBMECs, bezafibrate has no effect on cellular or mitochondrial ROS accumulation, and treatment with the antioxidant N-acetyl cysteine has no effect on barrier function.",
   "source_quote": "To further examine whether the impaired barrier phenotype in 22qDS iBMECs is downstream of ROS accumulation, we treated cells with varying concentrations of N-acetyl cysteine, a ROS scavenger (49). No effect of this antioxidant treatment on barrier function was detected (fig. S2D), suggesting that ROS accumulation is not a major driver of the iBMECs impairment in 22qDS.",
-  "notes": "Negative mechanistic finding showing ROS scavenging does not rescue barrier integrity and bezafibrate acts independently of ROS reduction (fig. S2C-D)."
+  "notes": "Negative mechanistic finding showing ROS scavenging does not rescue barrier integrity and bezafibrate acts independently of ROS reduction (fig. S2C-D). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (NCBITaxon:9606); RTX-KG2 TRAPI check unavailable in khepri batch-ground (missing literature.rtx_kg2 module). Claim-only (null effects of bezafibrate on ROS and N-acetylcysteine on TEER barrier function)."
 }

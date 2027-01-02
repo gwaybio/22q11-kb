@@ -8,7 +8,18 @@
   "source_date": "2025-08-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006754",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,14 +30,19 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
-  "tissue_id": null,
+  "cell_type_id": "CL:2000044",
+  "tissue_id": "UBERON:0000120",
   "genotype_id": null,
   "construct": null,
   "assay_id": null,
@@ -43,5 +59,5 @@
   "assay": "ATP quantification and mitochondrial DNA copy number assay",
   "claim_text": "Human 22q11.2 deletion syndrome iBMECs have significantly decreased ATP production relative to control iBMECs (P < 0.05) with no difference in mitochondrial DNA copy number.",
   "source_quote": "Based on these findings, we anticipated decreased ATP production, and indeed we observed a deficit in the amount of ATP present in 22qDS iBMECs relative to controls (Fig. 1G, *P < 0.05). As these mitochondrial deficits could be due to decreased mitochondrial number in 22qDS iBMECs, we quantified mitochondrial content by assessing mitochondrial DNA copy number (Fig. 1H) and observed no difference.",
-  "notes": "Demonstrates bioenergetic ATP deficit independent of mitochondrial mass; Fig. 1G-H."
+  "notes": "Demonstrates bioenergetic ATP deficit independent of mitochondrial mass; Fig. 1G-H. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (NCBITaxon:9606); RTX-KG2 TRAPI check unavailable in khepri batch-ground (missing literature.rtx_kg2 module). Claim-only (cellular ATP production deficit with unchanged mtDNA copy number; no Disease->Pathway predicate)."
 }

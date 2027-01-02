@@ -8,7 +8,28 @@
   "source_date": "2025-08-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:47612",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006035",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:6430609",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,15 +40,20 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
-  "tissue_id": null,
-  "genotype_id": null,
+  "cell_type_id": "CL:2000044",
+  "tissue_id": "UBERON:0003499",
+  "genotype_id": "MGI:6430609",
   "construct": null,
   "assay_id": null,
   "variant": null,
@@ -43,5 +69,5 @@
   "assay": "LC/MS pharmacokinetics and transmission electron microscopy",
   "claim_text": "Oral 0.5% bezafibrate-enriched chow for 4 weeks achieves higher bezafibrate concentration in serum than brain (poor brain penetration; P < 0.05 to P < 0.01) and significantly restores intramitochondrial density in Df(h22q11)/+ mouse BBB endothelial cells (P < 0.05) without changing mitochondrial content.",
   "source_quote": "We characterized the mitochondria in BBB-ECs isolated from the 22qMc brain and found no effect of treatment on mitochondrial content (Fig. 4A). However, we did observe an impact on intramitochondrial density (Fig. 4, B and C, *P < 0.05) by EM, demonstrating that that in vivo treatment with bezafibrate had positive effects on mitochondrial phenotype in the BBB",
-  "notes": "Note source paper typo 'that that' preserved verbatim in source_quote. Serum vs brain LC/MS data in fig. S3; EM data in Fig. 4A-C."
+  "notes": "Note source paper typo 'that that' preserved verbatim in source_quote. Serum vs brain LC/MS data in fig. S3; EM data in Fig. 4A-C. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (NCBITaxon:10090); RTX-KG2 TRAPI check unavailable in khepri batch-ground (missing literature.rtx_kg2 module). Claim-only (combines serum-vs-brain PK profile with TEM intramitochondrial density rescue and null content change)."
 }

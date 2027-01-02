@@ -8,26 +8,59 @@
   "source_date": "2025-08-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:47612",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0021112",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:6430609",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "bezafibrate",
+    "subject_id": "CHEBI:47612",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "impaired social recognition",
+    "object_id": "MP:0021112",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
-  "tissue_id": null,
-  "genotype_id": null,
+  "tissue_id": "UBERON:0000955",
+  "genotype_id": "MGI:6430609",
   "construct": null,
   "assay_id": null,
   "variant": null,
@@ -43,5 +76,5 @@
   "assay": "three-chamber social preference/social memory test and open field test",
   "claim_text": "Four weeks of 0.5% bezafibrate-enriched chow restores social memory in Df(h22q11)/+ mice by significantly increasing interaction time with a novel mouse compared to untreated Df(h22q11)/+ mice (P < 0.05), without altering open-field distance traveled or center arena activity.",
   "source_quote": "As expected, we found that 22qMc performed at control levels in the social preference task but did exhibit impairment in social memory (Fig. 6, A and B) (68, 69). This deficit was restored in 22qMc treated with bezafibrate, as they show an increase in the percentage of time spent interacting with a novel mouse, compared to untreated 22qMc (Fig. 6B, *P < 0.05).",
-  "notes": "Fig. 6A-D; no effect of genotype or bezafibrate treatment on open field locomotion or anxiety-like center arena activity."
+  "notes": "Fig. 6A-D; no effect of genotype or bezafibrate treatment on open field locomotion or anxiety-like center arena activity. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (NCBITaxon:10090); RTX-KG2 TRAPI check unavailable in khepri batch-ground (missing literature.rtx_kg2 module)."
 }

@@ -8,7 +8,38 @@
   "source_date": "2025-08-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:47612",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:55669",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9927",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:51024",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:56947",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,14 +50,19 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
-  "tissue_id": null,
+  "cell_type_id": "CL:2000044",
+  "tissue_id": "UBERON:0000120",
   "genotype_id": null,
   "construct": null,
   "assay_id": null,
@@ -43,5 +79,5 @@
   "assay": "transcript expression analysis (qPCR)",
   "claim_text": "Bezafibrate treatment significantly increases expression of mitochondrial fusion transcripts MFN1 and MFN2 (P < 0.05) and mitochondrial fission transcripts FIS1 and MFF (P < 0.05) in human 22q11.2 deletion syndrome iBMECs.",
   "source_quote": "We found that bezafibrate increased the expression of transcripts associated with mitochondrial fusion, including mitofusin 1 (MFN1), and mitofusin 2 (MFN2), alongside a non-significant increase (P = 0.13) in the fusion transcript optic atrophy gene 1 (OPA1) (Fig. 2C, * P < 0.05) (43). Furthermore, we also identified an increase in transcripts associated with mitochondrial fission, including mitochondrial fission protein 1 (FIS1) and mitochondrial fission factor (MFF) (Fig. 2C, *P < 0.05) (44, 45).",
-  "notes": "Fig. 2C; OPA1 showed a non-significant trend (P = 0.13)."
+  "notes": "Fig. 2C; OPA1 showed a non-significant trend (P = 0.13). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (NCBITaxon:9606); RTX-KG2 TRAPI check unavailable in khepri batch-ground (missing literature.rtx_kg2 module). Claim-only (multi-gene transcript upregulation by bezafibrate; no Drug->Gene expression predicate)."
 }

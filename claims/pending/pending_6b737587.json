@@ -8,7 +8,53 @@
   "source_date": "2025-08-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:47612",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:70645",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:66292",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:216151",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:76366",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:1990542",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0030150",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:6430609",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,15 +65,20 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
-  "tissue_id": null,
-  "genotype_id": null,
+  "cell_type_id": "CL:2000044",
+  "tissue_id": "UBERON:0003499",
+  "genotype_id": "MGI:6430609",
   "construct": null,
   "assay_id": null,
   "variant": null,
@@ -42,6 +93,6 @@
   "genotype": "Df(h22q11)/+",
   "assay": "bulk RNA sequencing and GSEA of flow-sorted BBB endothelial cells",
   "claim_text": "In flow-sorted BBB endothelial cells from Df(h22q11)/+ mice, 4 weeks of bezafibrate treatment differentially regulates 1,051 genes (570 upregulated including Oip5, Mrps21, Polrmt, and Mtif3; 481 downregulated) and enriches mitochondrial transmembrane transport and protein transport into mitochondrial matrix gene sets.",
-  "source_quote": "Specifically, we find that the gene sets enriched in the bezafibrate-treated group are primarily associated with protein transport, including “mitochondrial transmembrane transport” and “protein transport into mitochondrial matrix” (Fig. 5, C to E; Table 1). Pathway analysis identified GO terms associated with cellular response to lipid, apoptosis, and chemotaxis to be downregulated in 22qMc BBB-ECs treated with bezafibrate (Fig. 5F).",
-  "notes": "Fig. 5A-G, Table 1; Oip5 increased 4-fold, pro-barrier (Rab26, Rarg, Stra6) and ECM/vascular morphogenesis genes were also upregulated."
+  "source_quote": "Specifically, we find that the gene sets enriched in the bezafibrate-treated group are primarily associated with protein transport, including \u201cmitochondrial transmembrane transport\u201d and \u201cprotein transport into mitochondrial matrix\u201d (Fig. 5, C to E; Table 1). Pathway analysis identified GO terms associated with cellular response to lipid, apoptosis, and chemotaxis to be downregulated in 22qMc BBB-ECs treated with bezafibrate (Fig. 5F).",
+  "notes": "Fig. 5A-G, Table 1; Oip5 increased 4-fold, pro-barrier (Rab26, Rarg, Stra6) and ECM/vascular morphogenesis genes were also upregulated. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (NCBITaxon:10090); RTX-KG2 TRAPI check unavailable in khepri batch-ground (missing literature.rtx_kg2 module). Claim-only (bulk RNA-seq differential expression and GSEA pathway enrichment profile)."
 }

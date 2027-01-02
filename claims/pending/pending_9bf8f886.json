@@ -8,7 +8,33 @@
   "source_date": "2025-08-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0005167",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0021112",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:47612",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:6430609",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,15 +45,20 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
-  "tissue_id": null,
-  "genotype_id": null,
+  "tissue_id": "UBERON:0002421",
+  "genotype_id": "MGI:6430609",
   "construct": null,
   "assay_id": null,
   "variant": null,
@@ -43,5 +74,5 @@
   "assay": "hippocampal IgG immunofluorescence and social memory discrimination correlation",
   "claim_text": "Across bezafibrate-treated and untreated Df(h22q11)/+ mice, stronger hippocampal extravascular IgG leakage is associated with worse social memory discrimination performance.",
   "source_quote": "Combining the data from both bezafibrate-treated and untreated 22qMc, we found that stronger IgG extravasation was associated with worse social memory (Fig. 6F).",
-  "notes": "Fig. 6F; individual mouse-level correlation between hippocampal BBB IgG extravasation and social discrimination score."
+  "notes": "Fig. 6F; individual mouse-level correlation between hippocampal BBB IgG extravasation and social discrimination score. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (NCBITaxon:10090); RTX-KG2 TRAPI check unavailable in khepri batch-ground (missing literature.rtx_kg2 module). Claim-only (mouse-level statistical correlation between hippocampal IgG extravasation and social memory discrimination)."
 }
