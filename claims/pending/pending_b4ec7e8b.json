@@ -12,20 +12,48 @@
   "status": "pending",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormally low T cell receptor excision circle level",
+    "object_id": "HP:0031545",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031545",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000778",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0017409",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": "22q11.2 deletion (FISH and G-banding confirmed)",
   "genotype_id": null,
   "construct": null,
@@ -37,11 +65,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "b4ec7e8b",
   "claim_type": "phenotype_association",
   "claim_text": "A preterm infant with 22q11.2 deletion syndrome, thymic hypoplasia, and congenital cytomegalovirus infection had reduced T-cell receptor excision circles (17.5 copies/μL), indicating impaired thymic T-cell generation.",
   "source_quote": "In a review of TREC-based newborn screening for severe combined immunodeficiency disease,6 the cutoff TREC level was 20–252 TRECs/μL. The level of TRECs was 17.5 copies/μL in our patient, indicating that our patient’s T-cell generation was impaired.",
-  "notes": "TREC assay was performed at 39 weeks corrected gestational age to avoid prematurity-related false positives; KRECs were maintained within normal range at 201 copies/μL (Table 1)."
+  "notes": "TREC assay was performed at 39 weeks corrected gestational age to avoid prematurity-related false positives; KRECs were maintained within normal range at 201 copies/μL (Table 1). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0031545 (positive). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0031545 (Abnormally low T cell receptor excision circle level), HP:0000778 (Hypoplasia of the thymus), MONDO:0017409 (fetal cytomegalovirus syndrome), NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood)."
 }
