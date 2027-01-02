@@ -10,28 +10,51 @@
   "source_date": "2023-09-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010515",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Aplasia/Hypoplasia of the thymus",
+    "object_id": "HP:0010515",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "thymus",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002370",
   "genotype": "22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
@@ -43,5 +66,5 @@
   "knowledge_level": "observation",
   "claim_text": "Among 11 Taiwanese patients with 22q11.2 deletion syndrome who underwent thymic evaluation by computed tomography or surgery, 36.4% (4/11) had a nonvisualized or hypoplastic thymus.",
   "source_quote": "The thymus was evaluated in 11 patients using a computed tomography scan or a surgical procedure. Four of the 11 (36.4%) assessed were determined to have a nonvisualized or hypoplastic thymus.",
-  "notes": "Subset (n=11 of 27) of a single-center cross-sectional 22q11.2DS cohort in Taiwan. Discussion additionally notes that all patients with thymic hypoplasia had low absolute counts or percentages of T cells."
+  "notes": "Subset (n=11 of 27) of a single-center cross-sectional 22q11.2DS cohort in Taiwan. Discussion additionally notes that all patients with thymic hypoplasia had low absolute counts or percentages of T cells. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0010515 (Aplasia/Hypoplasia of the thymus). Context: NCBITaxon:9606 (Homo sapiens), UBERON:0002370 (thymus)."
 }

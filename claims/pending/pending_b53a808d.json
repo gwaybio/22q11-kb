@@ -10,7 +10,18 @@
   "source_date": "2023-09-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005403",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,15 +32,20 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "T cell",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000084",
   "tissue": null,
   "tissue_id": null,
   "genotype": "22q11.2 deletion",
@@ -43,5 +59,5 @@
   "knowledge_level": "observation",
   "claim_text": "No adverse reactions to live vaccines were observed in a Taiwanese cohort of 27 patients with 22q11.2 deletion syndrome who lacked severe T-cell lymphopenia (minimum CD3+, CD4+, and CD8+ counts of 607, 395, and 219/mm3, respectively).",
   "source_quote": "The current study population exhibited no adverse reactions to live vaccines, likely due to the absence of patients with severely low T cell counts (minimum CD3, CD4, and CD8 levels observed were 607, 395, and 219/cu.mm, respectively).",
-  "notes": "Single-center cross-sectional cohort (n=27) in Taiwan; small sample size did not include patients with congenital athymia or profound T-cell lymphopenia."
+  "notes": "Single-center cross-sectional cohort (n=27) in Taiwan; small sample size did not include patients with congenital athymia or profound T-cell lymphopenia. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/CL); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a summary safety observation for a generic vaccine class (live vaccines). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0005403 (Decreased total T cell count). Context: NCBITaxon:9606 (Homo sapiens), CL:0000084 (T cell)."
 }

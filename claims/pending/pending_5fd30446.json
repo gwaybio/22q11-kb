@@ -10,28 +10,71 @@
   "source_date": "2023-09-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001626",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001629",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001631",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001643",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of the cardiovascular system",
+    "object_id": "HP:0001626",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "heart",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000948",
   "genotype": "22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
@@ -43,5 +86,5 @@
   "knowledge_level": "observation",
   "claim_text": "Congenital cardiovascular anomalies were diagnosed in 74.1% (20/27) of Taiwanese patients with 22q11.2 deletion syndrome, most commonly tetralogy of Fallot (40.7%, 11/27) and ventricular septal defect (40.7%), followed by atrial septal defect (14.8%) and patent ductus arteriosus (11.1%).",
   "source_quote": "Congenital cardiovascular anomalies were diagnosed in 20 patients (74.1%), with details of the findings presented in Table 2. The most common cardiac defect was tetralogy of Fallot (TOF), found in 11 patients (40.7%), followed by ventricular septal defect (VSD, 40.7%), atrial septal defect (14.8%), and patent ductus arteriosus (11.1%).",
-  "notes": "Single-center cross-sectional cohort (n=27) in Taiwan; authors note potential referral selection bias because most patients were recruited through a pediatric cardiology clinic."
+  "notes": "Single-center cross-sectional cohort (n=27) in Taiwan; authors note potential referral selection bias because most patients were recruited through a pediatric cardiology clinic. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0001626 (Abnormality of the cardiovascular system), with specific congenital heart defects in related_nodes (HP:0001636 Tetralogy of Fallot, HP:0001629 Ventricular septal defect, HP:0001631 Atrial septal defect, HP:0001643 Patent ductus arteriosus). Context: NCBITaxon:9606 (Homo sapiens), UBERON:0000948 (heart)."
 }

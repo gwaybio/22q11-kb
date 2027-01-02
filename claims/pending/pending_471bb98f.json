@@ -10,22 +10,45 @@
   "source_date": "2023-09-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hypocalcemia",
+    "object_id": "HP:0002901",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +66,5 @@
   "knowledge_level": "observation",
   "claim_text": "A history of hypocalcemia was observed in 40.7% (11/27) of Taiwanese patients with 22q11.2 deletion syndrome, including all four patients (14.8%) who underwent parathyroid hormone testing.",
   "source_quote": "After reviewing the electronic medical records, it was found that 11 patients (40.7%) had a history of hypocalcemia. All four patients who underwent hypoparathyroid hormone level testing (14.8%) had a history of hypocalcemia.",
-  "notes": "Single-center cross-sectional cohort (n=27) in Taiwan; note original paper prints 'hypoparathyroid hormone level testing' (preserved verbatim in quote)."
+  "notes": "Single-center cross-sectional cohort (n=27) in Taiwan; note original paper prints 'hypoparathyroid hormone level testing' (preserved verbatim in quote). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0002901 (Hypocalcemia). Context: NCBITaxon:9606 (Homo sapiens)."
 }
