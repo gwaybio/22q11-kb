@@ -8,7 +8,43 @@
   "source_date": "2026-10-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:406961",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006955",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0001816",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0032602",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0099537",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007268",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0060078",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +55,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +74,8 @@
   "cell_line": "004",
   "cell_type": "NGN2-induced cortical excitatory neuron",
   "assay": "lentiviral shRNA knockdown, TaqMan qPCR, and bulk RNA-seq",
-  "notes": "bioRxiv preprint; knockdown performed in a single healthy control iPSC line (004) with 3 replicates per group; upregulated predicted targets include ITGB8, FN1, IL32, IGF2BP1, and FOXO1."
+  "notes": "bioRxiv preprint; knockdown performed in a single healthy control iPSC line (004) with 3 replicates per group; upregulated predicted targets include ITGB8, FN1, IL32, IGF2BP1, and FOXO1. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HPO/GO/ChEBI/NCBI Gene/CL/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7: multi-pathway knockdown DEG enrichment (miRNA is Gene, not Protein; cell_line_id left null for in-house iPSC line 004). Entities: NCBIGene:406961 (MIR185), GO:0006955, GO:0001816, GO:0032602 (chemokine production), GO:0099537 (trans-synaptic signaling), GO:0007268, GO:0060078 (regulation of postsynaptic membrane potential), CL:0000679, OBI:0001271, NCBITaxon:9606.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000679",
+  "assay_id": "OBI:0001271"
 }

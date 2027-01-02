@@ -8,22 +8,45 @@
   "source_date": "2026-10-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Cognitive impairment",
+    "object_id": "HP:0100543",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "pending_id": "b1c1450f",
-  "claim_text": "Individuals with 22q11.2 deletion syndrome (n=4) showed significantly impaired cognitive performance across multiple MATRICS domains\u2014attention, visual learning, speed of processing, working memory, and reasoning/problem-solving\u2014compared to age- and sex-matched healthy controls (n=4).",
+  "claim_text": "Individuals with 22q11.2 deletion syndrome (n=4) showed significantly impaired cognitive performance across multiple MATRICS domains—attention, visual learning, speed of processing, working memory, and reasoning/problem-solving—compared to age- and sex-matched healthy controls (n=4).",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
@@ -31,5 +54,6 @@
   "source_quote": "Across multiple cognitive assessment domains individuals with 22q11DS were all significantly impaired in compared to controls and showed reduced attention (Fig. 1I), visual learning (Fig. 1J), speed of processing (Fig. 1K), working memory (Fig. 1L), as well as problem-solving ability (Fig. 1M).",
   "organism": "Homo sapiens",
   "assay": "MATRICS Consensus Cognitive Battery subscales",
-  "notes": "bioRxiv preprint; small clinical cohort (n = 4 per group)."
+  "notes": "bioRxiv preprint; small clinical cohort (n = 4 per group). Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HPO/GO/ChEBI/NCBI Gene/CL/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }

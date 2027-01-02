@@ -8,7 +8,18 @@
   "source_date": "2026-10-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0048813",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +48,7 @@
   "organism": "Homo sapiens",
   "cell_type": "NGN2-induced cortical excitatory neuron",
   "assay": "biocytin labeling and Sholl analysis",
-  "notes": "bioRxiv preprint; 4 22q11DS patient iPSC lines vs 4 healthy control lines (n = 11 CTRL neurons, n = 20 22q11DS neurons)."
+  "notes": "bioRxiv preprint; 4 22q11DS patient iPSC lines vs 4 healthy control lines (n = 11 CTRL neurons, n = 20 22q11DS neurons). Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HPO/GO/ChEBI/NCBI Gene/CL/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7: cellular morphological Sholl analysis measurement in an iPSC-derived neuronal model. Entities: MONDO:0018923 (22q11.2 deletion syndrome), GO:0048813 (dendrite morphogenesis), CL:0000679 (glutamatergic neuron), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000679"
 }

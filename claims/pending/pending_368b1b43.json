@@ -8,7 +8,28 @@
   "source_date": "2026-10-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:9506",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:93492",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0048167",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +58,8 @@
   "organism": "Homo sapiens",
   "cell_type": "NGN2-induced cortical excitatory neuron",
   "assay": "whole-cell patch-clamp mEPSC recording after 24-hour TTX/DNQX silencing",
-  "notes": "bioRxiv preprint; n = 19 CTRL+Veh, 21 CTRL+TTX, 18 22q11DS+Veh, 21 22q11DS+TTX."
+  "notes": "bioRxiv preprint; n = 19 CTRL+Veh, 21 CTRL+TTX, 18 22q11DS+Veh, 21 22q11DS+TTX. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HPO/GO/ChEBI/NCBI Gene/CL/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7: experimental TTX/DNQX synaptic silencing paradigm measuring homeostatic synaptic scaling. Entities: MONDO:0018923 (22q11.2 deletion syndrome), CHEBI:9506 (tetrodotoxin), CHEBI:93492 (DNQX/FG-9041), GO:0048167 (regulation of synaptic plasticity), CL:0000679, OBI:0002178, NCBITaxon:9606.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000679",
+  "assay_id": "OBI:0002178"
 }
