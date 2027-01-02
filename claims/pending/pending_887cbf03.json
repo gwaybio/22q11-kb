@@ -7,15 +7,47 @@
   "source_date": "2025-05-27",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Emc10",
+    "subject_id": "NCBIGene:69683",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "impaired social recognition",
+    "object_id": "MP:0021112"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:69683",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0021112",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001399",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "agent_type": "text_mining_agent",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "887cbf03",
@@ -29,5 +61,6 @@
   "genotype": "Emc10tm1c+/-; UBC-cre/ERT2; Df(16)A+/-",
   "assay": "qRT-PCR; western blot; social memory assay; open field assay",
   "source_quote": "As expected, Df(16)A+/–+oil mice showed impaired SM performance compared to WT +oil control littermates, which was fully rescued upon TAM treatment. Specifically, upon reintroduction of a familiar juvenile mouse Df(16)A+/–+TAM mice showed a strong reduction in social interaction, indicative of intact SM, comparable to TAM-treated WT littermates and significantly different from Df(16)A+/–mice treated with corn oil (Figure 4—figure supplement 2G).",
-  "notes": "Figure 4—figure supplement 2B-J: SM trial 2 interaction p=0.0082, difference score p=0.0181 (TAM vs oil Df(16)A+/-); open-field hyperactivity unaffected (p=0.0222 Df(16)A+/-+TAM vs WT+TAM)."
+  "notes": "Figure 4—figure supplement 2B-J: SM trial 2 interaction p=0.0082, difference score p=0.0181 (TAM vs oil Df(16)A+/-); open-field hyperactivity unaffected (p=0.0222 Df(16)A+/-+TAM vs WT+TAM). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (MP): Triple: NCBIGene:69683 (Emc10) GENE_ASSOCIATED_WITH_CONDITION MP:0021112 (impaired social recognition); additional entities: MONDO:0018923 (22q11.2 deletion syndrome), MP:0001399 (hyperactivity); context: NCBITaxon:10090 (Mus musculus); tissue_id (spans PFC, hippocampus, cerebellum), genotype_id (compound Emc10tm1c+/-; UBC-cre/ERT2; Df(16)A+/- [MGI:3798964]), and composite assay_id left null. RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:10090"
 }

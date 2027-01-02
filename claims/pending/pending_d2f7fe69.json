@@ -9,13 +9,49 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:406961",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:100302118",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:100302197",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:406928",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:406924",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "agent_type": "text_mining_agent",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "d2f7fe69",
@@ -29,5 +65,8 @@
   "cell_type": "hiPSC-derived cortical neuron",
   "assay": "small RNA/miRNA sequencing",
   "source_quote": "As a validation of our approach, we observed the expected reduction of expressions of miRNA genes MIR185, MIR1286, and MIR1306 that reside in the 22q11.2 locus (expression of three other predicted 22q11.2 miRNA genes, MIR649, MIR3618, and MIR4761 were not detected in DIV8 neurons) (Figure 1—figure supplement 2A). Among miRNAs located outside the 22q11.2 region, we note downregulation of mature miRNAs such as miR-137, as well as miR-134 and several other members from the largest placental mammal-specific miRNA gene cluster miR379-410 (Figure 1—figure supplement 2B) that have been previously implicated in neuronal development, differentiation, and function (Stark et al., 2008; Siegert et al., 2015; Thomas et al., 2017; Schratt et al., 2006; Fiore et al., 2009; Rago et al., 2014; Lackinger et al., 2019; Gardiner et al., 2012; Tomasello et al., 2022; Whipple et al., 2020).",
-  "notes": "Figure 1C and Figure 1—figure supplement 2A-B: 153 mature miRNAs significantly upregulated and 133 downregulated (p<0.05; Q5 n=3, Q6 n=3) at DIV8."
+  "notes": "Figure 1C and Figure 1—figure supplement 2A-B: 153 mature miRNAs significantly upregulated and 133 downregulated (p<0.05; Q5 n=3, Q6 n=3) at DIV8. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (CL/OBI): MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:406961 (MIR185), NCBIGene:100302118 (MIR1286), NCBIGene:100302197 (MIR1306), NCBIGene:406928 (MIR137), NCBIGene:406924 (MIR134); context: NCBITaxon:9606 (Homo sapiens), CL:0010012 (cerebral cortex neuron), OBI:0002112 (small RNA sequencing assay); cell_line_id left null (patient-derived hiPSC lines Q6/Q5 lack Cellosaurus IDs). Claim-only (semantic_triple: null per DESIGN.md A7): multi-miRNA expression profiling. RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0010012",
+  "assay_id": "OBI:0002112"
 }
