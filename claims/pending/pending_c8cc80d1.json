@@ -12,12 +12,30 @@
   "source_year": 2023,
   "source_date": "2023-12-14",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Danish National Biobank neonatal dried blood spots collected at median age 5 days (range 2-40 days); 203 clinically ascertained 22q11.2 deletion carriers (166 3Mb, 11 1.5Mb, 5 1Mb) vs 203 sex- and birth-date-matched controls; 173 of 408 measured compounds passed QC.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0032180",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Danish National Biobank neonatal dried blood spots collected at median age 5 days (range 2-40 days); 203 clinically ascertained 22q11.2 deletion carriers (166 3Mb, 11 1.5Mb, 5 1Mb) vs 203 sex- and birth-date-matched controls; 173 of 408 measured compounds passed QC. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/UBERON/OBI): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0032180 (Abnormal circulating metabolite concentration); context NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), OBI:0003782 (metabolomics by mass spectrometry assay).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal circulating metabolite concentration",
+    "object_id": "HP:0032180",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "source_quote": "In total, 84 metabolites were differentially abundant (FDR-adjusted p-value < 0.05). Differentially abundant metabolites were found in all measured compound classes, most predominantly across amino acids, sphingolipids, biogenic amines, and glycerophospholipids (Supplementary Fig. 1).",
   "bel_notation": null,
@@ -26,22 +44,27 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "neonatal dried blood spot",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "targeted metabolomics (AbsoluteIDQ p400 LC-MS/MS and FIA)",
-  "assay_id": null,
+  "assay_id": "OBI:0003782",
   "variant": null
 }

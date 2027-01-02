@@ -12,8 +12,24 @@
   "source_year": 2023,
   "source_date": "2023-12-14",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Table 2 untuned XGBoost test-set metrics (AUC / Accuracy / F1 / PPV / NPV): proline only = 0.509 / 0.437 / 0.400 / 0.429 / 0.444; tyrosine only = 0.732 / 0.687 / 0.657 / 0.727 / 0.660; tyrosine + proline = 0.753 / 0.712 / 0.716 / 0.707 / 0.718; all 173 metabolites = 0.897 / 0.837 / 0.831 / 0.865 / 0.814.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17895",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17203",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Table 2 untuned XGBoost test-set metrics (AUC / Accuracy / F1 / PPV / NPV): proline only = 0.509 / 0.437 / 0.400 / 0.429 / 0.444; tyrosine only = 0.732 / 0.687 / 0.657 / 0.727 / 0.660; tyrosine + proline = 0.753 / 0.712 / 0.716 / 0.707 / 0.718; all 173 metabolites = 0.897 / 0.837 / 0.831 / 0.865 / 0.814. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): claim-only (semantic_triple: null per DESIGN.md A7, comparative ML classification performance across feature subsets); entities MONDO:0018923 (22q11.2 deletion syndrome), CHEBI:17895 (Tyrosine), CHEBI:17203 (Proline); context NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); composite ML/metabolomics assay left ungrounded.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,18 +42,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "neonatal dried blood spot",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
