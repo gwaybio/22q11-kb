@@ -1234,3 +1234,4 @@
 | Seitz-Holland 2021 | 34759270 | 10 | 2027-01-02 | pending_b6d6dc29, pending_2c75575c, pending_40f74c8f, pending_87759177, pending_b959385e, pending_c2eea0f4, pending_6a48d359, pending_04b6a551, pending_7d08e528, pending_d48b67f9 |
 | Praus 2022 | 34735587 | 8 | 2027-01-02 | a8fad3b5,6ba696ea,be387b43,d16b758b,f0bd3b0a,9d195638,bfd8f3a0,a52b2cae |
 | Accinni 2022 | 39144801 | 7 | 2027-01-02 | fd749c9c, 74cbb6d5, 6e3fc945, 438e81f5, 9162f69a, 75d487b6, 444d2176 |
+| Pelgrim 2021 | 34732759 | 16 | 2027-01-02 | 0904ac89,e9c6c2c3,dfb7f531,1ef8f2ee,48ff5c08,69841660,d9375cae,fa189984,524ce6a5,ed1aaa29,47330fc1,d0022a20,6e54c4e4,a6191ce0,f20c42a4,4edecedd |
