@@ -8,7 +8,28 @@
   "source_date": "2022-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011613",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011622",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0032092",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +40,22 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "heart",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000948",
   "genotype": "22q11.2 microdeletion",
   "genotype_id": null,
   "construct": null,
@@ -43,5 +69,5 @@
   "knowledge_level": "observation",
   "claim_text": "In a newborn with a 22q11.2 microdeletion, fetal echocardiography identified interrupted aortic arch type B, a large inlet ventricular septal defect with outlet extension, and posterior displacement of the conal septum causing left ventricular outflow tract obstruction.",
   "source_quote": "Amniocentesis had revealed 22q11.2 microdeletion and fetal echocardiography allowed for prenatal diagnosis of IAA type B and large inlet VSD with extension to the outlet and posterior displacement of the conal septum resulting in LVOTO.",
-  "notes": "Single-patient case report (female newborn, 39 weeks 3 days gestation, birth weight 3.4 kg). Postnatal echocardiography also identified an aberrant right subclavian artery (arteria lusoria), classifying the lesion as interrupted aortic arch type B2."
+  "notes": "Single-patient case report (female newborn, 39 weeks 3 days gestation, birth weight 3.4 kg). Postnatal echocardiography also identified an aberrant right subclavian artery (arteria lusoria), classifying the lesion as interrupted aortic arch type B2. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON): MONDO:0018923 (22q11.2 deletion syndrome), HP:0011613 (Interrupted aortic arch type B), HP:0011622 (Inlet ventricular septal defect), HP:0032092 (Left ventricular outflow tract obstruction), NCBITaxon:9606 (Homo sapiens), UBERON:0000948 (heart). Claim-only (semantic_triple: null per DESIGN.md A7): multi-object prenatal phenotype description in a single-patient case report. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
