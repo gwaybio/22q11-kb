@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004315",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002850",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +53,7 @@
   "source_quote": "Serum immunoglobulin levels of DGS patients (n = 35) and healthy children (n = 20) were compared, and DGS patients had significantly lower IgG and IgM levels (p = 0.048 and 0.006, respectively) (Fig. 1A). In addition, all patients were evaluated individually to determine whether they had normal, low, or high serum immunoglobulin levels. IgG values of 20% and IgM values of 22.9% of the patients were 2 SD below the normal range (Fig. 1B).",
   "tissue": "serum",
   "assay": "nephelometry",
-  "notes": "Two-center pediatric cohort (n = 35 FISH-confirmed 22q11.2DS patients, n = 20 healthy controls); pre-IVIG values used for IVIG-treated patients. Discussion also notes 5.7% had low IgA (< -2 SD) and no clear association between low CD3+ counts and abnormal IgG, IgA, or IgM levels."
+  "notes": "Two-center pediatric cohort (n = 35 FISH-confirmed 22q11.2DS patients, n = 20 healthy controls); pre-IVIG values used for IVIG-treated patients. Discussion also notes 5.7% had low IgA (< -2 SD) and no clear association between low CD3+ counts and abnormal IgG, IgA, or IgM levels. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, EBI OLS4 (HPO/MONDO/CL/UBERON/OBI), and Cellosaurus; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-object statistical finding covering both decreased serum IgG (HP:0004315) and IgM (HP:0002850). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0004315 (Decreased circulating IgG concentration), HP:0002850 (Decreased circulating total IgM), NCBITaxon:9606 (Homo sapiens), UBERON:0001977 (blood serum).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0001977"
 }

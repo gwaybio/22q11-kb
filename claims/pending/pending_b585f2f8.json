@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1493",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:940",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +54,9 @@
   "cell_type": "T cell",
   "tissue": "peripheral blood",
   "assay": "flow cytometry",
-  "notes": "Negative/null finding evaluated under basal and PMA-ionomycin post-activation conditions (data not shown in paper)."
+  "notes": "Negative/null finding evaluated under basal and PMA-ionomycin post-activation conditions (data not shown in paper). Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, EBI OLS4 (HPO/MONDO/CL/UBERON/OBI), and Cellosaurus; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a null statistical finding (no significant difference in CTLA-4 or CD28 expression, p > 0.05). Entities: MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606, NCBIGene:1493 (CTLA4), NCBIGene:940 (CD28), CL:0000084 (T cell), UBERON:0000178 (blood), OBI:0000916 (flow cytometry assay).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000084",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0000916"
 }

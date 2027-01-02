@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0032126",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0030388",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +54,9 @@
   "cell_type": "memory B cell",
   "tissue": "peripheral blood",
   "assay": "flow cytometry",
-  "notes": "Table 1A: total memory B cells 13% vs 26.5% (p=0.000) and 61 vs 109 cells/mm3 (p=0.002); non-switched 36.4% vs 49% (p=0.001) and 18 vs 56 cells/mm3 (p=0.000); switched 30.7% vs 40.5% (p=0.002) and 33 vs 39 cells/mm3 (p=0.246). Against age-matched norms (Table 1B), 57.2% had low non-switched and 22.8% had low switched memory B cells."
+  "notes": "Table 1A: total memory B cells 13% vs 26.5% (p=0.000) and 61 vs 109 cells/mm3 (p=0.002); non-switched 36.4% vs 49% (p=0.001) and 18 vs 56 cells/mm3 (p=0.000); switched 30.7% vs 40.5% (p=0.002) and 33 vs 39 cells/mm3 (p=0.246). Against age-matched norms (Table 1B), 57.2% had low non-switched and 22.8% had low switched memory B cells. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, EBI OLS4 (HPO/MONDO/CL/UBERON/OBI), and Cellosaurus; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-object finding across total, non-switched, and class-switched memory B cell subsets. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0032126 (Decreased unswitched memory B cell proportion), HP:0030388 (Decreased class-switched memory B cell proportion), NCBITaxon:9606, CL:0000787 (memory B cell), UBERON:0000178 (blood), OBI:0000916 (flow cytometry assay).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000787",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0000916"
 }

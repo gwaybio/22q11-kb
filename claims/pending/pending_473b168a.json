@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:355",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:356",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +54,9 @@
   "cell_type": "T cell",
   "tissue": "peripheral blood",
   "assay": "flow cytometry",
-  "notes": "Table 4: Fas+ active CD8+ T cells 3.5% vs 2% (p=0.010) and 96 vs 40 cells/mm3 (p=0.007); Fas+ naive CD4+ T cells 3.3% vs 2.2% (p=0.011) and 91.7 vs 64.4 cells/mm3 (p=0.029)."
+  "notes": "Table 4: Fas+ active CD8+ T cells 3.5% vs 2% (p=0.010) and 96 vs 40 cells/mm3 (p=0.007); Fas+ naive CD4+ T cells 3.3% vs 2.2% (p=0.011) and 91.7 vs 64.4 cells/mm3 (p=0.029). Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, EBI OLS4 (HPO/MONDO/CL/UBERON/OBI), and Cellosaurus; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a measured cell-surface marker expression outcome across T-cell subsets (higher Fas/CD95 on active CD8+ and naive CD4+ T cells; null for FasL/CD178). Entities: MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:355 (FAS), NCBIGene:356 (FASLG), NCBITaxon:9606, CL:0000084 (T cell), UBERON:0000178 (blood), OBI:0000916 (flow cytometry assay).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000084",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0000916"
 }
