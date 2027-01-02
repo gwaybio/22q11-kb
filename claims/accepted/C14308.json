@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C14308",
   "resurrected_from": null,
   "source_pmid": "PMID:24445907",
   "source_doi": "DOI:10.1038/mp.2013.189",
@@ -7,12 +7,12 @@
   "source_year": 2014,
   "source_date": "2014-11-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
-      "edge_type": "HAS_OBJECT"
+      "edge_type": "HAS_SUBJECT"
     },
     {
       "label": "Phenotype",
@@ -31,7 +31,14 @@
     "CHOP/UPenn 22q and You Center Philadelphia cohort (n=137, ages 8-21); 21 participants previously reported in Goldenberg et al. 2012 (PMID:22170773); overlaps with subsequent UPenn/CHOP 22q11DS cohort studies",
     "Comparison groups (DD n=439, TD n=443) drawn from Philadelphia Neurodevelopmental Cohort (PNC)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Cognitive impairment",
+    "object_id": "HP:0100543",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -44,6 +51,11 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "organism": "Homo sapiens",
@@ -59,13 +71,13 @@
   "construct": null,
   "assay_id": null,
   "variant": null,
-  "pending_id": "5a8cb913",
-  "claim_text": "Neurocognitive accuracy and speed profile differences between youths with 22q11.2 deletion syndrome, non-deleted youths with developmental delay and medical comorbidities, and typically developing controls remain statistically significant after adding standardized WRAT4 reading scores as a covariate.",
+  "pending_id": null,
+  "claim_text": "Youths aged 8-21 years with 22q11.2 deletion syndrome (n=137) show significantly greater neurocognitive accuracy impairment and a distinct domain profile on the Penn Computerized Neurocognitive Battery compared to demographically matched non-deleted youths with developmental delay and medical comorbidities (n=439) and typically developing controls (n=443), after controlling for parental education and age.",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
-  "source_quote": "The MANCOVA adding WRAT4 scores as a covariate did not change the significant findings.",
-  "assay": "Penn Computerized Neurocognitive Battery (CNB) and WRAT4 Reading subtest",
-  "notes": "WRAT4 Reading subtest was administered prior to CNB as a performance-based estimate of IQ; covarying for standardized WRAT4 scores did not alter significant group or group x domain effects. Grounding: SRI Name Resolver + Node Normalizer (2027-01-01); RTX-KG2 TRAPI endpoint unavailable."
+  "source_quote": "These diagnosis effects and interactions were significant after controlling for the significant effects of the covariates (parental education and age), and showed that 22q11DS is associated with greater impairment in accuracy compared to DD, and the domain profile differed between the groups (Figure 1).",
+  "assay": "Penn Computerized Neurocognitive Battery (CNB, 14 tests across 5 domains)",
+  "notes": "Cross-sectional MANCOVA (diagnosis x sex x domain) with parental education and age as covariates; significant diagnosis main effects and diagnosis x domain interactions for all 3-group and 2-group contrasts involving 22q11DS (Table 2). Individuals with estimated IQ < 70 were excluded. Grounding: SRI Name Resolver + Node Normalizer (2027-01-01); RTX-KG2 TRAPI endpoint unavailable."
 }
