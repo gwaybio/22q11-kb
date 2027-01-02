@@ -8,7 +8,18 @@
   "source_date": "2007-10-23",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025100",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,23 +30,28 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "right hippocampus",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002421",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "T1-weighted structural MRI with manual volumetric tracing",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "de74b845",
   "claim_text": "Right hippocampal volume does not differ significantly between children with 22q11.2 deletion syndrome and age-matched typically developing controls after controlling for total gray matter volume, age, and data collection site (2.46 vs. 2.57 cm3, F(1, 65) = 0.28, p = 0.60).",
@@ -43,5 +59,5 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "source_quote": "However, right hippocampal volume did not differ between the DS22q11.2 group (M = 2.46, SD = 3.24) and controls (M = 2.57 cm3, SD = 3.45), F(1,65) = .28, p = .60.",
-  "notes": "Negative result for disproportionate reduction (raw volume was smaller but not disproportionate to total gray matter or total brain volume). n = 70 after removing 2 volumetric outliers; blind manual tracing IRR = 0.923. Note: printed SD values (3.24, 3.45) are likely a decimal-point typo in the source; quote preserved verbatim."
+  "notes": "Negative result for disproportionate reduction (raw volume was smaller but not disproportionate to total gray matter or total brain volume). n = 70 after removing 2 volumetric outliers; blind manual tracing IRR = 0.923. Note: printed SD values (3.24, 3.45) are likely a decimal-point typo in the source; quote preserved verbatim. Claim-only (null statistical finding). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer and EBI OLS4 (MONDO/HP/UBERON/OBI)."
 }

@@ -8,7 +8,23 @@
   "source_date": "2007-10-23",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025100",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,23 +35,28 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "hippocampus",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002421",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "T1-weighted structural MRI with manual volumetric tracing; WISC-III/IV",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "e5ff03ee",
   "claim_text": "Bilateral hippocampal volume positively correlates with standardized intelligence scores (VC/VCI, PO/PRI, and FSIQ) across children with 22q11.2 deletion syndrome and typically developing controls after controlling for age, total gray matter volume, and data collection site (left r = 0.61, p < 0.001; right r = 0.42-0.45, p < 0.01).",
@@ -43,5 +64,5 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "source_quote": "All correlations between IQ and hippocampal volume remained statistically significant after entering age, gray matter, and data collection site as covariates (left hemisphere VC/VCI r(36) = .61, p < .001, PO/PRI r(36) = .61, p < .001, FSIQ r(36) = .61, p < .001, right hemisphere VC/VCI r(36) = .45, p < .01, PO/PRI r(36) = .45, p < .01, FSIQ r(36) = .42, p < .01).",
-  "notes": "Combined sample n = 41 (21 DS22q11.2, 20 controls; df = 36 with 3 covariates). Results were identical using z-score-transformed tissue volumes and across four individual subtests (Similarities, Vocabulary, Block Design, Comprehension; Table 4)."
+  "notes": "Combined sample n = 41 (21 DS22q11.2, 20 controls; df = 36 with 3 covariates). Results were identical using z-score-transformed tissue volumes and across four individual subtests (Similarities, Vocabulary, Block Design, Comprehension; Table 4). Claim-only (phenotype-phenotype correlation across combined cohort). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer and EBI OLS4 (MONDO/HP/UBERON/OBI)."
 }

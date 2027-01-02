@@ -8,23 +8,46 @@
   "source_date": "2007-10-23",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Cognitive impairment",
+    "object_id": "HP:0100543",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +66,5 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "source_quote": "Results for the cognitive assessment indicated that, as a group, DS22q11.2 scored significantly below controls on all IQ indices, see Table 1.",
-  "notes": "Table 1 (n = 21 DS22q11.2 vs. n = 20 controls): VC/VCI 81 (SD 14) vs. 111 (SD 11), F(1, 39) = 61.01, p < 0.001; PO/PRI 78 (SD 13) vs. 112 (SD 11), F(1, 39) = 82.99, p < 0.001; FSIQ 77 (SD 12) vs. 110 (SD 11), F(1, 39) = 88.70, p < 0.001."
+  "notes": "Table 1 (n = 21 DS22q11.2 vs. n = 20 controls): VC/VCI 81 (SD 14) vs. 111 (SD 11), F(1, 39) = 61.01, p < 0.001; PO/PRI 78 (SD 13) vs. 112 (SD 11), F(1, 39) = 82.99, p < 0.001; FSIQ 77 (SD 12) vs. 110 (SD 11), F(1, 39) = 88.70, p < 0.001. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer and EBI OLS4 (MONDO/HP/UBERON/OBI)."
 }

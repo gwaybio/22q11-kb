@@ -8,7 +8,38 @@
   "source_date": "2007-10-23",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012443",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033668",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002921",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,23 +50,28 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "brain",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000955",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "T1-weighted structural MRI; WISC-III/IV",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "6ab110b4",
   "claim_text": "Total brain gray matter, white matter, cerebrospinal fluid, and bilateral amygdala volumes do not significantly correlate with standardized WISC-III/IV intelligence scores across children with 22q11.2 deletion syndrome and typically developing controls.",
@@ -43,5 +79,5 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "source_quote": "Hippocampal volume was significantly correlated with performance on standardized measures of intelligence; however, other cortical measures (gray/white matter, CSF, and left and right amygdala) were not.",
-  "notes": "Negative result for non-hippocampal volumetric measures (n = 41: 21 DS22q11.2, 20 controls; Table 2 bivariate Pearson r values ranged from -0.19 to 0.25, all non-significant)."
+  "notes": "Negative result for non-hippocampal volumetric measures (n = 41: 21 DS22q11.2, 20 controls; Table 2 bivariate Pearson r values ranged from -0.19 to 0.25, all non-significant). Claim-only (null correlation across multiple volumetric measures and IQ). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer and EBI OLS4 (MONDO/HP/UBERON/OBI)."
 }
