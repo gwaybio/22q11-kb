@@ -943,3 +943,4 @@
 | Ayoub 2026 | 42092855 | 10 | 2027-01-01 | pending_20443a91,pending_8c1cbad7,pending_56835db1,pending_7894e25f,pending_ea5a40c5,pending_52e8a2cb,pending_860557ce,pending_0f0d875d,pending_bc52c902,pending_1b70223e |
 | Goulart 2026 | 42050398 | 0 | 2027-01-01 | out of scope (0 claims) |
 | Szumutku 2026 | 42056684 | 11 | 2027-01-01 | 67b42ae1, f6a60153, 3a7a56a2, 2a96b5e3, b32249a7, 39d34a09, fce87400, cc16dbd3, 66af4b88, 5240f305, ecbcbae9 |
+| Broughton 2026 | 42046248 | 5 | 2027-01-01 | 94f5c120, 4bbbb8c1, dca8483a, 28930a9d, 53f25d59 |
