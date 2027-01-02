@@ -7,7 +7,23 @@
   "source_year": 2019,
   "source_date": "2019-03-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000076",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0100338",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +37,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +66,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Bladder abnormalities include vesicoureteral reflux (VUR) in 10 patients (6 girls, 4 boys; 0.9% of all evaluated 22q11.2 patients), only 3 of whom (30%) had a history of urinary tract infection. On follow-up, repeat imaging showed spontaneous VUR resolution in 5 patients (including 3 with grade 3 or higher VUR) and 3 additional patients without repeat imaging were asymptomatic and UTI-free (2 children are currently off antibiotic prophylaxis and 1 boy aged 6 months is currently on antibiotic prophylaxis and awaiting follow-up).",
-  "notes": "Only 2/10 (20%) patients with VUR underwent surgical intervention, both having additional anatomic or neurologic anomalies."
+  "notes": "Only 2/10 (20%) patients with VUR underwent surgical intervention, both having additional anatomic or neurologic anomalies. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and JAX HPO (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): clinical outcome / natural-history summary of VUR prevalence, UTI history, and spontaneous resolution. Entities: MONDO:0018923, HP:0000076 (Vesicoureteral reflux), MONDO:0100338 (urinary tract infection). Context: NCBITaxon:9606; compound tissue left ungrounded."
 }

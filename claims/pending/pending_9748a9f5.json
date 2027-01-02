@@ -7,13 +7,30 @@
   "source_year": 2019,
   "source_date": "2019-03-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010957",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "same_cohort: CHOP 22q and You Center cohort (1992-2017), overlapping with PMID:30380191 and earlier subset in PMID:12441983 (Wu et al. 2002)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Congenital posterior urethral valve",
+    "object_id": "HP:0010957"
+  },
   "source_tier": "primary",
   "bel_notation": null,
   "curation_history": [
@@ -21,17 +38,22 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "urethra",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000057",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -45,5 +67,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Urethral anomalies were noted in only 2 of the 649 boys (0.3%) and both boys were diagnosed with posterior urethral valves (PUVs).",
-  "notes": null
+  "notes": "Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and JAX HPO (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0010957 (Congenital posterior urethral valve). Context: NCBITaxon:9606 (Homo sapiens), UBERON:0000057 (urethra)."
 }

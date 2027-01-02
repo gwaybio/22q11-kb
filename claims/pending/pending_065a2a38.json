@@ -7,13 +7,30 @@
   "source_year": 2019,
   "source_date": "2019-03-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000126",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "same_cohort: CHOP 22q and You Center cohort (1992-2017), overlapping with PMID:30380191 and earlier subset in PMID:12441983 (Wu et al. 2002)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hydronephrosis",
+    "object_id": "HP:0000126"
+  },
   "source_tier": "primary",
   "bel_notation": null,
   "curation_history": [
@@ -21,11 +38,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +67,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "The most common upper tract finding was hydronephrosis which was detected in 63 patients (5.9% overall; 38.9% of all renal/urinary tract anomalies).",
-  "notes": "Detected among 1,073 children with 22q11.2DS who underwent renal/bladder imaging."
+  "notes": "Detected among 1,073 children with 22q11.2DS who underwent renal/bladder imaging. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and JAX HPO (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0000126 (Hydronephrosis). Context: NCBITaxon:9606 (Homo sapiens); compound tissue left ungrounded."
 }

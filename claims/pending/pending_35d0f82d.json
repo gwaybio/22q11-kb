@@ -7,7 +7,18 @@
   "source_year": 2019,
   "source_date": "2019-03-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000126",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +32,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +61,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Forty-one of patients with hydronephrosis had at least one follow-up visit at our institution and of these, the majority (26 patients; 63%) had isolated upper tract dilation without any additional diagnoses. The upper tract dilation remained stable or resolved spontaneously in all 26 patients.",
-  "notes": "Of 63 patients with hydronephrosis, 41 had at least one follow-up visit at the institution."
+  "notes": "Of 63 patients with hydronephrosis, 41 had at least one follow-up visit at the institution. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and JAX HPO (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): natural-history clinical outcome observation of isolated upper tract dilation stability/spontaneous resolution. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000126 (Hydronephrosis). Context: NCBITaxon:9606."
 }
