@@ -8,13 +8,36 @@
   "source_date": "2021-06-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:150209",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "ENIGMA 22q11.2 cohort subset overlapping Sun et al. 2020 (PMID:29895892)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "AIFM3",
+    "subject_id": "NCBIGene:150209",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Abnormal cerebral cortex morphology",
+    "object_id": "HP:0002538",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -22,16 +45,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "cerebral cortex",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000956",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -45,5 +73,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "AIFM3 expression was additionally associated with ΔSA severity, Pearson r = 0.42, and PAHBA = 0.041. Thus, brain regions with higher expression of DGCR8 and AIFM3 in healthy individuals showed greater reductions in cortical SA in 22q11DS (Supplementary Fig. 1).",
-  "notes": "AIFM3 also loaded significantly on PLS1 for delta-SA (P_AHBA < 0.05) and correlated with delta-SA in children (r = 0.41, P_AHBA = 0.029) and adults (r = 0.42, P_AHBA = 0.034; adolescents r = 0.39, P_AHBA = 0.062), but was not among the 16 donor-consistent 22q11.2 genes (rho > 0.446); correlational prioritization requiring experimental validation."
+  "notes": "AIFM3 also loaded significantly on PLS1 for delta-SA (P_AHBA < 0.05) and correlated with delta-SA in children (r = 0.41, P_AHBA = 0.029) and adults (r = 0.42, P_AHBA = 0.034; adolescents r = 0.39, P_AHBA = 0.062), but was not among the 16 donor-consistent 22q11.2 genes (rho > 0.446); correlational prioritization requiring experimental validation. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: NCBIGene:150209 (AIFM3) GENE_ASSOCIATED_WITH_CONDITION HP:0002538; Context: NCBITaxon:9606, UBERON:0000956; assay_id left null (composite structural MRI + postmortem transcriptomics)."
 }

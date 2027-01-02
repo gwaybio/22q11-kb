@@ -8,13 +8,31 @@
   "source_date": "2021-06-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "ENIGMA 22q11.2 cohort subset overlapping Sun et al. 2020 (PMID:29895892)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral cortex morphology",
+    "object_id": "HP:0002538",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -22,21 +40,26 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "cerebral cortex",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000956",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "structural MRI",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "7f571f91",
   "claim_text": "Despite increased global mean cortical thickness, individuals with confirmed LCR A-D 22q11.2 deletions (n = 232) exhibit significant focal cortical thinning relative to healthy controls (n = 290) in the caudal anterior cingulate, superior temporal cortex, and parahippocampus.",
@@ -45,5 +68,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Significant focal thinning in 22q11DS was found in the caudal anterior cingulate, superior temporal cortex, and parahippocampus.",
-  "notes": "Left-hemisphere Desikan-Killiany regional cortical thickness analyses in the 22q11.2 ENIGMA LCR A-D cohort, FDR-corrected q < 0.05 across 34 regions."
+  "notes": "Left-hemisphere Desikan-Killiany regional cortical thickness analyses in the 22q11.2 ENIGMA LCR A-D cohort, FDR-corrected q < 0.05 across 34 regions. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0002538; Context: NCBITaxon:9606, UBERON:0000956, OBI:0002985."
 }

@@ -8,13 +8,36 @@
   "source_date": "2021-06-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9127",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0006891",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "ENIGMA 22q11.2 cohort subset overlapping Sun et al. 2020 (PMID:29895892)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "P2RX6",
+    "subject_id": "NCBIGene:9127",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Thick cerebral cortex",
+    "object_id": "HP:0006891",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -22,16 +45,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "cerebral cortex",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000956",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -45,5 +73,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Parallel analyses for CT revealed that the spatial pattern of ΔCT severity in 22q11DS was significantly associated with regional expression of P2RX6, r = 0.43, and PAHBA = 0.022 (Fig. 1D-E; Table 3; Supplementary Fig. 2). Thus, regions with higher P2RX6 expression in healthy individuals showed greater increases in CT among 22q11DS patients compared with healthy controls.",
-  "notes": "Robust to Spearman correlation, donor-consistency filtering, and PLSR (PLS1 P_AHBA = 0.007); significant in adolescents (r = 0.41, P_AHBA = 0.049) and adults (r = 0.53, P_AHBA = 0.012), trend in children (r = 0.28, P_AHBA = 0.078). Correlational imaging-transcriptomic prioritization requiring experimental validation."
+  "notes": "Robust to Spearman correlation, donor-consistency filtering, and PLSR (PLS1 P_AHBA = 0.007); significant in adolescents (r = 0.41, P_AHBA = 0.049) and adults (r = 0.53, P_AHBA = 0.012), trend in children (r = 0.28, P_AHBA = 0.078). Correlational imaging-transcriptomic prioritization requiring experimental validation. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: NCBIGene:9127 (P2RX6) GENE_ASSOCIATED_WITH_CONDITION HP:0006891; Context: NCBITaxon:9606, UBERON:0000956; assay_id left null (composite structural MRI + postmortem transcriptomics)."
 }

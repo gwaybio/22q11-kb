@@ -8,13 +8,36 @@
   "source_date": "2021-06-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:54487",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "ENIGMA 22q11.2 cohort subset overlapping Sun et al. 2020 (PMID:29895892)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "DGCR8",
+    "subject_id": "NCBIGene:54487",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Abnormal cerebral cortex morphology",
+    "object_id": "HP:0002538",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -22,16 +45,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "cerebral cortex",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000956",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -45,5 +73,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Spatial correlation analyses comparing the expression patterns of 22q11.2 genes to ΔSA severity in 22q11DS revealed a significant positive correlation between regional expression of DGCR8 and regional ΔSA severity, Pearson r = 0.53, and PAHBA = 0.006 (Fig. 1A–C; Table 2).",
-  "notes": "Spatial convergence between 22q11.2 ENIGMA LCR A-D cortical SA deviance (n=232 vs 290) and AHBA gene expression (6 healthy donors, 28 brain-expressed 22q11.2 genes). Robust across all 3 age subgroups (r = 0.47-0.54, all P_AHBA < 0.02), ICV adjustment, Spearman correlation, donor-consistency filtering, and PLS1 (P_AHBA < 0.05); correlational imaging-transcriptomic prioritization."
+  "notes": "Spatial convergence between 22q11.2 ENIGMA LCR A-D cortical SA deviance (n=232 vs 290) and AHBA gene expression (6 healthy donors, 28 brain-expressed 22q11.2 genes). Robust across all 3 age subgroups (r = 0.47-0.54, all P_AHBA < 0.02), ICV adjustment, Spearman correlation, donor-consistency filtering, and PLS1 (P_AHBA < 0.05); correlational imaging-transcriptomic prioritization. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: NCBIGene:54487 (DGCR8) GENE_ASSOCIATED_WITH_CONDITION HP:0002538; Context: NCBITaxon:9606, UBERON:0000956; assay_id left null (composite structural MRI + postmortem transcriptomics)."
 }
