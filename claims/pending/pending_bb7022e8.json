@@ -8,7 +8,18 @@
   "source_date": "2014-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +32,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +61,5 @@
   "knowledge_level": "statistical_association",
   "assay": "Structured Interview for Prodromal Syndromes (SIPS) / Scale of Prodromal Symptoms (SOPS) and WRAT-4 reading subtest",
   "source_quote": "Seventy-five percent of participants exhibited at least one Factor 2 (negative) symptom while 54% exhibited a Factor 3 (disorganized) symptom and 52% a Factor 1 (positive) symptom. The severity of Factor 3 (disorganized) was correlated with decreased reading proficiency (p=.011).",
-  "notes": "Cross-sectional cohort of 157 individuals with molecularly confirmed 22q11.2 deletion syndrome (aged 8-25 years; moderate-to-severe intellectual disability with estimated IQ<70 excluded; 6 participants had antipsychotic use within 6 months)."
+  "notes": "Cross-sectional cohort of 157 individuals with molecularly confirmed 22q11.2 deletion syndrome (aged 8-25 years; moderate-to-severe intellectual disability with estimated IQ<70 excluded; 6 participants had antipsychotic use within 6 months). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): multi-factor symptom domain prevalence and within-cohort correlation between disorganized factor severity and reading proficiency. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
