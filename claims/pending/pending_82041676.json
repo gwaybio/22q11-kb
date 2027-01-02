@@ -8,7 +8,43 @@
   "source_date": "2025-06-21",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:111174",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "PUBCHEM.COMPOUND:11818276",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:243764",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q9ERZ4",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002206",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0014252",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0035249",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +55,22 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0005382",
   "genotype_id": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002178",
   "variant": null,
   "pending_id": "82041676",
   "claim_text": "Chemogenetic activation of dorsomedial striatal cholinergic interneurons weakens Pf-MSN glutamatergic synaptic transmission and increases paired-pulse ratio via M2 muscarinic receptors, an effect occluded and reversed by the M2 antagonist AF-DX-116.",
@@ -43,5 +84,5 @@
   "construct": "Cre-dependent hM3Dq in DMS",
   "assay": "whole-cell patch-clamp electrophysiology with C21 and AF-DX-116 bath application",
   "source_quote": "Interestingly, the M2 receptor antagonist AF-DX-116 not only occluded the inhibitory effect of C21 on Pf-MSN synaptic transmission but even reversed it. In the presence of AF-DX-116, C21 enhanced Pf-MSN synaptic transmission (Figure 5B, C) and led to a significant decrease in Pf-MSN PPR (Figure 5D).",
-  "notes": "bioRxiv preprint (PMC12262551). Without AF-DX-116, bath application of C21 to hM3Dq-expressing DMS CHIs decreased Pf-evoked EPSCs in MSNs and increased PPR, showing bidirectional M2-receptor-dependent cholinergic modulation of Pf-MSN synapses."
+  "notes": "bioRxiv preprint (PMC12262551). Without AF-DX-116, bath application of C21 to hM3Dq-expressing DMS CHIs decreased Pf-evoked EPSCs in MSNs and increased PPR, showing bidirectional M2-receptor-dependent cholinergic modulation of Pf-MSN synapses. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090), UniProt, and EBI OLS4 (MP/GO/UBERON/OBI); RTX-KG2 check skipped (claim-only). Claim-only (semantic_triple: null per DESIGN.md A7): chemogenetic CHI activation + M2 antagonist (AF-DX-116) slice electrophysiology interaction in ChATCre mice. Entities: CHEBI:111174 (otenzepad / AF-DX-116), PUBCHEM.COMPOUND:11818276 (DREADD agonist 21), NCBIGene:243764 (mouse Chrm2), UniProtKB:Q9ERZ4 (M2 receptor), MP:0002206, MP:0014252, GO:0035249; context: NCBITaxon:10090, UBERON:0005382, OBI:0002178; cell_type_id left null (two cell types: CHI and MSN)."
 }

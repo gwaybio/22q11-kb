@@ -8,7 +8,23 @@
   "source_date": "2025-06-21",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "PUBCHEM.COMPOUND:11818276",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000741",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002803",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +35,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
@@ -43,5 +64,5 @@
   "construct": "rAAV2-retro-Cre in DMS + Cre-dependent hM4Di in Pf",
   "assay": "in vivo chemogenetics (DREADD hM4Di + C21) with progressive ratio (PR+1 and PR+4) operant tasks",
   "source_quote": "The disruption of Pf-DMS synaptic transmission after the injection of C21 produced amotivation: C21-injected mice performed fewer lever presses and earned fewer rewards than vehicle-injected mice in both the PR+1 and the PR+4 tasks (Figure 2C–E).",
-  "notes": "bioRxiv preprint (PMC12262551). C21 (10 mg/kg i.p.) had no effect in wild-type mice lacking DREADD receptors. The PR+4 reduction was smaller than in Df(16)1/+ mice (one-sample t test vs mu=-0.455, p=0.002). C21 also induced a low-effort bias in the FR1 choice task without altering RR performance or SCM preference."
+  "notes": "bioRxiv preprint (PMC12262551). C21 (10 mg/kg i.p.) had no effect in wild-type mice lacking DREADD receptors. The PR+4 reduction was smaller than in Df(16)1/+ mice (one-sample t test vs mu=-0.455, p=0.002). C21 also induced a low-effort bias in the FR1 choice task without altering RR performance or SCM preference. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HP/MP); RTX-KG2 check skipped (claim-only). Claim-only (semantic_triple: null per DESIGN.md A7): chemogenetic circuit inhibition (hM4Di + C21) in wild-type mice; C21 alone has no effect without DREADD. Entities: PUBCHEM.COMPOUND:11818276 (DREADD agonist 21), HP:0000741 (Apathy), MP:0002803 (abnormal operant conditioning behavior); context: NCBITaxon:10090; tissue_id left null (multi-region: Pf and DMS) and cell_type_id left null."
 }

@@ -8,22 +8,50 @@
   "source_date": "2025-06-21",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000741",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002803",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Apathy",
+    "object_id": "HP:0000741",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
@@ -43,5 +71,5 @@
   "construct": null,
   "assay": "progressive ratio (PR+1 and PR+4) operant reward-seeking task",
   "source_quote": "Df(16)1/+ mice lever pressed fewer times and earned fewer rewards in both the PR+1 and PR+4 tasks than WT littermates (Figure 1C, D, Figure S1A).",
-  "notes": "bioRxiv preprint (PMC12262551, not yet peer-reviewed). Adult male and female Df(16)1/+ mice backcrossed >=10 generations onto C57Bl/6J. Deficit was specific to high-demand PR tasks; random ratio (RR), FR1 choice task, operant learning (days to criterion), sweetened condensed milk (SCM) consumption/preference, and open-field locomotion were unchanged."
+  "notes": "bioRxiv preprint (PMC12262551, not yet peer-reviewed). Adult male and female Df(16)1/+ mice backcrossed >=10 generations onto C57Bl/6J. Deficit was specific to high-demand PR tasks; random ratio (RR), FR1 choice task, operant learning (days to criterion), sweetened condensed milk (SCM) consumption/preference, and open-field locomotion were unchanged. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HP/MP); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000741 (Apathy), MP:0002803 (abnormal operant conditioning behavior); context: NCBITaxon:10090; genotype_id and assay_id left null."
 }
