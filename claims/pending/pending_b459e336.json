@@ -13,12 +13,40 @@
   "source_date": "2025-01-08",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Kruskal-Wallis tests with post-hoc Dunn's tests: ABR wave 1 p < 0.001; AEP P1-N1 p = 0.0015; AEP N1-P2 p = 0.034 (post-hoc N1-P2 differences not individually significant: NH vs HI p = 0.20, NH vs WT p = 0.20, HI vs WT p = 0.83).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0006958",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000365",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3623881",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Kruskal-Wallis tests with post-hoc Dunn's tests: ABR wave 1 p < 0.001; AEP P1-N1 p = 0.0015; AEP N1-P2 p = 0.034 (post-hoc N1-P2 differences not individually significant: NH vs HI p = 0.20, NH vs WT p = 0.20, HI vs WT p = 0.83). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO/UBERON/OBI); RTX-KG2 local client unavailable (No module named 'literature.rtx_kg2'). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0006958 (Abnormal auditory evoked potentials); also linked HP:0000365 (Hearing impairment) and MGI:3623881 (Df1). Context: NCBITaxon:10090, MGI:3623881, UBERON:0016490 (auditory system, spanning auditory brainstem and auditory cortex), OBI:0002176 (electrophysiology assay).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal auditory evoked potentials",
+    "object_id": "HP:0006958",
+    "result_polarity": "positive"
+  },
   "source_quote": "As expected given the click-evoked ABR thresholds, the amplitude of ABR wave 1 evoked by a 80 dB SPL, 16 kHz tone was much smaller for Df1/+ HI ears than for Df1/+ NH or WT ears (Fig. 3A, C; Kruskal–Wallis test, p < 0.001, post-hoc tests, pDf1/+ NH-Df1/+ HI < 0.001, pDf1/+ NH-WT = 0.98, pDf1/+ HI-WT < 0.001). However, there was no corresponding drop in the amplitude of cortical AEP waveforms evoked at Df1/+ HI ears compared to WT ears, and tone stimulation of Df1/+ NH ears produced AEPs with larger P1-N1 amplitude than for WT ears (Fig. 3B, D and E; Kruskal–Wallis test, P1-N1, p = 0.0015, post-hoc tests, pDf1/+ NH-Df1/+ HI = 0.017, pDf1/+ NH-WT = 0.017, pDf1/+ HI-WT = 0.79; N1-P2, p = 0.034, post-hoc tests, pDf1/+ NH-Df1/+ HI = 0.20, pDf1/+ NH-WT = 0.20, pDf1/+ HI-WT = 0.83).",
   "bel_notation": null,
   "curation_history": [
@@ -26,22 +54,27 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "auditory brainstem and auditory cortex",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0016490",
   "genotype": "Df1/+",
-  "genotype_id": null,
+  "genotype_id": "MGI:3623881",
   "construct": null,
   "assay": "tone-evoked ABR and cortical AEP electrophysiology",
-  "assay_id": null,
+  "assay_id": "OBI:0002176",
   "variant": null
 }

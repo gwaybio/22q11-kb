@@ -13,12 +13,40 @@
   "source_date": "2025-01-08",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Measured with 80 dB SPL 16 kHz tones (Supplementary Fig. 2).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0006958",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000365",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3623881",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Measured with 80 dB SPL 16 kHz tones (Supplementary Fig. 2). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO/UBERON/OBI); RTX-KG2 local client unavailable (No module named 'literature.rtx_kg2'). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0006958 (Abnormal auditory evoked potentials); also linked HP:0000365 (Hearing impairment) and MGI:3623881 (Df1). Context: NCBITaxon:10090, MGI:3623881, UBERON:0001393 (auditory cortex), OBI:0002176 (electrophysiology assay).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal auditory evoked potentials",
+    "object_id": "HP:0006958",
+    "result_polarity": "positive"
+  },
   "source_quote": "Tone stimulation of Df1/+ ears with or without hearing impairment evoked N1 and P2 waves with significantly longer latencies than those evoked in WT mice, while P1 wave latencies were not significantly different (Supplementary Fig. 2A–C). There was no significant correlation between AEP wave latencies in Df1/+ mice and the click-evoked hearing threshold in the stimulated ear for any of the three AEP waves (Supplementary Fig. 2D–F).",
   "bel_notation": null,
   "curation_history": [
@@ -26,22 +54,27 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "auditory cortex",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001393",
   "genotype": "Df1/+",
-  "genotype_id": null,
+  "genotype_id": "MGI:3623881",
   "construct": null,
   "assay": "tone-evoked cortical auditory evoked potential (AEP) electrophysiology",
-  "assay_id": null,
+  "assay_id": "OBI:0002176",
   "variant": null
 }

@@ -13,12 +13,40 @@
   "source_date": "2025-01-08",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Indicates weakened repetition suppression at longer inter-tone intervals (>300 ms) in normal-hearing Df1/+ ears; persisted after normalizing amplitudes to 350 ms ITI (Supplementary Fig. 5). Mirrors Francisco et al. 2020 (PMID:32139692) in normal-hearing 22q11.2DS patients without psychosis.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0006958",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000365",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3623881",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Indicates weakened repetition suppression at longer inter-tone intervals (>300 ms) in normal-hearing Df1/+ ears; persisted after normalizing amplitudes to 350 ms ITI (Supplementary Fig. 5). Mirrors Francisco et al. 2020 (PMID:32139692) in normal-hearing 22q11.2DS patients without psychosis. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO/UBERON/OBI); RTX-KG2 local client unavailable (No module named 'literature.rtx_kg2'). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0006958 (Abnormal auditory evoked potentials); also linked HP:0000365 (Hearing impairment) and MGI:3623881 (Df1). Context: NCBITaxon:10090, MGI:3623881, UBERON:0001393 (auditory cortex), OBI:0002176 (electrophysiology assay).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal auditory evoked potentials",
+    "object_id": "HP:0006958",
+    "result_polarity": "positive"
+  },
   "source_quote": "For both the P1-N1 and N1-P2 complexes, interval-dependent AEP growth was abnormally large in Df1/+ NH recordings, relative to either WT data or Df1/+ HI data (Fig. 5D, F; P1-N1: Kruskal–Wallis test, p < 0.001, post-hoc tests, pDf1/+ NH-Df1/+ HI = 0.060, pDf1/+ NH-WT < 0.001, pDf1/+ HI-WT = 0.069; N1-P2: p = 0.0010, post-hoc tests, pDf1/+ NH-Df1/+ HI = 0.10, pDf1/+ NH-WT < 0.001, pDf1/+ HI-WT = 0.10).",
   "bel_notation": null,
   "curation_history": [
@@ -26,22 +54,27 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "auditory cortex",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001393",
   "genotype": "Df1/+",
-  "genotype_id": null,
+  "genotype_id": "MGI:3623881",
   "construct": null,
   "assay": "interval-dependent cortical auditory evoked potential (AEP) electrophysiology",
-  "assay_id": null,
+  "assay_id": "OBI:0002176",
   "variant": null
 }
