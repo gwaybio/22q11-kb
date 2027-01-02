@@ -754,3 +754,4 @@
 | Singh 2022 | 35396579 | 0 | 2027-01-01 | out of scope (0 claims) |
 | Ling 2024 | 38448582 | 0 | 2027-01-01 | out of scope (0 claims) |
 | Kobrynski 2016 | 26585925 | 4 | 2027-01-01 | fc427f22,cb5c1f2a,601659da,ce237c9e |
+| Spencer 2008 | 18400208 | 0 | 2027-01-01 | out of scope (0 claims) |
