@@ -8,7 +8,38 @@
   "source_date": "2023-10-24",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000708",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7122",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Dataset",
+      "identifier": "GEO:GSE59216",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +50,22 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": "22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
@@ -41,7 +77,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "assay": "Illumina Human HT-12 microarray transcriptomics (GSE59216); pathway interaction analysis and PathVisio pathway overrepresentation analysis",
-  "claim_text": "In peripheral blood transcriptomics of 22q11.2DS (GSE59216), three neuropsychiatric-associated genes—COMT, CLDN5, and SNAP29—are consistently identified by both pathway interaction analysis and pathway overrepresentation analysis.",
+  "claim_text": "In peripheral blood transcriptomics of 22q11.2DS (GSE59216), three neuropsychiatric-associated genes\u2014COMT, CLDN5, and SNAP29\u2014are consistently identified by both pathway interaction analysis and pathway overrepresentation analysis.",
   "source_quote": "Three genes - COMT, CLDN5, and SNAP29 - were commonly identified by both the pathway interaction and the pathway ORA methods, and HLA-DQB1 and DGCR8 were exclusively identified among the Nonpsychiatric Group by both methods.",
-  "notes": "COMT, CLDN5, and SNAP29 are located within the 22q11.2 region and were detected across both analytical methods."
+  "notes": "COMT, CLDN5, and SNAP29 are located within the 22q11.2 region and were detected across both analytical methods. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000708 (Atypical behavior; neuropsychiatric-associated genes), NCBIGene:1312 (COMT), NCBIGene:7122 (CLDN5), NCBIGene:9342 (SNAP29), GEO:GSE59216; context NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): multi-gene method-concordance observation across pathway interaction and ORA analyses. RTX-KG2 triple check N/A (claim-only)."
 }

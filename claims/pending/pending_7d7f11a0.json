@@ -8,7 +8,43 @@
   "source_date": "2023-10-24",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005258",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1399",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0042267",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0043491",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Dataset",
+      "identifier": "GEO:GSE59216",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +55,22 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": "22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
@@ -43,5 +84,5 @@
   "assay": "Illumina Human HT-12 microarray transcriptomics (GSE59216); pathway interaction analysis and pathway overrepresentation analysis",
   "claim_text": "Compared with 22q11.2DS patients without neuropsychiatric disease, 22q11.2DS patients with ASD and/or psychosis exhibit significant overrepresentation of regulated peripheral blood genes involved in natural killer (NK) cell function and PI3K/Akt signaling, closely associated with downregulation of CRKL.",
   "source_quote": "Compared with the 22q11DS patients without neuropsychiatric diseases, patients experiencing neuropsychiatric diseases showed significant overrepresentation of regulated genes involving the natural killer cell function and the PI3K/Akt signalling pathway, with affected genes being closely associated with downregulation of CRK like proto-oncogene adaptor protein.",
-  "notes": "Consistent across both pathway interaction analysis (WikiPathways + STRING) and PathVisio pathway overrepresentation analysis on GSE59216."
+  "notes": "Consistent across both pathway interaction analysis (WikiPathways + STRING) and PathVisio pathway overrepresentation analysis on GSE59216. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005258 (autism spectrum disorder), HP:0000709 (Psychosis), NCBIGene:1399 (CRKL), GO:0042267 (natural killer cell mediated cytotoxicity), GO:0043491 (phosphatidylinositol 3-kinase/protein kinase B signal transduction), GEO:GSE59216; context NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): comparative subgroup pathway overrepresentation finding across two pathways associated with CRKL downregulation. RTX-KG2 triple check N/A (claim-only)."
 }

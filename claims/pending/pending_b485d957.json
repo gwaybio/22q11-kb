@@ -8,7 +8,38 @@
   "source_date": "2023-10-24",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000708",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0043312",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0016055",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:1990000",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Dataset",
+      "identifier": "GEO:GSE59216",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +50,22 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": "22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
@@ -43,5 +79,5 @@
   "assay": "Illumina Human HT-12 microarray transcriptomics (GSE59216); PathVisio pathway overrepresentation analysis",
   "claim_text": "Peripheral blood transcriptomics of both psychiatric and non-psychiatric 22q11.2DS patient subgroups (GSE59216) shows overrepresentation of immune system pathways (e.g., Allograft Rejection WP2328, Neutrophil Degranulation WP4049), general metabolism pathways (e.g., Purinergic signaling WP4900, DNA Methylation WP3359), cancer-related pathways (e.g., Wnt/beta-catenin Signaling Pathway in Leukemia WP3658), and the Amyloid fiber formation pathway (WP3547).",
   "source_quote": "Both data groups observed overrepresentation of biological pathways associated with immune system (e.g., Allograft Rejection-WP2328 and Neutrophil Degranulation-WP4049), general metabolism (e.g., Purinergic signaling-WP4900 and DNA Methylation-WP3359), and cancer-related pathways (e.g., Wnt/beta-catenin Signaling Pathway in Leukemia-WP3658), overall consistent with the findings by the authors of the dataset [37]. Pathways representing neuropsychiatric disorders, based on their titles, were not strongly represented in both results but the Amyloid fiber formation- WP3547 pathway was found in both groups.",
-  "notes": "PathVisio ORA on limma DEGs (unadjusted p < 0.05, |log2FC| >= 0.15) from GSE59216."
+  "notes": "PathVisio ORA on limma DEGs (unadjusted p < 0.05, |log2FC| >= 0.15) from GSE59216. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000708 (Atypical behavior; psychiatric subgroup contrast), GO:0043312 (neutrophil degranulation), GO:0016055 (Wnt signaling pathway), GO:1990000 (amyloid fibril formation), GEO:GSE59216; context NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): multi-pathway overrepresentation summary across subgroups. RTX-KG2 triple check N/A (claim-only)."
 }

@@ -8,7 +8,28 @@
   "source_date": "2023-10-24",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000708",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0030851",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Dataset",
+      "identifier": "GEO:GSE59216",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +40,22 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": "22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
@@ -43,5 +69,5 @@
   "assay": "Illumina Human HT-12 microarray transcriptomics (GSE59216); limma differential expression and PathVisio pathway overrepresentation analysis",
   "claim_text": "Pathway overrepresentation analysis of differentially expressed peripheral blood genes in 22q11.2DS (GSE59216, p < 0.05 and |log2FC| >= 0.15) identifies the 22q11.2 copy number variation syndrome pathway (WP4657) as the top enriched pathway in both psychiatric and non-psychiatric subgroups, with transcriptional regulation of granulopoiesis (WP5001) as the only other pathway shared between both top-10 lists.",
   "source_quote": "Pathway ORA from both Psychiatric and Nonpsychiatric data groups detected the 22q11DS pathway (WP4657, labeled as 22q11.2 copy number variation syndrome) to be the most significantly overexpressed, which is rather obvious considering this pathway included the highest number of genes that had been directly affected by the deletion. Besides, only one pathway - Transcriptional regulation of granulopoiesis (WP5001) - was included in both lists.",
-  "notes": "Table 1 reports WP4657 z = 10.95 (p < 0.01) and WP5001 z = 6.81 (p < 0.01) in Psychiatric Group (217 DEGs: 98 down, 119 up), and WP4657 z = 14.71 (p < 0.01) and WP5001 z = 8.67 (p < 0.01) in Nonpsychiatric Group (145 DEGs: 76 down, 69 up). Unadjusted p-values used."
+  "notes": "Table 1 reports WP4657 z = 10.95 (p < 0.01) and WP5001 z = 6.81 (p < 0.01) in Psychiatric Group (217 DEGs: 98 down, 119 up), and WP4657 z = 14.71 (p < 0.01) and WP5001 z = 8.67 (p < 0.01) in Nonpsychiatric Group (145 DEGs: 76 down, 69 up). Unadjusted p-values used. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000708 (Atypical behavior; psychiatric subgroup contrast), GO:0030851 (granulocyte differentiation; closest GO term for granulopoiesis WP5001), GEO:GSE59216; context NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): pathway overrepresentation ranking across subgroups. RTX-KG2 triple check N/A (claim-only)."
 }

@@ -8,7 +8,33 @@
   "source_date": "2023-10-24",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000708",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:3119",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:54487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Dataset",
+      "identifier": "GEO:GSE59216",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +45,22 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": "22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
@@ -43,5 +74,5 @@
   "assay": "Illumina Human HT-12 microarray transcriptomics (GSE59216); pathway interaction analysis and PathVisio pathway overrepresentation analysis",
   "claim_text": "In peripheral blood transcriptomics of 22q11.2DS (GSE59216), HLA-DQB1 and DGCR8 are exclusively identified in 22q11.2DS patients without psychiatric symptoms (n = 27) by both pathway interaction analysis and pathway overrepresentation analysis.",
   "source_quote": "Three genes - COMT, CLDN5, and SNAP29 - were commonly identified by both the pathway interaction and the pathway ORA methods, and HLA-DQB1 and DGCR8 were exclusively identified among the Nonpsychiatric Group by both methods.",
-  "notes": "Both HLA-DQB1 and DGCR8 are also expressed in brain tissues per Human Protein Atlas comparison reported by the authors."
+  "notes": "Both HLA-DQB1 and DGCR8 are also expressed in brain tissues per Human Protein Atlas comparison reported by the authors. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000708 (Atypical behavior; non-psychiatric subgroup contrast), NCBIGene:3119 (HLA-DQB1), NCBIGene:54487 (DGCR8), GEO:GSE59216; context NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): multi-gene subgroup-exclusivity method-concordance observation in non-psychiatric 22q11.2DS patients. RTX-KG2 triple check N/A (claim-only)."
 }
