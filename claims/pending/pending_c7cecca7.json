@@ -13,11 +13,29 @@
   "source_date": "2009-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033763",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Death in adulthood",
+    "object_id": "HP:0033763",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "Twelve (11.8%; 4 M, 8 F) individuals with 22q11.2DS and no siblings died (p<0.0001).",
   "agent_type": "text_mining_agent",
@@ -27,10 +45,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +66,5 @@
   "assay": "prospective cohort survival study (Kaplan-Meier survival analysis)",
   "assay_id": null,
   "variant": null,
-  "notes": "Prospective cohort of 102 adults (>17 years) with FISH-confirmed 22q11.2DS and 162 unaffected siblings (n=264 total). Median age at death was 41.5 years (range 18.1-68.6)."
+  "notes": "Prospective cohort of 102 adults (>17 years) with FISH-confirmed 22q11.2DS and 162 unaffected siblings (n=264 total). Median age at death was 41.5 years (range 18.1-68.6). Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HPO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0033763 (Death in adulthood), positive. Context: NCBITaxon:9606 (Homo sapiens)."
 }

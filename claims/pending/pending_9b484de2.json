@@ -13,7 +13,18 @@
   "source_date": "2009-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033763",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -27,10 +38,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +59,5 @@
   "assay": "Kaplan-Meier survival analysis",
   "assay_id": null,
   "variant": null,
-  "notes": "Survival defined as years since age 17.0 years in 102 adults with 22q11.2DS versus 162 unaffected siblings."
+  "notes": "Survival defined as years since age 17.0 years in 102 adults with 22q11.2DS versus 162 unaffected siblings. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HPO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as quantitative Kaplan-Meier survival probability estimates across age strata. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0033763 (Death in adulthood), NCBITaxon:9606 (Homo sapiens)."
 }
