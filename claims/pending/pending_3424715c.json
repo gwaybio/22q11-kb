@@ -9,7 +9,18 @@
   "source_date": "2020-10-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031381",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,17 +31,24 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "3424715c",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "claim_text": "Among 121 children with 22q11.2 microdeletion syndrome who had lymphocyte subsets tested, 48% had CD4+ T-cell counts >1.0 x 10^9/L, and all 11 children in this subgroup who underwent mitogen proliferation testing had normal final responses (including 2 with initially suboptimal results that normalized on repeat testing).",
   "source_quote": "Almost half (48%) had a CD4 count more than 1 × 109/l, of which 11 (19%) had further evaluation with lymphocyte proliferation responses to mitogens. Two children (with CD4 count more than 1 × 109/l) had suboptimal results however both responses were normal on final testing.",
   "cell_type": "T cell",
+  "cell_type_id": "CL:0000084",
   "assay": "lymphocyte subsets",
-  "notes": "Retrospective single-centre cohort (Queensland Children's Hospital, Australia, 2000-2018; n=121 tested)."
+  "notes": "Retrospective single-centre cohort (Queensland Children's Hospital, Australia, 2000-2018; n=121 tested). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & OLS4 HPO (MONDO:0018923, HP:0031381; CL:0000084, NCBITaxon:9606); claim-only (subgroup prevalence and normal mitogen proliferation finding). RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }

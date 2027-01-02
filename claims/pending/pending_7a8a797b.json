@@ -9,7 +9,23 @@
   "source_date": "2020-10-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "UMLS:C2756364",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "UMLS:C0947642",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,15 +36,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "7a8a797b",
   "claim_type": "clinical_outcome",
   "evidence_strength": 3,
   "claim_text": "Following revision and implementation of the Children's Health Queensland Medical At Risk Immunisation Guideline in August 2018, additional pneumococcal vaccine coverage among eligible children with 22q11.2 microdeletion syndrome rose to 40% (55/138) for conjugate pneumococcal vaccine (Prevenar 13) and 31% (34/110) for Pneumovax 23 from 4 years of age.",
   "source_quote": "Following revision and implementation of Medical At Risk Immunisation Guideline in August 2018, 55 (40% of the 138 children eligible) received their additional doses of conjugate pneumococcal vaccine (Prevenar 13). Of these, 18 (33%) did not go on to receive their additional dose of Pneumovax 23. Of the 110 children eligible for pneumovax 23, 34 (31%) completed their Pneumovax 23 dose from 4 years of age.",
-  "notes": "Post-guideline re-assessment in Queensland Children's Hospital 22q11.2DS cohort."
+  "notes": "Post-guideline re-assessment in Queensland Children's Hospital 22q11.2DS cohort. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer (MONDO:0018923, UMLS:C2756364 [Prevnar 13], UMLS:C0947642 [Pneumovax 23]; NCBITaxon:9606); claim-only (post-guideline vaccine coverage clinical outcome)."
 }

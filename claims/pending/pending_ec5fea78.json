@@ -9,7 +9,28 @@
   "source_date": "2020-10-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031381",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "UMLS:C0065828",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "UMLS:C0078048",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,15 +41,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "ec5fea78",
   "claim_type": "clinical_outcome",
   "evidence_strength": 2,
   "claim_text": "In one child with 22q11.2 microdeletion syndrome and an abnormal mitogen-induced lymphocyte proliferation response, administration of live MMR (doses 1 and 2) and varicella vaccines resulted in no recorded adverse reaction.",
   "source_quote": "In the one patient with an abnormal mitogen response who received MMR (dose 1 and 2) and varicella, no adverse reaction was recorded.",
-  "notes": "Single-patient observation (n=1); strength capped at 2."
+  "notes": "Single-patient observation (n=1); strength capped at 2. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & OLS4 HPO (MONDO:0018923, HP:0031381, UMLS:C0065828 [MMR vaccine], UMLS:C0078048 [Chickenpox Vaccine]; NCBITaxon:9606); claim-only (single-patient safety observation across two live vaccines)."
 }

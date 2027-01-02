@@ -9,7 +9,23 @@
   "source_date": "2020-10-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005352",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5210418",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,17 +36,24 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "798308da",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "claim_text": "Among 121 children (aged 0-18 years) with FISH- or microarray-confirmed 22q11.2 microdeletion syndrome who underwent lymphocyte subset testing, none (0/121) had severe T-cell immunodeficiency (CD3+ count <0.05 x 10^9/L), whereas 12% (14/121) had a CD4+ T-cell count <0.5 x 10^9/L.",
   "source_quote": "Of the 134 children with 22q11 microdeletion, 121 (90%) children had lymphocyte subsets tested (Figure 1). No children had a CD3 count of less than 0.05 × 109/l, in keeping with severe T cell immunodeficiency; 14 (12%) had a CD4 count of less than 0.5 × 109/l.",
   "cell_type": "T cell",
+  "cell_type_id": "CL:0000084",
   "assay": "lymphocyte subsets",
-  "notes": "Retrospective single-centre cohort (Queensland Children's Hospital, Australia, 2000-2018; n=134 total, 121 tested)."
+  "notes": "Retrospective single-centre cohort (Queensland Children's Hospital, Australia, 2000-2018; n=134 total, 121 tested). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & OLS4 HPO (MONDO:0018923, HP:0005352, HP:5210418; CL:0000084, NCBITaxon:9606); claim-only (multi-phenotype prevalence observation contrasting 0/121 severe T-cell immunodeficiency with 12% decreased CD4+ T-cell count). RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }

@@ -9,7 +9,23 @@
   "source_date": "2020-10-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "UMLS:C1579319",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "UMLS:C0947642",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,15 +36,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "44952d58",
   "claim_type": "clinical_outcome",
   "evidence_strength": 3,
   "claim_text": "Prior to implementation of a revised institutional Medical At Risk Immunisation Guideline, additional pneumococcal vaccination uptake among eligible children with 22q11.2 microdeletion syndrome was low, with 18% (22/125) receiving an additional conjugate pneumococcal dose (Prevenar 7 or 13) and 16% (16/103) receiving Pneumovax 23 from 4 years of age.",
   "source_quote": "Of the 125 eligible children, 22 (18%) received additional conjugate pneumococcal vaccination (Prevenar 7 or 13); 9 (41%) did not go on to receive their additional dose of polysaccharide pneumococcal vaccine (Pneumovax 23). Of the 103 eligible for Pneumovax 23, only 16 (16%) received it from 4 years of age.",
-  "notes": "Retrospective single-centre cohort (Queensland Children's Hospital, 2000-2018)."
+  "notes": "Retrospective single-centre cohort (Queensland Children's Hospital, 2000-2018). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer (MONDO:0018923, UMLS:C1579319 [pneumococcal conjugate vaccine], UMLS:C0947642 [Pneumovax 23]; NCBITaxon:9606); claim-only (pre-guideline vaccine uptake clinical outcome)."
 }
