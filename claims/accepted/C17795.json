@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "089b2620",
+  "claim_id": "C17795",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "In 22q11.2 deletion syndrome, volumetric reductions in the posterior cerebellar lobes are larger than those in the anterior lobe, with the greatest decreases in Crus I, Crus II, lobule VIIB, lobule VIIIA, and cerebellar white matter.",
+  "claim_text": "Individuals with 22q11.2 deletion syndrome have 11.3% smaller total brain volumes than typically developing controls (999.5 cm3 vs. 1126.6 cm3).",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
@@ -12,16 +12,16 @@
   "source_year": 2023,
   "source_date": "2023-01-01",
   "source_tier": "primary",
-  "source_quote": "Regions of interest in the posterior lobes generally had larger group differences relative to the anterior lobe. Areas with the largest differences included Crus I, Crus II, lobule VIIB, lobule VIIIA, and cerebellar white matter.",
-  "status": "pending",
+  "source_quote": "Total brain volumes in 22q11DS were lower by 11.3% relative to TD controls (999.5cm3 versus 1126.6cm3).",
+  "status": "accepted",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "semantic_triple": {
     "subject": "22q11.2 deletion syndrome",
     "subject_id": "MONDO:0018923",
     "predicate": "HAS_PHENOTYPE",
-    "object": "Abnormal cerebellum morphology",
-    "object_id": "HP:0001317",
+    "object": "Abnormal brain morphology",
+    "object_id": "HP:0012443",
     "result_polarity": "positive"
   },
   "bel_notation": null,
@@ -33,7 +33,7 @@
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0001317",
+      "identifier": "HP:0012443",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -46,15 +46,15 @@
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue": "cerebellum",
-  "tissue_id": "UBERON:0002037",
+  "tissue": "brain",
+  "tissue_id": "UBERON:0000955",
   "genotype": "22q11.2 microdeletion (91% A-D deletion)",
   "genotype_id": null,
   "construct": null,
-  "assay": "3T T1-weighted MP-RAGE MRI; MAGeT cerebellar segmentation",
+  "assay": "3T T1-weighted MP-RAGE MRI; CIVET pipeline",
   "assay_id": "OBI:0002985",
   "variant": null,
-  "notes": "Derived from MAGeT lobule-level volumetric parcellation in 79 22q11DS individuals vs. 70 TD controls. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/UBERON/OBI); RTX-KG2 triple check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001317 (Abnormal cerebellum morphology); context: NCBITaxon:9606 (Homo sapiens), UBERON:0002037 (cerebellum), OBI:0002985 (magnetic resonance imaging assay).",
+  "notes": "Cross-sectional 3T MRI cohort of 79 individuals with 22q11DS (91% typical A-D deletion, age >8 years, IQ >70) and 70 typically developing controls (N=149). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/UBERON/OBI); RTX-KG2 triple check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0012443 (Abnormal brain morphology); context: NCBITaxon:9606 (Homo sapiens), UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay).",
   "curation_history": [
     {
       "event": "extracted",
@@ -65,6 +65,11 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ]
 }
