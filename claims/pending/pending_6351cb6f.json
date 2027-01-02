@@ -12,12 +12,33 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012760",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007018",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -34,6 +55,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "6351cb6f",
@@ -43,5 +69,5 @@
   "assay": "Bootstrap mediation analysis (MATRICS composite, SIPS Negative-Motivational factor, GAF, SRS-2, CAARS)",
   "claim_text": "In a combined sample of 22q11.2 deletion syndrome (n=38) and healthy control (n=34) participants, the SIPS Negative-Motivational factor is the only SIPS symptom dimension that significantly mediates the relationship between neurocognitive performance and all three outcomes: global functioning, SRS-2 social functioning, and CAARS ADHD symptoms (indirect = -0.18, pFDR = 0.026).",
   "source_quote": "The Negative-Motivational factor (Factor 2) was the only mediator to reach significance across all three outcomes, including ADHD symptoms (indirect = −0.18, 95% CI [−0.35, −0.02], pFDR= .026).",
-  "notes": "Cross-sectional exploratory mediation in combined HC + 22q11DS sample (covarying age and sex); G1 (Sleep Disturbances) was the highest-loading item on this factor (lambda = 0.89)."
+  "notes": "Cross-sectional exploratory mediation in combined HC + 22q11DS sample (covarying age and sex); G1 (Sleep Disturbances) was the highest-loading item on this factor (lambda = 0.89). Claim-only per DESIGN.md A7 (cross-sectional mediation model across measured clinical outcomes). Grounded via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/NCBITaxon) on 2027-01-01."
 }

@@ -10,14 +10,37 @@
   "source_tier": "primary",
   "status": "pending",
   "agent_type": "text_mining_agent",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hyperactivity",
+    "object_id": "HP:0000752",
+    "result_polarity": "negative"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000752",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000711",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -34,6 +57,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "23a41067",
@@ -43,5 +71,5 @@
   "assay": "Conners' Adult ADHD Rating Scales-Self-report, Short Version (CAARS-S:S)",
   "claim_text": "Adolescents and adults with 22q11.2 deletion syndrome (n=38) do not differ significantly from healthy controls (n=34) on CAARS-S:S hyperactivity/restlessness symptoms (Z = -0.68, pFDR = 0.494, d = -0.16).",
   "source_quote": "Hyperactivity/restlessness did not differ significantly between groups (Z = −0.68, pFDR= .494, d = −0.16).",
-  "notes": "Null/negative group-difference finding (candidate for result_polarity: negative during grounding)."
+  "notes": "Null/negative group-difference finding (candidate for result_polarity: negative during grounding). Grounded via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/NCBITaxon) on 2027-01-01."
 }

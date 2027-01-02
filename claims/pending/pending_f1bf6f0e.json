@@ -12,12 +12,18 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -34,6 +40,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "f1bf6f0e",
@@ -43,5 +54,5 @@
   "assay": "Global Assessment of Functioning (GAF)",
   "claim_text": "Individuals with 22q11.2 deletion syndrome (n=38) demonstrate significantly lower current global functioning on the Global Assessment of Functioning (GAF) scale compared with healthy controls (n=34) (Z = 5.94, pFDR < 0.001, d = 1.70).",
   "source_quote": "The 22q11DS group demonstrated substantially lower global functioning as measured by the GAF scale (Z = 5.94, pFDR< .001, d = 1.70).",
-  "notes": "Two-tailed Mann-Whitney U test comparing 22q11DS (n=38) and age-matched HC (n=34) participants aged 16-55 years."
+  "notes": "Two-tailed Mann-Whitney U test comparing 22q11DS (n=38) and age-matched HC (n=34) participants aged 16-55 years. Claim-only per DESIGN.md A7 (measured clinical outcome on Global Assessment of Functioning scale). Grounded via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/NCBITaxon) on 2027-01-01."
 }

@@ -12,12 +12,28 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0030213",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -34,6 +50,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "2773a784",
@@ -43,5 +64,5 @@
   "assay": "Structured Interview for Psychosis-Risk Syndromes (SIPS)",
   "claim_text": "Compared with healthy controls (n=34), individuals with 22q11.2 deletion syndrome (n=38) exhibit significantly elevated Positive/Disorganized (pFDR < 0.001, d = -0.90), Negative-Motivational (pFDR < 0.001, d = -1.08), and Negative-Expressive (pFDR < 0.001, d = -1.15) SIPS symptom factor scores.",
   "source_quote": "Relative to HC subjects, individuals with 22q11DS exhibited significantly elevated symptom scores across all three empirically derived SIPS factors. The 22q11DS group showed greater Positive/Disorganized symptoms (Z = −4.47, pFDR< .001, d = −0.90), Negative-Motivational symptoms (Z = −4.40, pFDR< .001, d = −1.08), and Negative-Expressive symptoms (Z = −4.59, pFDR< .001, d = −1.15).",
-  "notes": "Two-tailed Mann-Whitney U tests with Benjamini-Hochberg FDR correction in adolescents and adults aged 16-55 years."
+  "notes": "Two-tailed Mann-Whitney U tests with Benjamini-Hochberg FDR correction in adolescents and adults aged 16-55 years. Claim-only (aggregates three distinct SIPS symptom factor scores — Positive/Disorganized, Negative-Motivational, Negative-Expressive — rather than a single atomic HPO term). Grounded via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/NCBITaxon) on 2027-01-01."
 }

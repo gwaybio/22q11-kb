@@ -12,12 +12,28 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0030213",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -34,6 +50,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "04682c2a",
@@ -43,5 +64,5 @@
   "assay": "Structured Interview for Psychosis-Risk Syndromes (SIPS) exploratory principal axis factor analysis",
   "claim_text": "Exploratory principal axis factor analysis of the 19 SIPS items in individuals with 22q11.2 deletion syndrome (n=38) identifies a three-factor symptom structure comprising Positive/Disorganized, Negative-Motivational, and Negative-Expressive dimensions.",
   "source_quote": "This analysis of the 19 SIPS items identified a three-factor structure in the 22q11DS sample. Factor 1 reflected Positive/ Disorganized symptoms, Factor 2 reflected Negative–Motivational symptoms, and Factor 3 reflected Negative–Expressive symptoms (diminished emotional and verbal expression)",
-  "notes": "Three-factor solution accounted for 59.2% of variance (KMO = 0.724, Bartlett's p < 0.001) and replicated prior 22q11DS factor analyses (Schneider et al., 2012; Tang et al., 2014). Negative-Expressive factor correlated strongly with Abrams and Taylor emotional blunting (r = 0.643, p < 0.001)."
+  "notes": "Three-factor solution accounted for 59.2% of variance (KMO = 0.724, Bartlett's p < 0.001) and replicated prior 22q11DS factor analyses (Schneider et al., 2012; Tang et al., 2014). Negative-Expressive factor correlated strongly with Abrams and Taylor emotional blunting (r = 0.643, p < 0.001). Claim-only (psychometric three-factor SIPS structure; no atomic binary edge). Grounded via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/NCBITaxon) on 2027-01-01."
 }
