@@ -8,7 +8,18 @@
   "source_date": "2006-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +31,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -34,7 +50,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "multiplex ligation-dependent probe amplification (SALSA P023 DiGeorge Kit)",
-  "assay_id": null,
+  "assay_id": "OBI:0001914",
   "variant": null,
   "pending_id": "d2d8d676",
   "claim_text": "In valid MLPA SALSA P023 runs (Sample SD < 0.20) across the 22q11.2 rearrangement training set, no deletion or duplication was falsely suggested by spurious results across more than two adjoining probes.",
@@ -43,5 +59,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Indeed, in the present study none of the samples in the training set with known copy-number differences went undetected. In addition, there were no instances (Sample SD<0.20) in which a deletion or duplication was spuriously suggested by false-positive results for more than two adjoining probes.",
-  "notes": "Supports diagnostic reliability of multi-probe copy-number calls for LCR-mediated 22q11.2 rearrangements in the SALSA P023 kit."
+  "notes": "Supports diagnostic reliability of multi-probe copy-number calls for LCR-mediated 22q11.2 rearrangements in the SALSA P023 kit. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (OBI); RTX-KG2 check N/A (claim-only). Claim-only (semantic_triple: null per DESIGN.md A7): multi-probe assay false-positive specificity observation. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0012020 (chromosome 22q11.2 microduplication syndrome); context: NCBITaxon:9606 (Homo sapiens), OBI:0001914 (multiplex ligation-mediated amplification)."
 }
