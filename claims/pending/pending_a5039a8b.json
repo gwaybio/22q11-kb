@@ -11,7 +11,13 @@
   "source_date": "2023-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,11 +28,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -36,12 +47,12 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0003725",
   "variant": null,
   "pending_id": "a5039a8b",
   "knowledge_level": "statistical_association",
   "assay": "0–10 Likert-scale feedback survey (One Sample T-Test and Wilcoxon-Signed Rank Test vs neutral = 5)",
   "claim_text": "Parents of children with 22q11.2 deletion syndrome who evaluated the 22q and Me storytelling communication facilitation tool (n = 14) rated it significantly above neutral in the positive direction on most feedback items, including ease of following (median difference from neutral = 5, p = 0.01) and addressing parental concerns (mean difference from neutral = 1.71, p = 0.031).",
   "source_quote": "The majority of responses were significantly different from neutral in the positive direction, including questions about the SCFT being easy to follow (median difference from neutral = 5, p = 0.01) and addressing concerns (mean difference from neutral = 1.71, p = 0.031) (Fig. 5).",
-  "notes": "Survey 2 feedback (n = 14; neutral = 5 on 0–10 Likert scale, two-tailed tests in Fig. 5; future reference significant only on one-tailed test). For amount of information (neutral = 1 between too little and too much), median difference was 0 (two-tail p = 0.046) with negative skewness (-1.035), indicating some parents felt the tool had too little information on specific health problems."
+  "notes": "Survey 2 feedback (n = 14; neutral = 5 on 0–10 Likert scale, two-tailed tests in Fig. 5; future reference significant only on one-tailed test). For amount of information (neutral = 1 between too little and too much), median difference was 0 (two-tail p = 0.046) with negative skewness (-1.035), indicating some parents felt the tool had too little information on specific health problems. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (OBI); RTX-KG2 check N/A (claim-only). Claim-only (semantic_triple: null) per DESIGN.md A7 as a measured clinical/educational tool usability feedback outcome; no edge_constraints.yaml predicate applies. Entities/context: MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens), OBI:0003725 (survey administration assay)."
 }
