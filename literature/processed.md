@@ -744,3 +744,4 @@
 | Cai 2008 | 18925931 | 3 | 2027-01-01 | c1983dbb,cc5a4ac1,6b7e0731 |
 | Fernández 2009 | 19490635 | 3 | 2027-01-01 | ba6bd61d, 5ebe6c0d, 98a658bd |
 | Zemble 2010 | 20472505 | 10 | 2027-01-01 | pending_b6ea3592, pending_f3b68b4e, pending_b49d40c9, pending_66d24532, pending_94c75c36, pending_b2f89b99, pending_d595c7b3, pending_713b5d24, pending_71c62d80, pending_f8c4655d |
+| Sullivan 1999 | 10548584 | 3 | 2027-01-01 | 4295d6ce, 0ccb332e, 133a80e2 |
