@@ -8,11 +8,29 @@
   "source_date": "2020-12-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0003416",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Spinal canal stenosis",
+    "object_id": "HP:0003416",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,16 +38,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "thoracic spine",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0006073",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +66,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Magnetic resonance imaging showed ventriculomegaly of the brain and lower thoracic spinal stenosis due to ossification of the yellow ligament (OYL). She was diagnosed as having 22q11.2 deletion syndrome (22q11.2DS) by chromosome analysis, and OYL was suspected to be a secondary symptom due to hypoparathyroidism.",
-  "notes": "Single adult case report (n=1, 44-year-old female with de novo FISH-confirmed 22q11.2 deletion; parents had normal chromosome 22). Spinal MRI localized OYL-related stenosis to Th11-12, more marked on the left at Th11. Authors suspected OYL was secondary to hypoparathyroidism (pre-treatment serum calcium 4.8 mg/dl; on alfacalcidol 1.5 ug/day and calcium lactate 5 g/day: calcium 7.8 mg/dl, phosphorus 5.5 mg/dl, intact PTH 9.52 pg/ml)."
+  "notes": "Single adult case report (n=1, 44-year-old female with de novo FISH-confirmed 22q11.2 deletion; parents had normal chromosome 22). Spinal MRI localized OYL-related stenosis to Th11-12, more marked on the left at Th11. Authors suspected OYL was secondary to hypoparathyroidism (pre-treatment serum calcium 4.8 mg/dl; on alfacalcidol 1.5 ug/day and calcium lactate 5 g/day: calcium 7.8 mg/dl, phosphorus 5.5 mg/dl, intact PTH 9.52 pg/ml). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and EBI OLS4 (HPO/MONDO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0003416 (Spinal canal stenosis), NCBITaxon:9606 (Homo sapiens), UBERON:0006073 (thoracic region of vertebral column). Ossification of the yellow ligament (ligamentum flavum) has no HPO or MONDO term (only UMLS:C5566262), so primary presenting phenotype is grounded to HP:0003416."
 }
