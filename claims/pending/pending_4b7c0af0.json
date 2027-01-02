@@ -14,12 +14,23 @@
   "knowledge_level": "observation",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -36,6 +47,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "4b7c0af0",
@@ -43,5 +59,5 @@
   "claim_text": "During semistructured usability interviews with young people with 22q11.2 deletion syndrome, participants regularly verbally indicated that they understood an instruction or concept while demonstrating lack of comprehension when asked to perform the corresponding action.",
   "assay": "semistructured usability interview and task performance observation",
   "source_quote": "It happens regularly when a child indicates they understand something, whereas if asked to perform a certain action, it becomes clear they do not understand this at all.",
-  "notes": "Observed during interviews with n=8 young people with 22q11DS (ages 8-22 years), consistent with socially desirable responding and verbal-over-performance IQ discrepancy."
+  "notes": "Observed during interviews with n=8 young people with 22q11DS (ages 8-22 years), consistent with socially desirable responding and verbal-over-performance IQ discrepancy. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment); context NCBITaxon:9606 (Homo sapiens), assay_id null (semistructured usability interview and task performance observation). Claim-only (semantic_triple: null per DESIGN.md A7): qualitative behavioral observation of verbal-vs-action comprehension discrepancy without an exact HPO term. RTX-KG2 N/A for claim-only."
 }

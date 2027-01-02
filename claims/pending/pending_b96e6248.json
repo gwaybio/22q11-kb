@@ -14,12 +14,18 @@
   "knowledge_level": "observation",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -36,6 +42,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "b96e6248",
@@ -43,5 +54,5 @@
   "claim_text": "Among 8 families with young people with 22q11.2 deletion syndrome evaluating a psychoeducational communication mHealth app, 7 of 8 children (87.5%) preferred audiovisual resources and all 8 families (100%) acknowledged the value of the mHealth app for supporting family communication.",
   "assay": "semistructured interview with Meteor.js mHealth proof-of-concept app and thematic analysis",
   "source_quote": "Besides this, audiovisual resources show a high impact and get the preference of all the children but one (7/8, 87.5%). Overall, the app receives highly positive feedback from both children and parents, who acknowledge the value such an app can have (8/8, 100%).",
-  "notes": "n=8 families with a child/young adult with 22q11DS (ages 8-22 years)."
+  "notes": "n=8 families with a child/young adult with 22q11DS (ages 8-22 years). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome); context NCBITaxon:9606 (Homo sapiens), assay_id null (semistructured interview/mHealth usability evaluation). Claim-only (semantic_triple: null per DESIGN.md A7): measured usability/preference outcome of a non-drug psychoeducational mHealth app. RTX-KG2 N/A for claim-only."
 }
