@@ -10,20 +10,54 @@
   "source_date": "2016-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Levodopa",
+    "subject_id": "CHEBI:15765",
+    "predicate": "TREATS",
+    "object": "Parkinson disease",
+    "object_id": "MONDO:0005180",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:15765",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0017279",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "c4141b93",
@@ -31,5 +65,5 @@
   "claim_text": "Intravenous infusion of 100 mg levodopa improved the total UPDRS part III motor score by 28% in a 43-year-old man with early-onset Parkinson's disease associated with 22q11.2 deletion syndrome.",
   "source_quote": "The patient’s total Unified Parkinson’s Disease Rating Scale (UPDRS) part III score improved by 28% after the intravenous infusion of 100 mg levodopa.",
   "assay": "Unified Parkinson's Disease Rating Scale (UPDRS) part III",
-  "notes": "Single case report (n=1); acute levodopa challenge response."
+  "notes": "Single case report (n=1); acute levodopa challenge response. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer (RTX-KG2 TRAPI endpoint returned HTTP 404)."
 }
