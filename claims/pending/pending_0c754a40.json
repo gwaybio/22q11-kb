@@ -13,8 +13,24 @@
   "source_date": "2022-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Sensitivity analysis (Supplementary Figures S2-S4) demonstrates that 22q11.2DS-associated ventral striatocortical dysconnectivity and deletion-by-psychosis interactions are robust to antipsychotic medication exposure.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Sensitivity analysis (Supplementary Figures S2-S4) demonstrates that 22q11.2DS-associated ventral striatocortical dysconnectivity and deletion-by-psychosis interactions are robust to antipsychotic medication exposure. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as an rs-fMRI sensitivity analysis covarying for a generic drug class (antipsychotic medications measured in chlorpromazine equivalents). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis), HP:0012638 (Abnormal nervous system physiology); Context: NCBITaxon:9606 (Homo sapiens), UBERON:0002435 (striatum), OBI:0002985 (magnetic resonance imaging assay).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,11 +42,19 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "striatum",
-  "assay": "3T resting-state functional MRI sensitivity analysis covarying for chlorpromazine-equivalent antipsychotic dose"
+  "tissue_id": "UBERON:0002435",
+  "assay": "3T resting-state functional MRI sensitivity analysis covarying for chlorpromazine-equivalent antipsychotic dose",
+  "assay_id": "OBI:0002985"
 }

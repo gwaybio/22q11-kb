@@ -13,12 +13,30 @@
   "source_date": "2022-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Table 1 additionally compares this rate (3/28) against healthy controls (0/55), Fisher exact test P = 0.036. Graded strength 2 due to small affected count (n=3).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Table 1 additionally compares this rate (3/28) against healthy controls (0/55), Fisher exact test P = 0.036. Graded strength 2 due to small affected count (n=3). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0000709 (positive; attenuated psychotic syndrome on SOPS in 22q11.2DS). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis; normalizes to MONDO:0005485 in Node Normalizer, kept as HP:0000709 Phenotype for HAS_PHENOTYPE); Context: NCBITaxon:9606 (Homo sapiens); SOPS clinical interview assay left ungrounded.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Psychosis",
+    "object_id": "HP:0000709",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "From the 28 subjects with the deletion that had no history of psychosis, 3 fulfilled criteria for attenuated psychotic syndrome.",
   "curation_history": [
@@ -26,11 +44,19 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": null,
-  "assay": "Scale of Prodromal Symptoms (SOPS) clinical interview"
+  "tissue_id": null,
+  "assay": "Scale of Prodromal Symptoms (SOPS) clinical interview",
+  "assay_id": null
 }
