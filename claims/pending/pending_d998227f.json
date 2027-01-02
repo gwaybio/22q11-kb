@@ -9,7 +9,18 @@
   "source_date": "2022-03-31",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004322",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,11 +31,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +59,5 @@
   "evidence_strength": 3,
   "knowledge_level": "statistical_association",
   "source_quote": "The height standard deviation score (HtSDS) was -2.14 ± 2.56 in 27 patients at an age younger than three, -2.05 ± 1.53 in 41 patients aged between three years and ten years, -1.33 ± 1.07 in 24 patients aged between ten years and eighteen years and -1.19 ± 1.03 in 34 patients at the age older than eighteen (P<0.05). Serial follow-up of auxological data in total 33 patients also showed their HtSDS increased gradually with age (odds ratio (OR) 0.06; 95% confidence interval (CI) 0.01-0.11; P<0.05).",
-  "notes": "Cross-sectional comparison across 4 age groups (n=126) and longitudinal GEE analysis in 33 patients."
+  "notes": "Cross-sectional comparison across 4 age groups (n=126) and longitudinal GEE analysis in 33 patients. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a measured longitudinal height SDS trajectory (catch-up growth). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0004322 (Short stature), NCBITaxon:9606 (Homo sapiens)."
 }

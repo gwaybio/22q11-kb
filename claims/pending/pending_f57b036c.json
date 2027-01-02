@@ -9,7 +9,23 @@
   "source_date": "2022-03-31",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004322",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002087",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,11 +36,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "evidence_strength": 3,
   "knowledge_level": "statistical_association",
   "source_quote": "After adjusting other risk factors, age (OR 0.91; 95% CI 0.86-0.96; P<0.001) and airway anomalies (OR 2.75; 95% CI 1.04-7.31; P<0.05) remained as significant risk factors for short stature in multivariate model.",
-  "notes": "Airway anomalies included subglottic stenosis, tracheomalacia, bronchomalacia, and laryngomalacia; 28 of 30 patients with airway anomalies also had severe congenital heart disease."
+  "notes": "Airway anomalies included subglottic stenosis, tracheomalacia, bronchomalacia, and laryngomalacia; 28 of 30 patients with airway anomalies also had severe congenital heart disease. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multivariate risk-factor association (younger age and airway anomalies -> short stature within 22q11.2DS). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0004322 (Short stature), HP:0002087 (Abnormality of the upper respiratory tract), NCBITaxon:9606 (Homo sapiens)."
 }

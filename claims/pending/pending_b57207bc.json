@@ -9,28 +9,61 @@
   "source_date": "2022-03-31",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000820",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0003240",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005364",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of the thyroid gland",
+    "object_id": "HP:0000820",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "thyroid gland",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002046",
   "genotype": "22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
@@ -43,5 +76,5 @@
   "evidence_strength": 3,
   "knowledge_level": "observation",
   "source_quote": "Four of 84 patients had thyroid disorders, including thyroid developmental anomalies in two, dyshormonogenesis in one and Graves’ disease in one.",
-  "notes": "Developmental anomalies comprised left thyroid lobe hypoplasia (n=1) and left thyroid hemiagenesis (n=1)."
+  "notes": "Developmental anomalies comprised left thyroid lobe hypoplasia (n=1) and left thyroid hemiagenesis (n=1). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000820 (Abnormality of the thyroid gland), MONDO:0003240 (thyroid gland disorder), MONDO:0005364 (Graves disease), UBERON:0002046 (thyroid gland), NCBITaxon:9606 (Homo sapiens)."
 }
