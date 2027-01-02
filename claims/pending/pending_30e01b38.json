@@ -9,28 +9,61 @@
   "source_date": "2026-04-08",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:55970",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5297",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6809",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "GNG12",
+    "subject_id": "NCBIGene:55970",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "amniotic fluid",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000173",
   "genotype": "22q11.21 microdeletion",
   "genotype_id": null,
   "construct": null,
@@ -43,5 +76,5 @@
   "assay": "parallel reaction monitoring (PRM) targeted mass spectrometry of amniotic fluid exosomes",
   "claim_text": "In targeted PRM mass spectrometry validation on a subset of fetal amniotic fluid exosomes (n = 4 per group), GNG12 exhibits a statistically significant abundance alteration in 22q11.2 deletion syndrome compared to controls, whereas PI4KA and STX3 show non-significant downward trends consistent with DIA proteomics.",
   "source_quote": "Although most proteins did not reach statistical significance-likely attributable to the limited sample size-GNG12 showed a significant alteration. Nevertheless, the expression trends of key proteins, such as PI4KA and STX3, were consistent with the proteomics data, corroborating our initial findings.",
-  "notes": "Results (PRM validation of key candidates) and Fig. 7: 15 candidate proteins targeted in n = 4/group subset; TBX1 was undetectable in both cohorts."
+  "notes": "Results (PRM validation of key candidates) and Fig. 7: 15 candidate proteins targeted in n = 4/group subset; TBX1 was undetectable in both cohorts. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and OLS4 (RTX-KG2 TRAPI endpoint unavailable / HTTP 404)."
 }
