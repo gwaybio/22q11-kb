@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "611860ff",
+  "claim_id": "C13872",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Across adults with 22q11.2 deletion syndrome (n = 18) and ultra-high risk for psychosis subjects (n = 18), cortical morphometric indices (cSA, cGMV, CT, and LGI) do not significantly correlate with PANSS negative symptom or general psychopathology subscale scores.",
+  "claim_text": "Presence of congenital heart disease (8 of 18 subjects) has no significant effect on vertex-wise cortical thickness or local gyrification index in adults with 22q11.2 deletion syndrome.",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
@@ -12,8 +12,8 @@
   "source_year": 2016,
   "source_date": "2016-11-09",
   "source_tier": "primary",
-  "source_quote": "No significant correlation was found between any of the other morphometric indices and scores on the negative symptom subscale or general psychopathology subscale of the PANSS.",
-  "status": "pending",
+  "source_quote": "No significant effect of congenital heart pathology on CT and LGI measures were found the subjects with 22q11DS.",
+  "status": "accepted",
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "curation_history": [
@@ -26,6 +26,11 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "semantic_triple": null,
@@ -37,6 +42,11 @@
       "edge_type": "HAS_OBJECT"
     },
     {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
       "label": "Phenotype",
       "identifier": "HP:0002538",
       "edge_type": "HAS_OBJECT"
@@ -45,11 +55,6 @@
       "label": "Phenotype",
       "identifier": "HP:0002536",
       "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0000709",
-      "edge_type": "HAS_OBJECT"
     }
   ],
   "supporting_dois": [],
@@ -57,8 +62,8 @@
   "independence_flags": [],
   "organism": "human",
   "tissue": "cerebral cortex",
-  "assay": "3T T1-weighted structural MRI with FreeSurfer v5.3 and Positive and Negative Syndrome Scale (PANSS)",
-  "notes": "Null correlation across 22q11DS and UHR adults after controlling for age, gender, and brain segmentation volume (FDR-corrected p < 0.05). Claim-only (DESIGN.md A7: null statistical correlation between cortical morphometric indices and PANSS negative/general psychopathology scores). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0002538, HP:0002536, HP:0000709) and Uberon/OBI/NCBITaxon (NCBITaxon:9606, UBERON:0000956, OBI:0002985).",
+  "assay": "3T T1-weighted structural MRI with FreeSurfer v5.3 surface-based morphometry",
+  "notes": "Tested at each vertex (CT) and cortical point (LGI) within the n = 18 22q11.2DS adult group (8 with CHD, 10 without). Note: paper text contains grammatical typo 'were found the subjects'. Claim-only (DESIGN.md A7: null within-group effect of congenital heart disease on cortical thickness and LGI). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923, MONDO:0005453, HP:0002538, HP:0002536) and Uberon/OBI/NCBITaxon (NCBITaxon:9606, UBERON:0000956, OBI:0002985).",
   "organism_id": "NCBITaxon:9606",
   "tissue_id": "UBERON:0000956",
   "assay_id": "OBI:0002985"

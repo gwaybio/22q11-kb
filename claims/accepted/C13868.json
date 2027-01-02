@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "fcc2dc8a",
+  "claim_id": "C13868",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Adults with 22q11.2 deletion syndrome (n = 18) have significantly increased bilateral cortical thickness in the lingual gyrus compared to matched healthy controls (n = 24; p < 0.05, FDR-corrected).",
+  "claim_text": "Compared to matched healthy controls (n = 24), adults with 22q11.2 deletion syndrome (n = 18) have significantly lower local gyrification index in the left rostral middle frontal gyrus, medial orbitofrontal cortex, and inferior temporal gyrus, and in the right pars orbitalis, middle temporal gyrus, and paracentral gyrus.",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
@@ -12,8 +12,8 @@
   "source_year": 2016,
   "source_date": "2016-11-09",
   "source_tier": "primary",
-  "source_quote": "In comparison to HC, they had bilateral increased CT in the lingual gyrus and precuneus (p<0.05, FDR-corrected).",
-  "status": "pending",
+  "source_quote": "Compared to HC, 22q11DS subjects had lower GI values in the left rostral middle frontal gyrus, medial orbitofrontal inferior temporal gyrus, and right pars orbitalis, middle temporal and paracentral gyrus.",
+  "status": "accepted",
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "curation_history": [
@@ -26,14 +26,19 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "semantic_triple": {
     "subject": "22q11.2 deletion syndrome",
     "subject_id": "MONDO:0018923",
     "predicate": "HAS_PHENOTYPE",
-    "object": "Abnormal cerebral cortex morphology",
-    "object_id": "HP:0002538",
+    "object": "Abnormal cortical gyration",
+    "object_id": "HP:0002536",
     "result_polarity": "positive"
   },
   "bel_notation": null,
@@ -45,7 +50,7 @@
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0002538",
+      "identifier": "HP:0002536",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -53,10 +58,10 @@
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "tissue": "lingual gyrus",
+  "tissue": "cerebral cortex",
   "assay": "3T T1-weighted structural MRI with FreeSurfer v5.3 surface-based morphometry",
-  "notes": "Vertex-wise GLM controlling for age, gender, and brain segmentation volume (FDR-corrected p < 0.05). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0002538) and Uberon/OBI/NCBITaxon (NCBITaxon:9606, UBERON:0002943, OBI:0002985); RTX-KG2 check unavailable.",
+  "notes": "Vertex-wise GLM controlling for age, gender, and brain segmentation volume (FDR-corrected p < 0.05). Note: paper text omits a comma between 'medial orbitofrontal' and 'inferior temporal gyrus'. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0002536) and Uberon/OBI/NCBITaxon (NCBITaxon:9606, UBERON:0000956, OBI:0002985); RTX-KG2 check unavailable.",
   "organism_id": "NCBITaxon:9606",
-  "tissue_id": "UBERON:0002943",
+  "tissue_id": "UBERON:0000956",
   "assay_id": "OBI:0002985"
 }

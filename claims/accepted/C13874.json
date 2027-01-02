@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "d3fd962f",
+  "claim_id": "C13874",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "After controlling for age, gender, and brain segmentation volume, adults with 22q11.2 deletion syndrome (n = 18) show no significant regional vertex-wise differences in cortical surface area compared to ultra-high risk for psychosis subjects (n = 18) or healthy controls (n = 24).",
+  "claim_text": "Across adults with 22q11.2 deletion syndrome (n = 18) and ultra-high risk for psychosis subjects (n = 18), cortical morphometric indices (cSA, cGMV, CT, and LGI) do not significantly correlate with PANSS negative symptom or general psychopathology subscale scores.",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
@@ -12,8 +12,8 @@
   "source_year": 2016,
   "source_date": "2016-11-09",
   "source_tier": "primary",
-  "source_quote": "No significant regional differences in cSA were found between UHR and 22q11, nor between each risk group and HC subjects.",
-  "status": "pending",
+  "source_quote": "No significant correlation was found between any of the other morphometric indices and scores on the negative symptom subscale or general psychopathology subscale of the PANSS.",
+  "status": "accepted",
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "curation_history": [
@@ -26,6 +26,11 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "semantic_triple": null,
@@ -43,6 +48,11 @@
     },
     {
       "label": "Phenotype",
+      "identifier": "HP:0002536",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
       "identifier": "HP:0000709",
       "edge_type": "HAS_OBJECT"
     }
@@ -52,8 +62,8 @@
   "independence_flags": [],
   "organism": "human",
   "tissue": "cerebral cortex",
-  "assay": "3T T1-weighted structural MRI with FreeSurfer v5.3 surface-based morphometry",
-  "notes": "Vertex-wise GLM in FreeSurfer QDEC controlling for age, gender, and brain segmentation volume, FDR-corrected p < 0.05. Claim-only (DESIGN.md A7: null statistical finding for regional vertex-wise cortical surface area after controlling for brain segmentation volume). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0002538, HP:0000709) and Uberon/OBI/NCBITaxon (NCBITaxon:9606, UBERON:0000956, OBI:0002985).",
+  "assay": "3T T1-weighted structural MRI with FreeSurfer v5.3 and Positive and Negative Syndrome Scale (PANSS)",
+  "notes": "Null correlation across 22q11DS and UHR adults after controlling for age, gender, and brain segmentation volume (FDR-corrected p < 0.05). Claim-only (DESIGN.md A7: null statistical correlation between cortical morphometric indices and PANSS negative/general psychopathology scores). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0002538, HP:0002536, HP:0000709) and Uberon/OBI/NCBITaxon (NCBITaxon:9606, UBERON:0000956, OBI:0002985).",
   "organism_id": "NCBITaxon:9606",
   "tissue_id": "UBERON:0000956",
   "assay_id": "OBI:0002985"

@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "f5c91ccc",
+  "claim_id": "C13869",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Adults with 22q11.2 deletion syndrome (n = 18) have significantly lower total cortical surface area compared to both ultra-high risk for psychosis subjects (n = 18; t = 4.38, p < 0.001) and matched healthy controls (n = 24; t = 3.423, p = 0.001).",
+  "claim_text": "Among adults with 22q11.2 deletion syndrome, total cortical surface area, total cortical grey matter volume, and global mean cortical thickness do not differ significantly between those with a history of psychotic disorder (n = 8) and those without (n = 10).",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
@@ -12,8 +12,8 @@
   "source_year": 2016,
   "source_date": "2016-11-09",
   "source_tier": "primary",
-  "source_quote": "Analyses showed significantly lower cSA and cGMV in subjects with 22q11DS compared to UHR subjects (cSA: t = 4.38, p<0.001; cGMV: t = 3.93, p<0.001) and HC subjects (cSA: t = 3.423, p = 0.001; cGMV: t = 3.19, p = 0.001).",
-  "status": "pending",
+  "source_quote": "In a sub-analysis, no significant differences were found in cSA, cGMV, and mean CT between 22q11DS subjects with and without history of a psychotic disorder.",
+  "status": "accepted",
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "curation_history": [
@@ -26,22 +26,20 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
-  "semantic_triple": {
-    "subject": "22q11.2 deletion syndrome",
-    "subject_id": "MONDO:0018923",
-    "predicate": "HAS_PHENOTYPE",
-    "object": "Abnormal cerebral cortex morphology",
-    "object_id": "HP:0002538",
-    "result_polarity": "positive"
-  },
+  "semantic_triple": null,
   "bel_notation": null,
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
-      "edge_type": "HAS_SUBJECT"
+      "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Phenotype",
@@ -49,8 +47,8 @@
       "edge_type": "HAS_OBJECT"
     },
     {
-      "label": "Phenotype",
-      "identifier": "HP:0000709",
+      "label": "Disease",
+      "identifier": "MONDO:0005485",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -60,7 +58,7 @@
   "organism": "human",
   "tissue": "cerebral cortex",
   "assay": "3T T1-weighted structural MRI with FreeSurfer v5.3 surface-based morphometry",
-  "notes": "Cross-sectional exploratory 3T MRI cohort of adults aged 18-30 (18 molecularly confirmed 22q11.2DS, 18 antipsychotic-naive UHR, 24 age- and gender-matched HC); ANOVA with post-hoc Bonferroni tests. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0002538, HP:0000709) and Uberon/OBI/NCBITaxon (NCBITaxon:9606, UBERON:0000956, OBI:0002985); RTX-KG2 check unavailable.",
+  "notes": "Small subgroup comparison (8 with history of psychosis, all on antipsychotic medication; 10 without psychosis, antipsychotic-naive). Claim-only (DESIGN.md A7: null within-group subgroup comparison by psychotic disorder history). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0002538, MONDO:0005485) and Uberon/OBI/NCBITaxon (NCBITaxon:9606, UBERON:0000956, OBI:0002985).",
   "organism_id": "NCBITaxon:9606",
   "tissue_id": "UBERON:0000956",
   "assay_id": "OBI:0002985"

@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "1d4dccb2",
+  "claim_id": "C13860",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Compared to matched healthy controls (n = 24), adults with 22q11.2 deletion syndrome (n = 18) have significantly lower local gyrification index in the left rostral middle frontal gyrus, medial orbitofrontal cortex, and inferior temporal gyrus, and in the right pars orbitalis, middle temporal gyrus, and paracentral gyrus.",
+  "claim_text": "Adults with 22q11.2 deletion syndrome (n = 18) have significantly lower total cortical surface area compared to both ultra-high risk for psychosis subjects (n = 18; t = 4.38, p < 0.001) and matched healthy controls (n = 24; t = 3.423, p = 0.001).",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
@@ -12,8 +12,8 @@
   "source_year": 2016,
   "source_date": "2016-11-09",
   "source_tier": "primary",
-  "source_quote": "Compared to HC, 22q11DS subjects had lower GI values in the left rostral middle frontal gyrus, medial orbitofrontal inferior temporal gyrus, and right pars orbitalis, middle temporal and paracentral gyrus.",
-  "status": "pending",
+  "source_quote": "Analyses showed significantly lower cSA and cGMV in subjects with 22q11DS compared to UHR subjects (cSA: t = 4.38, p<0.001; cGMV: t = 3.93, p<0.001) and HC subjects (cSA: t = 3.423, p = 0.001; cGMV: t = 3.19, p = 0.001).",
+  "status": "accepted",
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "curation_history": [
@@ -26,14 +26,19 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "semantic_triple": {
     "subject": "22q11.2 deletion syndrome",
     "subject_id": "MONDO:0018923",
     "predicate": "HAS_PHENOTYPE",
-    "object": "Abnormal cortical gyration",
-    "object_id": "HP:0002536",
+    "object": "Abnormal cerebral cortex morphology",
+    "object_id": "HP:0002538",
     "result_polarity": "positive"
   },
   "bel_notation": null,
@@ -45,7 +50,12 @@
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0002536",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -55,7 +65,7 @@
   "organism": "human",
   "tissue": "cerebral cortex",
   "assay": "3T T1-weighted structural MRI with FreeSurfer v5.3 surface-based morphometry",
-  "notes": "Vertex-wise GLM controlling for age, gender, and brain segmentation volume (FDR-corrected p < 0.05). Note: paper text omits a comma between 'medial orbitofrontal' and 'inferior temporal gyrus'. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0002536) and Uberon/OBI/NCBITaxon (NCBITaxon:9606, UBERON:0000956, OBI:0002985); RTX-KG2 check unavailable.",
+  "notes": "Cross-sectional exploratory 3T MRI cohort of adults aged 18-30 (18 molecularly confirmed 22q11.2DS, 18 antipsychotic-naive UHR, 24 age- and gender-matched HC); ANOVA with post-hoc Bonferroni tests. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0002538, HP:0000709) and Uberon/OBI/NCBITaxon (NCBITaxon:9606, UBERON:0000956, OBI:0002985); RTX-KG2 check unavailable.",
   "organism_id": "NCBITaxon:9606",
   "tissue_id": "UBERON:0000956",
   "assay_id": "OBI:0002985"
