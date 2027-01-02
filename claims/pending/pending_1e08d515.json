@@ -8,7 +8,18 @@
   "source_date": "2023-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012433",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +31,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +59,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Participants with 22q11DS did not differ from ASD (b = − 0.491 (95% CI − 0.994 to 0.012), p = 0.056) nor from TD (b = − 0.114 (95% CI − 0.514 to 0.285), p = 0.574) on PA level. Participants did not report a change in PA when alone compared to when in company of other people (b = − 0.099 (95% CI − 0.211 to 0.021), p = 0.081). However, the group*context interaction approached significance between TD and 22q11DS (b = 0.174 (95% CI 0.000 to 0.349), p = 0.050), indicating that individuals with 22q11DS reported significantly higher PA when alone and lower PA when in company of others, the opposite pattern being observed in TD.",
-  "notes": "Evidence strength 2 (preliminary) because the group-by-context interaction was borderline (p = 0.050) and added as a post-hoc deviation from the OSF pre-registered analysis plan (osf.io/g4hv6). Overall negative affect also did not differ between 22q11DS and TD (b = 0.231, p = 0.199) or ASD (b = 0.358, p = 0.161)."
+  "notes": "Evidence strength 2 (preliminary) because the group-by-context interaction was borderline (p = 0.050) and added as a post-hoc deviation from the OSF pre-registered analysis plan (osf.io/g4hv6). Overall negative affect also did not differ between 22q11DS and TD (b = 0.231, p = 0.199) or ASD (b = 0.358, p = 0.161). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0012433 (Abnormal social behavior); context NCBITaxon:9606 (Homo sapiens), assay_id null (no OBI term for EMA). Claim-only (semantic_triple: null per DESIGN.md A7): null main effect and borderline post-hoc group-by-social-context interaction on measured EMA positive affect. RTX-KG2 triple check N/A (claim-only)."
 }
