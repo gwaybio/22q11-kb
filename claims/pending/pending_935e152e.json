@@ -8,7 +8,18 @@
   "source_date": "2025-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002650",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,16 +31,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "spine",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001130",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +59,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Out of 60 subjects that reached skeletal maturity, the prevalence of patients needing surgery was 3% with two subjects with curves of 69 and 73°. If we consider those exceeding 40 Cobb degrees the prevalence was 7%.",
-  "notes": "Skeletally mature subcohort (n = 60, Risser >= 3 at final follow-up, mean follow-up 3.2 +/- 1.7 y) from the national 22q11.2DS referral center screening program (starting at Risser 0 with open triradiate cartilage)."
+  "notes": "Skeletally mature subcohort (n = 60, Risser >= 3 at final follow-up, mean follow-up 3.2 +/- 1.7 y) from the national 22q11.2DS referral center screening program (starting at Risser 0 with open triradiate cartilage). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome, Disease), HP:0002650 (Scoliosis, Phenotype); context NCBITaxon:9606 (Homo sapiens), UBERON:0001130 (vertebral column); assay_id left null (no exact OBI term for biplanar full-spine radiography). Claim-only (semantic_triple: null per DESIGN.md A7: clinical outcome describing surgical treatment rate and severe >40 deg curve frequency; RTX-KG2 N/A)."
 }
