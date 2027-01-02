@@ -15,7 +15,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001643",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011587",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,12 +46,19 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "brachiocephalic artery",
+  "tissue_id": "UBERON:0001529",
   "assay": "cardiac catheterization and selective angiography",
-  "notes": "Single clinical case report (n=1, 4-year-old female with FISH-confirmed 22q11.2 microdeletion). Hemodynamic measurements showed left brachiocephalic systolic pressure 50 mm Hg vs ascending aortic systolic pressure 100 mm Hg (matching upper extremity BP disparity 50 vs 100 mm Hg) and dilated PA with mean PA pressure 26 mm Hg."
+  "notes": "Single clinical case report (n=1, 4-year-old female with FISH-confirmed 22q11.2 microdeletion). Hemodynamic measurements showed left brachiocephalic systolic pressure 50 mm Hg vs ascending aortic systolic pressure 100 mm Hg (matching upper extremity BP disparity 50 vs 100 mm Hg) and dilated PA with mean PA pressure 26 mm Hg. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a detailed single-case anatomical and hemodynamic observation (retrograde filling of an isolated left innominate artery from the left vertebral artery via the cerebral circulation). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0012020 (Right aortic arch), HP:0001643 (Patent ductus arteriosus), HP:0011587 (Abnormal branching pattern of the aortic arch; closest HPO term for isolated left innominate artery). Context: NCBITaxon:9606 (Homo sapiens), UBERON:0001529 (brachiocephalic artery); assay_id omitted (combined procedures)."
 }

@@ -15,7 +15,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001643",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011587",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,12 +51,19 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "aortic arch",
+  "tissue_id": "UBERON:0001508",
   "assay": "fluorescence in situ hybridization (FISH), flow cytometry, echocardiography, cardiac catheterization, and computed tomography angiography",
-  "notes": "Single clinical case report (n=1, 4-year-old female). 22q11.2 microdeletion confirmed by FISH and flow cytometry; patient also had persistent hypocalcemia, seizure disorder, and no complete vascular ring on CT angiography."
+  "notes": "Single clinical case report (n=1, 4-year-old female). 22q11.2 microdeletion confirmed by FISH and flow cytometry; patient also had persistent hypocalcemia, seizure disorder, and no complete vascular ring on CT angiography. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 because the claim describes a compound multi-phenotype presentation (isolated left innominate artery, right-sided aortic arch, and bilateral patent ductus arteriosus without intracardiac defects) rather than a single binary relationship. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008564 (DiGeorge syndrome), HP:0012020 (Right aortic arch), HP:0001643 (Patent ductus arteriosus), HP:0011587 (Abnormal branching pattern of the aortic arch; closest HPO term for isolated left innominate artery). Context: NCBITaxon:9606 (Homo sapiens), UBERON:0001508 (arch of aorta); assay_id omitted (multi-assay)."
 }
