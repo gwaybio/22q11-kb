@@ -8,7 +8,28 @@
   "source_date": "2022-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001268",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,10 +43,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +71,5 @@
   "knowledge_level": "statistical_association",
   "assay": "Wechsler Intelligence Scales and DSM-IV clinical psychiatric assessment",
   "source_quote": "As expected, both models reveal a significant association between VIQ-decline and schizophrenia. Based on the OR’s (Z-based OR = 2.84, 95% CI = 1.595–5.025, p = 3.405e−04; versus IQ-based OR = 2.09, 95% CI = 1.231–3.533, p = 5.862e−03) we calculated sample sizes needed to obtain sufficient power to detect the association.",
-  "notes": "Post-hoc logistic regression models in the longitudinal 22q11.2DS cohort adjusted for baseline VIQ, sex, age, and time interval between assessments; psychotic illness diagnosed in 101/708 (14.3%) of the longitudinal subset."
+  "notes": "Post-hoc logistic regression models in the longitudinal 22q11.2DS cohort adjusted for baseline VIQ, sex, age, and time interval between assessments; psychotic illness diagnosed in 101/708 (14.3%) of the longitudinal subset. Grounded 2027-01-01 via SRI Name Resolver and SRI Node Normalizer (MONDO:0018923, HP:0001268, HP:0100543, MONDO:0005090; context NCBITaxon:9606). Claim-only (semantic_triple: null): within-cohort phenotype-to-disease predictive association (no Phenotype->Disease predicate in edge_constraints.yaml)."
 }

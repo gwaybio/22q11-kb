@@ -8,7 +8,28 @@
   "source_date": "2022-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001268",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,10 +43,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +71,5 @@
   "knowledge_level": "statistical_association",
   "assay": "Wechsler Intelligence Scales and DSM-IV clinical psychiatric assessment",
   "source_quote": "To obtain 80% power, the Z-based model required a sample size of 64, while a sample size of 91 was needed using the untransformed IQ values (Fig. 4). Hence, using the Z-scores-based approach resulted in a 30% decrease of needed sample size, as compared to the untransformed IQ-based approach, to detect the association between IQ-decline and schizophrenia illness expression with 80% power.",
-  "notes": "Power calculation based on post-hoc regression ORs (Z-based OR = 2.84 vs untransformed IQ OR = 2.09); bootstrap resampling (Supplementary Fig. S5) supported robustness of the sample-size reduction (Abstract reports p < 0.01)."
+  "notes": "Power calculation based on post-hoc regression ORs (Z-based OR = 2.84 vs untransformed IQ OR = 2.09); bootstrap resampling (Supplementary Fig. S5) supported robustness of the sample-size reduction (Abstract reports p < 0.01). Grounded 2027-01-01 via SRI Name Resolver and SRI Node Normalizer (MONDO:0018923, HP:0001268, HP:0100543, MONDO:0005090; context NCBITaxon:9606). Claim-only (semantic_triple: null): statistical power / sample-size comparison between normative Z-score and untransformed IQ models."
 }

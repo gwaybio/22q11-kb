@@ -8,13 +8,30 @@
   "source_date": "2022-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "International Brain and Behavior Consortium (IBBC) 22q11.2DS cohort (22 sites, n = 1365 aged 6-38 years; overlaps with Vorstman et al. 2015 PMID:25715178, Cleynen et al. 2020 PMID:32015465, and Davies et al. 2020 PMID:33169016)."
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Cognitive impairment",
+    "object_id": "HP:0100543"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -22,10 +39,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +67,5 @@
   "knowledge_level": "observation",
   "assay": "Wechsler Intelligence Scales (WPPSI, WPPSI-R, WISC-R, WISC-III, WISC-IV, WAIS-R, WAIS-III, WAIS-IV, WASI)",
   "source_quote": "Using data from 1365 individuals with the 22q11.2 deletion, our findings corroborate several important observations regarding IQ in this population. First, the data confirm the previously reported lower baseline IQ in individuals with 22q11DS [36, 37], and show that the deletion appears to shift the IQ-distribution to the left (~−2 SD) as compared to the general population, but does not alter the characteristics of the distribution.",
-  "notes": "Table 1 baseline means (SD): baseline-only subset (n = 657) FSIQ 72.0 (14.3), VIQ 76.3 (14.5), PIQ 73.2 (14.9); longitudinal subset (n = 708) FSIQ 73.3 (13.1), VIQ 76.9 (14.6), PIQ 74.0 (13.4); normative Z-score SDs were 1.02 (FSIQ), 1.01 (VIQ), and 1.04 (PIQ), where 1 SD equals 15 IQ points."
+  "notes": "Table 1 baseline means (SD): baseline-only subset (n = 657) FSIQ 72.0 (14.3), VIQ 76.3 (14.5), PIQ 73.2 (14.9); longitudinal subset (n = 708) FSIQ 73.3 (13.1), VIQ 76.9 (14.6), PIQ 74.0 (13.4); normative Z-score SDs were 1.02 (FSIQ), 1.01 (VIQ), and 1.04 (PIQ), where 1 SD equals 15 IQ points. Grounded 2027-01-01 via SRI Name Resolver and SRI Node Normalizer (MONDO:0018923, HP:0100543; context NCBITaxon:9606; RTX-KG2 helper module unavailable in batch-ground)."
 }

@@ -8,7 +8,23 @@
   "source_date": "2022-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001268",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,10 +38,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +66,5 @@
   "knowledge_level": "statistical_association",
   "assay": "Wechsler Intelligence Scales (WPPSI, WPPSI-R, WISC-R, WISC-III, WISC-IV, WAIS-R, WAIS-III, WAIS-IV, WASI)",
   "source_quote": "The 3rd order polynomial regression provided the best fit for the FSIQ, VIQ, and PIQ data, as indicated by the AIC and BIC (Supplementary Table S1), and the normative charts were constructed based on this. The parameters for the model for FSIQ were R2 = 0.03, F (3,2508) = 24.01, p < 0.001; for VIQ R2 = 0.03, F(3,2439) = 19.19, p < 0.001; and for PIQ R2 = 0.03, F(3,2336) = 26.35, p < 0.001.",
-  "notes": "Residuals were normally distributed and homoscedastic across ages 6-38 years; mean normative Z-scores were -0.03 (FSIQ), -0.02 (VIQ), and -0.03 (PIQ). Group-level trajectories show an average decline in age-adjusted IQ scores into adulthood (e.g., ~7 IQ-point decline between ages 7 and 13)."
+  "notes": "Residuals were normally distributed and homoscedastic across ages 6-38 years; mean normative Z-scores were -0.03 (FSIQ), -0.02 (VIQ), and -0.03 (PIQ). Group-level trajectories show an average decline in age-adjusted IQ scores into adulthood (e.g., ~7 IQ-point decline between ages 7 and 13). Grounded 2027-01-01 via SRI Name Resolver and SRI Node Normalizer (MONDO:0018923, HP:0100543, HP:0001268; context NCBITaxon:9606). Claim-only (semantic_triple: null): quantitative 3rd-order polynomial age-trajectory modeling of IQ scores."
 }
