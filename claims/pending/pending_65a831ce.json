@@ -7,11 +7,34 @@
   "source_year": 2025,
   "source_date": "2025-11-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001268",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Mental deterioration",
+    "object_id": "HP:0001268",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -19,16 +42,22 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "65a831ce",
   "claim_text": "Across three European 22q11.2 deletion syndrome cohorts (N = 297), standardized Full-Scale IQ (FSIQ), Performance IQ (PIQ), and Verbal IQ (VIQ) decline significantly and linearly across three longitudinal assessments (FSIQ: Time2 -3.34, Time3 -6.17, p < 0.001; PIQ: Time2 -4.32, Time3 -5.51, p < 0.001; VIQ: Time2 -2.94, p = 0.003, Time3 -6.85, p < 0.001).",
   "claim_type": "clinical_outcome",
   "knowledge_level": "statistical_association",
   "source_quote": "Linear mixed models revealed significant differences in FIQ scores across time points for all three measures (Time2: estimate = −3.34, p < 0.001; Time3: estimate = −6.17, p < 0.001). The PIQ also showed significant differences (Time2: estimate = −4.32, p < 0.001; Time3: estimate = −5.51, p < 0.001). Similarly, VIQ demonstrated significant changes (Time2: estimate = −2.94, p = 0.003; Time3: estimate = −6.85, p < 0.001).",
   "assay": "Wechsler intelligence scales (FSIQ, VIQ, PIQ)",
-  "notes": "Pooled Cardiff (n=93), KU Leuven (n=54), and Maastricht (n=150) cohorts; mean Time1-Time3 interval 7.87 years (range 3-29 years). Linear mixed-effects models with random intercepts; quadratic term was non-significant for all three IQ measures, confirming steady linear decline. Note: source text contains a typo 'FIQ' for FSIQ."
+  "notes": "Pooled Cardiff (n=93), KU Leuven (n=54), and Maastricht (n=150) cohorts; mean Time1-Time3 interval 7.87 years (range 3-29 years). Linear mixed-effects models with random intercepts; quadratic term was non-significant for all three IQ measures, confirming steady linear decline. Note: source text contains a typo 'FIQ' for FSIQ. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0001268 (Mental deterioration), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens). RTX-KG2 TRAPI endpoint unavailable (empty response)."
 }
