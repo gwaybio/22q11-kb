@@ -8,7 +8,13 @@
   "source_date": "2009-05-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,23 +25,28 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": "22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
   "assay": "Agilent 244K human whole-genome oligonucleotide array comparative genomic hybridization (aCGH)",
-  "assay_id": null,
+  "assay_id": "OBI:0001393",
   "variant": null,
   "pending_id": "1b35076f",
   "claim_type": "genetic_association",
@@ -43,5 +54,5 @@
   "evidence_type": "ECO:0000180",
   "claim_text": "In 20 subjects with 22q11.2 deletion syndrome mapped by 244K aCGH (hg17), distal 22q11.2 breakpoints occurred proximal to the distal LCR in 14 of 20 subjects (8 at 19,830,112; 5 at 19,788,814; 1 at 19,779,416 bp) and distal to the distal LCR in 6 of 20 subjects (3 at 19,886,224; 3 at 20,122,222 bp).",
   "source_quote": "The distal 22q11.2 breakpoint was proximal to the distal LCR in 14 subjects (Fig. 2) with eight breaks occurring at 19,830,112, five at 19,788,814, and one at 19,779,416. Six subjects had breakpoints distal to the distal LCR; three at 19,886,224 and three at 20,122,222.",
-  "notes": "Distal LCR located at 19,835,382-19,880,148 bp (hg17); total distal breakpoint span was 342,806 bp (19,779,416 to 20,122,222 bp). Breakpoints validated by QMH and/or qRT-PCR."
+  "notes": "Distal LCR located at 19,835,382-19,880,148 bp (hg17); total distal breakpoint span was 342,806 bp (19,779,416 to 20,122,222 bp). Breakpoints validated by QMH and/or qRT-PCR. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and khepri lookup-ids: MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), OBI:0001393 (comparative genomic hybridization by array); genotype_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): descriptive cohort distribution of distal 22q11.2 breakpoint coordinates; RTX-KG2 triple check N/A."
 }

@@ -8,7 +8,13 @@
   "source_date": "2009-05-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,23 +25,28 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": "22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
   "assay": "Agilent 244K human whole-genome oligonucleotide array comparative genomic hybridization (aCGH)",
-  "assay_id": null,
+  "assay_id": "OBI:0001393",
   "variant": null,
   "pending_id": "9869e70b",
   "claim_type": "genetic_association",
@@ -43,5 +54,5 @@
   "evidence_type": "ECO:0000180",
   "claim_text": "In 20 subjects with 22q11.2 deletion syndrome analyzed by Agilent 244K whole-genome aCGH, the size, number, and distribution of extra-22q11.2 copy number variants did not appear to differ from those observed in a general pediatric population database of more than 200 cases.",
   "source_quote": "The numbers of CNVs seen in our cohort of subjects with 22q11.2 deletions, although variable, appear to be similar in number and distribution to the CNVs observed in our database containing more than 200 cases. Therefore, it does not appear that the size or frequency of CNVs in subjects with 22q11.2 deletions differs from the general pediatric population.",
-  "notes": "Across the 20 subjects, 254 extra-22q11.2 CNVs (94 duplications, 160 deletions; mean 12.7/subject, range 4-25; 217 <300 kb, 37 >300 kb; 80 on chr 1, 8, and 14 including 20 at 14q11.2) were detected using ADM-2 (threshold 6, >=3 probes, |log ratio| >=0.25). Comparator is an unpublished >200-case pediatric database (Yu et al., submitted) without formal statistical testing, so strength is 2. Note minor internal paper typo: Results states '400 bp to 1.5 Mb' immediately before stating the largest deletion was 2.4 Mb, while Discussion states '400 bp to 2.4 Mb'."
+  "notes": "Across the 20 subjects, 254 extra-22q11.2 CNVs (94 duplications, 160 deletions; mean 12.7/subject, range 4-25; 217 <300 kb, 37 >300 kb; 80 on chr 1, 8, and 14 including 20 at 14q11.2) were detected using ADM-2 (threshold 6, >=3 probes, |log ratio| >=0.25). Comparator is an unpublished >200-case pediatric database (Yu et al., submitted) without formal statistical testing, so strength is 2. Note minor internal paper typo: Results states '400 bp to 1.5 Mb' immediately before stating the largest deletion was 2.4 Mb, while Discussion states '400 bp to 2.4 Mb'. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and khepri lookup-ids: MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), OBI:0001393 (comparative genomic hybridization by array); genotype_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): null comparative finding for extra-22q11.2 CNV burden vs general pediatric database; RTX-KG2 triple check N/A."
 }

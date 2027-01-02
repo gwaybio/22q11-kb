@@ -8,34 +8,56 @@
   "source_date": "2009-05-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5625",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "PRODH",
+    "subject_id": "NCBIGene:5625",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": "22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
   "assay": "Agilent 244K human whole-genome oligonucleotide array comparative genomic hybridization (aCGH)",
-  "assay_id": null,
+  "assay_id": "OBI:0001393",
   "variant": null,
   "pending_id": "f5291d93",
   "claim_type": "genetic_association",
@@ -43,5 +65,5 @@
   "evidence_type": "ECO:0000180",
   "claim_text": "In a cohort of 20 subjects with 22q11.2 deletion syndrome analyzed by 244K aCGH, the PRODH gene was deleted in 16 of 20 (80%) subjects and retained in 4 of 20 (20%) subjects due to proximal breakpoint variability.",
   "source_quote": "The PRODH gene, deleted in 16 of our 20 subjects studied, may be important in the 30% of 22q deletion patients with schizophrenia (Murphy et al., 1999; Kates et al., 2005).",
-  "notes": "PRODH resides within the proximal variable 22q11.2 breakpoint region (17,036,078-17,398,178 bp, hg17) and is variably hemizygous across 22q11.2DS subjects."
+  "notes": "PRODH resides within the proximal variable 22q11.2 breakpoint region (17,036,078-17,398,178 bp, hg17) and is variably hemizygous across 22q11.2DS subjects. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and khepri lookup-ids; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: NCBIGene:5625 (PRODH) GENE_ASSOCIATED_WITH_CONDITION MONDO:0018923 (22q11.2 deletion syndrome) reflecting 16/20 (80%) hemizygous deletion (consistent with C10343); context: NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), OBI:0001393 (comparative genomic hybridization by array); genotype_id left null."
 }
