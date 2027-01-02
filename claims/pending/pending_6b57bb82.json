@@ -13,14 +13,20 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Finnish nationwide cohort (born 2005-2018, n=98 22q11.2DS) shared with Wahrmann et al. 2023 (PMID:36867048)"
   ],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -37,6 +43,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "6b57bb82",
@@ -45,5 +56,5 @@
   "assay": "Reimbursement for Prescription Medicine Register retrospective matched cohort study (ATC outpatient prescriptions)",
   "claim_text": "In a Finnish nationwide matched register cohort, children with 22q11.2 deletion syndrome (n = 98) received their first outpatient antibiotic prescription significantly earlier than matched controls (n = 980), with a hazard ratio of 3.29 (95% CI 1.12-9.66) for ages 0-5 years and 1.84 (95% CI 1.13-3.01) across the entire follow-up.",
   "source_quote": "However, children with 22q11.2DS were more likely to receive their first outpatient antibiotic prescription earlier than the controls: hazard ratio 3.29 (95% CI 1.12–9.66) for children aged 0–5 years and 1.84 (95% CI 1.13–3.01) for the entire follow‐up.",
-  "notes": "Median follow-up for prescription data was 11 years (data available through end of 2020, followed up to end of year turning 16). Register data did not specify prescription indications (e.g., acute infection vs. prophylaxis)."
+  "notes": "Median follow-up for prescription data was 11 years (data available through end of 2020, followed up to end of year turning 16). Register data did not specify prescription indications (e.g., acute infection vs. prophylaxis). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome); generic drug class 'antibiotic' left ungrounded; context NCBITaxon:9606 (Homo sapiens); register cohort assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7: measured clinical outcome / timing of generic outpatient antibiotic prescription; RTX-KG2 check N/A)."
 }

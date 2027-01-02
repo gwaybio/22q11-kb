@@ -13,14 +13,20 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Finnish nationwide cohort (born 2005-2018, n=98 22q11.2DS) shared with Wahrmann et al. 2023 (PMID:36867048)"
   ],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -37,6 +43,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "5c2d9763",
@@ -45,5 +56,5 @@
   "assay": "Reimbursement for Prescription Medicine Register retrospective matched cohort study (ATC outpatient prescriptions)",
   "claim_text": "Over a median 11-year follow-up in a Finnish nationwide matched register cohort, children with 22q11.2 deletion syndrome (n = 98) did not differ significantly from matched controls (n = 980) in annual outpatient antibiotic prescriptions (median 0.68 vs. 0.55 prescriptions per year, p = 0.14).",
   "source_quote": "There was no significant difference in the number of yearly outpatient antibiotic prescriptions between the two groups during the entire follow‐up period. The median number of antibiotic prescriptions per child, divided by the length of follow‐up, was 0.68 for children with 22q11.2DS and 0.55 for the control group (p = 0.14).",
-  "notes": "Null/negative finding. Cumulative incidence of at least one outpatient antibiotic prescription was 96.4% in 22q11.2DS vs. 96.0% in controls. Age-stratified yearly medians also showed no significant difference: 1.00 vs. 0.80 for ages 0-5 years (p = 0.67) and 0.25 vs. 0.25 for ages 6-10 years (p = 0.28). Prescription indications, dosing, and prophylaxis vs. treatment were unavailable."
+  "notes": "Null/negative finding. Cumulative incidence of at least one outpatient antibiotic prescription was 96.4% in 22q11.2DS vs. 96.0% in controls. Age-stratified yearly medians also showed no significant difference: 1.00 vs. 0.80 for ages 0-5 years (p = 0.67) and 0.25 vs. 0.25 for ages 6-10 years (p = 0.28). Prescription indications, dosing, and prophylaxis vs. treatment were unavailable. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome); generic drug class 'antibiotic' left ungrounded; context NCBITaxon:9606 (Homo sapiens); register cohort assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7: null statistical finding and generic drug class prescription rate; RTX-KG2 check N/A)."
 }
