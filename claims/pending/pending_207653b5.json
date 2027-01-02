@@ -8,11 +8,29 @@
   "source_date": "2026-02-24",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q8WYQ5",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0060337",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "DGCR8",
+    "subject_id": "UniProtKB:Q8WYQ5",
+    "predicate": "INHIBITS",
+    "object": "type I interferon-mediated signaling pathway",
+    "object_id": "GO:0060337",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +38,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "207653b5",
@@ -32,5 +55,7 @@
   "cell_line": "PA-1",
   "assay": "RT-qPCR, cytoplasmic RNA-seq, western blot, and whole-cell proteomics",
   "source_quote": "To further explore IFN activation in these cells, we analysed the ISGs at the RNA level by using RT-qPCR and cytoplasmic RNA-seq (Fig. 1G, Supplementary Fig. S2C and Supplementary Table S3-S4) and observed multiple ISGs consistently upregulated in both KO clones. These results were confirmed using western blot and whole-cell proteomics (Fig. 1H and I, Supplementary Fig. S2D, Supplementary Table S5).",
-  "notes": "Two independent CRISPR/Cas9 DGCR8 KO clones (KO1, KO2) in diploid human PA-1 cells; ectopic DGCR8 re-expression also reduced ISG expression."
+  "notes": "Two independent CRISPR/Cas9 DGCR8 KO clones (KO1, KO2) in diploid human PA-1 cells; ectopic DGCR8 re-expression also reduced ISG expression. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, EBI OLS4, and Cellosaurus (RTX-KG2 TRAPI unavailable: HTTP 404).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_0479"
 }

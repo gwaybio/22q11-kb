@@ -8,11 +8,29 @@
   "source_date": "2026-02-24",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q8WYQ5",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0060337",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "DGCR8",
+    "subject_id": "UniProtKB:Q8WYQ5",
+    "predicate": "INHIBITS",
+    "object": "type I interferon-mediated signaling pathway",
+    "object_id": "GO:0060337",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +38,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "e8c393cf",
@@ -31,6 +54,8 @@
   "organism": "human",
   "cell_line": "HEK293T",
   "assay": "CRISPR/Cas9 knockout and RT-qPCR",
-  "source_quote": "To confirm that this phenotype was not cell-type specific, we also generated two KO clones in a different cell line, HEK293T cells. Inactivation of DGCR8 in HEK293T also resulted in both pri-miRNA and ISGs upregulation (Supplementary Fig. S4A–C).",
-  "notes": "Two independent DGCR8 KO clones in HEK293T cells."
+  "source_quote": "To confirm that this phenotype was not cell-type specific, we also generated two KO clones in a different cell line, HEK293T cells. Inactivation of DGCR8 in HEK293T also resulted in both pri-miRNA and ISGs upregulation (Supplementary Fig. S4A\u2013C).",
+  "notes": "Two independent DGCR8 KO clones in HEK293T cells. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, EBI OLS4, and Cellosaurus (RTX-KG2 TRAPI unavailable: HTTP 404).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_0063"
 }

@@ -8,7 +8,23 @@
   "source_date": "2026-02-24",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0060337",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0002376",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "9b2e1f2c",
@@ -31,6 +52,8 @@
   "organism": "human",
   "tissue": "peripheral blood",
   "assay": "microarray and RNA-seq differential expression analysis and GSEA",
-  "source_quote": "We first analysed the microarray-based gene expression data of peripheral blood from 79 patients and 68 age and sex-matched controls [75] and the RNA sequencing datasets on T-lymphocytes of patients (n = 13) and healthy controls subjects (n = 6) [51] and we found a global upregulation of ISGs compared to control cells (Fig. 6G, Supplementary Fig. S8). Next, we performed Gene Set Enrichment Analysis (GSEA) of the differentially expressed genes in 22qDS patients and found that all ontologies enriched in the upregulated genes belonged to ‘immune system activation’ (Supplementary Fig. S9A-S9B), indicating that 22qDS blood cell types exhibit an exacerbated immune response.",
-  "notes": "Re-analysis of Lin et al. (blood, n=79 patients vs 68 controls) and Raje et al. (T-lymphocytes, GSE184790, n=13 patients vs 6 controls) for 378 annotated ISGs and GO-BP GSEA."
+  "source_quote": "We first analysed the microarray-based gene expression data of peripheral blood from 79 patients and 68 age and sex-matched controls [75] and the RNA sequencing datasets on T-lymphocytes of patients (n = 13) and healthy controls subjects (n = 6) [51] and we found a global upregulation of ISGs compared to control cells (Fig. 6G, Supplementary Fig. S8). Next, we performed Gene Set Enrichment Analysis (GSEA) of the differentially expressed genes in 22qDS patients and found that all ontologies enriched in the upregulated genes belonged to \u2018immune system activation\u2019 (Supplementary Fig. S9A-S9B), indicating that 22qDS blood cell types exhibit an exacerbated immune response.",
+  "notes": "Re-analysis of Lin et al. (blood, n=79 patients vs 68 controls) and Raje et al. (T-lymphocytes, GSE184790, n=13 patients vs 6 controls) for 378 annotated ISGs and GO-BP GSEA. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, EBI OLS4, and Cellosaurus (RTX-KG2 TRAPI unavailable: HTTP 404).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178"
 }
