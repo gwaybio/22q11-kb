@@ -8,25 +8,63 @@
   "source_date": "2026-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:3766",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001250",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "The three clozapine-exposed 22q11.2 deletion syndrome patients in this chart review were also included in Colijn (2025b, PMID:40184519)."
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "clozapine",
+    "subject_id": "CHEBI:3766",
+    "predicate": "HAS_ADVERSE_EVENT",
+    "object": "seizure",
+    "object_id": "HP:0001250",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +83,5 @@
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "source_quote": "Additionally, two of the individuals with 22q11.2 deletion syndrome had a seizure on clozapine; one of whom had experienced seizures previously, possibly but not definitively in relation to the use of other antipsychotics.",
-  "notes": "Among the 3 clozapine-exposed 22q11.2DS patients (all with typical deletions, Table 2), 2 experienced seizures on clozapine; these were the only acute serious antipsychotic adverse events documented in the 11-patient cohort."
+  "notes": "Among the 3 clozapine-exposed 22q11.2DS patients (all with typical deletions, Table 2), 2 experienced seizures on clozapine; these were the only acute serious antipsychotic adverse events documented in the 11-patient cohort. Grounding (2027-01-01, SRI Name Resolver + Node Normalizer): CHEBI:3766 HAS_ADVERSE_EVENT HP:0001250; RTX-KG2 TRAPI endpoint unavailable (404 / module absent)."
 }

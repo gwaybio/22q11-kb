@@ -8,7 +8,28 @@
   "source_date": "2026-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +40,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +69,5 @@
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "source_quote": "A 16p11.2 duplication, 7q11.23 duplication and a missense variant in TRIO were found in one patient each, while two individuals with 15q11‐q13 duplication syndrome and six with 22q11.2 deletion syndrome were also identified. Two of the individuals with 22q11.2 deletion syndrome had an atypically small deletion coinciding with the distal portion of the critical region, not involving TBX1 (one of whom may have had a cannabis‐induced psychosis).",
-  "notes": "Small retrospective descriptive chart review (N=6 22q11.2DS among N=11 antipsychotic-treated psychosis cases with rare schizophrenia-risk variants). Per Table 1, the two atypical deletion patients had diagnoses of schizophrenia (N=1) and queried cannabis-induced psychotic disorder (N=1)."
+  "notes": "Small retrospective descriptive chart review (N=6 22q11.2DS among N=11 antipsychotic-treated psychosis cases with rare schizophrenia-risk variants). Per Table 1, the two atypical deletion patients had diagnoses of schizophrenia (N=1) and queried cannabis-induced psychotic disorder (N=1). Grounding (2027-01-01, SRI Name Resolver + Node Normalizer): claim-only (semantic_triple: null per DESIGN.md A7) because this is a descriptive cohort observation of atypical distal deletions not involving TBX1."
 }
