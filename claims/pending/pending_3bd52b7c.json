@@ -8,7 +8,28 @@
   "source_date": "2016-11-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:3105",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,14 +40,19 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000540",
   "tissue_id": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +69,5 @@
   "genotype": "22q11.2 ~3 Mb hemizygous deletion",
   "assay": "Hi-C chromatin interaction reanalysis and chi-square DEG enrichment",
   "source_quote": "By analyzing Hi-C data generated to assess chromatin folding and packaging in the nuclei of human lymphoblastoid cell lines [95], we identified three genomic regions with the strongest physical interaction with 22q11.2: 4p16, 8q24 and 6p21 (mean Pearson correlation coefficient > 0.4). Among the three, only 6p21 was statistically enriched for differentially expressed genes (χ2 test p-value = 0.01) (Fig. 4).",
-  "notes": "The three regions with Hi-C correlation > 0.4 with 22q11.2 were 4p16, 8q24, and 6p21; 6p21 houses the HLA cluster including genome-wide significant DEG HLA-A (FDR < 0.05)."
+  "notes": "The three regions with Hi-C correlation > 0.4 with 22q11.2 were 4p16, 8q24, and 6p21; 6p21 houses the HLA cluster including genome-wide significant DEG HLA-A (FDR < 0.05). Grounded 2027-01-01 via SRI Name Resolver and SRI Node Normalizer (taxon NCBITaxon:9606); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as an integrative Hi-C chromatin interaction and chromosome 6p21 DEG enrichment finding. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), MONDO:0005487 (schizoaffective disorder), NCBIGene:3105 (HLA-A), NCBITaxon:9606 (Homo sapiens), CL:0000540 (neuron); assay_id left null (integrative Hi-C reanalysis + chi-square test)."
 }

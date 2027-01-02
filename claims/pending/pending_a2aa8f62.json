@@ -8,7 +8,48 @@
   "source_date": "2016-11-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006915",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006955",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007049",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0031023",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006536",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,18 +60,23 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000540",
   "tissue_id": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0001271",
   "variant": null,
   "pending_id": "a2aa8f62",
   "claim_text": "Among nominally differentially expressed genes (p < 0.05) in 22q11.2 deletion syndrome schizophrenia/schizoaffective iPSC-derived neurons, upregulated genes are most enriched for apoptosis/programmed cell death and immune response GO terms, whereas downregulated genes are most enriched for cell cycle, microtubule organizing center organization, and glutamate metabolic process.",
@@ -43,5 +89,5 @@
   "genotype": "22q11.2 ~3 Mb hemizygous deletion",
   "assay": "RNA-seq and DAVID Gene Ontology enrichment",
   "source_quote": "The top enriched GO terms for the genes that showed an increase in expression in the SZ neurons were apoptosis/programmed cell death and immune response, while the top GO terms for the genes that decreased in expression in the SZ neurons were cell cycle, microtubule organizing center organization and glutamate metabolic process (Fig. 1c).",
-  "notes": "Based on 782 DEGs at nominal p < 0.05 (503 increased, 279 decreased); similar enrichments persisted when averaging duplicate clones (513 DEGs)."
+  "notes": "Based on 782 DEGs at nominal p < 0.05 (503 increased, 279 decreased); similar enrichments persisted when averaging duplicate clones (513 DEGs). Grounded 2027-01-01 via SRI Name Resolver and SRI Node Normalizer; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-pathway GO enrichment observation (no Disease->Pathway predicate in edge_constraints.yaml). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), MONDO:0005487 (schizoaffective disorder), GO:0006915 (apoptotic process), GO:0006955 (immune response), GO:0007049 (cell cycle), GO:0031023 (microtubule organizing center organization), GO:0006536 (glutamate metabolic process), NCBITaxon:9606 (Homo sapiens), CL:0000540 (neuron), OBI:0001271 (RNA-seq assay)."
 }

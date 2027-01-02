@@ -8,7 +8,33 @@
   "source_date": "2016-11-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:54487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6576",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,18 +45,23 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000540",
   "tissue_id": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0000911",
   "variant": null,
   "pending_id": "414b1721",
   "claim_text": "Quantitative RT-PCR in early differentiating iPSC-derived neurons from 22q11.2 deletion syndrome patients with schizophrenia or schizoaffective disorder (4-5 patients vs 4-5 controls) confirms a statistically significant ~2-fold decrease in mRNA expression of the 22q11.2 deleted genes DGCR8 and SLC25A1.",
@@ -43,5 +74,5 @@
   "genotype": "22q11.2 ~3 Mb hemizygous deletion",
   "assay": "qRT-PCR (2^-ddCt)",
   "source_quote": "Two of the selected genes map to the 22q11.2 deleted region – DGCR8 and SLC25A1. Both showed a statistically significant, ~2-fold decrease in expression, supporting the RNA-seq findings for these genes.",
-  "notes": "qRT-PCR validation on neuronal RNAs from 4-5 controls and 4-5 patients (Fig. 2a)."
+  "notes": "qRT-PCR validation on neuronal RNAs from 4-5 controls and 4-5 patients (Fig. 2a). Grounded 2027-01-01 via SRI Name Resolver and SRI Node Normalizer (taxon NCBITaxon:9606); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a two-gene qRT-PCR mRNA expression measurement in a composite 22q11.2DS SZ/SAD iPSC-derived neuron cohort. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), MONDO:0005487 (schizoaffective disorder), NCBIGene:54487 (DGCR8), NCBIGene:6576 (SLC25A1), NCBITaxon:9606 (Homo sapiens), CL:0000540 (neuron), OBI:0000911 (real-time RT-PCR assay)."
 }

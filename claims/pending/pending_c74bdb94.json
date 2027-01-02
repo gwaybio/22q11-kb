@@ -8,7 +8,48 @@
   "source_date": "2016-11-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:54487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9993",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5902",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:65078",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,18 +60,23 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000540",
   "tissue_id": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0001271",
   "variant": null,
   "pending_id": "c74bdb94",
   "claim_text": "In early differentiating iPSC-derived neurons from 22q11.2 deletion syndrome patients with schizophrenia or schizoaffective disorder (8 patients, 10 samples) compared with healthy controls (7 controls, 9 samples), 36 of 47 protein-coding genes in the 22q11.2 region (including DGCR8, DGCR2, RANBP1, RTN4R, and COMT) exhibit a statistically significant ~2-fold decrease in RNA expression (FDR < 0.05).",
@@ -43,5 +89,5 @@
   "genotype": "22q11.2 ~3 Mb hemizygous deletion",
   "assay": "RNA-seq (DESeq2 after ComBat batch correction)",
   "source_quote": "As seen in Fig. 1b, 36 of the 47 protein-coding genes in the 22q11.2 region, including most of the candidate genes implicated in the psychiatric manifestations or endophenotypes associated with 22q11.2DS (DGCR8, DGCR2, RANBP1, RTN4R, and COMT, for example) showed a significant decrease (~2-fold reduction, FDR < 0.05) in the patient samples compared with controls.",
-  "notes": "Day 14 differentiating neurons from 8 22q11.2DS SZ/SAD patients (10 samples) vs 7 controls (9 samples); 3 flanking genes on each side of the deletion were not differentially expressed."
+  "notes": "Day 14 differentiating neurons from 8 22q11.2DS SZ/SAD patients (10 samples) vs 7 controls (9 samples); 3 flanking genes on each side of the deletion were not differentially expressed. Grounded 2027-01-01 via SRI Name Resolver and SRI Node Normalizer (taxon NCBITaxon:9606); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-gene (~36 of 47 22q11.2 genes) differential RNA expression finding in a composite 22q11.2DS SZ/SAD iPSC-derived neuron cohort. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), MONDO:0005487 (schizoaffective disorder), NCBIGene:54487 (DGCR8), NCBIGene:9993 (DGCR2), NCBIGene:5902 (RANBP1), NCBIGene:65078 (RTN4R), NCBIGene:1312 (COMT), NCBITaxon:9606 (Homo sapiens), CL:0000540 (neuron), OBI:0001271 (RNA-seq assay)."
 }
