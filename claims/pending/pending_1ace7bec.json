@@ -12,21 +12,44 @@
   "source_date": "2020-09-08",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P70323",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_L981",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "However, at D2, 4 out of 5 loci showed increased accessibility in the Tbx1KD condition. In all cases, gene expression changed at earlier time points (T1 or D1, Figure 4C), suggesting that differential expression, for these genes, preceded chromatin changes.",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "cell_line": "P19Cl6",
+  "cell_line_id": "CVCL_L981",
   "assay": "quantitative PCR ATAC (qATAC) and qRT-PCR",
-  "notes": "Time points: T1 (13 h post-siRNA), D1 (24 h post-5-Aza), D2 (24 h post-DMSO); 5 open-chromatin TBX1 ChIP-seq loci assayed in 2 biological replicates.",
+  "notes": "Time points: T1 (13 h post-siRNA), D1 (24 h post-5-Aza), D2 (24 h post-DMSO); 5 open-chromatin TBX1 ChIP-seq loci assayed in 2 biological replicates. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri batch-ground, NCBITaxon:10090), UniProtKB, and Cellosaurus: NCBIGene:21380 (Tbx1), UniProtKB:P70323 (TBX1), CVCL_L981 (P19CL6); context NCBITaxon:10090 (composite qATAC/qRT-PCR assay_id left null). Claim-only (semantic_triple: null per DESIGN.md A7): kinetic ordering of transcriptional vs chromatin accessibility changes has no predicate in edge_constraints.yaml; RTX-KG2 N/A.",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ]
 }

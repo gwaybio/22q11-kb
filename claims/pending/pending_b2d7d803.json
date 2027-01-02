@@ -12,21 +12,50 @@
   "source_date": "2020-09-08",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0005925",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0005622",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_L981",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "However, we noted substantial differences in the category of “cellular component” where mESC showed strong enrichment of genes related to the extracellular matrix (ECM), while in contrast, P19Cl6 cells showed enrichment for genes related to intracellular components. KEGG pathway analysis showed again a strong enrichment of ECM-related pathways but with some limited overlap with the P19Cl6 results, as both models showed focal adhesion to be among the enriched pathways.",
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "cell_line": "P19Cl6",
+  "cell_line_id": "CVCL_L981",
   "assay": "RNA-seq",
-  "notes": "g:Profiler2 re-analysis (FDR < 0.05) of P19Cl6 Tbx1KD DEGs from Fulcoli et al., 2016: GO:CC Intracellular p = 2.15E-10; KEGG Focal adhesion p = 4.66E-03.",
+  "assay_id": "OBI:0001271",
+  "notes": "g:Profiler2 re-analysis (FDR < 0.05) of P19Cl6 Tbx1KD DEGs from Fulcoli et al., 2016: GO:CC Intracellular p = 2.15E-10; KEGG Focal adhesion p = 4.66E-03. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri batch-ground, NCBITaxon:10090), Cellosaurus, and OLS4 (GO/OBI): NCBIGene:21380 (Tbx1), GO:0005925 (focal adhesion), GO:0005622 (intracellular anatomical structure), CVCL_L981 (P19CL6); context NCBITaxon:10090, OBI:0001271 (RNA-seq). Claim-only (semantic_triple: null per DESIGN.md A7): GO/KEGG enrichment of DEGs upon knockdown has no predicate in edge_constraints.yaml; RTX-KG2 N/A.",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ]
 }

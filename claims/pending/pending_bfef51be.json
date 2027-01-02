@@ -12,23 +12,52 @@
   "source_date": "2020-09-08",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18595",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16542",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_9108",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "The 138 peaks were annotated with 138 distinct genes, according to Ensembl gene ID (Figure 5D and Supplementary Table S3), of which 9 (6.8%) were also differentially expressed (Supplementary Table S3).",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "cell_line": "E14-Tg2a",
+  "cell_line_id": "CVCL_9108",
   "assay": "ATAC-seq and RNA-seq",
-  "notes": "Demonstrates limited overlap between chromatin accessibility changes and transcriptional changes upon Tbx1 loss in differentiating mESCs.",
+  "notes": "Demonstrates limited overlap between chromatin accessibility changes and transcriptional changes upon Tbx1 loss in differentiating mESCs. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri batch-ground, NCBITaxon:10090), Cellosaurus, and OLS4 (CL): NCBIGene:21380 (Tbx1), NCBIGene:18595 (Pdgfra), NCBIGene:16542 (Kdr), CVCL_9108 (ES-E14TG2a); context NCBITaxon:10090, CL:0002322 (embryonic stem cell); composite ATAC-seq/RNA-seq assay_id and CRISPR Tbx1-/- clone 5H genotype_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): global DAR-to-DEG overlap observation has no predicate in edge_constraints.yaml; RTX-KG2 N/A.",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "cell_type": "PDGFRA+;KDR- differentiating mouse embryonic stem cell",
+  "cell_type_id": "CL:0002322",
   "genotype": "Tbx1-/-"
 }
