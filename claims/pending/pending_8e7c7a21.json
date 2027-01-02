@@ -12,16 +12,34 @@
   "status": "pending",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Sensory hypersensitivity",
+    "object_id": "HP:5200058",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5200058",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Same 2019 Japanese 22q11.2DS caregiver survey dataset as Tamune et al. 2020 (PMID:32902040) and Morishima et al. 2022 (PMID:34480405)."
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -38,6 +56,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "8e7c7a21",
@@ -45,5 +68,5 @@
   "claim_text": "Individuals with 22q11.2 deletion syndrome can experience sensory hypersensitivity that causes significant distress in medical and support settings and requires individualized accommodation.",
   "assay": "manual thematic analysis of caregiver free-text survey responses (n = 65)",
   "source_quote": "In Category 3, “Individuality”, there were calls for greater recognition of individual differences, including the need to accommodate sensory hypersensitivity in medical and support settings.",
-  "notes": "Identified in manual thematic analysis (Category 3, Subcategory 3a; not extracted by the NLP workflow). Caregiver narrative example in Table 2 reports auditory sensory hypersensitivity in a shared hospital room being more distressing than post-surgical pain."
+  "notes": "Identified in manual thematic analysis (Category 3, Subcategory 3a; not extracted by the NLP workflow). Caregiver narrative example in Table 2 reports auditory sensory hypersensitivity in a shared hospital room being more distressing than post-surgical pain. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:5200058 (Sensory hypersensitivity); context NCBITaxon:9606 (Homo sapiens); thematic analysis assay left ungrounded in OBI. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

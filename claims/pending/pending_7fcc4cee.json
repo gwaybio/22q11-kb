@@ -14,14 +14,20 @@
   "knowledge_level": "observation",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Same 2019 Japanese 22q11.2DS caregiver survey dataset as Tamune et al. 2020 (PMID:32902040) and Morishima et al. 2022 (PMID:34480405)."
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -38,6 +44,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "7fcc4cee",
@@ -45,5 +56,5 @@
   "claim_text": "Caregivers of individuals with 22q11.2 deletion syndrome report concerns about predicting future clinical outcomes as symptoms evolve with age, along with unmet needs for clinicians with specialized 22q11.2DS knowledge and reliable information-gathering support.",
   "assay": "manual thematic analysis and offline LLM-based thematic extraction of caregiver free-text survey responses (n = 65)",
   "source_quote": "In Category 2, “Lack of Knowledge and Information”, caregivers expressed concerns about the uncertainty of future outcomes and highlighted the need for access to professionals with specialized knowledge, as well as support in gathering reliable information.",
-  "notes": "Convergent theme across manual thematic analysis (Category 2, Subcategories 2a–2c) and offline LLM-based thematic extraction (Subcategories 1a and 3b) in n = 65 Japanese caregivers."
+  "notes": "Convergent theme across manual thematic analysis (Category 2, Subcategories 2a–2c) and offline LLM-based thematic extraction (Subcategories 1a and 3b) in n = 65 Japanese caregivers. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome); context NCBITaxon:9606 (Homo sapiens); thematic analysis/LLM extraction assay left ungrounded in OBI. Claim-only (semantic_triple: null per DESIGN.md A7): qualitative caregiver-reported clinical uncertainty and unmet specialist/information needs; RTX-KG2 triple check N/A."
 }
