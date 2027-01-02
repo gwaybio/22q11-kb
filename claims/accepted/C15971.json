@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "90df24cd",
+  "claim_id": "C15971",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Among 61 children and adolescents with 22q11.2 deletion syndrome followed for 441 patient-years, the cumulative incidence of overweight is 27.87% (median age of onset 9.76 years, IQR 7.02) and the cumulative incidence of obesity is 24.59% (median age of onset 5.31 years, IQR 7.97).",
+  "claim_text": "In children and adolescents with 22q11.2 deletion syndrome, sex is not significantly associated with overweight (p = 1.00) or obesity (p = 0.55).",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
@@ -12,7 +12,7 @@
   "source_year": 2025,
   "source_date": "2025-07-31",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
@@ -30,12 +30,12 @@
       "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "17/61 patients developed overweight and 15/61 developed obesity over a mean follow-up of 7.22 +/- 3.48 years (range 1-13 years). Grounding (2027-01-02): SRI Name Resolver + Node Normalizer (MONDO/HP/CHEBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "notes": "Sex was also non-significant in univariate and multivariate Cox regression for both overweight (aHR 0.884, 95% CI 0.261-2.991) and obesity (aHR 2.176, 95% CI 0.497-9.528). Grounding (2027-01-02): SRI Name Resolver + Node Normalizer (MONDO/HP/CHEBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "semantic_triple": null,
-  "source_quote": "The cumulative incidence of overweight across all ages was 27.87%, with a median age of onset of 9.76 years (IQR 7.02), while the cumulative incidence of obesity was 24.59%, with a median age of onset of 5.31 years (IQR 7.97), as reported in Table 1A.",
+  "source_quote": "Stratification by sex revealed no significant differences between males and females for either overweight (58.82% overweighed males versus 56.82% non-overweighed males, p=1.00) or obesity (66.67% obese males versus 54.35% non-obese males, p=.55).",
   "bel_notation": null,
   "curation_history": [
     {
@@ -47,10 +47,15 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
-  "knowledge_level": "observation",
+  "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
   "organism_id": "NCBITaxon:9606",
   "cell_line": null,
@@ -62,7 +67,7 @@
   "genotype": "22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
-  "assay": "longitudinal anthropometric assessment (weight-for-length >= +2/+3 SDS under age 2; BMI >= +1/+2 SDS for ages 2-18)",
+  "assay": "categorical comparison (Chi-square or Fisher's exact test) and Cox regression",
   "assay_id": null,
   "variant": null
 }

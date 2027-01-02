@@ -1,10 +1,10 @@
 {
-  "claim_id": null,
-  "pending_id": "1112827f",
+  "claim_id": "C15969",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "In children and adolescents with 22q11.2 deletion syndrome, prior overweight status is not associated with an increased risk of progressing to obesity in univariate Cox regression (HR 0.213, 95% CI 0.061-0.742).",
+  "claim_text": "In children and adolescents with 22q11.2 deletion syndrome, congenital heart disease is not significantly associated with overweight (p = 0.09) or obesity (p = 1.00).",
   "claim_type": "phenotype_association",
-  "evidence_strength": 2,
+  "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "source_pmid": "PMID:40822943",
   "source_doi": "DOI:10.3389/fendo.2025.1628796",
@@ -12,11 +12,16 @@
   "source_year": 2025,
   "source_date": "2025-07-31",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -30,12 +35,12 @@
       "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "Univariate analysis in n=61 pediatric cohort; median age of onset was earlier for obesity (5.31 years) than overweight (9.76 years). Grounding (2027-01-02): SRI Name Resolver + Node Normalizer (MONDO/HP/CHEBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "notes": "Heart disease prevalence: 41.18% overweight vs 65.91% non-overweight (p=0.09); 60% obese vs 58.7% non-obese (p=1.00). Univariate Cox HR: 0.362 (95% CI 0.115-1.143) for overweight and 1.056 (95% CI 0.322-3.463) for obesity. Grounding (2027-01-02): SRI Name Resolver + Node Normalizer (MONDO/HP/CHEBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "semantic_triple": null,
-  "source_quote": "Interestingly, being overweight was not linked to an increased risk of progressing to obesity (HR: 0.213; 95% CI: 0.061–0.742).",
+  "source_quote": "No statistically significant differences were observed in the prevalence of thyroid disease (p=.51 for overweight; p=1.00 for obesity), heart disease (p=.09 for overweight; p=1.00 for obesity), SGA for weight (p=1.00 for overweight; p=.15 for obesity), or SGA for length (p=.55 for overweight; p=1.00 for obesity) between overweight and non-overweight patients, as well as between obese and non-obese patients.",
   "bel_notation": null,
   "curation_history": [
     {
@@ -47,6 +52,11 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -62,7 +72,7 @@
   "genotype": "22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
-  "assay": "univariate Cox regression",
+  "assay": "categorical comparison (Chi-square or Fisher's exact test) and univariate Cox regression",
   "assay_id": null,
   "variant": null
 }

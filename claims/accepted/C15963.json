@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "dd849e2a",
+  "claim_id": "C15963",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "In children and adolescents with 22q11.2 deletion syndrome, congenital heart disease is not significantly associated with overweight (p = 0.09) or obesity (p = 1.00).",
+  "claim_text": "In children and adolescents with 22q11.2 deletion syndrome, neuropsychiatric disorders are significantly associated with an increased risk of overweight in univariate Cox regression (HR 4.698, 95% CI 1.348-16.380) and higher prevalence among overweight patients (47.06% vs 15.91%, p = 0.02).",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
@@ -12,7 +12,7 @@
   "source_year": 2025,
   "source_date": "2025-07-31",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
@@ -21,26 +21,21 @@
     },
     {
       "label": "Disease",
-      "identifier": "MONDO:0005453",
+      "identifier": "MONDO:0002025",
       "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Phenotype",
       "identifier": "HP:0025502",
       "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0001513",
-      "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "Heart disease prevalence: 41.18% overweight vs 65.91% non-overweight (p=0.09); 60% obese vs 58.7% non-obese (p=1.00). Univariate Cox HR: 0.362 (95% CI 0.115-1.143) for overweight and 1.056 (95% CI 0.322-3.463) for obesity. Grounding (2027-01-02): SRI Name Resolver + Node Normalizer (MONDO/HP/CHEBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "notes": "Significant in univariate analysis; did not remain an independent risk factor in multivariate Cox regression once psychoactive drug use was included. Grounding (2027-01-02): SRI Name Resolver + Node Normalizer (MONDO/HP/CHEBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "semantic_triple": null,
-  "source_quote": "No statistically significant differences were observed in the prevalence of thyroid disease (p=.51 for overweight; p=1.00 for obesity), heart disease (p=.09 for overweight; p=1.00 for obesity), SGA for weight (p=1.00 for overweight; p=.15 for obesity), or SGA for length (p=.55 for overweight; p=1.00 for obesity) between overweight and non-overweight patients, as well as between obese and non-obese patients.",
+  "source_quote": "In the univariate analysis for overweight, significantly elevated hazard ratios (HRs) were observed for neuropsychiatric disorders (HR: 4.698; 95% CI: 1.348\u201316.380) and psychoactive drug consumption (HR: 7.454; 95% CI: 1.602\u201334.681), while no significant associations were found for sex, heart disease, or thyroiditis.",
   "bel_notation": null,
   "curation_history": [
     {
@@ -52,6 +47,11 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -67,7 +67,7 @@
   "genotype": "22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
-  "assay": "categorical comparison (Chi-square or Fisher's exact test) and univariate Cox regression",
+  "assay": "univariate Cox regression and categorical comparison of DSM-5 neuropsychiatric diagnoses",
   "assay_id": null,
   "variant": null
 }

@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "1209ce93",
+  "claim_id": "C15964",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "In children and adolescents with 22q11.2 deletion syndrome, small-for-gestational-age status for birth weight or birth length is not significantly associated with childhood overweight (p = 1.00 and p = 0.55) or obesity (p = 0.15 and p = 1.00).",
+  "claim_text": "In children and adolescents with 22q11.2 deletion syndrome, neuropsychiatric disorders are strongly associated with an increased risk of obesity in univariate Cox regression (HR 9.999, 95% CI 2.611-38.297) and higher prevalence among obese patients (60% vs 13.04%, p = 0.001).",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
@@ -12,7 +12,7 @@
   "source_year": 2025,
   "source_date": "2025-07-31",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
@@ -20,13 +20,8 @@
       "edge_type": "HAS_OBJECT"
     },
     {
-      "label": "Phenotype",
-      "identifier": "HP:0001518",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0025502",
+      "label": "Disease",
+      "identifier": "MONDO:0002025",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -35,12 +30,12 @@
       "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "SGA defined as birth weight and/or length below -2 SDS for gestational age. Grounding (2027-01-02): SRI Name Resolver + Node Normalizer (MONDO/HP/CHEBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "notes": "Significant in univariate analysis; did not remain an independent risk factor in multivariate Cox regression once psychoactive drug use was included. Grounding (2027-01-02): SRI Name Resolver + Node Normalizer (MONDO/HP/CHEBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "semantic_triple": null,
-  "source_quote": "No statistically significant differences were observed in the prevalence of thyroid disease (p=.51 for overweight; p=1.00 for obesity), heart disease (p=.09 for overweight; p=1.00 for obesity), SGA for weight (p=1.00 for overweight; p=.15 for obesity), or SGA for length (p=.55 for overweight; p=1.00 for obesity) between overweight and non-overweight patients, as well as between obese and non-obese patients.",
+  "source_quote": "Similarly, in the univariate analysis for obesity, neuropsychiatric disorders (HR: 9.999; 95% CI: 2.611\u201338.297) and psychoactive drug consumption (HR: 19.25; 95% CI: 3.37\u2013109.97) were strongly associated with increased obesity risk.",
   "bel_notation": null,
   "curation_history": [
     {
@@ -52,6 +47,11 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -67,7 +67,7 @@
   "genotype": "22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
-  "assay": "categorical comparison (Chi-square or Fisher's exact test) of neonatal auxological SGA status",
+  "assay": "univariate Cox regression and categorical comparison of DSM-5 neuropsychiatric diagnoses",
   "assay_id": null,
   "variant": null
 }
