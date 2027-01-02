@@ -13,14 +13,37 @@
   "source_date": "2010-07-30",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Single small clinical cohort (n=40: 22 Met/-, 18 Val/-; power 62%; no multiple-comparison correction). Examiners were blinded to COMT genotype status. Five Met and six Val subjects had more than one DSM-IV disorder.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002025",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Single small clinical cohort (n=40: 22 Met/-, 18 Val/-; power 62%; no multiple-comparison correction). Examiners were blinded to COMT genotype status. Five Met and six Val subjects had more than one DSM-IV disorder. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer + OLS4 HPO (khepri batch-ground); RTX-KG2 TRAPI v1.4 endpoint returned HTTP 404. Mapped DSM-IV psychiatric diagnosis to MONDO:0002025 (psychiatric disorder); NCBIGene:1312 (COMT), MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Partial cohort overlap with Shashi et al. 2006 (PMID:16542388)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "COMT",
+    "subject_id": "NCBIGene:1312",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "psychiatric disorder",
+    "object_id": "MONDO:0002025",
+    "result_polarity": "positive"
+  },
   "source_quote": "None of the participants had a psychotic disorder, but 25/40 subjects had at least one DSM-IV diagnosis (APA, 2000) on the C-DISC. The Val group exceeded the Met group on the rate of any diagnosis (p=0.02).",
   "bel_notation": null,
   "curation_history": [
@@ -28,12 +51,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,

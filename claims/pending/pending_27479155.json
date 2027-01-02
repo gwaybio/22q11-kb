@@ -13,14 +13,37 @@
   "source_date": "2010-07-30",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Single small clinical cohort (n=40: 22 Met/-, 18 Val/-; power 62%; no multiple-comparison correction). Table 1 reports C-DISC Any Anxiety Disorder as 5/22 in Met vs 13/18 in Val (Fisher's Exact Test p < 0.01). Note: Results text later mentions 'those with Met (n=12) who had an anxiety disorder on the C-DISC', which equals the sum of individual Met anxiety disorder counts (5+2+2+0+2+1+0=12 across 5 subjects with comorbidity), whereas Table 1 gives the subject count 5/22.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005618",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Single small clinical cohort (n=40: 22 Met/-, 18 Val/-; power 62%; no multiple-comparison correction). Table 1 reports C-DISC Any Anxiety Disorder as 5/22 in Met vs 13/18 in Val (Fisher's Exact Test p < 0.01). Note: Results text later mentions 'those with Met (n=12) who had an anxiety disorder on the C-DISC', which equals the sum of individual Met anxiety disorder counts (5+2+2+0+2+1+0=12 across 5 subjects with comorbidity), whereas Table 1 gives the subject count 5/22. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer + OLS4 HPO (khepri batch-ground); RTX-KG2 TRAPI v1.4 endpoint returned HTTP 404. Mapped DSM-IV anxiety disorders to MONDO:0005618 (anxiety disorder); NCBIGene:1312 (COMT), MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Partial cohort overlap with Shashi et al. 2006 (PMID:16542388)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "COMT",
+    "subject_id": "NCBIGene:1312",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "anxiety disorder",
+    "object_id": "MONDO:0005618",
+    "result_polarity": "positive"
+  },
   "source_quote": "The Val group exceeded the Met group on the rate of any diagnosis (p=0.02). Anxiety disorders were significantly higher with Val (p=<.01).",
   "bel_notation": null,
   "curation_history": [
@@ -28,12 +51,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,

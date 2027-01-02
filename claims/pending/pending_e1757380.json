@@ -13,14 +13,37 @@
   "source_date": "2010-07-30",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Single small clinical cohort (n=40 total; power 62%; no multiple-comparison correction). Table 1 reports CBCL Social t-score: Met (n=17) 45.35 +/- 7.19 vs Val (n=14) 38.14 +/- 8.82 (t = 2.39, Cohen's d = 0.85, p < 0.05) and Parent SSRS total standard score: Met (n=18) 102.11 +/- 13.50 vs Val (n=16) 82.52 +/- 8.62 (t = 2.60, Cohen's d = 0.88, p = 0.01).",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012433",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Single small clinical cohort (n=40 total; power 62%; no multiple-comparison correction). Table 1 reports CBCL Social t-score: Met (n=17) 45.35 +/- 7.19 vs Val (n=14) 38.14 +/- 8.82 (t = 2.39, Cohen's d = 0.85, p < 0.05) and Parent SSRS total standard score: Met (n=18) 102.11 +/- 13.50 vs Val (n=16) 82.52 +/- 8.62 (t = 2.60, Cohen's d = 0.88, p = 0.01). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer + OLS4 HPO (khepri batch-ground); RTX-KG2 TRAPI v1.4 endpoint returned HTTP 404. Mapped poorer parent-rated social functioning (CBCL Social scale and Parent SSRS) to HP:0012433 (Abnormal social behavior, consistent with C13467); NCBIGene:1312 (COMT), MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Partial cohort overlap with Shashi et al. 2006 (PMID:16542388)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "COMT",
+    "subject_id": "NCBIGene:1312",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Abnormal social behavior",
+    "object_id": "HP:0012433",
+    "result_polarity": "positive"
+  },
   "source_quote": "We found that children who are hemizygous for Met have superior cognitive functioning and diminished behavioral problems relative to children hemizygous for Val.",
   "bel_notation": null,
   "curation_history": [
@@ -28,12 +51,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
