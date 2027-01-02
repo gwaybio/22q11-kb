@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C15844",
   "resurrected_from": null,
   "evidence_type": "ECO:0000180",
   "source_pmid": "PMID:41287064",
@@ -8,33 +8,35 @@
   "source_year": 2025,
   "source_date": "2025-11-24",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0003493",
       "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Phenotype",
       "identifier": "HP:0001369",
       "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0005403",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0002720",
-      "edge_type": "HAS_OBJECT"
     }
   ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Antinuclear antibody positivity",
+    "object_id": "HP:0003493",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
@@ -46,6 +48,11 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -64,10 +71,10 @@
   "assay": null,
   "assay_id": null,
   "variant": null,
-  "pending_id": "336b3098",
+  "pending_id": null,
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
-  "claim_text": "Among patients with 22q11.2 deletion syndrome and chronic inflammatory arthritis, decreased T-cell counts (above the complete 22q11.2DS threshold) occurred in 33.3% (10/30) and low age-adjusted IgA levels in 13.3% (4/30), while B-cell counts were normal in all tested patients.",
-  "source_quote": "Immunological assessment, conducted after the diagnosis of 22q11DS, showed that T-cell counts were decreased in 33.3% of cases (10/30), though all values were above the threshold for complete 22q11DS. B-cell counts were within normal range in all tested children. IgA levels were below the age-adjusted normal range in 13.3% of patients (4/30).",
-  "notes": "Retrospective multicenter cohort (N=30). T-cell proliferative responses to mitogens and post-vaccination antibody levels (diphtheria, tetanus, pneumococcus) were also normal in all tested patients. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer & OLS4 (MONDO/HP/CHEBI/UNII/NCBITaxon); RTX-KG2 unavailable."
+  "claim_text": "Antinuclear antibodies at titers >= 1:80 were present in 19 of 30 pediatric patients (63.3%) with 22q11.2 deletion syndrome and chronic inflammatory arthritis.",
+  "source_quote": "Antinuclear antibodies (ANA) were present at titers\u2009\u2265\u20091:80 in 19/30 (63.3%) cases. Data available for rheumatoid factor (RF) and cyclic citrullinated peptide (anti-CCP) antibodies showed negative results in all patients tested (25/25 and 14/14 respectively).",
+  "notes": "Retrospective multicenter cohort (N=30). Note paper-internal discrepancy: Abstract states ANA was negative in 23.3%, whereas Results text reports ANA >= 1:80 in 19/30 (63.3%) and Table 1 lists 19 positive, 9 negative, and 2 n.a. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer & OLS4 (MONDO/HP/CHEBI/UNII/NCBITaxon); RTX-KG2 unavailable."
 }
