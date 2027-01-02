@@ -1056,3 +1056,4 @@
 | Selten 2025 | 39438700 | 10 | 2027-01-02 | pending_e46e2b84, pending_0c027587, pending_38d2d540, pending_b3a12738, pending_ace91ed5, pending_a9c2202f, pending_02156799, pending_c7c30022, pending_862bc4f0, pending_16b83a03 |
 | de Reuver 2024 | 39436972 | 7 | 2027-01-02 | 50a255a8, 53d6a802, 7deaa476, dda98d07, d9f3af0f, c15a6b2d, a7cb9346 |
 | Guha 2024 | 39416598 | 0 | 2027-01-02 | out of scope (0 claims) |
+| Hasegawa 2024 | 39193114 | 1 | 2027-01-02 | cd393e66 |
