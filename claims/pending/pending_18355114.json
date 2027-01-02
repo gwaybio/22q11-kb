@@ -11,9 +11,42 @@
   "source_year": 2008,
   "source_date": "2008-08-10",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Case 1 had a developmental quotient of 41-45% of expected (unable to speak, walk, or stand at 2 years 10 months) and generalized hypotonia; Case 2 had grossly delayed developmental milestones and generalized hypotonia.",
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001263",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001442",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Case 1 had a developmental quotient of 41-45% of expected (unable to speak, walk, or stand at 2 years 10 months) and generalized hypotonia; Case 2 had grossly delayed developmental milestones and generalized hypotonia. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (HPO); RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0001263 (Global developmental delay); co-occurring phenotypes HP:0001627 (Abnormal heart morphology), HP:0001999 (Abnormal facial shape), HP:0001442 (Typified by somatic mosaicism); context: NCBITaxon:9606 (Homo sapiens), composite assay left ungrounded.",
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Global developmental delay",
+    "object_id": "HP:0001263",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "source_quote": "In this report we describe two unrelated male children with clinical features consistent with 22q11.2 microdeletion syndrome characterized by cardiac defect, facial dysmorphism and developmental deficiency.",
   "bel_notation": null,
@@ -22,10 +55,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "clinical developmental assessment and interphase and metaphase FISH (22q11.2 probes RP5-882J5 and CTA-154H4)"
 }

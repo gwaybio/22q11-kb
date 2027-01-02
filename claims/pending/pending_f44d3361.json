@@ -11,9 +11,37 @@
   "source_year": 2008,
   "source_date": "2008-08-10",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Observed in Case 2 (1.5-year-old male with 11.6% deleted blood interphase nuclei and 15% deleted metaphases). Authors note this is the second published report of trigonocephaly with 22q11.2 microdeletion (after Yamamoto et al. 2006, PMID:16691595) and caution that 12-15% mosaicism may not solely account for the craniosynostosis.",
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000243",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011330",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001442",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Observed in Case 2 (1.5-year-old male with 11.6% deleted blood interphase nuclei and 15% deleted metaphases). Authors note this is the second published report of trigonocephaly with 22q11.2 microdeletion (after Yamamoto et al. 2006, PMID:16691595) and caution that 12-15% mosaicism may not solely account for the craniosynostosis. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (HPO); RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0000243 (Trigonocephaly); additional phenotypes HP:0011330 (Metopic synostosis), HP:0001442 (Typified by somatic mosaicism); context: NCBITaxon:9606 (Homo sapiens), composite assay left ungrounded.",
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Trigonocephaly",
+    "object_id": "HP:0000243",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "source_quote": "Here, we have encountered with another patient of 22q11.2 microdeletion (mosaic) with trigonocephaly derived from craniosynostosis of the metopic suture. This is the second report of a relationship between microdeletion 22q11.2 and trigonocephaly.",
   "bel_notation": null,
@@ -22,10 +50,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "skull X-ray, cranial CT scan, and interphase and metaphase FISH (22q11.2 probes RP5-882J5 and CTA-154H4)"
 }

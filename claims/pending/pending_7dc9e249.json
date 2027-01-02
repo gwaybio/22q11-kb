@@ -11,8 +11,29 @@
   "source_year": 2008,
   "source_date": "2008-08-10",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Case 1 (2y10m male) had 83.8% deleted blood interphase nuclei (1100/1312) and 24/25 deleted metaphases; Case 2 (1.5y male) had 11.6% deleted blood interphase nuclei (121/1046) and 15% deleted metaphases (6/40). Both had tetralogy of Fallot and facial dysmorphism; neither had hypocalcemia and both had normal conventional karyotypes.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001442",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Case 1 (2y10m male) had 83.8% deleted blood interphase nuclei (1100/1312) and 24/25 deleted metaphases; Case 2 (1.5y male) had 11.6% deleted blood interphase nuclei (121/1046) and 15% deleted metaphases (6/40). Both had tetralogy of Fallot and facial dysmorphism; neither had hypocalcemia and both had normal conventional karyotypes. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (HPO); RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Claim-only (semantic_triple: null per DESIGN.md A7) because the claim pairs two co-occurring phenotypes (Tetralogy of Fallot and facial dysmorphism) with a low-level (~12-15%) somatic mosaicism threshold. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001636 (Tetralogy of Fallot), HP:0001999 (Abnormal facial shape), HP:0001442 (Typified by somatic mosaicism); context: NCBITaxon:9606 (Homo sapiens), composite assay left ungrounded.",
   "semantic_triple": null,
   "source_tier": "primary",
   "source_quote": "In this report we have presented two cases of mosaic 22q11.2 microdeletion syndrome. Both of our cases had tetralogy of Fallot along with facial dysmorphism despite low level of deleted cells (~15%) in case 2.",
@@ -22,10 +43,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "interphase and metaphase FISH (22q11.2 probes RP5-882J5 and CTA-154H4) and echocardiography"
 }
