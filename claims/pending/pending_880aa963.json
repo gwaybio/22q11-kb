@@ -8,7 +8,38 @@
   "source_date": "2021-01-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0016846",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000098",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001513",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002808",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001252",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001324",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +51,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +79,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "At the age of 12 years the patient presented with tall stature (172 cm; >P97) and obesity. Hyperkyphosis, muscular hypotonia, weak musculature of arms, hands, and feet were reported.",
-  "notes": "Single clinical case report (n=1, 33-year-old female evaluated retrospectively at age 12 years). Additional clinical features reported in the case include coxa valga, leg lymphedema with foot swelling, hypothyroidism (L-thyroxine), arterial hypertension (lisinopril), small pituitary adenoma on brain MRI (2019), and depressive episode/social phobia at age 26 (responsive to sertraline 100 mg/day and psychotherapy, with no psychotic symptoms)."
+  "notes": "Single clinical case report (n=1, 33-year-old female evaluated retrospectively at age 12 years). Additional clinical features reported in the case include coxa valga, leg lymphedema with foot swelling, hypothyroidism (L-thyroxine), arterial hypertension (lisinopril), small pituitary adenoma on brain MRI (2019), and depressive episode/social phobia at age 26 (responsive to sertraline 100 mg/day and psychotherapy, with no psychotic symptoms). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and verified with khepri lookup-ids: MONDO:0016846 (distal 22q11.2 microduplication syndrome), HP:0000098 (Tall stature), HP:0001513 (Obesity; normalizes to MONDO:0011122), HP:0002808 (Kyphosis), HP:0001252 (Hypotonia), HP:0001324 (Muscle weakness); context NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): multi-phenotype single-patient clinical presentation bundling five distinct phenotypes; RTX-KG2 helper unavailable locally (No module named 'literature.rtx_kg2') and N/A for claim-only."
 }
