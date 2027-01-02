@@ -10,25 +10,59 @@
   "source_date": "2026-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0011429",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033044",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0009010",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "juvenile idiopathic arthritis",
+    "subject_id": "MONDO:0011429",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Motor regression",
+    "object_id": "HP:0033044",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "83d799bd",
   "claim_type": "phenotype_association",
   "claim_text": "Early-onset juvenile idiopathic arthritis can cause motor developmental regression in a toddler with 22q11.2 deletion syndrome following surgical repair of an interrupted aortic arch.",
   "source_quote": "Here, we present a patient with 22q11.2 deletion syndrome who had regressed motor development after one and a half years of radical surgery for an interrupted aortic arch (IAA), which was attributed to juvenile idiopathic arthritis (JIA).",
-  "notes": "Single case report (n=1, FISH-confirmed 22q11.2 deletion syndrome, 1-year-old girl after IAA type B and VSD repair; PMC13135817). Loss of crawling and inability to pull to stand began at 1 year 6 months despite acceptable cardiac function."
+  "notes": "Single case report (n=1, FISH-confirmed 22q11.2 deletion syndrome, 1-year-old girl after IAA type B and VSD repair; PMC13135817). Loss of crawling and inability to pull to stand began at 1 year 6 months despite acceptable cardiac function. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; RTX-KG2 unavailable: literature.rtx_kg2 absent): MONDO:0011429 (juvenile idiopathic arthritis), HP:0033044 (Motor regression), MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0009010 (aortic arch interruption), NCBITaxon:9606 (Homo sapiens)."
 }

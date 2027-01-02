@@ -10,25 +10,69 @@
   "source_date": "2026-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "UNII:FYS6T7F842",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018456",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0009010",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011227",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4314",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Adalimumab",
+    "subject_id": "UNII:FYS6T7F842",
+    "predicate": "TREATS",
+    "object": "polyarticular juvenile idiopathic arthritis",
+    "object_id": "MONDO:0018456",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "8d5ebc28",
   "claim_type": "drug_response",
   "claim_text": "Subcutaneous adalimumab restored motor milestones (pulling to stand within 1 month and walking without difficulty after 10 months), normalized serum CRP and MMP-3 levels within 10 months, and caused no cardiac dysfunction in a toddler with 22q11.2 deletion syndrome, repaired interrupted aortic arch, and refractory polyarticular juvenile idiopathic arthritis.",
   "source_quote": "Accordingly, subcutaneous infusion of adalimumab was introduced, and she started to pull herself up to stand the next month, without developing cardiac dysfunction. The serum CRP and MMP-3 levels were within the normal range after 10 months of medication, and she was able to walk without difficulties.",
-  "notes": "Single case report (n=1; PMC13135817). Adalimumab was initiated after refractoriness to prednisolone and methotrexate; somatic growth also improved without joint destruction."
+  "notes": "Single case report (n=1; PMC13135817). Adalimumab was initiated after refractoriness to prednisolone and methotrexate; somatic growth also improved without joint destruction. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; RTX-KG2 unavailable: literature.rtx_kg2 absent): UNII:FYS6T7F842 (Adalimumab, canonical for CHEMBL.COMPOUND:CHEMBL1201580), MONDO:0018456 (polyarticular juvenile idiopathic arthritis), MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0009010 (aortic arch interruption), HP:0011227 (Elevated circulating C-reactive protein concentration), NCBIGene:4314 (MMP3), NCBITaxon:9606 (Homo sapiens)."
 }
