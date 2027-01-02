@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "eb07b399",
+  "claim_id": "C16667",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Across 22q11.2 deletion carriers, typically developing controls, and 22q11.2 duplication carriers, biological sex has significant main effects on 27 subcortical brain regions, but there is no significant interaction between biological sex and 22q11.2 gene dosage on subcortical volumes.",
+  "claim_text": "Across individuals with 22q11.2 deletion (n=96, 191 scans), typically developing controls (n=80, 130 scans), and 22q11.2 duplication (n=37, 64 scans), 22q11.2 gene dosage is positively associated with total intracranial volume (beta=0.28, FDR q=0.0038) and ICV-adjusted whole hippocampus volume (beta=0.47, q=7.7e-06), but not whole thalamus (beta=-0.03, q=0.8) or whole amygdala volume (beta=0.14, q=0.17).",
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
@@ -11,7 +11,7 @@
   "source_title": "Effects of gene dosage and development on subcortical nuclei volumes in individuals with 22q11.2 copy number variations.",
   "source_year": 2024,
   "source_date": "2024-05-01",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
@@ -25,17 +25,32 @@
     },
     {
       "label": "Phenotype",
+      "identifier": "HP:0025100",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010663",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033668",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
       "identifier": "HP:0012443",
       "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "Secondary sex-by-gene-dosage interaction GAMM analysis across 385 scans from 213 participants (53.1% female 22qDel, 51.3% female TD, 45.9% female 22qDup). Grounded 2027-01-02 via SRI Name Resolver & Node Normalizer (MONDO/HP/UBERON/NCBITaxon/OBI); claim-only (null sex-by-gene-dosage interaction on subcortical brain volumes); RTX-KG2 TRAPI unavailable.",
+  "notes": "Accelerated longitudinal MRI cohort (385 scans from 213 participants, ages 5.5-49.5 years). GAMMs with linear 22q11.2 gene dosage (22qDel=1, TD=2, 22qDup=3) controlling for sex, site, participant random intercept, nonlinear age splines, and ICV (except ICV model); FDR q<0.05 across 42 volumes. Grounded 2027-01-02 via SRI Name Resolver & Node Normalizer (MONDO/HP/UBERON/NCBITaxon/OBI); claim-only (multi-structure reciprocal gene-dosage gradient with positive and null findings); RTX-KG2 TRAPI unavailable.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "semantic_triple": null,
   "source_tier": "primary",
-  "source_quote": "Significant main effects of sex on subcortical volumes were found for 27 regions (see Table S6). However, no significant interactions were found with gene dosage.",
+  "source_quote": "Gene dosage was positively related to total intracranial volume (ICV; all other models control for ICV), and whole hippocampus volume, but not to the whole thalamus or amygdala.",
   "bel_notation": null,
   "curation_history": [
     {
@@ -47,6 +62,11 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",

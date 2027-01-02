@@ -1,9 +1,9 @@
 {
-  "claim_id": null,
-  "pending_id": "c78f8ede",
+  "claim_id": "C16670",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Individuals with 22q11.2 deletion syndrome exhibit significant age-related volume declines in the anteroventral thalamus—and similarly the ventral anterior thalamus—characterized by steeper decreases during childhood and adolescence that are not observed in typically developing controls or 22q11.2 duplication carriers.",
-  "claim_type": "phenotype_association",
+  "claim_text": "Across reciprocal 22q11.2 CNV carriers and typically developing controls, 22q11.2 gene dosage is positively associated with volumes of seven hippocampal subregions\u2014GC-ML-DG (beta=0.41), CA4 (beta=0.42), subiculum (beta=0.47), CA1 (beta=0.48), molecular layer (beta=0.49), hippocampal fissure (beta=0.54), and most strongly the hippocampal tail (beta=0.61, FDR q=5.9e-08).",
+  "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "source_pmid": "PMID:38431758",
@@ -11,38 +11,31 @@
   "source_title": "Effects of gene dosage and development on subcortical nuclei volumes in individuals with 22q11.2 copy number variations.",
   "source_year": 2024,
   "source_date": "2024-05-01",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
-      "edge_type": "HAS_SUBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0010663",
       "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Disease",
       "identifier": "MONDO:0012020",
       "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025100",
+      "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "Nonlinear age splines evaluated at FDR q<0.05 across 126 group-by-region GAMMs in 385 longitudinal scans (ages 5.5-49.5 years). Grounded 2027-01-02 via SRI Name Resolver & Node Normalizer (MONDO/HP/UBERON/NCBITaxon/OBI); MONDO:0018923 HAS_PHENOTYPE HP:0010663; RTX-KG2 TRAPI unavailable.",
+  "notes": "All seven hippocampal subregions pass both FDR q<0.05 and Bonferroni alpha<0.05 in ICV-adjusted GAMMs across 385 scans from 213 participants. Grounded 2027-01-02 via SRI Name Resolver & Node Normalizer (MONDO/HP/UBERON/NCBITaxon/OBI); claim-only (reciprocal 22q11.2 CNV gene-dosage gradient across seven hippocampal subregions); RTX-KG2 TRAPI unavailable.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": {
-    "subject": "22q11.2 deletion syndrome",
-    "subject_id": "MONDO:0018923",
-    "predicate": "HAS_PHENOTYPE",
-    "object": "Abnormal thalamus morphology",
-    "object_id": "HP:0010663",
-    "result_polarity": "positive"
-  },
+  "semantic_triple": null,
   "source_tier": "primary",
-  "source_quote": "The anteroventral thalamus showed age effects in only 22qDel, involving steeper decreases in childhood and adolescence compared to the other groups (Fig. 3). Ventral anterior thalamus results were similar.",
+  "source_quote": "Multiple hippocampal subregions exhibited positive gene dosage effects in line with the whole structure findings, with the strongest effect in the hippocampal tail.",
   "bel_notation": null,
   "curation_history": [
     {
@@ -54,6 +47,11 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -64,8 +62,8 @@
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue": "thalamus",
-  "tissue_id": "UBERON:0001897",
+  "tissue": "hippocampus",
+  "tissue_id": "UBERON:0002421",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
