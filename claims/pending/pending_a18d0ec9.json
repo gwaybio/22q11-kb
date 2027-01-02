@@ -8,7 +8,23 @@
   "source_date": "2024-04-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0001956",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "UMLS:C5834387",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,19 +35,28 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "a18d0ec9",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "cell_type": "peripheral blood mononuclear cell",
+  "cell_type_id": "CL:2000001",
   "assay": "flow cytometry",
+  "assay_id": "OBI:0000916",
   "claim_text": "During active systemic capillary leak syndrome, a 22q11.2 deletion syndrome patient exhibited increased circulating peripheral blood mononuclear cells and elevated percentages of monocytes and T lymphocytes compared with an age- and sex-matched healthy control, and IVIG treatment reduced inflammatory marker expression on circulating leukocytes.",
-  "notes": "Single patient vs one age-/sex-matched healthy control PBMC donor (Figures 1A-C).",
+  "notes": "Single patient vs one age-/sex-matched healthy control PBMC donor (Figures 1A-C). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer (khepri batch-ground), and EBI OLS4 (UBERON/CL/OBI): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0001956 (capillary leak syndrome), UMLS:C5834387 (Intravenous immunoglobulin (IVIg)); context NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), CL:2000001 (peripheral blood mononuclear cell), OBI:0000916 (flow cytometry assay). Claim-only (semantic_triple: null per DESIGN.md A7): multi-parameter quantitative flow cytometry immunophenotyping observation; RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent).",
   "source_quote": "We found increased PBMCs relative to a control and observed increased percentage of monocytes and T lymphocytes (Figures 1A–B). Upon IVIG treatment, there was a reduction in the expression of inflammatory markers on leukocytes (Fig. 1C)."
 }

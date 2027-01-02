@@ -8,7 +8,18 @@
   "source_date": "2024-04-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0001956",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,18 +30,26 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "d0e8e8b2",
   "claim_type": "model_validation",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000178",
   "knowledge_level": "statistical_association",
   "cell_type": "induced blood-brain barrier endothelial cell",
+  "cell_type_id": "CL:2000044",
   "assay": "transendothelial electrical resistance (TEER)",
+  "assay_id": "OBI:0003902",
   "claim_text": "Pre-IVIG treatment serum (25% for 72 h) from a 22q11.2 deletion syndrome patient with systemic capillary leak syndrome significantly impairs barrier integrity (TEER) of 22q11.2DS patient iPSC-derived iBBB endothelial monolayers compared with control serum, whereas its effect on healthy control iPSC-derived iBBB monolayers is muted.",
-  "notes": "Human iPSC-derived iBBB monolayers from one 22qDS patient and one age-/sex-matched healthy control, exposed to 25% serum for 72 hours during continuous TEER monitoring at 250 Hz (Figures 2B-D).",
+  "notes": "Human iPSC-derived iBBB monolayers from one 22qDS patient and one age-/sex-matched healthy control, exposed to 25% serum for 72 hours during continuous TEER monitoring at 250 Hz (Figures 2B-D). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer (khepri batch-ground), and EBI OLS4 (CL/OBI): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0001956 (capillary leak syndrome); context NCBITaxon:9606 (Homo sapiens), CL:2000044 (brain microvascular endothelial cell), OBI:0003902 (transepithelial / transendothelial electrical resistance (TEER) assay); primary iPSC-derived iBBB lines lack Cellosaurus IDs. Claim-only (semantic_triple: null per DESIGN.md A7): quantitative in vitro TEER barrier integrity assay comparing 22q11.2DS vs control iBBB monolayers; RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent).",
   "source_quote": "The patient’s pre-treatment serum significantly worsened 22qDS BBB integrity compared with control serum (Figure 2C). In contrast, the impact of patient serum on control iBBB monolayers was muted (Figure 2D)."
 }

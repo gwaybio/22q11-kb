@@ -8,7 +8,23 @@
   "source_date": "2024-04-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0001956",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "UMLS:C5834387",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,18 +35,25 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "8408de67",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "tissue": "serum",
+  "tissue_id": "UBERON:0001977",
   "assay": "Pierce Chromogenic Endotoxin Quantification Kit",
   "claim_text": "During active systemic capillary leak syndrome with negative blood cultures, a 22q11.2 deletion syndrome patient had substantially elevated serum lipopolysaccharide (2.788 EU/mL vs 0.664 and 0.683 EU/mL in two healthy controls), which normalized to 0.748 EU/mL within 48 hours of initiating IVIG treatment.",
-  "notes": "Single patient compared with two healthy controls. Paper contains typos 'The increased in LPS' and 'SLCS' in the verbatim quote.",
+  "notes": "Single patient compared with two healthy controls. Paper contains typos 'The increased in LPS' and 'SLCS' in the verbatim quote. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer (khepri batch-ground), and EBI OLS4 (ChEBI/UBERON): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0001956 (capillary leak syndrome), UMLS:C5834387 (Intravenous immunoglobulin (IVIg)); lipopolysaccharide noted as CHEBI:16412 (not a Drug node); context NCBITaxon:9606 (Homo sapiens), UBERON:0001977 (blood serum); commercial kit assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): quantitative serum LPS biomarker measurement pre- and post-IVIG; RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent).",
   "source_quote": "Despite negative blood cultures that ruled out bacteremia, we found substantially elevated serum LPS (2.788 EU/mL) compared to two healthy controls (0.664 and 0.683 EU/ml). The increased in LPS in the 22qDS SLCS patient normalized following treatment (0.748 EU/mL), suggesting colitis-associated endotoxemia as a potential contributor to the condition."
 }

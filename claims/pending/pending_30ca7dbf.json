@@ -8,27 +8,71 @@
   "source_date": "2024-04-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "UMLS:C5834387",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0001956",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004372",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002878",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000969",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Intravenous immunoglobulin (IVIg)",
+    "subject_id": "UMLS:C5834387",
+    "predicate": "TREATS",
+    "object": "capillary leak syndrome",
+    "object_id": "MONDO:0001956",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "30ca7dbf",
   "claim_type": "drug_response",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "claim_text": "High-dose intravenous immunoglobulin (IVIG, 2 g/kg) followed by aggressive diuresis resolved acute systemic capillary leak syndrome manifestations—including sub-comatose obtundation, respiratory failure, and edema—within days in an 8-year-old patient with 22q11.2 deletion syndrome.",
-  "notes": "Single case report (n = 1).",
+  "notes": "Single case report (n = 1). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer (khepri batch-ground), and EBI OLS4 (HPO): UMLS:C5834387 (Intravenous immunoglobulin (IVIg), consistent with C16200) TREATS MONDO:0001956 (capillary leak syndrome); also linked MONDO:0018923 (22q11.2 deletion syndrome), HP:0004372 (Reduced consciousness), HP:0002878 (Respiratory failure), HP:0000969 (Edema); context NCBITaxon:9606 (Homo sapiens). RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent).",
   "source_quote": "The patient was treated with a high dose (2 g/kg) of IVIG to address SCLS symptoms followed by aggressive diuresis. Within days the patient’s mental status returned to baseline, he no longer required respiratory support and his edema resolved."
 }
