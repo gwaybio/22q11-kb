@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C18323",
   "resurrected_from": null,
   "source_pmid": "PMID:33385002",
   "source_doi": "DOI:10.3389/fmed.2020.582097",
@@ -7,11 +7,16 @@
   "source_year": 2020,
   "source_date": "2020-12-15",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Gene",
       "identifier": "NCBIGene:54487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:406899",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -55,6 +60,11 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -70,14 +80,14 @@
   "construct": null,
   "assay_id": null,
   "variant": null,
-  "pending_id": "d1e0bb53",
-  "claim_text": "HPV E7 upregulates DGCR8 expression in human head and neck squamous cell carcinoma cells: E7 overexpression increases DGCR8 expression in HPV-negative FaDu and UM-SCC-4 cells, whereas E7 silencing downregulates DGCR8 expression in HPV-positive UM-SCC-47 and UPCI-SCC-090 cells.",
+  "pending_id": null,
+  "claim_text": "DGCR8 overexpression increases hsa-miR-106a expression in HPV-negative human HNSCC cell lines (FaDu and UM-SCC-4), whereas DGCR8 silencing decreases hsa-miR-106a expression in HPV-positive human HNSCC cell lines (UM-SCC-47 and UPCI-SCC-090).",
   "claim_type": "molecular_function",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000178",
   "knowledge_level": "observation",
   "cell_line": null,
-  "assay": "RT-qPCR, Western blot, and immunofluorescence",
-  "source_quote": "As shown in Figures 1C,D, DGCR8 expression was downregulated as E7 silencing, while the opposite result was obtained after E7 overexpression. We confirmed the above results by using immunofluorescence analysis (Figure 1E).",
-  "notes": "Transient overexpression of HPV E7 in FaDu and UM-SCC-4 and siRNA silencing of E7 in UM-SCC-47 and UPCI-SCC-090 (n=3 replicates; ***p < 0.001 in Fig 1 legend). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and Cellosaurus API (claim-only: expression regulation by unspecified HPV E7 subtype; tissue_id left null as tumor identity is MONDO:0010150)."
+  "assay": "RT-qPCR",
+  "source_quote": "DGCR8 overexpression promoted the transcription of hsa-miR-106a in FaDu and UM-SCC-4, while DGCR8 silencing obtained an opposite trend in UM-SCC-4 and UM-SCC-090 (Figure 2C).",
+  "notes": "Paper Results text has cell-line name typos (writes UM-SCC-4 and UM-SCC-090 for the HPV-positive DGCR8-silenced group; Methods and Fig 2C legend specify HPV-positive UM-SCC-47 and UPCI-SCC-090). Also note biologically DGCR8 mediates pri-miRNA processing/maturation rather than direct transcription. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and Cellosaurus API (claim-only: MIR106A is a microRNA gene, outside ACTIVATES range [Protein, Pathway]; tissue_id left null as tumor identity is MONDO:0010150)."
 }

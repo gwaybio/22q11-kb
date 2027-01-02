@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C18322",
   "resurrected_from": null,
   "source_pmid": "PMID:33385002",
   "source_doi": "DOI:10.3389/fmed.2020.582097",
@@ -7,7 +7,7 @@
   "source_year": 2020,
   "source_date": "2020-12-15",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Gene",
@@ -15,13 +15,13 @@
       "edge_type": "HAS_OBJECT"
     },
     {
-      "label": "Disease",
-      "identifier": "MONDO:0010150",
+      "label": "Gene",
+      "identifier": "NCBIGene:406899",
       "edge_type": "HAS_OBJECT"
     },
     {
-      "label": "Pathway",
-      "identifier": "GO:0071479",
+      "label": "Disease",
+      "identifier": "MONDO:0010150",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -40,6 +40,11 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -55,14 +60,14 @@
   "construct": null,
   "assay_id": null,
   "variant": null,
-  "pending_id": "6eba1f10",
-  "claim_text": "In human head and neck squamous cell carcinoma cell lines, DGCR8 overexpression increases radiosensitivity and DGCR8 silencing decreases radiosensitivity in clonogenic survival assays, whereas DGCR8 perturbation has minimal effect on cell proliferation under non-irradiated conditions.",
+  "pending_id": null,
+  "claim_text": "DGCR8 expression shows a strong positive correlation with hsa-miR-106a expression in human head and neck squamous cell carcinoma tumors in the TCGA-HNSC cohort.",
   "claim_type": "molecular_function",
   "evidence_strength": 2,
-  "evidence_type": "ECO:0000178",
-  "knowledge_level": "observation",
+  "evidence_type": "ECO:0007672",
+  "knowledge_level": "statistical_association",
   "cell_line": null,
-  "assay": "colony formation assay",
-  "source_quote": "As shown in Figures 2F,G, high expression of DGCR8 increased the sensitivity of cells to radiation and low expression of DGCR8 decreased the sensitivity of cells to radiation. However, DGCR8 rarely affected cell proliferation in non-radiation conditions (Figures 2D,E).",
-  "notes": "Flagged for Verifier: Abstract Results reverses the cell-line/perturbation directions for clone formation compared to Results text and Figure 2F-G; Methods states 4 Gy radiation whereas Results Fig 3F mentions 2 Gy. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer (claim-only: measured cellular radiosensitivity/clonogenic survival response; tissue_id left null as tumor identity is MONDO:0010150)."
+  "assay": "Starbase correlation analysis of TCGA-HNSC cohort",
+  "source_quote": "The correlation between DGCR8 and hsa-miR-106a was analyzed according to HNSCC from The Cancer Genome Atlas (TCGA) database. A strong positive correlation was apparent between DGCR8 and hsa-miR-106a (Figure 2A).",
+  "notes": "Correlation coefficient and p-value are shown in Figure 2A (not stated numerically in article text); analyzed via Starbase using TCGA-HNSC data. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer (claim-only: statistical expression correlation; tissue_id left null as tumor identity is MONDO:0010150)."
 }
