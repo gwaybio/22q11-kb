@@ -15,21 +15,49 @@
   "status": "pending",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Ectopic thymus tissue",
+    "object_id": "HP:0010517",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010517",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0003484",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0003401",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "source_quote": "A 13-year-old boy with 22q11 deletion syndrome presented with paresis and paresthesia of the right upper extremity. Magnetic resonance imaging (MRI) revealed a solid mass in the retropharyngeal and prevertebral areas. The lesion was excised and, upon histopathological examination, turned out to be ectopic thymic tissue.",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "thymus",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002370",
   "genotype": "46 XY, del 22q11.2",
   "genotype_id": null,
   "construct": null,
@@ -41,7 +69,12 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
-  "notes": "Single case report of a 13-year-old boy (46 XY, del 22q11.2) with a 36 x 45 x 13 mm multilocular contrast-enhancing retropharyngeal mass at C2-C4 deforming the posterior pharyngeal wall. Also presented with 4-month history of dysphagia, dysarthria, facial dysmorphia, skeletal anomalies, height -2.0 SD, and low body mass, without classic T-cell lymphopenia (CD3+ 1860/uL), hypocalcemia (Ca2+ 2.45 mmol/L), or significant congenital heart defects. Authors' search of Embase, PubMed, and ScienceDirect found no prior reports of retropharyngeal ectopic thymus in 22q11.2DS."
+  "notes": "Single case report of a 13-year-old boy (46 XY, del 22q11.2) with a 36 x 45 x 13 mm multilocular contrast-enhancing retropharyngeal mass at C2-C4 deforming the posterior pharyngeal wall. Also presented with 4-month history of dysphagia, dysarthria, facial dysmorphia, skeletal anomalies, height -2.0 SD, and low body mass, without classic T-cell lymphopenia (CD3+ 1860/uL), hypocalcemia (Ca2+ 2.45 mmol/L), or significant congenital heart defects. Authors' search of Embase, PubMed, and ScienceDirect found no prior reports of retropharyngeal ectopic thymus in 22q11.2DS. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 HPO (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Triple: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0010517 (Ectopic thymus tissue); additional phenotypes: HP:0003484 (Upper limb muscle weakness), HP:0003401 (Paresthesia); context: NCBITaxon:9606 (Homo sapiens), UBERON:0002370 (thymus); composite assay left ungrounded."
 }
