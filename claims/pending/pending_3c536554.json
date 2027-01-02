@@ -13,23 +13,55 @@
   "source_date": "2020-01-24",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:8499",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:32010",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001336",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001332",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "Treatment with propranolol and piracetam proved moderately effective.",
-  "notes": "Patient 2 (27-year-old female diagnosed with 22q11.2 deletion at age 4, normal brain MRI and DaT scan, diffuse subcortical myoclonus with dystonic posturing).",
+  "notes": "Patient 2 (27-year-old female diagnosed with 22q11.2 deletion at age 4, normal brain MRI and DaT scan, diffuse subcortical myoclonus with dystonic posturing). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4 (HPO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): combination therapy with propranolol and piracetam for combined subcortical myoclonus and dystonia cannot be attributed to a single drug in a binary TREATS triple. Entities: CHEBI:8499 (Propranolol), CHEBI:32010 (Piracetam), HP:0001336 (Myoclonus), HP:0001332 (Dystonia), MONDO:0018923 (22q11.2 deletion syndrome); context: NCBITaxon:9606 (Homo sapiens), assay_id left null.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "clinical treatment response assessment",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ]
 }

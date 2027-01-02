@@ -13,23 +13,56 @@
   "source_date": "2020-01-24",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001336",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001332",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001337",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Myoclonus",
+    "object_id": "HP:0001336"
+  },
   "bel_notation": null,
   "source_quote": "We report two patients who presented at a young age with myoclonus (Figure 1B) combined with dystonia in the context of 22q11.2DS. In the absence of electrophysiological analysis, the multiple rest and action jerks could have been mistaken for tremor.",
-  "notes": "Two female patients (aged 41 and 27 years) with 22q11.2DS presenting with young-onset myoclonus and associated dystonia; PubMed eCollection year 2019, electronic publication date 2020-01-24.",
+  "notes": "Two female patients (aged 41 and 27 years) with 22q11.2DS presenting with young-onset myoclonus and associated dystonia; PubMed eCollection year 2019, electronic publication date 2020-01-24. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4 (HPO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0001336 (Myoclonus); co-occurring Dystonia (HP:0001332) and differential Tremor (HP:0001337) recorded in related_nodes. Context: NCBITaxon:9606 (Homo sapiens); assay_id left null.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "clinical neurological examination",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ]
 }
