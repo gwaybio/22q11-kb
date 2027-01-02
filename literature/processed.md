@@ -1050,3 +1050,4 @@
 | Van 2025 | 39641288 | 12 | 2027-01-02 | dcd0978a, dc7185a9, 4f5feda2, c8b9936d, 0992c042, 51dfc531, b283853f, 620626b4, b3e73028, 609a705e, 3429f6d0, ff830d77 |
 | Pedersen 2024 | 39574758 | 0 | 2027-01-02 | out of scope (0 claims) |
 | Latrèche 2024 | 39513044 | 7 | 2027-01-02 | acfc1779, 4924ccde, 7f987bf3, f63fb556, 4a55b51b, 2afe44e1, 186ad909 |
+| Wang 2024 | 39496467 | 4 | 2027-01-02 | pending_037f5cb9, pending_78d2800e, pending_0ca27c17, pending_adf63a27 |
