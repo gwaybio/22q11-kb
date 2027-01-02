@@ -8,11 +8,34 @@
   "source_year": 1999,
   "source_date": "1999-12-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1482",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008542",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "NKX2-5",
+    "subject_id": "NCBIGene:1482",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "tetralogy of fallot",
+    "object_id": "MONDO:0008542",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "claim_text": "In a cohort of 20 human probands with tetralogy of Fallot who tested negative for chromosome 22q11 deletion by FISH, 1 proband (5%, TOF7) carried a heterozygous NKX2.5 Arg25Cys (C182T) missense mutation in the 5'-coding region, presenting with tetralogy of Fallot without AV block or ASD.",
@@ -35,5 +63,7 @@
     "text": "C182T, Arg25Cys",
     "reference_sequence": "not stated"
   },
-  "notes": "Group 3 (n=20 del22q11-negative TOF probands selected from St. Louis Children's Hospital database). TOF7 underwent surgery at 12 months for typical tetralogy of Fallot and 2 small muscular VSDs, without AV block or ASD; confirmed by BsgI restriction site creation and absent in >100 control chromosomes. Table 2 and Results p. 1571."
+  "notes": "Group 3 (n=20 del22q11-negative TOF probands selected from St. Louis Children's Hospital database). TOF7 underwent surgery at 12 months for typical tetralogy of Fallot and 2 small muscular VSDs, without AV block or ASD; confirmed by BsgI restriction site creation and absent in >100 control chromosomes. Table 2 and Results p. 1571. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): NKX2-5=NCBIGene:1482, tetralogy of fallot=MONDO:0008542, 22q11.2 deletion syndrome=MONDO:0018923; context NCBITaxon:9606 (Homo sapiens), UBERON:0000948 (heart); composite assay_id unset; variant reference_sequence not stated (not normalized). RTX-KG2 local module unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000948"
 }

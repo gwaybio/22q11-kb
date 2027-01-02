@@ -8,11 +8,34 @@
   "source_year": 1999,
   "source_date": "1999-12-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1482",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0009144",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001702",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "NKX2-5",
+    "subject_id": "NCBIGene:1482",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Ebstein anomaly",
+    "object_id": "MONDO:0009144",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "claim_text": "Tricuspid valve abnormalities, including Ebstein's anomaly, occurred in 15% (4/26) of human individuals with heterozygous NKX2.5 mutations, identifying NKX2.5 mutations as a genetic cause of Ebstein's anomaly.",
@@ -31,5 +59,7 @@
   "organism": "Homo sapiens",
   "tissue": "tricuspid valve",
   "assay": "2-dimensional transthoracic echocardiography and NKX2.5 sequencing",
-  "notes": "Cohort summary across 26 genotype-positive individuals (4/26 = 15.4% had tricuspid valve abnormalities: 2 Ebstein's anomaly and 1 tethered tricuspid valve in Family BET [Asn188Lys], 1 small tricuspid valve in Family BEF [Arg189Gly]). Discussion p. 1572 and Table 2."
+  "notes": "Cohort summary across 26 genotype-positive individuals (4/26 = 15.4% had tricuspid valve abnormalities: 2 Ebstein's anomaly and 1 tethered tricuspid valve in Family BET [Asn188Lys], 1 small tricuspid valve in Family BEF [Arg189Gly]). Discussion p. 1572 and Table 2. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): NKX2-5=NCBIGene:1482, Ebstein anomaly=MONDO:0009144, Abnormal tricuspid valve morphology=HP:0001702; context NCBITaxon:9606 (Homo sapiens), UBERON:0002134 (tricuspid valve); composite assay_id unset. RTX-KG2 local module unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0002134"
 }

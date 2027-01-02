@@ -8,11 +8,34 @@
   "source_year": 1999,
   "source_date": "1999-12-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1482",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001702",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0009144",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "NKX2-5",
+    "subject_id": "NCBIGene:1482",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Abnormal tricuspid valve morphology",
+    "object_id": "HP:0001702",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "claim_text": "Heterozygous missense mutations in adjacent codons of the NKX2.5 homeodomain (Asn188Lys in Family BET and Arg189Gly in Family BEF) were associated with tricuspid valve abnormalities, including Ebstein's anomaly, in 4 genotype-positive individuals across 2 families.",
@@ -31,5 +59,7 @@
   "organism": "Homo sapiens",
   "tissue": "tricuspid valve",
   "assay": "PCR amplification and automated Sanger sequencing of NKX2.5; transthoracic echocardiography",
-  "notes": "Family BET (Asn188Lys, C673A; n=5 genotype-positive) included 2 individuals with Ebstein's anomaly (II-2, III-2) and 1 with a tethered tricuspid valve (III-5); Family BEF (Arg189Gly, C674G; n=5 genotype-positive) included 1 individual with a small tricuspid valve (IV-3). Discussion p. 1572 and Table 2."
+  "notes": "Family BET (Asn188Lys, C673A; n=5 genotype-positive) included 2 individuals with Ebstein's anomaly (II-2, III-2) and 1 with a tethered tricuspid valve (III-5); Family BEF (Arg189Gly, C674G; n=5 genotype-positive) included 1 individual with a small tricuspid valve (IV-3). Discussion p. 1572 and Table 2. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): NKX2-5=NCBIGene:1482, Abnormal tricuspid valve morphology=HP:0001702, Ebstein anomaly=MONDO:0009144; context NCBITaxon:9606 (Homo sapiens), UBERON:0002134 (tricuspid valve); composite assay_id unset. RTX-KG2 local module unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0002134"
 }

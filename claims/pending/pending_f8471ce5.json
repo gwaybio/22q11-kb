@@ -8,11 +8,39 @@
   "source_year": 1999,
   "source_date": "1999-12-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1482",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002070",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008542",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018089",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "NKX2-5",
+    "subject_id": "NCBIGene:1482",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "ventricular septal defect",
+    "object_id": "MONDO:0002070",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +48,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "claim_text": "Among 26 human individuals carrying heterozygous NKX2.5 mutations, ventricular septal defect (VSD) occurred in 31% (8/26), including conoventricular VSD associated with tetralogy of Fallot or double-outlet right ventricle and muscular VSD that closed spontaneously in infancy.",
@@ -31,5 +64,7 @@
   "organism": "Homo sapiens",
   "tissue": "heart",
   "assay": "2-dimensional transthoracic echocardiography with colorflow Doppler, cardiac catheterization, surgical records, and NKX2.5 sequencing",
-  "notes": "Cohort summary across 26 genotype-positive individuals (Table 2: 5 conoventricular VSD including 2 with TOF [BEA II-4, TOF7] and 1 with DORV [BEJ III-6], plus 3 muscular VSD [BEA III-2, BEA III-4, BEJ IV-1] = 8/26 = 30.8%). Discussion p. 1572."
+  "notes": "Cohort summary across 26 genotype-positive individuals (Table 2: 5 conoventricular VSD including 2 with TOF [BEA II-4, TOF7] and 1 with DORV [BEJ III-6], plus 3 muscular VSD [BEA III-2, BEA III-4, BEJ IV-1] = 8/26 = 30.8%). Discussion p. 1572. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): NKX2-5=NCBIGene:1482, ventricular septal defect=MONDO:0002070, tetralogy of fallot=MONDO:0008542, double outlet right ventricle=MONDO:0018089; context NCBITaxon:9606 (Homo sapiens), UBERON:0000948 (heart); composite assay_id unset. RTX-KG2 local module unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000948"
 }

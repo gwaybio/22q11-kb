@@ -8,11 +8,34 @@
   "source_year": 1999,
   "source_date": "1999-12-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1482",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0000465",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "NKX2-5",
+    "subject_id": "NCBIGene:1482",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "atrioventricular block",
+    "object_id": "MONDO:0000465",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "claim_text": "Heterozygous NKX2.5 mutations cause atrioventricular (AV) conduction block even in the absence of structural congenital heart defects, with AV block representing the principal clinical finding in 23% (6/26) of genotype-positive individuals.",
@@ -31,5 +59,7 @@
   "organism": "Homo sapiens",
   "tissue": "heart",
   "assay": "12-lead ECG, 2-dimensional transthoracic echocardiography, and NKX2.5 sequencing",
-  "notes": "Cohort summary across 26 genotype-positive individuals carrying 7 novel heterozygous NKX2.5 mutations (24/26 had AV block overall; in 6/26 [23%] AV block was the primary manifestation without structural CHD). Discussion p. 1572 and Table 2."
+  "notes": "Cohort summary across 26 genotype-positive individuals carrying 7 novel heterozygous NKX2.5 mutations (24/26 had AV block overall; in 6/26 [23%] AV block was the primary manifestation without structural CHD). Discussion p. 1572 and Table 2. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): NKX2-5=NCBIGene:1482, atrioventricular block=MONDO:0000465, congenital heart disease=MONDO:0005453; context NCBITaxon:9606 (Homo sapiens), UBERON:0000948 (heart); composite assay_id unset. RTX-KG2 local module unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000948"
 }
