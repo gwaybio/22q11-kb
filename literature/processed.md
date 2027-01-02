@@ -1028,3 +1028,4 @@
 | Racine 2025 | 40237608 | 3 | 2027-01-02 | d8a97d3a, 16b71796, fd8b5355 |
 | Moraleda-Sepulveda 2025 | 40149819 | 7 | 2027-01-02 | pending_42924c00,pending_55e052dd,pending_09f8fa71,pending_5d9bb8e2,pending_6a1d26fd,pending_96c18580,pending_158746fe |
 | Mayor 2025 | 40158074 | 9 | 2027-01-02 | f6141029, fdf7d674, 2978b633, dffccbf5, 498aa7ac, 1a0ee3e5, d85e0e9e, 04e2af65, a09acabd |
+| Donzelli 2025 | 40111661 | 8 | 2027-01-02 | pending_1914d377, pending_935e152e, pending_f6f4ca0d, pending_95e2e60f, pending_c32e97ed, pending_e9943596, pending_9ee1d235, pending_8802e06b |
