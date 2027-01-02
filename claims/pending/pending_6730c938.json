@@ -9,7 +9,23 @@
   "source_date": "2026-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0034396",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025517",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +37,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -32,5 +53,8 @@
   "claim_text": "In the absence of left incomplete hippocampal inversion (IHI), individuals with 22q11.2 deletion syndrome differ from healthy controls only in ipsilateral hippocampal tail volume (t(1402) = 4.93, p < 3.0 x 10^-4), whereas in the absence of right IHI, 22q11.2DS participants differ from controls in hippocampal head (t(1074) = 3.62, p < 3.0 x 10^-4), body (t(1161) = 4.12, p < 1.0 x 10^-4), and tail (t(1083) = 4.29, p < 3.0 x 10^-4) volumes.",
   "source_quote": "In the absence of a left IHI, only the ipsilateral hippocampal tail (t1402 = 4.93, p < 3.0 × 10−4) differed in volume, while the absence of a right IHI resulted in a hippocampal volume difference between participants with 22q11DS and HCs in the head (t1074 = 3.62, p < 3.0 × 10−4), body (t1161 = 4.12, p < 1.0 × 10−4), and tail (t1083 = 4.29, p < 3.0 × 10−4) (Figure 4).",
   "assay": "3T T1-weighted MPRAGE structural MRI with FreeSurfer v7.1.1 hippocampal subfield segmentation and ITK-SNAP IHI rating",
-  "notes": "Independent linear mixed models for hippocampal head, body, and tail volumes controlling for sex, age, and estimated total intracranial volume; lsmeans post hoc comparisons; FDR-corrected. Unchanged after neuroComBat harmonization."
+  "notes": "Independent linear mixed models for hippocampal head, body, and tail volumes controlling for sex, age, and estimated total intracranial volume; lsmeans post hoc comparisons; FDR-corrected. Unchanged after neuroComBat harmonization. Grounding (2027-01-02): SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO:0018923, NCBITaxon:9606, UBERON:0002421, OBI:0002985, HP:0034396, HP:0025517; claim-only (non-IHI-stratified hippocampal subregional volume comparison)); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0002421",
+  "assay_id": "OBI:0002985"
 }

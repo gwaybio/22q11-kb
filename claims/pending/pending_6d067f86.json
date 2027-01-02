@@ -9,11 +9,29 @@
   "source_date": "2026-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0034396",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hippocampal malrotation",
+    "object_id": "HP:0034396",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -21,6 +39,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -32,5 +55,8 @@
   "claim_text": "Bilateral incomplete hippocampal inversion (IHI) on 3T structural MRI is significantly more prevalent in individuals with 22q11.2 deletion syndrome (19%, n = 108) than in healthy comparison participants (4%, n = 633; chi2 = 90.61, p < 2.2 x 10^-16).",
   "source_quote": "In addition, the presence of bilateral IHI was significantly higher (χ22 = 90.61, p < 2.2 × 10−16) in participants with 22q11DS (19%) compared with HCs (4%).",
   "assay": "3T T1-weighted MPRAGE structural MRI with blinded semiautomated ITK-SNAP IHI rating",
-  "notes": "n = 108 22q11.2DS vs n = 633 HCs. IHI presence defined as IHI score >= 3.75 in each hemisphere. FDR-corrected chi-square test."
+  "notes": "n = 108 22q11.2DS vs n = 633 HCs. IHI presence defined as IHI score >= 3.75 in each hemisphere. FDR-corrected chi-square test. Grounding (2027-01-02): SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO:0018923, NCBITaxon:9606, UBERON:0002421, OBI:0002985, HP:0034396); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0002421",
+  "assay_id": "OBI:0002985"
 }

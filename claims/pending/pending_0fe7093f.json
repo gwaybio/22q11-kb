@@ -9,7 +9,18 @@
   "source_date": "2026-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0034396",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +32,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -32,5 +48,8 @@
   "claim_text": "Among individuals with 22q11.2 deletion syndrome, those scanned under a clinically indicated 3T MRI protocol (n = 24) have a significantly higher prevalence of left incomplete hippocampal inversion (83% vs. 57%, chi2 = 4.43, p < 0.03), but not right IHI (chi2 = 0.10, p < 0.75), compared with 22q11.2DS participants scanned under a research MRI protocol (n = 84).",
   "source_quote": "Compared with the participants with 22q11DS who completed the research protocol, those who were scanned using the clinical MRI protocol showed higher rates of left (χ24 = 4.43, p < .03) but not right (χ21 = 0.10, p < .75) hippocampal IHI. In the clinical 22q11DS sample, 83% of individuals had a left IHI compared with 57% in the research sample.",
   "assay": "3T T1-weighted MPRAGE structural MRI with blinded semiautomated ITK-SNAP IHI rating",
-  "notes": "Subgroup comparison within 22q11.2DS (n = 24 CHOP clinical radiology cohort vs n = 84 22q and You Center/Penn research cohort). Note: text prints χ24 = 4.43 (likely df typo in paper for 2x2 table)."
+  "notes": "Subgroup comparison within 22q11.2DS (n = 24 CHOP clinical radiology cohort vs n = 84 22q and You Center/Penn research cohort). Note: text prints χ24 = 4.43 (likely df typo in paper for 2x2 table). Grounding (2027-01-02): SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO:0018923, NCBITaxon:9606, UBERON:0002421, OBI:0002985, HP:0034396; claim-only (within-22q11.2DS clinical vs research MRI subgroup comparison)); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0002421",
+  "assay_id": "OBI:0002985"
 }

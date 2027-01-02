@@ -9,7 +9,23 @@
   "source_date": "2026-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0034396",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002354",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +37,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -32,5 +53,8 @@
   "claim_text": "In exploratory analyses within 22q11.2 deletion syndrome, participants with left incomplete hippocampal inversion (IHI) perform significantly worse on face memory than those without left IHI (F(1,74) = 4.67, p = 0.03), whereas no other hippocampal-based memory test is associated with IHI.",
   "source_quote": "Exploratory comparisons of memory performance in the 22q11DS cohort with and without IHI revealed a significant difference in face memory between participants with and without a left IHI (F1,74 = 4.67, p = .03). Participants with an IHI performed worse than those without an IHI (Tables 4 and 5). No other memory test showed an association with IHI in participants with 22q11DS.",
   "assay": "3T structural MRI IHI rating and Penn Computerized Neurocognitive Battery",
-  "notes": "Exploratory 1-way ANOVA within the 22q11.2DS research sample (df = 1, 74). Memory tests administered were Penn Face Memory Test (face memory), Penn Word Memory Test (verbal memory), and Visual Object Learning Test (spatial memory)."
+  "notes": "Exploratory 1-way ANOVA within the 22q11.2DS research sample (df = 1, 74). Memory tests administered were Penn Face Memory Test (face memory), Penn Word Memory Test (verbal memory), and Visual Object Learning Test (spatial memory). Grounding (2027-01-02): SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO:0018923, NCBITaxon:9606, UBERON:0002421, OBI:0002985, HP:0034396, HP:0002354; claim-only (within-22q11.2DS face memory comparison by IHI status)); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0002421",
+  "assay_id": "OBI:0002985"
 }

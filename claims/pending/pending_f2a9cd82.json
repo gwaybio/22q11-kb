@@ -9,7 +9,33 @@
   "source_date": "2026-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0034396",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007743",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +47,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -32,5 +63,8 @@
   "claim_text": "Within the 22q11.2 deletion syndrome research cohort (n = 84), the presence of left or right incomplete hippocampal inversion (IHI) is not significantly associated with ADHD, anxiety, psychosis, or prodromal psychosis.",
   "source_quote": "Rates of IHI in 22q11DS participants with ADHD, anxiety, psychosis, and prodromal psychosis are shown in Tables 2 and 3. The presence of left or right IHI was not associated with the presence of any psychopathological condition assessed in the current study.",
   "assay": "3T structural MRI IHI rating and clinical psychopathology assessment",
-  "notes": "Exploratory Fisher exact tests within the 22q11.2DS research cohort (n = 84; psychopathology data were unavailable for the n = 24 clinical MRI subsample). Only 8 participants had schizophrenia, limiting statistical power for psychosis."
+  "notes": "Exploratory Fisher exact tests within the 22q11.2DS research cohort (n = 84; psychopathology data were unavailable for the n = 24 clinical MRI subsample). Only 8 participants had schizophrenia, limiting statistical power for psychosis. Grounding (2027-01-02): SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO:0018923, NCBITaxon:9606, UBERON:0002421, OBI:0002985, HP:0034396, MONDO:0007743, HP:0000739, HP:0000709; claim-only (null association within 22q11.2DS cohort)); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0002421",
+  "assay_id": "OBI:0002985"
 }

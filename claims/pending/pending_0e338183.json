@@ -9,11 +9,29 @@
   "source_date": "2026-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0034396",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hippocampal malrotation",
+    "object_id": "HP:0034396",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -21,6 +39,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -32,5 +55,8 @@
   "claim_text": "Individuals with 22q11.2 deletion syndrome (n = 108) have a significantly higher prevalence of incomplete hippocampal inversion (IHI) than healthy comparison participants (n = 633) in both the left hemisphere (63% vs. 30%, chi2 = 63.78, p < 1.38 x 10^-15) and the right hemisphere (29% vs. 8%, chi2 = 37.89, p < 7.48 x 10^-10).",
   "source_quote": "Participants with 22q11DS had more frequent IHI in both left (χ21 = 63.78, p < 1.38 × 10−15; 63% vs. 30%) and right (χ21 = 37.89, p < 7.48 × 10−10; 29% vs. 8%) hemispheres compared with HCs (Figure 2A, B).",
   "assay": "3T T1-weighted MPRAGE structural MRI with blinded semiautomated ITK-SNAP IHI rating",
-  "notes": "n = 108 confirmed 22q11.2DS (84 research MRI + 24 clinical MRI) vs n = 633 HCs. IHI presence defined as total IHI score >= 3.75 (0-10 scale); interobserver kappa = 0.77 (left) and 0.70 (right). FDR-corrected chi-square tests."
+  "notes": "n = 108 confirmed 22q11.2DS (84 research MRI + 24 clinical MRI) vs n = 633 HCs. IHI presence defined as total IHI score >= 3.75 (0-10 scale); interobserver kappa = 0.77 (left) and 0.70 (right). FDR-corrected chi-square tests. Grounding (2027-01-02): SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO:0018923, NCBITaxon:9606, UBERON:0002421, OBI:0002985, HP:0034396 [Hippocampal malrotation, exact synonym for incomplete hippocampal inversion]); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0002421",
+  "assay_id": "OBI:0002985"
 }
