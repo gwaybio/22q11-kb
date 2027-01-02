@@ -13,11 +13,29 @@
   "source_date": "2021-04-12",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001402",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "decreased locomotor activity",
+    "object_id": "MP:0001402",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "The total distance moved of Del(1.4 Mb)/+ mice was significantly shorter than that of WT littermates (Fig. 3a), indicating the hypoactivity in Del(1.4 Mb)/+ mice.",
   "curation_history": [
@@ -25,12 +43,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -41,7 +64,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "open field test (10 min)",
-  "assay_id": null,
+  "assay_id": "OBI:0003712",
   "variant": null,
-  "notes": "Male mice aged 8-11 weeks, backcrossed to C57BL/6N for 3 generations; experimenter blind to genotype. Fig. 3a (**p < 0.01)."
+  "notes": "Male mice aged 8-11 weeks, backcrossed to C57BL/6N for 3 generations; experimenter blind to genotype. Fig. 3a (**p < 0.01). [Grounder 2027-01-02: SRI Name Resolver/Node Normalizer (NCBITaxon:10090) + OLS4 (MP/UBERON/OBI); RTX-KG2 TRAPI v1.4 endpoint returned HTTP 404.]"
 }
