@@ -8,7 +8,33 @@
   "source_date": "2021-05-24",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001263",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010515",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +45,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +74,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Despite our patients had an isolated CHD at the moment of the clinical evaluation, some of them revealed additional clinical findings after the follow up (2-6 months later); 2 patients were found to be developmental delay and 2 patients reveal thymus aplasia/hypoplasia as a surgical finding.",
-  "notes": "Table 1 details posterior clinical findings among the 7 CNV carriers: thymus aplasia (Case 017, 3 Mb deletion), developmental delay (Cases 018 and 019, 3 Mb deletions), hypocalcemia, seizures, thymus hypoplasia, and ischemic events (Case 020, 3 Mb deletion), death at 2 months during surgery (Case 029, 3 Mb deletion), and death at 6 months due to systemic infection (Case 027, 1.5 Mb duplication)."
+  "notes": "Table 1 details posterior clinical findings among the 7 CNV carriers: thymus aplasia (Case 017, 3 Mb deletion), developmental delay (Cases 018 and 019, 3 Mb deletions), hypocalcemia, seizures, thymus hypoplasia, and ischemic events (Case 020, 3 Mb deletion), death at 2 months during surgery (Case 029, 3 Mb deletion), and death at 6 months due to systemic infection (Case 027, 1.5 Mb duplication). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer + OLS4 (MONDO/HPO/NCBITaxon); claim-only (multi-phenotype follow-up natural history across mixed 22q11.2 CNVs)."
 }
