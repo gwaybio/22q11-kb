@@ -1304,3 +1304,4 @@
 | Cirino 2020 | 33015063 | 11 | 2027-01-02 | 43f81007, a523b12e, 3f4a8573, 1ace7bec, d372452a, 6eb7abd9, bfef51be, 258e7ede, 3d00534d, 0be3c992, b2d7d803 |
 | Verheij 2020 | 32974381 | 5 | 2027-01-02 | pending_4cb4677d, pending_cc85be2c, pending_bcdddfb1, pending_67142ab6, pending_0c204ce4 |
 | Rojnueangit 2022 | 35186386 | 11 | 2027-01-02 | 8fc51f63, b5fbe966, c706e4ba, a2a0d910, 65a8428c, 8f8c71b1, 016f79c2, 90d9fd45, 63330a0f, 1dc0fc70, 8829cd31 |
+| Otsuki 2020 | 32843611 | 10 | 2027-01-02 | cdabf7aa, ef402e8a, ce1c6760, 0c7477e6, 89b8677f, a69d4503, 7ef08be7, 91e2c672, a8fbee44, dd7effc0 |
