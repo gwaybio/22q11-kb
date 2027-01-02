@@ -10,7 +10,28 @@
   "source_date": "2021-06-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100022",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025779",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,11 +42,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +69,5 @@
   "knowledge_level": "statistical_association",
   "claim_text": "Among individual Scale of Prodromal Symptoms (SOPS) items rated across three international sites in adolescents and young adults with 22q11.2 deletion syndrome (n=18, verbal IQ > 70), inter-rater reliability is lowest for motor disturbances (G3, ICC = 0.61) and highest for bizarre thinking (D2, ICC = 0.95).",
   "source_quote": "The reliability of individual items was good-to-excellent for all items, ranging from 0.61 for motor disturbances [G3] to 0.95 for bizarre thinking.",
-  "notes": "Table 3 reports exact ICCs of 0.606 (95% CI 0.325-0.814, 94% valid cases) for G3 Motor disturbances and 0.945 (95% CI 0.883-0.977, 96% valid cases) for D2 Bizarre thinking."
+  "notes": "Table 3 reports exact ICCs of 0.606 (95% CI 0.325-0.814, 94% valid cases) for G3 Motor disturbances and 0.945 (95% CI 0.883-0.977, 96% valid cases) for D2 Bizarre thinking. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome), HP:0100022 (Abnormality of movement, for motor disturbances), HP:0025779 (Disorder of thought content, for bizarre thinking), HP:0000709 (Psychosis); context NCBITaxon:9606 (Homo sapiens); SIPS/SOPS assay has no OBI CURIE (left null). Claim-only (semantic_triple: null per DESIGN.md A7): comparative item-level inter-rater reliability finding; RTX-KG2 triple check N/A."
 }

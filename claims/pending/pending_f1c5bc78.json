@@ -10,7 +10,18 @@
   "source_date": "2021-06-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,11 +32,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +59,5 @@
   "knowledge_level": "observation",
   "claim_text": "Based on consensus SOPS ratings in a multi-site cohort of 18 adolescents and young adults with 22q11.2 deletion syndrome (verbal IQ > 70), 39% (7/18) have no subthreshold psychotic symptoms, 33% (6/18) have negative/disorganized subthreshold symptoms, 17% (3/18) have positive subthreshold symptoms, and 11% (2/18) have combined positive and negative/disorganized subthreshold symptoms.",
   "source_quote": "Thirty-nine percent of the sample (n = 7) had no subthreshold psychotic symptoms, 33% had negative/disorganized symptoms (n = 6), 17% (n = 3) positive and positive + negative/disorganized subthreshold symptoms were present in two subjects (11%).",
-  "notes": "Consensus gold-standard SOPS ratings across 3 senior doctoral-level clinicians (CHOP/Penn, UCLA, Sheba Medical Center) for 18 consecutive video-recorded 22q11.2DS participants (mean age 21.72 +/- 7.47 years, 72% female, mean FSIQ 83.20 +/- 13.44)."
+  "notes": "Consensus gold-standard SOPS ratings across 3 senior doctoral-level clinicians (CHOP/Penn, UCLA, Sheba Medical Center) for 18 consecutive video-recorded 22q11.2DS participants (mean age 21.72 +/- 7.47 years, 72% female, mean FSIQ 83.20 +/- 13.44). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis); context NCBITaxon:9606 (Homo sapiens); SIPS/SOPS assay has no OBI CURIE (left null). Claim-only (semantic_triple: null per DESIGN.md A7): multi-category cohort prevalence breakdown of subthreshold psychotic symptom subtypes; RTX-KG2 triple check N/A."
 }

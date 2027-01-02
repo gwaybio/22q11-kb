@@ -10,7 +10,28 @@
   "source_date": "2021-06-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025766",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033838",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,11 +42,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +69,5 @@
   "knowledge_level": "statistical_association",
   "claim_text": "When 22q11.2 deletion syndrome participants (n=18) are stratified by clinical high-risk (CHR, n=11) versus non-CHR (n=7) status, SOPS item inter-rater reliability shows the largest subgroup divergence for expression of emotion (N3; ICC = 0.93 in CHR vs 0.33 in non-CHR) and dysphoric mood (G2; ICC = 0.75 in CHR vs 0.92 in non-CHR), with 6 of 14 comparable items showing higher ICCs in non-CHR.",
   "source_quote": "Of the 14 items comparable across samples, six showed higher ICCs in the non-CHR sample. Item N3 showed the largest difference (0.33 in non-CHR, compared to 0.93 in CHR), while item G2 showed the largest difference in the opposite direction (0.92 in non-CHR, compared to 0.75 in CHR).",
-  "notes": "Subgroup sensitivity analysis comparing CHR (n=11) vs non-CHR (n=7) from Supplementary Table S1; 14 of 19 SOPS items were comparable across both subgroups."
+  "notes": "Subgroup sensitivity analysis comparing CHR (n=11) vs non-CHR (n=7) from Supplementary Table S1; 14 of 19 SOPS items were comparable across both subgroups. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome), HP:0025766 (Abnormal affect, for expression of emotion N3), HP:0033838 (Dysphoria, for dysphoric mood G2), HP:0000709 (Psychosis); context NCBITaxon:9606 (Homo sapiens); SIPS/SOPS assay has no OBI CURIE (left null). Claim-only (semantic_triple: null per DESIGN.md A7): CHR vs non-CHR subgroup comparison of SOPS item inter-rater reliability; RTX-KG2 triple check N/A."
 }
