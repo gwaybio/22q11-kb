@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C14110",
   "resurrected_from": null,
   "source_pmid": "PMID:16791841",
   "source_doi": "DOI:10.1002/humu.20330",
@@ -7,7 +7,7 @@
   "source_year": 2006,
   "source_date": "2006-08-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
@@ -31,6 +31,11 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "organism": "human",
@@ -47,12 +52,12 @@
   "assay": "multiplex ligation-dependent probe amplification (SALSA P023 DiGeorge Kit)",
   "assay_id": "OBI:0001914",
   "variant": null,
-  "pending_id": "af3f6b52",
-  "claim_text": "For individual probes in the 39-probe MLPA SALSA P023 DiGeorge kit restricted to Probe SD and Sample SD below 0.20, a dosage-quotient threshold delta of 0.3 achieved a sensitivity of 0.952 (95% CI 0.928-0.969) and specificity of 0.986 (95% CI 0.984-0.988) for detecting 22q11.2 copy-number abnormalities.",
+  "pending_id": null,
+  "claim_text": "Receiver operating characteristic (ROC) curve analysis of the MLPA SALSA P023 DiGeorge kit for detecting 22q11.2 copy-number alterations yielded an area under the ROC curve of 0.9766 (95% CI 0.967-0.986).",
   "claim_type": "clinical_outcome",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
-  "source_quote": "Examination of the individual results for any of the 39 probes in the kit when limited to probes with a Probe SD and Sample SD below 0.20 indicates that the outcomes are very robust; at a delta value of 0.3, sensitivity is 0.952 with a 95% confidence interval (95%CI) of 0.928–0.969 and specificity is 0.986 with a 95%CI of 0.984–0.988.",
-  "notes": "Individual-probe performance across the 62-sample training set using standard empirical dosage-quotient threshold delta = 0.30 (normal range 0.7-1.3). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (OBI); RTX-KG2 check N/A (claim-only). Claim-only (semantic_triple: null per DESIGN.md A7): quantitative diagnostic assay sensitivity and specificity metrics. Entities: MONDO:0018923 (22q11.2 deletion syndrome); context: NCBITaxon:9606 (Homo sapiens), OBI:0001914 (multiplex ligation-mediated amplification)."
+  "source_quote": "The area under the ROC curve is 0.9766 (95%CI, 0.967\u20130.986), indicative of an excellent level of accuracy for the test.",
+  "notes": "ROC curve constructed by varying the dosage-quotient delta threshold around 1.0 across all valid MLPA P023 probe calls in the 22q11.2 training set. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (OBI); RTX-KG2 check N/A (claim-only). Claim-only (semantic_triple: null per DESIGN.md A7): diagnostic assay ROC AUC accuracy metric. Entities: MONDO:0018923 (22q11.2 deletion syndrome); context: NCBITaxon:9606 (Homo sapiens), OBI:0001914 (multiplex ligation-mediated amplification)."
 }
