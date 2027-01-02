@@ -8,17 +8,55 @@
   "source_date": "2026-08-24",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:381022",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0013225",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:107889",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:15218",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Kmt2d",
+    "subject_id": "NCBIGene:381022",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal third pharyngeal pouch morphology",
+    "object_id": "MP:0013225",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +71,7 @@
   "tissue": "third pharyngeal pouch",
   "assay": "RNAscope multiplex fluorescent in situ hybridization",
   "source_quote": "In the cKO embryos, expression of both Gcm2 and Foxn1 was reduced (Figure 4G), while the pattern of Tbx1 matched Gcm2 but also showed some possible ectopic expression (Figure 4G, white arrow). Aside from abnormal expression patterning, the structure of the pharyngeal pouch itself was malformed, particularly at E10.5, as is graphically represented in Figure 4H.",
-  "notes": "Explains the developmental origin of the later-stage thymus and parathyroid gland hypoplasia, ectopia, and aplasia."
+  "notes": "Explains the developmental origin of the later-stage thymus and parathyroid gland hypoplasia, ectopia, and aplasia. Grounded 2027-01-01 via SRI Name Resolver (NCBITaxon:10090), SRI Node Normalizer, and EBI OLS4 (MP/UBERON/OBI); RTX-KG2 TRAPI v1.4 check returned HTTP 404.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0007124"
 }
