@@ -9,7 +9,23 @@
   "source_date": "2025-02-12",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001647",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,10 +37,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -34,7 +55,7 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0000537",
   "variant": null,
   "pending_id": "0bd67edb",
   "claim_text": "Both duplications and deletions involving either proximal (19.5-21.5 Mb) or distal (22-23 Mb) segments of chromosome 22q11.2 are associated with early-onset bicuspid aortic valve, occurring at a significantly higher rate in EBAV probands (7.4%) than in older sporadic late-onset BAV probands (7/4,216; 0.2%) analyzed by identical methods.",
@@ -43,5 +64,5 @@
   "knowledge_level": "statistical_association",
   "assay": "whole genome microarray genotyping and CNV detection (PennCNV, cnvPartition, QuantiSNP)",
   "source_quote": "Notably, the rate of large and rare 22q11.2 CNVs in EBAV probands (7.4%) is significantly higher than in a cohort of older BAV probands with sporadic late onset disease (7/4,216 = 0.2%) that we previously analyzed using identical methods (17). Specifically, we observed that duplications and deletions that involve proximal (19.5–21.5 Mb) or distal (22–23 Mb) segments of the 22q11.2DS region are both associated with BAV.",
-  "notes": "Comparison against prior sporadic late-onset BAV cohort (Carlisle et al. 2024, PMID:39240962) analyzed with identical microarray CNV calling methods."
+  "notes": "Comparison against prior sporadic late-onset BAV cohort (Carlisle et al. 2024, PMID:39240962) analyzed with identical microarray CNV calling methods. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer (NCBITaxon:9606) and EBI OLS4 (HP/MONDO/OBI)."
 }
