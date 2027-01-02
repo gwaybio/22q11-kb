@@ -1048,3 +1048,4 @@
 | Jaspers Faijer-Westerink 2025 | 39616274 | 9 | 2027-01-02 | ec1c8b32, 5df8142b, 3d5a8a03, eebc31e0, 2d0f61bb, 1039eaed, 4f77dae8, 612478e2, e89f841c |
 | Crapanzano 2026 | 43066214 | 6 | 2027-01-02 | c361b3c6,5b3aa60d,9ed5dea1,6be44850,c768a4fb,f865aa47 |
 | Van 2025 | 39641288 | 12 | 2027-01-02 | dcd0978a, dc7185a9, 4f5feda2, c8b9936d, 0992c042, 51dfc531, b283853f, 620626b4, b3e73028, 609a705e, 3429f6d0, ff830d77 |
+| Pedersen 2024 | 39574758 | 0 | 2027-01-02 | out of scope (0 claims) |
