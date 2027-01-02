@@ -8,22 +8,50 @@
   "source_date": "2005-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000717",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005260",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Autism",
+    "object_id": "HP:0000717",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +71,5 @@
   "knowledge_level": "observation",
   "assay": "Autism Diagnostic Interview—Revised (ADI-R)",
   "source_quote": "Of the 20 children whose caregivers completed the ADI-R, 11 were reportedly exhibiting behaviors that exceeded the cut-off points in all three domains of behavior (communication, social relatedness, and repetitive or stereotyped patterns of behavior), which qualified them for a research diagnosis of autism. This number of children represents approximately 11% of the total sample.",
-  "notes": "Two-stage ascertainment (SCQ/M-CHAT screening followed by telephone ADI-R in 20 of 22 screen-positive/previously diagnosed children; 2 did not complete ADI-R). No direct clinical observation (e.g., ADOS); potential ascertainment bias in clinically referred CHOP cohort."
+  "notes": "Two-stage ascertainment (SCQ/M-CHAT screening followed by telephone ADI-R in 20 of 22 screen-positive/previously diagnosed children; 2 did not complete ADI-R). No direct clinical observation (e.g., ADOS); potential ascertainment bias in clinically referred CHOP cohort. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000717 (Autism), MONDO:0005260 (autism); context NCBITaxon:9606 (Homo sapiens), assay (ADI-R) ungrounded in OBI. Triple: MONDO:0018923 HAS_PHENOTYPE HP:0000717. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

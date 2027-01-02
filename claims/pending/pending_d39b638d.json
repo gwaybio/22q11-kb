@@ -8,22 +8,50 @@
   "source_date": "2005-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001263",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Mild global developmental delay",
+    "object_id": "HP:0011342",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +71,5 @@
   "knowledge_level": "observation",
   "assay": "Vineland Adaptive Behavior Scales—Interview Edition, Survey Form",
   "source_quote": "On average, caregivers indicated that their children were experiencing mild global developmental delays based on the Vineland Adaptive Behavior Scales Composite standard score (M = 70.02, SD = 18.79).",
-  "notes": "CHOP cohort of 98 children (ages 22-153 months, 57% male) with FISH-confirmed 22q11.2 deletion; n = 94 completed Vineland telephone interviews (Communication M = 74.48, SD = 20.39; Daily Living Skills M = 65.30, SD = 20.23; Socialization M = 83.26, SD = 16.15; Table I). Caregiver-report only; potential ascertainment bias noted by authors."
+  "notes": "CHOP cohort of 98 children (ages 22-153 months, 57% male) with FISH-confirmed 22q11.2 deletion; n = 94 completed Vineland telephone interviews (Communication M = 74.48, SD = 20.39; Daily Living Skills M = 65.30, SD = 20.23; Socialization M = 83.26, SD = 16.15; Table I). Caregiver-report only; potential ascertainment bias noted by authors. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0011342 (Mild global developmental delay), HP:0001263 (Global developmental delay); context NCBITaxon:9606 (Homo sapiens), assay (Vineland Adaptive Behavior Scales) ungrounded in OBI. Triple: MONDO:0018923 HAS_PHENOTYPE HP:0011342. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
