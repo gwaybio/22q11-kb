@@ -8,7 +8,23 @@
   "source_date": "2026-04-06",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0009348",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005111",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,16 +36,21 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +64,5 @@
   "knowledge_level": "observation",
   "claim_text": "In a 1-year-old infant with DiGeorge syndrome (22q11.21 deletion) who developed EBV-associated pulmonary Hodgkin lymphoma, EBV DNA viral load increased to 1.56 x 10^5 IU/mL and EBV DNA was restricted to B cells (5.9 x 10^3) while remaining absent in CD4+ T, CD8+ T, and NK/NKT cells.",
   "source_quote": "Subsequently, a repeat EBV DNA quantification assay demonstrated a value of 1.56 × 10⁵ IU/ml. Analysis of EBV - infected lymphocyte subsets revealed that EBV DNA was detected in B cells at a level of 5.9 × 10³, while it was absent in CD4⁺ T, CD8⁺ T, and NK/NKT cells.",
-  "notes": "Single case report (N=1). Initial EBV DNA quantification was 4.54 x 10^4 IU/mL and rose to 1.56 x 10^5 IU/mL upon fever recurrence 1 week after 14 days of intravenous ganciclovir plus immunoglobulin, meropenem, and vancomycin. Lung tissue mNGS also detected 5,701 EBV sequences with no bacterial, fungal, or parasitic pathogens."
+  "notes": "Single case report (N=1). Initial EBV DNA quantification was 4.54 x 10^4 IU/mL and rose to 1.56 x 10^5 IU/mL upon fever recurrence 1 week after 14 days of intravenous ganciclovir plus immunoglobulin, meropenem, and vancomycin. Lung tissue mNGS also detected 5,701 EBV sequences with no bacterial, fungal, or parasitic pathogens. Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606), SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (UBERON); RTX-KG2 check N/A (claim-only). Claim-only (semantic_triple: null per DESIGN.md A7): quantitative EBV viral load measurement and B-cell compartment restriction; no edge_constraints.yaml predicate applies. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0009348 (classic Hodgkin lymphoma), MONDO:0005111 (Epstein-Barr virus infection). Context: NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); composite assay left ungrounded."
 }

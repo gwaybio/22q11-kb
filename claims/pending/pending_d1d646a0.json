@@ -8,11 +8,44 @@
   "source_date": "2026-04-06",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001631",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0020415",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal heart morphology",
+    "object_id": "HP:0001627",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,16 +53,21 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "heart",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000948",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +81,5 @@
   "knowledge_level": "observation",
   "claim_text": "A 1-year-old male infant with DiGeorge syndrome caused by a de novo 2.63 Mb chromosome 22q11.21 deletion presented with congenital cardiac malformations comprising an atrial septal defect, right aortic arch, and Kommerell's diverticulum of an aberrant left subclavian artery on echocardiography.",
   "source_quote": "Echocardiography revealed cardiac malformations, manifested as atrial septal defect, right aortic arch, and formation of Kommerell’s Diverticulum of the left aberrant subclavian artery.",
-  "notes": "Single case report (N=1); cardiac malformations detected on echocardiography despite absence of an audible heart murmur on physical examination."
+  "notes": "Single case report (N=1); cardiac malformations detected on echocardiography despite absence of an audible heart murmur on physical examination. Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606), SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (HP/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0001627 (Abnormal heart morphology), capturing the composite cardiac malformation finding (multi-object claim bundling HP:0001631 Atrial septal defect, HP:0012020 Right aortic arch, and MONDO:0020415 Kommerell diverticulum). Context: NCBITaxon:9606 (Homo sapiens), UBERON:0000948 (heart); echocardiography has no exact OBI term so assay_id left null."
 }

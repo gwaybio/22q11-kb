@@ -8,11 +8,39 @@
   "source_date": "2026-04-06",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012189",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005111",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:943",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hodgkin lymphoma",
+    "object_id": "HP:0012189",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,16 +48,21 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "lung",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002048",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +76,5 @@
   "knowledge_level": "observation",
   "claim_text": "In a 1-year-old male infant with DiGeorge syndrome caused by a de novo approximately 2.63 Mb hemizygous deletion at chromosome 22q11.21, Epstein-Barr virus (EBV)-associated pulmonary classic Hodgkin lymphoma developed, confirmed by thoracoscopic lung nodule biopsy showing Reed-Sternberg cells on H&E staining, CD30 positivity, and EBER in situ hybridization positivity.",
   "source_quote": "Crucially, thoracoscopic biopsy of the lung nodules showed Reed-Sternberg (R-S) cells on HE staining, with positive immunohistochemical staining for CD30 and in situ hybridization for EBER, strongly supporting the diagnosis of Hodgkin lymphoma. Finally, Whole-Exome Sequencing revealed a copy number deletion of approximately 2.63 Mb at chromosome 22q11.21.",
-  "notes": "Single case report (N=1); one of the youngest reported DiGeorge syndrome patients to develop EBV-associated Hodgkin lymphoma. The 2.63 Mb de novo deletion at 22q11.21 encompasses >35 coding genes including TBX1 and 13 OMIM disease genes. Lung nodules progressed rapidly from mild interstitial-alveolar inflammation over 35 days."
+  "notes": "Single case report (N=1); one of the youngest reported DiGeorge syndrome patients to develop EBV-associated Hodgkin lymphoma. The 2.63 Mb de novo deletion at 22q11.21 encompasses >35 coding genes including TBX1 and 13 OMIM disease genes. Lung nodules progressed rapidly from mild interstitial-alveolar inflammation over 35 days. Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606), SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (HP/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0012189 (Hodgkin lymphoma; normalizes to MONDO:0009348 classic Hodgkin lymphoma). Additional entities: MONDO:0005111 (Epstein-Barr virus infection), NCBIGene:943 (TNFRSF8/CD30). Context: NCBITaxon:9606 (Homo sapiens), UBERON:0002048 (lung); composite multi-modality assay left ungrounded."
 }
