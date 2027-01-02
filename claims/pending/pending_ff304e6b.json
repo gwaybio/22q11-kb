@@ -11,14 +11,37 @@
   "source_tier": "primary",
   "status": "pending",
   "agent_type": "text_mining_agent",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Language impairment",
+    "object_id": "HP:0002463",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002463",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008608",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -35,6 +58,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "ff304e6b",
@@ -43,5 +71,5 @@
   "assay": "Clinical Evaluation of Language Fundamentals-Fifth Edition (CELF-5)",
   "claim_text": "Children and adolescents aged 6-16 years with 22q11.2 deletion syndrome (n=40) scored below the general population normative range across CELF-5 language indices, though closer to the normative range than age- and IQ-matched peers with Down syndrome (n=40), whose scores fell more than 3 standard deviations below the normative mean.",
   "source_quote": "The visualization highlights that while Group 1 scores are closer to the normative range (though still below it), Group 2 scores are consistently and severely depressed across all linguistic domains, falling more than 3 standard deviations below the mean.",
-  "notes": "Group 1 = 22q11.2DS (n=40), Group 2 = Down syndrome (n=40). Normative benchmark for CELF-5 indices is 100 (SD=15). Table 1 22q11.2DS CELF-5 means (SD): MLS 79.45 (20.14), RLI 83.75 (22.29), ELI 80.30 (24.21), LCI 87.25 (25.62), LSI 71.25 (15.48), LMI 85.58 (20.57)."
+  "notes": "Group 1 = 22q11.2DS (n=40), Group 2 = Down syndrome (n=40). Normative benchmark for CELF-5 indices is 100 (SD=15). Table 1 22q11.2DS CELF-5 means (SD): MLS 79.45 (20.14), RLI 83.75 (22.29), ELI 80.30 (24.21), LCI 87.25 (25.62), LSI 71.25 (15.48), LMI 85.58 (20.57). Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer (MONDO:0018923, HP:0002463, MONDO:0008608, NCBITaxon:9606); RTX-KG2 TRAPI v1.4/v1.5 unavailable (HTTP 404)."
 }

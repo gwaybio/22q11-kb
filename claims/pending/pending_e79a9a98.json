@@ -13,12 +13,28 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010863",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002463",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -35,6 +51,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "e79a9a98",
@@ -43,5 +64,5 @@
   "assay": "Peabody Picture Vocabulary Test, Fourth Edition (PPVT-4)",
   "claim_text": "In children and adolescents aged 6-16 years with 22q11.2 deletion syndrome (n=40), chronological age showed a strong positive correlation with PPVT-4 receptive vocabulary raw scores (r=0.91, p<0.001).",
   "source_quote": "To examine age-related differences in vocabulary performance, correlations between age and Peabody vocabulary scores were calculated. In the 22q11.2DS group, there was a strong positive correlation (r = 0.91, p < 0.001).",
-  "notes": "Pearson correlation using PPVT-4 raw scores. Authors caution that data are cross-sectional (not longitudinal growth trajectories) and that the unusually high correlation (r=0.91) may reflect methodological factors including use of raw scores, score scaling, or restricted variability."
+  "notes": "Pearson correlation using PPVT-4 raw scores. Authors caution that data are cross-sectional (not longitudinal growth trajectories) and that the unusually high correlation (r=0.91) may reflect methodological factors including use of raw scores, score scaling, or restricted variability. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer (MONDO:0018923, HP:0010863, HP:0002463, NCBITaxon:9606). Claim-only (semantic_triple: null): cross-sectional correlation between chronological age and PPVT-4 receptive vocabulary raw scores."
 }

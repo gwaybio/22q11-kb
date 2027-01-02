@@ -13,12 +13,38 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008608",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002463",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010863",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002474",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -35,6 +61,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "608dd7e8",
@@ -43,5 +74,5 @@
   "assay": "Peabody Picture Vocabulary Test, Fourth Edition (PPVT-4); Clinical Evaluation of Language Fundamentals-Fifth Edition (CELF-5)",
   "claim_text": "Across core standardized language domains (PPVT-4 Receptive Vocabulary and CELF-5 Receptive Language, Expressive Language, and Language Content indices), children and adolescents aged 6-16 years with 22q11.2 deletion syndrome (n=40) showed significantly higher overall language performance than age- and IQ-matched peers with Down syndrome (n=40) (2x4 mixed ANOVA main effect of Group: F(1, 78)=163.29, p<0.001).",
   "source_quote": "A significant main effect of Group was observed, F(1, 78) = 163.29, p < 0.001, indicating that overall language performance differed substantially between groups. Across domains, the Down syndrome group performed at a markedly lower level than the 22q11.2DS group.",
-  "notes": "2x4 mixed ANOVA with Group (22q11.2DS vs DS) as between-subjects factor and Domain (PPVT-4 RV, CELF-5 RLI, ELI, LCI) as within-subjects factor. Table 1 univariate comparisons also showed higher 22q11.2DS scores across all individual PPVT-4, CELF-5, and BLOC-C measures (all p <= 0.019; Cohen's d = 0.73-1.97; note Table 1 footnote inaccurately states d > 1.7 for all measures)."
+  "notes": "2x4 mixed ANOVA with Group (22q11.2DS vs DS) as between-subjects factor and Domain (PPVT-4 RV, CELF-5 RLI, ELI, LCI) as within-subjects factor. Table 1 univariate comparisons also showed higher 22q11.2DS scores across all individual PPVT-4, CELF-5, and BLOC-C measures (all p <= 0.019; Cohen's d = 0.73-1.97; note Table 1 footnote inaccurately states d > 1.7 for all measures). Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer (MONDO:0018923, MONDO:0008608, HP:0002463, HP:0010863, HP:0002474, NCBITaxon:9606). Claim-only (semantic_triple: null): comparative multi-domain language outcome between 22q11.2DS and Down syndrome."
 }

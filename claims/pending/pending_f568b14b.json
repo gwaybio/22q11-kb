@@ -13,12 +13,38 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008608",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002463",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010863",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002474",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -35,6 +61,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "f568b14b",
@@ -43,5 +74,5 @@
   "assay": "Peabody Picture Vocabulary Test, Fourth Edition (PPVT-4); Clinical Evaluation of Language Fundamentals-Fifth Edition (CELF-5)",
   "claim_text": "Across PPVT-4 Receptive Vocabulary and CELF-5 core language indices (RLI, ELI, LCI), children and adolescents aged 6-16 years with 22q11.2 deletion syndrome (n=40) and Down syndrome (n=40) showed no significant Group x Domain interaction (F(3, 78)=0.21, p=0.889), indicating broadly parallel domain-level language profiles differing in overall severity rather than distinct domain configurations.",
   "source_quote": "Importantly, the Group × Domain interaction was not significant, F(3, 78) = 0.21, p = 0.889. This indicates that the pattern of performance across domains was broadly similar in both groups, with no evidence that one group showed a different configuration of relative strengths and weaknesses compared to the other.",
-  "notes": "Main effect of Domain was also non-significant (F(3, 78)=1.04, p=0.377). Authors note that standardized batteries may not capture fine-grained pragmatic or discourse-level dissociations."
+  "notes": "Main effect of Domain was also non-significant (F(3, 78)=1.04, p=0.377). Authors note that standardized batteries may not capture fine-grained pragmatic or discourse-level dissociations. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer (MONDO:0018923, MONDO:0008608, HP:0002463, HP:0010863, HP:0002474, NCBITaxon:9606). Claim-only (semantic_triple: null): null Group x Domain statistical interaction across standardized language indices."
 }

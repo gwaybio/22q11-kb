@@ -13,12 +13,28 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008608",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -35,6 +51,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "63b89d91",
@@ -43,5 +64,5 @@
   "assay": "Wechsler Intelligence Scale for Children-Fifth Edition (WISC-V)",
   "claim_text": "In a Spanish cohort of children and adolescents aged 6-16 years, individuals with 22q11.2 deletion syndrome (n=40) had a mean WISC-V IQ of 71.33 (SD=13.41), which did not differ significantly from age-matched peers with Down syndrome (n=40; mean=65.84, SD=18.78; t=1.34, p>0.05).",
   "source_quote": "The mean Intelligence Quotient for the 22q11.2DS group was 71.33 (SD = 13.41) and for the Down syndrome group was 65.84 (SD = 18.78), with no statistically significant difference between groups (t = 1.34, p > 0.05).",
-  "notes": "Cross-sectional study of 80 native Spanish-speaking White children and adolescents aged 6-16 years (22q11.2DS: n=40, 20F/20M, mean age 10.74 +/- 3.41 yr; DS: n=40, 18F/22M, mean age 10.77 +/- 2.82 yr). Independent-samples t-test on WISC-V IQ confirmed baseline cognitive matching."
+  "notes": "Cross-sectional study of 80 native Spanish-speaking White children and adolescents aged 6-16 years (22q11.2DS: n=40, 20F/20M, mean age 10.74 +/- 3.41 yr; DS: n=40, 18F/22M, mean age 10.77 +/- 2.82 yr). Independent-samples t-test on WISC-V IQ confirmed baseline cognitive matching. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer (MONDO:0018923, MONDO:0008608, HP:0100543, NCBITaxon:9606). Claim-only (semantic_triple: null): comparative baseline IQ measurement with null group difference (t=1.34, p>0.05)."
 }

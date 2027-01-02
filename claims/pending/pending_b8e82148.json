@@ -13,12 +13,33 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008608",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010863",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002463",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -35,6 +56,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "b8e82148",
@@ -43,5 +69,5 @@
   "assay": "Peabody Picture Vocabulary Test, Fourth Edition (PPVT-4)",
   "claim_text": "The positive correlation between chronological age and PPVT-4 receptive vocabulary raw scores was significantly stronger in children and adolescents aged 6-16 years with 22q11.2 deletion syndrome (n=40) than in age- and IQ-matched peers with Down syndrome (n=40; r=0.36, p=0.120; Fisher's z=3.37, p<0.001).",
   "source_quote": "In the Down syndrome group, the correlation was weaker and not statistically significant (r = 0.36, p = 0.120). A Fisher’s z-test confirmed that the difference between the two correlations was statistically significant (z = 3.37, p < 0.001), indicating that the strength of the age–vocabulary association differed reliably between groups (Fig. 2).",
-  "notes": "Fisher's r-to-z transformation comparing 22q11.2DS (r=0.91, p<0.001) vs Down syndrome (r=0.36, p=0.120) on PPVT-4 raw scores across ages 6-16 years. Cross-sectional design."
+  "notes": "Fisher's r-to-z transformation comparing 22q11.2DS (r=0.91, p<0.001) vs Down syndrome (r=0.36, p=0.120) on PPVT-4 raw scores across ages 6-16 years. Cross-sectional design. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer (MONDO:0018923, MONDO:0008608, HP:0010863, HP:0002463, NCBITaxon:9606). Claim-only (semantic_triple: null): comparative Fisher's z-test of age-vocabulary correlations between 22q11.2DS and Down syndrome."
 }
