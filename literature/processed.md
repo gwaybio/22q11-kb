@@ -1187,3 +1187,4 @@
 | Brunet 2008 | 18284679 | 5 | 2027-01-02 | pending_a96a8657, pending_b82a5d76, pending_06079a7d, pending_c4b14542, pending_f504fc80 |
 | Pylypjuk 2022 | 35923603 | 5 | 2027-01-02 | e0b53174,8980ad3b,f94ffac4,11050334,4707efb1 |
 | Ivanov 2003 | 14594915 | 6 | 2027-01-02 | 74eaf4d2, 213e18e9, ffecda18, 62b0ad12, 46b0daa4, 65c2bc7d |
+| Lania 2022 | 35946435 | 14 | 2027-01-02 | ad90532b, d7ae6d17, a3a5d6c1, a5afc6fe, 2dcdf225, 96398272, 4a3fb65e, 0ae949d4, df7b195d, 2af67262, 3a3ad151, 23c2566b, 6a40ed8f, 7d24c5d8 |
