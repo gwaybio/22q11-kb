@@ -12,12 +12,59 @@
   "source_year": 2023,
   "source_date": "2023-12-08",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Single-center cohort from University of Pisa / IPINet 22q11DS National Registry (n=34; G3 n=11; some patients had >1 immune dysregulation manifestation).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002958",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0003240",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002048",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005083",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0004907",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0019527",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000964",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Single-center cohort from University of Pisa / IPINet 22q11DS National Registry (n=34; G3 n=11; some patients had >1 immune dysregulation manifestation). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0002958 (immune dysregulation observed in 11/34 patients; sub-manifestations listed in related_nodes). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HP/CL/UBERON/OBI/NCBITaxon).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Immune dysregulation",
+    "object_id": "HP:0002958"
+  },
   "source_tier": "primary",
   "source_quote": "Immune dysregulation in G3 consisted of thyroid disease (n = 5), immune thrombocytopenia (ITP) (n = 3), cutaneous autoimmunity (psoriasis/alopecia, n = 3), undifferentiated connective tissue disease (n = 1), and severe eczema (n = 1). In the present cohort, there were no cases of lymphoproliferation or enteropathy.",
   "bel_notation": null,
@@ -26,12 +73,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
