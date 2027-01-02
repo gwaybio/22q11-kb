@@ -13,7 +13,28 @@
   "source_date": "2025-10-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:606496",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0014370",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "supporting_dois": [],
@@ -23,14 +44,22 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "Df(16)A+/-",
+  "genotype_id": "MGI:3798964",
   "assay": "spatial working memory",
+  "assay_id": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
-  "notes": "Full text unavailable, extracted from abstract (PMC XML restricted by publisher; PMC/Europe PMC/Karger web endpoints gated by bot challenges; evidence_strength capped at 3)."
+  "notes": "Full text unavailable, extracted from abstract (PMC XML restricted by publisher; PMC/Europe PMC/Karger web endpoints gated by bot challenges; evidence_strength capped at 3). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:10090), EBI OLS4 (MP), and Alliance/MGI: NCBIGene:606496 (Gsk3a), MONDO:0018923 (22q11.2 deletion syndrome), MP:0014370 (impaired spatial working memory), MGI:3798964 (Del(16Dgcr2-Hira)3Aam / Df(16)A); context: NCBITaxon:10090 (Mus musculus), assay_id left null (no exact OBI term for spatial working memory task). Claim-only (semantic_triple: null per DESIGN.md A7): generic pharmacological GSK3α inhibition without a named compound CURIE in the abstract. RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }
