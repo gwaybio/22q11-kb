@@ -10,7 +10,20 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "name": "Psychosis",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +32,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +50,7 @@
   "organism": "Homo sapiens",
   "tissue": "olfactory sulcus",
   "assay": "whole-brain T1-weighted MPRAGE 3T MRI and Scale of Prodromal Symptoms (SOPS)",
-  "notes": "Exploratory uncorrected age-partial Spearman correlation in a small subsample (n = 16); authors explicitly note it is counterintuitive and requires replication. BioRxiv preprint (PMID:42999204; UpdateIn PMID:43008651)."
+  "notes": "Exploratory uncorrected age-partial Spearman correlation in a small subsample (n = 16); authors explicitly note it is counterintuitive and requires replication. BioRxiv preprint (PMID:42999204; UpdateIn PMID:43008651). Grounder (2027-01-01): grounded via SRI Name Resolver + Node Normalizer (MONDO, HP, UBERON, CHEBI, NCBITaxon, OBI); RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404. Claim-only (semantic_triple: null): within-22q11DS exploratory MRI sulcus length vs SOPS positive symptom correlation.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0002772"
 }

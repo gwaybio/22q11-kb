@@ -10,7 +10,26 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "name": "Psychosis",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000366",
+      "name": "Abnormality of the nose",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +38,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +55,6 @@
   "source_quote": "Briefly, SNOT scores were significantly associated with all four SOPS subscales within 22q11DS, most strongly with general symptoms (ρ=.58, p < .001), and with general (p=0.01) and negative (p=0.03) symptoms within PS, but with no subscale in TD.",
   "organism": "Homo sapiens",
   "assay": "Sino-Nasal Outcome Test (SNOT-20) and Scale of Prodromal Symptoms (SOPS)",
-  "notes": "Exploratory age-partial Spearman correlations with uncorrected p-values (hypothesis-generating). BioRxiv preprint (PMID:42999204; UpdateIn PMID:43008651)."
+  "notes": "Exploratory age-partial Spearman correlations with uncorrected p-values (hypothesis-generating). BioRxiv preprint (PMID:42999204; UpdateIn PMID:43008651). Grounder (2027-01-01): grounded via SRI Name Resolver + Node Normalizer (MONDO, HP, UBERON, CHEBI, NCBITaxon, OBI); RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404. Claim-only (semantic_triple: null): within-22q11DS exploratory correlation between SNOT-20 and SOPS clinical scales.",
+  "organism_id": "NCBITaxon:9606"
 }

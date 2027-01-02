@@ -10,7 +10,38 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "name": "Psychosis",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:35476",
+      "name": "antipsychotic agent",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000366",
+      "name": "Abnormality of the nose",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004408",
+      "name": "Abnormality of the sense of smell",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +50,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +67,6 @@
   "source_quote": "Current antipsychotic use (14% of each clinical group, no TD participants) was associated with higher sinonasal burden but with no other olfactory measure (Supplemental Table 9).",
   "organism": "Homo sapiens",
   "assay": "Sino-Nasal Outcome Test (SNOT-20), Sniffin' Sticks odor identification and discrimination, and 3T structural MRI",
-  "notes": "Observational cross-sectional medication sensitivity analysis (Supplemental Table 9); current psychotropic medication was 62% in 22q11DS, 43% in PS, 10% in TD; current antipsychotic use was 14% in 22q11DS, 14% in PS, 0% in TD. BioRxiv preprint (PMID:42999204; UpdateIn PMID:43008651)."
+  "notes": "Observational cross-sectional medication sensitivity analysis (Supplemental Table 9); current psychotropic medication was 62% in 22q11DS, 43% in PS, 10% in TD; current antipsychotic use was 14% in 22q11DS, 14% in PS, 0% in TD. BioRxiv preprint (PMID:42999204; UpdateIn PMID:43008651). Grounder (2027-01-01): grounded via SRI Name Resolver + Node Normalizer (MONDO, HP, UBERON, CHEBI, NCBITaxon, OBI); RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404. Claim-only (semantic_triple: null): generic drug class (antipsychotic agent) associated with measured SNOT-20 burden and null on other olfactory measures.",
+  "organism_id": "NCBITaxon:9606"
 }

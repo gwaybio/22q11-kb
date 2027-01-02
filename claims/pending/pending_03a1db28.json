@@ -8,9 +8,29 @@
   "source_date": "2026-10-12",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hypoplasia of the olfactory bulb",
+    "object_id": "HP:0040326",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0040326",
+      "name": "Hypoplasia of the olfactory bulb",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +39,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +57,8 @@
   "organism": "Homo sapiens",
   "tissue": "olfactory bulb",
   "assay": "high-resolution T2-weighted 3D turbo-spin echo 3T MRI",
-  "notes": "Pairwise 22q11DS vs TD p = .007, rank-biserial r = .39; consistent bilaterally (left p = .006, right p = .018). Neither 22q11DS vs PS nor PS vs TD (p = .07) reached significance. Graded preliminary (strength 2) because the neuroimaging subsample was modest and the 22q11DS vs TD contrast attenuated in age/sex-adjusted (corrected p = 0.053) and race/IQ-adjusted (p = 0.17) sensitivity models. BioRxiv preprint (PMID:42999204; UpdateIn PMID:43008651)."
+  "notes": "Pairwise 22q11DS vs TD p = .007, rank-biserial r = .39; consistent bilaterally (left p = .006, right p = .018). Neither 22q11DS vs PS nor PS vs TD (p = .07) reached significance. Graded preliminary (strength 2) because the neuroimaging subsample was modest and the 22q11DS vs TD contrast attenuated in age/sex-adjusted (corrected p = 0.053) and race/IQ-adjusted (p = 0.17) sensitivity models. BioRxiv preprint (PMID:42999204; UpdateIn PMID:43008651). Grounder (2027-01-01): grounded via SRI Name Resolver + Node Normalizer (MONDO, HP, UBERON, CHEBI, NCBITaxon, OBI); RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0002264",
+  "assay_id": "OBI:0002985"
 }

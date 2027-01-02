@@ -10,7 +10,26 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "name": "Psychosis",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000366",
+      "name": "Abnormality of the nose",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +38,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +55,6 @@
   "source_quote": "Sinonasal symptom burden, assessed via the SNOT, differed significantly across groups (Kruskal-Wallis H=22.72, p < .001; Figure 2, left panel). Pairwise comparisons revealed that both 22q11DS and PS reported significantly greater sinonasal symptoms than TD, with moderate-to-large effect sizes (Supplemental Table 2).",
   "organism": "Homo sapiens",
   "assay": "Sino-Nasal Outcome Test (SNOT-20)",
-  "notes": "Full cohort: 101 22q11DS (confirmed A-D deletions), 56 PS, 52 TD (available sample sizes vary per analysis). Pairwise 22q11DS vs TD p < .001 and PS vs TD p < .001; 22q11DS and PS did not differ significantly. Effect persisted across sexes and after age/sex, race/IQ, and tobacco sensitivity analyses. BioRxiv preprint (PMID:42999204), subsequently published in Schizophr Res 2027 (UpdateIn PMID:43008651)."
+  "notes": "Full cohort: 101 22q11DS (confirmed A-D deletions), 56 PS, 52 TD (available sample sizes vary per analysis). Pairwise 22q11DS vs TD p < .001 and PS vs TD p < .001; 22q11DS and PS did not differ significantly. Effect persisted across sexes and after age/sex, race/IQ, and tobacco sensitivity analyses. BioRxiv preprint (PMID:42999204), subsequently published in Schizophr Res 2027 (UpdateIn PMID:43008651). Grounder (2027-01-01): grounded via SRI Name Resolver + Node Normalizer (MONDO, HP, UBERON, CHEBI, NCBITaxon, OBI); RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404. Claim-only (semantic_triple: null): measured SNOT-20 sinonasal symptom burden score across clinical groups.",
+  "organism_id": "NCBITaxon:9606"
 }
