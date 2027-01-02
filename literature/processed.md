@@ -821,3 +821,4 @@
 | Mattiaccio 2018 | 29352808 | 11 | 2027-01-01 | pending_f043dc29,pending_2049c5ca,pending_5b322741,pending_37cd0dee,pending_2621bb3b,pending_c73a1457,pending_c7d02694,pending_83638b9b,pending_f21104b7,pending_9163c314,pending_5404e18d |
 | Urban 2006 | 16537408 | 7 | 2027-01-01 | 95d8d1b3, 6c980893, 076f7dab, 7ec69387, fcd07c72, b44cdc3a, 47645d60 |
 | Zhang 2018 | 30559385 | 17 | 2027-01-01 | f6049f75, bdc3c655, 5f98b85e, 7efe85e0, 0cb5bc83, 5a9cabad, b93fb558, 004ccedc, d521019b, 670b7b58, bd2443ba, b650cf11, 70a42fea, ef02fe5e, 352ed8ab, 35d55cba, 5f021e9a |
+| Brennand 2015 | 24686136 | 0 | 2027-01-01 | out of scope (0 claims) |
