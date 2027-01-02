@@ -7,8 +7,26 @@
   "source_date": "2008-07-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:26413",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000351",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "Mapk1",
+    "subject_id": "NCBIGene:26413",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "increased cell proliferation",
+    "object_id": "MP:0000351",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "supporting_dois": [],
   "confidence_score": null,
@@ -18,6 +36,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -28,10 +51,13 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "cell_type": "neural progenitor cell",
+  "cell_type_id": "CL:0011020",
   "tissue": "embryonic cerebral cortex",
+  "tissue_id": "UBERON:0000956",
   "genotype": "Mapk1flox/flox; hGFAP-cre/+",
   "assay": "BrdU pulse labeling",
   "source_quote": "In contrast to the results at E14.5, analysis of NPC proliferation at E16.5 revealed dramatically more BrdU incorporation ( Fig. 6 C ). Quantification of dissociated cortices revealed 2.5-fold more BrdU + cells in the CKO at E16.5 when compared with wild-type littermates (CKO, 9.41%; WT, 4.18%, n = 4 animals per genotype; unpaired t test, p = 0.005).",
-  "notes": "Figure 6C,E. A moderate increase in ventricular pH3+ mitotic cells was also observed at E16.5 without an increase in abventricular pH3+ IPCs."
+  "notes": "Figure 6C,E. A moderate increase in ventricular pH3+ mitotic cells was also observed at E16.5 without an increase in abventricular pH3+ IPCs. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: NCBIGene:26413 (Mapk1) GENE_ASSOCIATED_WITH_CONDITION MP:0000351 (increased cell proliferation, E16.5 gliogenic stage); context NCBITaxon:10090 (Mus musculus), CL:0011020 (neural progenitor cell), UBERON:0000956 (cerebral cortex). RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }

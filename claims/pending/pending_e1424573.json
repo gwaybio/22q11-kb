@@ -7,8 +7,31 @@
   "source_date": "2008-07-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:26413",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006254",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:26417",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "Mapk1",
+    "subject_id": "NCBIGene:26413",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "thin cerebral cortex",
+    "object_id": "MP:0006254",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "supporting_dois": [],
   "confidence_score": null,
@@ -18,6 +41,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -28,9 +56,11 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "tissue": "cerebral cortex",
+  "tissue_id": "UBERON:0000956",
   "genotype": "Mapk1flox/flox; hGFAP-cre/+",
   "assay": "coronal brain section morphometry",
   "source_quote": "Despite the normal overall morphology and size of the ERK2 CKO cortex, we observed a significant reduction in cortical thickness throughout the dorsal telencephalon of CKO mice compared with wild-type littermates. A detailed regional analysis revealed a reduction in thickness of primary motor (0.8968), somatosensory (0.8673), auditory (0.8872), and visual (0.9042) cortices ( Fig. 2 B ).",
-  "notes": "Figure 2B (n = 5; two-way ANOVA, p < 0.0001; Bonferroni post hoc p < 0.01 to p < 0.001). P2 brain mass: CKO 0.157 g (n = 6) vs WT 0.167 g (n = 7), unpaired t test p = 0.1466."
+  "notes": "Figure 2B (n = 5; two-way ANOVA, p < 0.0001; Bonferroni post hoc p < 0.01 to p < 0.001). P2 brain mass: CKO 0.157 g (n = 6) vs WT 0.167 g (n = 7), unpaired t test p = 0.1466. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: NCBIGene:26413 (Mapk1) GENE_ASSOCIATED_WITH_CONDITION MP:0006254 (thin cerebral cortex); additional entity NCBIGene:26417 (Mapk3/ERK1); context NCBITaxon:10090 (Mus musculus), UBERON:0000956 (cerebral cortex). RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }

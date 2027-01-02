@@ -7,8 +7,31 @@
   "source_date": "2008-07-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:26413",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000352",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13813",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "Mapk1",
+    "subject_id": "NCBIGene:26413",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "decreased cell proliferation",
+    "object_id": "MP:0000352",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "supporting_dois": [],
   "confidence_score": null,
@@ -18,6 +41,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -28,10 +56,12 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "cell_type": "intermediate progenitor cell",
   "tissue": "embryonic cerebral cortex",
+  "tissue_id": "UBERON:0000956",
   "genotype": "Mapk1flox/flox; hGFAP-cre/+",
   "assay": "BrdU pulse labeling and pH3/Tbr2 immunohistochemistry",
   "source_quote": "We found a 44% reduction in the number of BrdU + cells in the E14.5 ERK2 CKO cortex (CKO, 6.7%; WT, 11.87%, n = 3 for each; unpaired t test, p < 0.0001). Importantly, we observed a dramatic reduction in the number of abventricular pH3 + cells after ERK2 inactivation.",
-  "notes": "Figure 6B,D. Dividing IPCs (pH3+; Tbr2+) were reduced by 37% (CKO 13% vs WT 20.67% per section, n = 3 each; unpaired t test p = 0.0192), while total pH3+ cells (p = 0.6005) and total Tbr2+/Pax6+ progenitors were unchanged."
+  "notes": "Figure 6B,D. Dividing IPCs (pH3+; Tbr2+) were reduced by 37% (CKO 13% vs WT 20.67% per section, n = 3 each; unpaired t test p = 0.0192), while total pH3+ cells (p = 0.6005) and total Tbr2+/Pax6+ progenitors were unchanged. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: NCBIGene:26413 (Mapk1) GENE_ASSOCIATED_WITH_CONDITION MP:0000352 (decreased cell proliferation); additional marker NCBIGene:13813 (Eomes/Tbr2); context NCBITaxon:10090 (Mus musculus), UBERON:0000956 (cerebral cortex), cell_type_id and composite assay_id left null (no exact CL term for intermediate progenitor cell). RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }

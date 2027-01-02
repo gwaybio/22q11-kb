@@ -7,8 +7,41 @@
   "source_date": "2008-07-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:26413",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008948",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21375",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18423",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18993",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "Mapk1",
+    "subject_id": "NCBIGene:26413",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "decreased neuron number",
+    "object_id": "MP:0008948",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "supporting_dois": [],
   "confidence_score": null,
@@ -18,6 +51,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -28,9 +66,12 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "tissue": "cerebral cortex",
+  "tissue_id": "UBERON:0000956",
   "genotype": "Mapk1flox/flox; hGFAP-cre/+",
   "assay": "immunohistochemistry (Tbr1, Otx1, Brn1)",
+  "assay_id": "OBI:0001986",
   "source_quote": "We found a 35% reduction in number of Tbr1 + neurons in layer VI and the cortical preplate ( Fig. 4 B ) of ERK2 CKO animals. Similarly, we detected approximately half as many Otx1 + neurons populating layer V in the ERK2 CKO compared with wild-type animals ( Fig. 4 C ). Evaluation of layers II–IV using Brn1 revealed an analogous, genotype-dependent 30% decrease in neurons populating this layer ( Fig. 4 D ).",
-  "notes": "Figure 4B-D (n = 4 mice per genotype, >=8 sections per genotype; two-way ANOVA p < 0.0001 and Bonferroni post hoc p < 0.0001 for each marker). No increase in E17 apoptosis by cleaved caspase-3 or TUNEL."
+  "notes": "Figure 4B-D (n = 4 mice per genotype, >=8 sections per genotype; two-way ANOVA p < 0.0001 and Bonferroni post hoc p < 0.0001 for each marker). No increase in E17 apoptosis by cleaved caspase-3 or TUNEL. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: NCBIGene:26413 (Mapk1) GENE_ASSOCIATED_WITH_CONDITION MP:0008948 (decreased neuron number); additional laminar markers NCBIGene:21375 (Tbr1), NCBIGene:18423 (Otx1), NCBIGene:18993 (Pou3f3/Brn1); context NCBITaxon:10090 (Mus musculus), UBERON:0000956 (cerebral cortex), OBI:0001986 (immunohistochemistry). RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }
