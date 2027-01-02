@@ -1133,3 +1133,4 @@
 | Parker 2023 | 37312091 | 0 | 2027-01-02 | study protocol only (0 primary claims) |
 | Shi 2023 | 37503032 | 15 | 2027-01-02 | 8c188322, 979cc921, 600447b0, 5660cdc0, b70b00a2, 066343a1, 8556b4f1, 7dfb8019, 2858e1b5, 8f28c842, 42643a12, 8c0377ac, 07ff8167, 331a6771, 5a2cef4a |
 | Bassett 2023 | 37419092 | 0 | 2027-01-02 | 0 primary claims (Letter/Comment; 5 secondary leads: 603d315e, 094f071e, 6bdf807f, c1027d06, 53fc2222) |
+| Tabata 2023 | 37238632 | 15 | 2027-01-02 | pending_5f3b4675, pending_c44cac5e, pending_340a41e1, pending_64b1bbd5, pending_481cc95e, pending_c6b4af81, pending_04349b46, pending_a509498a, pending_e2b8b328, pending_d00d59c3, pending_b4cbd25a, pending_92969854, pending_e76d7d94, pending_c738b0e4, pending_91db7e53 |
