@@ -13,8 +13,39 @@
   "source_date": "2003-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Full text unavailable, extracted from abstract/opening paragraph via OpenAlex (BMJ Publishing Group disallows PMC XML full text for PMC1735484 and PDF endpoints are gated by anti-bot protection). Single-patient case report (n=1 child).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007276",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000589",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000383",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000077",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002023",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Full text unavailable, extracted from abstract/opening paragraph via OpenAlex (BMJ Publishing Group disallows PMC XML full text for PMC1735484 and PDF endpoints are gated by anti-bot protection). Single-patient case report (n=1 child). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 N/A (claim-only). Entities: MONDO:0007276 (cat-eye syndrome), HP:0000589 (Coloboma), HP:0000383 (Abnormal periauricular region morphology; covers unspecified preauricular anomalies), HP:0001627 (Abnormal heart morphology), HP:0000077 (Abnormality of the kidney), HP:0002023 (Anal atresia); context: NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): interstitial inverted duplication of chromosome 22q11.2 is a cytogenetic structural anomaly without a canonical Gene/Mutation CURIE, and the claim reports a multi-phenotype case presentation.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +57,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
