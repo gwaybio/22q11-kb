@@ -11,7 +11,18 @@
   "source_date": "2021-06-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002354",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -24,12 +35,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +61,5 @@
   "pending_id": "8d02fa84",
   "claim_text": "On a multi-trial verbal learning task, individuals with 22q11.2 deletion syndrome (aged 8-25 years) show lower overall recall performance than age-matched controls (p = 0.010) but progress at the same learning pace across trials (group-by-trial interaction p = 0.354), independent of age and full-scale IQ.",
   "source_quote": "In the verbal task, a quadratic model best fitted our data. When using age as a covariate, a significant group effect was observed (p = 0.010), with lower performance for the 22q11DS group, but no interaction effect with learning trials (p = 0.354), indicating that both groups progressed at the same pace trial after trial (Figure 2A).",
-  "notes": "Mixed-model quadratic regression in 74 individuals with 22q11.2DS and 56 typically developing controls (aged 8-25 years). Results remained unchanged when full-scale IQ was entered as a covariate. Between-group comparisons of verbal learning score (3.85 vs 4.61, p=0.032) and trials to 80% criterion (3.82 vs 3.30, p=0.032) did not survive Benjamini-Hochberg correction."
+  "notes": "Mixed-model quadratic regression in 74 individuals with 22q11.2DS and 56 typically developing controls (aged 8-25 years). Results remained unchanged when full-scale IQ was entered as a covariate. Between-group comparisons of verbal learning score (3.85 vs 4.61, p=0.032) and trials to 80% criterion (3.82 vs 3.30, p=0.032) did not survive Benjamini-Hochberg correction. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent; ARAX TRAPI v1.4/v1.5 HTTP 404). Context: NCBITaxon:9606 (Homo sapiens); adapted RAVLT parallel verbal/non-verbal assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): mixed measured verbal learning task trajectory (lower overall recall performance p=0.010, null group-by-trial learning pace interaction p=0.354). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002354 (Memory impairment)."
 }

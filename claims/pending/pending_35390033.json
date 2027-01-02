@@ -11,7 +11,18 @@
   "source_date": "2021-06-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002354",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -24,12 +35,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +61,5 @@
   "pending_id": "35390033",
   "claim_text": "During 30-minute delayed non-verbal free recall, individuals with 22q11.2 deletion syndrome commit significantly higher error rates than controls overall (mean 3.14 vs 1.33, p < 0.001, Cohen's d = 0.89), including significantly more object errors (1.05 vs 0.50, p < 0.001) and other errors (0.83 vs 0.20, p < 0.001).",
   "source_quote": "As shown in Table 2, significantly higher errors rates were consistently observed in 22q11DS compared to controls. More specifically, a significant difference was observed for object errors and other errors.",
-  "notes": "Table 2 (age regressed out; surviving B-H correction): retention total errors 3.14 vs 1.33 (t=-5.398, p<0.001, d=0.89), object errors 1.05 vs 0.50 (U=2819, z=-3.481, p<0.001, r=0.30), other errors 0.83 vs 0.20 (U=2742, z=-3.754, p<0.001, r=0.33). Note paper internal discrepancy: Results text states space errors did not differ significantly, whereas Table 2 lists retention space errors as p=0.003 (B-H adjusted p=0.018, r=0.26) and Discussion notes higher errors of all types. Quote preserves paper spelling 'errors rates'."
+  "notes": "Table 2 (age regressed out; surviving B-H correction): retention total errors 3.14 vs 1.33 (t=-5.398, p<0.001, d=0.89), object errors 1.05 vs 0.50 (U=2819, z=-3.481, p<0.001, r=0.30), other errors 0.83 vs 0.20 (U=2742, z=-3.754, p<0.001, r=0.33). Note paper internal discrepancy: Results text states space errors did not differ significantly, whereas Table 2 lists retention space errors as p=0.003 (B-H adjusted p=0.018, r=0.26) and Discussion notes higher errors of all types. Quote preserves paper spelling 'errors rates'. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent; ARAX TRAPI v1.4/v1.5 HTTP 404). Context: NCBITaxon:9606 (Homo sapiens); adapted RAVLT parallel verbal/non-verbal assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): measured task error-subtype rates during 30-min delayed non-verbal free recall (total, object, and other errors). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002354 (Memory impairment)."
 }

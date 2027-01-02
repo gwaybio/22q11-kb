@@ -11,25 +11,48 @@
   "source_date": "2021-06-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002354",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Geneva 22q11DS longitudinal cohort; overlaps with Maeder et al. 2019 (PMID:31460828) with 54 additional participants (33 with 22q11.2DS)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Memory impairment",
+    "object_id": "HP:0002354",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +68,5 @@
   "pending_id": "0da4b7d4",
   "claim_text": "On a multi-trial non-verbal learning task using abstract geometric signs, individuals with 22q11.2 deletion syndrome exhibit weaker initial performance (group effect p < 0.001) and a significantly slower rate of improvement across trials than typically developing controls (group-by-trial interaction p < 0.001), independent of age and full-scale IQ.",
   "source_quote": "When using age as a covariate, there was a significant effect of group (p < 0.001), as well as a significant interaction with learning trials (p < 0.001). Visual exploration of the data indicated that the 22q11DS group had weaker learning performance from the start and did not improve as fast as the control group during the different trials (Figure 2B).",
-  "notes": "Mixed-model quadratic regression in 77 individuals with 22q11.2DS and 54 controls (aged 8-25 years); unchanged with full-scale IQ as covariate. Consistent with Table 2 (surviving B-H correction): lower non-verbal learning score (mean 2.47 vs 4.22, t=7.150, p<0.001, d=1.33) and more trials to 80% criterion (4.90 vs 3.61, U=2407, z=-5.408, p<0.001, r=0.47)."
+  "notes": "Mixed-model quadratic regression in 77 individuals with 22q11.2DS and 54 controls (aged 8-25 years); unchanged with full-scale IQ as covariate. Consistent with Table 2 (surviving B-H correction): lower non-verbal learning score (mean 2.47 vs 4.22, t=7.150, p<0.001, d=1.33) and more trials to 80% criterion (4.90 vs 3.61, U=2407, z=-5.408, p<0.001, r=0.47). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent; ARAX TRAPI v1.4/v1.5 HTTP 404). Context: NCBITaxon:9606 (Homo sapiens); adapted RAVLT parallel verbal/non-verbal assay left ungrounded. Triple: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002354 (Memory impairment), positive."
 }

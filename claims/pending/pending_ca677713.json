@@ -11,7 +11,18 @@
   "source_date": "2021-06-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002354",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -24,12 +35,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +61,5 @@
   "pending_id": "ca677713",
   "claim_text": "After a 30-minute delay, free recall retention percentage corrected for initial learning does not differ significantly between individuals with 22q11.2 deletion syndrome and controls in either the verbal modality (86.40% vs 85.29%, p = 0.645) or the non-verbal modality (94.14% vs 95.71%, p = 0.517).",
   "source_quote": "Memory retention was compared between groups and modalities using the percentage of information remembered after a delay of 30 min. We found no significant difference between groups in the verbal modality, nor the non-verbal modality (Table 2).",
-  "notes": "Negative finding. Percentage of retention = (correct items freely recalled after 30 min) / (maximum correct items recalled at any learning trial). Verbal: 86.40% vs 85.29% (t=-0.461, p=0.645, d=0.08). Non-verbal: 94.14% vs 95.71% (U=3703, z=0.648, p=0.517, r=0.06)."
+  "notes": "Negative finding. Percentage of retention = (correct items freely recalled after 30 min) / (maximum correct items recalled at any learning trial). Verbal: 86.40% vs 85.29% (t=-0.461, p=0.645, d=0.08). Non-verbal: 94.14% vs 95.71% (U=3703, z=0.648, p=0.517, r=0.06). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent; ARAX TRAPI v1.4/v1.5 HTTP 404). Context: NCBITaxon:9606 (Homo sapiens); adapted RAVLT parallel verbal/non-verbal assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding for 30-min delayed free recall retention percentage corrected for initial learning. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002354 (Memory impairment)."
 }
