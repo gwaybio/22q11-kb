@@ -13,12 +13,35 @@
   "source_date": "2024-06-25",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Main effect of diagnostic group for MRD1: F(2,284)=29.82, p=1.75e-12; measurements adjusted for age, sex, and race and averaged across left and right sides.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0045025",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005485",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Main effect of diagnostic group for MRD1: F(2,284)=29.82, p=1.75e-12; measurements adjusted for age, sex, and race and averaged across left and right sides. Grounded 2027-01-02 via SRI Name Resolver and SRI Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Shorter palpebral MRD1 maps to HP:0045025 (Narrow palpebral fissure). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0045025 (Narrow palpebral fissure), MONDO:0005485 (psychotic disorder), UBERON:0000970 (eye), NCBITaxon:9606 (Homo sapiens).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Narrow palpebral fissure",
+    "object_id": "HP:0045025",
+    "result_polarity": "positive"
+  },
   "source_quote": "Marginal reflex distance 1 in 22q11DS was shorter as compared to PS (pFDR=0.003) and TD (pFDR<0.001); PS had shorter marginal reflex distance 1 than TD (pFDR=0.003).",
   "bel_notation": null,
   "curation_history": [
@@ -26,18 +49,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "eye",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000970",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
