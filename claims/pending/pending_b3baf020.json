@@ -12,12 +12,35 @@
   "source_year": 1999,
   "source_date": "1999-08-31",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Fig. 5; GenBank AF170708 (human TBX3) and AF173940 (Xenopus ET); paper contains typo TBX2and in Fig. 5 legend.",
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q9PUM1",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O15119",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q13207",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Fig. 5; GenBank AF170708 (human TBX3) and AF173940 (Xenopus ET); paper contains typo TBX2and in Fig. 5 legend. [Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground), UniProtKB REST API (AF173940 -> UniProtKB:Q9PUM1 / NCBIGene:373612 tbx3.L), EBI OLS4 (GO/OBI), and Cellosaurus; RTX-KG2 TRAPI endpoint returned HTTP 404. Triple: UniProtKB:Q9PUM1 (Xenopus ET / tbx3.L, normalizes to NCBIGene:373612) HOMOLOGOUS_TO UniProtKB:O15119 (human TBX3, normalizes to NCBIGene:6926); human TBX2 (UniProtKB:Q13207 / NCBIGene:6909) included in related_nodes.]",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Xenopus ET (tbx3.L)",
+    "subject_id": "UniProtKB:Q9PUM1",
+    "predicate": "HOMOLOGOUS_TO",
+    "object": "TBX3",
+    "object_id": "UniProtKB:O15119",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "source_quote": "The identity of residues is \u224880% between ET and human TBX3, 58% between ET and TBX2, and 60% between human TBX2and TBX3.",
   "bel_notation": null,
@@ -26,6 +49,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",

@@ -12,12 +12,30 @@
   "source_year": 1999,
   "source_date": "1999-08-31",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Fig. 7; similar results obtained across four independent experiments at embryonic stages 20-30.",
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q9PUM1",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006366",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Fig. 7; similar results obtained across four independent experiments at embryonic stages 20-30. [Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground), UniProtKB REST API (AF173940 -> UniProtKB:Q9PUM1 / NCBIGene:373612 tbx3.L), EBI OLS4 (GO/OBI), and Cellosaurus; RTX-KG2 TRAPI endpoint returned HTTP 404. Triple: UniProtKB:Q9PUM1 (tbx3.L, normalizes to NCBIGene:373612) INHIBITS GO:0006366; organism_id NCBITaxon:8355 (Xenopus laevis).]",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Xenopus ET (tbx3.L)",
+    "subject_id": "UniProtKB:Q9PUM1",
+    "predicate": "INHIBITS",
+    "object": "transcription by RNA polymerase II",
+    "object_id": "GO:0006366",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "source_quote": "Full-length ET and ET(558\u2013647) completely repressed transcription of the luciferase gene (Fig. 7 ). Strong reduction of luciferase expression was also observed in embryos injected with mRNA coding for ET(1\u201385) and ET(558\u2013593), indicating that both of these small fragments can function as repressors in Xenopus embryos.",
   "bel_notation": null,
@@ -26,6 +44,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +56,7 @@
   "organism": "Xenopus",
   "cell_line": null,
   "construct": "Gal4-ET; Gal4-ET(558-647); Gal4-ET(1-85); Gal4-ET(558-593)",
-  "assay": "embryo microinjection luciferase reporter assay"
+  "assay": "embryo microinjection luciferase reporter assay",
+  "organism_id": "NCBITaxon:8355",
+  "assay_id": "OBI:0002082"
 }

@@ -12,12 +12,30 @@
   "source_year": 1999,
   "source_date": "1999-08-31",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Capped at strength 2 because data are not shown; split from HeLa context; organism left null as paper names only COS-7 cells.",
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q9PUM1",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006366",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Capped at strength 2 because data are not shown; split from HeLa context; organism left null as paper names only COS-7 cells. [Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground), UniProtKB REST API (AF173940 -> UniProtKB:Q9PUM1 / NCBIGene:373612 tbx3.L), EBI OLS4 (GO/OBI), and Cellosaurus; RTX-KG2 TRAPI endpoint returned HTTP 404. Triple: UniProtKB:Q9PUM1 (tbx3.L, normalizes to NCBIGene:373612) INHIBITS GO:0006366; organism_id left null per organism:null.]",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Xenopus ET (tbx3.L)",
+    "subject_id": "UniProtKB:Q9PUM1",
+    "predicate": "INHIBITS",
+    "object": "transcription by RNA polymerase II",
+    "object_id": "GO:0006366",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "source_quote": "To test whether repression of transcription by ET is cell type-specific, cotransfection experiments were carried out with HeLa and COS-7 cells, and results similar to those obtained from the 293T cells were observed (data not shown).",
   "bel_notation": null,
@@ -26,6 +44,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +56,7 @@
   "organism": null,
   "cell_line": "COS-7",
   "construct": "Gal4-ET",
-  "assay": "luciferase reporter assay"
+  "assay": "luciferase reporter assay",
+  "cell_line_id": "CVCL_0224",
+  "assay_id": "OBI:0002082"
 }
