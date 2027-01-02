@@ -8,7 +8,14 @@
   "source_date": "2022-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +26,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -27,7 +39,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +55,5 @@
   "pending_id": "ec3f1551",
   "claim_text": "In qualitative interviews of 10 parents of 9 children with 22q11.2 deletion syndrome, nearly every parent reported prior interactions with a health professional who lacked knowledge about 22q11.2DS, which eroded parental trust in the clinician and in their ability to provide tailored support to the child.",
   "source_quote": "Nearly every parent had previously interacted with a health professional that “had no clue about 22q,” which eroded parents’ trust in the health professional and their ability to provide tailored, relevant support to their child.",
-  "notes": "Results (Box 1 — Recommendations from parents for desired support: Someone with expertise). Evidence strength 2 (small qualitative study, n = 10 parents)."
+  "notes": "Results (Box 1 — Recommendations from parents for desired support: Someone with expertise). Evidence strength 2 (small qualitative study, n = 10 parents). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome); context: NCBITaxon:9606 (Homo sapiens); qualitative interview assay left ungrounded. Claim-only (semantic_triple: null) per DESIGN.md A7 (qualitative healthcare experience / clinician knowledge gap observation; no edge_constraints.yaml predicate applies); RTX-KG2 triple check N/A."
 }
