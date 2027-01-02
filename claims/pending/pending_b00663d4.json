@@ -9,7 +9,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0035825",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "b00663d4",
@@ -28,7 +44,8 @@
   "evidence_type": "ECO:0007672",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "BAC clone multiple sequence alignment and binomial enrichment analysis",
   "source_quote": "To address this more quantitatively, we applied a statistical approach to compute the enrichment of SPSs along the LCR22s and confirmed that SPSs were indeed most significantly enriched in the BCRP locus ( Figure 3B ). Inclusion of variants from the 1000 Genomes Project in this analysis yielded the same result ( Supplementary Material, Fig. S2B ). Notably, the enrichment of SPSs at the BCRP locus is unlikely due to higher mutation rates or ancestral polymorphisms, since no PSVs were found in the region.",
-  "notes": "Multiple sequence alignment of 28 BAC clones across LCR22A/D (367 SPSs excluding simple repeats; 100 PSVs in non-repeat regions; 10-kb sliding window binomial model; confirmed with 1000 Genomes Project variants). Supports frequent historic inter-LCR22 gene conversion and a putative recombination hotspot in the BCRP block."
+  "notes": "Multiple sequence alignment of 28 BAC clones across LCR22A/D (367 SPSs excluding simple repeats; 100 PSVs in non-repeat regions; 10-kb sliding window binomial model; confirmed with 1000 Genomes Project variants). Supports frequent historic inter-LCR22 gene conversion and a putative recombination hotspot in the BCRP block. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome, 22q11.2 locus anchor), GO:0035825 (homologous recombination), NCBITaxon:9606 (Homo sapiens); generic BCRP pseudogene interval across LCR22A/D left ungrounded as a multi-locus repeat block; assay_id left null (composite assay). Claim-only (semantic_triple: null per DESIGN.md A7): PSV/SPS spatial distribution and enrichment across LCR22A/LCR22D direct repeats (RTX-KG2 check N/A)."
 }

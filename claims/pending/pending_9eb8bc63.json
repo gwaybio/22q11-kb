@@ -9,7 +9,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:642643",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "EFO:0004798",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "9eb8bc63",
@@ -28,7 +49,8 @@
   "evidence_type": "ECO:0007672",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "BAC clone Sanger sequencing and Ensembl build 73 gene annotation intersection",
   "source_quote": "Intersecting these CNVs with gene annotations, we found that three CNVs spanned exon/intron boundaries ( Table 2 ) and thus would disrupt the intron-exon structures of two predicted genes or transcripts (ENSG00000182824 and ENSG00000182356).",
-  "notes": "Ensembl gene annotation build 73."
+  "notes": "Ensembl gene annotation build 73. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and HGNC/Ensembl REST API: MONDO:0018923 (22q11.2 deletion syndrome, 22q11.2 locus anchor), NCBIGene:642643 (FAM230E, HGNC:52450, ENSG00000182824), EFO:0004798 (copy number variation), NCBITaxon:9606 (Homo sapiens); ENSG00000182356 (Ensembl build 73) is retired with no current Ensembl/HGNC/NCBIGene ID and left ungrounded; assay_id left null (composite assay). Claim-only (semantic_triple: null per DESIGN.md A7): structural CNV exon-intron boundary overlap with predicted transcripts in BAC clones (RTX-KG2 check N/A)."
 }

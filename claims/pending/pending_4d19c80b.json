@@ -9,7 +9,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +25,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "4d19c80b",
@@ -28,7 +39,8 @@
   "evidence_type": "ECO:0000181",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "BAC clone Sanger sequencing and pairwise sequence alignment",
   "source_quote": "Overall, we identified an average of 6.2 SNVs per kb in the 160 kb direct repeat region, which was consistent with a previous analysis of 10 BAC clones ( 9 ), indicating that there is extensive single nucleotide variation in the two LCR22s as compared to the genome wide average.",
-  "notes": "De novo Sanger sequencing of 13 new BAC clones combined with 15 previously available GenBank BAC clones (7 haplotypes, 14 paralogs) aligned to hg19 (LCR22A chr22:18,712,538-18,878,770; LCR22D chr22:21,515,447-21,679,525)."
+  "notes": "De novo Sanger sequencing of 13 new BAC clones combined with 15 previously available GenBank BAC clones (7 haplotypes, 14 paralogs) aligned to hg19 (LCR22A chr22:18,712,538-18,878,770; LCR22D chr22:21,515,447-21,679,525). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome, 22q11.2 locus anchor), NCBITaxon:9606 (Homo sapiens); assay_id left null (composite Sanger sequencing and pairwise alignment). Claim-only (semantic_triple: null per DESIGN.md A7): descriptive SNV density across LCR22A/LCR22D BAC clones has no matching edge_constraints.yaml predicate (RTX-KG2 check N/A)."
 }
