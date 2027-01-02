@@ -902,3 +902,4 @@
 | Blagowidow 2026 | 43095560 | 0 | 2027-01-01 | 0 primary claims (perspective; 7 secondary leads: af837c7e, d252415e, 7e854f93, 4480ee0b, 8371cfc2, d8165faf, fc4b316f) |
 | Berndt 2026 | 43073264 | 5 | 2027-01-01 | 4f5f804f, d0f7af71, 586633f0, 1a97e3e2, 39499e10 |
 | Boyarchuk 2026 | 43041330 | 17 | 2027-01-01 | 538d5137, 19cda5c6, 74e2fe4a, d05b1775, b9bba459, 7fe2fffb, 7162c52a, 52fee022, 8a5a836c, d9d4ad70, 4e5c9456, 5aa31906, aa9ae277, 772703cc, 7c69a69e, cc3e1cad, 6e7f77c0 |
+| Delavari 2026 | 43009478 | 6 | 2027-01-01 | aab0bd97, ef3f3cbd, e2588d5d, 575c52dc, d6f98ce7, 464d1dd7 |
