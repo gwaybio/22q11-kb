@@ -11,18 +11,34 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0200136",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011469",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "oropharynx",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001729",
   "genotype": "22q11.2-deletion syndrome",
   "genotype_id": null,
   "construct": null,
@@ -34,6 +50,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "e0715907",
@@ -43,5 +64,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Oral residue was seen in 30% (N = 12) and 28% (N = 11) had pharyngonasal reflux.",
-  "notes": "Single-institution retrospective case series (n = 40 children <18 years with 22q11.2DS referred for VFSS). Note: Abstract and Table 2 report oral residue in 12/40 (30%), whereas Table 4 prints oral residue counts of 14 (<2 yr) and 14 (>=2 yr), an internal reporting discrepancy in the original publication."
+  "notes": "Single-institution retrospective case series (n = 40 children <18 years with 22q11.2DS referred for VFSS). Note: Abstract and Table 2 report oral residue in 12/40 (30%), whereas Table 4 prints oral residue counts of 14 (<2 yr) and 14 (>=2 yr), an internal reporting discrepancy in the original publication. Grounded 2027-01-02 via SRI Name Resolver and SRI Node Normalizer (MONDO:0018923 22q11.2 deletion syndrome; HP:0200136 Oral-pharyngeal dysphagia; HP:0011469 Nasal regurgitation for pharyngonasal reflux; UBERON:0001729 oropharynx; NCBITaxon:9606 Homo sapiens); RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-object VFSS findings summary."
 }
