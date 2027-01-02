@@ -14,12 +14,38 @@
   "knowledge_level": "statistical_association",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012433",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -36,6 +62,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "ff4b1d3c",
@@ -43,5 +74,5 @@
   "claim_text": "In a combined cohort of patients with psychosis with or without 22q11.2 deletion syndrome (DEL-SCZ and SCZ, n=82), overall negative symptom severity (BNSS total score) significantly and negatively predicts SLoF Interpersonal Relationships functioning (beta = -0.355, p = 0.003) independently of positive symptoms, general psychopathology, MCCB neurocognition, and genetic group.",
   "assay": "Brief Negative Symptom Scale (BNSS); Positive and Negative Syndrome Scale (PANSS); MATRICS Consensus Cognitive Battery (MCCB); Specific Levels of Functioning (SLoF) scale",
   "source_quote": "This model, employing as predictors the BNSS total score, the PANSS positive symptom, the PANSS general psychopathology and the MCCB composite score, the group consisting of two levels as covariate, and the SLoF Interpersonal Relationships subscale as the dependent variable, resulted to be significant (adjusted R 2 = 0.291; F 5,76 = 5.99, p < 0.001). As shown by beta standardized coefficients, the BNSS total score predictor had a significant impact on the Interpersonal Relationships variable (beta = −0.355; p = 0.003) (Figure 1). The beta coefficients of the other variables were not significant.",
-  "notes": "Simultaneous linear regression across DEL-SCZ + SCZ (N=82): adjusted R^2=0.291, F(5,76)=5.99, p<0.001; BNSS total score beta=-0.355, p=0.003 (abstract reports beta=-0.343, p=0.004). PANSS positive, PANSS general psychopathology, MCCB composite score, and group covariate were not significant."
+  "notes": "Simultaneous linear regression across DEL-SCZ + SCZ (N=82): adjusted R^2=0.291, F(5,76)=5.99, p<0.001; BNSS total score beta=-0.355, p=0.003 (abstract reports beta=-0.343, p=0.004). PANSS positive, PANSS general psychopathology, MCCB composite score, and group covariate were not significant. Grounded 2027-01-02 via SRI Name Resolver and SRI Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multivariate linear regression predictor of a measured clinical functioning outcome. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), HP:0000709 (Psychosis), HP:0012433 (Abnormal social behavior), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens)."
 }
