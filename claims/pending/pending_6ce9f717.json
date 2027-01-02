@@ -8,7 +8,23 @@
   "source_date": "2008-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +35,22 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +64,5 @@
   "knowledge_level": "observation",
   "claim_text": "In a cohort of 311 unrelated Dutch patients with DSM-IV schizophrenia (230 male, 81 female; mean age 41 years, mean age of onset 22 years) screened by multiplex ligation-dependent probe amplification (MLPA), no 22q11.2 deletions (0/311; 0%) were detected.",
   "source_quote": "In summary, in the current study no 22q11.2 deletions were detected in a sample of 311 Dutch patients with schizophrenia, in which 146 patients met the criteria for the deficit syndrome.",
-  "notes": "Materials and methods, Results, Table 1, and Discussion. Patients with congenital malformations were not recruited preferentially; two FISH-proven 22q11.2 deletion positive controls (LCRA-LCRD and LCRA-LCRB) were detected in every MLPA run."
+  "notes": "Materials and methods, Results, Table 1, and Discussion. Patients with congenital malformations were not recruited preferentially; two FISH-proven 22q11.2 deletion positive controls (LCRA-LCRD and LCRA-LCRB) were detected in every MLPA run. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), HP:0100753 (Schizophrenia; normalizes to MONDO:0005090, retained as Phenotype per 22q11-kb convention); context NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); assay_id left null (no OBI term for MLPA). Claim-only (semantic_triple: null per DESIGN.md A7): null cohort screening prevalence observation (0/311). RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }

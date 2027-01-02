@@ -8,7 +8,23 @@
   "source_date": "2008-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0957430",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +35,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "knowledge_level": "statistical_association",
   "claim_text": "In a pooled sample of 82 patients with childhood-onset schizophrenia (age of onset <13 years, combining Ivanov et al. 2003 and Sporn et al. 2004), four 22q11.2 deletions were identified, corresponding to a prevalence of 4.9% (95% CI: 1.9%-11.9%).",
   "source_quote": "In a total of 82 childhood onset schizophrenia patients (combining the results of Ivanov et al. (2003) and Sporn et al. (2004), four 22q11.2 deletions were identified (4.9%, 95% confidence interval: 1.9%–11.9%).",
-  "notes": "Results and Table 1. Combines Ivanov et al. 2003 (0/7 childhood-onset, age 7-12 years) and Sporn et al. 2004 (4/75 childhood-onset; Usiskin et al. 1999 n=47 excluded as overlapping with Sporn et al. 2004). Both studies excluded premorbid IQ <70."
+  "notes": "Results and Table 1. Combines Ivanov et al. 2003 (0/7 childhood-onset, age 7-12 years) and Sporn et al. 2004 (4/75 childhood-onset; Usiskin et al. 1999 n=47 excluded as overlapping with Sporn et al. 2004). Both studies excluded premorbid IQ <70. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0957430 (childhood-onset schizophrenia), HP:0100753 (Schizophrenia; retained as Phenotype per 22q11-kb convention); context NCBITaxon:9606 (Homo sapiens); assay_id left null (composite pooled assays). Claim-only (semantic_triple: null per DESIGN.md A7): pooled subgroup prevalence estimate in childhood-onset schizophrenia (4.9%, 4/82; no childhood-onset HPO term for HAS_PHENOTYPE). RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }
