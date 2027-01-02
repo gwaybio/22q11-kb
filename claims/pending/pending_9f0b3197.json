@@ -13,7 +13,23 @@
   "source_date": "1997-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002025",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002019",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,23 +41,28 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "anus",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001245",
   "genotype": "22q11 deletion (FISH-confirmed, Oncor N25 probe)",
   "genotype_id": null,
   "construct": null,
   "assay": "clinical evaluation and FISH with Oncor N25 probe",
-  "assay_id": null,
+  "assay_id": "OBI:0003094",
   "variant": null,
-  "notes": "Case 1: male born at 38 weeks with normal prenatal amniocyte karyotype; later diagnosed clinically with VCFS at 4 years and confirmed by Oncor N25 FISH. Also had neonatal hypotonia, feeding difficulties, and gastro-oesophageal reflux."
+  "notes": "Case 1: male born at 38 weeks with normal prenatal amniocyte karyotype; later diagnosed clinically with VCFS at 4 years and confirmed by Oncor N25 FISH. Also had neonatal hypotonia, feeding difficulties, and gastro-oesophageal reflux. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer + JAX HPO API (22q11.2DS=MONDO:0018923, Anal stenosis=HP:0002025, Constipation=HP:0002019, human=NCBITaxon:9606, anus=UBERON:0001245, FISH=OBI:0003094); claim-only (clinical outcome of surgical anoplasty)."
 }

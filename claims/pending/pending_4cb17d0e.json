@@ -13,11 +13,39 @@
   "source_date": "1997-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0003298",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001263",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002474",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Spina bifida occulta",
+    "object_id": "HP:0003298",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "He had significant global developmental and expressive speech delay with a normal hearing assessment. A skeletal survey showed spina bifida occulta.",
   "curation_history": [
@@ -25,23 +53,28 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "spine",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001130",
   "genotype": "22q11 deletion (FISH-confirmed, Oncor N25 probe)",
   "genotype_id": null,
   "construct": null,
   "assay": "skeletal survey, hearing assessment, and FISH with Oncor N25 probe",
-  "assay_id": null,
+  "assay_id": "OBI:0003094",
   "variant": null,
-  "notes": "Case 1 also exhibited micrognathia, almond shaped palpebral fissures, deficient alae nasi, broad nasal bridge, prominent dysplastic ears, short hypotonic palate with single uvula, normal cardiovascular examination, and height on 3rd centile."
+  "notes": "Case 1 also exhibited micrognathia, almond shaped palpebral fissures, deficient alae nasi, broad nasal bridge, prominent dysplastic ears, short hypotonic palate with single uvula, normal cardiovascular examination, and height on 3rd centile. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer + JAX HPO API (22q11.2DS=MONDO:0018923, Spina bifida occulta=HP:0003298, Global developmental delay=HP:0001263, Expressive language delay=HP:0002474, human=NCBITaxon:9606, vertebral column=UBERON:0001130, FISH=OBI:0003094)."
 }
