@@ -15,7 +15,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -28,8 +39,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "source_quote": "The results showed that the schizophrenia-associated rare TREs were located significantly closer to splice sites (median: 3458 bp, IQR: 28579 bp) compared to all other non-expanded tandem repeats detected in 22q-SCZ (median: 34188 bp, IQR: 159215 bp; Fig. 2A; Wilcoxon’s sum test, p = 7.9 × 10-10). Also, genes affected by rare TREs in 22q-SCZ are more mutationally constrained compared to all other genes in the genome, measured using the gnomAD loss-of-function observed/expected upper bound fraction (LOEUF) score (Fig. 2B; Wilcoxon’s rank sum test, p = 1.7 × 10-3).",
-  "notes": "Combined European 22q11.2DS cohort (n=438; Fig. 2A-B). Three rare TREs affecting >1 gene were excluded from the LOEUF comparison (n=70 non-overlapping genes). GeneBayes s_het showed the same direction without statistical significance (p=0.13); affected genes also had longer CDS (p=7.5e-9) and higher expected LoF counts (p=1.7e-9)."
+  "notes": "Combined European 22q11.2DS cohort (n=438; Fig. 2A-B). Three rare TREs affecting >1 gene were excluded from the LOEUF comparison (n=70 non-overlapping genes). GeneBayes s_het showed the same direction without statistical significance (p=0.13); affected genes also had longer CDS (p=7.5e-9) and higher expected LoF counts (p=1.7e-9). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer and OLS4 (MONDO, HP, UBERON, OBI, GO, NCBIGene, NCBITaxon). Claim-only (semantic_triple: null): genomic splice-site proximity and gnomAD LOEUF constraint across TRE-affected genes.",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0002117"
 }

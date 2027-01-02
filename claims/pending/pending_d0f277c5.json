@@ -15,7 +15,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2332",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0050808",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -28,8 +49,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "source_quote": "The results showed that the genes affected by rare genic TREs in 22q-SCZ are enriched with FMRP targets [62] (Fisher’s exact test, OR = 4.65, p = 1.9 × 10-5, Benjamini-Hochberg FDR = 3.9 × 10-4), with trends also for a 106-gene set from schizophrenia genome-wide association studies (GWAS; Fig. 4A; Fisher’s exact test, OR = 7.72, p = 8.2 × 10-3, Benjamini-Hochberg FDR = 0.055), genes responsible for synapse organization (Fisher’s exact test, OR = 3.77, p = 7.2 × 10-3, Benjamini-Hochberg FDR = 0.055), and loss-of-function intolerant genes (Fisher’s exact test, OR = 1.94, p = 0.013, Benjamini-Hochberg FDR = 0.064).",
-  "notes": "Fisher's exact test across 20 curated gene sets (18 neurodevelopmental/synaptic + 2 MGI negative controls; Fig. 4A, Supp. Tables S7-S9)."
+  "notes": "Fisher's exact test across 20 curated gene sets (18 neurodevelopmental/synaptic + 2 MGI negative controls; Fig. 4A, Supp. Tables S7-S9). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer and OLS4 (MONDO, HP, UBERON, OBI, GO, NCBIGene, NCBITaxon). Claim-only (semantic_triple: null): gene-set overrepresentation across 73 TRE-affected genes (FMRP/FMR1 targets, schizophrenia GWAS genes, SynGO synapse organization GO:0050808, LoF-intolerant genes).",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0002117"
 }

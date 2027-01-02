@@ -15,7 +15,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -28,8 +39,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "source_quote": "PRS and rare genic TREs, respectively, account for 6.2% and 6.4% of the liability for schizophrenia in the trio cohort, and for 10.2% and 9.1% of the liability for schizophrenia in the singleton cohort (Table 1). The same model, explaining variance for genetic risk factors while accounting for multiple base covariates, provided estimates of 15.4% and 13.0% for the global contribution to schizophrenia risk of all genetic modifier variant types assessed, respectively, in the trio and singleton cohorts (Table 1).",
-  "notes": "Delta-R2 on the liability scale comparing models with modifier variant burdens against base covariate models (Table 1) across trio (n=88) and singleton (n=350) cohorts."
+  "notes": "Delta-R2 on the liability scale comparing models with modifier variant burdens against base covariate models (Table 1) across trio (n=88) and singleton (n=350) cohorts. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer and OLS4 (MONDO, HP, UBERON, OBI, GO, NCBIGene, NCBITaxon). Claim-only (semantic_triple: null): liability-scale variance explained (delta-R2) across PRS and modifier variant classes.",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0002117"
 }
