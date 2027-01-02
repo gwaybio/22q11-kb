@@ -8,7 +8,23 @@
   "source_date": "2005-01-26",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100851",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,23 +35,28 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "brain",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000955",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "Event-related 1.5T fMRI with passive viewing of International Affective Picture System (IAPS) visual stimuli and fluorescence-polarization COMT val158met SNP genotyping",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "claim_type": "genetic_association",
   "evidence_strength": 2,
@@ -43,5 +64,5 @@
   "pending_id": "c298fa3d",
   "claim_text": "In 35 healthy adults passively viewing pleasant versus neutral IAPS visual stimuli during event-related 1.5T fMRI, COMT val158met genotype shows no significant positive (p > 0.2, FDR-corrected) or negative (p = 1, FDR-corrected) correlation with BOLD brain activation within the emotion-activated volume of interest (4247 voxels), including after controlling for sex.",
   "source_quote": "No significant positive ( p > 0.2; corrected) or negative ( p = 1; corrected) correlations between COMT genotype and brain activity elicited by pleasant stimuli were found inside the predefined VOI. Also, when gender was controlled for, no significant association between COMT genotype and brain activity was found.",
-  "notes": "Predefined VOI comprised 4247 voxels (3x3x3 mm) showing main effect of emotional vs neutral stimuli (F-contrast p < 0.01, cluster >= 10 voxels). Single small healthy cohort (n = 35)."
+  "notes": "Predefined VOI comprised 4247 voxels (3x3x3 mm) showing main effect of emotional vs neutral stimuli (F-contrast p < 0.01, cluster >= 10 voxels). Single small healthy cohort (n = 35). Grounding (2027-01-01): SRI Name Resolver/Node Normalizer & EBI OLS4 (NCBIGene:1312=COMT, NCBITaxon:9606=Homo sapiens); claim-only (semantic_triple: null, DESIGN.md A7) as quantitative fMRI BOLD activation or null statistical association in healthy adults; RTX-KG2 edge check N/A for claim-only."
 }

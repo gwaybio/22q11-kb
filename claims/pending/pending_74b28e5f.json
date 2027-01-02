@@ -8,7 +8,28 @@
   "source_date": "2005-01-26",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000716",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100851",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +40,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +69,5 @@
   "pending_id": "74b28e5f",
   "claim_text": "In 35 healthy Caucasian adults (9 met/met, 16 val/met, 10 val/val), COMT val158met genotype is not significantly associated with subjective valence or arousal ratings of unpleasant, neutral, or pleasant IAPS visual stimuli (p > 0.18) or with baseline anxiety, depression, or harm avoidance scale scores (all p > 0.35).",
   "source_quote": "All scores of the rating scales were in the normal range and not significantly associated with COMT genotype. Subjective ratings of valence and arousal induced by the visual stimuli (unpleasant, neutral, and pleasant) showed that subjects experienced the positive pictures as arousing and affectively pleasant, whereas they rated the negative pictures as equally arousing ( p = 0.19) but unpleasant ( Table 2 ). Valence and arousal were not significantly correlated with COMT genotype ( p > 0.18).",
-  "notes": "Table 1 and Table 2; n = 35 right-handed healthy Caucasian volunteers (9 women, 26 men; age 40.6 +/- 7.6 years; 9 met/met, 16 val/met, 10 val/val). STAI state p=0.818, STAI trait p=0.547, SCL-90-R anxiety p=0.407, TCI harm avoidance p=0.967, CES-D p=0.837, HAMD p=0.356. Single small cohort."
+  "notes": "Table 1 and Table 2; n = 35 right-handed healthy Caucasian volunteers (9 women, 26 men; age 40.6 +/- 7.6 years; 9 met/met, 16 val/met, 10 val/val). STAI state p=0.818, STAI trait p=0.547, SCL-90-R anxiety p=0.407, TCI harm avoidance p=0.967, CES-D p=0.837, HAMD p=0.356. Single small cohort. Grounding (2027-01-01): SRI Name Resolver/Node Normalizer & EBI OLS4 (NCBIGene:1312=COMT, NCBITaxon:9606=Homo sapiens); claim-only (semantic_triple: null, DESIGN.md A7) as quantitative fMRI BOLD activation or null statistical association in healthy adults; RTX-KG2 edge check N/A for claim-only."
 }
