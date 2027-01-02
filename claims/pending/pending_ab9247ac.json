@@ -8,7 +8,28 @@
   "source_date": "2020-11-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001065",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0005404",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +41,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "ab9247ac",
@@ -29,10 +55,14 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "LgDel+/-",
+  "genotype_id": "MGI:3702642",
   "tissue": "E11.5 trigeminal nerve (CN V) mandibular branch (Ba1B)",
+  "tissue_id": "UBERON:0000375",
   "cell_type": "trigeminal motor neuron",
+  "cell_type_id": "CL:4023171",
   "assay": "ex vivo fluorophore-conjugated biocytin single-axon retrograde tracing and 3D confocal reconstruction",
   "source_quote": "In contrast, scored phenotypes were significantly more frequent in LgDel+/− motor (n = 41) versus WT motor (n = 26) axons (P = 0.0083; Fig. 5I, left), whereas tortuosity, though somewhat elevated in LgDel+/− motor axons, did not differ significantly for between the two genotypes (P = 0.08; Fig. 5I, right).",
-  "notes": "Subgroup analysis of CN V motor axons (n = 41 LgDel+/- vs 26 WT). Note minor source wording 'for between' retained verbatim in source_quote."
+  "notes": "Subgroup analysis of CN V motor axons (n = 41 LgDel+/- vs 26 WT). Note minor source wording 'for between' retained verbatim in source_quote. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome), MGI:3702642 (Del(16Dgcr2-Hira)1Rak, LgDel), MP:0001065 (abnormal trigeminal nerve morphology), MP:0005404 (abnormal axon morphology); context NCBITaxon:10090 (Mus musculus), MGI:3702642, UBERON:0000375 (mandibular nerve), CL:4023171 (trigeminal motor neuron). Claim-only (semantic_triple: null per DESIGN.md A7): mixed motor-axon subgroup outcome in a multi-gene deletion mouse model. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

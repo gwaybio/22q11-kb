@@ -8,7 +8,38 @@
   "source_date": "2020-11-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19378",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0048384",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001065",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0005404",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +51,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "f561cf74",
@@ -29,10 +65,14 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "LgDel+/-:Raldh2+/-",
+  "genotype_id": null,
   "tissue": "E11.5 trigeminal nerve (CN V) mandibular branch (Ba1B)",
+  "tissue_id": "UBERON:0000375",
   "cell_type": "trigeminal sensory and motor neuron",
+  "cell_type_id": null,
   "assay": "ex vivo fluorophore-conjugated biocytin single-axon retrograde tracing and 3D confocal reconstruction",
   "source_quote": "In these LgDel+/−:Raldh2+/− embryos, the frequency of CN V axon phenotypes is indistinguishable from WT (n = 66 axons; 35 sensory, 31 motor; P = 0.89; Fig. 6M), as is tortuosity (P = 0.47; Fig. 6N). The number of phenotypes/axons for LgDel+/−:Raldh2+/− axons also approximates WT (P > 0.99) and is significantly less than in LgDel+/− (P = 0.03; Fig. 6O).",
-  "notes": "Genetic epistasis / rescue via Raldh2+/- (Aldh1a2+/-) lowering embryonic retinoic acid signaling; 8% (5/66) phenotypic axons vs 23% (19/84) in LgDel+/- and 7% (4/56) in WT (Table 1; one-way ANOVA with Bonferroni correction for phenotypes/axon)."
+  "notes": "Genetic epistasis / rescue via Raldh2+/- (Aldh1a2+/-) lowering embryonic retinoic acid signaling; 8% (5/66) phenotypic axons vs 23% (19/84) in LgDel+/- and 7% (4/56) in WT (Table 1; one-way ANOVA with Bonferroni correction for phenotypes/axon). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090): NCBIGene:19378 (Aldh1a2/Raldh2), GO:0048384 (retinoic acid receptor signaling pathway), MGI:3702642 (Del(16Dgcr2-Hira)1Rak, LgDel), MONDO:0018923 (22q11.2 deletion syndrome), MP:0001065 (abnormal trigeminal nerve morphology), MP:0005404 (abnormal axon morphology); context NCBITaxon:10090 (Mus musculus), UBERON:0000375 (mandibular nerve); compound genotype and composite cell_type left null. Claim-only (semantic_triple: null per DESIGN.md A7): compound mutant genetic epistasis/rescue (no rescue predicate in edge_constraints.yaml). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

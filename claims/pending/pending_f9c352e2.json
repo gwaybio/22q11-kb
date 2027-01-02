@@ -8,11 +8,39 @@
   "source_date": "2020-11-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19385",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0005404",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001065",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Ranbp1",
+    "subject_id": "NCBIGene:19385",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal axon morphology",
+    "object_id": "MP:0005404",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +48,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "f9c352e2",
@@ -29,10 +62,14 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "Ranbp1-/-",
+  "genotype_id": null,
   "tissue": "E11.5 trigeminal nerve (CN V) mandibular branch (Ba1B)",
+  "tissue_id": "UBERON:0000375",
   "cell_type": "trigeminal sensory and motor neuron",
+  "cell_type_id": null,
   "assay": "ex vivo fluorophore-conjugated biocytin single-axon retrograde tracing and 3D confocal reconstruction",
   "source_quote": "The scored phenotypes that are more frequent among individual LgDel+/− axons are also more frequent for individual Ranpb1−/− axons (29 axons; 14 sensory, 15 motor; P = 0.0009; Fisher Exact/Chi Square, Fig. 6G) and these axons are also more tortuous (P = 0.05, Fig. 6H). The number of phenotypes/axon in Ranbp1−/− is significantly higher than WT (P = 0.0017; one-way ANOVA with Bonferroni correction, Fig. 6I).",
-  "notes": "Note source paper typographical error 'Ranpb1-/-' retained verbatim in source_quote; Table 1 reports 38% (11/29) phenotypic axons in Ranbp1-/- vs 7% (4/56) in WT."
+  "notes": "Note source paper typographical error 'Ranpb1-/-' retained verbatim in source_quote; Table 1 reports 38% (11/29) phenotypic axons in Ranbp1-/- vs 7% (4/56) in WT. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090): NCBIGene:19385 (Ranbp1), MP:0005404 (abnormal axon morphology), MP:0001065 (abnormal trigeminal nerve morphology), MONDO:0018923 (22q11.2 deletion syndrome); context NCBITaxon:10090 (Mus musculus), UBERON:0000375 (mandibular nerve); composite cell_type and unverified Ranbp1 allele ID left null. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
