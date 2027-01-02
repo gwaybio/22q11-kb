@@ -8,22 +8,45 @@
   "source_date": "2015-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001199",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Triphalangeal thumb",
+    "object_id": "HP:0001199",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +66,5 @@
   "claim_text": "Triphalangeal thumb can occur as a rare limb anomaly in individuals with 22q11.2 deletion syndrome, observed in the third-generation proband (III.1) and at least one additional 22q11.2DS patient at the same clinical genetics center.",
   "source_quote": "Two exceptions are the psoriatic arthritis in I.1 and the triphalangeal thumb of III.1 for which we couldn’t find a direct association with the presence of a 22q11.2 deletion in the literature. In our center we have at least one other patient with a 22q11.2DS, that had a triphalangeal thumb.",
   "assay": "clinical genetic examination and FISH",
-  "notes": "Case report observation in proband III.1 plus at least one additional 22q11.2DS patient at University Hospitals Leuven."
+  "notes": "Case report observation in proband III.1 plus at least one additional 22q11.2DS patient at University Hospitals Leuven. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer & Jax HPO API: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0001199 (Triphalangeal thumb), NCBITaxon:9606; RTX-KG2 TRAPI endpoint returned empty response on 2027-01-01."
 }

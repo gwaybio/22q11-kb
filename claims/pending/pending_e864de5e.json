@@ -8,7 +8,28 @@
   "source_date": "2015-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0011849",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001873",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012020",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +40,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +69,5 @@
   "claim_text": "Psoriatic arthritis can present alongside mild thrombocytopenia and a right aortic arch in an adult carrier of a classic 3 Mb 22q11.2 deletion who lacks intellectual disability.",
   "source_quote": "Presenting symptoms in the patient in first generation (grandfather) were psoriatic arthritis, thrombocytopenia and a right aortic arch. There was no intellectual disability.",
   "assay": "clinical genetic evaluation and FISH",
-  "notes": "Case report of first-generation carrier I.1 (diagnosed at age 63 via FISH; mild thrombocytopenia 136,000/microL in 2006 and 139,000/microL in 2013; low-average IQ)."
+  "notes": "Case report of first-generation carrier I.1 (diagnosed at age 63 via FISH; mild thrombocytopenia 136,000/microL in 2006 and 139,000/microL in 2013; low-average IQ). Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer & Jax HPO API: MONDO:0018923, MONDO:0011849 (psoriatic arthritis), HP:0001873 (Thrombocytopenia), HP:0012020 (Right aortic arch), NCBITaxon:9606; claim-only (multi-phenotype adult co-presentation)."
 }
