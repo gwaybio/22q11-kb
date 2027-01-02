@@ -13,11 +13,29 @@
   "source_date": "2024-12-30",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Anxiety",
+    "object_id": "HP:0000739",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "Major vertical transitions such as the move from primary to secondary school presented elevated risk of anxiety for CYP who were adverse to change and uncertainty: “She comes to us and she’s already started talking about it [transition to secondary school] and she is very anxious about it. That provoked her most recent visit to the medical room” (Parent of Emma, 10).",
   "curation_history": [
@@ -25,11 +43,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "semi-structured qualitative interviews with hybrid inductive-deductive thematic analysis",
-  "notes": "Qualitative participatory action research study (n = 8 parent-CYP dyads with confirmed 22q11.2 deletion syndrome, CYP aged 8-30 years, in mainstream schools in England)."
+  "notes": "Qualitative participatory action research study (n = 8 parent-CYP dyads with confirmed 22q11.2 deletion syndrome, CYP aged 8-30 years, in mainstream schools in England). Grounded via SRI Name Resolver/Node Normalizer and EBI OLS4 HPO (accessed 2027-01-02): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000739 (Anxiety, Phenotype per 22q11-kb convention), NCBITaxon:9606 (Homo sapiens). RTX-KG2 TRAPI endpoint returned HTTP 404."
 }
