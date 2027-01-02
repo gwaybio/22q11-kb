@@ -11,7 +11,38 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012760",
+      "name": "Reduced social responsiveness",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012433",
+      "name": "Abnormal social behavior",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "name": "Psychosis",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005258",
+      "name": "autism spectrum disorder",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +51,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +67,6 @@
   "evidence_strength": 3,
   "assay": "Social Responsiveness Scale-2nd Edition (SRS-2)",
   "source_quote": "Results from the one-way ANCOVA revealed significant group differences in SRS total score across groups [Fig. 5a; F (4, 140) = 9,861 p < .01]; HC participants obtained significantly lower SRS total scores compared to all other groups, indicating more normative social behavior (p < .01, for all comparisons), except CHR (p = .07, n.s.). While clinical groups (22q11DS, CHR, FEP, and ASD) obtained clinically elevated mean SRS total scores, there were no significant differences in SRS score between clinical groups (Supplementary Table 1).",
-  "notes": "Note: original text prints '9,861' with a comma instead of a decimal point for the F-statistic (F(4, 140) = 9.861, p < .01)."
+  "notes": "Note: original text prints '9,861' with a comma instead of a decimal point for the F-statistic (F(4, 140) = 9.861, p < .01). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 (multi-group comparative SRS reciprocal social behavior score with null between clinical groups). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0012760 (Reduced social responsiveness), HP:0012433 (Abnormal social behavior), HP:0000709 (Psychosis), MONDO:0005258 (autism spectrum disorder), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }

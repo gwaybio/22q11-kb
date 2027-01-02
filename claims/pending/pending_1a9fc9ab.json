@@ -11,7 +11,32 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012760",
+      "name": "Reduced social responsiveness",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "name": "Psychosis",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005258",
+      "name": "autism spectrum disorder",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +45,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +61,6 @@
   "evidence_strength": 3,
   "assay": "The Awareness of Social Inference Test-Part 3 (TASIT)",
   "source_quote": "The 22q11DS group obtained significantly lower Think scores than CHR, ASD, and HC groups, but did not differ from the FEP group, who in turn performed more poorly than the HC group (Fig. 1d).",
-  "notes": "Mean TASIT Think raw scores (Table 2): 22q11DS 11.48 (SD 2.03), CHR 13.44 (1.38), FEP 12.33 (2.81), ASD 13.25 (1.26), HC 13.87 (1.23). On the other three TASIT subdomains (Do, Say, Feel), 22q11DS scored lower than all four comparison groups."
+  "notes": "Mean TASIT Think raw scores (Table 2): 22q11DS 11.48 (SD 2.03), CHR 13.44 (1.38), FEP 12.33 (2.81), ASD 13.25 (1.26), HC 13.87 (1.23). On the other three TASIT subdomains (Do, Say, Feel), 22q11DS scored lower than all four comparison groups. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 (multi-group comparative TASIT Think subdomain score including null vs FEP). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0012760 (Reduced social responsiveness), HP:0000709 (Psychosis), MONDO:0005258 (autism spectrum disorder), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }

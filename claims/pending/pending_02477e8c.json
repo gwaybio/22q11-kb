@@ -11,7 +11,32 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "name": "Cognitive impairment",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "name": "Psychosis",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005258",
+      "name": "autism spectrum disorder",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +45,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +61,6 @@
   "evidence_strength": 3,
   "assay": "Wechsler Abbreviated Scale of Intelligence, 2nd edition (WASI-II)",
   "source_quote": "Next, one-way ANCOVAs of WASI-II FSIQ scores revealed a significant overall main effect, indicating significant group differences in FSIQ [Fig. 2; F (4, 265) = 52.106, p < .01]. Post-hoc tests revealed that 22q11DS individuals obtained significantly lower FSIQ scores compared to all other groups [Fig. 2a], and the FEP group obtained significantly lower FSIQ scores than both CHR, ASD, and HC groups.",
-  "notes": "Mean WASI-II FSIQ (Table 3): 22q11DS 74.49 (SD 13.89), CHR 108.58 (15.62), FEP 98.48 (15.49), ASD 110.17 (16.41), HC 110.40 (15.27)."
+  "notes": "Mean WASI-II FSIQ (Table 3): 22q11DS 74.49 (SD 13.89), CHR 108.58 (15.62), FEP 98.48 (15.49), ASD 110.17 (16.41), HC 110.40 (15.27). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 (multi-group comparative quantitative WASI-II Full-Scale IQ score). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), HP:0000709 (Psychosis), MONDO:0005258 (autism spectrum disorder), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }
