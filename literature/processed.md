@@ -763,3 +763,4 @@
 | Fung 2010 | 20693476 | 8 | 2027-01-01 | b358e1aa, 0283112f, 403a7d7d, e7c08d43, f9036202, 257a5471, 025bf938, bcf75553 |
 | Evers 2016 | 26921528 | 6 | 2027-01-01 | f09e2f0b, 228b3c07, 81bb2f3a, aedf9d62, f1dd1422, e2319b2a |
 | Sørensen 2010 | 20075206 | 4 | 2027-01-01 | pending_11256da1, pending_55477836, pending_9065ac36, pending_14e1627b |
+| Richard 2016 | 26978485 | 6 | 2027-01-01 | 32912e1a, 80a4edd7, 9dafc55a, 908ec49b, f96ebf2a, e7a4bfbb |
