@@ -11,7 +11,18 @@
   "source_date": "1992-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "In each of these cases monosomy 22q11.21→q11.23 resulted from an interstitial deletion and not from a translocation. No other chromosome abnormalities were seen.",
@@ -20,13 +31,21 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "cell_type": "T-lymphocyte",
+  "cell_type_id": "CL:0000084",
   "assay": "high-resolution G-banded cytogenetic analysis (>=850 bands/haploid set)",
-  "notes": "Extracted from PMC1682842 full-text page scans (p. 957 Summary; confirmed in Results p. 960 and Discussion p. 961)."
+  "notes": "Extracted from PMC1682842 full-text page scans (p. 957 Summary; confirmed in Results p. 960 and Discussion p. 961). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0008564 (DiGeorge syndrome), MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), CL:0000084 (T cell); assay ungrounded (no exact OBI term for G-banded cytogenetic analysis). Claim-only (semantic_triple: null, DESIGN.md A7): cytogenetic mechanism observation (interstitial deletion vs unbalanced translocation, no other chromosomal abnormalities)."
 }

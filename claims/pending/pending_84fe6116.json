@@ -11,8 +11,26 @@
   "source_date": "1992-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031817",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "DiGeorge syndrome",
+    "subject_id": "MONDO:0008564",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Decreased circulating parathyroid hormone level",
+    "object_id": "HP:0031817",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "Prolonged or severe hypocalcemia was taken as evidence of parathyroid gland involvement. In eight cases, serum parathyroid hormone levels had been measured and shown to be low.",
   "curation_history": [
@@ -20,12 +38,19 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "serum",
+  "tissue_id": "UBERON:0001977",
   "assay": "serum parathyroid hormone measurement",
-  "notes": "Small subgroup (n=8) biochemical finding from Subjects and Methods (p. 958); strength 2 per rubric for n<=10 subgroup."
+  "notes": "Small subgroup (n=8) biochemical finding from Subjects and Methods (p. 958); strength 2 per rubric for n<=10 subgroup. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0008564 (DiGeorge syndrome) HAS_PHENOTYPE HP:0031817 (Decreased circulating parathyroid hormone level), NCBITaxon:9606 (Homo sapiens), UBERON:0001977 (blood serum); assay ungrounded (no exact OBI term for serum PTH measurement). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
