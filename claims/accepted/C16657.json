@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "99745ee8",
+  "claim_id": "C16657",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Children with FISH-confirmed DiGeorge syndrome undergoing cardiac surgery have significantly lower preoperative total calcium levels than matched controls without genetic syndromes (1.9 ± 0.3 mmol/L vs 2.2 ± 0.7 mmol/L, p = 0.0149).",
+  "claim_text": "Children with FISH-confirmed DiGeorge syndrome undergoing cardiac surgery have a significantly higher prevalence of renal anomalies than matched controls without genetic syndromes (33.3% vs 9.3%, p = 0.0169).",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
@@ -12,15 +12,15 @@
   "source_year": 2024,
   "source_date": "2024-02-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "semantic_triple": {
     "subject": "22q11.2 deletion syndrome",
     "subject_id": "MONDO:0018923",
     "predicate": "HAS_PHENOTYPE",
-    "object": "Hypocalcemia",
-    "object_id": "HP:0002901",
+    "object": "Abnormality of the kidney",
+    "object_id": "HP:0000077",
     "result_polarity": "positive"
   },
   "bel_notation": null,
@@ -32,7 +32,7 @@
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0002901",
+      "identifier": "HP:0000077",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -45,15 +45,15 @@
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue": null,
-  "tissue_id": null,
+  "tissue": "kidney",
+  "tissue_id": "UBERON:0002113",
   "genotype": "22q11.2 deletion (DiGeorge syndrome, FISH-confirmed)",
   "genotype_id": null,
   "construct": null,
   "assay": "fluorescence in situ hybridization (FISH)",
   "assay_id": "OBI:0003094",
   "variant": null,
-  "source_quote": "In addition, DiGeorge syndrome patients had a lower total calcium count, 1.9±0.3 mmol/L, in contrast to the control group, 2.2±0.7 mmol/L (p=0.0149).",
+  "source_quote": "Furthermore, in the DiGeorge syndrome group, nine patients (33.3%) had renal anomalies. On the other hand, only five (9.3%) patients in the control group had renal anomalies (p=0.0169).",
   "curation_history": [
     {
       "event": "extracted",
@@ -64,7 +64,12 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
-  "notes": "Single-center retrospective matched cohort (2018-2022; n=27 DiGeorge syndrome, n=54 matched controls). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/OBI/CL/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent / TRAPI endpoint unreachable). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002901 (Hypocalcemia), NCBITaxon:9606 (Homo sapiens), OBI:0003094 (fluorescence in-situ hybridization assay)."
+  "notes": "Single-center retrospective matched cohort (2018-2022; n=27 DiGeorge syndrome, n=54 matched controls). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/OBI/CL/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent / TRAPI endpoint unreachable). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000077 (Abnormality of the kidney), NCBITaxon:9606 (Homo sapiens), UBERON:0002113 (kidney), OBI:0003094 (fluorescence in-situ hybridization assay)."
 }
