@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "37fd332e",
+  "claim_id": "C16833",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "In a systematic CRISPR-Cas9 behavioral screen of 46 zebrafish orthologs of 37 conserved human 22q11.2DS genes at 6 dpf, five single-gene homozygous mutants (mrpl40, prodha, dgcr8, snap29, and hira) display reproducible behavioral defects without overt morphological abnormalities, with incompletely penetrant swim bladder inflation deficits in dgcr8 and snap29 mutants.",
+  "claim_text": "At 6 dpf, homozygous zebrafish mutants for all five 22q11.2DS behavioral screen hits (mrpl40, prodha, dgcr8, snap29, and hira) exhibit abnormal baseline Dark Flash (DF) response metrics, while mrpl40, dgcr8, and snap29 mutants show reduced Acoustic Startle Response (ASR) sensitivity and prodha mutants show altered ASR sensitivity in the opposite direction.",
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
@@ -12,7 +12,7 @@
   "source_year": 2023,
   "source_date": "2023-09-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "semantic_triple": null,
@@ -52,11 +52,6 @@
       "label": "Phenotype",
       "identifier": "ZP:0012599",
       "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "ZP:0001211",
-      "edge_type": "HAS_OBJECT"
     }
   ],
   "supporting_dois": [],
@@ -68,15 +63,15 @@
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue": "whole brain",
-  "tissue_id": "UBERON:0000955",
+  "tissue": "hindbrain",
+  "tissue_id": "UBERON:0002028",
   "genotype": "homozygous CRISPR-Cas9 mutants for mrpl40, prodha, dgcr8, snap29, and hira",
   "genotype_id": null,
   "construct": null,
-  "assay": "high-throughput larval behavioral phenotyping (VMR, LF, DF, ASR)",
+  "assay": "Dark Flash (DF) and Acoustic Startle Response (ASR) behavioral assays",
   "assay_id": null,
   "variant": null,
-  "source_quote": "This pipeline identified five mutant lines that displayed behavioral defects at 6dpf (Fig. 1B, I). Importantly, these mutants did not display overt morphological defects, though two (dgcr8 and snap29) had deficits in swim bladder inflation that were incompletely penetrant (Supplementary Table S3).",
+  "source_quote": "All five mutant lines displayed abnormal baseline metrics for the DF response, indicating that these genes have roles in mediating sensorimotor behaviors in response to darkness. Three of the five lines (mrpl40, dgcr8, snap29) also displayed reductions in the sensitivity of the ASR response, while the fifth line (prodha) displayed differences in the opposite direction indicating these genes play roles in the hindbrain startle circuit or in downstream effectors.",
   "curation_history": [
     {
       "event": "extracted",
@@ -87,7 +82,12 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
-  "notes": "6 dpf larval zebrafish (Danio rerio, TLF strain); approximately 50 larvae per mutant line across two independent behavioral experiments with Bonferroni correction (p < 0.05/94). Heterozygotes were indistinguishable from wild-type siblings. Grounded via SRI Name Resolver + Node Normalizer + EBI OLS4 (2027-01-02; taxon NCBITaxon:7955)."
+  "notes": "6 dpf zebrafish larvae; Bonferroni-corrected Student's t-test (p < 0.05/94) across pooled normalized biological replicates. Grounded via SRI Name Resolver + Node Normalizer + EBI OLS4 (2027-01-02; taxon NCBITaxon:7955)."
 }

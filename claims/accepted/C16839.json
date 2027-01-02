@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "6729988b",
+  "claim_id": "C16839",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Both homozygous mrpl40 and homozygous prodha mutant zebrafish larvae exhibit reduced brain apoptosis compared to wild-type larvae, indicating that increased cell death does not explain their reduced brain volume phenotypes.",
+  "claim_text": "At 6 dpf, homozygous mrpl40 and homozygous prodha mutant zebrafish larvae exhibit large regional brain volume reductions in the telencephalon and mesencephalon and smaller volume increases in the rhombencephalon on whole-brain deformation-based morphometry, with prodha mutants also showing volume reductions in the diencephalon.",
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
@@ -12,7 +12,7 @@
   "source_year": 2023,
   "source_date": "2023-09-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "semantic_triple": null,
@@ -26,11 +26,6 @@
     {
       "label": "Gene",
       "identifier": "NCBIGene:100333321",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Pathway",
-      "identifier": "GO:0006915",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -48,15 +43,15 @@
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue": "whole brain",
+  "tissue": "whole brain (telencephalon, mesencephalon, diencephalon, rhombencephalon)",
   "tissue_id": "UBERON:0000955",
   "genotype": "homozygous mrpl40 and homozygous prodha mutants",
   "genotype_id": null,
   "construct": null,
-  "assay": "whole-mount anti-active Caspase-3 immunohistochemistry",
+  "assay": "whole-brain anti-total-ERK deformation-based morphometry",
   "assay_id": null,
   "variant": null,
-  "source_quote": "Importantly, compared to wildtype larvae, we observed reduced apoptosis in the brains of both mrpl40 and prodha mutants (Supplementary Fig. S2), suggesting that rather than apoptosis, deficits in neurogenesis may underlie the observed volumetric phenotypes.",
+  "source_quote": "Interestingly, differences appear similar across the two mutants and the mitochondrial translation inhibitor-treated larvae, with all three showing large reductions in the telencephalon and mesencephalon and smaller increases in the rhombencephalon (Fig. 3A\u2013E). prodha mutants and Cam-treated larvae also show additional reductions in the diencephalon (Fig. 3D).",
   "curation_history": [
     {
       "event": "extracted",
@@ -67,7 +62,12 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
-  "notes": "Active Caspase-3 positive cells counted across forebrain, tectum, and hindbrain in 5-6 dpf larvae (Supplementary Fig. S2). Grounded via SRI Name Resolver + Node Normalizer + EBI OLS4 (2027-01-02; taxon NCBITaxon:7955)."
+  "notes": "Two biological replicates with at least n=11 wild-type controls and n=12 mutants; Mann-Whitney U voxel-wise Z-score with 0.005% FDR threshold. Grounded via SRI Name Resolver + Node Normalizer + EBI OLS4 (2027-01-02; taxon NCBITaxon:7955)."
 }

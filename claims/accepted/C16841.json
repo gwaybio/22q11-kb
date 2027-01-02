@@ -1,9 +1,9 @@
 {
-  "claim_id": null,
-  "pending_id": "03d35000",
+  "claim_id": "C16841",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Pharmacologic inhibition of mitochondrial translation in wild-type zebrafish embryos with chloramphenicol (375 to 750 uM from 1 to 5 dpf) produces a dose-dependent behavioral profile at 6 dpf that phenocopies homozygous mrpl40 mutants, recapitulating both Dark Flash (DF) and Acoustic Startle Response (ASR) deficits.",
-  "claim_type": "drug_response",
+  "claim_text": "Both homozygous mrpl40 and homozygous prodha mutant zebrafish larvae exhibit reduced brain apoptosis compared to wild-type larvae, indicating that increased cell death does not explain their reduced brain volume phenotypes.",
+  "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "source_pmid": "PMID:37794116",
@@ -12,30 +12,30 @@
   "source_year": 2023,
   "source_date": "2023-09-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "semantic_triple": null,
   "bel_notation": null,
   "related_nodes": [
     {
-      "label": "Drug",
-      "identifier": "CHEBI:17698",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Pathway",
-      "identifier": "GO:0032543",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
       "label": "Gene",
       "identifier": "NCBIGene:447873",
       "edge_type": "HAS_OBJECT"
     },
     {
+      "label": "Gene",
+      "identifier": "NCBIGene:100333321",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006915",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
       "label": "Phenotype",
-      "identifier": "ZP:0012599",
+      "identifier": "ZP:0000711",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -50,13 +50,13 @@
   "cell_type_id": null,
   "tissue": "whole brain",
   "tissue_id": "UBERON:0000955",
-  "genotype": "wild-type (TLF strain)",
+  "genotype": "homozygous mrpl40 and homozygous prodha mutants",
   "genotype_id": null,
   "construct": null,
-  "assay": "chloramphenicol dose-response (375-750 uM) with DF and ASR behavioral phenotyping",
+  "assay": "whole-mount anti-active Caspase-3 immunohistochemistry",
   "assay_id": null,
   "variant": null,
-  "source_quote": "Compared to embryos reared in the absence of Cam, Cam-treated larvae displayed a dose-dependent behavioral profile that phenocopied mrpl40 mutants (Fig. 2B, C). Specifically, Cam treatment recapitulates both DF and ASR phenotypes observed in mrpl40 mutants (Fig. 2B).",
+  "source_quote": "Importantly, compared to wildtype larvae, we observed reduced apoptosis in the brains of both mrpl40 and prodha mutants (Supplementary Fig. S2), suggesting that rather than apoptosis, deficits in neurogenesis may underlie the observed volumetric phenotypes.",
   "curation_history": [
     {
       "event": "extracted",
@@ -67,7 +67,12 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
-  "notes": "Three biological replicates for dose-response (E3 alone n=30, 375 uM n=13, 562 uM n=29, 750 uM n=15); two biological replicates for heatmap comparison. Grounded via SRI Name Resolver + Node Normalizer + EBI OLS4 (2027-01-02; taxon NCBITaxon:7955)."
+  "notes": "Active Caspase-3 positive cells counted across forebrain, tectum, and hindbrain in 5-6 dpf larvae (Supplementary Fig. S2). Grounded via SRI Name Resolver + Node Normalizer + EBI OLS4 (2027-01-02; taxon NCBITaxon:7955)."
 }
