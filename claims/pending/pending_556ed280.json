@@ -10,8 +10,25 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "agent_type": "text_mining_agent",
   "supporting_dois": [],
   "confidence_score": null,
@@ -20,6 +37,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "556ed280",
@@ -29,7 +51,8 @@
   "evidence_type": "ECO:0000180",
   "source_quote": "The African American patients with deletions in this region were all under age 45, but deletions were seen in 0.35% and 0.65% of the case subjects of European ancestry under and over age 40; the age at interview did not differ between the two ethnic groups. It is unclear why there were no older African American patients, but the prevalence in the patients with European ancestry (0.67%) does not seem to have been underestimated because of early mortality.",
   "assay": "Affymetrix 6.0 SNP/CNV microarray and clinical interview age assessment",
+  "assay_id": "OBI:0002031",
   "knowledge_level": "observation",
   "independence_flags": [],
-  "notes": "Discussion (Chromosome 22q11.21): age at interview did not differ between European-ancestry and African American case groups; the absence of older African American 22q11.21 deletion carriers (all 3 were under age 45) was unexplained, while European-ancestry prevalence did not decline with age (0.35% under age 40 vs 0.65% over age 40)."
+  "notes": "Discussion (Chromosome 22q11.21): age at interview did not differ between European-ancestry and African American case groups; the absence of older African American 22q11.21 deletion carriers (all 3 were under age 45) was unexplained, while European-ancestry prevalence did not decline with age (0.35% under age 40 vs 0.65% over age 40). Grounding (2027-01-01): Claim-only (age-stratified prevalence / natural-history observation); SRI Name Resolver + Node Normalizer (MONDO:0018923, MONDO:0005090, HP:0100753), khepri lookup-ids (NCBITaxon:9606, OBI:0002031)."
 }

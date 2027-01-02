@@ -8,10 +8,39 @@
   "source_date": "2011-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of the thyroid gland",
+    "object_id": "HP:0000820",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000820",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005487",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "agent_type": "text_mining_agent",
   "supporting_dois": [],
   "confidence_score": null,
@@ -20,6 +49,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "80b1a2cc",
@@ -29,7 +63,8 @@
   "evidence_type": "ECO:0000180",
   "source_quote": "Our case subjects with 22q11.21 deletions reported more learning problems, seizures, and thyroid problems (seen in DiGeorge syndrome) than did those with no CNVs.",
   "assay": "Affymetrix 6.0 SNP/CNV microarray and interviewer-recorded self-reported medical history",
+  "assay_id": "OBI:0002031",
   "knowledge_level": "statistical_association",
   "independence_flags": [],
-  "notes": "Table 4 compares 22q11.21 deletion carriers (5 of 20 with complete data, proportion 0.25) with schizophrenia cases having no CNV in the tested regions (355 reported thyroid disorder, proportion 0.10; ** p < 0.05, uncorrected one-sided Fisher's exact test; not significant after Bonferroni correction)."
+  "notes": "Table 4 compares 22q11.21 deletion carriers (5 of 20 with complete data, proportion 0.25) with schizophrenia cases having no CNV in the tested regions (355 reported thyroid disorder, proportion 0.10; ** p < 0.05, uncorrected one-sided Fisher's exact test; not significant after Bonferroni correction). Grounding (2027-01-01): SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0000820, MONDO:0005090, MONDO:0005487), khepri lookup-ids (NCBITaxon:9606, OBI:0002031); RTX-KG2 TRAPI query unavailable."
 }

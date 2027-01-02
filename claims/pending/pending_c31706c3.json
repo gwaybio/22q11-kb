@@ -10,8 +10,30 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "agent_type": "text_mining_agent",
   "supporting_dois": [],
   "confidence_score": null,
@@ -20,6 +42,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "c31706c3",
@@ -29,7 +56,8 @@
   "evidence_type": "ECO:0000180",
   "source_quote": "We observed deletions in 0.53% of the case subjects, 18 (0.67%) of European ancestry and three (0.23%) African American.",
   "assay": "Affymetrix 6.0 SNP/CNV microarray with Birdseye CNV calling and qPCR confirmation",
+  "assay_id": "OBI:0002031",
   "knowledge_level": "observation",
   "independence_flags": [],
-  "notes": "Table 3 MGS counts: European-ancestry 18/2,671 cases vs 0/2,648 controls; African American 3/1,274 cases vs 0/963 controls; total MGS 21/3,945 (0.53%) cases vs 0/3,611 controls. All MGS 22q11.21 deletions in Table 3 were confirmed by qPCR."
+  "notes": "Table 3 MGS counts: European-ancestry 18/2,671 cases vs 0/2,648 controls; African American 3/1,274 cases vs 0/963 controls; total MGS 21/3,945 (0.53%) cases vs 0/3,611 controls. All MGS 22q11.21 deletions in Table 3 were confirmed by qPCR. Grounding (2027-01-01): Claim-only (cohort prevalence breakdown across ancestry strata and schizophrenia/schizoaffective diagnoses); SRI Name Resolver + Node Normalizer (MONDO:0018923, MONDO:0005090, MONDO:0005487, HP:0100753), khepri lookup-ids (NCBITaxon:9606, OBI:0002031)."
 }
