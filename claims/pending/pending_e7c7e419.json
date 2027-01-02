@@ -8,7 +8,18 @@
   "source_date": "2025-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +31,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "e7c7e419",
@@ -33,6 +49,9 @@
   "cell_type": "excitatory neuron",
   "genotype": "3-Mb 22q11.2 deletion",
   "assay": "single-cell RNA sequencing and Monocle3 pseudotime analysis",
-  "notes": "Two-sample KS tests at DIV150 for both EN and IN lineages; early progenitor pseudotime also shifted (P = 4.53e-6).",
-  "source_quote": "A significant lag in the patient EN development with fewer patient neurons towards the terminal portion of the pseudotime trajectory was still detectable at DIV150 (P = 2.13 × 10−4, two-sample KS test), indicating that delayed maturation of EN persists at later developmental stages (Fig. 3e, f). Pseudotime analysis in the IN lineage at DIV 150 similarly showed a reduced distribution of IN towards the endpoint of the developmental trajectory (P = 0.013, two-sample KS test) indicating a significant delay in the differentiation of IN as well (Fig. 3g,hand Fig. S5c)."
+  "notes": "Two-sample KS tests at DIV150 for both EN and IN lineages; early progenitor pseudotime also shifted (P = 4.53e-6). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & OLS4 (NCBITaxon:9606); claim-only (scRNA-seq pseudotime maturation shift at DIV150).",
+  "source_quote": "A significant lag in the patient EN development with fewer patient neurons towards the terminal portion of the pseudotime trajectory was still detectable at DIV150 (P = 2.13 × 10−4, two-sample KS test), indicating that delayed maturation of EN persists at later developmental stages (Fig. 3e, f). Pseudotime analysis in the IN lineage at DIV 150 similarly showed a reduced distribution of IN towards the endpoint of the developmental trajectory (P = 0.013, two-sample KS test) indicating a significant delay in the differentiation of IN as well (Fig. 3g,hand Fig. S5c).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000679",
+  "assay_id": "OBI:0002631"
 }
