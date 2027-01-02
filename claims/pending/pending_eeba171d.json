@@ -8,7 +8,28 @@
   "source_year": 2026,
   "source_date": "2026-04-05",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12846",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12741",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18951",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,18 +40,23 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
-  "genotype_id": null,
+  "tissue_id": "UBERON:0002421",
+  "genotype_id": "MGI:3623881",
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0001271",
   "variant": null,
   "pending_id": "eeba171d",
   "claim_text": "In bulk RNA-seq of the dorsal hippocampus from adult male Df1/+ mice (n = 3 per group), all 20 expressed genes within the 22-gene Df1 deletion interval show reduced expression consistent with hemizygous gene dosage.",
@@ -43,5 +69,5 @@
   "genotype": "Df1/+ (C57BL/6J background)",
   "assay": "bulk RNA sequencing (RNA-seq)",
   "source_quote": "As an internal validation of the data, we confirmed that 20 of the 22 genes located within the Df1 deletion interval [22] were expressed above the detection threshold, all of which showed reduced expression consistent with hemizygous gene dosage (Fig. 2b).",
-  "notes": "Results Fig. 2b; 12-week-old behaviorally naive male mice (WT n=3, Df1/+ n=3). 16 of 20 detected deletion-interval genes (including Comt, Cldn5, and Septin5) were captured among the bottom 300 downregulated DEGs."
+  "notes": "Results Fig. 2b; 12-week-old behaviorally naive male mice (WT n=3, Df1/+ n=3). 16 of 20 detected deletion-interval genes (including Comt, Cldn5, and Septin5) were captured among the bottom 300 downregulated DEGs. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090); context IDs verified via khepri lookup-ids. Claim-only (semantic_triple: null) per DESIGN.md A7 (multi-gene deletion-interval dosage summary)."
 }

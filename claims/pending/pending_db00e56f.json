@@ -8,7 +8,23 @@
   "source_year": 2026,
   "source_date": "2026-04-05",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:34725",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001399",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,16 +35,21 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue_id": null,
-  "genotype_id": null,
+  "genotype_id": "MGI:3623881",
   "construct": null,
   "assay_id": null,
   "variant": null,
@@ -43,5 +64,5 @@
   "genotype": "Df1/+ (C57BL/6J background)",
   "assay": "acute MK-801-induced locomotor activity test",
   "source_quote": "In addition, we confirmed the enhanced locomotor response to the psychostimulant MK-801 in Df1/+ mice (Fig. S1f-h; main effect of genotype, p = 0.0268), consistent with previous reports [19, 24].",
-  "notes": "Results Fig. S1f-h; 12-16-week-old mice (same cohort as open field: 7 Df1/+, 8 WT); 0.2 mg/kg (+)-MK-801 hydrogen maleate i.p."
+  "notes": "Results Fig. S1f-h; 12-16-week-old mice (same cohort as open field: 7 Df1/+, 8 WT); 0.2 mg/kg (+)-MK-801 hydrogen maleate i.p. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090); context IDs verified via khepri lookup-ids. Claim-only (semantic_triple: null) per DESIGN.md A7 (pharmacological challenge response to MK-801/dizocilpine, not treatment or therapeutic adverse event)."
 }

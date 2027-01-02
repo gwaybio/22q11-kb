@@ -8,7 +8,63 @@
   "source_year": 2026,
   "source_date": "2026-04-05",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0001508",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0099173",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0042391",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14811",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14812",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14799",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20265",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12288",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19699",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18213",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,18 +75,23 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
-  "genotype_id": null,
+  "tissue_id": "UBERON:0002421",
+  "genotype_id": "MGI:3623881",
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0001271",
   "variant": null,
   "pending_id": "2c35a779",
   "claim_text": "In dorsal hippocampal RNA-seq of adult male Df1/+ mice, integrated ORA and GSEA identify action potential, postsynapse organization, and regulation of membrane potential among the top concordantly upregulated pathways, with the action potential pathway encompassing glutamate receptors (Grin2a, Grin2b, Gria1), voltage-gated channels (Scn1a, Cacna1c), and synaptic regulators (Reln, Ntrk3).",
@@ -43,5 +104,5 @@
   "genotype": "Df1/+ (C57BL/6J background)",
   "assay": "bulk RNA sequencing (RNA-seq); over-representation analysis (ORA); gene set enrichment analysis (GSEA)",
   "source_quote": "The top upregulated pathways with the higher combined scores included “action potential”, “postsynapse organization”, and “regulation of membrane potential” (Fig. 4c). The “action potential” pathway included glutamate receptors (Grin2a, Grin2b, Gria1: Glutamate ionotropic receptor AMPA type subunit 1), voltage-gated channels (Scn1a: Sodium voltage-gated channel alpha subunit 1, Cacna1c), and synaptic regulators (Reln, Ntrk3: Neurotrophic receptor tyrosine kinase 3) [41, 51–53].",
-  "notes": "Results Fig. 4a, 4c; 12-week-old male mice (WT n=3, Df1/+ n=3). Integration of ORA (top 300 DE-score upregulated DEGs) and pre-ranked GSEA identified 88 concordantly upregulated GO:BP pathways."
+  "notes": "Results Fig. 4a, 4c; 12-week-old male mice (WT n=3, Df1/+ n=3). Integration of ORA (top 300 DE-score upregulated DEGs) and pre-ranked GSEA identified 88 concordantly upregulated GO:BP pathways. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090); context IDs verified via khepri lookup-ids. Claim-only (semantic_triple: null) per DESIGN.md A7 (multi-pathway/multi-gene transcriptomic enrichment summary)."
 }

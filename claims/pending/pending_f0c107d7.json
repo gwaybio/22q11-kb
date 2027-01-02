@@ -8,27 +8,50 @@
   "source_year": 2026,
   "source_date": "2026-04-05",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009454",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "impaired contextual conditioning behavior",
+    "object_id": "MP:0009454",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue_id": null,
-  "genotype_id": null,
+  "genotype_id": "MGI:3623881",
   "construct": null,
   "assay_id": null,
   "variant": null,
@@ -43,5 +66,5 @@
   "genotype": "Df1/+ (C57BL/6J background)",
   "assay": "contextual and cued fear conditioning",
   "source_quote": "On Day 2, contextual fear memory was significantly impaired in Df1/+ mice compared to WT littermates, as evidenced by a marked reduction in freezing behavior during the contextual recall test (Fig. 1c, S1b; p = 0.0066). In contrast, no significant genotype difference was observed during the cued test (Fig. 1d, S1c), suggesting that the associative memory deficit in Df1/+ mice was specific to the contextual component of fear conditioning rather than general fear reactivity to the auditory cue.",
-  "notes": "Results Fig. 1c, 1d, S1b, S1c; 13-week-old mice (WT n=8, Df1/+ n=8; 5 males and 3 females per group)."
+  "notes": "Results Fig. 1c, 1d, S1b, S1c; 13-week-old mice (WT n=8, Df1/+ n=8; 5 males and 3 females per group). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090); context IDs verified via khepri lookup-ids. RTX-KG2 TRAPI endpoint unavailable (404/DNS) for MONDO:0018923->MP:0009454 check."
 }
