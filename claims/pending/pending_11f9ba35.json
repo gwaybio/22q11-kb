@@ -8,17 +8,50 @@
   "source_date": "2022-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001092",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12367",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal trigeminal ganglion morphology",
+    "object_id": "MP:0001092",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,8 +63,11 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "source_quote": "We found no difference in E10.5 LgDel versus wild-type CNgV volume (wild type=0.035 mm3, n=4; LgDel=0.033mm3, n=5; P=0.55). However, we noticed that the local distribution of neural crest-derived cells (Fig. 1D), and presumed newly generated neurons (Fig. 1E), within CNgV seemed different in LgDel. Thus, we calculated cell density by counting all CNgV cells (labeled by DAPI; Fig. 1F) in multiple sections of wild-type and LgDel CNgV. Despite apparently similar volumes, there was a significant (34%) decline in CNgV cell density at E10.5 based upon this parallel sample of LgDel versus wild-type embryos (wild type: 111±11 cells/100um2, n=8 ganglia/6 embryos/4 litters; LgDel: 73±2 cells/100um2, n=6 ganglia/4 embryos/2 litters; P≤0.009).",
-  "notes": "Volume: WT n=4, LgDel n=5; cell density: WT n=8 ganglia/6 embryos/4 litters, LgDel n=6 ganglia/4 embryos/2 litters. Cleaved caspase 3+ cell frequency showed no apparent divergence between genotypes (Fig. 1F).",
+  "notes": "Volume: WT n=4, LgDel n=5; cell density: WT n=8 ganglia/6 embryos/4 litters, LgDel n=6 ganglia/4 embryos/2 litters. Cleaved caspase 3+ cell frequency showed no apparent divergence between genotypes (Fig. 1F). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090) and OLS/MGI (khepri lookup-ids); RTX-KG2 TRAPI endpoint returned HTTP 404.",
   "genotype": "LgDel",
   "tissue": "E10.5 trigeminal ganglion (CNgV)",
-  "assay": "serial section fibronectin/DAPI immunohistochemistry, volume reconstruction, and cell density counting"
+  "assay": "serial section fibronectin/DAPI immunohistochemistry, volume reconstruction, and cell density counting",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:3702642",
+  "tissue_id": "UBERON:0001675"
 }

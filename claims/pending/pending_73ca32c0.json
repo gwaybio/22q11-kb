@@ -8,7 +8,38 @@
   "source_date": "2022-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:22408",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:22416",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14365",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:93897",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +50,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,8 +66,12 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "source_quote": "Consistent with our expression level analysis for all wild-type versus LgDel CNgV transcripts (Maynard et al., 2020a), 22/22 Notch-related, 10/12 Gja, and 3/4 Cxcl/Cxcr genes had higher coefficients of variation (CVs) in LgDel versus wild-type CNgV; however, none were differentially expressed (Fig. S1A). Of the Wnt/Cdh-related genes, 28/38 had LgDel>WT CVs, and Wnt/Cdh/Cat transcripts had 4: Wnt1, Wnt3a, Fzd3 and Fzd10 were differentially expressed (LgDel<WT; Fig. S1A). However, Wnt1 and Wnt3a were expressed at low levels. In parallel CVs of 12/14 genes associated with CNgV neurogenesis and maturation were greater in LgDel.",
-  "notes": "Re-analysis of E10.5 WT and LgDel CNgV RNA-seq dataset from 5 biological replicates of pooled ganglia per genotype (Maynard et al., 2020a). Authors note Wnt1 and Wnt3a were expressed at low levels.",
+  "notes": "Re-analysis of E10.5 WT and LgDel CNgV RNA-seq dataset from 5 biological replicates of pooled ganglia per genotype (Maynard et al., 2020a). Authors note Wnt1 and Wnt3a were expressed at low levels. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090) and OLS/MGI (khepri lookup-ids); RTX-KG2 TRAPI endpoint returned HTTP 404. Claim-only (semantic_triple: null per DESIGN.md A7): multi-gene RNA-seq differential expression and CV analysis in LgDel CNgV.",
   "genotype": "LgDel",
   "tissue": "E10.5 trigeminal ganglion (CNgV)",
-  "assay": "RNA-seq differential expression and coefficient of variation analysis"
+  "assay": "RNA-seq differential expression and coefficient of variation analysis",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:3702642",
+  "tissue_id": "UBERON:0001675",
+  "assay_id": "OBI:0001271"
 }

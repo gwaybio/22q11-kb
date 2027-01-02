@@ -8,17 +8,55 @@
   "source_date": "2022-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000965",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19713",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18211",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal sensory neuron morphology",
+    "object_id": "MP:0000965",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,9 +68,13 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "source_quote": "To assess cellular correlates of this enhanced expression, we labeled P8 wild-type and LgDel CNgV for Ret (Fig. 7G,H), which recognizes a subset of TrkA+ sensory neurons. LgDel Ret+ sensory neurons were significantly larger than wild-type counterparts (Fig. 7I; n=5 ganglia/5 embryos/5 litters, 250 cells total, wild type; 5 ganglia/5 embryos/5 litters, 250 cells total, LgDel), perhaps in register with increased levels of Ret mRNA.",
-  "notes": "Fig. 7I reports P≤0.0001 (two-way ANOVA), n=250 Ret+ cells across 5 ganglia/5 pups/4 litters per genotype (Results text says '5 embryos/5 litters', a minor typo in the paper for P8 pups).",
+  "notes": "Fig. 7I reports P≤0.0001 (two-way ANOVA), n=250 Ret+ cells across 5 ganglia/5 pups/4 litters per genotype (Results text says '5 embryos/5 litters', a minor typo in the paper for P8 pups). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090) and OLS/MGI (khepri lookup-ids); RTX-KG2 TRAPI endpoint returned HTTP 404.",
   "genotype": "LgDel",
   "tissue": "P8 trigeminal ganglion (CNgV)",
   "assay": "Ret immunofluorescence and soma size morphometry",
-  "cell_type": "Ret+ trigeminal ganglion sensory neuron"
+  "cell_type": "Ret+ trigeminal ganglion sensory neuron",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:3702642",
+  "tissue_id": "UBERON:0001675",
+  "cell_type_id": "CL:4023170"
 }

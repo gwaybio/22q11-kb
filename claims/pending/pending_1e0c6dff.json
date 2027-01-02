@@ -8,17 +8,55 @@
   "source_date": "2022-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009937",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20674",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:22152",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal neuron differentiation",
+    "object_id": "MP:0009937",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,9 +68,13 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "source_quote": "There were nearly threefold more asymmetric neurogenic divisions in LgDel pairs (LgDel, 24% asymmetric; wild type, 9% asymmetric; P<0.0045, Fisher exact test; Fig. 6E). In parallel, the proportion of LgDel asymmetric versus symmetric neurogenic divisions increased significantly (LgDel, 13% asymmetric; wild type, 7% asymmetric; P<0.04, Fisher exact test; Fig. 6F).",
-  "notes": "WT n=373 pairs from 22 ganglia/11 embryos/5 litters; LgDel n=226 pairs from 14 ganglia/7 embryos/4 litters (Fig. 6E-F). Sox2 is expressed primarily in Wnt1Cre+ or DAPI+ neural crest cells in vivo (73% WT, 71% LgDel).",
+  "notes": "WT n=373 pairs from 22 ganglia/11 embryos/5 litters; LgDel n=226 pairs from 14 ganglia/7 embryos/4 litters (Fig. 6E-F). Sox2 is expressed primarily in Wnt1Cre+ or DAPI+ neural crest cells in vivo (73% WT, 71% LgDel). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090) and OLS/MGI (khepri lookup-ids); RTX-KG2 TRAPI endpoint returned HTTP 404.",
   "genotype": "LgDel",
   "tissue": "E10.5 trigeminal ganglion (CNgV)",
   "assay": "clonal pair-cell assay with Sox2 and βIII-tubulin immunofluorescence",
-  "cell_type": "trigeminal ganglion neural progenitor"
+  "cell_type": "trigeminal ganglion neural progenitor",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:3702642",
+  "tissue_id": "UBERON:0001675",
+  "cell_type_id": "CL:0011020"
 }

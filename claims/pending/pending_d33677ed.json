@@ -8,7 +8,33 @@
   "source_date": "2022-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001092",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20471",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:22408",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +45,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,9 +61,12 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "source_quote": "As reported previously (Maynard et al., 2020a), LgDel versus wild-type placode versus neural crest proportions diverge by E10.5 (Fig. 2B; n=11 ganglia, 8 embryos, 6 litters; wild type, 9 ganglia, 5 embryos, 4 litters; Six1+: LgDel>WT, P=0.017; Wnt1Cre+: LgDel<WT, P=0.01; DAPI+: LgDel<WT, 0.035; t-test). In wild type, CNgV cells expressing neural crest-associated markers predominated by E10.5. However, in LgDel, the proportions of placode- and neural crest-associated cell classes were nearly identical to those at E9.5. There were significantly larger proportions of LgDel CNgV Six1+ cells, significantly smaller proportions of Wnt1Cre+ and DAPI+ cells, and no change in Six1+/Wnt1Cre+ cells with uncertain placode versus neural crest origins.",
-  "notes": "LgDel n=11 ganglia/8 embryos/6 litters; WT n=9 ganglia/5 embryos/4 litters. Confirms and extends Maynard et al., 2020a.",
+  "notes": "LgDel n=11 ganglia/8 embryos/6 litters; WT n=9 ganglia/5 embryos/4 litters. Confirms and extends Maynard et al., 2020a. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090) and OLS/MGI (khepri lookup-ids); RTX-KG2 TRAPI endpoint returned HTTP 404. Claim-only (semantic_triple: null per DESIGN.md A7): multi-population placode vs neural crest proportion shifts at E10.5.",
   "genotype": "LgDel; Wnt1Cre/+; Rosa26-GNZTg/+",
   "tissue": "E10.5 trigeminal ganglion (CNgV)",
   "assay": "Wnt1Cre lineage tracing and Six1/DAPI immunofluorescence cell counting",
-  "cell_type": "placode-derived and neural crest-derived trigeminal ganglion cell"
+  "cell_type": "placode-derived and neural crest-derived trigeminal ganglion cell",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:3702642",
+  "tissue_id": "UBERON:0001675"
 }

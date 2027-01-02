@@ -8,17 +8,50 @@
   "source_date": "2022-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009937",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:52897",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal neuron differentiation",
+    "object_id": "MP:0009937",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,9 +63,13 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "source_quote": "In wild type, NeuN+ cells were segregated in the lateral CNgV (Fig. 5A), whereas in LgDel, they were distributed more broadly (Fig. 5B). The total frequency of NeuN+ cells as a percentage of all cells (total number of DAPI-labeled nuclei independent of any other label) increased significantly in E10.5 LgDel versus wild-type CNgV (Fig. 5C; LgDel, 30±1%; wild type, 20±1%; P≤0.0001; n=5 ganglia, 4 embryos, 2 litters; wild type, n=4 ganglia, 4 embryos, 3 litters).",
-  "notes": "Results text lists LgDel n=5 ganglia/4 embryos/2 litters and WT n=4 ganglia/4 embryos/3 litters (Fig. 5C legend lists the two sample sizes in reverse order, P<0.00015, t-test).",
+  "notes": "Results text lists LgDel n=5 ganglia/4 embryos/2 litters and WT n=4 ganglia/4 embryos/3 litters (Fig. 5C legend lists the two sample sizes in reverse order, P<0.00015, t-test). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090) and OLS/MGI (khepri lookup-ids); RTX-KG2 TRAPI endpoint returned HTTP 404.",
   "genotype": "LgDel",
   "tissue": "E10.5 trigeminal ganglion (CNgV)",
   "assay": "NeuN (RbFox3) and DAPI immunofluorescence cell counting",
-  "cell_type": "trigeminal ganglion postmitotic neuron"
+  "cell_type": "trigeminal ganglion postmitotic neuron",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:3702642",
+  "tissue_id": "UBERON:0001675",
+  "cell_type_id": "CL:4023169"
 }

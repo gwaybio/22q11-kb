@@ -8,7 +8,33 @@
   "source_date": "2022-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001092",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20471",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:22408",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +45,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,9 +61,12 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "source_quote": "In LgDel CNgV, Six1+ and Six1+/Wnt1Cre+ cells had significantly larger proportions of like cell neighbors than wild type (P<0.0001 and P<0.0004, respectively), and the proportion of Wnt1Cre+ and DAPI+ cells with like neighbors declined (P<0.0001 and P<0.007, respectively; Fig. 3B; see also Fig. 2A1-A6).",
-  "notes": "E10.5 LgDel n=11 ganglia, WT n=9 ganglia. At E9.5, like-neighbor percentages did not differ significantly between genotypes (LgDel n=7, WT n=4).",
+  "notes": "E10.5 LgDel n=11 ganglia, WT n=9 ganglia. At E9.5, like-neighbor percentages did not differ significantly between genotypes (LgDel n=7, WT n=4). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090) and OLS/MGI (khepri lookup-ids); RTX-KG2 TRAPI endpoint returned HTTP 404. Claim-only (semantic_triple: null per DESIGN.md A7): spatial nearest-neighbor aggregation metrics across four CNgV cell classes.",
   "genotype": "LgDel; Wnt1Cre/+; Rosa26-GNZTg/+",
   "tissue": "E10.5 trigeminal ganglion (CNgV)",
   "assay": "immunofluorescence microscopy and nearest-neighbor spatial analysis",
-  "cell_type": "placode-derived and neural crest-derived trigeminal ganglion precursor"
+  "cell_type": "placode-derived and neural crest-derived trigeminal ganglion precursor",
+  "organism_id": "NCBITaxon:10090",
+  "genotype_id": "MGI:3702642",
+  "tissue_id": "UBERON:0001675"
 }
