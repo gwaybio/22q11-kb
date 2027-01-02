@@ -8,7 +8,13 @@
   "source_date": "2023-03-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +25,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "40ee28b0",
   "claim_type": "clinical_outcome",
   "evidence_strength": 3,
@@ -31,5 +43,5 @@
   "claim_text": "In pregnancies flagged as suspected maternal 22q11.2 deletions by massively parallel sequencing cfDNA screening with complete maternal diagnostic testing (n = 97), maternal 22q11.2 deletions are confirmed in 100% (97/97) of cases, and 63.9% (62/97) of confirmed mothers had no documented prior knowledge of the deletion before screening.",
   "source_quote": "Of those 97, a maternal deletion was confirmed in all cases. Of note, of the 97 cases with a confirmed maternal deletion, 35 had knowledge of the maternal deletion prior to testing, while 63.9% presumably did not based on the outcome collection notes.",
   "assay": "massively parallel sequencing cell-free DNA screening and maternal diagnostic testing",
-  "notes": "Out of 177 suspected maternal cases, 105 had maternal testing available and 97 had complete maternal testing (8 incomplete); 35/97 had known maternal deletion prior to cfDNA screening."
+  "notes": "Out of 177 suspected maternal cases, 105 had maternal testing available and 97 had complete maternal testing (8 incomplete); 35/97 had known maternal deletion prior to cfDNA screening. Grounded via SRI Name Resolver + Node Normalizer (accessed 2027-01-02): 22q11.2 deletion syndrome (MONDO:0018923), human (NCBITaxon:9606). Claim-only (semantic_triple: null; maternal diagnostic confirmation and prior-awareness observation)."
 }

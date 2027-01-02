@@ -8,7 +8,13 @@
   "source_date": "2023-03-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +25,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "54961445",
   "claim_type": "clinical_outcome",
   "evidence_strength": 3,
@@ -31,5 +43,5 @@
   "claim_text": "Among pregnancies with screen-positive 22q11.2 deletion cfDNA results, cases with fetal ultrasound findings are significantly more likely to undergo fetal diagnostic testing than cases without ultrasound findings (OR = 3.45, 95% CI: 2.07-5.83, p = 3.889e-07).",
   "source_quote": "Cases with fetal ultrasound findings were significantly more likely (3.45x) to have a fetal diagnostic test than cases without ultrasound (p = 3.889e-07, OR = 3.45, 95% CI: 2.07–5.83).",
   "assay": "prenatal ultrasonography and fetal diagnostic testing",
-  "notes": "Fisher's exact test (p = 3.889e-07). Demonstrates ascertainment/diagnostic follow-up enrichment in ultrasound-positive pregnancies."
+  "notes": "Fisher's exact test (p = 3.889e-07). Demonstrates ascertainment/diagnostic follow-up enrichment in ultrasound-positive pregnancies. Grounded via SRI Name Resolver + Node Normalizer (accessed 2027-01-02): 22q11.2 deletion syndrome (MONDO:0018923), human (NCBITaxon:9606). Claim-only (semantic_triple: null; clinical diagnostic follow-up uptake observation)."
 }

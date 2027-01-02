@@ -8,7 +8,13 @@
   "source_date": "2023-03-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +25,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "d4800646",
   "claim_type": "clinical_outcome",
   "evidence_strength": 3,
@@ -31,6 +43,7 @@
   "claim_text": "In screen-positive 22q11.2 deletion syndrome cases with both cfDNA size estimates and confirmatory microarray data, cfDNA-predicted deletion sizes are highly concordant with microarray-confirmed deletion sizes by linear regression (R^2 = 0.8).",
   "source_quote": "For cases with a predicted size available from cfDNA and confirmed size available from microarray, Figure 4 shows the relationship between the estimated size and the actual size. Using linear regression, sizes were highly concordant between array and cfDNA with an r-square of 0.8.",
   "tissue": "maternal plasma",
+  "tissue_id": "UBERON:0001969",
   "assay": "massively parallel sequencing cell-free DNA screening and chromosomal microarray",
-  "notes": "Linear regression comparing MPS cfDNA 50 kb bin size estimates against confirmed chromosomal microarray deletion sizes (Figure 4)."
+  "notes": "Linear regression comparing MPS cfDNA 50 kb bin size estimates against confirmed chromosomal microarray deletion sizes (Figure 4). Grounded via SRI Name Resolver + Node Normalizer (accessed 2027-01-02): 22q11.2 deletion syndrome (MONDO:0018923), human (NCBITaxon:9606), blood plasma (UBERON:0001969). Claim-only (semantic_triple: null; diagnostic assay size concordance)."
 }

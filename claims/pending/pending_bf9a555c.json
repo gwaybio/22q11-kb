@@ -8,21 +8,60 @@
   "source_date": "2023-03-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001629",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001660",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal heart morphology",
+    "object_id": "HP:0001627",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "bf9a555c",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
@@ -31,5 +70,5 @@
   "claim_text": "Among screen-positive 22q11.2 deletion syndrome pregnancies with prenatal ultrasound anomalies (157/307, 51.1%), cardiac anomalies are the most frequent finding (95/157, 60.5%; 71 isolated and 24 with extracardiac anomalies), most commonly Tetralogy of Fallot, ventricular septal defect, and truncus arteriosus.",
   "source_quote": "Cardiac findings were by far the most frequent anomaly reported on ultrasound (95/157, 60.5%), with 71 isolated cardiac anomalies, and 24 cases of cardiac anomalies accompanied by extracardiac anomalies. The most commonly reported cardiac anomalies were Tetralogy of Fallot (TOF), ventricular septal defect (VSD), and truncus arteriosus.",
   "assay": "prenatal ultrasonography",
-  "notes": "Retrospective ultrasound findings compiled from test requisition forms and provider follow-up notes across 307 screen-positive 22q11.2DS cfDNA cases."
+  "notes": "Retrospective ultrasound findings compiled from test requisition forms and provider follow-up notes across 307 screen-positive 22q11.2DS cfDNA cases. Grounded via SRI Name Resolver + Node Normalizer (accessed 2027-01-02): 22q11.2 deletion syndrome (MONDO:0018923), Abnormal heart morphology (HP:0001627), Tetralogy of Fallot (HP:0001636), Ventricular septal defect (HP:0001629), Truncus arteriosus (HP:0001660), human (NCBITaxon:9606). RTX-KG2 lookup unavailable (TRAPI endpoint 404)."
 }
