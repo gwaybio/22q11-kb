@@ -11,12 +11,23 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0009088",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -33,6 +44,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "claim_type": "phenotype_association",
@@ -43,5 +59,5 @@
   "assay": "Induced Phonological Register",
   "claim_text": "Phoneme omissions accounted for 73% of all phonemic-phonological errors made by Spanish-speaking children and adolescents with 22q11.2 deletion syndrome (n = 8) on the Induced Phonological Register.",
   "source_quote": "Specifically, regarding the types of errors, most (73%) of the phonemic–phonological errors made correspond to omission processes. In this case, the children omitted the production of the phoneme proposed by the evaluation test.",
-  "notes": "Pilot study (n = 8 Spanish-speaking children/adolescents with 22q11.2DS, aged 5-16 years). Note: The paper's subsequent sentences report 16%, 8% (addition), and 3% for other error types, with an apparent printing typo labeling both 16% and 3% as distortion instead of substitution."
+  "notes": "Pilot study (n = 8 Spanish-speaking children/adolescents with 22q11.2DS, aged 5-16 years). Note: The paper's subsequent sentences report 16%, 8% (addition), and 3% for other error types, with an apparent printing typo labeling both 16% and 3% as distortion instead of substitution. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer + EBI OLS4 HPO (khepri.core.batch_ground; RTX-KG2 check unavailable: literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0009088 (Speech articulation difficulties); context: NCBITaxon:9606 (Homo sapiens); assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): quantitative error-type proportion (phoneme omissions = 73%) lacking a distinct HPO phenotype term."
 }
