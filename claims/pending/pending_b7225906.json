@@ -13,18 +13,39 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0020108",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005108",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0020696",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -35,6 +56,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "b7225906",
@@ -43,5 +69,5 @@
   "claim_text": "DiGeorge syndrome can present in adulthood with autoimmune hemolytic anemia (AIHA) in the setting of concurrent viral illness and vitamin B12 deficiency.",
   "source_quote": "We report a case of AIHA secondary to DiGeorge syndrome in an adult female, likely precipitated by a viral illness and vitamin B12 deficiency.",
   "assay": "direct Coombs test (antihuman globulin), antibody elution test, nasopharyngeal respiratory viral PCR, and serum vitamin B12 assay",
-  "notes": "Single case report of an 18-year-old female with known DiGeorge syndrome (history of recurrent childhood infections, patent ductus arteriosus, small VSD, learning disability, and ADHD) presenting with severe macrocytic hypochromic anemia (Hb 3.5 g/dL, MCV 126.1, LDH 640, haptoglobin <10, indirect hyperbilirubinemia, reticulocytes 22.3%), rhinovirus and adenovirus on nasopharyngeal swab, and low-normal vitamin B12 (202) with hypersegmented neutrophils (>6 lobes) on peripheral blood smear."
+  "notes": "Single case report of an 18-year-old female with known DiGeorge syndrome (history of recurrent childhood infections, patent ductus arteriosus, small VSD, learning disability, and ADHD) presenting with severe macrocytic hypochromic anemia (Hb 3.5 g/dL, MCV 126.1, LDH 640, haptoglobin <10, indirect hyperbilirubinemia, reticulocytes 22.3%), rhinovirus and adenovirus on nasopharyngeal swab, and low-normal vitamin B12 (202) with hypersegmented neutrophils (>6 lobes) on peripheral blood smear. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (MONDO/UBERON/NCBITaxon); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7) as a multi-condition adult clinical presentation with concurrent precipitants (Disease-to-Disease has no valid predicate in edge_constraints.yaml). Entities: MONDO:0008564 (DiGeorge syndrome), MONDO:0020108 (autoimmune hemolytic anemia), MONDO:0005108 (viral infectious disease), MONDO:0020696 (vitamin B12 deficiency); context: NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); composite assay left ungrounded."
 }

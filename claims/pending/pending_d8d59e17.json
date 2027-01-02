@@ -13,18 +13,39 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0020108",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0019098",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001882",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -35,6 +56,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "d8d59e17",
@@ -43,5 +69,5 @@
   "claim_text": "Autoimmune hemolytic anemia associated with DiGeorge syndrome can present as isolated single-cell-line autoimmune involvement without concurrent immune thrombocytopenia or leukopenia.",
   "source_quote": "To the best of our knowledge, three cases with AIHA as the sole autoimmune cell line involvement associated with DiGeorge syndrome are reported. This makes it the 4th reported case in the literature to the best of our knowledge.",
   "assay": "complete blood count, direct Coombs test (antihuman globulin), and antibody elution test",
-  "notes": "Case report (18-year-old female with DiGeorge syndrome) with isolated AIHA (Hb 3.5 g/dL, normal platelet count 210 per mm3, WBC 15.3 per mm3 with neutrophilic leukocytosis) and late adult presentation; authors' PubMed review noted most previously reported DiGeorge syndrome AIHA cases occurred with ITP (Evans syndrome) or trilineage cytopenia."
+  "notes": "Case report (18-year-old female with DiGeorge syndrome) with isolated AIHA (Hb 3.5 g/dL, normal platelet count 210 per mm3, WBC 15.3 per mm3 with neutrophilic leukocytosis) and late adult presentation; authors' PubMed review noted most previously reported DiGeorge syndrome AIHA cases occurred with ITP (Evans syndrome) or trilineage cytopenia. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (MONDO/HP/UBERON/NCBITaxon); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7) as a natural-history clinical presentation observation of isolated single-cell-line AIHA without concurrent ITP or leukopenia. Entities: MONDO:0008564 (DiGeorge syndrome), MONDO:0020108 (autoimmune hemolytic anemia), MONDO:0019098 (autoimmune thrombocytopenia), HP:0001882 (Decreased total leukocyte count / leukopenia; normalizes to MONDO:0003785); context: NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); composite assay left ungrounded."
 }

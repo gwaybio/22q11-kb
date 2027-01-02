@@ -13,18 +13,34 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0019532",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0020027",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -35,6 +51,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "5f4bda23",
@@ -43,5 +64,5 @@
   "claim_text": "Autoimmune hemolytic anemia in DiGeorge syndrome can be mediated by warm IgG autoantibodies, characterized by a monospecific direct antiglobulin test positive for anti-IgG and negative for anti-C3d and confirmed by positive antibody elution.",
   "source_quote": "The monospecific AHG was positive for anti‐IgG and negative for anti‐C3d. An eluate was prepared and tested for confirmation of antibodies, and the positive elution test confirmed the presence of warm IgG antibody‐induced autoimmune hemolytic anemia (AIHA).",
   "assay": "monospecific direct Coombs test (antihuman globulin for anti-IgG and anti-C3d) and antibody elution test",
-  "notes": "Observed in an 18-year-old female with DiGeorge syndrome; polyspecific direct Coombs test was also positive, while serum IgG, IgM, C3, and C4 were within normal limits, complete autoimmune screen was negative, and bone-marrow examination showed active hematopoiesis with normal B- and T-cell populations."
+  "notes": "Observed in an 18-year-old female with DiGeorge syndrome; polyspecific direct Coombs test was also positive, while serum IgG, IgM, C3, and C4 were within normal limits, complete autoimmune screen was negative, and bone-marrow examination showed active hematopoiesis with normal B- and T-cell populations. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (MONDO/HP/UBERON/NCBITaxon); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7) as a multi-feature serological/diagnostic characterization of warm IgG-mediated AIHA in DiGeorge syndrome (anti-IgG positive, anti-C3d negative, positive elution). Entities: MONDO:0008564 (DiGeorge syndrome), MONDO:0019532 (autoimmune hemolytic anemia, warm type), HP:0020027 (Direct antiglobulin test positive for IgG); context: NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); composite assay left ungrounded."
 }
