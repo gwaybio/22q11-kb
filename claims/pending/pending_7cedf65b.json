@@ -11,14 +11,42 @@
   "source_date": "2017-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005258",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral cortex morphology",
+    "object_id": "HP:0002538",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -28,5 +56,7 @@
   "claim_text": "Individuals with 22q11.2 deletion syndrome (both with and without autism spectrum disorder) exhibit increased cortical thickness in frontal, insular, and parietal regions compared to typically developing controls.",
   "source_quote": "Both patient groups showed increased CT in comparison to controls in frontal, insular, and parietal areas, largely replicating previous findings (5; 58; 59).",
   "assay": "3T structural MRI (FreeSurfer v5.0)",
-  "notes": "N=116 (61 22q11DS, 55 controls), ages 6-26 years."
+  "notes": "N=116 (61 22q11DS, 55 controls), ages 6-26 years. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (2027-01-01); RTX-KG2 TRAPI check unavailable.",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0002985"
 }

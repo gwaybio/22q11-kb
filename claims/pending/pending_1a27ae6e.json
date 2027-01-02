@@ -11,14 +11,67 @@
   "source_date": "2017-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012443",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005258",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001317",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025100",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031982",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033668",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010662",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal brain morphology",
+    "object_id": "HP:0012443",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -28,5 +81,7 @@
   "claim_text": "Individuals with 22q11.2 deletion syndrome (both with and without autism spectrum disorder) exhibit volumetric reductions relative to typically developing controls in bilateral cerebellum, right hippocampus, right putamen, left amygdala, and ventral diencephalon.",
   "source_quote": "However, both 22q11DS groups had volumetric reductions relative to controls in multiple subcortical regions, including bilateral regions of the cerebellum, right hippocampus and putamen, left amygdala and ventral diencephalon.",
   "assay": "3T structural MRI (FreeSurfer v5.0)",
-  "notes": "N=116 (61 22q11DS, 55 controls), ages 6-26 years."
+  "notes": "N=116 (61 22q11DS, 55 controls), ages 6-26 years. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (2027-01-01); RTX-KG2 TRAPI check unavailable.",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0002985"
 }
