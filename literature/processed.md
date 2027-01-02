@@ -1053,3 +1053,4 @@
 | Wang 2024 | 39496467 | 4 | 2027-01-02 | pending_037f5cb9, pending_78d2800e, pending_0ca27c17, pending_adf63a27 |
 | Accinni 2025 | 39614621 | 9 | 2027-01-02 | 7df1657e, 8e9b3aaa, 090f358d, ea1d1850, ff4b1d3c, 7aa6262e, a08d7f7d, 504403ec, 00b42f76 |
 | Caterino 2025 | 39567195 | 12 | 2027-01-02 | 881d3118, faec5b44, 887adfba, d1495780, 68591127, 91c31573, 3b307611, 33ae53e6, ea1c23d7, 0e0548fa, 520ff40c, 1266b18d |
+| Selten 2025 | 39438700 | 10 | 2027-01-02 | pending_e46e2b84, pending_0c027587, pending_38d2d540, pending_b3a12738, pending_ace91ed5, pending_a9c2202f, pending_02156799, pending_c7c30022, pending_862bc4f0, pending_16b83a03 |
