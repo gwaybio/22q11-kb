@@ -10,7 +10,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0017279",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002015",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001824",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +45,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
@@ -30,5 +62,5 @@
   "claim_text": "In 22q11.2 deletion syndrome-associated early-onset Parkinson's disease, progressive dysphagia can cause weight loss requiring enteral nutritional support and lead to fatal infectious complications.",
   "claim_type": "clinical_outcome",
   "source_quote": "At age 40, progressive dysphagia led to weight loss and required enteral nutritional support. The patient subsequently died from infectious complications related to advanced dysphagia in the context of PD.",
-  "notes": "Case 1 (n = 1; ~2.8 Mb heterozygous 22q11.21 deletion) died at age 40 after 3 years of LCIG follow-up due to infectious complications of advanced dysphagia."
+  "notes": "Case 1 (n = 1; ~2.8 Mb heterozygous 22q11.21 deletion) died at age 40 after 3 years of LCIG follow-up due to infectious complications of advanced dysphagia. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; RTX-KG2 check unavailable: literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7: clinical progression/mortality outcome chain from dysphagia to weight loss and fatal infectious complications; no edge_constraints.yaml predicate applies). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0017279 (young-onset Parkinson disease), MONDO:0005180 (Parkinson disease), HP:0002015 (Dysphagia), HP:0001824 (Weight loss); context: NCBITaxon:9606 (Homo sapiens)."
 }

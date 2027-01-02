@@ -10,7 +10,38 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:15765",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:39585",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0017279",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100660",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +50,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
@@ -30,5 +67,5 @@
   "claim_text": "In 22q11.2 deletion syndrome-associated early-onset Parkinson's disease, continuous intrajejunal levodopa-carbidopa infusion (LCIG) can resolve wearing-off episodes even at a reduced levodopa equivalent daily dose (1300-1400 mg/day), while peak-dose levodopa-induced dyskinesias persist in a less disabling and better tolerated form.",
   "claim_type": "drug_response",
   "source_quote": "At age 37, LCIG therapy was initiated via gastrojejunostomy (3 mL/h daytime, 2 mL/h night; morning bolus 3 mL), leading to significant improvement in motor fluctuations, despite a reduction in the LEDD (1300–1400 mg/day). Under LCIG, wearing‐off episodes resolved, whereas peak‐dose l‐dopa‐induced dyskinesias persisted but were less disabling and better tolerated (Table 2).",
-  "notes": "Case 1 (n = 1; ~2.8 Mb heterozygous 22q11.21 deletion). Pre-LCIG LEDD was ~1800-2000 mg/day with wearing-off ~50% of daytime and disabling peak-dose dyskinesias ~20% of daytime."
+  "notes": "Case 1 (n = 1; ~2.8 Mb heterozygous 22q11.21 deletion). Pre-LCIG LEDD was ~1800-2000 mg/day with wearing-off ~50% of daytime and disabling peak-dose dyskinesias ~20% of daytime. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; RTX-KG2 check unavailable: literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7: two-drug combination infusion regimen LCIG with dose-specific wearing-off resolution and persistent attenuated dyskinesia profile). Entities: CHEBI:15765 (Levodopa), CHEBI:39585 (Carbidopa), MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0017279 (young-onset Parkinson disease), MONDO:0005180 (Parkinson disease), HP:0100660 (Dyskinesia); context: NCBITaxon:9606 (Homo sapiens)."
 }

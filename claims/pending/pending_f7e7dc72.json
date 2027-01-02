@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0017279",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011446",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +40,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
@@ -30,5 +57,5 @@
   "claim_text": "Patients with 22q11.2 deletion syndrome can develop early-onset Parkinson's disease around age 30 accompanied by early psychiatric manifestations.",
   "claim_type": "phenotype_association",
   "source_quote": "In both patients, EOPD developed at about age 30 and was accompanied by early psychiatric manifestations, a combination strongly suggestive of underlying 22q11DS.",
-  "notes": "Case series (n = 2): onset of right-sided resting tremor at ages 32 (Case 1; psychosis) and 29 (Case 2; schizophrenia), with early motor fluctuations at ages 34 and 31, respectively; both had facial dysmorphism, hypocalcemia/hypoparathyroidism, and intellectual disability/learning difficulties."
+  "notes": "Case series (n = 2): onset of right-sided resting tremor at ages 32 (Case 1; psychosis) and 29 (Case 2; schizophrenia), with early motor fluctuations at ages 34 and 31, respectively; both had facial dysmorphism, hypocalcemia/hypoparathyroidism, and intellectual disability/learning difficulties. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; RTX-KG2 check unavailable: literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7: natural-history disease co-occurrence with age-at-onset and early psychiatric manifestations; HAS_PHENOTYPE requires Disease->Phenotype rather than Disease->Disease). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0017279 (young-onset Parkinson disease), MONDO:0005180 (Parkinson disease), HP:0011446 (Abnormality of mental function); context: NCBITaxon:9606 (Homo sapiens)."
 }
