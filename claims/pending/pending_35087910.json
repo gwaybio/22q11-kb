@@ -12,12 +12,30 @@
   "source_year": 2022,
   "source_date": "2022-10-06",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Section 2.1, Table 1; majority of 22q11.2Dup cohort carried the 3 Mb LCR A-D microduplication (14/19), with 5 atypical breakpoints.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000750",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Section 2.1, Table 1; majority of 22q11.2Dup cohort carried the 3 Mb LCR A-D microduplication (14/19), with 5 atypical breakpoints. Grounded 2027-01-02 via SRI Name Resolver & Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), HP:0000750 (Delayed speech and language development), NCBITaxon:9606 (Homo sapiens).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "chromosome 22q11.2 microduplication syndrome",
+    "subject_id": "MONDO:0012020",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Delayed speech and language development",
+    "object_id": "HP:0000750",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "source_quote": "Speech-language milestones were delayed in 79% of children with 22q11.2Dup and 95% of children with 22q11.2DS. Speech-language therapy has been received by 84% of children with 22q11.2Dup, all children with 22q11.2DS, and 27% (3/11) of siblings.",
   "bel_notation": null,
@@ -26,10 +44,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "assay": "medical record review and parental anamnesis"
+  "assay": "medical record review and parental anamnesis",
+  "organism_id": "NCBITaxon:9606"
 }

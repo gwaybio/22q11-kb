@@ -12,8 +12,29 @@
   "source_year": 2022,
   "source_date": "2022-10-06",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Section 3.3; subtest difficulties defined as scores deviating >1 SD from the norm group average.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0034434",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002167",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002463",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Section 3.3; subtest difficulties defined as scores deviating >1 SD from the norm group average. Grounded 2027-01-02 via SRI Name Resolver & Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7: multi-subtest prevalence profile across three CCC-2 subscales (Speech, Use of Context, Coherence). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0034434 (Abnormal communication), HP:0002167 (Abnormality of speech or vocalization), HP:0002463 (Language impairment), NCBITaxon:9606 (Homo sapiens).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,10 +47,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "assay": "Children's Communication Checklist-2 (CCC-2) parental questionnaire"
+  "assay": "Children's Communication Checklist-2 (CCC-2) parental questionnaire",
+  "organism_id": "NCBITaxon:9606"
 }
