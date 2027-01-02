@@ -11,7 +11,23 @@
   "source_date": "2024-10-24",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0003401",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "ClinicalTrial",
+      "identifier": "CLINICALTRIALS:NCT05664412",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,14 +38,20 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "7f987bf3",
   "claim_text": "In youths with 22q11.2 deletion syndrome receiving home-based personalized tACS (n=7), tingling was the most frequent adverse effect in both active (93% of sessions) and sham (79% of sessions) groups and occurred significantly more often during active stimulation (chi2=8.140, adjusted p=0.032).",
   "source_quote": "Tingling was assessed as probably related to stimulation in both active and sham tACS groups. Additionally, it was the most frequent adverse effect in both groups, across all active (93%) and sham (79%) tACS sessions, with significantly more reports in the former group [χ2(1,7) = 8.140, adjusted p = 0.032].",
   "knowledge_level": "statistical_association",
   "assay": "systematic adverse effects questionnaire (Brunoni et al., 2011) during randomized double-blind sham-controlled home-based tACS trial",
-  "notes": "Preliminary results from ongoing trial NCT05664412 (n=7). Tingling was rated as probably related to stimulation in both active and sham groups."
+  "notes": "Preliminary results from ongoing trial NCT05664412 (n=7). Tingling was rated as probably related to stimulation in both active and sham groups. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0003401 (Paresthesia; tingling), CLINICALTRIALS:NCT05664412, NCBITaxon:9606 (Homo sapiens); questionnaire assay ungrounded in OBI. Claim-only (semantic_triple: null per DESIGN.md A7): tACS is a non-drug neuromodulation device (HAS_ADVERSE_EVENT requires Drug subject per edge_constraints.yaml); RTX-KG2 triple check N/A."
 }

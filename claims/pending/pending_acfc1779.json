@@ -11,7 +11,18 @@
   "source_date": "2024-10-24",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "ClinicalTrial",
+      "identifier": "CLINICALTRIALS:NCT05664412",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,14 +33,20 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "acfc1779",
   "claim_text": "In youths with 22q11.2 deletion syndrome (n=7, aged 14-25), 20 home-based remotely supervised personalized bifocal theta-tuned tACS sessions caused no serious adverse events, no clinical trial withdrawals, and no session interruptions due to discomfort.",
   "source_quote": "No sessions were interrupted due to discomfort, and no participants were withdrawn from the clinical trial due to serious adverse events.",
   "knowledge_level": "observation",
   "assay": "systematic adverse effects questionnaire (Brunoni et al., 2011) during randomized double-blind sham-controlled home-based tACS trial",
-  "notes": "Preliminary safety data from ongoing randomized double-blind sham-controlled trial NCT05664412 (n=7 youths with PCR-confirmed 22q11.2DS, 20 sessions over 4 weeks using Starstim-Home Kit targeting left PFC and left temporal cortex)."
+  "notes": "Preliminary safety data from ongoing randomized double-blind sham-controlled trial NCT05664412 (n=7 youths with PCR-confirmed 22q11.2DS, 20 sessions over 4 weeks using Starstim-Home Kit targeting left PFC and left temporal cortex). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), CLINICALTRIALS:NCT05664412, NCBITaxon:9606 (Homo sapiens); questionnaire assay ungrounded in OBI. Claim-only (semantic_triple: null per DESIGN.md A7): summary safety/tolerability profile for non-drug tACS device intervention; RTX-KG2 triple check N/A."
 }

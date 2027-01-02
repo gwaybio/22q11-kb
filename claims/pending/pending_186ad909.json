@@ -11,7 +11,18 @@
   "source_date": "2024-10-24",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "ClinicalTrial",
+      "identifier": "CLINICALTRIALS:NCT05664412",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,14 +33,20 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "186ad909",
   "claim_text": "Youths with 22q11.2 deletion syndrome and their caregivers (n=7) positively evaluated the Starstim-Home Kit tACS device on User Experience Questionnaire (UEQ) perspicuity, efficiency, dependability, and novelty scales, and neutrally on attractiveness and stimulation.",
   "source_quote": "Participants and caregivers positively evaluated the device in terms of perspicuity (i.e., ease of use), efficiency (i.e., solving tasks without unnecessary effort), dependability (i.e., sense of control), and novelty (i.e., innovation and creativity of the product). Neutral evaluations were given for the attractiveness (i.e., overall impression) and stimulation (i.e., excitement and motivation to use the product) dimensions.",
   "knowledge_level": "observation",
   "assay": "User Experience Questionnaire (UEQ)",
-  "notes": "Preliminary feasibility data from ongoing trial NCT05664412 (n=7). UEQ scale thresholds: >0.8 positive, -0.8 to 0.8 neutral, <-0.8 negative (paper text has minor typo '<0.8' for negative in Methods)."
+  "notes": "Preliminary feasibility data from ongoing trial NCT05664412 (n=7). UEQ scale thresholds: >0.8 positive, -0.8 to 0.8 neutral, <-0.8 negative (paper text has minor typo '<0.8' for negative in Methods). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), CLINICALTRIALS:NCT05664412, NCBITaxon:9606 (Homo sapiens); UEQ assay ungrounded in OBI. Claim-only (semantic_triple: null per DESIGN.md A7): measured clinical usability/user-experience outcome for Starstim-Home Kit tACS device; RTX-KG2 triple check N/A."
 }
