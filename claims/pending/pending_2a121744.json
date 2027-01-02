@@ -9,17 +9,40 @@
   "source_date": "2022-03-21",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000649",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of visual evoked potentials",
+    "object_id": "HP:0000649",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,6 +53,8 @@
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "source_quote": "In the 90–140 ms time window, though no significant effect of group was found (ß = −1.03, SE = 0.98, p = 0.29), there was a significant interaction between group and ISI: When compared to their control group, individuals with 22q11.2DS showed more negative amplitudes for the 245 (ß = −0.65, SE = 0.25, p = 0.01), the 495 (ß = −1.54, SE = 0.25, p = 0.001), the 995 (ß = −1.17, SE = 0.25, p = 0.001), and the 2495 (ß = −0.95, SE = 0.25, p = 0.001) ISIs when compared to the shortest ISI (145), suggesting larger adaptation in those with 22q11.2DS (see Fig. 3A).",
-  "notes": "Mixed-effects model on trial-by-trial average of occipital channels O1, Oz, and O2 (N = 33 22q11.2DS vs N = 36 age-matched controls; 2 of 35 recruited 22q11.2DS participants excluded for >30% trial rejection).",
-  "assay": "64-channel scalp EEG visual adaptation paradigm (occipital channels O1, Oz, O2)"
+  "notes": "Mixed-effects model on trial-by-trial average of occipital channels O1, Oz, and O2 (N = 33 22q11.2DS vs N = 36 age-matched controls; 2 of 35 recruited 22q11.2DS participants excluded for >30% trial rejection). Grounded 2027-01-02 via SRI Name Resolver (taxon NCBITaxon:9606) + SRI Node Normalizer (khepri.core.batch_ground) and OLS4 (OBI): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000649 (Abnormality of visual evoked potentials), NCBITaxon:9606 (Homo sapiens), OBI:0002186 (electroencephalography). RTX-KG2 check unavailable (literature.rtx_kg2 absent; public TRAPI v1.4/v1.5 404).",
+  "assay": "64-channel scalp EEG visual adaptation paradigm (occipital channels O1, Oz, O2)",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0002186"
 }
