@@ -9,7 +9,38 @@
   "source_date": "2023-08-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0015075",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031397",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025839",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0030388",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005623",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,17 +51,25 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "79ce6560",
   "claim_text": "Pediatric patients with 22q11.2 deletion syndrome who developed thyroid carcinoma exhibited reduced circulating naive T cells, recent thymic emigrants (RTEs), and switched memory B cells, including a patient without thyroid autoimmunity.",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "source_quote": "In fact, both had reduced numbers of circulating naive T cells, RTEs, and switched B memory. However, these alterations were also present in P2 who never presented thyroid autoimmunity.",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "assay": "lymphocyte immunophenotyping",
-  "notes": "Observed in all three confirmed 22q11.2DS thyroid cancer cases (P1 and P3 with prior thyroid autoimmunity; P2 without thyroid autoimmunity)."
+  "assay_id": null,
+  "notes": "Observed in all three confirmed 22q11.2DS thyroid cancer cases (P1 and P3 with prior thyroid autoimmunity; P2 without thyroid autoimmunity). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (claim-only because claim describes three co-occurring lymphocyte subset alterations across a thyroid carcinoma subcohort; RTX-KG2 TRAPI v1.4 returned HTTP 404)."
 }

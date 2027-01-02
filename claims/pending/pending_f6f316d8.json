@@ -9,7 +9,18 @@
   "source_date": "2023-08-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005075",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,17 +31,25 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "f6f316d8",
   "claim_text": "Papillary thyroid carcinoma with perithyroidal tissue infiltration and cervical lymph node metastasis (T3N1bMx) can develop in pediatric patients with 22q11.2 deletion syndrome.",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "source_quote": "Histologic examination revealed papillary thyroid carcinoma infiltrating the peri-thyroid lax tissues, which was classified as T3N1bMx due to metastatic involvement of four right recurrent lymph nodes (NR1, NR3, NR4) and three right lateral cervical lymph nodes (N1, N2).",
   "tissue": "thyroid gland",
+  "tissue_id": "UBERON:0002046",
   "assay": "histological examination",
-  "notes": "Case 2 (P2): 22q11.2DS confirmed by FISH at 1 month of age; 40 x 30 x 20 mm solid right thyroid nodule with cervical lymphadenopathy detected by routine ultrasound at age 9."
+  "assay_id": null,
+  "notes": "Case 2 (P2): 22q11.2DS confirmed by FISH at 1 month of age; 40 x 30 x 20 mm solid right thyroid nodule with cervical lymphadenopathy detected by routine ultrasound at age 9. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HP:0002895 normalizes to MONDO:0005075 Disease; claim-only because Disease-Disease comorbidity has no predicate in edge_constraints.yaml; RTX-KG2 TRAPI v1.4 returned HTTP 404)."
 }
