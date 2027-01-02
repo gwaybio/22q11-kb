@@ -11,29 +11,52 @@
   "source_tier": "primary",
   "status": "pending",
   "agent_type": "text_mining_agent",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Decreased class-switched memory B cell proportion",
+    "object_id": "HP:0030388",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0030388",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000236",
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": "chromosome 22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0000916",
   "variant": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "71c62d80",
@@ -43,5 +66,5 @@
   "source_quote": "In adults with Ch22q11.2D compared to controls (Figure 4), there was a significantly lower number of switched memory (CD19+CD27+IgM−) B cells. There were no significant differences in total B cell, naïve B cell, or unswitched memory B cell counts in adults.",
   "cell_type": "B cell",
   "assay": "flow cytometry immunophenotyping",
-  "notes": "Figure 4: adult 22q11.2DS patients n=15, adult controls n=24 (Mann-Whitney U test)."
+  "notes": "Figure 4: adult 22q11.2DS patients n=15, adult controls n=24 (Mann-Whitney U test). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0030388 (Decreased class-switched memory B cell proportion; closest canonical HPO term for reduced switched memory B cell counts); context NCBITaxon:9606 (Homo sapiens), CL:0000236 (B cell), UBERON:0000178 (blood), OBI:0000916 (flow cytometry assay). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

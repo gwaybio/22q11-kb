@@ -11,29 +11,52 @@
   "source_tier": "primary",
   "status": "pending",
   "agent_type": "text_mining_agent",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Increased Th1 T cell proportion",
+    "object_id": "HP:0025828",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025828",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000624",
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": "chromosome 22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0000916",
   "variant": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "b49d40c9",
@@ -43,5 +66,5 @@
   "source_quote": "In toddler-aged (1–3.5 years) Ch22q11.2D syndrome patients (Figure 2), there was a significantly elevated percentage of CD3+CD4+IL-4-IFN-γ+ lymphocytes (Th1 cells) compared to controls (p<0.01).",
   "cell_type": "CD3+CD4+ T cell",
   "assay": "intracellular cytokine staining flow cytometry",
-  "notes": "Figure 2: pediatric 22q11.2DS patients n=9, age-matched pediatric controls n=14; exact p=0.0098 (Mann-Whitney U test)."
+  "notes": "Figure 2: pediatric 22q11.2DS patients n=9, age-matched pediatric controls n=14; exact p=0.0098 (Mann-Whitney U test). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0025828 (Increased Th1 T cell proportion); context NCBITaxon:9606 (Homo sapiens), CL:0000624 (CD4-positive, alpha-beta T cell), UBERON:0000178 (blood), OBI:0000916 (flow cytometry assay). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

@@ -11,19 +11,37 @@
   "source_tier": "primary",
   "status": "pending",
   "agent_type": "text_mining_agent",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Oligoclonal T cell expansion",
+    "object_id": "HP:0031430",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031430",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000084",
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": "chromosome 22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
@@ -34,6 +52,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "f3b68b4e",
@@ -43,5 +66,5 @@
   "source_quote": "We used T cell spectratyping and defined oligoclonal and absent Vβ families. The increased aberrant Vβ families in the patients is consistent with a mechanism of homeostatic proliferation.",
   "cell_type": "T cell",
   "assay": "T cell receptor Vbeta spectratyping",
-  "notes": "Table 2: adult 22q11.2DS (n=18) vs adult controls (n=10) had 8.6 vs 1.55 oligoclonal Vbeta families (p=0.0001) and 7.1 vs 1.44 drop-out Vbeta families (p=0.0009); pediatric 22q11.2DS (n=16) had 5.4 oligoclonal and 6.9 drop-out families."
+  "notes": "Table 2: adult 22q11.2DS (n=18) vs adult controls (n=10) had 8.6 vs 1.55 oligoclonal Vbeta families (p=0.0001) and 7.1 vs 1.44 drop-out Vbeta families (p=0.0009); pediatric 22q11.2DS (n=16) had 5.4 oligoclonal and 6.9 drop-out families. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0031430 (Oligoclonal T cell expansion); context NCBITaxon:9606 (Homo sapiens), CL:0000084 (T cell), UBERON:0000178 (blood); TCR Vbeta spectratyping assay left ungrounded (no OBI term). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

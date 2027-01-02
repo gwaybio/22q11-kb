@@ -11,29 +11,52 @@
   "source_tier": "primary",
   "status": "pending",
   "agent_type": "text_mining_agent",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Decreased mitogen-induced T-cell proliferation",
+    "object_id": "HP:0031381",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031381",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000084",
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": "chromosome 22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0003582",
   "variant": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "b6ea3592",
@@ -43,5 +66,5 @@
   "source_quote": "Adults with Ch22q11.2D also had fewer T cells dividing than adult controls. The proliferation index, a measure of the rounds of division amongst dividing cells, was no different between patients and controls.",
   "cell_type": "CD3+ T cell",
   "assay": "CFSE dye dilution flow cytometry with phytohemagglutinin stimulation",
-  "notes": "Figure 1: adult 22q11.2DS patients n=16, adult controls n=46; division index also did not differ between patients and controls."
+  "notes": "Figure 1: adult 22q11.2DS patients n=16, adult controls n=46; division index also did not differ between patients and controls. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0031381 (Decreased mitogen-induced T-cell proliferation); context NCBITaxon:9606 (Homo sapiens), CL:0000084 (T cell), UBERON:0000178 (blood), OBI:0003582 (cell proliferation assay using carboxyfluorescein succinimidyl ester staining). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
