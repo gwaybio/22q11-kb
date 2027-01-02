@@ -10,17 +10,50 @@
   "source_date": "2026-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2626",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "GATA4",
+    "subject_id": "NCBIGene:2626",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "congenital heart disease",
+    "object_id": "MONDO:0005453",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +65,7 @@
   "source_quote": "Also, patients who had GATA4 deletion in exon 6 shared the cardiac phenotype with those diagnosed with 22q11.2DS.",
   "tissue": "heart",
   "assay": "SALSA MLPA P311 assay",
-  "notes": "Small observation among 10 FISH-negative 22q11.2DS-suspected patients screened by MLPA P311; demonstrates 22q11.2DS cardiac phenocopy by GATA4 exon 6 deletion; strength 2 per rubric."
+  "notes": "Small observation among 10 FISH-negative 22q11.2DS-suspected patients screened by MLPA P311; demonstrates 22q11.2DS cardiac phenocopy by GATA4 exon 6 deletion; strength 2 per rubric. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer and OLS4 HPO (RTX-KG2 TRAPI unavailable/404).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000948"
 }
