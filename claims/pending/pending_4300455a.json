@@ -8,7 +8,13 @@
   "source_date": "2003-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +25,22 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "cerebral cortex",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000956",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +54,5 @@
   "knowledge_level": "statistical_association",
   "assay": "quantitative allele-specific expression via RT-PCR and SNaPshot primer extension",
   "source_quote": "When the same procedure was applied to heterozygosity (n=13) and homozygosity (n=7) at SNP rs165599, there was only a nonsignificant trend toward lower C-allele expression at rs4633 (P=.22). For this analysis, the probability was 0.83 that the haplotypes constructed from the Val/Met and rs165599 loci in double heterozygotes are G-G and A-A, corresponding to the haplotypes over- and underrepresented, respectively, in schizophrenia (Shifman et al. 2002).",
-  "notes": "Mean reduction percentages (19% [SD 5%] vs. 16% [SD 5%]) from Table 1. Negative/null finding for rs165599 stratification of overall COMT expression measured at rs4633 (unlike direct measurement of rs165599-containing 3' extended transcripts)."
+  "notes": "Mean reduction percentages (19% [SD 5%] vs. 16% [SD 5%]) from Table 1. Negative/null finding for rs165599 stratification of overall COMT expression measured at rs4633 (unlike direct measurement of rs165599-containing 3' extended transcripts). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (NCBIGene:1312, NCBITaxon:9606, UBERON:0000956); claim-only (semantic_triple: null) because null statistical finding on cis-acting COMT allelic mRNA expression has no predicate in edge_constraints.yaml."
 }
