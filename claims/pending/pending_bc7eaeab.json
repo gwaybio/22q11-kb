@@ -13,11 +13,34 @@
   "source_date": "2022-12-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:94223",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0005093",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0042100",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Dgcr8",
+    "subject_id": "NCBIGene:94223",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "decreased B cell proliferation",
+    "object_id": "MP:0005093",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "Upon LPS activation, fluorescence-labeled DGCR8-deficient B cells showed a 2.9-fold higher fluorescence content of the proliferation dye than the control cells three days after activation, indicating retardation in cell proliferation.",
   "agent_type": "text_mining_agent",
@@ -27,12 +50,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
   "genotype": "CD23-Cre+/- DGCR8fl/fl (C57Bl/6)",
   "assay": "eFluor670 proliferation dye dilution flow cytometry",
-  "notes": "In vitro culture of EasySep-isolated naive splenic B cells stimulated with 10 ug/mL LPS for 3 days; n=4 mice per genotype (Figure 4A).",
+  "notes": "In vitro culture of EasySep-isolated naive splenic B cells stimulated with 10 ug/mL LPS for 3 days; n=4 mice per genotype (Figure 4A). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (NCBIGene, MP, GO, CL, UBERON, OBI, NCBITaxon); RTX-KG2 TRAPI endpoint unreachable (HTTP 404). Entities: NCBIGene:94223 (Dgcr8), MP:0005093 (decreased B cell proliferation), GO:0042100 (B cell proliferation), CL:0000236 (B cell), UBERON:0002106 (spleen), OBI:0000916 (flow cytometry assay), NCBITaxon:10090 (Mus musculus).",
   "cell_type": "B cell",
-  "tissue": "spleen"
+  "tissue": "spleen",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000236",
+  "tissue_id": "UBERON:0002106",
+  "assay_id": "OBI:0000916"
 }

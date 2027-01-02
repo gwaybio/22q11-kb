@@ -13,7 +13,23 @@
   "source_date": "2022-12-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:94223",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008098",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001805",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -27,12 +43,20 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
   "genotype": "CD23-Cre+/- DGCR8fl/fl (C57Bl/6)",
   "assay": "ELISpot",
-  "notes": "Non-immunized mice; n=5 Cre vs n=7 DGCR8-bKO; Mann-Whitney test (Figure 1C). Decrease in splenic IgG-secreting ASCs was apparent but not statistically significant.",
+  "notes": "Non-immunized mice; n=5 Cre vs n=7 DGCR8-bKO; Mann-Whitney test (Figure 1C). Decrease in splenic IgG-secreting ASCs was apparent but not statistically significant. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (NCBIGene, MP, GO, CL, UBERON, OBI, NCBITaxon); RTX-KG2 TRAPI endpoint unreachable (HTTP 404). Claim-only (semantic_triple: null) per DESIGN.md A7: reduction is specific to IgG-secreting ASCs in bone marrow while IgM- and IgA-secreting ASCs are unaltered, so MP:0008098 (decreased plasma cell number) would overgeneralize. Entities: NCBIGene:94223 (Dgcr8), MP:0008098 (decreased plasma cell number), MP:0001805 (decreased IgG level), CL:0000946 (antibody secreting cell), UBERON:0002371 (bone marrow), NCBITaxon:10090 (Mus musculus).",
   "cell_type": "antibody-secreting cell",
-  "tissue": "bone marrow"
+  "tissue": "bone marrow",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000946",
+  "tissue_id": "UBERON:0002371"
 }

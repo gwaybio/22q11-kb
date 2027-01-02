@@ -13,7 +13,33 @@
   "source_date": "2022-12-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:94223",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008495",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008497",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008897",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008498",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -27,11 +53,19 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
   "genotype": "CD23-Cre+/- DGCR8fl/fl (C57Bl/6)",
   "assay": "ELISA",
-  "notes": "Non-immunized 9-18 week old mice; n=6 per genotype (Figure 1D).",
-  "tissue": "serum"
+  "notes": "Non-immunized 9-18 week old mice; n=6 per genotype (Figure 1D). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (NCBIGene, MP, GO, CL, UBERON, OBI, NCBITaxon); RTX-KG2 TRAPI endpoint unreachable (HTTP 404). Claim-only (semantic_triple: null) per DESIGN.md A7: multi-object serum IgG subclass profile spanning four distinct MP phenotypes (IgG1, IgG2b, IgG2c, IgG3). Entities: NCBIGene:94223 (Dgcr8), MP:0008495 (decreased IgG1 level), MP:0008497 (decreased IgG2b level), MP:0008897 (decreased IgG2c level), MP:0008498 (decreased IgG3 level), UBERON:0001977 (blood serum), OBI:0000661 (enzyme-linked immunosorbent assay), NCBITaxon:10090 (Mus musculus).",
+  "tissue": "serum",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001977",
+  "assay_id": "OBI:0000661"
 }

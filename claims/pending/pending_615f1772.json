@@ -13,11 +13,29 @@
   "source_date": "2022-12-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:94223",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008174",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Dgcr8",
+    "subject_id": "NCBIGene:94223",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "decreased follicular B cell number",
+    "object_id": "MP:0008174",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "Flow cytometric analysis of DGCR8-bKO mice revealed a significant decline (~1.7 fold) of splenic FO B cell numbers. In contrast, the MZ B cell population was not significantly altered ( Figure 1B ).",
   "agent_type": "text_mining_agent",
@@ -27,12 +45,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
   "genotype": "CD23-Cre+/- DGCR8fl/fl (C57Bl/6)",
   "assay": "flow cytometry",
-  "notes": "Non-immunized 9-18 week old mice; n=5 Cre controls vs n=7-8 DGCR8-bKO mice; Mann-Whitney test (Figure 1B).",
+  "notes": "Non-immunized 9-18 week old mice; n=5 Cre controls vs n=7-8 DGCR8-bKO mice; Mann-Whitney test (Figure 1B). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (NCBIGene, MP, GO, CL, UBERON, OBI, NCBITaxon); RTX-KG2 TRAPI endpoint unreachable (HTTP 404). Entities: NCBIGene:94223 (Dgcr8, M. musculus), MP:0008174 (decreased follicular B cell number), CL:0000843 (follicular B cell), UBERON:0002106 (spleen), OBI:0000916 (flow cytometry assay), NCBITaxon:10090 (Mus musculus).",
   "cell_type": "follicular B cell",
-  "tissue": "spleen"
+  "tissue": "spleen",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000843",
+  "tissue_id": "UBERON:0002106",
+  "assay_id": "OBI:0000916"
 }

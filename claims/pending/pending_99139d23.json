@@ -2,7 +2,7 @@
   "claim_id": null,
   "pending_id": "99139d23",
   "resurrected_from": null,
-  "claim_text": "After TNP-KLH immunization, CD23-Cre+/- DGCR8fl/fl (DGCR8-bKO) mice have significantly reduced splenic CD138+TACI+ antibody-secreting cells—specifically CD19+B220+ activated B cells (P0), plasmablasts (P1), and CD19+B220- early plasma cells (P2)—whereas splenic CD19-B220- mature plasma cells (P3) remain unaltered.",
+  "claim_text": "After TNP-KLH immunization, CD23-Cre+/- DGCR8fl/fl (DGCR8-bKO) mice have significantly reduced splenic CD138+TACI+ antibody-secreting cells\u2014specifically CD19+B220+ activated B cells (P0), plasmablasts (P1), and CD19+B220- early plasma cells (P2)\u2014whereas splenic CD19-B220- mature plasma cells (P3) remain unaltered.",
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
@@ -13,11 +13,29 @@
   "source_date": "2022-12-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:94223",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008098",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Dgcr8",
+    "subject_id": "NCBIGene:94223",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "decreased plasma cell number",
+    "object_id": "MP:0008098",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "These results are supported by flow cytometry analysis, where we detected significantly reduced numbers of CD138+TACI+ ASCs in the spleen of DGCR8-bKO mice ( Figure 3D , left). Among the CD138+TACI+ cells, especially the numbers of CD19+B220+ activated B cells (P0) and plasmablasts (P1) and CD19+B220- early plasma cells (P2) were significantly reduced, while the numbers of CD19-B220- mature plasma cells (P3) were unaltered (26).",
   "agent_type": "text_mining_agent",
@@ -27,12 +45,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
   "genotype": "CD23-Cre+/- DGCR8fl/fl (C57Bl/6)",
   "assay": "flow cytometry",
-  "notes": "Analyzed day 49 post-immunization; n=9 Cre vs n=12 DGCR8-bKO from 3 experiments (Figure 3D). Bone marrow CD138+TACI+ plasma cells (P2 and P3) did not differ from Cre controls.",
+  "notes": "Analyzed day 49 post-immunization; n=9 Cre vs n=12 DGCR8-bKO from 3 experiments (Figure 3D). Bone marrow CD138+TACI+ plasma cells (P2 and P3) did not differ from Cre controls. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (NCBIGene, MP, GO, CL, UBERON, OBI, NCBITaxon); RTX-KG2 TRAPI endpoint unreachable (HTTP 404). Entities: NCBIGene:94223 (Dgcr8), MP:0008098 (decreased plasma cell number), CL:0000946 (antibody secreting cell), UBERON:0002106 (spleen), OBI:0000916 (flow cytometry assay), NCBITaxon:10090 (Mus musculus).",
   "cell_type": "antibody-secreting cell",
-  "tissue": "spleen"
+  "tissue": "spleen",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000946",
+  "tissue_id": "UBERON:0002106",
+  "assay_id": "OBI:0000916"
 }
