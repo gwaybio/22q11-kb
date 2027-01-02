@@ -14,14 +14,25 @@
   "knowledge_level": "statistical_association",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "CHOP 22q and You Center / Penn Brain Behavior Laboratory cohort (n=384, assessed 11/2010-09/2022); overlaps with prior Penn/CHOP 22q11.2DS CNB cohorts (Gur et al. 2014, Yi et al. 2016, Tang et al. 2017a/b, Gur et al. 2021, Gur et al. 2023)"
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -39,11 +50,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "7306f39b",
   "claim_type": "clinical_outcome",
   "claim_text": "On the Penn computerised neurocognitive battery (CNB), individuals with 22q11.2 deletion syndrome tested in person achieve significantly faster speed scores than those tested remotely on Age Differentiation (t(376) = 1.97, P = 0.05), Non-verbal Reasoning (t(376) = 2.94, P = 0.004), and Spatial Processing (t(376) = 2.41, P = 0.02).",
   "source_quote": "Post hoc analyses with the Tukey–Kramer adjustment for multiple comparisons revealed differences in the Age Differentiation task [t(376) = 1.97, P = 0.05] and the two complex cognition tasks: Non-verbal Reasoning [t(376) = 2.94, P = 0.004] and Spatial Processing [t(376) = 2.41, P = 0.02]. On these three tasks, participants were faster (larger z-scores) for the in-person location compared with the remote location.",
-  "notes": "Tukey-Kramer adjusted post hoc comparisons following significant Location x Test interaction for speed in n=384 participants with 22q11.2DS (222 in-person vs 162 remote, aged 7-35 y, IQ > 70). No significant speed differences were observed on the remaining CNB tasks."
+  "notes": "Tukey-Kramer adjusted post hoc comparisons following significant Location x Test interaction for speed in n=384 participants with 22q11.2DS (222 in-person vs 162 remote, aged 7-35 y, IQ > 70). No significant speed differences were observed on the remaining CNB tasks. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground; RTX-KG2 check unavailable: literature.rtx_kg2 absent): MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens); assay_id left null (no specific OBI term for Penn CNB); claim-only (semantic_triple: null per DESIGN.md A7 — post hoc comparison of measured neurocognitive sub-test speed scores between in-person and remote administration)."
 }
