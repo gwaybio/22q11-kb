@@ -7,7 +7,28 @@
   "source_year": 2023,
   "source_date": "2023-03-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100022",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000718",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012760",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,9 +42,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "0f671ff2",
   "claim_text": "In parents of individuals with 22q11.2 deletion syndrome (N = 125), parent-reported hampered motor functions/skills (β = 0.196, p = 0.047) and excitement/violence (β = 0.252, p = 0.013) are positively associated with parental psychological distress (K6 score), whereas inability to join groups (β = −0.266, p = 0.013) and child's gender (β = −0.215, p = 0.018) are negatively associated in forced-entry multiple regression (R² = 0.372, p = 0.001).",
   "claim_type": "clinical_outcome",
@@ -32,5 +59,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "The results of multiple regression analysis showed that R was 0.610 and the R 2 was 0.372 (p = 0.001). Of the 24 variables, the following five were significantly associated with parental psychological distress (K6 score): child's gender (β = −0.215, p = 0.018), hampered motor functions/skills (β = 0.196, p = 0.047), high trait anxiety (β = 0.265, p = 0.018), inability to join groups (β = −0.266, p = 0.013), and excitement/violence (β = 0. 252, p = 0.013).",
   "assay": "parent-report questionnaire survey (Kessler 6 Scale and 19-item clinical/personal characteristics checklist)",
-  "notes": "Paper text contains a minor spacing typo '0. 252' for excitement/violence β = 0.252 (preserved verbatim in source_quote). Cross-sectional Japanese parent survey (N = 125); 24 predictors entered simultaneously."
+  "notes": "Paper text contains a minor spacing typo '0. 252' for excitement/violence β = 0.252 (preserved verbatim in source_quote). Cross-sectional Japanese parent survey (N = 125); 24 predictors entered simultaneously. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 HPO (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0100022 (Abnormality of movement), HP:0000718 (Aggressive behavior), HP:0012760 (Reduced social reciprocity); context: NCBITaxon:9606 (Homo sapiens); composite questionnaire assay left ungrounded. Claim-only (semantic_triple: null) per DESIGN.md A7: multi-predictor regression of measured parental psychological distress (K6 score) on child behavioral and motor traits."
 }

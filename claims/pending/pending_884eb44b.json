@@ -7,7 +7,18 @@
   "source_year": 2023,
   "source_date": "2023-03-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,9 +32,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "884eb44b",
   "claim_text": "In individuals with 22q11.2 deletion syndrome (N = 125), parent-reported high trait anxiety is significantly associated with parental difficulty communicating with the homeroom teacher in education services (OR = 14.125, 95% CI 3.036–65.727, uncorrected p = 0.001, FDR-corrected p = 0.007) in binomial logistic regression adjusted for parental and child demographics and household income.",
   "claim_type": "clinical_outcome",
@@ -32,5 +49,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "4. Perceived challenges in education services 4‐19 | Communicating with the home room teacher | 14.125 | 3.036–65.727 | 0.001 | 0.007",
   "assay": "parent-report questionnaire survey (83-item medical, welfare, and educational difficulties checklist; binomial logistic regression)",
-  "notes": "Table 4 confirmatory forced-entry binomial logistic regression (item 4-19, education services domain) adjusting for parental age, parental gender, child's age, child's gender, and household income, with FDR correction."
+  "notes": "Table 4 confirmatory forced-entry binomial logistic regression (item 4-19, education services domain) adjusting for parental age, parental gender, child's age, child's gender, and household income, with FDR correction. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 HPO (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000739 (Anxiety); context: NCBITaxon:9606 (Homo sapiens); composite questionnaire assay left ungrounded. Claim-only (semantic_triple: null) per DESIGN.md A7: within-syndrome statistical association between high trait anxiety and educational-service teacher communication difficulty."
 }
