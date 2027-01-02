@@ -919,3 +919,4 @@
 | Quenez 2026 | 42648288 | 7 | 2027-01-01 | 216e80e3, 67ec30c6, ca0e3dcd, 56e724dd, 632cafcd, fbf2d3f4, 83aa95dc |
 | Miller 2026 | 42635044 | 14 | 2027-01-01 | pending_201ff96e,pending_5976f139,pending_04ace9b6,pending_3296f965,pending_52ecf574,pending_153ec3ad,pending_d94e6ed1,pending_983c9a70,pending_c1f46083,pending_312d8a54,pending_ed44718c,pending_93dc3df0,pending_b576cd80,pending_6b5779a3 |
 | Ueki 2026 | 42601939 | 7 | 2027-01-01 | e71af792, 3f90e1e2, d2f73b66, 04551e71, e9403825, 394d617e, 523ff2dc |
+| Forrer 2026 | 42502641 | 6 | 2027-01-01 | 3ba5b8aa,b980eecb,329da8a8,37fe7556,c3fbcb8c,e6d7b784 |
