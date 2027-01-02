@@ -9,7 +9,18 @@
   "source_date": "2022-10-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +31,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "3d4632f8",
   "claim_text": "Among individuals with inherited 22q11.2 deletion syndrome (n = 54; FSIQ >= 50, non-psychotic), maternally inherited deletions (n = 38) are associated with significantly lower full-scale IQ than paternally inherited deletions (n = 16; median 65, range 50-86 vs. median 71.5, range 58-96, p = 0.0350), with an approximately 8-point FSIQ decrement in regression modeling (p = 0.0061).",
   "claim_type": "phenotype_association",
@@ -31,5 +48,5 @@
   "knowledge_level": "statistical_association",
   "assay": "Wechsler intelligence assessment (FSIQ)",
   "source_quote": "However, median FSIQ was significantly lower in maternally than in paternally inherited familial deletions (65, range 50–86 vs. 71.5, range 58–96, respectively, p = 0.0350), with the regression model indicating an ~8 point decrement in FSIQ for this variable (p = 0.0061).",
-  "notes": "Multicenter inherited 22q11.2DS subgroup (n = 54: 38 maternal, 16 paternal). Linear regression adjusting for age at IQ testing, sex, and cohort site (Table 1) estimates +8.17 FSIQ points (95% CI 2.44 to 13.89, p = 0.0061) for paternal vs. maternal inheritance. Authors caution that the paternally inherited subgroup is small (n = 16)."
+  "notes": "Multicenter inherited 22q11.2DS subgroup (n = 54: 38 maternal, 16 paternal). Linear regression adjusting for age at IQ testing, sex, and cohort site (Table 1) estimates +8.17 FSIQ points (95% CI 2.44 to 13.89, p = 0.0061) for paternal vs. maternal inheritance. Authors caution that the paternally inherited subgroup is small (n = 16). Grounding (2027-01-02, SRI Name Resolver + Node Normalizer + EBI OLS4): MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens); semantic_triple left null (claim-only per DESIGN.md A7: quantitative FSIQ comparison between maternally vs. paternally inherited deletions); assay_id left null (no specific OBI term for Wechsler intelligence assessment)."
 }
