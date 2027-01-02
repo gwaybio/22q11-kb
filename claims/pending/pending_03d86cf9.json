@@ -13,11 +13,27 @@
   "source_date": "2022-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:95202",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "Furthermore, mean cortisol level was not associated to the severity of positive or negative psychotic symptoms. This was also the case for CAR and diurnal slope, as well as for the frequency of stress exposure.",
-  "notes": "Authors note that the 22q11DS sample had relatively low levels of psychotic symptoms (SIPS positive mean 0.82 +/- 0.96, negative mean 2.34 +/- 0.88; only 1 participant had a psychotic disorder), limiting power to detect cortisol-psychosis associations.",
+  "notes": "Authors note that the 22q11DS sample had relatively low levels of psychotic symptoms (SIPS positive mean 0.82 +/- 0.96, negative mean 2.34 +/- 0.88; only 1 participant had a psychotic disorder), limiting power to detect cortisol-psychosis associations. Grounded 2027-01-02 via SRI Name Resolver (taxon=NCBITaxon:9606), SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome), CHEBI:95202 (cortisol), HP:0000709 (Psychosis); context: NCBITaxon:9606 (Homo sapiens), UBERON:0001836 (saliva), assay_id left null (composite EIA/CLES/SIPS). Claim-only (semantic_triple: null per DESIGN.md A7): null within-cohort statistical correlations between salivary cortisol/stress and psychotic symptom severity. RTX-KG2 triple check N/A (claim-only).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,11 +42,18 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "saliva",
+  "tissue_id": "UBERON:0001836",
   "assay": "Salimetrics Salivary Cortisol Enzyme Immunoassay Kit; Coddington Life Events Scales (CLES); Structured Interview for Psychosis-Risk Syndromes (SIPS)"
 }
