@@ -7,7 +7,23 @@
   "source_year": 2008,
   "source_date": "2008-06-17",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,10 +37,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "genotype": "chromosome 22q11.2 deletion (FISH-confirmed)",
   "pending_id": "594ab0fc",
   "claim_text": "In children aged 7-14 years with 22q11.2 deletion syndrome, higher fractional anisotropy (FA) in the right parietal white matter cluster is significantly positively correlated with spatial attention invalidity cost score (r = 0.78, p = 0.02), indicating poorer visuospatial attention performance, whereas in typically developing controls right frontal FA correlates negatively with invalidity cost score (r = -0.58, p = 0.03).",
@@ -34,6 +56,8 @@
   "knowledge_level": "statistical_association",
   "source_quote": "Significant Pearson's r correlations showed that, for the 22q11.2DS group, FA was significantly positively correlated with ICS in the right parietal cluster (r = .78, p = .02) while for the TD group FA was significantly negatively correlated with ICS in the right frontal cluster (r = -.58, p = .03). This clearly indicates that higher parietal FA values were related to poorer performance on the task for the 22q11.2DS group.",
   "tissue": "right parietal white matter (superior longitudinal fasciculus) and right frontal white matter (occipito-frontal fasciculus)",
+  "tissue_id": "UBERON:0002437",
   "assay": "diffusion tensor imaging (unsmoothed 5 mm spherical fROIs) correlated with Cueing spatial attention task invalidity cost score (ICS)",
-  "notes": "Pearson's r linear regression between unsmoothed DTI first eigenvariates in 5 mm spherical fROIs and Cueing task invalidity cost score (ICS = invalidly cued RT minus validly cued RT; higher ICS = greater spatial attention impairment)."
+  "assay_id": "OBI:0002985",
+  "notes": "Pearson's r linear regression between unsmoothed DTI first eigenvariates in 5 mm spherical fROIs and Cueing task invalidity cost score (ICS = invalidly cued RT minus validly cued RT; higher ICS = greater spatial attention impairment). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): claim-only (semantic_triple: null per DESIGN.md A7 — within-group correlation between continuous DTI FA and measured spatial attention invalidity cost score). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002500 (Abnormal cerebral white matter morphology), HP:0100543 (Cognitive impairment); context NCBITaxon:9606 (Homo sapiens), UBERON:0002437 (cerebral hemisphere white matter), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check N/A (claim-only; literature.rtx_kg2 absent)."
 }

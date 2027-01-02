@@ -7,7 +7,23 @@
   "source_year": 2008,
   "source_date": "2008-06-17",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,10 +37,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "genotype": "chromosome 22q11.2 deletion (FISH-confirmed)",
   "pending_id": "738a36f9",
   "claim_text": "In children aged 7-14 years with 22q11.2 deletion syndrome, axial diffusivity (AD) in both left and right parietal white matter clusters is significantly positively correlated with spatial attention invalidity cost score (left r = 0.90, p < 0.001; right r = 0.78, p = 0.02), a stronger association than the left-only correlation observed in typically developing controls (r = 0.55, p = 0.004).",
@@ -34,6 +56,8 @@
   "knowledge_level": "statistical_association",
   "source_quote": "For the 22q11.2DS group, AD was significantly positively correlated with ICS in both the left and right parietal clusters (r = .90, p < .001, r = .78, p = .02 respectively). In the TD group AD was also significantly positively correlated with ICS, but only in the left parietal cluster and to a weaker extent than in the 22q11.2DS group (r = .55, p = .004).",
   "tissue": "bilateral parietal white matter (superior longitudinal fasciculus)",
+  "tissue_id": "UBERON:0022246",
   "assay": "diffusion tensor imaging (unsmoothed 5 mm spherical fROIs) correlated with Cueing spatial attention task invalidity cost score (ICS)",
-  "notes": "Pearson's r correlation between unsmoothed DTI AD eigenvariates in 5 mm spherical parietal fROIs and Cueing task invalidity cost score (ICS). Higher AD in parietal clusters relates to worse spatial attention performance. No other DTI-ICS correlations were statistically significant."
+  "assay_id": "OBI:0002985",
+  "notes": "Pearson's r correlation between unsmoothed DTI AD eigenvariates in 5 mm spherical parietal fROIs and Cueing task invalidity cost score (ICS). Higher AD in parietal clusters relates to worse spatial attention performance. No other DTI-ICS correlations were statistically significant. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): claim-only (semantic_triple: null per DESIGN.md A7 — within-group correlation between continuous DTI axial diffusivity and measured spatial attention invalidity cost score). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002500 (Abnormal cerebral white matter morphology), HP:0100543 (Cognitive impairment); context NCBITaxon:9606 (Homo sapiens), UBERON:0022246 (superior longitudinal fasciculus), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check N/A (claim-only; literature.rtx_kg2 absent)."
 }
