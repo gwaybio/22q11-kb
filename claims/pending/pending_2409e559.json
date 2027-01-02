@@ -11,7 +11,58 @@
   "source_date": "2015-02-12",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5625",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8214",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:26220",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9993",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004935",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011678",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,20 +73,25 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
-  "tissue_id": null,
+  "cell_type_id": "CL:2000001",
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0000893",
   "variant": null,
   "pending_id": "2409e559",
   "claim_text": "In a FISH-negative patient with conotruncal heart defects (tetralogy of Fallot, pulmonary atresia, right aortic arch, and multiple aortopulmonary collateral arteries; case 1), quantitative real-time PCR confirmed a hemizygous proximal 22q11.2 microdeletion encompassing PRODH, DGCR6, DGCR5, and DGCR9 while retaining both alleles of DGCR2.",
@@ -43,5 +99,5 @@
   "cell_type": "peripheral blood mononuclear cell",
   "tissue": "peripheral blood",
   "assay": "quantitative real-time PCR",
-  "notes": "Case 1 (6-year-old female, Table 1) had TOF, PA, RAA, and MAPCA with no extracardiac DGS features. Coding regions of flanking genes DGCR2 (distal) and USP18 (proximal) remained intact."
+  "notes": "Case 1 (6-year-old female, Table 1) had TOF, PA, RAA, and MAPCA with no extracardiac DGS features. Coding regions of flanking genes DGCR2 (distal) and USP18 (proximal) remained intact. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer + HGNC + OLS HPO: PRODH=NCBIGene:5625, DGCR6=NCBIGene:8214, DGCR5=NCBIGene:26220 (HGNC:16757; DGCR9 is a previous symbol merged into DGCR5), DGCR2=NCBIGene:9993, 22q11.2 deletion syndrome=MONDO:0018923, Conotruncal defect=HP:0001710, Tetralogy of Fallot=HP:0001636, Pulmonary artery atresia=HP:0004935, Right aortic arch=HP:0012020, TOF/PA/MAPCA=HP:0011678; context NCBITaxon:9606, CL:2000001, UBERON:0000178, OBI:0000893. Claim-only (semantic_triple: null): multi-gene hemizygous microdeletion in single case."
 }

@@ -11,7 +11,13 @@
   "source_date": "2015-02-12",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8214",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,12 +28,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
@@ -35,7 +46,7 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0000893",
   "variant": null,
   "pending_id": "8b976e97",
   "claim_text": "Quantitative real-time PCR gene-dosage analysis detected no copy number variation in DGCR6 among 50 healthy control individuals (0/50), indicating that DGCR6 copy number alterations are not common in healthy individuals.",
@@ -43,5 +54,5 @@
   "cell_type": null,
   "tissue": null,
   "assay": "quantitative real-time PCR",
-  "notes": "Control cohort (n=50) analyzed by qPCR for DGCR6 dosage to contrast with 2/6 conotruncal heart defect cases carrying proximal 22q11.2 CNVs involving DGCR6."
+  "notes": "Control cohort (n=50) analyzed by qPCR for DGCR6 dosage to contrast with 2/6 conotruncal heart defect cases carrying proximal 22q11.2 CNVs involving DGCR6. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606): DGCR6=NCBIGene:8214; context NCBITaxon:9606, OBI:0000893. Claim-only (semantic_triple: null): healthy control baseline CNV frequency observation (0/50)."
 }

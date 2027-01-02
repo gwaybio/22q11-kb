@@ -11,7 +11,23 @@
   "source_date": "2015-02-12",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,20 +38,25 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
-  "tissue_id": null,
+  "cell_type_id": "CL:2000001",
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0001274",
   "variant": null,
   "pending_id": "79752b1f",
   "claim_text": "High-resolution Affymetrix CytoScan HD array copy number analysis detected atypical proximal 22q11.2 DiGeorge critical region CNVs in 2 of 6 FISH-negative patients with conotruncal heart defects: a ~108.0-375.6 kb monoallelic deletion in case 1 and a ~87.9-375.6 kb duplication in case 2, with no DiGeorge critical region CNVs in the remaining 4 patients.",
@@ -43,5 +64,5 @@
   "cell_type": "peripheral blood mononuclear cell",
   "tissue": "peripheral blood",
   "assay": "Affymetrix CytoScan HD high-resolution array copy number analysis",
-  "notes": "CNVs reside in the proximal LCR-A region of the DiGeorge critical region. Parental DNA was not available to determine de novo vs inherited origin. No other likely disease-causing CNVs were detected in any of the 6 patients."
+  "notes": "CNVs reside in the proximal LCR-A region of the DiGeorge critical region. Parental DNA was not available to determine de novo vs inherited origin. No other likely disease-causing CNVs were detected in any of the 6 patients. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer: 22q11.2 deletion syndrome=MONDO:0018923, chromosome 22q11.2 microduplication syndrome=MONDO:0012020, Conotruncal defect=HP:0001710; context NCBITaxon:9606, CL:2000001, UBERON:0000178, OBI:0001274. Claim-only (semantic_triple: null): regional CNV cohort observation (deletion + duplication) without single Gene/Mutation CURIE."
 }
