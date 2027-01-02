@@ -16,7 +16,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,12 +31,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +54,5 @@
   "assay": "cross-sectional survey",
   "assay_id": null,
   "variant": null,
-  "notes": "Single-region cross-sectional survey (Northwest Ohio; 22/77 providers responded, 29% response rate; n = 6 OB/GYN residents). One trainee gave discordant answers, recognizing that the clinic panel included 22q11.2DS while reporting never ordering it."
+  "notes": "Single-region cross-sectional survey (Northwest Ohio; 22/77 providers responded, 29% response rate; n = 6 OB/GYN residents). One trainee gave discordant answers, recognizing that the clinic panel included 22q11.2DS while reporting never ordering it. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens); assay_id left null (cross-sectional survey). Claim-only (semantic_triple: null per DESIGN.md A7): descriptive provider survey observation of NIPT ordering practices; RTX-KG2 triple check N/A."
 }
