@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:84062",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0019",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,9 +51,11 @@
   "knowledge_level": "observation",
   "source_quote": "Importantly, putative novel interactors such as the exocyst subunits (sec6 and sec8), snap29, and peroxiredoxin I also coprecipitated selectively with FLAG-dysbindin. Importantly, abundant proteins such as cofilin and actin were not found in FLAG-dysbindin precipitates (Fig. 5A, compare lanes 3, 4).",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "cell_line": "SH-SY5Y",
+  "cell_line_id": "CVCL_0019",
   "cell_type": "neuroblastoma cell",
   "construct": "3x-FLAG-Dysbindin",
   "assay": "DSP in vivo crosslinking, FLAG immunoaffinity chromatography, and immunoblot",
-  "notes": "Figure 5A biochemical confirmation: SNAP29 detected by polyclonal anti-SNAP29 (Synaptic Systems 111 303) in FLAG-peptide eluate from 3x-FLAG-Dysbindin SH-SY5Y cells (lane 4) and absent in untransfected SH-SY5Y control (lane 3); cofilin and actin served as negative controls."
+  "notes": "Figure 5A biochemical confirmation: SNAP29 detected by polyclonal anti-SNAP29 (Synaptic Systems 111 303) in FLAG-peptide eluate from 3x-FLAG-Dysbindin SH-SY5Y cells (lane 4) and absent in untransfected SH-SY5Y control (lane 3); cofilin and actin served as negative controls. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and Cellosaurus: NCBIGene:9342 (SNAP29), NCBIGene:84062 (DTNBP1/dysbindin), CVCL_0019 (SH-SY5Y), NCBITaxon:9606 (Homo sapiens); cell_type_id null (tumor cell line) and assay_id null (composite crosslinking/co-IP/immunoblot assay). Claim-only (semantic_triple: null, DESIGN.md A7: protein-protein co-immunoprecipitation has no matching predicate in edge_constraints.yaml). RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }

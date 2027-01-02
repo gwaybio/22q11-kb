@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:84062",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:63915",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0019",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,9 +56,11 @@
   "knowledge_level": "observation",
   "source_quote": "Importantly, we identified several novel putative BLOC-1 interacting proteins (listed in Table 2 and depicted in Fig. 3). Those include two clathrin heavy-chain isoforms, members of two tethering complexes, the COG and the exocyst complex; redox enzymes (peroxiredoxins I and II), membrane proteins such as the SNARE Snap29 and the potassium channel KCNQ5, as well as proteins involved in axonal guidance and growth CRMP4 and αN-catenin (Fig. 3C, Table 2; Schmidt and Strittmatter, 2007; Suzuki and Takeichi, 2008).",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "cell_line": "SH-SY5Y",
+  "cell_line_id": "CVCL_0019",
   "cell_type": "neuroblastoma cell",
   "construct": "3x-FLAG-Dysbindin; 3x-FLAG-Muted",
   "assay": "DSP in vivo crosslinking, FLAG immunoaffinity chromatography, and SILAC LC/MS/MS",
-  "notes": "Table 2 entry #13 (IPI00032831.4, Synaptosomal-associated protein 29, SNAP29): Dysbindin-Flag3x SILAC R10K8/R0K0 = 9.49 (8 spectral counts; 2 non-SILAC MS/MS spectral counts); Muted-Flag3x SILAC R10K8/R0K0 = 6.32 (15 spectral counts); total 25 spectral counts across three SILAC and one non-SILAC MS/MS experiments after subtracting untransfected bead proteome."
+  "notes": "Table 2 entry #13 (IPI00032831.4, Synaptosomal-associated protein 29, SNAP29): Dysbindin-Flag3x SILAC R10K8/R0K0 = 9.49 (8 spectral counts; 2 non-SILAC MS/MS spectral counts); Muted-Flag3x SILAC R10K8/R0K0 = 6.32 (15 spectral counts); total 25 spectral counts across three SILAC and one non-SILAC MS/MS experiments after subtracting untransfected bead proteome. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and Cellosaurus: NCBIGene:9342 (SNAP29), NCBIGene:84062 (DTNBP1/dysbindin), NCBIGene:63915 (BLOC1S5/muted), CVCL_0019 (SH-SY5Y), NCBITaxon:9606 (Homo sapiens); cell_type_id null (tumor cell line) and assay_id null (composite crosslinking/co-IP/SILAC-MS assay). Claim-only (semantic_triple: null, DESIGN.md A7: protein-protein physical association/co-IP has no matching predicate in edge_constraints.yaml). RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }

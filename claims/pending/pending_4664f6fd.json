@@ -8,9 +8,47 @@
   "source_date": "2012-03-14",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "SNAP29",
+    "subject_id": "NCBIGene:9342",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "schizophrenia",
+    "object_id": "MONDO:0005090",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8218",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:84062",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +57,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,6 +73,7 @@
   "knowledge_level": "observation",
   "source_quote": "Strikingly, the dysbindin interactors Snap29 and the clathrin heavy-chain isoform CLTCL1 (CHC22) were among those proteins whose genes are most frequently affected in schizophrenia individuals (Table 3). These two genes are located within the chromosome 22q11.2 region.",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "genomic copy number variation overlap analysis (GRCh37/hg19 liftOver of International Schizophrenia Consortium BED data)",
-  "notes": "Table 3: SNAP29 affected by 8 hemideletions in ISC schizophrenia cases (6 recurrent 22q11.21 BP A-D deletions shared with CLTCL1: IDs 379, 269, 1133, 994, 494, 357; 2 recurrent 22q11.21 BP B-D deletions: IDs 1057, 1309; coordinates GRCh37/hg19) and 0 of 3,181 ISC controls (also absent in 3,853 combined controls including Buizer-Voskamp et al., 2011)."
+  "notes": "Table 3: SNAP29 affected by 8 hemideletions in ISC schizophrenia cases (6 recurrent 22q11.21 BP A-D deletions shared with CLTCL1: IDs 379, 269, 1133, 994, 494, 357; 2 recurrent 22q11.21 BP B-D deletions: IDs 1057, 1309; coordinates GRCh37/hg19) and 0 of 3,181 ISC controls (also absent in 3,853 combined controls including Buizer-Voskamp et al., 2011). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 (MONDO/HPO): NCBIGene:9342 (SNAP29) GENE_ASSOCIATED_WITH_CONDITION MONDO:0005090 (schizophrenia); related MONDO:0018923 (22q11.2 deletion syndrome), HP:0100753 (Schizophrenia), NCBIGene:8218 (CLTCL1), NCBIGene:84062 (DTNBP1/dysbindin), NCBITaxon:9606 (Homo sapiens); assay_id null (computational BED overlap analysis). RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }
