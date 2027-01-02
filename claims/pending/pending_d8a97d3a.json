@@ -7,22 +7,51 @@
   "source_date": "2025-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:91179",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0010959",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "SCARF2",
+    "subject_id": "NCBIGene:91179",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "van den Ende-Gupta syndrome",
+    "object_id": "MONDO:0010959",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "d8a97d3a",
   "claim_text": "A paternally inherited hemizygous SCARF2 start-loss variant (NM_182895.5:c.3G>A, NP_878315.2:p.(Met?)) in trans to a de novo 22q11.21 deletion causes autosomal recessive Van den Ende-Gupta syndrome as a dual molecular diagnosis with 22q11.2 deletion syndrome.",
   "claim_type": "genetic_association",
@@ -30,9 +59,16 @@
   "evidence_type": "ECO:0000180",
   "source_quote": "ES reanalysis allowed the identification of a paternally inherited SNV, affecting the initiation codon of the SCARF2 gene: NM_182895.5:c.3G > A, NP_878315.2:p.(Met?) (Figure 3B). This variant had never been reported and was considered pathogenic based on the ACMG criteria (Richards et al. 2015) (PM3, PVS1, and PM2). This gene, being located in the 22q11.21 region, was responsible for the VDEGS, following a compound heterozygous transmission of both pathogenic deletion and SNV.",
   "assay": "exome sequencing",
+  "assay_id": "OBI:0002118",
   "variant": {
     "text": "c.3G>A",
-    "reference_sequence": "NM_182895.5"
+    "reference_sequence": "NM_182895.5",
+    "genomic_hgvs": "NC_000022.11:g.20437752C>T",
+    "mane_c_hgvs": "NM_182895.5:c.3G>A",
+    "mane_p_hgvs": "NP_878315.2:p.(Met1?)",
+    "tool": "VariantValidator",
+    "tool_version": "4.0.1.dev7+gbdab9c72f",
+    "normalized_date": "2027-01-02"
   },
-  "notes": "Single prenatal case report (n=1), second reported case of 22q11.21 deletion unmasking recessive SCARF2-related Van den Ende-Gupta syndrome (following Bedeschi et al. 2010 / C9792). CMA identified a de novo typical 22q11.21 deletion of minimal size 2.4 Mb (arr[GRCh37]22q11.21(19023824_21464119)x1dn), confirmed by TBX1/TUPLE1 FISH. Trio ES reanalysis identified paternally inherited SCARF2 NM_182895.5:c.3G>A, NP_878315.2:p.(Met?), classified as pathogenic by ACMG criteria (PM3, PVS1, PM2)."
+  "notes": "Single prenatal case report (n=1), second reported case of 22q11.21 deletion unmasking recessive SCARF2-related Van den Ende-Gupta syndrome (following Bedeschi et al. 2010 / C9792). CMA identified a de novo typical 22q11.21 deletion of minimal size 2.4 Mb (arr[GRCh37]22q11.21(19023824_21464119)x1dn), confirmed by TBX1/TUPLE1 FISH. Trio ES reanalysis identified paternally inherited SCARF2 NM_182895.5:c.3G>A, NP_878315.2:p.(Met?), classified as pathogenic by ACMG criteria (PM3, PVS1, PM2). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer and EBI OLS4 (OBI): NCBIGene:91179 (SCARF2, NCBITaxon:9606), MONDO:0010959 (van den Ende-Gupta syndrome), MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens), OBI:0002118 (exome sequencing assay). Variant normalized via VariantValidator 4.0.1.dev7+gbdab9c72f (NC_000022.11:g.20437752C>T; MANE Select NM_182895.5:c.3G>A / NP_878315.2:p.(Met1?)). RTX-KG2 TRAPI endpoint unreachable (DNS resolution failed)."
 }

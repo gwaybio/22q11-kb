@@ -7,7 +7,63 @@
   "source_date": "2025-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0010959",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000778",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0009110",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002101",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001321",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005684",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001162",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0040022",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001762",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -18,11 +74,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "fd8b5355",
   "claim_text": "Fetal autopsy and radiography at 30+3 gestational weeks in a fetus with dual 22q11.21 deletion syndrome and Van den Ende-Gupta syndrome revealed thymic hypoplasia, diaphragmatic eventration with abnormal lung lobulation, cerebellar hypoplasia, distal arthrogryposis of all limbs, bilateral postaxial hand polydactyly with 2nd-digit clinodactyly, talipes equinovarus, and facial dysmorphism without craniosynostosis.",
   "claim_type": "phenotype_association",
@@ -30,5 +92,6 @@
   "evidence_type": "ECO:0000180",
   "source_quote": "Given the presence of unusual distal upper limb phenotype, fetal autopsy was performed and revealed additional features including distal arthrogryposis of all limbs, postaxial polydactyly of both hands with clinodactyly of the 2nd digit (Figure 4), and facial features (hypertelorism, short philtrum, low‐set ears and hypoplastic lobes, microstomia, and microretrognathism). The thymus appeared hypoplastic. The diaphragmatic eventration was confirmed, associated with abnormal lung lobulation (right two lobes with incomplete fissure and unique left lobe). The prenatally diagnosed talipes equinovarus and cerebellar hypoplasia were also described. In addition, fetal X‐rays were performed, supporting the presence of micrognathia, talipes equinovarus, contractures of all limbs and the absence of craniosynostosis (Figure 5).",
   "assay": "fetal autopsy and radiography",
-  "notes": "Single prenatal case report (n=1; termination of pregnancy at 30+3 WG). Facial features included hypertelorism, short philtrum, low-set ears with hypoplastic lobes, microstomia, and microretrognathism; abnormal lung lobulation consisted of a two-lobed right lung with incomplete fissure and a single-lobed left lung. Distal arthrogryposis and facial features prompted ES reanalysis revealing SCARF2-related Van den Ende-Gupta syndrome."
+  "assay_id": null,
+  "notes": "Single prenatal case report (n=1; termination of pregnancy at 30+3 WG). Facial features included hypertelorism, short philtrum, low-set ears with hypoplastic lobes, microstomia, and microretrognathism; abnormal lung lobulation consisted of a two-lobed right lung with incomplete fissure and a single-lobed left lung. Distal arthrogryposis and facial features prompted ES reanalysis revealing SCARF2-related Van den Ende-Gupta syndrome. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer and EBI OLS4 (HPO): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0010959 (van den Ende-Gupta syndrome), HP:0000778 (Hypoplasia of the thymus), HP:0009110 (Diaphragmatic eventration), HP:0002101 (Abnormal lung lobation), HP:0001321 (Cerebellar hypoplasia), HP:0005684 (Distal arthrogryposis), HP:0001162 (Postaxial hand polydactyly), HP:0040022 (Clinodactyly of the 2nd finger), HP:0001762 (Talipes equinovarus), HP:0001999 (Abnormal facial shape); context NCBITaxon:9606 (Homo sapiens), assay_id left null (composite autopsy + radiography assay). Claim-only (semantic_triple: null per DESIGN.md A7): multi-phenotype autopsy/radiography observation in a dual molecular diagnosis; RTX-KG2 triple check N/A."
 }
