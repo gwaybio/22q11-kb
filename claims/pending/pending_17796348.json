@@ -13,11 +13,54 @@
   "source_date": "2021-05-24",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:3766",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0001301",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000722",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0001409",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002248",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005414",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Clozapine",
+    "subject_id": "CHEBI:3766",
+    "predicate": "HAS_ADVERSE_EVENT",
+    "object": "rumination disorder",
+    "object_id": "MONDO:0001301",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "Interestingly, a dose‐dependent correlation between clozapine and compulsive symptoms was established: esophageal compulsive rumination and self‐induced regurgitation caused histopathologic damages of esophageal mucosa determining several caffean vomiting episodes. We suggest a tight correlation between clozapine‐induced compulsive symptoms and pharmacodynamic effects on gastroenteric system, as corroborated ex adiuvantibus by the prompt improvement of esophageal lesions at the time of clozapine suspension.",
   "curation_history": [
@@ -25,23 +68,28 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "esophagus",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001043",
   "genotype": "22q11.2 deletion (diagnosed by aCGH)",
   "genotype_id": null,
   "construct": null,
   "assay": "esophagogastroduodenoscopy (EGDS)",
   "assay_id": null,
   "variant": null,
-  "notes": "Single case report (n=1, 19-year-old female with aCGH-confirmed 22q11.2DS and treatment-resistant schizophrenia). EGDS in April 2019 confirmed reflux esophagitis with nonbleeding erosions, hyperemia, and edema of the distal esophagus; repeat EGDS in August 2019 after clozapine discontinuation showed improvement. Re-increasing clozapine to 200 mg/day in January 2020 caused rumination and regurgitation to reappear, which attenuated after adding fluvoxamine up to 75 mg/day."
+  "notes": "Single case report (n=1, 19-year-old female with aCGH-confirmed 22q11.2DS and treatment-resistant schizophrenia). EGDS in April 2019 confirmed reflux esophagitis with nonbleeding erosions, hyperemia, and edema of the distal esophagus; repeat EGDS in August 2019 after clozapine discontinuation showed improvement. Re-increasing clozapine to 200 mg/day in January 2020 caused rumination and regurgitation to reappear, which attenuated after adding fluvoxamine up to 75 mg/day. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO/UBERON/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple CHEBI:3766 HAS_ADVERSE_EVENT MONDO:0001301 (positive) captures clozapine-induced gastroesophageal rumination (MONDO:0001301 rumination disorder, distinct from mental HP:0025771). Entities: CHEBI:3766 (Clozapine), MONDO:0001301 (rumination disorder), HP:0000722 (Compulsive behaviors), MONDO:0001409 (esophagitis), HP:0002248 (Hematemesis), MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005414 (treatment-refractory schizophrenia); context: NCBITaxon:9606 (Homo sapiens), UBERON:0001043 (esophagus), assay_id left null (EGDS lacks an OBI term)."
 }

@@ -13,11 +13,39 @@
   "source_date": "2021-05-24",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:3766",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005414",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100785",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Clozapine",
+    "subject_id": "CHEBI:3766",
+    "predicate": "TREATS",
+    "object": "treatment-refractory schizophrenia",
+    "object_id": "MONDO:0005414",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "Finally, clozapine was introduced with progressive dosage up to 200 mg/die, leading to a cognitive and relational improvement, as well as a significant reduction of insomnia.",
   "curation_history": [
@@ -25,12 +53,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +76,5 @@
   "assay": "clinical psychiatric evaluation (SCID-I/P, PANSS)",
   "assay_id": null,
   "variant": null,
-  "notes": "Single case report (n=1, 19-year-old female with aCGH-confirmed 22q11.2DS and treatment-resistant schizophrenia). Prior trials of quetiapine ER, risperidone, aripiprazole, clomipramine, mirtazapine, and valproate had low benefit; disorganized behavior and sweet-food compulsions persisted on clozapine."
+  "notes": "Single case report (n=1, 19-year-old female with aCGH-confirmed 22q11.2DS and treatment-resistant schizophrenia). Prior trials of quetiapine ER, risperidone, aripiprazole, clomipramine, mirtazapine, and valproate had low benefit; disorganized behavior and sweet-food compulsions persisted on clozapine. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple CHEBI:3766 TREATS MONDO:0005414 (positive) captures clinical improvement on clozapine (cognitive/relational improvement and reduced insomnia) in 22q11.2DS treatment-refractory schizophrenia. Entities: CHEBI:3766 (Clozapine), MONDO:0005414 (treatment-refractory schizophrenia), MONDO:0018923 (22q11.2 deletion syndrome), HP:0100785 (Insomnia); context: NCBITaxon:9606 (Homo sapiens), assay_id left null (SCID-I/P and PANSS lack OBI terms)."
 }
