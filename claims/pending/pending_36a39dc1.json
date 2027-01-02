@@ -10,7 +10,20 @@
   "source_year": 2021,
   "source_date": "2021-06-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12929",
+      "name": "Crkl",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008428",
+      "name": "abnormal spatial working memory",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_tier": "primary",
@@ -21,13 +34,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse (C57BL/6J)",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "Crkl+/- (congenic heterozygous, exon 1 targeted with neomycin cassette, backcrossed >=12 generations to C57BL/6J, Jackson Laboratory #006910)",
+  "genotype_id": null,
   "pending_id": "36a39dc1",
   "claim_text": "Congenic heterozygous Crkl+/- male mice on a C57BL/6J background do not differ from Crkl+/+ wild-type littermates in spontaneous alternation in a T-maze across 0 s, 15 s, and 30 s intertrial intervals (Mann-Whitney U = 81, p = 0.2749; U = 75, p = 0.1559; U = 87, p = 0.4734).",
   "assay": "spontaneous alternation in T-maze (0 s, 15 s, 30 s intertrial intervals)",
+  "assay_id": "OBI:0003712",
   "source_quote": "Crkl+/+ and Crkl+/− mice were indistinguishable in terms of reciprocal social interaction (Genotype, F(1, 26) = 0.004, p = 0.949; Genotype x Session, F(1, 26) = 0.005, p = 0.946), spontaneous alternation in the T-maze (0 s, U = 81, p = 0.2749; 15 s, U = 75, p = 0.1559; 30 s, U = 87, p = 0.4734), anxiety-related behaviors in the EPM (% of time spent in the open arms of EPM, U = 57.5, p = 0.4134; % frequency of visits to the open arms of EPM, U = 52.5, p = 0.2643), and locomotor activity in the inescapable open field (Genotype, F(1, 23) = 2.491, p = 0.128; Genotype × Time, F(5, 115) = 0.387, p = 0.857).",
-  "notes": "Negative result (absence of genotype effect on working memory and memory-based repetitive behavior). Male mice tested starting at 2 months of age (Crkl+/+ n = 15, Crkl+/- n = 14); nonparametric Mann-Whitney U tests used due to Shapiro-Wilk normality violations. Shared quote with other assays in the behavioral battery."
+  "notes": "Negative result (absence of genotype effect on working memory and memory-based repetitive behavior). Male mice tested starting at 2 months of age (Crkl+/+ n = 15, Crkl+/- n = 14); nonparametric Mann-Whitney U tests used due to Shapiro-Wilk normality violations. Shared quote with other assays in the behavioral battery. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (OBI); RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding for T-maze spontaneous alternation (p = 0.2749, 0.1559, 0.4734); entities NCBIGene:12929 (Crkl), MP:0008428 (abnormal spatial working memory); context NCBITaxon:10090, OBI:0003712; genotype_id left null."
 }
