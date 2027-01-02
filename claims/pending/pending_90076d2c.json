@@ -10,7 +10,18 @@
   "source_date": "1994-06-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008644",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,16 +32,23 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "90076d2c",
   "claim_text": "In a 25-year-old woman with clinically diagnosed velo-cardio-facial syndrome and a normal 46,XX karyotype at 450-band resolution, FISH analysis of peripheral blood lymphocyte metaphase chromosomes using cosmid probe N25 detected a chromosome 22q11 microdeletion at locus D22S75.",
   "claim_type": "genetic_association",
   "cell_type": "peripheral blood lymphocyte",
+  "cell_type_id": "CL:0000542",
   "assay": "fluorescence in situ hybridisation (FISH) using cosmid probe N25 for locus D22S75 with internal control probe pH17(D22S39) and 450-band karyotype",
   "source_quote": "At age 18, a diagnosis of velo-cardio-facial syndrome was made at a medical genetic clinic based on the facial features, cardiac anomalies, and delayed development. A karyotype at 450 band resolution was normal: 46, XX. At age 25, a fluorescence in situ hybridisation (FISH) assay was performed using a cosmid probe N25 for locus D22S75 (Oncor Inc., Gaithersburg). The probe, which was previously shown to be deleted in patients with VCFS [ Driscoll et al., 1992 ], was hybridized to metaphase chromosomes from peripheral blood lymphocytes along with an internal control probe pH17(D22S39). The probes were digoxigenin-labelled and detected with FITC-labelled anti-digoxigenin; the chromosomes were counterstained with propidium iodide. A microdeletion was detected at the site of the N25 probe.",
-  "notes": "Case 1 (Ms. A), n=1 case report from a two-patient clinical report (strength 2). Confirms 22q11.2 microdeletion at D22S75 (N25) despite normal 450-band karyotype."
+  "notes": "Case 1 (Ms. A), n=1 case report from a two-patient clinical report (strength 2). Confirms 22q11.2 microdeletion at D22S75 (N25) despite normal 450-band karyotype. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008644 (velocardiofacial syndrome); D22S75 is an anonymous STS/cosmid marker without an NCBIGene/HGNC CURIE. Context: NCBITaxon:9606 (Homo sapiens), CL:0000542 (lymphocyte); composite FISH + karyotype assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7: diagnostic cytogenetic/FISH microdeletion detection at an anonymous locus; RTX-KG2 N/A)."
 }

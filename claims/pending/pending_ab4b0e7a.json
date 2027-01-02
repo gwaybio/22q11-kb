@@ -10,26 +10,80 @@
   "source_date": "1994-06-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:8028",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008644",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002360",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000746",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000737",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000713",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Perphenazine",
+    "subject_id": "CHEBI:8028",
+    "predicate": "TREATS",
+    "object": "Psychosis",
+    "object_id": "HP:0000709",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "ab4b0e7a",
   "claim_text": "In a patient with velo-cardio-facial syndrome (confirmed by a D22S75 microdeletion) experiencing recurrent psychotic symptoms, treatment with perphenazine (2 mg daily) resulted in resolution of sleep disturbance, thought disorder, grandiose delusions, irritability, and agitation.",
   "claim_type": "drug_response",
   "assay": "clinical psychiatric follow-up",
   "source_quote": "Similar grandiose delusions about marrying movie personalities recurred. Treatment with 2 mg of perphenazine daily resulted in resolution of the sleep disturbance, thought disorder, delusions, irritability, and agitation.",
-  "notes": "Case 1 (Ms. A), n=1 case report (strength 2). Recurrent psychotic episode following her father's myocardial infarction."
+  "notes": "Case 1 (Ms. A), n=1 case report (strength 2). Recurrent psychotic episode following her father's myocardial infarction. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): CHEBI:8028 (Perphenazine) TREATS HP:0000709 (Psychosis) [result_polarity: positive]; also MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008644 (velocardiofacial syndrome), HP:0002360 (Sleep disturbance), HP:0000746 (Delusion), HP:0000737 (Irritability), HP:0000713 (Agitation). Context: NCBITaxon:9606 (Homo sapiens). RTX-KG2 (kg2cploverdb.transltr.io): CHEBI:8028 -> HP:0000709 has 4 edges, n_sources=4, 20 PMIDs (e.g. PMID:10719549, PMID:10796445, PMID:14031956)."
 }

@@ -10,26 +10,70 @@
   "source_date": "1994-06-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008644",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005485",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000746",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000738",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Psychosis",
+    "object_id": "HP:0000709",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "d72de140",
   "claim_text": "A patient with velo-cardio-facial syndrome (confirmed by a D22S75 microdeletion) developed adult-onset psychosis diagnosed at age 23 as DSM-III-R psychotic disorder not otherwise specified based on delusions and probable hallucinations in the absence of a mood syndrome.",
   "claim_type": "phenotype_association",
   "assay": "psychiatric clinical consultation using DSM-III-R diagnostic criteria",
   "source_quote": "At age 23, she was referred to one of the authors (A.S.B.) for a psychiatric consultation. A diagnosis of “psychotic disorder, not otherwise specified,” using the Diagnostic and Statistical Manual of Mental Disorders, Third Edition, Revised (DSM-III-R) [ American Psychiatric Association, 1987 ] was made based on the history of delusions and probably hallucinations in the absence of a mood syndrome.",
-  "notes": "Case 1 (Ms. A), n=1 case report (strength 2). Behavioral changes began at age 22 with social withdrawal, emotional lability, grandiose delusions, and inferred auditory hallucinations. Quote contains original paper wording 'probably hallucinations'."
+  "notes": "Case 1 (Ms. A), n=1 case report (strength 2). Behavioral changes began at age 22 with social withdrawal, emotional lability, grandiose delusions, and inferred auditory hallucinations. Quote contains original paper wording 'probably hallucinations'. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0000709 (Psychosis) [result_polarity: positive]; also MONDO:0008644 (velocardiofacial syndrome), MONDO:0005485 (psychotic disorder), HP:0000746 (Delusion), HP:0000738 (Hallucinations). Context: NCBITaxon:9606 (Homo sapiens). RTX-KG2 (kg2cploverdb.transltr.io): MONDO:0018923 -> HP:0000709 has 7 edges, n_sources=3, 40 PMIDs (e.g. PMID:11257239, PMID:11443534, PMID:11958782)."
 }

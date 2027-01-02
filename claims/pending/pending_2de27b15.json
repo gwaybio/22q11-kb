@@ -10,26 +10,65 @@
   "source_date": "1994-06-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:3647",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005485",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008644",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Chlorpromazine",
+    "subject_id": "CHEBI:3647",
+    "predicate": "TREATS",
+    "object": "psychotic disorder",
+    "object_id": "MONDO:0005485",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "2de27b15",
   "claim_text": "In a patient with velo-cardio-facial syndrome (confirmed by a D22S75 microdeletion) and adult-onset psychotic disorder, two months of low-dose chlorpromazine (50 mg daily) resolved the unusual psychotic behaviors and stabilized mood.",
   "claim_type": "drug_response",
   "assay": "clinical psychiatric follow-up",
   "source_quote": "After two months of low dose chlorpromazine (50 mg daily), the unusual behaviors disappeared, her mood stabilized, and the anti-psychotic medication was stopped.",
-  "notes": "Case 1 (Ms. A), n=1 case report (strength 2). First psychotic episode at age 22."
+  "notes": "Case 1 (Ms. A), n=1 case report (strength 2). First psychotic episode at age 22. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): CHEBI:3647 (Chlorpromazine) TREATS MONDO:0005485 (psychotic disorder) [result_polarity: positive]; also MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008644 (velocardiofacial syndrome), HP:0000709 (Psychosis). Context: NCBITaxon:9606 (Homo sapiens). RTX-KG2 (kg2cploverdb.transltr.io): CHEBI:3647 -> MONDO:0005485 has 7 edges, n_sources=4, 44 PMIDs (e.g. PMID:10074877, PMID:10721870, PMID:10796338)."
 }
