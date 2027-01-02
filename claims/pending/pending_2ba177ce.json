@@ -16,7 +16,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002905",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031817",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,23 +46,28 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "fluorescence in situ hybridization and lymphocyte subset analysis",
   "assay_id": null,
   "variant": null,
-  "notes": "Single neonatal case report (n=1, female with FISH-confirmed 22q11.2 deletion syndrome). Cervical ultrasonography also showed an absent thymus in the anterior mediastinum, and physical examination showed dysmorphic facies (hypertelorism, narrow palpebral fissures, small mouth, short philtrum, low-set ears) and growth parameters <3rd percentile."
+  "notes": "Single neonatal case report (n=1, female with FISH-confirmed 22q11.2 deletion syndrome). Cervical ultrasonography also showed an absent thymus in the anterior mediastinum, and physical examination showed dysmorphic facies (hypertelorism, narrow palpebral fissures, small mouth, short philtrum, low-set ears) and growth parameters <3rd percentile. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON/NCBITaxon); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7: composite multi-phenotype co-occurrence observation (hypocalcemia, hyperphosphatemia, and low PTH co-occurring with normal peripheral lymphocyte subsets). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002901 (Hypocalcemia), HP:0002905 (Hyperphosphatemia), HP:0031817 (Decreased circulating parathyroid hormone level), NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood). assay_id left null (composite multi-assay)."
 }

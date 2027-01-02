@@ -14,9 +14,37 @@
   "source_tier": "primary",
   "source_quote": "Thoracic CT angiography indicated a right aortic arch causing left common carotid artery, right common carotid artery, and right subclavian artery. The LSCA was originating from the LPA via PDA, instead of the aortic arch.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Isolation of the left subclavian artery",
+    "object_id": "HP:0031633",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031633",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001643",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,23 +53,28 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "aortic arch",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001508",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "thoracic CT angiography",
   "assay_id": null,
   "variant": null,
-  "notes": "Single neonatal case report (n=1, full-term female with FISH-confirmed 22q11.2 deletion syndrome, 7-mm secundum ASD, and bilateral PDAs that spontaneously closed by day 3; normal intracardiac anatomy otherwise). Note: paper text uses 'causing' to mean 'giving rise to'."
+  "notes": "Single neonatal case report (n=1, full-term female with FISH-confirmed 22q11.2 deletion syndrome, 7-mm secundum ASD, and bilateral PDAs that spontaneously closed by day 3; normal intracardiac anatomy otherwise). Note: paper text uses 'causing' to mean 'giving rise to'. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON/NCBITaxon); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0031633 (Isolation of the left subclavian artery), HP:0012020 (Right aortic arch), HP:0001643 (Patent ductus arteriosus), NCBITaxon:9606 (Homo sapiens), UBERON:0001508 (arch of aorta). assay_id left null (no OBI term for thoracic CT angiography)."
 }
