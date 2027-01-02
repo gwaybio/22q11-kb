@@ -8,7 +8,18 @@
   "source_date": "2021-02-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:29102",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:407047",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +49,7 @@
   "cell_type": "astrocytoma cell",
   "assay": "siRNA knockdown, Wes capillary western blot, and TaqMan qRT-PCR",
   "source_quote": "Similarly, Drosha siRNAs effectively knocked down Drosha cellular protein levels and promoted the accumulation of pri-miR-9-2 (Fig. 2, G and H).",
-  "notes": "Drosha siRNAs (siDrosha#2, #3) vs negative control siRNAs in U251MG (KO) cells, confirming canonical microprocessor dependence of endogenous pri-miR-9-2 processing (Fig. 2G, 2H)."
+  "notes": "Drosha siRNAs (siDrosha#2, #3) vs negative control siRNAs in U251MG (KO) cells, confirming canonical microprocessor dependence of endogenous pri-miR-9-2 processing (Fig. 2G, 2H). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (NCBITaxon:9606) and Cellosaurus API; claim-only (semantic_triple: null, no valid edge_constraints.yaml predicate for protein/gene-to-miRNA processing or comparative reporter assays).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_2809"
 }
