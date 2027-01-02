@@ -994,3 +994,4 @@
 | Weng 2025 | 41162903 | 7 | 2027-01-01 | a5e01374, aa5d2d8d, d794b3c6, a06f49c4, 2b09488e, a5ab2f41, f3310558 |
 | Aguayo-Orozco 2025 | 41165438 | 12 | 2027-01-01 | 334b3662, 8f85bd47, b47afab4, 759a13d3, c6f19012, 760f1bba, c42060ba, d051aaac, 6df337f7, 6e0061c7, c32da7ce, cb47b8ec |
 | Deligözoğlu 2025 | 41152840 | 4 | 2027-01-01 | 81c72ca1,5722773e,95789565,3c033749 |
+| Pastor 2026 | 41137608 | 15 | 2027-01-01 | pending_37274449, pending_5abe65d9, pending_74432e0a, pending_6389784c, pending_2246dc7e, pending_1fc38bc9, pending_479dae7e, pending_f583cf9f, pending_b22323fb, pending_5e4dd5b9, pending_8de90fa1, pending_c86ef432, pending_2f1c373b, pending_b6003648, pending_39f78afd |
