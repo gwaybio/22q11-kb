@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "68f674d9",
+  "claim_id": "C16480",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Children aged 5-12 years with 22q11.2 deletion syndrome (without intellectual disability or autism spectrum disorder) have significantly lower full-scale IQ scores on WISC-V or WPPSI-IV (82.53 +/- 10.90 vs. 118.14 +/- 7.49; t(34) = 11.64, p < 0.001, d' = 0.70) than age-matched healthy controls.",
+  "claim_text": "Within children aged 5-12 years with 22q11.2 deletion syndrome, comorbid ADHD diagnosis has no significant effect on non-symbolic magnitude comparison correct response rate (Mann-Whitney W = 12, p = 0.39) or reaction time (W = 16, p = 0.83).",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
@@ -12,11 +12,16 @@
   "source_year": 2024,
   "source_date": "2024-07-03",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007743",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -25,12 +30,12 @@
       "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "All participants had total IQ within the normal or borderline range (intellectual disability was an exclusion criterion). Small single-center cohort (df=34). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer and EBI OLS4 (HPO/MONDO). RTX-KG2 TRAPI endpoint unavailable (HTTP 404); corroboration not queried. Claim-only (semantic_triple: null): quantitative full-scale IQ score comparison in a cohort explicitly excluding intellectual disability.",
+  "notes": "6 of 15 enrolled 22q11.2DS patients had ADHD (2 receiving methylphenidate at testing). Nonparametric Mann-Whitney test used due to very small sample size. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer and EBI OLS4 (HPO/MONDO). RTX-KG2 TRAPI endpoint unavailable (HTTP 404); corroboration not queried. Claim-only (semantic_triple: null): null statistical subgroup comparison of comorbid ADHD (MONDO:0007743) on experimental magnitude comparison task.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "semantic_triple": null,
-  "source_quote": "The IQ score (22q11.2DS group: 82.53 ± 10.90 vs. CTRL group: 118.14 ± 7.49, t(34) = 11.64, p < 0.001, d’ = 0.70) and ZAREKI-R z score (22q11.2DS group: -1.45 ± 2.21 vs. CTRL group: 1.44 ± 0.94, t(29) = 4.70, p < 0.001, d’ = 0.46) were significantly lower in 22q11.2DS patients than in healthy controls.",
+  "source_quote": "ADHD diagnosis had no significant effect on CR or RT in the magnitude comparison task (CR: W\u2009=\u200912, p\u2009=\u20090.39; RT: W\u2009=\u200916, p\u2009=\u20090.83).",
   "bel_notation": null,
   "curation_history": [
     {
@@ -42,6 +47,11 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -57,7 +67,7 @@
   "genotype": "22q11.2 deletion (confirmed by fluorescence in situ hybridization)",
   "genotype_id": null,
   "construct": null,
-  "assay": "WISC-V or WPPSI-IV global cognitive functioning battery",
+  "assay": "Non-symbolic magnitude comparison task; DSM-5 ADHD clinical diagnosis",
   "assay_id": null,
   "variant": null
 }
