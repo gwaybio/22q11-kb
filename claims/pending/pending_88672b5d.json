@@ -13,12 +13,35 @@
   "source_date": "2023-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Full text unavailable, extracted from abstract (PMC9911999 publisher disallows XML download; Europe PMC fullTextXML returned HTTP 500; PMC web page gated by reCAPTCHA). Single-center Southern Brazil pediatric ICU CHD cohort (n=207, recruited 2010); 11/207 (5.3%) had MMS CNVs and 5/11 had heterozygous 22q11.2 deletions.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Full text unavailable, extracted from abstract (PMC9911999 publisher disallows XML download; Europe PMC fullTextXML returned HTTP 500; PMC web page gated by reCAPTCHA). Single-center Southern Brazil pediatric ICU CHD cohort (n=207, recruited 2010); 11/207 (5.3%) had MMS CNVs and 5/11 had heterozygous 22q11.2 deletions. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and OLS4 (HP); RTX-KG2 TRAPI endpoint unavailable during grounding.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal heart morphology",
+    "object_id": "HP:0001627",
+    "result_polarity": "positive"
+  },
   "source_quote": "MMS were detected in 11 from 207 patients (5.3%). Heterozygous deletion in the 22q11.2 chromosome region was the most prevalent CNV (5 from 11 patients).",
   "bel_notation": null,
   "curation_history": [
@@ -26,10 +49,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "assay": "SALSA MLPA Probemix P245 Microdeletion Syndromes-1A"
+  "organism_id": "NCBITaxon:9606",
+  "assay": "SALSA MLPA Probemix P245 Microdeletion Syndromes-1A",
+  "assay_id": null
 }

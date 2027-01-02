@@ -13,12 +13,35 @@
   "source_date": "2023-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Full text unavailable, extracted from abstract (PMC9911999 publisher disallows XML download; Europe PMC fullTextXML returned HTTP 500; PMC web page gated by reCAPTCHA). Split from sentence also reporting atypical RTDR1 deletion; exact patient count and specific CHD subtype for 22q11.2 duplication are not reported in the abstract.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Full text unavailable, extracted from abstract (PMC9911999 publisher disallows XML download; Europe PMC fullTextXML returned HTTP 500; PMC web page gated by reCAPTCHA). Split from sentence also reporting atypical RTDR1 deletion; exact patient count and specific CHD subtype for 22q11.2 duplication are not reported in the abstract. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and OLS4 (HP); RTX-KG2 TRAPI endpoint unavailable during grounding.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "chromosome 22q11.2 microduplication syndrome",
+    "subject_id": "MONDO:0012020",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal heart morphology",
+    "object_id": "HP:0001627",
+    "result_polarity": "positive"
+  },
   "source_quote": "Also, atypical RTDR1 deletion and 22q11.2 duplication were detected.",
   "bel_notation": null,
   "curation_history": [
@@ -26,10 +49,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "assay": "SALSA MLPA Probemix P245 Microdeletion Syndromes-1A"
+  "organism_id": "NCBITaxon:9606",
+  "assay": "SALSA MLPA Probemix P245 Microdeletion Syndromes-1A",
+  "assay_id": null
 }
