@@ -10,7 +10,33 @@
   "source_date": "2026-03-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0015542",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0013730",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001263",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,14 +47,20 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "2fe4ffd9",
   "claim_type": "clinical_outcome",
   "claim_text": "In a female patient with DiGeorge syndrome (de novo 2.5 Mb 22q11.21 deletion) who developed non-familial hemophagocytic lymphohistiocytosis (HLH) at 12 months of age with early reactivation, allogeneic hematopoietic stem cell transplantation achieved resolution of HLH and post-transplant GVHD, while psychomotor delay and dysmorphic features persisted.",
   "source_quote": "We report the case of a 20-year-old female with intellectual and motor disabilities who was diagnosed with non-familial HLH at age of 12 months and underwent allogeneic hematopoietic stem cell transplantation due to early disease reactivation. Despite resolution of HLH and post-transplant GVHD, the patient’s psychomotor delay persisted, and dysmorphic features became more pronounced.",
-  "notes": "Single case report (Tallone et al. 2026). Patient carried a de novo 2.5 Mb 22q11.21 deletion (chr22:18,919,942-21,440,514, GRCh37/hg19, encompassing TBX1, CRKL, and LZTR1) plus a paternally inherited 590 kb 10q26.13 duplication (VUS). Evidence strength 2 (single case report)."
+  "notes": "Single case report (Tallone et al. 2026). Patient carried a de novo 2.5 Mb 22q11.21 deletion (chr22:18,919,942-21,440,514, GRCh37/hg19, encompassing TBX1, CRKL, and LZTR1) plus a paternally inherited 590 kb 10q26.13 duplication (VUS). Evidence strength 2 (single case report). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome, project anchor for DiGeorge syndrome), MONDO:0015542 (secondary hemophagocytic lymphohistiocytosis), MONDO:0013730 (graft versus host disease), HP:0001263 (Global developmental delay), HP:0001999 (Abnormal facial shape); context NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): multi-outcome single-case clinical course following allogeneic HSCT (procedure, not Drug). RTX-KG2 triple check N/A."
 }

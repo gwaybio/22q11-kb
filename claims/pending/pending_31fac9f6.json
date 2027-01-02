@@ -10,7 +10,38 @@
   "source_date": "2026-03-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0015542",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012110",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001321",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0009879",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,16 +52,24 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "31fac9f6",
   "claim_type": "phenotype_association",
   "claim_text": "Brain MRI in an infant with DiGeorge syndrome and CNS-positive non-familial HLH revealed bilateral semicircular canal dysplasia, reduced pontine and cerebellar volume, and simplified cortical gyration, alongside small gliotic-malacic lesions in the right corona radiata and basal nucleus.",
   "source_quote": "Brain MRI revealed small gliotic-malacic lesions in the right corona radiata and basal nucleus, likely due to systemic inflammation. Additionally, bilateral semicircular canal dysplasia, reduced volume of the pons and cerebellum, and simplified cortical gyration were observed.",
   "tissue": "brain",
+  "tissue_id": "UBERON:0000955",
   "assay": "brain MRI",
-  "notes": "Single case report (Tallone et al. 2026). Gliotic-malacic lesions were attributed by authors to systemic HLH inflammation, while semicircular canal dysplasia, pontocerebellar hypoplasia, and simplified cortical gyration represent congenital structural anomalies in this 22q11.21 deletion patient."
+  "assay_id": "OBI:0002985",
+  "notes": "Single case report (Tallone et al. 2026). Gliotic-malacic lesions were attributed by authors to systemic HLH inflammation, while semicircular canal dysplasia, pontocerebellar hypoplasia, and simplified cortical gyration represent congenital structural anomalies in this 22q11.21 deletion patient. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome, project anchor for DiGeorge syndrome), MONDO:0015542 (secondary hemophagocytic lymphohistiocytosis), HP:0011380 (Abnormal semicircular canal morphology), HP:0012110 (Hypoplasia of the pons), HP:0001321 (Cerebellar hypoplasia), HP:0009879 (Simplified gyral pattern); context NCBITaxon:9606 (Homo sapiens), UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): multi-phenotype neuroimaging observation in a patient with concurrent DiGeorge syndrome and CNS-positive HLH. RTX-KG2 triple check N/A."
 }
