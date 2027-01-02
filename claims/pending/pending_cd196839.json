@@ -10,26 +10,66 @@
   "source_date": "2021-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001629",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001655",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal heart morphology",
+    "object_id": "HP:0001627",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "cd196839",
   "claim_text": "Congenital cardiovascular defects—primarily tetralogy of Fallot, ventricular septal defect, and patent foramen ovale—were the most frequent clinical feature in 22q11.2 microdeletion cases (13/18, 72%), and pathogenic deletions associated with congenital heart disease generally spanned the proximal A-D interval.",
   "claim_type": "phenotype_association",
   "assay": "chromosomal microarray analysis (Affymetrix CytoScan 750K SNP array) and prenatal B-mode ultrasound with postnatal follow-up",
+  "assay_id": "OBI:0001274",
   "source_quote": "Across these 22q11.2 microdeletion samples, the congenital cardiovascular defect was identified as the most common feature (13/18, 72%), and mainly included tetralogy of fallot, ventricular septal defect, and patent foramen ovale. In particular, the pathogenic microdeletion variants concerning these congenital heart diseases generally spanned the proximal A–D interval.",
-  "notes": "Single-center retrospective clinical CMA cohort (n=18 22q11.2 microdeletion cases out of 8,465 microarrays, Ningbo Women and Children's Hospital)."
+  "notes": "Single-center retrospective clinical CMA cohort (n=18 22q11.2 microdeletion cases out of 8,465 microarrays, Ningbo Women and Children's Hospital). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and OLS4 (MONDO/HPO/OBI/NCBITaxon); RTX-KG2 TRAPI v1.4 returned HTTP 404."
 }

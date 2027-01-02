@@ -10,7 +10,33 @@
   "source_date": "2021-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001629",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000122",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002119",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008608",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,15 +47,24 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
+  "tissue": "amniotic fluid",
+  "tissue_id": "UBERON:0000173",
   "pending_id": "ffa7519f",
   "claim_text": "Prenatal 22q11.2 recurrent microduplication cases detected in amniotic fluid exhibited variable B-mode ultrasound phenotypes—including ventricular septal defect, undetected right kidney, fetal cerebral ventriculomegaly, gallbladder fissure, and small obscured transparent diaphragmatic cavity—with 46% of pregnant women primarily seeking CMA due to high trisomy 21 screening risk.",
   "claim_type": "phenotype_association",
   "assay": "chromosomal microarray analysis (Affymetrix CytoScan 750K SNP array) and prenatal B-mode ultrasound",
+  "assay_id": "OBI:0001274",
   "source_quote": "Of these affected amniotic fluid cases, 46% of the pregnant women primarily sought CMA help due to the high risk of 21 trisomy in fetal serological screening. The B ultrasound results revealed multiple variable phenotypes, including a ventricular septal defect, undetected right kidney, fetal cerebral ventriculomegaly, fissure in the gall bladder, and small and obscured transparent diaphragmatic cavity.",
-  "notes": "Prenatal amniotic fluid subgroup of 16 22q11.2 microduplication cases (13 amniotic fluid, 1 prenatal villus, 1 peripheral blood, 1 abortion tissue). Note: case 20 with VSD and undetected right kidney also carried a 7q11.23 microdeletion."
+  "notes": "Prenatal amniotic fluid subgroup of 16 22q11.2 microduplication cases (13 amniotic fluid, 1 prenatal villus, 1 peripheral blood, 1 abortion tissue). Note: case 20 with VSD and undetected right kidney also carried a 7q11.23 microdeletion. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and OLS4 (MONDO/HPO/UBERON/OBI/NCBITaxon); claim-only (multi-phenotype descriptive prenatal summary + screening indication; gallbladder fissure and small obscured transparent diaphragmatic cavity lack specific HPO terms); RTX-KG2 TRAPI v1.4 returned HTTP 404."
 }

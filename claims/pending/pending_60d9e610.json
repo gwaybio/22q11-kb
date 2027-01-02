@@ -10,26 +10,71 @@
   "source_date": "2021-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001629",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001660",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005301",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal heart morphology",
+    "object_id": "HP:0001627",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "60d9e610",
   "claim_text": "All five aborted fetuses with 22q11.2 microdeletions containing (3/5) or overlapping (2/5) the proximal A-D region presented with complicated congenital heart disease, including severe tetralogy of Fallot, ventricular septal defect, persistent truncus arteriosus, or persistent left superior vena cava.",
   "claim_type": "phenotype_association",
   "assay": "chromosomal microarray analysis (Affymetrix CytoScan 750K SNP array) and prenatal B-mode ultrasound",
+  "assay_id": "OBI:0001274",
   "source_quote": "As we observed, cases 13–15 contained the proximal (A–D) region and cases 16–17 overlapped with the proximal (A–D) region, and all of these cases presented with complicated congenital heart disease, including a severe tetralogy of fallot, ventricular septal defect, persistent truncus arteriosus, or perpetuate left superior vena cava (PLSVC).",
-  "notes": "Abortion tissue CMA subgroup (cases 13-17, n=5) from single-center retrospective cohort. Note: the source paper contains a typographical error ('perpetuate left superior vena cava' for persistent left superior vena cava, PLSVC), preserved verbatim in source_quote."
+  "notes": "Abortion tissue CMA subgroup (cases 13-17, n=5) from single-center retrospective cohort. Note: the source paper contains a typographical error ('perpetuate left superior vena cava' for persistent left superior vena cava, PLSVC), preserved verbatim in source_quote. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and OLS4 (MONDO/HPO/OBI/NCBITaxon); RTX-KG2 TRAPI v1.4 returned HTTP 404."
 }
