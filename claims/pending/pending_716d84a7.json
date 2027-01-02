@@ -10,7 +10,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012443",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001317",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +45,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -27,10 +58,13 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "1.5T T2-weighted fetal brain MRI with 3D SVR reconstruction and automated BOUNTI segmentation",
+  "assay_id": "OBI:0002985",
   "pending_id": "716d84a7",
   "claim_text": "Total brain tissue, cortical grey matter, deep grey matter, cerebellar, cerebrospinal fluid, and intracranial volumes do not differ significantly between third-trimester human fetuses with 22q11.2 deletion syndrome and congenital heart disease and gestation- and sex-matched isolated CHD or healthy control fetuses.",
   "source_quote": "There were no significant group differences in total brain tissue volumes, the volumes of cGM, dGM, the cerebellum, CSF or intracranial volumes between fetuses with 22qDS or sex and gestation-matched cardiac or control fetuses.",
   "tissue": "fetal brain",
-  "notes": "Null group differences (Kruskal-Wallis across n=7 22q11.2DS+CHD, n=14 matched CHD, n=12 controls, Table 2): TTV p=0.43, cortical grey matter p=0.80, deep grey matter p=0.42, cerebellum p=0.71, CSF p=0.26, intracranial volume p=0.85. Exploratory small-sample study."
+  "tissue_id": "UBERON:0000955",
+  "notes": "Null group differences (Kruskal-Wallis across n=7 22q11.2DS+CHD, n=14 matched CHD, n=12 controls, Table 2): TTV p=0.43, cortical grey matter p=0.80, deep grey matter p=0.42, cerebellum p=0.71, CSF p=0.26, intracranial volume p=0.85. Exploratory small-sample study. Claim-only (semantic_triple: null, DESIGN.md A7: null statistical finding). Grounded 2027-01-02 via SRI Node Normalizer + OLS4 (MONDO:0018923, MONDO:0005453, HP:0012443, HP:0002538, HP:0001317, NCBITaxon:9606, UBERON:0000955, OBI:0002985)."
 }
