@@ -8,23 +8,55 @@
   "source_date": "2025-02-22",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002905",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hypoparathyroidism",
+    "object_id": "HP:0000829"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +75,5 @@
   "evidence_type": "ECO:0000180",
   "claim_text": "An infant with de novo ~2.5 Mb LCR22A-D 22q11.2 deletion syndrome (Twin B) developed late-onset asymptomatic hypocalcaemia (serum calcium 5.9 mg/dL) with hyperphosphataemia (serum phosphorus 12.5 mg/dL) secondary to primary hypoparathyroidism (PTH 8 pg/mL) at 2 months of age.",
   "source_quote": "The hypocalcaemia was determined to be secondary to primary hypoparathyroidism (Ca 5.9 mg/dL (reference 8.4–10.2 mg/dL), parathyroid (PTH) 8 pg/mL (reference 12–88 pg/mL)). Phosphorus level was elevated (12.5 mg/dL (reference 4.8–8.4 mg/dL)).",
-  "notes": "Twin B had no conotruncal cardiac anomalies on echocardiogram, no immunodeficiency on lab testing, and no overt palatal deformities; repeat PTH remained persistently low (<6 pg/mL), requiring calcium carbonate and calcitriol replacement."
+  "notes": "Twin B had no conotruncal cardiac anomalies on echocardiogram, no immunodeficiency on lab testing, and no overt palatal deformities; repeat PTH remained persistently low (<6 pg/mL), requiring calcium carbonate and calcitriol replacement. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and EBI OLS4 HPO (MONDO:0018923, HP:0000829, HP:0002901, HP:0002905, NCBITaxon:9606); RTX-KG2 TRAPI v1.4 endpoint returned HTTP 404."
 }

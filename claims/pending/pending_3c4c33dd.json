@@ -8,7 +8,28 @@
   "source_date": "2025-02-22",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001508",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002835",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +40,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +69,5 @@
   "evidence_type": "ECO:0000180",
   "claim_text": "Monochorionic monoamniotic identical twins carrying the same de novo ~2.5 Mb LCR22A-D 22q11.2 deletion exhibit phenotypic variability in infancy, both presenting with failure to thrive and aspiration while only one twin develops incidentally identified hypocalcaemia.",
   "source_quote": "This case illustrates the significant phenotypic variability in 22q11.2DS, even among identical twins. FTT and aspiration were prominent concerns, though only twin B had hypocalcaemia incidentally identified.",
-  "notes": "Case report of monochorionic monoamniotic identical twin boys (n=2) diagnosed at ~3 months of life; both lacked major cardinal features (conotruncal cardiac anomalies and immunodeficiency)."
+  "notes": "Case report of monochorionic monoamniotic identical twin boys (n=2) diagnosed at ~3 months of life; both lacked major cardinal features (conotruncal cardiac anomalies and immunodeficiency). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and EBI OLS4 HPO (MONDO:0018923, HP:0001508, HP:0002835, HP:0002901, NCBITaxon:9606); claim-only (semantic_triple: null) because it describes multi-phenotype phenotypic variability across twins."
 }
