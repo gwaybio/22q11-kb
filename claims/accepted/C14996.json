@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C14996",
   "resurrected_from": null,
   "source_pmid": "PMID:22832905",
   "source_doi": "DOI:10.1038/tp.2012.31",
@@ -7,11 +7,16 @@
   "source_year": 2012,
   "source_date": "2012-04-24",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Gene",
       "identifier": "NCBIGene:8214",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005618",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -23,7 +28,14 @@
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "DGCR6",
+    "subject_id": "NCBIGene:8214",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "anxiety disorder",
+    "object_id": "MONDO:0005618",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
@@ -35,6 +47,11 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -53,11 +70,11 @@
   "assay": "Taqman real-time PCR",
   "assay_id": "OBI:0000911",
   "variant": null,
-  "claim_text": "Peripheral white blood cell DGCR6 mRNA expression does not differ significantly among controls (1.2 +/- 0.2) and 22q11.2 deletion syndrome children with maternally derived (2.0 +/- 0.4) or paternally derived (1.4 +/- 0.6) deletions (F=1.00, not significant), providing no evidence of genomic imprinting of DGCR6 in human blood.",
+  "claim_text": "Among children with 22q11.2 deletion syndrome (n=37), peripheral white blood cell DGCR6 mRNA expression is significantly lower in those with DSM-IV anxiety disorders (n=17/37) than in those without anxiety disorders (ANOVA F=5.42, P<0.05).",
   "claim_type": "genetic_association",
-  "evidence_strength": 3,
+  "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
-  "source_quote": "DGCR6 expression did not vary significantly between the control subjects (1.2\u00b10.2) and 22q11DS subjects with maternal (2.0\u00b10.4) and paternal deletions (1.4\u00b10.6) (F=1.00, P=not significant).",
-  "notes": "Parent-of-origin determined in 35/38 22q11.2DS subjects (22 maternal, 13 paternal). Excludes genomic imprinting of DGCR6 in peripheral blood. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer & OLS4 (NCBIGene, MONDO, HP, CL, UBERON, OBI, NCBITaxon); RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404 (unavailable).",
-  "pending_id": "27c2a5e9"
+  "source_quote": "In the 22q11DS group, DGCR6 expression was significantly lower (F=5.42, P<0.05) in those with anxiety disorders (n=17/37) (Table 1).",
+  "notes": "Anxiety disorders ascertained via C-DISC (DSM-IV). Authors did not apply multiple-testing correction; strength 2. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer & OLS4 (NCBIGene, MONDO, HP, CL, UBERON, OBI, NCBITaxon); RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404 (unavailable).",
+  "pending_id": null
 }
