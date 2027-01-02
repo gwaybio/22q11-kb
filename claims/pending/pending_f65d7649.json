@@ -14,7 +14,18 @@
   "source_tier": "primary",
   "source_quote": "Parental DNA was also available for one out of two patients with 22q11.2 microdeletions, in whom a de novo deletion was observed.",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005579",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "supporting_dois": [],
@@ -23,7 +34,7 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -36,12 +47,17 @@
   "assay": "quantitative PCR and array comparative genomic hybridization",
   "assay_id": null,
   "variant": null,
-  "notes": "Table 3: Sample L1553 (female, de novo 2,528 kb deletion at chr22:17,258,339-19,786,713, NCBI build 36) presented with epilepsy with generalized tonic-clonic seizures alone (EGTCS) with age at onset 20 years and normal intellectual status. Parental DNA was unavailable for the second carrier (526oS).",
+  "notes": "Table 3: Sample L1553 (female, de novo 2,528 kb deletion at chr22:17,258,339-19,786,713, NCBI build 36) presented with epilepsy with generalized tonic-clonic seizures alone (EGTCS) with age at onset 20 years and normal intellectual status. Parental DNA was unavailable for the second carrier (526oS). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7: single-trio de novo inheritance observation (no inheritance/Disease->Disease predicate in edge_constraints.yaml). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005579 (idiopathic generalized epilepsy); Context: NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded.",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ]
 }

@@ -14,7 +14,18 @@
   "source_tier": "primary",
   "source_quote": "Microdeletions at 22q11.2 were observed in two patients and microdeletions at 16p11.2 and 1q21.1 in a single patient each (Fig. 1). A 1q21.1 microdeletion was also identified in one control subject, whereas the other two deletions were not detected in controls.",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005579",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "supporting_dois": [],
@@ -23,7 +34,7 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -36,12 +47,17 @@
   "assay": "Affymetrix Genome-Wide Human SNP Array 6.0, quantitative PCR, and array comparative genomic hybridization",
   "assay_id": null,
   "variant": null,
-  "notes": "Table 2 and Table 3: Both 22q11.2 microdeletion carriers (samples 526oS and L1553) carried 2,528 kb deletions (chr22:17,258,339-19,786,713, NCBI build 36) and presented with epilepsy with generalized tonic-clonic seizures alone (EGTCS; onset ages 9 and 20 years; minor developmental delay in 526oS and normal intellectual status in L1553). Individually not statistically significant (2/1,234 IGE vs 0/3,022 controls); combined five-locus screen (1q21.1, 15q11.2, 16p11.2, 16p13.11, 22q11.2) was significant (22/1,234 vs 9/3,022, OR = 6.1, P = 2.4e-7), driven primarily by 15q11.2 and 16p13.11.",
+  "notes": "Table 2 and Table 3: Both 22q11.2 microdeletion carriers (samples 526oS and L1553) carried 2,528 kb deletions (chr22:17,258,339-19,786,713, NCBI build 36) and presented with epilepsy with generalized tonic-clonic seizures alone (EGTCS; onset ages 9 and 20 years; minor developmental delay in 526oS and normal intellectual status in L1553). Individually not statistically significant (2/1,234 IGE vs 0/3,022 controls); combined five-locus screen (1q21.1, 15q11.2, 16p11.2, 16p13.11, 22q11.2) was significant (22/1,234 vs 9/3,022, OR = 6.1, P = 2.4e-7), driven primarily by 15q11.2 and 16p13.11. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7: individually non-significant case-control prevalence observation and disease-disease pair (no Disease->Disease predicate in edge_constraints.yaml). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005579 (idiopathic generalized epilepsy); Context: NCBITaxon:9606 (Homo sapiens); composite multi-platform assay left ungrounded.",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ]
 }
