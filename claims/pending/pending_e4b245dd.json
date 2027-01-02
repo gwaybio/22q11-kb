@@ -11,7 +11,23 @@
   "source_date": "2022-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002120",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -24,6 +40,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +55,7 @@
   "assay": "Longitudinal T1-weighted structural MRI (1.5T/3T) processed with FreeSurfer v6.0, Illumina Global Diversity Array v1 genotyping with LDpred infinitesimal SCZ PRS, and linear mixed modelling",
   "tissue": "cerebral cortex",
   "source_quote": "While SCZ PRS was not associated with volumetric reduction in total cortical grey matter cross-sectionally nor longitudinally (Table 2, Fig. 3b; Supplementary Table 5), the volumes of both right and left hippocampus showed significant reduction upon increase in SCZ genetic load in both cross-sectional (β = –0.30, SE = 0.10, P = 0.004; β = –0.28, SE = 0.10, P = 0.01, respectively) and longitudinal analysis (β = –0.28, SE = 0.10, P = 0.005; β = –0.28, SE = 0.10, P = 0.017, respectively; Table 2, Fig. 3c, d; Supplementary Table 5).",
-  "notes": "Null/negative finding (Table 2 reports longitudinal total cortical grey matter beta = -0.12, SE = 0.08, P = 0.112). Linear mixed model adjusted for age, age^2, MRI scanner model, and first three genotype PCs. Note: verbatim Results sentence contains a paper typo reporting longitudinal left hippocampus beta as -0.28 instead of -0.23 (Abstract and Table 2 both report -0.23)."
+  "notes": "Null/negative finding (Table 2 reports longitudinal total cortical grey matter beta = -0.12, SE = 0.08, P = 0.112). Linear mixed model adjusted for age, age^2, MRI scanner model, and first three genotype PCs. Note: verbatim Results sentence contains a paper typo reporting longitudinal left hippocampus beta as -0.28 instead of -0.23 (Abstract and Table 2 both report -0.23). Grounded 2027-01-02 via SRI Node Normalizer + OLS4 (MONDO/HP/UBERON/NCBITaxon). Claim-only (semantic_triple: null): schizophrenia PRS is a genome-wide polygenic score rather than a single Gene/Mutation and null statistical finding (P = 0.112); cortical grey matter volumetric reduction grounded to HP:0002120 (Cerebral cortical atrophy) and tissue UBERON:0000956 (cerebral cortex).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000956"
 }
