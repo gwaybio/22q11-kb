@@ -13,8 +13,35 @@
   "source_date": "2020-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "UNII:2P471X1Z11",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0004784",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0024355",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "Omalizumab",
+    "subject_id": "UNII:2P471X1Z11",
+    "predicate": "TREATS",
+    "object": "allergic asthma",
+    "object_id": "MONDO:0004784"
+  },
   "bel_notation": null,
   "source_quote": "Consequently, omalizumab has been administered to our patient by subcutaneous injection of 300 mg every 4 weeks in addition to the standard therapy. This therapeutic approach resulted in excellent asthma control, decreased number of respiratory tract infections, and increased quality of the patient’s life.",
   "curation_history": [
@@ -22,10 +49,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "notes": "Single case report (15-year-old female with FISH-confirmed 22q11.2 deletion). At 12 months of omalizumab, FEV1 increased from 57% to 75%, PEF from 41% to 54%, FVC from 74% to 87%, ACT score from 16 to 22, and total IgE decreased from 122.1 to 56.9 IU/ml; sustained symptom-free remission and no exacerbations over 5 years of follow-up."
+  "organism_id": "NCBITaxon:9606",
+  "notes": "Single case report (15-year-old female with FISH-confirmed 22q11.2 deletion). At 12 months of omalizumab, FEV1 increased from 57% to 75%, PEF from 41% to 54%, FVC from 74% to 87%, ACT score from 16 to 22, and total IgE decreased from 122.1 to 56.9 IU/ml; sustained symptom-free remission and no exacerbations over 5 years of follow-up. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): UNII:2P471X1Z11 (Omalizumab) TREATS MONDO:0004784 (allergic asthma); related_nodes also include MONDO:0018923 (22q11.2 deletion syndrome) and MONDO:0024355 (respiratory tract infectious disorder); context NCBITaxon:9606 (Homo sapiens). RTX-KG2 check unavailable locally (No module named 'literature.rtx_kg2')."
 }

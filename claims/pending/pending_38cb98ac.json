@@ -13,7 +13,38 @@
   "source_date": "2020-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000778",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002199",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "These findings, along with hypoplastic thymus on ultrasound, hypoparathyroidism, neonatal hypocalcemia with convulsions, and congenital heart defect, raised suspicion of primary immunodeficiency disorder. Genetic analysis (fluorescence in situ hybridization) revealed a submicroscopic deletion at chromosome 22 (22q11.2), which is typically associated with DGS.",
@@ -22,11 +53,18 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "fluorescence in situ hybridization",
-  "notes": "Single case report; congenital heart defect was patent ductus arteriosus requiring neonatal cardiac surgery. Patient also had dysmorphic facial features, mild reduction of CD3+ and CD4+ T lymphocytes, autoimmune thyroiditis, and allergic rhinitis."
+  "assay_id": "OBI:0003094",
+  "notes": "Single case report; congenital heart defect was patent ductus arteriosus requiring neonatal cardiac surgery. Patient also had dysmorphic facial features, mild reduction of CD3+ and CD4+ T lymphocytes, autoimmune thyroiditis, and allergic rhinitis. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000778 (Hypoplasia of the thymus), HP:0000829 (Hypoparathyroidism; normalizes to MONDO:0001220, kept as HP Phenotype consistent with accepted claims), HP:0002901 (Hypocalcemia), HP:0002199 (Hypocalcemic seizures), MONDO:0005453 (congenital heart disease); context NCBITaxon:9606 (Homo sapiens), OBI:0003094 (fluorescence in-situ hybridization assay). Claim-only (semantic_triple: null) per DESIGN.md A7: compound multi-phenotype clinical presentation. RTX-KG2 check N/A (no triple; literature.rtx_kg2 absent)."
 }

@@ -13,7 +13,28 @@
   "source_date": "2020-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0004784",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0003212",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005202",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "Skin prick tests and serum specific IgE levels indicated sensitization for perennial allergens (house dust mites, cat and dog epithelia). A total serum IgE concentration was elevated to 122.1 IU/ ml.",
@@ -22,11 +43,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "skin prick test; serum specific IgE",
-  "notes": "Single case report; patient had FISH-confirmed 22q11.2 deletion (partial DiGeorge syndrome) with severe persistent allergic asthma and 3 asthma exacerbations requiring systemic corticosteroids in the year prior to omalizumab initiation."
+  "notes": "Single case report; patient had FISH-confirmed 22q11.2 deletion (partial DiGeorge syndrome) with severe persistent allergic asthma and 3 asthma exacerbations requiring systemic corticosteroids in the year prior to omalizumab initiation. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0004784 (allergic asthma), HP:0003212 (Increased circulating IgE concentration), MONDO:0005202 (atopic IgE-mediated allergic disorder); context NCBITaxon:9606 (Homo sapiens); compound assay ('skin prick test; serum specific IgE') left without single assay_id. Claim-only (semantic_triple: null) per DESIGN.md A7: multi-finding allergen sensitization and quantitative total IgE observation. RTX-KG2 check N/A (no triple; literature.rtx_kg2 absent)."
 }

@@ -13,8 +13,30 @@
   "source_date": "2020-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "UNII:2P471X1Z11",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0004784",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "Omalizumab",
+    "subject_id": "UNII:2P471X1Z11",
+    "predicate": "TREATS",
+    "object": "allergic asthma",
+    "object_id": "MONDO:0004784"
+  },
   "bel_notation": null,
   "source_quote": "In our study, we presented an unusual case of partial form of DiGeorge syndrome in correlation with severe allergic asthma, successfully treated with anti-IgE therapy with omalizumab. In spite of underlying immunodeficiency, no deterioration in immunological status has been observed.",
   "curation_history": [
@@ -22,10 +44,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "notes": "Single case report; patient had baseline mild cellular immunodeficiency (CD3+ T lymphocytes 60% / 913 x 10^9/l, CD4+ T lymphocytes 29% / 441 x 10^9/l) and tolerated omalizumab for 5 years without adverse effects or immunological deterioration."
+  "organism_id": "NCBITaxon:9606",
+  "notes": "Single case report; patient had baseline mild cellular immunodeficiency (CD3+ T lymphocytes 60% / 913 x 10^9/l, CD4+ T lymphocytes 29% / 441 x 10^9/l) and tolerated omalizumab for 5 years without adverse effects or immunological deterioration. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): UNII:2P471X1Z11 (Omalizumab) TREATS MONDO:0004784 (allergic asthma); related_nodes also include MONDO:0018923 (22q11.2 deletion syndrome); context NCBITaxon:9606 (Homo sapiens). RTX-KG2 check unavailable locally (No module named 'literature.rtx_kg2')."
 }
