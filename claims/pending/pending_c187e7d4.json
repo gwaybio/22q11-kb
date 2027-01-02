@@ -13,14 +13,35 @@
   "knowledge_level": "statistical_association",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002354",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "60% participant overlap with Lin et al. 2020 (PMID:32143830)"
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -37,6 +58,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "claim_type": "phenotype_association",
@@ -44,6 +70,6 @@
   "assay": "Penn Computerized Neurocognitive Battery (Penn-CNB)",
   "claim_text": "Compared to 22q11.2 duplication carriers, 22q11.2 deletion carriers exhibit significantly more severe accuracy deficits on Penn-CNB Nonverbal Reasoning and Face Memory subtests, while showing comparable accuracy deficits relative to typically developing controls on all other subtests.",
   "source_quote": "The deficit in 22qDel carriers was more severe than that observed in 22qDup carriers for Nonverbal Reasoning and Face Memory, but the CNV groups exhibited similar deficits in accuracy relative to TD for all other subtests.",
-  "notes": "Individual Penn-CNB subtest LMMs with FDR correction; both CNV groups were less accurate than TD on all Penn-CNB tests.",
+  "notes": "Individual Penn-CNB subtest LMMs with FDR correction; both CNV groups were less accurate than TD on all Penn-CNB tests. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (MONDO:0018923, MONDO:0012020, HP:0100543, HP:0002354, NCBITaxon:9606; RTX-KG2 unavailable locally: literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): comparative Penn-CNB subtest accuracy deficits between 22qDel and 22qDup carriers.",
   "pending_id": "c187e7d4"
 }

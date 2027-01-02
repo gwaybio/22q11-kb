@@ -13,14 +13,30 @@
   "knowledge_level": "statistical_association",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "60% participant overlap with Lin et al. 2020 (PMID:32143830)"
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -37,6 +53,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "claim_type": "phenotype_association",
@@ -44,6 +65,6 @@
   "assay": "Penn Computerized Neurocognitive Battery (Penn-CNB)",
   "claim_text": "Individuals with 22q11.2 duplication exhibit significantly slower response speed than both 22q11.2 deletion carriers and typically developing controls on Penn-CNB Attention, Sensorimotor, and Motor Praxis subtests.",
   "source_quote": "22qDup carriers were significantly slower than both 22qDel and TD groups for Attention, Sensorimotor, and Motor Praxis.",
-  "notes": "Individual Penn-CNB subtest speed LMMs with FDR correction (n = 55 22qDel, 30 22qDup, 41 TD).",
+  "notes": "Individual Penn-CNB subtest speed LMMs with FDR correction (n = 55 22qDel, 30 22qDup, 41 TD). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (MONDO:0018923, MONDO:0012020, HP:0100543, NCBITaxon:9606; RTX-KG2 unavailable locally: literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): multi-group comparative Penn-CNB subtest response speed.",
   "pending_id": "d5430e01"
 }

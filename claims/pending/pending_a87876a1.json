@@ -13,14 +13,35 @@
   "knowledge_level": "statistical_association",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012433",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "60% participant overlap with Lin et al. 2020 (PMID:32143830)"
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -37,6 +58,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "claim_type": "clinical_outcome",
@@ -44,6 +70,6 @@
   "assay": "Penn Computerized Neurocognitive Battery (Penn-CNB); Child Behavior Checklist (CBCL) Social Problems subscale",
   "claim_text": "Slower Penn-CNB speed in Complex Cognition, Episodic Memory, Sensorimotor, and Social Cognition is significantly associated with increased real-world social problems (CBCL) in 22q11.2 duplication carriers, but not in 22q11.2 deletion carriers, with significant group-by-social problems interactions for Sensorimotor Speed and Social Cognition Speed.",
   "source_quote": "Slower speed scores on Complex Cognition, Episodic Memory, Sensorimotor, and Social Cognition were also associated with increased social problems in 22qDup carriers, but not 22qDel carriers. There was a significant group-by-social problems interaction for Sensorimotor Speed and Social Cognition Speed.",
-  "notes": "Linear mixed models using CBCL Social Problems T-scores with FDR correction.",
+  "notes": "Linear mixed models using CBCL Social Problems T-scores with FDR correction. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (MONDO:0018923, MONDO:0012020, HP:0100543, HP:0012433, NCBITaxon:9606; RTX-KG2 unavailable locally: literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): quantitative cognitive-clinical correlation with CBCL Social Problems showing group interaction between 22qDup and 22qDel.",
   "pending_id": "a87876a1"
 }
