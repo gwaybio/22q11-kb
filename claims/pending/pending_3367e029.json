@@ -8,7 +8,43 @@
   "source_date": "2023-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007743",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031058",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033687",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +55,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "3367e029",
   "claim_type": "clinical_outcome",
   "knowledge_level": "statistical_association",
   "claim_text": "In youth with 22q11.2 deletion syndrome, covarying for comorbid ADHD and anxiety renders PS+ versus PS- differences in longitudinal positive and general psychosis symptom slopes non-significant, whereas steeper declines in global functioning (GAF), negative symptoms, executive efficiency, and working memory remain significant.",
   "source_quote": "When covarying for ADHD and anxiety, group differences in positive and general symptom change became non-significant (after FDR-correction, while effects for GAF, negative symptoms, and executive efficiency remained significant (corrected p < 0.01 for all). When further examining the three individual executive tasks while covarying for ADHD and anxiety, the effect for working memory remained significant after FDR-correction (corrected p = 0.004), while abstraction and attention remained non-significant.",
   "assay": "SIPS/SOPS, GAF, K-SADS, and Penn Computerized Neurocognitive Battery (CNB)",
-  "notes": "Linear regression models of longitudinal slopes covarying for prior-onset ADHD and anxiety comorbidities in N=157 youth with 22q11.2DS. Note: original paper text contains an unclosed parenthesis before 'after FDR-correction'."
+  "notes": "Linear regression models of longitudinal slopes covarying for prior-onset ADHD and anxiety comorbidities in N=157 youth with 22q11.2DS. Note: original paper text contains an unclosed parenthesis before 'after FDR-correction'. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & EBI OLS4 (MONDO:0018923, HP:0000709, MONDO:0007743, HP:0000739, HP:0031058, HP:0033051, HP:0033687, NCBITaxon:9606); claim-only (semantic_triple: null, covariate-adjusted longitudinal slope regression)."
 }

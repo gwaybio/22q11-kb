@@ -8,7 +8,28 @@
   "source_date": "2023-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +40,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "7141622a",
   "claim_type": "phenotype_association",
   "knowledge_level": "statistical_association",
   "claim_text": "Among neurocognitive domains measured longitudinally in youth with 22q11.2 deletion syndrome, individuals with psychosis spectrum features (PS+) show a significantly steeper decline specifically in executive function efficiency compared to PS- individuals, while memory, complex cognition, social cognition, and motor speed slopes do not differ significantly.",
   "source_quote": "There is a clear pattern whereby those in the PS+ group tend to show a more rapid worsening of cognitive functioning across time than the PS− group. However, this effect was only statistically significant for the Executive domain.",
   "assay": "Penn Computerized Neurocognitive Battery (CNB)",
-  "notes": "Longitudinal cohort of N=157 youth with 22q11.2DS (PS+ n=98, PS- n=59). Table 2 ANOVA slopes: Executive Efficiency F=10.59, p=0.001, eta^2=0.077 (FDR-significant); Memory p=0.13, Complex Cognition p=0.315, Social Cognition p=0.672, Motor Speed p=0.598."
+  "notes": "Longitudinal cohort of N=157 youth with 22q11.2DS (PS+ n=98, PS- n=59). Table 2 ANOVA slopes: Executive Efficiency F=10.59, p=0.001, eta^2=0.077 (FDR-significant); Memory p=0.13, Complex Cognition p=0.315, Social Cognition p=0.672, Motor Speed p=0.598. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & EBI OLS4 (MONDO:0018923, HP:0000709, HP:0033051, HP:0100543, NCBITaxon:9606); claim-only (semantic_triple: null, longitudinal subgroup neurocognitive slope comparison with null domains)."
 }
