@@ -847,3 +847,4 @@
 | Zaleski 2009 | 19208384 | 11 | 2027-01-01 | 6f691605, 46107493, 8553cf98, d204b171, 0dc21b67, ac95e329, c77b1881, 1e9dc9fb, b914bf97, 5069aa7f, 17208cb8 |
 | Faed 1987 | 3585938 | 6 | 2027-01-01 | pending_7653c068, pending_4e8f6040, pending_03b615c8, pending_891bffd6, pending_ba4f8329, pending_172e6469 |
 | Warnica 2015 | 25034949 | 0 | 2027-01-01 | out of scope (0 claims) |
+| Heike 2010 | 19645056 | 7 | 2027-01-01 | 7345be00,01632cff,12be320c,e2bada87,b7c37d03,44a3bb7d,4a0d26ff |
