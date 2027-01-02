@@ -13,12 +13,35 @@
   "source_date": "2022-06-11",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "British Columbia 22q11.2DS retrospective cohort (2012-2019; n = 26 with flow cytometry). IDSA live-vaccine threshold is CD8+ > 200 x 10^6 cells/L. No adverse events following immunization were documented in the entire vaccinated cohort.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5210426",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "UMLS:C0597418",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "British Columbia 22q11.2DS retrospective cohort (2012-2019; n = 26 with flow cytometry). IDSA live-vaccine threshold is CD8+ > 200 x 10^6 cells/L. No adverse events following immunization were documented in the entire vaccinated cohort. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO): MONDO:0018923 (22q11.2 deletion syndrome), HP:5210426 (Decreased total CD8+ T cell count), UMLS:C0597418 (Rotavirus Vaccines; cross-ref MESH:D022243, DRUGBANK:DB10276, NCIT:C96394); context NCBITaxon:9606 (Homo sapiens), CL:0000625 (CD8-positive, alpha-beta T cell); composite assay left ungrounded. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Decreased total CD8+ T cell count",
+    "object_id": "HP:5210426",
+    "result_polarity": "positive"
+  },
   "source_quote": "Two infants had a CD8 + count lower than 200 × 106/L (116 × 106 cells/L and 110 × 106 cells/L), one of whom received two doses of the rotavirus vaccine.",
   "bel_notation": null,
   "curation_history": [
@@ -26,16 +49,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "CD8+ T cell",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000625",
   "tissue": null,
   "tissue_id": null,
   "genotype": null,
