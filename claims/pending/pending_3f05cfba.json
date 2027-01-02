@@ -8,7 +8,23 @@
   "source_date": "2026-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002650",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +36,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "claim_type": "clinical_outcome",
   "claim_text": "In a 15-year-old patient with DiGeorge syndrome and severe scoliosis (132-degree Cobb angle), 3 months of preoperative 35-pound halo gravity traction reduced the spinal curve to 70 degrees prior to spinal fusion.",
   "source_quote": "For scoliosis, the patient was managed with preoperative 35-pound halo gravity traction 3 months after cardiac surgery but prior to spinal fusion, reducing the curve to 70-degrees over 3 months.",
-  "notes": "Single case report (n = 1); halo gravity traction was initiated 3 months after redo Bentall cardiac surgery and prior to posterior instrumented spinal fusion."
+  "notes": "Single case report (n = 1); halo gravity traction was initiated 3 months after redo Bentall cardiac surgery and prior to posterior instrumented spinal fusion. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri batch_ground) and EBI OLS4 (HPO): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008564 (DiGeorge syndrome), HP:0002650 (Scoliosis), NCBITaxon:9606 (Homo sapiens); claim-only (semantic_triple: null per DESIGN.md A7: orthopedic halo gravity traction measured clinical outcome)."
 }

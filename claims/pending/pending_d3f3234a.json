@@ -8,11 +8,44 @@
   "source_date": "2026-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001873",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002719",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Thrombocytopenia",
+    "object_id": "HP:0001873",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,10 +53,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +81,5 @@
   "claim_type": "phenotype_association",
   "claim_text": "A 15-year-old male with DiGeorge syndrome (22q11.2 deletion syndrome) exhibited mild preoperative thrombocytopenia without hypocalcemia or recurrent infections.",
   "source_quote": "A 36.6 kg 15-year-old JW male with DiGeorge syndrome and complex CHD presented with severe scoliosis, classified as Lenke type-4, with a 132-degree Cobb angle from T2-L3. At preoperative visit, he had mild thrombocytopenia, yet no hypocalcemia or recurrent infections related to his syndrome.",
-  "notes": "Single case report (n = 1) of a patient with DiGeorge syndrome (22q11.2 deletion syndrome) presenting for staged cardiac and spinal surgery."
+  "notes": "Single case report (n = 1) of a patient with DiGeorge syndrome (22q11.2 deletion syndrome) presenting for staged cardiac and spinal surgery. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri batch_ground) and EBI OLS4 (MONDO/HPO): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008564 (DiGeorge syndrome), HP:0001873 (Thrombocytopenia), HP:0002901 (Hypocalcemia; absent in this patient), HP:0002719 (Recurrent infections; absent in this patient), NCBITaxon:9606 (Homo sapiens). RTX-KG2 TRAPI query unavailable (literature.rtx_kg2 module not present)."
 }
