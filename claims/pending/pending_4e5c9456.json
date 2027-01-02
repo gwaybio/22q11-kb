@@ -14,9 +14,32 @@
   "source_tier": "primary",
   "source_quote": "Autoimmune cytopenia was documented in 8 of 55 patients (14.5%). Among patients with available subtype information, immune thrombocytopenia was the most frequently recorded form of autoimmune cytopenia, occurring in 5 of 8 patients.",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Autoimmune cytopenia",
+    "object_id": "HP:5210419",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5210419",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001973",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,10 +48,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "notes": "Table 2 and Results."
+  "notes": "Table 2 and Results. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and JAX HPO API (MONDO/HPO/NCBITaxon); RTX-KG2 TRAPI v1.4 returned 404 (unavailable). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:5210419 (Autoimmune cytopenia), HP:0001973 (Autoimmune thrombocytopenia), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }

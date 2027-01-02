@@ -14,9 +14,47 @@
   "source_tier": "primary",
   "source_quote": "Hematological manifestations included thrombocytopenia in 15 of 55 patients (27.3%), anemia in 13 of 54 (24.1%), neutropenia in 7 of 56 (12.5%), and lymphopenia in 23 of 66 patients (34.8%).",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of blood and blood-forming tissues",
+    "object_id": "HP:0001871",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001871",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001888",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001873",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001903",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001875",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,10 +63,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "notes": "Table 2 and Results; assessed from complete blood count records."
+  "notes": "Table 2 and Results; assessed from complete blood count records. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and JAX HPO API (MONDO/HPO/NCBITaxon); RTX-KG2 TRAPI v1.4 returned 404 (unavailable). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001871 (Abnormality of blood and blood-forming tissues), HP:0001888 (Decreased total lymphocyte count), HP:0001873 (Thrombocytopenia), HP:0001903 (Anemia), HP:0001875 (Neutropenia), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }

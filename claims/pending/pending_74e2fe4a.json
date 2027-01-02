@@ -14,9 +14,32 @@
   "source_tier": "primary",
   "source_quote": "Overall craniofacial dysmorphism was documented in 62 of 74 evaluable patients (83.8%). Among patients with available detailed assessments, facial dysmorphism was observed in 44 of 58 patients (75.9%), while ear abnormalities that included low-set, small, and deformed ears were documented in 43 of 54 (79.6%).",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal facial shape",
+    "object_id": "HP:0001999",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000598",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,10 +48,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "notes": "Table 2 and Results; denominators reflect evaluable patients with available clinical documentation."
+  "notes": "Table 2 and Results; denominators reflect evaluable patients with available clinical documentation. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and JAX HPO API (MONDO/HPO/NCBITaxon); RTX-KG2 TRAPI v1.4 returned 404 (unavailable). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001999 (Abnormal facial shape), HP:0000598 (Abnormality of the ear), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }

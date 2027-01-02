@@ -14,9 +14,42 @@
   "source_tier": "primary",
   "source_quote": "CHD was the most frequent major clinical feature, documented in 74 of 89 patients with available information (83.1%). Among patients with CHD, tetralogy of Fallot was the most frequently recorded cardiac defect (29/74, 39.2%), followed by ventricular septal defect (16/74, 21.6%) and isolated pulmonary artery stenosis (6/74, 8.1%).",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal heart morphology",
+    "object_id": "HP:0001627",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001629",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004415",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,10 +58,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "notes": "Table 2 and Results; evaluable subset n=89 for CHD presence and n=74 for CHD subtype breakdown."
+  "notes": "Table 2 and Results; evaluable subset n=89 for CHD presence and n=74 for CHD subtype breakdown. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and JAX HPO API (MONDO/HPO/NCBITaxon); RTX-KG2 TRAPI v1.4 returned 404 (unavailable). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001627 (Abnormal heart morphology), HP:0001636 (Tetralogy of Fallot), HP:0001629 (Ventricular septal defect), HP:0004415 (Pulmonary artery stenosis), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }

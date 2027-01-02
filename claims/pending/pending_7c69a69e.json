@@ -16,7 +16,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001263",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,10 +36,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
-  "notes": "Table 6 (8/35 vs 2/45, chi-square/Fisher exact test, two-sided p=0.0135)."
+  "notes": "Table 6 (8/35 vs 2/45, chi-square/Fisher exact test, two-sided p=0.0135). Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and JAX HPO API (MONDO/HPO/NCBITaxon); RTX-KG2 TRAPI v1.4 returned 404 (unavailable). Claim-only (semantic_triple: null) per DESIGN.md A7 as an age-stratified diagnostic-trigger clinical pathway comparison. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001263 (Global developmental delay), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }
