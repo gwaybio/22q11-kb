@@ -8,7 +8,18 @@
   "source_date": "2011-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007743",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +32,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +61,5 @@
   "assay": "C-DISC parent interview and parent-report semi-structured mental health treatment interview",
   "claim_text": "Among youth with 22q11.2 deletion syndrome (n = 72), those with comorbid ADHD receive pharmacological treatment significantly more often than 22q11.2DS peers without ADHD, but only 38% receive ADHD medication compared with 72.7% of typically developing comparison children with ADHD (p < 0.01).",
   "source_quote": "As can be seen in Table 2, children with co-morbid ADHD did receive pharmacological treatment at a significantly higher rate than their peers with 22q11DS without ADHD; however, as with those receiving non-pharmacological treatments, it is important to note that only 38% of the affected children were receiving medication for their ADHD symptoms. In contrast, 72.7% of the ADHD typical comparison children were receiving pharmacological treatment, p < 01.",
-  "notes": "Source text contains a typographical omission of the decimal point ('p < 01' for p < .01); quote preserved verbatim."
+  "notes": "Source text contains a typographical omission of the decimal point ('p < 01' for p < .01); quote preserved verbatim. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923, MONDO:0007743; NCBITaxon:9606). Claim-only (semantic_triple: null): clinical pharmacological treatment utilization outcome (generic medication class)."
 }

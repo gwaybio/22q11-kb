@@ -8,7 +8,18 @@
   "source_date": "2011-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007743",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +32,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +61,5 @@
   "assay": "C-DISC parent interview and parent-report semi-structured mental health treatment interview",
   "claim_text": "Among youth with 22q11.2 deletion syndrome (n = 72), those with comorbid ADHD receive non-pharmacological mental health services more often than those without ADHD, yet only 27.6% receive such services compared with 74.6% of typically developing controls with ADHD (p < 0.001).",
   "source_quote": "As can be seen in Table 2, children with 22q11DS and co-morbid ADHD did receive non-pharmacological mental health services at a significantly higher rate than children with 22q11DS who did not have ADHD; however, it is important to note that still only 27.6% of the children with ADHD were being treated. In the control group, the rate of ADHD (41%) is similar to that in the 22q11DS group, but 74.6% of the control group is receiving some type of behavioral intervention, compared to the 22q11DS group, p < .001.",
-  "notes": "Control group n = 58 age- and gender-matched typically developing children (ADHD permitted)."
+  "notes": "Control group n = 58 age- and gender-matched typically developing children (ADHD permitted). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923, MONDO:0007743; NCBITaxon:9606). Claim-only (semantic_triple: null): clinical mental health service utilization outcome."
 }

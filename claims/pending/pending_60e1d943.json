@@ -8,7 +8,18 @@
   "source_date": "2011-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002025",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +32,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +61,5 @@
   "assay": "C-DISC parent interview and parent-report semi-structured mental health treatment interview",
   "claim_text": "Among children and adolescents with 22q11.2 deletion syndrome (n = 72), having any psychiatric diagnosis or multiple (two or more) psychiatric diagnoses is not associated with a significantly higher rate of non-pharmacological mental health service utilization compared with having no diagnosis (chi-square(2) = 3.23, non-significant).",
   "source_quote": "Similarly, when compared to children with 22q11DS with no co-morbid diagnosis, children with 22q11DS and any co-morbid diagnosis (approximately two-thirds of the sample; see Table 1) did not have a significantly different rate of non-pharmacological treatment utilization. Finally, when those with two or more diagnoses were compared to those with one, or no psychiatric diagnoses, there were no significant differences in rates of treatment between the three groups, Χ2 (2) = 3.23, p= NS; consequently, even those with multiple psychiatric diagnoses were not receiving non-pharmacological mental health services at the rate that might be expected.",
-  "notes": "Negative/null association between psychiatric diagnostic burden and non-pharmacological service utilization."
+  "notes": "Negative/null association between psychiatric diagnostic burden and non-pharmacological service utilization. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923, MONDO:0002025; NCBITaxon:9606). Claim-only (semantic_triple: null): null clinical service utilization finding."
 }
