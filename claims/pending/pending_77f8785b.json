@@ -8,22 +8,50 @@
   "source_date": "2009-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033687",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Short term memory impairment",
+    "object_id": "HP:0033687",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +71,5 @@
   "tissue": null,
   "assay": "block-design visuospatial working memory (SWM) task during fMRI",
   "source_quote": "An analysis of variance (ANOVA) (group × task type) on the accuracy revealed there was a significant main effect of group (F(1, 57) = 8.0, p < 0.01); the main effect of task type (F(2, 57) = 13.2, p < 0.001); but the interaction was not significant (F(2, 57) = 2.9, p = 0.06). The main effect of group indicated that the overall performance accuracy was significantly higher in the controls.",
-  "notes": "Baseline task accuracy was 97+/-5% in 22q11.2DS vs 96+/-6% in controls; there was no significant effect of memory load (3 vs 5 targets) on accuracy or brain activation."
+  "notes": "Baseline task accuracy was 97+/-5% in 22q11.2DS vs 96+/-6% in controls; there was no significant effect of memory load (3 vs 5 targets) on accuracy or brain activation. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0033687 (Short term memory impairment), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

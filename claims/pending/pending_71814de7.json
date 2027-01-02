@@ -8,7 +8,23 @@
   "source_date": "2009-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033687",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +35,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -32,7 +53,7 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "71814de7",
   "claim_text": "During visuospatial working memory (SWM minus baseline), children and adolescents with 22q11.2 deletion syndrome (n = 8) show significantly lower fMRI BOLD activation than healthy controls (n = 13) bilaterally in the precuneus (BA 7, 31) and in the right cuneus (BA 18) (voxel p = 0.01, cluster p = 0.01), and this group difference persists after covarying for task accuracy.",
@@ -43,5 +64,5 @@
   "tissue": "precuneus and cuneus",
   "assay": "1.5 T T2*-weighted BOLD functional MRI during visuospatial working memory task",
   "source_quote": "Controls had significantly greater activation than people with 22q11DS (Table 3) bilaterally in precuneus (BA 7, 31), and right cuneus (BA 18).",
-  "notes": "Table 3 also lists right superior parietal lobule (BA 7, 43 voxels) and right cingulate gyrus (BA 30, 7 voxels) in Control > VCFS; bilateral precuneus (BA 7, 31) and right cuneus (BA 18) remained significant when covarying for task accuracy."
+  "notes": "Table 3 also lists right superior parietal lobule (BA 7, 43 voxels) and right cingulate gyrus (BA 30, 7 voxels) in Control > VCFS; bilateral precuneus (BA 7, 31) and right cuneus (BA 18) remained significant when covarying for task accuracy. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and khepri lookup-ids: MONDO:0018923 (22q11.2 deletion syndrome), HP:0012638 (Abnormal nervous system physiology), HP:0033687 (Short term memory impairment), NCBITaxon:9606 (Homo sapiens), OBI:0002985 (magnetic resonance imaging assay); tissue_id left null for composite 'precuneus and cuneus'. Claim-only (semantic_triple: null per DESIGN.md A7): regional fMRI BOLD activation difference has no exact HPO term. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

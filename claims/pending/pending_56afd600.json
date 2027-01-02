@@ -8,7 +8,23 @@
   "source_date": "2009-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033687",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,20 +35,25 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0009834",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "56afd600",
   "claim_text": "During a visuospatial working memory fMRI task, children and adolescents with 22q11.2 deletion syndrome (n = 8) show no significant difference in dorsolateral prefrontal cortex (DLPFC) activation compared to healthy controls (n = 13) and do not show significantly greater activation than controls in any brain region (voxel p = 0.01, cluster p = 0.01).",
@@ -43,5 +64,5 @@
   "tissue": "dorsolateral prefrontal cortex",
   "assay": "1.5 T T2*-weighted BOLD functional MRI during visuospatial working memory task",
   "source_quote": "The 22q11DS group did not have significantly greater activation than controls in any brain region. Contrary to our expectation, there was no significant between-group difference in activation of DLPFC.",
-  "notes": "Negative/null between-group finding for DLPFC; both groups individually activated DLPFC, bilateral parietal, and occipital regions during SWM vs baseline (Table 2). Authors note small sample size (n = 8) at 1.5 T could limit power to detect DLPFC differences."
+  "notes": "Negative/null between-group finding for DLPFC; both groups individually activated DLPFC, bilateral parietal, and occipital regions during SWM vs baseline (Table 2). Authors note small sample size (n = 8) at 1.5 T could limit power to detect DLPFC differences. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and khepri lookup-ids: MONDO:0018923 (22q11.2 deletion syndrome), HP:0012638 (Abnormal nervous system physiology), HP:0033687 (Short term memory impairment), NCBITaxon:9606 (Homo sapiens), UBERON:0009834 (dorsolateral prefrontal cortex), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding for regional fMRI BOLD activation. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

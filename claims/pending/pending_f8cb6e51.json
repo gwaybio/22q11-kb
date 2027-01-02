@@ -8,7 +8,23 @@
   "source_date": "2009-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033687",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,20 +35,25 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0006093",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "f8cb6e51",
   "claim_text": "In children and adolescents with 22q11.2 deletion syndrome (n = 8), visuospatial working memory task accuracy is significantly positively correlated with fMRI BOLD activation in the left precuneus (BA 7; voxel p = 0.05, cluster p = 0.01), whereas healthy controls (n = 13) lack this correlation and instead show a negative correlation in the left inferior parietal lobule (BA 40).",
@@ -43,5 +64,5 @@
   "tissue": "left precuneus",
   "assay": "1.5 T T2*-weighted BOLD functional MRI during visuospatial working memory task",
   "source_quote": "Significantly positive correlation between task performance and parietal activities was found in the left precuneus (BA 7) in the 22q11DS group but absent in the controls. In contrast, significantly negative correlations was found in the left inferior parietal lobule (BA 40) in the controls.",
-  "notes": "Correlation analysis between SWM accuracy and voxel-wise SSQratio BOLD response (Fig. 4; voxel p = 0.05, cluster p = 0.01)."
+  "notes": "Correlation analysis between SWM accuracy and voxel-wise SSQratio BOLD response (Fig. 4; voxel p = 0.05, cluster p = 0.01). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and khepri lookup-ids: MONDO:0018923 (22q11.2 deletion syndrome), HP:0012638 (Abnormal nervous system physiology), HP:0033687 (Short term memory impairment), NCBITaxon:9606 (Homo sapiens), UBERON:0006093 (precuneus cortex; laterality in tissue text), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): brain-behavior correlation between SWM accuracy and regional BOLD activation. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
