@@ -8,7 +8,33 @@
   "source_date": "2021-01-22",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001263",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000750",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000271",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +45,22 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +74,5 @@
   "knowledge_level": "observation",
   "claim_text": "In 26 Chinese patients with typical LCR22 A-D 22q11.2 deletions, the most frequent clinical phenotypes were developmental delay (10/26, 38.5%), language delay (9/26, 34.6%), craniofacial anomalies (8/26, 30.8%), and congenital heart defects (6/26, 23.1%).",
   "source_quote": "For those 26 cases with typical LCR22 A-D deletions, the major phenotypes were development delay (10/26, 38.5%), language delay (9/26, 34.6%), craniofacial features (8/26, 30.8%) and heart defects (6/26, 23.1%).",
-  "notes": "Results (Genotype-Phenotype analysis). Heart defects comprised VSD (3), PDA (2), and patent foramen ovale (1); craniofacial features comprised ear deformities (3), asymmetric crying facies (2), mouth deformities (1), cleft palate (1), and microcephaly (1)."
+  "notes": "Results (Genotype-Phenotype analysis). Heart defects comprised VSD (3), PDA (2), and patent foramen ovale (1); craniofacial features comprised ear deformities (3), asymmetric crying facies (2), mouth deformities (1), cleft palate (1), and microcephaly (1). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer (khepri batch-ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001263 (Global developmental delay), HP:0000750 (Delayed speech and language development), HP:0000271 (Abnormality of the face), HP:0001627 (Abnormal heart morphology / congenital heart defect); context NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); assay_id null (no OBI term for MLPA). Claim-only (semantic_triple: null, DESIGN.md A7): multi-phenotype prevalence summary (4 phenotypes). RTX-KG2 check N/A (claim-only)."
 }

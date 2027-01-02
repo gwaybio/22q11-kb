@@ -8,7 +8,33 @@
   "source_date": "2021-01-22",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0003829",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000126",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001629",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +45,22 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +74,5 @@
   "knowledge_level": "observation",
   "claim_text": "Typical LCR22 A-D 22q11.2 deletions exhibit incomplete penetrance: 3 of 26 carriers had no apparent clinical manifestations at evaluation, including an asymptomatic 27-year-old woman ascertained only after three pregnancies affected by fetal tetralogy of Fallot, hydronephrosis, and ventricular septal defect.",
   "source_quote": "In particular, 3 cases did not have any syndrome at the current stage. Two of them were chrildren, and they were requested by their parents for physical examination. The other one was a 27 years old woman, she wasn't identified until she came to outpatient for the reason that she conceived 3 times while the fetus had tetralogy of fallot, hydronephrosis and ventricular septal defect, respectively.",
-  "notes": "Results (Genotype-Phenotype analysis) and Discussion. Paper spelling typo 'chrildren' preserved verbatim in source_quote."
+  "notes": "Results (Genotype-Phenotype analysis) and Discussion. Paper spelling typo 'chrildren' preserved verbatim in source_quote. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer (khepri batch-ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0003829 (Typified by incomplete penetrance), HP:0001636 (Tetralogy of Fallot), HP:0000126 (Hydronephrosis), HP:0001629 (Ventricular septal defect); context NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); assay_id null (no OBI term for MLPA). Claim-only (semantic_triple: null, DESIGN.md A7): incomplete penetrance and multi-phenotype familial observation. RTX-KG2 check N/A (claim-only)."
 }

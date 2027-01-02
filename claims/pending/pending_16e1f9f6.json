@@ -8,7 +8,28 @@
   "source_date": "2021-01-22",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005260",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:3053",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +40,22 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +69,5 @@
   "knowledge_level": "observation",
   "claim_text": "Next-generation sequencing in a patient with a nested atypical LCR22 C-D 22q11.2 duplication and clinically diagnosed autism identified a 0.36 Mb duplication encompassing SNAP29 and SERPIND1.",
   "source_quote": "We performed NGS on the patient with LCR22 C-D duplication, who was clinically diagnosed with autism and found a 0.36 Mb duplication containing SNAP29 and SERPIND1 genes.",
-  "notes": "Discussion. Combined with the preceding finding in the same paragraph that the 3 patients with nested LCR22 C-D or B-D duplications presented with language delay, difficulty with social interactions, and autism."
+  "notes": "Discussion. Combined with the preceding finding in the same paragraph that the 3 patients with nested LCR22 C-D or B-D duplications presented with language delay, difficulty with social interactions, and autism. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer (khepri batch-ground, NCBITaxon:9606) and EBI OLS4: MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), MONDO:0005260 (autism), NCBIGene:9342 (SNAP29), NCBIGene:3053 (SERPIND1); context NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); assay_id null (composite MLPA + NGS). Claim-only (semantic_triple: null, DESIGN.md A7): single-case multi-gene CNV finding. RTX-KG2 check N/A (claim-only)."
 }

@@ -8,7 +8,28 @@
   "source_date": "2021-01-22",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000271",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +40,22 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +69,5 @@
   "knowledge_level": "observation",
   "claim_text": "In this Chinese cohort of 52 patients with 22q11.2 imbalances, congenital heart defects and craniofacial anomalies were absent in all symptomatic patients carrying atypical variations outside LCR22 A-B, supporting localization of critical cardiac and craniofacial genes to LCR22 A-B.",
   "source_quote": "In contrast to the prevalence of language delay, developmental retardation, cognitive impairment and behavioral problems in patients with LCR22 A-D and A-B imbalance, we found no incidence of cardiac defects and facial anomalies in any of our symptomatic patients with other atypical types of variation. We therefore postulated that the responsible genes for such factors are likely to lie within LCR22A to LCR22B region.",
-  "notes": "Discussion. Authors note HIRA, TBX1, and DGCR8 as candidate critical genes within LCR22 A-B."
+  "notes": "Discussion. Authors note HIRA, TBX1, and DGCR8 as candidate critical genes within LCR22 A-B. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer (khepri batch-ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), HP:0001627 (Abnormal heart morphology / congenital heart defect), HP:0000271 (Abnormality of the face); context NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); assay_id null (no OBI term for MLPA). Claim-only (semantic_triple: null, DESIGN.md A7): null-absence subgroup observation across genomic interval LCR22 A-B and two phenotypes. RTX-KG2 check N/A (claim-only)."
 }
