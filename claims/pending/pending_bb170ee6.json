@@ -8,7 +8,13 @@
   "source_date": "2014-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +25,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "genome-wide CNV microarray analysis (Illumina, Affymetrix, and custom BAC/oligonucleotide arrays)",
   "pending_id": "bb170ee6",
   "claim_text": "The DiGeorge/VCFS (22q11.2) deletion is subject to strong negative selection with an estimated selection coefficient of 0.8 (proportion of de novo occurrences among observed carriers).",
@@ -31,5 +43,5 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "source_quote": "Table 1. Frequencies and penetrance for the SCZ-associated CNVs only. DiGeorge/VCFS del: Selection coefficient 0.8; Frequency % controls 0, SCZ 0.29, DD/ASD/CM 0.54, general population 0.024; Penetrance % (95%CI) SCZ 12 (6.5–18), DD/CM/ASD 88 (53–100), Total 100 (60–100).",
-  "notes": "Selection coefficient extracted directly from PMC4229045 Table 1 (DiGeorge/VCFS del row), estimated as the proportion of de novo CNVs out of total (de novo + inherited) CNVs observed in systematic studies (Supplementary Table S3)."
+  "notes": "Selection coefficient extracted directly from PMC4229045 Table 1 (DiGeorge/VCFS del row), estimated as the proportion of de novo CNVs out of total (de novo + inherited) CNVs observed in systematic studies (Supplementary Table S3). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens); assay_id left null (mixed microarray platforms). Claim-only (semantic_triple: null per DESIGN.md A7): population-genetic selection coefficient estimate (no edge_constraints.yaml predicate applies); RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }

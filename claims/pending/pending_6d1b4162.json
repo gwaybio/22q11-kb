@@ -8,22 +8,51 @@
   "source_date": "2014-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Schizophrenia",
+    "object_id": "HP:0100753",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "genome-wide CNV microarray analysis (Illumina, Affymetrix, and custom BAC/oligonucleotide arrays)",
   "pending_id": "6d1b4162",
   "claim_text": "The 22q11.2 deletion has an estimated penetrance of 12% for schizophrenia when accounting for its frequency across schizophrenia, developmental delay/ASD/congenital malformation, and healthy control cohorts.",
@@ -31,5 +60,5 @@
   "evidence_strength": 4,
   "evidence_type": "ECO:0000180",
   "source_quote": "The only exception is the 22q11.2 deletion where the penetrance for SCZ was estimated at 55% by Vassos et al, (10) and 12% by us.",
-  "notes": "Table 1 reports 95% CI of 6.5–18% for SCZ penetrance of DiGeorge/VCFS del (vs. 55% in Vassos et al. 2010). Note: the paper text contains a citation typo citing Vassos et al. as (10) instead of (9)."
+  "notes": "Table 1 reports 95% CI of 6.5–18% for SCZ penetrance of DiGeorge/VCFS del (vs. 55% in Vassos et al. 2010). Note: the paper text contains a citation typo citing Vassos et al. as (10) instead of (9). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0100753 (Schizophrenia; normalizes to MONDO:0005090, also linked), NCBITaxon:9606 (Homo sapiens); assay_id left null (mixed Illumina/Affymetrix/custom BAC/oligo microarray platforms). RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }
