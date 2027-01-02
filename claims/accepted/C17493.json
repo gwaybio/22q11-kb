@@ -1,9 +1,9 @@
 {
-  "claim_id": null,
-  "pending_id": "42300131",
+  "claim_id": "C17493",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Among hospitalized adults with 22q11.2 deletion syndrome (DiGeorge syndrome; n = 6,563, US NIS 2005-2017), 70% experience major to extreme loss of function based on APR-DRG illness severity categories.",
-  "claim_type": "clinical_outcome",
+  "claim_text": "In hospitalized adults with 22q11.2 deletion syndrome (DiGeorge syndrome; n = 6,563, US NIS 2005-2017), intellectual disability is present in 16.5% (n = 1,084) of hospitalizations.",
+  "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "source_pmid": "PMID:35879034",
@@ -12,20 +12,37 @@
   "source_year": 2022,
   "source_date": "2022-08-31",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0001071",
       "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "US NIS 2005-2017 adult hospitalizations (n = 6,563); Discussion reports 70.6%. Grounding (2027-01-02): SRI Name Resolver + Node Normalizer + OLS HPO; RTX-KG2 TRAPI unavailable.",
+  "notes": "US NIS 2005-2017 adult hospitalizations (n = 6,563) with DiGeorge syndrome (ICD-9 27911 / ICD-10 D821). Grounding (2027-01-02): SRI Name Resolver + Node Normalizer + OLS HPO; RTX-KG2 TRAPI unavailable.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
-  "source_quote": "Majority of the patients (70%) had major to extreme loss of function based on illness severity categories.",
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Intellectual disability",
+    "object_id": "HP:0001249",
+    "result_polarity": "positive"
+  },
+  "source_quote": "Intellectual disability was prevalent in 16.5% (n = 1,084) of patients.",
   "bel_notation": null,
   "curation_history": [
     {
@@ -37,6 +54,11 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",

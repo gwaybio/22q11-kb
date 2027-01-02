@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "1d9bb8b8",
+  "claim_id": "C17484",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "In hospitalized adults with 22q11.2 deletion syndrome (DiGeorge syndrome; n = 6,563, US NIS 2005-2017), alcohol-related disorders are present in 1.9% of hospitalizations.",
+  "claim_text": "Among hospitalized adults with 22q11.2 deletion syndrome (DiGeorge syndrome) in the US Nationwide Inpatient Sample (2005-2017; n = 6,563, mean age 30.4 years), psychiatric comorbidities are present in 45.1% (2,959/6,563) of hospitalizations, whereas inpatient psychiatric admissions account for 13.3% (n = 870).",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
@@ -12,7 +12,7 @@
   "source_year": 2022,
   "source_date": "2022-08-31",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
@@ -21,16 +21,16 @@
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0430037",
+      "identifier": "HP:0011446",
       "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Disease",
-      "identifier": "MONDO:0002046",
+      "identifier": "MONDO:0005084",
       "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "US NIS 2005-2017 adult hospitalizations (n = 6,563) with DiGeorge syndrome (ICD-9 27911 / ICD-10 D821). Grounding (2027-01-02): SRI Name Resolver + Node Normalizer + OLS HPO; RTX-KG2 TRAPI unavailable.",
+  "notes": "US Nationwide Inpatient Sample (NIS) 2005-2017 adult hospitalizations (age >= 18 years; n = 6,563) identified by ICD-9 27911 or ICD-10 D821. Unit of analysis is hospitalization rather than unique patient. Grounding (2027-01-02): SRI Name Resolver + Node Normalizer + OLS HPO; RTX-KG2 TRAPI unavailable.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -38,11 +38,11 @@
     "subject": "22q11.2 deletion syndrome",
     "subject_id": "MONDO:0018923",
     "predicate": "HAS_PHENOTYPE",
-    "object": "Abnormal alcohol consumption",
-    "object_id": "HP:0430037",
+    "object": "Abnormality of mental function",
+    "object_id": "HP:0011446",
     "result_polarity": "positive"
   },
-  "source_quote": "Substance related disorders were prevalent in 5.0% and alcohol related disorder were prevalent in 1.9% of patients.",
+  "source_quote": "In total psychiatric comorbidities were present in 2,959 (45.1%) patients. Despite high prevalence of psychiatric comorbidities, inpatient psychiatric admissions accounted for 13.3% (n = 870) of the patients.",
   "bel_notation": null,
   "curation_history": [
     {
@@ -54,6 +54,11 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
