@@ -14,8 +14,26 @@
   "source_tier": "primary",
   "source_quote": "The mean amplitude is significantly smaller in 22q11.2 deletion carriers as compared to TD individuals, ANCOVA results: F(1, 127) = 9.24, P = .003) whilst adjusting for age. This significant reduction in amplitude co-occurs with a significant change in scalp potential maps for the 22q11.2 DS group (between 230 and 260 ms poststimulus; topographical bootstrapping; P < .05).",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0006958",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal auditory evoked potentials",
+    "object_id": "HP:0006958",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "supporting_dois": [],
   "confidence_score": null,
@@ -25,23 +43,28 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "brain",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000955",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "high-density 256-channel EEG auditory frequency-deviant mismatch negativity (MMN) paradigm",
-  "assay_id": null,
+  "assay_id": "OBI:0002186",
   "variant": null,
-  "notes": "Ages 6–25 years (22q11.2DS mean 15.29 ± 5.06, TD mean 14.02 ± 4.37). MMN averaged across 15 fronto-central channels around FCz over 230–260 ms poststimulus; no group × age interaction (F(3, 126) = 5.93, t = 0.8, P = .37)."
+  "notes": "Ages 6–25 years (22q11.2DS mean 15.29 ± 5.06, TD mean 14.02 ± 4.37). MMN averaged across 15 fronto-central channels around FCz over 230–260 ms poststimulus; no group × age interaction (F(3, 126) = 5.93, t = 0.8, P = .37). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer (RTX-KG2 check unavailable: literature.rtx_kg2 absent): MONDO:0018923 HAS_PHENOTYPE HP:0006958 (Abnormal auditory evoked potentials), NCBITaxon:9606, UBERON:0000955 (brain), OBI:0002186 (EEG)."
 }
