@@ -10,7 +10,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:58508",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001629",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001631",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +45,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -31,7 +62,7 @@
   "tissue_id": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002117",
   "variant": null,
   "pending_id": "b576927c",
   "claim_text": "In addition to two 22q11.2DS conotruncal heart defect cases carrying KMT2C MDRVs, KMT2C MDRVs were also identified in two additional 22q11.2DS participants—one with an isolated ventricular septal defect and one with an isolated atrial septal defect.",
@@ -43,5 +74,5 @@
   "genotype": "22q11.2 deletion (LCR22A-LCR22D, 3 Mb)",
   "assay": "whole genome sequencing (WGS)",
   "source_quote": "Moreover, there were MDRVs in KMT2C in two additional 22q11.2DS participants (not included here as CTD cases or as controls), one with a ventricular septal defect (VSD; with no other heart or aortic arch anomalies) and one with an atrial septal defect (ASD; with no other heart or aortic arch anomalies; Tables 1 and 2).",
-  "notes": "Table 1/2 footnotes note that both the isolated VSD and isolated ASD participants carried KMT2C variant rs145848316 (c.5053G>T; p.A1685S)."
+  "notes": "Table 1/2 footnotes note that both the isolated VSD and isolated ASD participants carried KMT2C variant rs145848316 (c.5053G>T; p.A1685S). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & EBI OLS4 (claim-only: multi-phenotype KMT2C MDRV case observations across CTD, VSD, ASD)."
 }

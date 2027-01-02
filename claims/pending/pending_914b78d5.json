@@ -10,7 +10,38 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:55636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:54454",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006338",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +50,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -31,7 +67,7 @@
   "tissue_id": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002117",
   "variant": null,
   "pending_id": "914b78d5",
   "claim_text": "Among the 39 chromatin regulatory genes identified in 22q11.2DS conotruncal heart defect cases (37 from ORA/weighted tests plus CHD7 and ATAD2B), 22 genes overall and 5 of the 6 recurrently affected genes significantly overlap the Constrained Genes set (overlap P = 1.27 x 10^-17 and P = 6.27 x 10^-6, respectively), and 9 overlap genes implicated in sporadic CHD (P = 7.05 x 10^-5).",
@@ -43,5 +79,5 @@
   "genotype": "22q11.2 deletion (LCR22A-LCR22D, 3 Mb)",
   "assay": "whole genome sequencing (WGS); gene constraint overlap analysis",
   "source_quote": "A total of 22 of the chromatin regulatory genes and five of the six recurrent genes were among the most Constrained Genes gene set (Fig. 5a), and this overlap was significant (overlap P = 1.27 × 10−17 and 6.27 × 10−6, respectively). Additionally, nine are implicated in causing sporadic CHD from other studies in the literature21,22,32 as shown in Fig. 5a (overlap P = 7.05 × 10−5).",
-  "notes": "Constrained Genes set is the top 5th percentile of VIRLOF (n = 968 genes)."
+  "notes": "Constrained Genes set is the top 5th percentile of VIRLOF (n = 968 genes). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & EBI OLS4 (claim-only: 39-gene constraint and sporadic CHD overlap statistics)."
 }

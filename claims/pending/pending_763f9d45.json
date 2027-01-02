@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006338",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +35,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -31,7 +52,7 @@
   "tissue_id": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002117",
   "variant": null,
   "pending_id": "763f9d45",
   "claim_text": "In a cardiac-progenitor-expression-weighted gene set test across 19 gene sets, the Chromatin Regulatory Enzymes gene set (274 genes) shows a significant FDR-corrected excess burden of MDRVs in 22q11.2DS conotruncal heart defect cases compared with 22q11.2DS controls (24 vs 14 MDRVs; P = 5.00 x 10^-4), with no enrichment in non-cardiac control gene sets (all P > 0.05 before FDR correction).",
@@ -43,5 +64,5 @@
   "genotype": "22q11.2 deletion (LCR22A-LCR22D, 3 Mb)",
   "assay": "whole genome sequencing (WGS); expression-weighted gene set burden test",
   "source_quote": "One gene set, Chromatin Regulatory Enzymes (274 genes), had significantly excess burden of MDRVs in 22q11.2DS-CTDs versus controls after false discovery rate (FDR) correction, with 24 identified MDRVs in cases and 14 MDRVs in controls (P = 5.00 × 10−4, Fig. 3, Supplementary Table 9); there was no significant enrichment of MDRVs in any of the three non-cardiac tissue gene sets (P > 0.05 before FDR correction).",
-  "notes": "Weighted by log-transformed mean E10.5 mouse embryonic cardiac progenitor RNA-seq expression; empirical P-values from 2,000 permutations."
+  "notes": "Weighted by log-transformed mean E10.5 mouse embryonic cardiac progenitor RNA-seq expression; empirical P-values from 2,000 permutations. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & EBI OLS4 (claim-only: 274-gene chromatin regulatory enzyme set burden test)."
 }

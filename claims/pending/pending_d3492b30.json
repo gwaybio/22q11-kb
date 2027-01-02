@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006338",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +40,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -31,7 +57,7 @@
   "tissue_id": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0001271",
   "variant": null,
   "pending_id": "d3492b30",
   "claim_text": "Bulk RNA-seq of E10.5 wild-type mouse embryos demonstrates that 36 of the 39 chromatin regulatory genes identified in 22q11.2DS conotruncal heart defect cases show enriched expression in the pharyngeal apparatus (PA2-6, where Tbx1 is expressed) compared with the cardiac outflow tract plus right ventricle (OFT+RV) or left ventricle plus atria (LV+atria).",
@@ -43,5 +69,5 @@
   "genotype": "wild type (mixed SwissWebster/C57Bl/6 background)",
   "assay": "bulk RNA-seq",
   "source_quote": "We found 36 of the 39 genes show enriched expression in TBX1 relevant tissues, specifically the PA as compared to either the OFT + RV or the LV + atria, where TBX1 is not expressed (Fig. 6; Supplementary Table 5) providing support for our hypothesis that chromatin regulatory genes might act in the genetic and epigenetic pathways of TBX1 function.",
-  "notes": "E10.5 (30-32 somite) mouse embryos; 3 biological replicates pooled from 4 embryos each per tissue."
+  "notes": "E10.5 (30-32 somite) mouse embryos; 3 biological replicates pooled from 4 embryos each per tissue. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & EBI OLS4 (claim-only: 36/39 chromatin gene set expression enrichment across E10.5 mouse PA2-6 vs OFT+RV/LV+atria; tissue_id left null for multi-tissue comparison)."
 }

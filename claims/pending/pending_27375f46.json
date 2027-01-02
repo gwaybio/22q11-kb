@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +35,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -31,7 +52,7 @@
   "tissue_id": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002117",
   "variant": null,
   "pending_id": "27375f46",
   "claim_text": "In whole genome sequencing of 993 individuals with typical 3 Mb 22q11.2DS (456 conotruncal heart defect cases and 537 controls without CHD), overall burden of predicted most damaging rare coding/splicing variants (MDRVs) does not differ significantly between cases and controls (1.78 vs 1.85 MDRVs/subject; P = 0.485), by sex (1.81 vs 1.79; P = 0.803), or within ancestry groups (all P > 0.05).",
@@ -43,5 +64,5 @@
   "genotype": "22q11.2 deletion (LCR22A-LCR22D, 3 Mb)",
   "assay": "whole genome sequencing (WGS)",
   "source_quote": "A total of 1.78 MDRVs were found per subject in 22q11.2DS-CTD cases and 1.85 MDRVs were found per subject in controls, with no significant overall excess of MDRVs in either group (P = 0.485, Supplementary Fig. 6a). Male and female subjects had similar burden of MDRVs (1.81 versus 1.79, P = 0.803). Stratified analysis demonstrated there was no significant difference of MDRV burden between 22q11.2DS-CTD cases and controls within each of three main ancestry groups (all P > 0.05, Supplementary Fig. 3a and Supplementary Table 4), indicating that cases and controls were well matched for ancestry.",
-  "notes": "Negative overall burden finding across 456 22q11.2DS-CTD cases and 537 22q11.2DS controls without CHD (IBBC cohort)."
+  "notes": "Negative overall burden finding across 456 22q11.2DS-CTD cases and 537 22q11.2DS controls without CHD (IBBC cohort). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & EBI OLS4 (claim-only: negative overall variant-burden statistical finding)."
 }

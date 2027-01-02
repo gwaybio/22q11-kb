@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006338",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +40,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -31,7 +57,7 @@
   "tissue_id": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002117",
   "variant": null,
   "pending_id": "fbbf4d55",
   "claim_text": "Most chromatin regulatory gene MDRVs in 22q11.2DS conotruncal heart defect cases are predicted damaging missense variants (39 of 42 classified as variants of unknown significance), whereas protein-truncating loss-of-function variants occur more frequently in sporadic CHD cohorts (PCGC and Sifrim et al.).",
@@ -43,5 +69,5 @@
   "genotype": "22q11.2 deletion (LCR22A-LCR22D, 3 Mb)",
   "assay": "whole genome sequencing (WGS); clinical variant classification comparison",
   "source_quote": "Most of the MDRVs in 22q11.2DS-CTD cases were missense changes predicted to be damaging (Fig. 4c). From examination of clinical databases, 39 of 42 were considered variants of unknown significance (VUS; Table 2 and Supplementary Table 10). We then wanted to ask whether the types of variants in chromatin regulatory genes found in 22q11.2-CTDs might be similar to those found in studies of sporadic CHD. In contrast to 22q11.2-CTDs, protein truncating variants (PTVs; loss of function, LoF) were found more frequently in sporadic CHD by the PCGC (Fig. 4c)21,22,31. This was similar for studies by Sifrim et al.23 (Fig. 4c).",
-  "notes": "Fig. 4c reports 3 PTVs among 42 variants in 22q11.2DS-CTDs vs 57 PTVs in 90 chromatin genes in PCGC and 14 PTVs among 24 de novo variants in 9 genes in Sifrim et al."
+  "notes": "Fig. 4c reports 3 PTVs among 42 variants in 22q11.2DS-CTDs vs 57 PTVs in 90 chromatin genes in PCGC and 14 PTVs among 24 de novo variants in 9 genes in Sifrim et al. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & EBI OLS4 (claim-only: variant-class distribution comparison across cohorts)."
 }
