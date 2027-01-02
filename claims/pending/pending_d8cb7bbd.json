@@ -13,14 +13,32 @@
   "status": "pending",
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Cognitive impairment",
+    "object_id": "HP:0100543",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -36,6 +54,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "d8cb7bbd",
@@ -43,5 +66,5 @@
   "source_quote": "These two groups did not differ on FSIQ, F (1, 66) = 1. 03, p = .673, η2 = .02 or age, F (1, 66) = 1. 27, p = .524, η2 = .02. Nonetheless, ROCF performance differed between the IQ-matched subsamples; across all ROCF outcome variables, children with VCFS performed less well with large effect sizes η2 > .30.",
   "tissue": null,
   "assay": "Rey-Osterrieth Complex Figure (ROCF) with Developmental Scoring System (DSS)",
-  "notes": "IQ-matched subsample restricted to VCFS children with FSIQ >= 80 (n = 33) and controls with FSIQ between 80 and 102 (n = 35); whole brain volume also did not differ between these subsamples (F(1,66) = 0.23, p = 0.655)."
+  "notes": "IQ-matched subsample restricted to VCFS children with FSIQ >= 80 (n = 33) and controls with FSIQ between 80 and 102 (n = 35); whole brain volume also did not differ between these subsamples (F(1,66) = 0.23, p = 0.655). Grounding (2027-01-01): SRI Name Resolver + Node Normalizer (MONDO:0018923, HPO, UBERON, NCBITaxon:9606, OBI:0002985); RTX-KG2 TRAPI endpoint returned non-JSON."
 }

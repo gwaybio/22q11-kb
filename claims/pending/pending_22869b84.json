@@ -13,14 +13,32 @@
   "status": "pending",
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Cognitive impairment",
+    "object_id": "HP:0100543",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -36,6 +54,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "22869b84",
@@ -43,5 +66,5 @@
   "source_quote": "As shown in Table 1, IQ differences existed between our VCFS (Mean IQ = 71.7; SD = 12.9; Range 40 – 102) and control participants (Mean IQ = 97.1; SD = 12.6; Range 71 – 132), F (1, 149) = 148.36, p < .001, η2 = .47.",
   "tissue": null,
   "assay": "Wechsler Intelligence Scale for Children - Third edition (WISC-III)",
-  "notes": "Cross-sectional cohort from SUNY Upstate Medical University: 92 children with FISH-confirmed 22q11.2 deletion (mean age 11.0 +/- 2.6 years, 45% female) vs 59 community controls (mean age 10.4 +/- 2.6 years, 43% female)."
+  "notes": "Cross-sectional cohort from SUNY Upstate Medical University: 92 children with FISH-confirmed 22q11.2 deletion (mean age 11.0 +/- 2.6 years, 45% female) vs 59 community controls (mean age 10.4 +/- 2.6 years, 43% female). Grounding (2027-01-01): SRI Name Resolver + Node Normalizer (MONDO:0018923, HPO, UBERON, NCBITaxon:9606, OBI:0002985); RTX-KG2 TRAPI endpoint returned non-JSON."
 }
