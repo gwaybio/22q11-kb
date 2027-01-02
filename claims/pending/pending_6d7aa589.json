@@ -12,11 +12,22 @@
   "status": "pending",
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "assay_id": null,
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:69478",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,6 +36,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "6d7aa589",
@@ -33,5 +49,5 @@
   "assay": "Clinical Global Impression-Improvement (CGI-I)",
   "claim_text": "After 14 weeks of open-label transdermal synthetic cannabidiol gel (ZYN002) in pediatric 22q11.2 deletion syndrome (n = 16), clinicians rated 75% of participants as improved, much improved, or very much improved on the Clinical Global Impression-Improvement (CGI-I) scale, including 62.5% rated as much improved or very much improved.",
   "source_quote": "Clinicians rated participants (n = 16) at Week 14 using the CGI-I and noted clinically meaningful improvements. Clinicians rated 75% of participants as “improved,” “much improved,” or “very much improved,” including 62.5% of participants who were rated as “much improved” or “very much improved.”",
-  "notes": "Open-label uncontrolled Phase 2 trial (n=16); clinician-rated global improvement without a placebo comparator."
+  "notes": "Open-label uncontrolled Phase 2 trial (n=16); clinician-rated global improvement without a placebo comparator. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): CHEBI:69478 (Cannabidiol), MONDO:0018923 (22q11.2 deletion syndrome); context NCBITaxon:9606 (Homo sapiens), assay (CGI-I) ungrounded in OBI. Claim-only (semantic_triple: null per DESIGN.md A7): clinician-rated global behavioral improvement scale (CGI-I) proportion in an uncontrolled open-label trial. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

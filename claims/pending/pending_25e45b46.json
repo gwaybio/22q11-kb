@@ -12,11 +12,32 @@
   "status": "pending",
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "assay_id": null,
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:69478",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000737",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,6 +46,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "25e45b46",
@@ -33,5 +59,5 @@
   "assay": "PARS-R, ADAMS, ABC-C, and Qualitative Caregiver-Reported Behavioral Problems survey (38-week open-label extension)",
   "claim_text": "Among pediatric 22q11.2 deletion syndrome responders who achieved ≥35% ABC-C irritability reduction at Week 14 and entered the 24-week open-label extension (n = 13 enrolled, n = 11 analyzed), transdermal ZYN002 maintained anxiety and irritability reductions through Week 38, with 85% of caregivers reporting improvement in ≥1 behavioral problem.",
   "source_quote": "For the 13 participants who had a reported ≥ 35% improvement from Baseline in the ABC-C irritability subscale score at Week 14 (end of Period 1) and continued to Period 2 (24-week duration, 11 participants completed/were included in Period 2), anxiety and irritability scores from Baseline through Week 38 (end of Period 2) maintained a similar reduction to Period 1. Additionally, for the Qualitative Caregiver-Reported Behavioral Problems survey, 85% of the caregivers for the participants who continued to Period 2 reported an improvement in ≥ 1 problem (Fig. 6).",
-  "notes": "Responder-enriched 24-week open-label extension (Period 2, total 38 weeks treatment; 13 entered, 12 completed, 11 analyzed after 1 consent withdrawal and 1 non-compliance)."
+  "notes": "Responder-enriched 24-week open-label extension (Period 2, total 38 weeks treatment; 13 entered, 12 completed, 11 analyzed after 1 consent withdrawal and 1 non-compliance). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO): CHEBI:69478 (Cannabidiol), MONDO:0018923 (22q11.2 deletion syndrome), HP:0000739 (Anxiety), HP:0000737 (Irritability); context NCBITaxon:9606 (Homo sapiens), assay ungrounded in OBI. Claim-only (semantic_triple: null per DESIGN.md A7): multi-outcome responder-enriched open-label extension maintenance observation. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

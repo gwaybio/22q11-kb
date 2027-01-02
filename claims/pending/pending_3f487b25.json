@@ -12,11 +12,32 @@
   "status": "pending",
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "assay_id": null,
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:69478",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000737",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002167",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,6 +46,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "3f487b25",
@@ -33,5 +59,5 @@
   "assay": "Aberrant Behavior Checklist-Community (ABC-C)",
   "claim_text": "In children and adolescents with 22q11.2 deletion syndrome treated with transdermal synthetic cannabidiol gel (ZYN002) for 14 weeks (n = 16), Aberrant Behavior Checklist-Community (ABC-C) scores improved significantly from Baseline to Week 14 for irritability (45.8%, P = 0.006) and inappropriate speech (43.3%, P = 0.040).",
   "source_quote": "Aberrant behaviors were assessed using the mean ABC-C subscale scores (n = 16), which indicated statistically significant improvements from Baseline to Week 14 in irritability (45.8%, P = 0.006) and inappropriate speech (43.3%, P = 0.040).",
-  "notes": "Open-label uncontrolled Phase 2 trial (n=16). Note Abstract states significant improvements across all ABC-C subscales including irritability (36.3%, P=0.0055), whereas Results, Fig. 5, and Discussion report statistically significant improvements in only 2 subscales (irritability 45.8%, P=0.006; inappropriate speech 43.3%, P=0.040)."
+  "notes": "Open-label uncontrolled Phase 2 trial (n=16). Note Abstract states significant improvements across all ABC-C subscales including irritability (36.3%, P=0.0055), whereas Results, Fig. 5, and Discussion report statistically significant improvements in only 2 subscales (irritability 45.8%, P=0.006; inappropriate speech 43.3%, P=0.040). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO): CHEBI:69478 (Cannabidiol), MONDO:0018923 (22q11.2 deletion syndrome), HP:0000737 (Irritability), HP:0002167 (Abnormal speech pattern); context NCBITaxon:9606 (Homo sapiens), assay (ABC-C) ungrounded in OBI. Claim-only (semantic_triple: null per DESIGN.md A7): multi-subscale clinical outcome combining two distinct behavioral endpoints (irritability and inappropriate speech). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
