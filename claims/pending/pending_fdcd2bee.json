@@ -15,20 +15,48 @@
   "status": "pending",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of the pulmonary vasculature",
+    "object_id": "HP:0004930",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004930",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008343",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031834",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "pulmonary artery",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002012",
   "genotype": "22q11 microdeletion (FISH-confirmed, D22S75 probe)",
   "genotype_id": null,
   "construct": null,
@@ -41,7 +69,12 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
-  "notes": "Full text unavailable, extracted from abstract. Retrospective cohort of 21 patients with PA/VSD/MAPCAs (group I: monosomy 22q11, n = 10, 90%; group II: no monosomy 22q11, n = 11, 27%)."
+  "notes": "Full text unavailable, extracted from abstract. Retrospective cohort of 21 patients with PA/VSD/MAPCAs (group I: monosomy 22q11, n = 10, 90%; group II: no monosomy 22q11, n = 11, 27%). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer (khepri batch_ground), and EBI OLS4 (HPO/MONDO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0004930 (Abnormality of the pulmonary vasculature), MONDO:0008343 (pulmonary atresia with ventricular septal defect), HP:0031834 (Aortopulmonary collateral arteries), NCBITaxon:9606 (Homo sapiens), UBERON:0002012 (pulmonary artery)."
 }
