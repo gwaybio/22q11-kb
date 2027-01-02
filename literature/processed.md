@@ -1300,3 +1300,4 @@
 | Gudbrandsen 2020 | 33139857 | 16 | 2027-01-02 | 35adbbf2,cb726274,0748bb37,34ec8f81,b43fdd7a,da3e7adf,0d1055b4,ae109006,61732cfd,9187b782,99e0e84f,58d9ccff,5889b8ad,07c7f801,90a91ceb,786be254 |
 | Ikeuchi 2021 | 33159669 | 0 | 2027-01-02 | out of scope (0 claims) |
 | Lodge 2020 | 33032693 | 0 | 2027-01-02 | 0 primary claims (Commentary on PMID:32682567; 4 secondary leads: ab76b057, e7e6bd81, 1895a5ed, 4c28fedb) |
+| MacKenzie 2020 | 32939943 | 0 | 2027-01-02 | out of scope (0 claims) |
