@@ -8,7 +8,13 @@
   "source_date": "2011-04-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:94223",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +25,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +44,8 @@
   "source_quote": "Surprisingly, at postnatal day (P)5 Dgcr8+/- frontal cortices showed no significant changes in Dgcr8 mRNA levels assessed with quantitative PCR (qPCR). qPCR was also used to examine the expression of a panel of select brain-enriched miRNAs and these were similarly unaffected (Figure 1B).",
   "tissue": "frontal cortex",
   "assay": "quantitative real-time PCR (qPCR)",
-  "notes": "WT n = 5, Dgcr8+/- n = 5 at P5 (Figure 1A-B); negative finding demonstrating developmental onset of Dgcr8 haploinsufficiency."
+  "notes": "WT n = 5, Dgcr8+/- n = 5 at P5 (Figure 1A-B); negative finding demonstrating developmental onset of Dgcr8 haploinsufficiency. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; NCBITaxon:10090); RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 absent); genotype_id left null (MGI allele accession not stated). Claim-only (semantic_triple: null) per DESIGN.md A7 (null developmental expression finding). Entities: NCBIGene:94223 (Dgcr8, mouse). Context: NCBITaxon:10090, UBERON:0001870 (frontal cortex), OBI:0000893.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001870",
+  "assay_id": "OBI:0000893"
 }
