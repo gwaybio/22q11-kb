@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "748c1094",
+  "claim_id": "C15480",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Among pregnancies resulting in live birth, those screening positive on prenatal cell-free DNA testing for five microdeletions (22q11.2, 15q11.2, 1p36, 4p, or 5p; 49.6% 22q11.2) have significantly higher odds of preterm delivery (25.0% vs. 15.4%; adjusted OR = 1.8, 95% CI: 1.0–3.0, p = 0.04) compared to microdeletion screen-negative pregnancies.",
+  "claim_text": "Pregnancies screening positive on prenatal cell-free DNA testing for five microdeletions (22q11.2, 15q11.2, 1p36, 4p, or 5p; 49.6% 22q11.2) undergo significantly higher rates of prenatal echocardiograms (adjusted RR = 1.49, 95% CI: 1.17\u20131.86, p < 0.001) and nonstress tests (adjusted RR = 1.48, 95% CI: 1.33\u20131.65, p < 0.001) per follow-up time compared to screen-negative pregnancies.",
   "claim_type": "clinical_outcome",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
@@ -12,7 +12,7 @@
   "source_year": 2026,
   "source_date": "2026-04-16",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
@@ -38,19 +38,14 @@
       "label": "Disease",
       "identifier": "MONDO:0007404",
       "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0001622",
-      "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "Pooled MDS+ live-birth cohort (n=68, including 31 22q11.2) vs. MDS- live births, logistic regression adjusted for prior high-risk pregnancy and payer type. Subgroup analysis showed no significant difference in preterm birth between 22q11.2 and the other four microdeletions (p=0.265). Grounder (2027-01-01): Grounded 5 microdeletion syndromes (MONDO:0018923, MONDO:0014294, MONDO:0011929, MONDO:0008684, MONDO:0007404), Premature birth (HP:0001622 via OLS4 HPO/Node Normalizer), and NCBITaxon:9606. Claim-only (semantic_triple: null): pooled 5-microdeletion screen-positive clinical outcome.",
+  "notes": "Pooled MDS+ cohort (n=119, 59 [49.6%] 22q11.2) vs. MDS- (n=287,169), Poisson regression with follow-up time offset among patients with counts >0, adjusted for prior high-risk pregnancy and payer type. Grounder (2027-01-01): Grounded 5 microdeletion syndromes (MONDO:0018923, MONDO:0014294, MONDO:0011929, MONDO:0008684, MONDO:0007404) and NCBITaxon:9606. Claim-only (semantic_triple: null): pooled 5-microdeletion clinical management/prenatal monitoring utilization outcome.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "semantic_triple": null,
-  "source_quote": "MDS+ patients were less likely to have live births, and among those with a live birth, were more likely to have a preterm delivery (25.0% vs. 15.4%; OR=1.8 [95% CI: 1.0–3.0]; p=0.04) compared to MDS- (Figure 2).",
+  "source_quote": "In particular, MDS+ patients had an approximately 50% higher rate of both echocardiograms (risk ratio [RR]=1.49 [95% CI: 1.17, 1.86]; p<0.001) and nonstress tests (RR=1.48 [95% CI: 1.33, 1.65]; p<0.001) compared to MDS- patients.",
   "bel_notation": null,
   "curation_history": [
     {
@@ -62,6 +57,11 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",

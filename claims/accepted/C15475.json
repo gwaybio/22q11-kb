@@ -1,9 +1,9 @@
 {
-  "claim_id": null,
-  "pending_id": "11b6a5e1",
+  "claim_id": "C15475",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "In a US retrospective cohort of pregnant patients screened with whole-genome sequencing-based prenatal cell-free DNA testing for five microdeletions (22q11.2, 15q11.2, 1p36, 4p, and 5p), the overall microdeletion screen-positive rate was 0.04% (119/287,288), with 22q11.2 microdeletion accounting for 49.6% (59/119) of screen-positive cases.",
-  "claim_type": "phenotype_association",
+  "claim_text": "Pregnancies screening positive on prenatal cell-free DNA testing for five microdeletions (22q11.2, 15q11.2, 1p36, 4p, or 5p; 49.6% 22q11.2) have significantly higher odds of pregnancy loss (adjusted OR = 3.2, 95% CI: 1.3\u20136.3, p = 0.004) compared to microdeletion screen-negative pregnancies.",
+  "claim_type": "clinical_outcome",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "source_pmid": "PMID:42016436",
@@ -12,7 +12,7 @@
   "source_year": 2026,
   "source_date": "2026-04-16",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
@@ -38,14 +38,19 @@
       "label": "Disease",
       "identifier": "MONDO:0007404",
       "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005268",
+      "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "US retrospective claims-linked cohort (July 2020–January 2023; Prequel pcfDNA linked to Komodo Healthcare Map). Screen-positive cases were not diagnostically confirmed in claims data. Grounder (2027-01-01): Grounded 5 microdeletion syndromes via SRI Name Resolver/Node Normalizer (MONDO:0018923, MONDO:0014294, MONDO:0011929, MONDO:0008684, MONDO:0007404) and organism NCBITaxon:9606. Claim-only (semantic_triple: null): screening prevalence/epidemiological observation.",
+  "notes": "Pooled MDS+ cohort (n=119, 59 [49.6%] 22q11.2) vs. MDS- (n=287,169), modeled among patients with a known end-of-pregnancy event and adjusted for prior high-risk pregnancy and payer type. Subgroup analysis showed no significant difference in pregnancy loss between 22q11.2 and the other four microdeletions (p=0.7). Grounder (2027-01-01): Grounded 5 microdeletion syndromes (MONDO:0018923, MONDO:0014294, MONDO:0011929, MONDO:0008684, MONDO:0007404), Miscarriage/pregnancy loss (HP:0005268 via OLS4 HPO), and NCBITaxon:9606. Claim-only (semantic_triple: null): pooled 5-microdeletion screen-positive clinical outcome.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "semantic_triple": null,
-  "source_quote": "After exclusions, the study population included 119 MDS+ patients and 287,169 MDS- patients (Figure 1). The screen-positive rate for the five microdeletions included in the study was 0.04%. Of the 119 MDS+ patients, 59 (49.6%) screened positive for 22q11.2, 20 (16.8%) for 15q11.2, 15 (12.6%) for 1p36, 12 (10.1%) for 4p, and 13 (10.9%) for 5p.",
+  "source_quote": "Among patients with an end-of-pregnancy event, MDS+ patients were significantly more likely to experience pregnancy loss (OR=3.2 [95% CI: 1.3\u20136.3]; p=0.004), terminate the pregnancy (OR=22.2 [95% CI: 8.6\u201346.8]; p<0.001), and deliver by caesarean section (OR=1.6 [95% CI: 1.1\u20132.4]; p=0.02) compared to MDS- patients.",
   "bel_notation": null,
   "curation_history": [
     {
@@ -57,10 +62,15 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
-  "knowledge_level": "observation",
+  "knowledge_level": "statistical_association",
   "organism": "human",
   "organism_id": "NCBITaxon:9606",
   "cell_line": null,
