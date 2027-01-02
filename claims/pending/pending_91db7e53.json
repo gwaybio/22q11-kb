@@ -11,17 +11,50 @@
   "source_date": "2023-04-27",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003243",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0005404",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21823",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal dopaminergic neuron morphology",
+    "object_id": "MP:0003243",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +67,9 @@
   "cell_type": "dopaminergic neuron",
   "tissue": "medial prefrontal cortex",
   "assay": "tyrosine hydroxylase immunohistochemistry",
-  "notes": "Positive finding indicating impaired mesocortical (VTA-to-mPFC) dopaminergic projection in adult Del(3.0Mb)/+ mice; blinded quantification, two-sided unpaired Welch's t-test (p < 0.05; Figure 6A-C)."
+  "notes": "Positive finding indicating impaired mesocortical (VTA-to-mPFC) dopaminergic projection in adult Del(3.0Mb)/+ mice; blinded quantification, two-sided unpaired Welch's t-test (p < 0.05; Figure 6A-C). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & EBI OLS4 (MONDO/MP/UBERON/CL/OBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable (HTTP 404). No MGI allele ID found for Del(3.0Mb).",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000700",
+  "tissue_id": "UBERON:4450000",
+  "assay_id": "OBI:0001986"
 }
