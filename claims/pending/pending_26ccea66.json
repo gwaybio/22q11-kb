@@ -13,12 +13,30 @@
   "source_date": "2024-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Remained significant after excluding participants >29 years, those on psychotropic medications, or those with hearing threshold >25 dB[A]. In sex-stratified analyses, significant in females (n=31) but not males (n=32). Among covariates, only race was significant (F(4,56)=5.43, p=0.023).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001489",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Remained significant after excluding participants >29 years, those on psychotropic medications, or those with hearing threshold >25 dB[A]. In sex-stratified analyses, significant in females (n=31) but not males (n=32). Among covariates, only race was significant (F(4,56)=5.43, p=0.023). Grounded via SRI Name Resolver/Node Normalizer and OLS4 (2027-01-02); RTX-KG2 local client unavailable in harness.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "decreased startle reflex",
+    "object_id": "MP:0001489",
+    "result_polarity": "positive"
+  },
   "source_quote": "Across the five blocks of the startle session (Habituation 1 Block; Blocks 1, 2, 3; Habituation 2 Block), the magnitude of the ASR to pulse-alone trials was robustly lower in 22q11DS than HC subjects (repeated measures ANCOVA with age, sex, race, and hearing acuity as covariates: F(4,56)=6.82, p=0.012; see Figure 1). Post hoc pairwise comparisons between groups were consistent with this magnitude reduction in 22q11DS subjects (Habituation 1: p=0.025; Block 1: p=0.007; Block 2: p=0.022; Habituation 2: p=0.028), except that the difference between groups was not significant for Block 3 (p=0.112).",
   "bel_notation": null,
   "curation_history": [
@@ -26,22 +44,27 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "orbicularis oculi",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001578",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "acoustic startle eyeblink electromyography",
-  "assay_id": null,
+  "assay_id": "OBI:0003710",
   "variant": null
 }

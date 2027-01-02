@@ -13,12 +13,30 @@
   "source_date": "2024-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Remained significant excluding subjects >29 years or hearing threshold >25 dB[A]; in sex-stratified analyses significant in females (n=26) but not males (n=28); neither medicated nor unmedicated subgroup alone retained significance. Later blocks could not be analyzed due to inadequate blink responses in 22q11DS.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001486",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Remained significant excluding subjects >29 years or hearing threshold >25 dB[A]; in sex-stratified analyses significant in females (n=26) but not males (n=28); neither medicated nor unmedicated subgroup alone retained significance. Later blocks could not be analyzed due to inadequate blink responses in 22q11DS. Grounded via SRI Name Resolver/Node Normalizer and OLS4 (2027-01-02); RTX-KG2 local client unavailable in harness.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal startle reflex",
+    "object_id": "MP:0001486",
+    "result_polarity": "positive"
+  },
   "source_quote": "Onset latency of the startle responses to pulse-alone stimuli in the initial Habituation Block was significantly longer (i.e. slower) in 22q11DS than HC subjects in a one-way ANOVA with age, sex, race, hearing acuity, and pulse-alone magnitude included as covariates (F(1,47)=4.92, p=0.031). No covariates were significantly different between groups in this model.",
   "bel_notation": null,
   "curation_history": [
@@ -26,22 +44,27 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "orbicularis oculi",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001578",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "acoustic startle eyeblink electromyography",
-  "assay_id": null,
+  "assay_id": "OBI:0003710",
   "variant": null
 }

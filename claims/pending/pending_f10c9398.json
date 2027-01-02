@@ -13,12 +13,30 @@
   "source_date": "2024-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Tested bilaterally at 250, 500, 1000, 2000, and 4000 Hz in 31 22q11.2DS and 32 healthy comparison subjects aged 16-60 years (inclusion threshold <=40 dB[A]). Hearing acuity was subsequently included as a covariate in startle ANCOVA models.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000365",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Tested bilaterally at 250, 500, 1000, 2000, and 4000 Hz in 31 22q11.2DS and 32 healthy comparison subjects aged 16-60 years (inclusion threshold <=40 dB[A]). Hearing acuity was subsequently included as a covariate in startle ANCOVA models. Grounded via SRI Name Resolver/Node Normalizer and OLS4 (2027-01-02); RTX-KG2 local client unavailable in harness.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hearing impairment",
+    "object_id": "HP:0000365",
+    "result_polarity": "positive"
+  },
   "source_quote": "The average hearing threshold (measured as hearing threshold across frequencies) was higher by 5.39 dB in the 22q11DS subjects. A student’s t-test comparing groups was significant, such that acuity measured as the mean dB threshold for both ears across frequencies testing was worse in 22q11DS than HC subjects (t=−4.70, p<0.001).",
   "bel_notation": null,
   "curation_history": [
@@ -26,12 +44,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,

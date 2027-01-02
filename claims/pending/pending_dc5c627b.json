@@ -13,12 +13,35 @@
   "source_date": "2024-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Underpowered negative finding: because of the high rate of non-startlers in 22q11.2DS, only 10 22q11.2DS startlers could be included in Block 1 ANCOVA models, and the authors explicitly regard the PPI result as inconclusive.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009142",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0060134",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Underpowered negative finding: because of the high rate of non-startlers in 22q11.2DS, only 10 22q11.2DS startlers could be included in Block 1 ANCOVA models, and the authors explicitly regard the PPI result as inconclusive. Grounded via SRI Name Resolver/Node Normalizer and OLS4 (2027-01-02); RTX-KG2 local client unavailable in harness.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "decreased prepulse inhibition",
+    "object_id": "MP:0009142",
+    "result_polarity": "negative"
+  },
   "source_quote": "Prepulse inhibition was compared between subject groups for 33 startlers with univariate ANCOVAs conducted separately for each of the three prepulse+pulse trial types in Block 1 (30 ms, 60 ms, and 120 ms prepulse+pulse trials), with covariates of age, sex, race, hearing acuity, and pulse-alone magnitude. These three models were not significant for Group (30 ms trial type: F(1,32)=0.92, p=0.347, effect size=.38; 60 ms trial type: F(1,32)=0.32, p=0.576, effect size=.13; 120 ms trial type: F(1,32)=0.66, p=0.425, effect size=.02).",
   "bel_notation": null,
   "curation_history": [
@@ -26,22 +49,27 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "orbicularis oculi",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001578",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "acoustic startle eyeblink electromyography",
-  "assay_id": null,
+  "assay_id": "OBI:0003710",
   "variant": null
 }
