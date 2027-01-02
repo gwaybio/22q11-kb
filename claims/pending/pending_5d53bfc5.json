@@ -7,7 +7,23 @@
   "source_year": 2024,
   "source_date": "2024-08-06",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007507",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_9108",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "5d53bfc5",
@@ -29,9 +50,14 @@
   "knowledge_level": "statistical_association",
   "source_quote": "Gene Ontology analyses using the Cellular Component subset (GO:CC, highlighted in yellow in Suppl. Table 2) indicated that within the down regulated gene set, there was enrichment of terms related to muscle and heart development (Fig. 1c); in contrast, using the up regulated gene set we observed enrichment of terms related ECM (Fig. 1d, top 5; full results shown in Suppl. Table 2), genes related to these terms included several encoding collagens (Suppl. Table 2).",
   "organism": "Mus musculus",
+  "organism_id": "NCBITaxon:10090",
   "cell_line": "ES-E14TG2a (parental) and 4D (Tbx1-/- CRISPR-Cas9 line)",
+  "cell_line_id": null,
   "cell_type": "mouse embryonic stem cell (day 6 cardiogenic differentiation)",
+  "cell_type_id": "CL:0002322",
   "genotype": "Tbx1-/- vs Tbx1+/+",
+  "genotype_id": null,
   "assay": "QuantiSeq 3' mRNA sequencing (RNA-seq) and gprofiler GO:CC enrichment",
-  "notes": "4 independent differentiation biological replicates per genotype; GEO accession GSE261206; GO:CC enrichment performed against all expressed genes as background."
+  "assay_id": null,
+  "notes": "4 independent differentiation biological replicates per genotype; GEO accession GSE261206; GO:CC enrichment performed against all expressed genes as background. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, NCBITaxon:10090), EBI OLS4 (GO:0007507, CL:0002322), and Cellosaurus (CVCL_9108 for parental ES-E14TG2a; cell_line_id and assay_id left null as composite). Claim-only (semantic_triple: null, DESIGN.md A7): GO:CC muscle and heart development enrichment among downregulated DEGs in Tbx1-/- mouse ESCs; RTX-KG2 N/A (no triple)."
 }

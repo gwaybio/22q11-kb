@@ -7,7 +7,23 @@
   "source_year": 2024,
   "source_date": "2024-08-06",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P70323",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_9108",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "c603edba",
@@ -29,9 +50,14 @@
   "knowledge_level": "prediction",
   "source_quote": "We found a number of motifs (the top 20 are shown in Suppl. Fig. 1), particularly motifs of the AP-1 complex of transcription factors, NF1, and TCF/bHLH factors. However, we did not find T-BOX binding motifs, suggesting that this subset of ECM-related genes may not be direct target of TBX1.",
   "organism": "Mus musculus",
+  "organism_id": "NCBITaxon:10090",
   "cell_line": "ES-E14TG2a (parental) and 4D (Tbx1-/- CRISPR-Cas9 line)",
+  "cell_line_id": null,
   "cell_type": "mouse embryonic stem cell (day 6 cardiogenic differentiation)",
+  "cell_type_id": "CL:0002322",
   "genotype": "Tbx1-/- vs Tbx1+/+",
+  "genotype_id": null,
   "assay": "ENCODE cCRE (dELS/pELS) mapping and HOMER transcription factor binding motif enrichment analysis",
-  "notes": "318 ENCODE mm10 dELS/pELS regions mapped +/-50 kb of 21 upregulated ECM-related genes; HOMER searched against mouse genome and expressed-gene cCRE background (n=16,391)."
+  "assay_id": null,
+  "notes": "318 ENCODE mm10 dELS/pELS regions mapped +/-50 kb of 21 upregulated ECM-related genes; HOMER searched against mouse genome and expressed-gene cCRE background (n=16,391). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, NCBITaxon:10090), UniProtKB (P70323 mouse TBX1), EBI OLS4 (CL:0002322), and Cellosaurus (CVCL_9108; cell_line_id and assay_id left null as composite). AP-1, NF1 (Nuclear Factor I family, not neurofibromin), and TCF/bHLH are TF families/complexes rather than single genes. Claim-only (semantic_triple: null, DESIGN.md A7): computational motif enrichment and absence of T-box motifs; RTX-KG2 N/A (no triple)."
 }

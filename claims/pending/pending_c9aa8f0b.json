@@ -7,11 +7,54 @@
   "source_year": 2024,
   "source_date": "2024-08-06",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:6942",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006126",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002633",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000284",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0010402",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Minoxidil",
+    "subject_id": "CHEBI:6942",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "abnormal cardiac outflow tract development",
+    "object_id": "MP:0006126",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -19,6 +62,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "c9aa8f0b",
@@ -29,8 +77,12 @@
   "knowledge_level": "statistical_association",
   "source_quote": "We harvested 13 Tbx1neo2/lacZ fetuses injected with Minoxidil, of which 5 had septation defects of the outflow valve (Table 1, examples in Fig. 3a–e), while 8 had normally septated outflow valves. Five of the latter had DORV, while 3 had normal OFT morphology but a mild VSD (example in Fig. 3b). Septation defects of the OFT in Tbx1neo2/lacz fetuses were significantly less prevalent after Minoxidil treatment (P = 0.008) (Fig. 3f).",
   "organism": "Mus musculus",
+  "organism_id": "NCBITaxon:10090",
   "tissue": "cardiac outflow tract",
+  "tissue_id": "UBERON:0004145",
   "genotype": "Tbx1neo2/lacZ (C57Bl/6N)",
+  "genotype_id": null,
   "assay": "H&E histology of E16.5-E17.5 fetal hearts (blind to genotype) and Chi-square test",
-  "notes": "Minoxidil (Sigma-Aldrich M4145) 110 ug in 200 uL i.p. at E7.5, E8.5, E9.5 vs vehicle (PBS + 5% EtOH). Treated Tbx1neo2/lacZ (n=13): 5 unseptated OFT (2 PTA, 3 Inc TA) vs 8 septated OFT (5 DORV, 3 mild VSD); vehicle Tbx1neo2/lacZ (n=11): 10 unseptated OFT (6 PTA, 4 Inc TA) vs 1 septated OFT (DORV). Note original paper typo 'Tbx1neo2/lacz' preserved verbatim in quote."
+  "assay_id": null,
+  "notes": "Minoxidil (Sigma-Aldrich M4145) 110 ug in 200 uL i.p. at E7.5, E8.5, E9.5 vs vehicle (PBS + 5% EtOH). Treated Tbx1neo2/lacZ (n=13): 5 unseptated OFT (2 PTA, 3 Inc TA) vs 8 septated OFT (5 DORV, 3 mild VSD); vehicle Tbx1neo2/lacZ (n=11): 10 unseptated OFT (6 PTA, 4 Inc TA) vs 1 septated OFT (DORV). Note original paper typo 'Tbx1neo2/lacz' preserved verbatim in quote. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4: CHEBI:6942 (Minoxidil), MP:0006126 (abnormal cardiac outflow tract development), NCBIGene:21380 (Tbx1), MP:0002633 (persistent truncus arteriosus), MP:0000284 (double outlet right ventricle), MP:0010402 (ventricular septal defect), MONDO:0018923 (22q11.2 deletion syndrome), UBERON:0004145 (outflow tract), NCBITaxon:10090; genotype_id (compound heterozygote) and assay_id (composite) left null. Triple: CHEBI:6942 BENEFICIAL_IN_MODELS_OF MP:0006126 (positive). RTX-KG2 local helper unavailable (literature.rtx_kg2 absent)."
 }
