@@ -935,3 +935,4 @@
 | Berardelli 2026 | 42211080 | 10 | 2027-01-01 | ee0a367e, 0a97a41f, 9c390518, 20477e7d, 9c185642, 4ffe47a4, 21c5f134, 2c462994, c9efc3bb, 566e3823 |
 | Moraleda-Sepúlveda 2026 | 42192283 | 6 | 2027-01-01 | 63b89d91,608dd7e8,ff304e6b,f568b14b,e79a9a98,b8e82148 |
 | Strafacci 2026 | 42176704 | 6 | 2027-01-01 | pending_b1dcd0b2, pending_dae38ac3, pending_6badf87a, pending_5fdb3372, pending_f3ec282a, pending_c61a1d19 |
+| Wang 2026 | 42164405 | 0 | 2027-01-01 | out of scope (0 claims) |
