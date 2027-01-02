@@ -8,7 +8,13 @@
   "source_date": "2006-03-21",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +26,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -33,7 +44,7 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0001393",
   "variant": null,
   "pending_id": "7ec69387",
   "claim_text": "High-resolution CGH using a chromosome 22q isothermal 85-bp oligonucleotide tiling array detected reduced hybridization relative to control DNA in all eight 22q11.2 deletion syndrome patients tested, mapping heterozygous 22q11 deletion sizes ranging from 1.4 to 3 Mbp.",
@@ -43,5 +54,5 @@
   "knowledge_level": "observation",
   "assay": "high-resolution comparative genomic hybridization (HR-CGH) with chromosome 22q isothermal oligonucleotide tiling array",
   "source_quote": "Regions of reduced hybridization relative to control samples could be detected in each of the eight patients (Fig. 3). Based on the signal from these hybridizations, deletion sizes ranging from 1.4 to 3 Mbp are observed, and the endpoints of these deletions can be mapped (Fig. 3 and Table 1).",
-  "notes": "Cohort of n=8 22q11DS patients (patient 04-018 plus seven additional patients with typical and atypical heterozygous 22q11 deletions)."
+  "notes": "Cohort of n=8 22q11DS patients (patient 04-018 plus seven additional patients with typical and atypical heterozygous 22q11 deletions). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4 (OBI): MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens), OBI:0001393 (comparative genomic hybridization by array assay). Claim-only (semantic_triple: null per DESIGN.md A7): technical array CGH detection and deletion size range mapping across 8 patients; no edge_constraints.yaml predicate applies; RTX-KG2 triple check N/A."
 }

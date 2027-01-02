@@ -8,7 +8,13 @@
   "source_date": "2006-03-21",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,14 +26,19 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "lymphoblast",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0017005",
   "tissue": null,
   "tissue_id": null,
   "genotype": null,
@@ -43,5 +54,5 @@
   "knowledge_level": "observation",
   "assay": "vectorette PCR and DNA sequencing",
   "source_quote": "PCR analysis confirmed the presence of the breakpoint in the region predicted by HR-CGH. Sequence analysis of the breakpoint fragment revealed the precise location of the breakpoints to be within a pair of identical 19-bp sequence blocks, one of which resides in LCR-C, as expected (Fig. 2).",
-  "notes": "Single 22q11DS patient (04-018) with atypical 1.4-Mbp deletion whose proximal breakpoint lies between LCRs A and B and distal breakpoint lies within LCR-C; authors note this is the first nucleotide-resolution mapping of a 22q11DS deletion endpoint residing within an LCR."
+  "notes": "Single 22q11DS patient (04-018) with atypical 1.4-Mbp deletion whose proximal breakpoint lies between LCRs A and B and distal breakpoint lies within LCR-C; authors note this is the first nucleotide-resolution mapping of a 22q11DS deletion endpoint residing within an LCR. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4 (CL): MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens), CL:0017005 (lymphoblast); composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): nucleotide-level breakpoint localization within LCR-C in a single patient; no edge_constraints.yaml predicate applies; RTX-KG2 triple check N/A."
 }

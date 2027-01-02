@@ -8,7 +8,13 @@
   "source_date": "2006-03-21",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +26,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +54,5 @@
   "knowledge_level": "observation",
   "assay": "high-resolution comparative genomic hybridization (HR-CGH) with chromosome 22q isothermal oligonucleotide tiling array and BLAST filtering",
   "source_quote": "Using a blast-based strategy, we compiled a set of 10 additional CNPs observed at various locations along chromosome 22q in our group of patients for which the signal is unlikely to be caused by crosshybridization (Fig. 3 and Table 2, which is published as supporting information on the PNAS web site). Half of these CNPs map to chromosomal coordinates for which there had been no CNP described previously; the remainder localize to positions where CNPs were already reported by others.",
-  "notes": "Secondary/additional CNPs on chromosome 22q outside the primary 22q11 rearrangement in the studied patient group; compared against Database of Genomic Variants (DGV) CNPs mapped at <=200 kb resolution."
+  "notes": "Secondary/additional CNPs on chromosome 22q outside the primary 22q11 rearrangement in the studied patient group; compared against Database of Genomic Variants (DGV) CNPs mapped at <=200 kb resolution. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): discovery of 10 additional putative copy number polymorphisms along chromosome 22q; no edge_constraints.yaml predicate applies; RTX-KG2 triple check N/A."
 }

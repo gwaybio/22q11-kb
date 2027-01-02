@@ -8,7 +8,23 @@
   "source_date": "2006-03-21",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012176",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007276",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +36,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -33,7 +54,7 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0001393",
   "variant": null,
   "pending_id": "b44cdc3a",
   "claim_text": "Isothermal chromosome 22q oligonucleotide tiling array HR-CGH detects increased 22q11 DNA copy number in patients with Dup22 syndrome (heterozygous 22q11 duplication), Emanuel syndrome (partial triploidy), and Cat-Eye syndrome (partial tetraploidy), with single-copy region signals approximately proportional to copy number.",
@@ -43,5 +64,5 @@
   "knowledge_level": "observation",
   "assay": "high-resolution comparative genomic hybridization (HR-CGH) with chromosome 22q isothermal oligonucleotide tiling array",
   "source_quote": "Increased levels of 22q11 sequences were detected in the DNA of patients with these syndromes (Fig. 3 C). The signals in the single-copy regions are approximately proportional to the increased copy number of DNA in the patient.",
-  "notes": "Single patient each (n=3 total) with Dup22 syndrome (22q11.2 duplication), Emanuel (der22) syndrome, and Cat-Eye syndrome."
+  "notes": "Single patient each (n=3 total) with Dup22 syndrome (22q11.2 duplication), Emanuel (der22) syndrome, and Cat-Eye syndrome. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4 (OBI): MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), MONDO:0012176 (Emanuel syndrome), MONDO:0007276 (cat-eye syndrome), NCBITaxon:9606 (Homo sapiens), OBI:0001393 (comparative genomic hybridization by array assay). Claim-only (semantic_triple: null per DESIGN.md A7): technical array CGH copy-number signal proportionality across three 22q11 gain syndromes; no edge_constraints.yaml predicate applies; RTX-KG2 triple check N/A."
 }
