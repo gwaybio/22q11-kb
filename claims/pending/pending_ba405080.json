@@ -13,7 +13,7 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -27,7 +27,23 @@
   "variant": null,
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012022",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -36,6 +52,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "ba405080",
@@ -43,5 +64,5 @@
   "claim_type": "clinical_outcome",
   "source_quote": "Intracardiac repair for CHD was performed at 1 year of age, followed by transcatheter occlusion of the CPSS using a multilayer device (vascular plug) and detachable coil at 2 years of age. After treatment, the abnormal blood parameters promptly normalized.",
   "assay": null,
-  "notes": "Single case report. Occlusion used a 12-mm AMPLATZER Vascular Plug II and a 5x200-mm Target XL detachable coil; blood ammonia, bile acid, and manganese levels normalized within two weeks, and the patient remained asymptomatic with no residual leak or device displacement at 1- and 3-month follow-ups."
+  "notes": "Single case report. Occlusion used a 12-mm AMPLATZER Vascular Plug II and a 5x200-mm Target XL detachable coil; blood ammonia, bile acid, and manganese levels normalized within two weeks, and the patient remained asymptomatic with no residual leak or device displacement at 1- and 3-month follow-ups. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and OLS4 (HPO): claim-only (semantic_triple: null per DESIGN.md A7, surgical/interventional clinical outcome); MONDO:0018923 (22q11.2 deletion syndrome), HP:0001636 (Tetralogy of Fallot; consistent with accepted claims), HP:0012022 (Congenital portosystemic venous shunt), NCBITaxon:9606 (Homo sapiens). RTX-KG2 check N/A (claim-only; literature.rtx_kg2 absent)."
 }

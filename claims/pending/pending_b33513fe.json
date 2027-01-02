@@ -13,7 +13,7 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -23,11 +23,34 @@
   "genotype": "3.0 Mb 22q11 deletion",
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002986",
   "variant": null,
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal inferior vena cava morphology",
+    "object_id": "HP:0025576",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025576",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012022",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -36,6 +59,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "b33513fe",
@@ -43,5 +71,5 @@
   "claim_type": "phenotype_association",
   "source_quote": "Abnormal blood vessels branching from the splenic vein were observed, which initially ascended and then descended to join the left renal vein. A left-sided inferior vena cava (IVC) was also evident.",
   "assay": "abdominal contrast-enhanced computed tomography",
-  "notes": "Single case report of a male neonate with FISH-confirmed 3.0 Mb 22q11 deletion. Abdominal contrast-enhanced CT and angiography also showed relatively good development of the intrahepatic portal vein, no liver lesions or biliary atresia, and normal brain MRI."
+  "notes": "Single case report of a male neonate with FISH-confirmed 3.0 Mb 22q11 deletion. Abdominal contrast-enhanced CT and angiography also showed relatively good development of the intrahepatic portal vein, no liver lesions or biliary atresia, and normal brain MRI. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and OLS4 (HPO/OBI): MONDO:0018923 (22q11.2 deletion syndrome), HP:0025576 (Abnormal inferior vena cava morphology; most specific HPO term for left-sided inferior vena cava), HP:0012022 (Congenital portosystemic venous shunt; kept as HPO Phenotype rather than narrower MONDO:0011089 patent ductus venosus), NCBITaxon:9606 (Homo sapiens), OBI:0002986 (computed tomography imaging assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

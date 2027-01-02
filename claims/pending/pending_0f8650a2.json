@@ -13,7 +13,7 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -25,9 +25,32 @@
   "construct": null,
   "assay_id": null,
   "variant": null,
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Congenital portosystemic venous shunt",
+    "object_id": "HP:0012022",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012022",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012024",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -36,6 +59,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "0f8650a2",
@@ -43,5 +71,5 @@
   "claim_type": "phenotype_association",
   "source_quote": "Here, we report a case of 22qDS diagnosed as CPSS secondary to hypergalactosemia in the neonatal period. To the best of our knowledge, complications of these two diseases have never been reported.",
   "assay": "fluorescent in situ hybridization; newborn screening",
-  "notes": "Single case report (first reported co-occurrence of 22q11.2DS and CPSS). Late preterm male neonate (35 weeks, 2064 g) with FISH-confirmed 3.0 Mb 22q11 deletion, tetralogy of Fallot, right-sided aortic arch, and characteristic facial dysmorphism; newborn screening on day 4 showed hypergalactosemia (3.7-6.8 mg/dl; normal <3.0 mg/dl) with normal galactose-1-phosphate and GALT activity, plus mildly elevated blood bile acids, ammonia, and manganese."
+  "notes": "Single case report (first reported co-occurrence of 22q11.2DS and CPSS). Late preterm male neonate (35 weeks, 2064 g) with FISH-confirmed 3.0 Mb 22q11 deletion, tetralogy of Fallot, right-sided aortic arch, and characteristic facial dysmorphism; newborn screening on day 4 showed hypergalactosemia (3.7-6.8 mg/dl; normal <3.0 mg/dl) with normal galactose-1-phosphate and GALT activity, plus mildly elevated blood bile acids, ammonia, and manganese. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and OLS4 (HPO): MONDO:0018923 (22q11.2 deletion syndrome), HP:0012022 (Congenital portosystemic venous shunt; Node Normalizer maps to narrower MONDO:0011089 patent ductus venosus, kept as HP:0012022 Phenotype for HAS_PHENOTYPE), HP:0012024 (Hypergalactosemia; Node Normalizer maps to MONDO:0018116 galactosemia, kept as HP:0012024 Phenotype given normal GALT/Gal-1-P), NCBITaxon:9606 (Homo sapiens); assay_id left null for compound assay. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
