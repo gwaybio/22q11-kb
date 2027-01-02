@@ -13,12 +13,35 @@
   "source_date": "2021-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Suggestive association only; did not reach genome-wide significance.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8821",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Suggestive association only; did not reach genome-wide significance. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): NCBIGene:8821 (INPP4B) GENE_ASSOCIATED_WITH_CONDITION HP:0001710 (Conotruncal defect), result_polarity positive (consistent suggestive association across combined and separate 22q11.2DS/non-22q11.2DS cohorts); MONDO:0018923 (22q11.2 deletion syndrome); context NCBITaxon:9606 (Homo sapiens), assay_id left null (computational GWAS/MAGMA meta-analysis; no exact OBI term). RTX-KG2 TRAPI v1.4 endpoint returned HTTP 404 (unavailable).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "INPP4B",
+    "subject_id": "NCBIGene:8821",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Conotruncal defect",
+    "object_id": "HP:0001710",
+    "result_polarity": "positive"
+  },
   "source_quote": "Of the 129 SNPs with p < 1.0 × 10−5 among the comparison of individuals with 22q11.2DS + without 22q11.2DS, 33 corresponded to INPP4B, and the majority of these SNPs also had p < 0.05 in both the separate comparison of individuals with 22q11.2DS and comparison of individuals without 22q11.2DS. In fact, similar trends were also observed for INPP4B among the gene-level comparisons, and it was the gene with the second-lowest p-value in Table 1.",
   "bel_notation": null,
   "curation_history": [
@@ -26,12 +49,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,

@@ -13,8 +13,19 @@
   "source_date": "2021-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Evaluated 3,311,160 common SNPs present across all five cohorts (variants in the 1.5-3 Mb 22q11.2 hemizygous deleted region were excluded from the 22q11.2DS and combined 5-cohort meta-analyses).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Evaluated 3,311,160 common SNPs present across all five cohorts (variants in the 1.5-3 Mb 22q11.2 hemizygous deleted region were excluded from the 22q11.2DS and combined 5-cohort meta-analyses). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome), HP:0001710 (Conotruncal defect); context NCBITaxon:9606 (Homo sapiens), assay_id left null (computational GWAS meta-analysis; no exact OBI term). Claim-only (semantic_triple: null per DESIGN.md A7): null genome-wide SNP association finding with no specific gene/variant subject; RTX-KG2 triple check N/A.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +37,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
