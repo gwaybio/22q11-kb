@@ -13,7 +13,23 @@
   "source_date": "2021-01-13",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000174",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "EFO:0600008",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,16 +42,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +64,5 @@
   "assay_id": null,
   "variant": null,
   "source_quote": "For the palate phenotype (Figure 1C), heteroplasmic variants from concordant pairs (n = 11) had median ∆AF = 0.01 (range −0.03–0.02), and heteroplasmic variants from discordant pairs (n = 7) had median ∆AF = −0.02 (range −0.60–0.1), p-value = 0.039.",
-  "notes": "1000-replica permutation test of the Mann-Whitney U statistic across 18 transmitted heteroplasmic alleles (11 palate concordant, 7 palate discordant). Discussion qualifies that this signal was driven by two extreme decreases in affected children and was not directionally consistent within a multi-child family."
+  "notes": "1000-replica permutation test of the Mann-Whitney U statistic across 18 transmitted heteroplasmic alleles (11 palate concordant, 7 palate discordant). Discussion qualifies that this signal was driven by two extreme decreases in affected children and was not directionally consistent within a multi-child family. Claim-only: aggregate mtDNA heteroplasmy delta-AF statistical comparison for palatal anomalies. [Grounder 2027-01-02: CURIEs resolved via SRI Name Resolver + Node Normalizer (NCBITaxon:9606); RTX-KG2 TRAPI endpoint returned non-JSON/empty response during lookup.]"
 }
