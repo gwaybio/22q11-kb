@@ -13,8 +13,19 @@
   "source_date": "2006-04-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "ANCOVA covarying for FSIQ (n=58; FSIQ accounted for 9.7% of variance, F(3,51) = 5.4, p = 0.02). Source quote preserves original paper typo 'better that those'. Table III perseverative errors standard scores: Met females 85.82 (23), Val females 76.20 (15.41), Met males 66.14 (10.17), Val males 62.33 (12.33).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "ANCOVA covarying for FSIQ (n=58; FSIQ accounted for 9.7% of variance, F(3,51) = 5.4, p = 0.02). Source quote preserves original paper typo 'better that those'. Table III perseverative errors standard scores: Met females 85.82 (23), Val females 76.20 (15.41), Met males 66.14 (10.17), Val males 62.33 (12.33). Grounded 2027-01-01 via SRI Name Resolver (taxon NCBITaxon:9606) + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0033051 (Impaired executive functioning), NCBITaxon:9606 (Homo sapiens); WCST lacks exact OBI term (assay_id left null). Claim-only (semantic_triple: null per DESIGN.md A7): within-cohort sex comparison on WCST perseverative errors. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +37,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,

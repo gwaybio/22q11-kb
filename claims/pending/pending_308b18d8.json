@@ -13,8 +13,24 @@
   "source_date": "2006-04-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Single-center SUNY Upstate cohort subsample (n=26 Met hemizygotes: 11 females, 15 males; ages 6.4-15.8 years). Means and SDs from Table I (females 78.8 [11.7], males 67.7 [12.6]). Strength 2 due to small subgroup size.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Single-center SUNY Upstate cohort subsample (n=26 Met hemizygotes: 11 females, 15 males; ages 6.4-15.8 years). Means and SDs from Table I (females 78.8 [11.7], males 67.7 [12.6]). Strength 2 due to small subgroup size. Grounded 2027-01-01 via SRI Name Resolver (taxon NCBITaxon:9606) + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:1312 (COMT), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens); composite WISC-III + genotyping assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): within-subgroup sex comparison on continuous Full Scale IQ. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +42,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
