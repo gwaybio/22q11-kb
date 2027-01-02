@@ -13,8 +13,19 @@
   "source_date": "2021-08-10",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
-  "notes": "Source text writes ANKR11D with OMIM:#148050 (KBG syndrome), a typo for ANKRD11; quote preserved verbatim.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:29123",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Source text writes ANKR11D with OMIM:#148050 (KBG syndrome), a typo for ANKRD11; quote preserved verbatim. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & OLS4: NCBIGene:29123 (ANKRD11; paper typo ANKR11D), MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606, UBERON:0000178, OBI:0001332. Claim-only (semantic_triple: null): trans-acting peripheral blood gene-body DNA hypomethylation observation.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,11 +37,19 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
   "tissue": "peripheral blood",
-  "assay": "Illumina Infinium Methylation EPIC bead chip array"
+  "assay": "Illumina Infinium Methylation EPIC bead chip array",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0001332"
 }

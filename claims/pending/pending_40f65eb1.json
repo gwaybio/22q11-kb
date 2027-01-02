@@ -13,8 +13,14 @@
   "source_date": "2021-08-10",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
-  "notes": "Validation cohort consists of 13 randomly held-out typical 22q11.2DS cases (Methods 4.1, Figure 4C).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Validation cohort consists of 13 randomly held-out typical 22q11.2DS cases (Methods 4.1, Figure 4C). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & OLS4: MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606, UBERON:0000178, OBI:0001332. Claim-only (semantic_triple: null): held-out validation cohort classifier sensitivity.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,11 +32,19 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
   "tissue": "peripheral blood",
-  "assay": "Illumina Infinium Methylation EPIC bead chip array"
+  "assay": "Illumina Infinium Methylation EPIC bead chip array",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0001332"
 }
