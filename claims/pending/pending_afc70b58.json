@@ -8,7 +8,18 @@
   "source_date": "2013-07-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0008762",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +47,6 @@
   "knowledge_level": "statistical_association",
   "source_quote": "For repetitive behaviors, IL-12p70 had a significant positive association (p<0.0001), while IL-10 and age showed a significant negative association (p=0.047 and p=0.0003; Table 1C).",
   "assay": "Autism Diagnostic Interview-Revised (ADI-R)",
-  "notes": "Table 1C multivariate linear regression model (n = 16 FISH-confirmed 22q11.2DS participants, ages 3-31 years): age estimate = -0.241, SE = 0.229, p = 0.0003. Authors also note in Discussion that age was not a moderator between cytokine and behavior."
+  "notes": "Table 1C multivariate linear regression model (n = 16 FISH-confirmed 22q11.2DS participants, ages 3-31 years): age estimate = -0.241, SE = 0.229, p = 0.0003. Authors also note in Discussion that age was not a moderator between cytokine and behavior. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0008762 (Repetitive compulsive behavior); context: NCBITaxon:9606 (Homo sapiens), ADI-R assay ungrounded (no specific OBI term). Claim-only (semantic_triple: null per DESIGN.md A7): demographic/natural-history association of age with ADI-R repetitive behavior score. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:9606"
 }

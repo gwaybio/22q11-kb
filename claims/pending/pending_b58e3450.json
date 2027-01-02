@@ -8,17 +8,45 @@
   "source_date": "2013-07-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000729",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005258",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Autistic behavior",
+    "object_id": "HP:0000729",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +59,6 @@
   "knowledge_level": "observation",
   "source_quote": "Within the study sample, four of 16 individuals met DSM-IV diagnostic criteria for an autism spectrum disorder (i.e., Autistic Disorder or Pervasive Developmental Disorder - Not Otherwise Specified, PDD-NOS) using information obtained from the ADI-R and the Autism Diagnostic Observation Schedule (ADOS), combined with clinical judgment.",
   "assay": "Autism Diagnostic Interview-Revised (ADI-R); Autism Diagnostic Observation Schedule (ADOS); DSM-IV clinical judgment",
-  "notes": "Participants recruited in reverse-age order from the Children's Health Care of Atlanta 22q11DS case registry (9 males, 7 females; mean age 14 years, SD 1.98, range 3-31 years)."
+  "notes": "Participants recruited in reverse-age order from the Children's Health Care of Atlanta 22q11DS case registry (9 males, 7 females; mean age 14 years, SD 1.98, range 3-31 years). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0000729 (Autistic behavior, positive). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000729 (Autistic behavior), MONDO:0005258 (autism spectrum disorder); context: NCBITaxon:9606 (Homo sapiens), composite ADI-R/ADOS/DSM-IV assay ungrounded. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:9606"
 }

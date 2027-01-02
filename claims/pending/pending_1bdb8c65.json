@@ -8,7 +8,28 @@
   "source_date": "2013-07-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P29459",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P29460",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0008762",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +58,7 @@
   "source_quote": "For repetitive behaviors, IL-12p70 had a significant positive association (p<0.0001), while IL-10 and age showed a significant negative association (p=0.047 and p=0.0003; Table 1C).",
   "tissue": "serum",
   "assay": "multiplex immunoassay (Meso Scale Discovery MS6000 Human ProInflammatory Ultra-Sensitive Kit); Autism Diagnostic Interview-Revised (ADI-R)",
-  "notes": "Table 1C multivariate linear regression model controlling for age and gender (n = 16 FISH-confirmed 22q11.2DS participants): IL-12p70 estimate = 3.237, SE = 0.406, p < 0.0001."
+  "notes": "Table 1C multivariate linear regression model controlling for age and gender (n = 16 FISH-confirmed 22q11.2DS participants): IL-12p70 estimate = 3.237, SE = 0.406, p < 0.0001. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606). Entities: MONDO:0018923 (22q11.2 deletion syndrome), UniProtKB:P29459 (IL-12 subunit alpha/p35; normalizes to NCBIGene:3592 IL12A), UniProtKB:P29460 (IL-12 subunit beta/p40; normalizes to NCBIGene:3593 IL12B), HP:0008762 (Repetitive compulsive behavior); context: NCBITaxon:9606 (Homo sapiens), UBERON:0001977 (blood serum), composite assay ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): multivariate linear regression of serum heterodimeric IL-12p70 concentration with ADI-R repetitive behavior score. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0001977"
 }

@@ -8,7 +8,28 @@
   "source_date": "2013-07-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P05231",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P22301",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012433",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +58,7 @@
   "source_quote": "Multivariate linear regression analyses also showed the concentration of cytokines implicated in autism have significant associations with social and repetitive behavior scores (Table 1B,C), after controlling for subjects age and gender. Specifically, the IL-6:IL-10 ratio was found to have a significant positive association with social interaction abnormalities (p=0.039; Table 1B).",
   "tissue": "serum",
   "assay": "multiplex immunoassay (Meso Scale Discovery MS6000 Human ProInflammatory Ultra-Sensitive Kit); Autism Diagnostic Interview-Revised (ADI-R)",
-  "notes": "Table 1B multivariate linear regression model (n = 16 FISH-confirmed 22q11.2DS participants): ln IL-6:IL-10 estimate = 4.52, SE = 1.954, p = 0.039 (age p = 0.649, sex p = 0.686). Values below LLOD imputed at LLOD/2; outliers > mean+3SD Winsorized to mean+3SD."
+  "notes": "Table 1B multivariate linear regression model (n = 16 FISH-confirmed 22q11.2DS participants): ln IL-6:IL-10 estimate = 4.52, SE = 1.954, p = 0.039 (age p = 0.649, sex p = 0.686). Values below LLOD imputed at LLOD/2; outliers > mean+3SD Winsorized to mean+3SD. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606). Entities: MONDO:0018923 (22q11.2 deletion syndrome), UniProtKB:P05231 (IL-6; normalizes to NCBIGene:3569 IL6), UniProtKB:P22301 (IL-10; normalizes to NCBIGene:3586 IL10), HP:0012433 (Abnormal social behavior); context: NCBITaxon:9606 (Homo sapiens), UBERON:0001977 (blood serum), composite assay ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): multivariate linear regression of serum cytokine ratio with ADI-R social interaction abnormality score. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0001977"
 }
