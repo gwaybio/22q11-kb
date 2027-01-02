@@ -10,17 +10,44 @@
   "source_date": "2025-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100785",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001262",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Insomnia",
+    "object_id": "HP:0100785"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +58,6 @@
   "assay": "structured sleep interview, medical record review, and Pittsburgh Sleep Quality Index (PSQI)",
   "claim_text": "Insomnia with daytime sleepiness is the predominant sleep disorder in individuals with 22q11.2 deletion syndrome, affecting 56% of a 100-participant clinical cohort, with early insomnia in 80% and middle insomnia in 35% of those with insomnia.",
   "source_quote": "The predominant sleep disorder identified was insomnia, with 56% having difficulties falling and/or staying asleep with daytime consequence of sleepiness. Early insomnia (taking over 30 minutes to fall asleep at desired bedtime) occurred in 80% of the individuals with insomnia, with 35% also having middle insomnia (waking in the middle of the night with difficulties returning to sleep).",
-  "notes": "Single-center cross-sectional clinical cohort (N = 100, MLPA-confirmed 22q11.2DS). Results also note middle insomnia occurred in 17.8% of the overall cohort, all of whom had a contributing medical condition."
+  "notes": "Single-center cross-sectional clinical cohort (N = 100, MLPA-confirmed 22q11.2DS). Results also note middle insomnia occurred in 17.8% of the overall cohort, all of whom had a contributing medical condition. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and OLS4 (HPO/MONDO); RTX-KG2 TRAPI v1.4 endpoint returned HTTP 404.",
+  "organism_id": "NCBITaxon:9606"
 }
