@@ -13,12 +13,35 @@
   "source_date": "1995-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Full text unavailable, extracted from abstract. Postnatal phenotype of the prenatally diagnosed sibling in a single-family case report.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012020",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Full text unavailable, extracted from abstract. Postnatal phenotype of the prenatally diagnosed sibling in a single-family case report. Grounded 2027-01-01 via SRI Name Resolver / Node Normalizer and JAX HPO API. RTX-KG2 TRAPI v1.4 query returned HTTP 404.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Right aortic arch",
+    "object_id": "HP:0012020",
+    "result_polarity": "positive"
+  },
   "source_quote": "The deletion was seen in the proband with symptoms of full DGS, in the physically normal father, and in a subsequent pregnancy. After birth this child showed hypocalcaemia, a T cell deficit, and a right sided aortic arch.",
   "bel_notation": null,
   "curation_history": [
@@ -26,10 +49,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "assay": "FISH"
+  "organism_id": "NCBITaxon:9606",
+  "assay": "FISH",
+  "assay_id": "OBI:0003094"
 }
