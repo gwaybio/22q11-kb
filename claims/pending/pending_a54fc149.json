@@ -15,20 +15,43 @@
   "status": "pending",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Vertebral compression fracture",
+    "object_id": "HP:0002953",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002953",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "thoracic vertebra (T12)",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0004636",
   "genotype": "heterozygous 2.6-Mb deletion in chromosome 22q11.2 (18895006-21462658) encompassing 62 genes including TBX1",
   "genotype_id": null,
   "construct": null,
@@ -41,7 +64,12 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
-  "notes": "Single adult case report (n=1). Authors note the T12 compression fracture may represent a manifestation of hypoparathyroidism despite normal DEXA bone density."
+  "notes": "Single adult case report (n=1). Authors note the T12 compression fracture may represent a manifestation of hypoparathyroidism despite normal DEXA bone density. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and OLS4 (HPO/UBERON); RTX-KG2 TRAPI v1.4 returned HTTP 404."
 }
