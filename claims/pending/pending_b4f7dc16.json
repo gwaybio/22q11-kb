@@ -8,7 +8,33 @@
   "source_date": "2005-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0010383",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2332",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7290",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +45,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -33,7 +64,7 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0000893",
   "variant": null,
   "pending_id": "b4f7dc16",
   "claim_text": "Real-time PCR screening identified 22q11.2 microduplications in 2 of 275 (0.7%) unrelated females who tested negative for fragile X syndrome (no FMR1 expansion) compared with 0 of 520 unrelated controls (P < 0.00003), demonstrating that 22q11.2 microduplication is not a benign polymorphism.",
@@ -43,5 +74,5 @@
   "knowledge_level": "statistical_association",
   "assay": "real-time PCR (HIRA and COMT)",
   "source_quote": "We have initiated this by screening 275 females who were referred for diagnostic fragile X syndrome testing but with no FMR1 expansion detected. We identified two patients with 22q11.2 microduplications in this group and no microduplications in 520 controls (P<.00003).",
-  "notes": "Controls were 520 unrelated individuals referred for hemochromatosis testing."
+  "notes": "Controls were 520 unrelated individuals referred for hemochromatosis testing. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HP/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a case-control cohort prevalence/enrichment finding in fragile X-negative referrals. Entities: MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), MONDO:0010383 (fragile X syndrome), NCBIGene:2332 (FMR1), NCBIGene:7290 (HIRA), NCBIGene:1312 (COMT), NCBITaxon:9606 (Homo sapiens), OBI:0000893 (real time polymerase chain reaction assay)."
 }

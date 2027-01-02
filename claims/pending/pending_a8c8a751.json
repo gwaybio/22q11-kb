@@ -8,22 +8,50 @@
   "source_date": "2005-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000708",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "chromosome 22q11.2 microduplication syndrome",
+    "subject_id": "MONDO:0012020",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Atypical behavior",
+    "object_id": "HP:0000708",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -33,7 +61,7 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0000893",
   "variant": null,
   "pending_id": "a8c8a751",
   "claim_text": "Individuals with 22q11.2 microduplication can present solely with behavioral symptoms without clinical similarity to 22q11.2 deletion syndrome, contributing to underdiagnosis relative to 22q11.2 deletions.",
@@ -43,5 +71,5 @@
   "knowledge_level": "observation",
   "assay": "real-time PCR (HIRA and COMT)",
   "source_quote": "Patient 7 showed only behavioral symptoms, with no similarity to the 22q11.2 deletion syndrome. The analysis of these patients suggests that a large number of individuals with 22q11.2 microduplications do not show similarity to 22q11.2 deletion syndrome and, therefore, are currently undiagnosed, which would explain the imbalance between reported deletions and duplications of this region.",
-  "notes": "Patient 7 was a 34-year-old female with childhood aggression, childhood ADD, and learning difficulties (Table 1), ascertained from the fragile X-negative cohort."
+  "notes": "Patient 7 was a 34-year-old female with childhood aggression, childhood ADD, and learning difficulties (Table 1), ascertained from the fragile X-negative cohort. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HP/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple MONDO:0012020 HAS_PHENOTYPE HP:0000708 (positive). Entities: MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), HP:0000708 (Atypical behavior), MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens), OBI:0000893 (real time polymerase chain reaction assay)."
 }
