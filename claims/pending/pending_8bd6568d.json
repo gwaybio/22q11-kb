@@ -10,7 +10,58 @@
   "source_date": "2022-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001507",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0024623",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002081",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005151",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005046",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0004335",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005084",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005071",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -23,11 +74,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +101,5 @@
   "claim_text": "In a Japanese caregiver survey of individuals with 22q11.2 deletion syndrome (N = 125; mean age 11.8 years), affected individuals had a mean of 4.4 (SD 1.8) lifetime comorbidities, most frequently growth/developmental disorders (89.6%), congenital heart disease (84.8%), otorhinolaryngology/maxillofacial disease (75.2%), orthopedic disease (40.8%), endocrine disorders (38.4%), immune disorders (30.4%), gastrointestinal disease (28.8%), and psychiatric/neurological disorders (28.0%).",
   "source_quote": "Lifetime comorbidities, mean (SD) | 4.4 (1.8) Lifetime comorbidities, N (%) Congenital heart disease | 106 (84.8) Immune system disorder | 38 (30.4) Endocrine disorder | 48 (38.4) Gastrointestinal disease | 36 (28.8) Otorhinolaryngology/maxillofacial disease | 94 (75.2) Orthopedic disease | 51 (40.8) Growth/developmental disorder | 112 (89.6) Psychiatric/neurological disorder | 35 (28.0) Other | 24 (19.2)",
   "assay": "web-based and paper-based cross-sectional caregiver survey (Table 2 lifetime comorbidity checklist, N = 125)",
-  "notes": "Parent-reported lifetime diagnosed comorbidities in N = 125 individuals with 22q11.2DS (age range 0–38 years, mean 11.8 ± 7.7 years; 91.2% of respondents were mothers). Cross-sectional design with unclear recruited denominator and no independent clinical verification of diagnoses."
+  "notes": "Parent-reported lifetime diagnosed comorbidities in N = 125 individuals with 22q11.2DS (age range 0–38 years, mean 11.8 ± 7.7 years; 91.2% of respondents were mothers). Cross-sectional design with unclear recruited denominator and no independent clinical verification of diagnoses. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0001507 (Growth abnormality), MONDO:0005453 (congenital heart disease), MONDO:0024623 (otorhinolaryngologic disease), MONDO:0002081 (musculoskeletal system disorder), MONDO:0005151 (endocrine system disorder), MONDO:0005046 (immune system disorder), MONDO:0004335 (digestive system disorder), MONDO:0005084 (mental disorder), MONDO:0005071 (nervous system disorder); context NCBITaxon:9606 (Homo sapiens); caregiver survey assay left ungrounded in OBI. Claim-only (semantic_triple: null per DESIGN.md A7): multi-organ descriptive comorbidity prevalence summary; RTX-KG2 triple check N/A."
 }
