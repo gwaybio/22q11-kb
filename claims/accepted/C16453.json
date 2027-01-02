@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "4067b0c4",
+  "claim_id": "C16453",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "In a Brazilian cohort of 65 individuals with 22q11.2 deletion syndrome, hematological, pediatric/clinical, and renal assessments were the most frequently accessed specialist evaluations, whereas psychiatric evaluation was the least accessed.",
+  "claim_text": "During the COVID-19 pandemic, 68.3% (43 of 63) of surveyed Brazilian caregivers reported that the pandemic changed access to consultations or therapies for individuals with 22q11.2 deletion syndrome.",
   "claim_type": "clinical_outcome",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
@@ -12,7 +12,7 @@
   "source_year": 2024,
   "source_date": "2024-07-06",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "semantic_triple": null,
@@ -21,6 +21,11 @@
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0100096",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -41,8 +46,8 @@
   "assay": "structured health services survey",
   "assay_id": null,
   "variant": null,
-  "source_quote": "The most frequently accessed assessments were hematological, pediatric/clinical, and renal. The least accessed was psychiatric evaluation.",
-  "notes": "Discussion also notes that psychiatrists and endocrinologists were the least accessed health professionals in this Brazilian cohort (n=65). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens); assay_id left null (survey). Claim-only (semantic_triple: null, DESIGN.md A7): relative frequency of specialist clinical assessment utilization; RTX-KG2 triple check N/A.",
+  "source_quote": "Among the 63 participants who answered the question: \"Did the COVID-19 pandemic change access to consultations or therapies for individuals with 22q11.2 DS?\" 43 (68.3%) said yes, it did, and 20 (31.7%) said no.",
+  "notes": "Data collected between August 2020 and May 2023 in Brazil. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0100096 (COVID-19), NCBITaxon:9606 (Homo sapiens); assay_id left null (survey). Claim-only (semantic_triple: null, DESIGN.md A7): COVID-19 pandemic impact on healthcare access (and no Disease->Disease predicate); RTX-KG2 triple check N/A.",
   "curation_history": [
     {
       "event": "extracted",
@@ -53,6 +58,11 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ]
 }
