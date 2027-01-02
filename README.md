@@ -37,6 +37,9 @@ makes continuous, auditable compilation of an entire disease literature tractabl
 `22q11-kb` is powered by **[Khepri-KB](https://github.com/gwaybio/khepri-kb)** and uses
 GitHub issues, isolated git worktrees, and CI validators as a formal engineering harness:
 
+![22q11-kb Khepri-KB multi-agent workflow overview](docs/workflow_overview.png)
+*`22q11-kb` runs this 10-agent Khepri-KB harness (reference architecture shown from the flagship [nf1-swarm](https://github.com/gwaybio/nf1-swarm) deployment).*
+
 1. **FETA two-stage extraction & grounding:** **Extractor** extracts falsifiable claims with
    verbatim `source_quote`s; **Grounder** grounds entities to Biolink / [RTX-KG2](https://doi.org/10.1186/s12859-022-04932-3)
    ontology CURIEs.
