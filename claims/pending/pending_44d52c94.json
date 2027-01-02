@@ -11,12 +11,38 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:50949",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004324",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002329",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011024",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -33,6 +59,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "44d52c94",
@@ -43,5 +74,5 @@
   "knowledge_level": "observation",
   "assay": "retrospective predefined SSRI side-effect checklist report",
   "source_quote": "For most participants with data (N = 40/190), no side effects were reported (75%), while smaller proportions reported weight gain (13%), drowsiness/sleepiness (10%), and gastrointestinal symptoms (2%).",
-  "notes": "Cross-sectional multicenter retrospective sample across 9 international centers (total N = 190, ages 6-56 years; side-effect data available for n = 40, 21.1%); discontinuation/switching not systematically assessed."
+  "notes": "Cross-sectional multicenter retrospective sample across 9 international centers (total N = 190, ages 6-56 years; side-effect data available for n = 40, 21.1%); discontinuation/switching not systematically assessed. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), CHEBI:50949 (serotonin uptake inhibitor / SSRIs), HP:0004324 (Increased body weight), HP:0002329 (Drowsiness), HP:0011024 (Abnormality of the gastrointestinal tract); context NCBITaxon:9606. Claim-only (semantic_triple: null, DESIGN.md A7): generic drug class (SSRIs) and summary multi-adverse-event safety profile. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
