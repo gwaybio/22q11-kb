@@ -8,11 +8,44 @@
   "source_date": "2026-08-31",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002135",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001300",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002063",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002067",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Basal ganglia calcification",
+    "object_id": "HP:0002135",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,9 +53,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "68ea8181",
   "claim_text": "In an adult with 22q11.2 deletion syndrome (2.52-Mb 22q11.21 deletion), bilateral basal ganglia calcification with parkinsonism-mimicking rigidity and slowness occurred despite normal serum calcium, phosphorus, and parathyroid hormone levels.",
   "claim_type": "phenotype_association",
@@ -31,6 +70,7 @@
   "knowledge_level": "observation",
   "source_quote": "Bilateral basal ganglia calcification and parkinsonism-mimicking rigidity and slowness may prompt consideration of Fahr syndrome or primary familial brain calcification, but normal serum calcium, phosphorus, and parathyroid hormone levels, together with developmental delay, learning difficulties, craniofacial features, psychiatric symptoms, and a positive family history, support consideration of a broader syndromic evaluation.",
   "tissue": "basal ganglia",
+  "tissue_id": "UBERON:0010011",
   "assay": "non-contrast head computed tomography; serum calcium, phosphorus, and parathyroid hormone measurement",
-  "notes": "Case report (Patient 2, n=1). Demonstrates normocalcemic/euparathyroid bilateral basal ganglia calcification in adult 22q11.2DS, mimicking Fahr syndrome. WES-derived CNV estimate without orthogonal confirmation."
+  "notes": "Case report (Patient 2, n=1). Demonstrates normocalcemic/euparathyroid bilateral basal ganglia calcification in adult 22q11.2DS, mimicking Fahr syndrome. WES-derived CNV estimate without orthogonal confirmation. Grounded 2027-01-01 via SRI Name Resolver and SRI Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002135 (Basal ganglia calcification), HP:0001300 (Parkinsonism), HP:0002063 (Rigidity), HP:0002067 (Bradykinesia), UBERON:0010011 (collection of basal ganglia), NCBITaxon:9606 (Homo sapiens)."
 }

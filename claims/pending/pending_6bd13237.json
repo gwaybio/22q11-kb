@@ -8,7 +8,48 @@
   "source_date": "2026-08-31",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007340",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002064",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007256",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001260",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001251",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001328",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000174",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,9 +61,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "6bd13237",
   "claim_text": "Adult-recognized 22q11.2 deletion syndrome (WES-derived 2.67-Mb deletion at 22q11.21) can present in adulthood with progressive lower-limb weakness, a spastic unsteady gait, bilateral pyramidal signs, dysarthria, and ataxic features alongside learning difficulty and palatal abnormalities.",
   "claim_type": "phenotype_association",
@@ -31,5 +78,5 @@
   "knowledge_level": "observation",
   "source_quote": "Patient 1 presented with progressive lower-limb weakness, a spastic unsteady gait, pyramidal signs, dysarthria, and ataxic features, together with learning difficulty, palatal abnormalities, and a maternal history of similar gait disturbance and suspected epilepsy; analysis identified a 2.67-Mb deletion at 22q11.21.",
   "assay": "whole-exome sequencing-based copy-number variant analysis; neurological examination",
-  "notes": "Case report (Patient 1, 29-year-old man, n=1). 22q11.21 deletion (chr22:18,893,887-21,563,185, GRCh37/hg19; GRCh38 display interval chr22:18,906,374-21,208,896) is a WES-derived CNV estimate without orthogonal CMA, MLPA, qPCR, FISH, or CNV-seq confirmation. Examination also noted bifid uvula, absent bilateral soft-palate elevation, brisk reflexes, and bilateral Babinski signs."
+  "notes": "Case report (Patient 1, 29-year-old man, n=1). 22q11.21 deletion (chr22:18,893,887-21,563,185, GRCh37/hg19; GRCh38 display interval chr22:18,906,374-21,208,896) is a WES-derived CNV estimate without orthogonal CMA, MLPA, qPCR, FISH, or CNV-seq confirmation. Examination also noted bifid uvula, absent bilateral soft-palate elevation, brisk reflexes, and bilateral Babinski signs. Grounded 2027-01-01 via SRI Name Resolver and SRI Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a composite multi-phenotype clinical presentation. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0007340 (Lower limb muscle weakness), HP:0002064 (Spastic gait), HP:0007256 (Abnormal pyramidal sign), HP:0001260 (Dysarthria), HP:0001251 (Ataxia), HP:0001328 (Specific learning disability), HP:0000174 (Abnormal palate morphology), NCBITaxon:9606 (Homo sapiens)."
 }

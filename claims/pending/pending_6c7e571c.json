@@ -8,7 +8,23 @@
   "source_date": "2026-08-31",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002119",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002120",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,9 +36,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "6c7e571c",
   "claim_text": "In a 29-year-old man with a WES-derived 2.67-Mb deletion at 22q11.21, cranial MRI demonstrated mild dilation of the bilateral lateral ventricles and widening and deepening of several cortical sulci.",
   "claim_type": "phenotype_association",
@@ -31,6 +53,7 @@
   "knowledge_level": "observation",
   "source_quote": "Cranial MRI in June 2023 (Figure 1) showed slight dilation of the bilateral lateral ventricles and widening and deepening of several sulci. During admission, WES-based CNV analysis identified a 2.67-Mb deletion in the 22q11.21 region (chr22:18,893,887–21,563,185, GRCh37/hg19; corresponding GRCh38 display interval spanning all mapped segments, chr22:18,906,374–21,208,896).",
   "tissue": "brain",
+  "tissue_id": "UBERON:0000955",
   "assay": "cranial magnetic resonance imaging; whole-exome sequencing-based copy-number variant analysis",
-  "notes": "Case report (Patient 1, n=1). WES-derived CNV estimate without orthogonal confirmation."
+  "notes": "Case report (Patient 1, n=1). WES-derived CNV estimate without orthogonal confirmation. Grounded 2027-01-01 via SRI Name Resolver and SRI Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a composite neuroimaging observation with two distinct structural findings. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002119 (Ventriculomegaly), HP:0002120 (Cerebral cortical atrophy), UBERON:0000955 (brain), NCBITaxon:9606 (Homo sapiens)."
 }
