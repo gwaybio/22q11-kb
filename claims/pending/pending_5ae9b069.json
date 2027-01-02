@@ -17,7 +17,7 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -30,18 +30,61 @@
   "assay": "Child and Adolescent Psychiatric Assessment (CAPA) sleep interview",
   "assay_id": null,
   "variant": null,
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Sleep disturbance",
+    "object_id": "HP:0002360",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002360",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007018",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000729",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "notes": "Adjusted GLMM (Poisson, family random intercept): 22q11.2DS OR = 7.867 (p = 0.008), age OR = 0.757 (p = 0.005), anxiety symptoms OR = 1.117 (p = 0.007).",
+  "notes": "Adjusted GLMM (Poisson, family random intercept): 22q11.2DS OR = 7.867 (p = 0.008), age OR = 0.757 (p = 0.005), anxiety symptoms OR = 1.117 (p = 0.007). Grounded 2027-01-02 via SRI Name Resolver and SRI Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple MONDO:0018923 HAS_PHENOTYPE HP:0002360 (positive) captures the primary association of 22q11.2DS with CAPA-assessed sleep problems. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002360 (Sleep disturbance), HP:0000739 (Anxiety), HP:0000709 (Psychosis), HP:0007018 (Attention deficit hyperactivity disorder), HP:0000729 (Autistic behavior), NCBITaxon:9606 (Homo sapiens).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ]
 }
