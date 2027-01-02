@@ -1233,3 +1233,4 @@
 | Tepper 2022 | 34931688 | 8 | 2027-01-02 | f8d269fb, 509dc842, 8f9fb493, ef971bee, c9f8a56a, 0c754a40, 9a9a5879, 1553ad50 |
 | Seitz-Holland 2021 | 34759270 | 10 | 2027-01-02 | pending_b6d6dc29, pending_2c75575c, pending_40f74c8f, pending_87759177, pending_b959385e, pending_c2eea0f4, pending_6a48d359, pending_04b6a551, pending_7d08e528, pending_d48b67f9 |
 | Praus 2022 | 34735587 | 8 | 2027-01-02 | a8fad3b5,6ba696ea,be387b43,d16b758b,f0bd3b0a,9d195638,bfd8f3a0,a52b2cae |
+| Accinni 2022 | 39144801 | 7 | 2027-01-02 | fd749c9c, 74cbb6d5, 6e3fc945, 438e81f5, 9162f69a, 75d487b6, 444d2176 |
