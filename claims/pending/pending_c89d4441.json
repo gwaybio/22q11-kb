@@ -8,7 +8,28 @@
   "source_date": "2006-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12166",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:57246",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0030509",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +59,7 @@
   "genotype": "Isl1Cre/+;Bmpr1a floxed/null",
   "assay": "whole-mount RNA in situ hybridization",
   "source_quote": "We found that expression of Tbx20 was decreased in Bmp mutants ( Fig. 4A,G ), demonstrating that expression of Tbx20 is dependent on Bmp signaling through Bmpr1a, and that decreased Tbx20 could account at least in part for observed proliferative defects.",
-  "notes": "Compared against somite-matched wild-type littermate controls (Fig. 4A,G)."
+  "notes": "Compared against somite-matched wild-type littermate controls (Fig. 4A,G). Grounded 2027-01-01 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090), UniProtKB Swiss-Prot, and Cellosaurus. Claim-only (transcriptional expression dependency of Tbx20 on BMP/Bmpr1a signaling; no Gene-expression regulation predicate in edge_constraints.yaml).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000948"
 }

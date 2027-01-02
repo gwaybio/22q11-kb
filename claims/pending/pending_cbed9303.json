@@ -8,17 +8,45 @@
   "source_date": "2006-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12166",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000352",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Bmpr1a",
+    "subject_id": "NCBIGene:12166",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "decreased cell proliferation",
+    "object_id": "MP:0000352",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +61,7 @@
   "genotype": "Isl1Cre/+;Bmpr1a floxed/null",
   "assay": "phospho-histone H3 (Ser10) and cleaved caspase-3 immunohistochemistry",
   "source_quote": "Analysis of proliferation and apoptosis in developing hindlimb buds demonstrated that apoptosis was not increased ( Fig. 5D,I ), whereas proliferation was severely decreased in Isl1Cre/+;Bmpr1a mutants ( Fig. 5E,J ), suggesting that observed decreased size of hindlimb buds in mutants could be attributed to reduced cell proliferation rather than increased cell death.",
-  "notes": "Assessed on PFA-fixed paraffin sections of mutant and wild-type embryos."
+  "notes": "Assessed on PFA-fixed paraffin sections of mutant and wild-type embryos. Grounded 2027-01-01 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090), UniProtKB Swiss-Prot, and Cellosaurus. RTX-KG2 check (NCBIGene:12166 -> MP:0000352): RTX-KG2 HTTP 404.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0005418"
 }

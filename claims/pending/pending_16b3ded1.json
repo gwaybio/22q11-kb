@@ -8,17 +8,60 @@
   "source_date": "2006-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12166",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018072",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000285",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002070",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0006664",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Bmpr1a",
+    "subject_id": "NCBIGene:12166",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "persistent truncus arteriosus",
+    "object_id": "MONDO:0018072",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +76,7 @@
   "genotype": "Isl1Cre/+;Bmpr1a floxed/null",
   "assay": "whole-mount and H&E histological section analysis",
   "source_quote": "At E13.5, severe abnormalities of outflow tract formation were observed in Isl1Cre/+;Bmpr1a mutants, with evident persistent truncus arteriosus (PTA), and underdeveloped valves ( Fig. 3H,Q ). Ventricular and atrial septal defects were also observed in mutant hearts ( Fig. 3I,R ).",
-  "notes": "Aberrant outflow tract and right ventricle morphology was evident from E8.5-E9.5 and thinner ventricular myocardium by E11.5. Atrioventricular cushion epithelial-mesenchymal transformation appeared comparable to wild-type, and MF20 immunostaining confirmed cardiac differentiation occurred (data not shown)."
+  "notes": "Aberrant outflow tract and right ventricle morphology was evident from E8.5-E9.5 and thinner ventricular myocardium by E11.5. Atrioventricular cushion epithelial-mesenchymal transformation appeared comparable to wild-type, and MF20 immunostaining confirmed cardiac differentiation occurred (data not shown). Grounded 2027-01-01 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090), UniProtKB Swiss-Prot, and Cellosaurus. RTX-KG2 check (NCBIGene:12166 -> MONDO:0018072): RTX-KG2 HTTP 404.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000948"
 }

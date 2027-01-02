@@ -8,7 +8,33 @@
   "source_date": "2006-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P70340",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P97454",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q9JIW5",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21386",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0030509",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +45,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +63,7 @@
   "tissue": "embryonic hindlimb bud",
   "assay": "in vivo chromatin immunoprecipitation (ChIP) with phospho-Smad1/5/8 antibody",
   "source_quote": "We performed chromatin immunoprecipitation (ChIP) analysis utilizing genomic DNA isolated from embryonic limb buds, and an antibody that recognizes Bmp Smads ( Fig. 7A ; see Materials and methods). Results of this analysis demonstrated specific binding of Bmp Smads to a region of the Tbx3 promoter containing the identified conserved binding sites.",
-  "notes": "Extracts prepared from 10 E12.5 wild-type mouse hindlimbs; conserved consensus Smad-binding site ~1.3 kb upstream of the Tbx3 ATG with GAGC and GC' elements. Control primers for an unrelated Tbx3 promoter region and IgG showed no specific binding."
+  "notes": "Extracts prepared from 10 E12.5 wild-type mouse hindlimbs; conserved consensus Smad-binding site ~1.3 kb upstream of the Tbx3 ATG with GAGC and GC' elements. Control primers for an unrelated Tbx3 promoter region and IgG showed no specific binding. Grounded 2027-01-01 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090), UniProtKB Swiss-Prot, and Cellosaurus. Claim-only (direct protein-DNA binding of phospho-Smad1/5/8 to the Tbx3 promoter; no Protein-Gene binding predicate in edge_constraints.yaml).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0005418"
 }

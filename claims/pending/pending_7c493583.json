@@ -8,17 +8,45 @@
   "source_date": "2006-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12166",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006207",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Bmpr1a",
+    "subject_id": "NCBIGene:12166",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "embryonic lethality during organogenesis",
+    "object_id": "MP:0006207",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +60,6 @@
   "genotype": "Isl1Cre/+;Bmpr1a floxed/null",
   "assay": "embryonic viability and Mendelian genotype recovery analysis",
   "source_quote": "Mice of Isl1Cre/+;Bmpr1a floxed/null genotype were recovered at Mendelian frequencies until E10.5, but were progressively lost until E14.5 when no embryos of that genotype were recovered ( Fig. 2A ).",
-  "notes": "In total 400 embryos were collected (~50 embryos at each stage from E8.5 to E14.5; Fig. 2A). Overall embryo size and gross morphology remained relatively normal until E13.5."
+  "notes": "In total 400 embryos were collected (~50 embryos at each stage from E8.5 to E14.5; Fig. 2A). Overall embryo size and gross morphology remained relatively normal until E13.5. Grounded 2027-01-01 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090), UniProtKB Swiss-Prot, and Cellosaurus. RTX-KG2 check (NCBIGene:12166 -> MP:0006207): RTX-KG2 HTTP 404.",
+  "organism_id": "NCBITaxon:10090"
 }
