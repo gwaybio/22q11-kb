@@ -13,12 +13,23 @@
   "knowledge_level": "observation",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0016846",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -36,6 +47,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "ad99fc8d",
@@ -43,5 +59,5 @@
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "source_quote": "We report the identification of 18 individuals with microduplications of 22q11.21-q11.23. The duplication boundaries for all individuals are within LCRs distal to the DiGeorge/velocardiofacial microdeletion region.",
-  "notes": "Full text unavailable, extracted from abstract. PMC2664143 XML is publisher-restricted, Europe PMC fullTextXML returned HTTP 500, and PMC web pages are gated by reCAPTCHA; no local PDF available. Evidence strength capped at <= 3. Case series of 18 individuals with distal 22q11.21-q11.23 microduplications."
+  "notes": "Full text unavailable, extracted from abstract. PMC2664143 XML is publisher-restricted, Europe PMC fullTextXML returned HTTP 500, and PMC web pages are gated by reCAPTCHA; no local PDF available. Evidence strength capped at <= 3. Case series of 18 individuals with distal 22q11.21-q11.23 microduplications. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0016846 (distal 22q11.2 microduplication syndrome), MONDO:0018923 (22q11.2 deletion syndrome, project anchor); context NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): genomic breakpoint localization within LCRs distal to the 22q11.21 microdeletion region; RTX-KG2 triple check N/A."
 }

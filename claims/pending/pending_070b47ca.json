@@ -13,12 +13,38 @@
   "knowledge_level": "observation",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0016846",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000256",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000252",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000582",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000494",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -36,6 +62,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "070b47ca",
@@ -43,5 +74,5 @@
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "source_quote": "Clinical records for nine subjects reveal shared characteristics, but also several examples of contradicting clinical features (e.g. macrocephaly versus microcephaly and upslanting versus downslanting palpebral fissures).",
-  "notes": "Full text unavailable, extracted from abstract. PMC2664143 XML is publisher-restricted, Europe PMC fullTextXML returned HTTP 500, and PMC web pages are gated by reCAPTCHA; no local PDF available. Evidence strength capped at <= 3. Clinical phenotypic variability across 9 subjects with available clinical records."
+  "notes": "Full text unavailable, extracted from abstract. PMC2664143 XML is publisher-restricted, Europe PMC fullTextXML returned HTTP 500, and PMC web pages are gated by reCAPTCHA; no local PDF available. Evidence strength capped at <= 3. Clinical phenotypic variability across 9 subjects with available clinical records. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HP): MONDO:0016846 (distal 22q11.2 microduplication syndrome), HP:0000256 (Macrocephaly), HP:0000252 (Microcephaly; HP phenotype ID retained consistent with accepted claims), HP:0000582 (Upslanted palpebral fissure), HP:0000494 (Downslanted palpebral fissures); context NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): multi-phenotype variability observation spanning four opposing dysmorphic features; RTX-KG2 triple check N/A."
 }

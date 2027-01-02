@@ -13,12 +13,28 @@
   "knowledge_level": "observation",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0016846",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001328",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001263",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -36,6 +52,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "5bde16b2",
@@ -43,5 +64,5 @@
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "source_quote": "Of 12 cases for whom parental DNA samples were available for testing, one is de novo and 11 inherited the microduplication from a parent, three of whom reportedly have learning problems or developmental delay.",
-  "notes": "Full text unavailable, extracted from abstract. PMC2664143 XML is publisher-restricted, Europe PMC fullTextXML returned HTTP 500, and PMC web pages are gated by reCAPTCHA; no local PDF available. Evidence strength capped at <= 3. Parental clinical phenotypes among 11 transmitting parents of distal 22q11.21-q11.23 microduplications."
+  "notes": "Full text unavailable, extracted from abstract. PMC2664143 XML is publisher-restricted, Europe PMC fullTextXML returned HTTP 500, and PMC web pages are gated by reCAPTCHA; no local PDF available. Evidence strength capped at <= 3. Parental clinical phenotypes among 11 transmitting parents of distal 22q11.21-q11.23 microduplications. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HP): MONDO:0016846 (distal 22q11.2 microduplication syndrome), HP:0001328 (Specific learning disability; HP phenotype ID retained consistent with accepted claims), HP:0001263 (Global developmental delay); context NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): composite parental phenotype observation spanning learning problems or developmental delay (3/11 transmitting parents); RTX-KG2 triple check N/A."
 }
