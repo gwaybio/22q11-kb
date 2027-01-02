@@ -14,22 +14,49 @@
   "source_tier": "primary",
   "source_quote": "More than half (66.67%) of the treated group showed improvements in at least one attentional measure (vs. 42.87% in the placebo group). These proportions were the same in both short- and long-term comparisons.",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:8871",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "ClinicalTrial",
+      "identifier": "CLINICALTRIALS:NCT04639960",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
-  "notes": "From NCT04639960 (n = 6 risperidone, n = 7 placebo). One placebo participant (Participant 6) initiated methylphenidate just before the 6-month visit. Preliminary RCI observation without inferential group comparison.",
+  "notes": "From NCT04639960 (n = 6 risperidone, n = 7 placebo). One placebo participant (Participant 6) initiated methylphenidate just before the 6-month visit. Preliminary RCI observation without inferential group comparison. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): CHEBI:8871 (Risperidone), MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), CLINICALTRIALS:NCT04639960, NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): measured cognitive attentional task outcome; RTX-KG2 triple check N/A.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "cognitive assessment battery (attention tasks including Conners' Continuous Performance Test 3rd edition, Reliable Change Index)",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ]
 }

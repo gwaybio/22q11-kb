@@ -14,22 +14,49 @@
   "source_tier": "primary",
   "source_quote": "Most treated participants (83.3%) showed a reliable improvement (both short- and long-term) in at least one WM measure. In the placebo group, short- and long-term improvements are, respectively observed in 14.29 and 42.86% of the sample.",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:8871",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "ClinicalTrial",
+      "identifier": "CLINICALTRIALS:NCT04639960",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
-  "notes": "From NCT04639960 (n = 6 risperidone, n = 7 placebo). Across WM measures, 29.17% improved in the risperidone group at both timepoints (vs. 3.57% short-term and 10.71% long-term in placebo). Preliminary RCI observation without inferential group comparison.",
+  "notes": "From NCT04639960 (n = 6 risperidone, n = 7 placebo). Across WM measures, 29.17% improved in the risperidone group at both timepoints (vs. 3.57% short-term and 10.71% long-term in placebo). Preliminary RCI observation without inferential group comparison. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): CHEBI:8871 (Risperidone), MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), CLINICALTRIALS:NCT04639960, NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): measured cognitive working-memory task outcome; RTX-KG2 triple check N/A.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "cognitive assessment battery (working memory tasks, Reliable Change Index)",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ]
 }

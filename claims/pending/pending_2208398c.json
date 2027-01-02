@@ -14,22 +14,56 @@
   "source_tier": "primary",
   "source_quote": "All treated participants showed improved psychotic symptomatology in at least one of the four subscale scores, mostly in negative (50%) and positive (33.3%) symptoms. In the placebo group, three participants (42.86%) showed short-term improvements, in the positive and the general subscales, to the same extent (28.57%).",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:8871",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "ClinicalTrial",
+      "identifier": "CLINICALTRIALS:NCT04639960",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "Risperidone",
+    "subject_id": "CHEBI:8871",
+    "predicate": "TREATS",
+    "object": "Psychosis",
+    "object_id": "HP:0000709",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "notes": "From NCT04639960 (n = 6 risperidone, n = 7 placebo). No inferential group statistical test was performed due to small sample size (power analysis required n = 26); intra-individual RCI threshold \u00b11.96. 5/13 participants also took concomitant psychotropic medication.",
+  "notes": "From NCT04639960 (n = 6 risperidone, n = 7 placebo). No inferential group statistical test was performed due to small sample size (power analysis required n = 26); intra-individual RCI threshold \u00b11.96. 5/13 participants also took concomitant psychotropic medication. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and OLS4 (HPO): CHEBI:8871 (Risperidone), HP:0000709 (Psychosis), MONDO:0018923 (22q11.2 deletion syndrome), CLINICALTRIALS:NCT04639960, NCBITaxon:9606 (Homo sapiens). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Structured Interview for Psychosis-Risk Syndromes (SIPS) with Reliable Change Index",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ]
 }
