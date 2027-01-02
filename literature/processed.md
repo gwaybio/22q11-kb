@@ -721,3 +721,4 @@
 | Kirov 2012 | 22083728 | 0 | 2027-01-01 | out of scope (0 claims) |
 | Pardiñas 2018 | 29483656 | 0 | 2027-01-01 | out of scope (0 claims) |
 | Schizophrenia Working Group of the PGC 2014 | 25056061 | 0 | 2027-01-01 | out of scope (0 claims) |
+| Singh 2017 | 28650482 | 0 | 2027-01-01 | out of scope (0 claims) |
