@@ -11,7 +11,23 @@
   "source_date": "2020-07-31",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000220",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000175",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,12 +38,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "claim_text": "In children with velopharyngeal dysfunction requiring surgical repair, lateral pharyngeal wall motion pattern distribution on preoperative Multiview Videofluoroscopy (7/15 [46.7%] balloon-type and 8/15 [53.3%] shelf-type in 22q11.2DS vs 2/15 [13.3%] balloon-type and 13/15 [86.7%] shelf-type in NSCP) does not differ significantly at the Bonferroni-adjusted alpha of 0.017 (Fisher's exact test, p=0.04).",
   "source_quote": "Seven patients (46.7%) presented with a balloon-type LWMP and 8 (53.3%) showed a shelf-type LWMP in the 22q11.2DS group. In contrast, only two patients (13.3%) in the NSCP group showed a balloon-type LWMP; the remaining 13 NSCP patients (86.7%) showed a shelf-type LWMP. Although balloon-type LWMP appeared to be more common in patients with 22q11.2DS, between-group differences in distribution did not achieve statistical significance based on the Bonferroni-adjusted alpha of 0.017 (OR 12.25, p = .04).",
   "tissue": "lateral pharyngeal wall",
-  "notes": "Retrospective single-center case-control study (n=15 FISH-confirmed 22q11.2DS vs n=15 age- and sex-matched NSCP, aged 4-16 years). LWMP = lateral pharyngeal wall motion pattern; NSCP = non-syndromic cleft palate. Note internal paper discrepancies preserved verbatim in quote: (1) Results paragraph 1 states n=22 balloon / n=8 shelf across both groups, whereas Table 1, Results paragraph 2, and Discussion all report 9 balloon (7 22q11.2DS + 2 NSCP) and 21 shelf (8 22q11.2DS + 13 NSCP); (2) paper reports OR 12.25 while the 2x2 counts (7,8 vs 2,13) yield OR 5.69."
+  "notes": "Retrospective single-center case-control study (n=15 FISH-confirmed 22q11.2DS vs n=15 age- and sex-matched NSCP, aged 4-16 years). LWMP = lateral pharyngeal wall motion pattern; NSCP = non-syndromic cleft palate. Note internal paper discrepancies preserved verbatim in quote: (1) Results paragraph 1 states n=22 balloon / n=8 shelf across both groups, whereas Table 1, Results paragraph 2, and Discussion all report 9 balloon (7 22q11.2DS + 2 NSCP) and 21 shelf (8 22q11.2DS + 13 NSCP); (2) paper reports OR 12.25 while the 2x2 counts (7,8 vs 2,13) yield OR 5.69. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO:0018923 = 22q11.2 deletion syndrome, HP:0000220 = Velopharyngeal insufficiency, HP:0000175 = Cleft palate, NCBITaxon:9606 = Homo sapiens). Claim-only (semantic_triple: null, DESIGN.md A7): null statistical comparison of lateral pharyngeal wall motion pattern distribution between 22q11.2DS and NSCP controls (p=0.04 not significant at Bonferroni-adjusted alpha=0.017). tissue_id left null (no specific UBERON term for lateral pharyngeal wall; broader parent is UBERON:0006562 pharynx); assay_id left null (no OBI term for videofluoroscopy). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
