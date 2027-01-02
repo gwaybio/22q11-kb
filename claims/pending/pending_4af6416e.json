@@ -13,12 +13,30 @@
   "source_date": "2024-07-03",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Single-center case-control cohort (15 enrolled 22q11.2DS, 23 age-matched healthy controls; 2 discarded for declining experimental tasks; ZAREKI-R administered to children >6 years old, df=29). Arithmetic learning disability defined as ZAREKI-R z-score < -1.65.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002442",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Single-center case-control cohort (15 enrolled 22q11.2DS, 23 age-matched healthy controls; 2 discarded for declining experimental tasks; ZAREKI-R administered to children >6 years old, df=29). Arithmetic learning disability defined as ZAREKI-R z-score < -1.65. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer and EBI OLS4 (HPO/MONDO). RTX-KG2 TRAPI endpoint unavailable (HTTP 404); corroboration not queried. Triple MONDO:0018923 HAS_PHENOTYPE HP:0002442 (Dyscalculia) reflects significantly lower ZAREKI-R arithmetic scores and 38.5% arithmetic learning disability rate.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Dyscalculia",
+    "object_id": "HP:0002442",
+    "result_polarity": "positive"
+  },
   "source_quote": "Five of the 13 patients obtained an abnormal total score in favor of an arithmetic learning disability. The IQ score (22q11.2DS group: 82.53 ± 10.90 vs. CTRL group: 118.14 ± 7.49, t(34) = 11.64, p < 0.001, d’ = 0.70) and ZAREKI-R z score (22q11.2DS group: -1.45 ± 2.21 vs. CTRL group: 1.44 ± 0.94, t(29) = 4.70, p < 0.001, d’ = 0.46) were significantly lower in 22q11.2DS patients than in healthy controls.",
   "bel_notation": null,
   "curation_history": [
@@ -26,12 +44,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,

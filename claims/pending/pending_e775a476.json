@@ -13,8 +13,24 @@
   "source_date": "2024-07-03",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Unadjusted correlation was nonsignificant (p > 0.10). In contrast, in healthy controls age-adjusted ZAREKI-R correlated with magnitude comparison CR (rho = 0.54, p = 0.02) and not WMI (rho = 0.31, p = 0.23).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002442",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033687",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Unadjusted correlation was nonsignificant (p > 0.10). In contrast, in healthy controls age-adjusted ZAREKI-R correlated with magnitude comparison CR (rho = 0.54, p = 0.02) and not WMI (rho = 0.31, p = 0.23). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer and EBI OLS4 (HPO/MONDO). RTX-KG2 TRAPI endpoint unavailable (HTTP 404); corroboration not queried. Claim-only (semantic_triple: null): within-cohort statistical correlation between ZAREKI-R arithmetic performance (anchored to HP:0002442) and Working Memory Index (anchored to HP:0033687); no Phenotype-Phenotype predicate in edge_constraints.yaml.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +42,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
