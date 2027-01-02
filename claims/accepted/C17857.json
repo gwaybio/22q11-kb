@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C17857",
   "resurrected_from": null,
   "evidence_type": "ECO:0000180",
   "source_pmid": "PMID:39144801",
@@ -8,7 +8,7 @@
   "source_year": 2022,
   "source_date": "2022-01-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "semantic_triple": null,
@@ -32,11 +32,6 @@
     {
       "label": "Phenotype",
       "identifier": "HP:0012760",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0100543",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -66,13 +61,18 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
-  "pending_id": "9162f69a",
+  "pending_id": null,
   "claim_type": "clinical_outcome",
-  "evidence_strength": 3,
-  "claim_text": "On the TASIT simple sarcasm scale, individuals with 22q11.2 deletion syndrome and psychosis score significantly lower than non-psychotic individuals with 22q11.2 deletion syndrome (P = 0.002) and do not differ significantly from patients with idiopathic schizophrenia, after adjusting for sex, age, and general cognition.",
-  "source_quote": "Comparisons between-clinical groups were significant for the simple sarcasm variable except for DEL-SCZ vs SCZ; DEL_SCZ vs. DEL, with the DEL_SCZ group scoring lower (P = .002); SCZ vs. DEL, with the SCZ group scoring lower (P < .001).",
+  "evidence_strength": 2,
+  "claim_text": "At nominal significance (not surviving Bonferroni correction at P <= 0.004), individuals with 22q11.2 deletion syndrome and psychosis scored lower than patients with idiopathic schizophrenia on TASIT paradoxical sarcasm (P = 0.020) and lower than non-psychotic 22q11.2 deletion syndrome individuals on TASIT enriched sarcasm (P = 0.027).",
+  "source_quote": "Concerning the paradoxical sarcasm variable, DEL_SCZ scored lower than SCZ (P = .020), while on the enriched sarcasm scale, DEL_SCZ scored lower than DEL (P = .027); in clinical intergroup comparisons, DEL_SCZ scored lowest, SCZ intermediate, and DEL highest.",
   "assay": "The Awareness of Social Inference Test (TASIT)",
-  "notes": "Table 3 Complete Model pairwise comparisons (adjusted for sex, age, MCCB Composite): TASIT_SS DEL_SCZ vs DEL diff=-3.375 (P=.002, 95% CI -5.512 to -1.237), SCZ vs DEL P<.001 (note Table 3 prints mean diff as +2.336 with negative CI -3.576 to -1.097, a sign typo for -2.336), DEL_SCZ vs SCZ diff=-1.038 (P=.262). Both DEL_SCZ vs DEL and SCZ vs DEL pass Bonferroni correction (P <= 0.004). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer + OLS HPO (NCBITaxon:9606); claim-only (between-clinical-group measured TASIT comparison, DESIGN.md A7); RTX-KG2 TRAPI endpoint returned empty response."
+  "notes": "Evidence strength capped at 2 (preliminary) because both pairwise comparisons (Table 3: TASIT_PS DEL_SCZ vs SCZ diff=-2.385, P=.020; TASIT_SE DEL_SCZ vs DEL diff=-3.355, P=.027) are nominally significant (P < .05) but do not survive the study's Bonferroni correction threshold (P <= 0.004). Note also minor text inconsistency in Results line 282 stating clinical groups did not differ on enriched sarcasm despite Table 3 and line 280. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer + OLS HPO (NCBITaxon:9606); claim-only (nominal between-clinical-group measured TASIT comparison, DESIGN.md A7); RTX-KG2 TRAPI endpoint returned empty response."
 }

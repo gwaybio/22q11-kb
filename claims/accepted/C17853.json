@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C17853",
   "resurrected_from": null,
   "evidence_type": "ECO:0000180",
   "source_pmid": "PMID:39144801",
@@ -8,7 +8,7 @@
   "source_year": 2022,
   "source_date": "2022-01-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "semantic_triple": null,
@@ -27,6 +27,11 @@
     {
       "label": "Phenotype",
       "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5200118",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -66,13 +71,18 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
-  "pending_id": "75d487b6",
+  "pending_id": null,
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
-  "claim_text": "Individuals with 22q11.2 deletion syndrome (with or without psychosis) and patients with idiopathic schizophrenia do not differ significantly from healthy controls or from one another on the TASIT sincere communication scale after adjusting for sex, age, and general cognition.",
-  "source_quote": "No significant differences emerged among groups for the sincere variable (table 2).",
+  "claim_text": "After adjusting for sex, age, and general cognition (MCCB Composite), individuals with 22q11.2 deletion syndrome (both with and without psychosis) and patients with idiopathic schizophrenia score lower than healthy controls on TASIT positive emotions, paradoxical sarcasm, lie, and enriched sarcasm scales.",
+  "source_quote": "DEL, DEL_SCZ, and SCZ scored lower than HCs on positive emotions, paradoxical sarcasm, lie, and enriched sarcasm, as shown by beta coefficients.",
   "assay": "The Awareness of Social Inference Test (TASIT)",
-  "notes": "Negative/null finding. Table 2 (adjusted for sex, age, MCCB Composite): TASIT_SI vs HCs: DEL_SCZ Beta=-0.78 (P=.435), SCZ Beta=-0.13 (P=.636), DEL Beta=-1.07 (P=.121); Table 3 pairwise comparisons among clinical groups all P >= 0.150. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer + OLS HPO (NCBITaxon:9606); claim-only (null statistical finding on measured TASIT subscale, DESIGN.md A7); RTX-KG2 TRAPI endpoint returned empty response."
+  "notes": "Complete MANCOVA model adjusted for sex, age, and MCCB Composite (Roy's largest root(7,1716) = 0.143, P < .001), cross-validated via 30 balanced resamplings. Table 2 Beta vs HCs: TASIT_PE (DEL -1.06 P=.001, DEL_SCZ -1.67 P<.001), TASIT_PS (DEL -4.42 P<.001, DEL_SCZ -5.62 P<.001), TASIT_LI (DEL -4.60 P<.001, DEL_SCZ -2.95 P=.024), TASIT_SE (DEL -2.40 P=.010, DEL_SCZ -5.76 P<.001). All resampling p95% CIs excluded 0 for DEL and DEL_SCZ; under Bonferroni correction (P <= 0.004), DEL_SCZ on TASIT_LI and DEL on TASIT_SE were nominal. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer + OLS HPO (NCBITaxon:9606); claim-only (multi-subscale measured TASIT scores across clinical groups, DESIGN.md A7); RTX-KG2 TRAPI endpoint returned empty response."
 }
