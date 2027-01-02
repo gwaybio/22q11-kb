@@ -8,7 +8,13 @@
   "source_date": "2020-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +25,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +54,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "No significant correlation was found between the size of the deleted genetic material and the severity of the phenotype.",
-  "notes": "Negative association finding (absence of correlation; Grounder should consider result_polarity: 'negative'). Small retrospective cohort (n=28; 13 aCGH with 11 at 2.5 Mb, 1 at 4.9 Mb, 1 at 652 kb; 13 FISH; 2 WES)."
+  "notes": "Negative association finding (absence of correlation; Grounder should consider result_polarity: 'negative'). Small retrospective cohort (n=28; 13 aCGH with 11 at 2.5 Mb, 1 at 4.9 Mb, 1 at 652 kb; 13 FISH; 2 WES). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7: null statistical correlation finding between continuous deletion size and overall phenotype severity. Entities: MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens)."
 }

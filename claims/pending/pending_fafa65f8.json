@@ -8,22 +8,45 @@
   "source_date": "2020-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "TBX1",
+    "subject_id": "NCBIGene:6899",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -34,7 +57,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "whole-exome sequencing",
-  "assay_id": null,
+  "assay_id": "OBI:0002118",
   "variant": null,
   "pending_id": "fafa65f8",
   "claim_text": "Among 28 patients with a clinical diagnosis of 22q11.2 deletion syndrome, 2 patients with no 22q11.2 deletion detected by aCGH were diagnosed via whole-exome sequencing as carrying mutations in TBX1.",
@@ -43,5 +66,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Interestingly, two patients were diagnosed with whole-exome sequencing because no deletion could be detected by aCGH mutations in the TBX1 gene.",
-  "notes": "Two deletion-negative patients diagnosed via WES with TBX1 mutations; specific HGVS variant coordinates were not reported in the paper. Minor grammatical omission in source text ('aCGH mutations in the TBX1 gene') preserved verbatim in source_quote."
+  "notes": "Two deletion-negative patients diagnosed via WES with TBX1 mutations; specific HGVS variant coordinates were not reported in the paper. Minor grammatical omission in source text ('aCGH mutations in the TBX1 gene') preserved verbatim in source_quote. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: NCBIGene:6899 (TBX1) GENE_ASSOCIATED_WITH_CONDITION MONDO:0018923 (22q11.2 deletion syndrome). Entities: NCBIGene:6899 (TBX1, human), MONDO:0018923 (22q11.2 deletion syndrome), OBI:0002118 (exome sequencing assay), NCBITaxon:9606 (Homo sapiens)."
 }

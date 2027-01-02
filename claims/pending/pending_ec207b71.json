@@ -8,7 +8,18 @@
   "source_date": "2020-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001250",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +30,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +59,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Five (83.3%) were classified as having genetic epilepsy, and 1 (16.67%) as having structural epilepsy. The patients with epilepsy were well controlled on monotherapy with antiepileptic medications.",
-  "notes": "Small retrospective series (n=6 epilepsy cases out of 28 22q11.2DS patients). Table 1 lists levetiracetam (n=3), benzodiazepine (n=1), phenobarbital (n=1, currently off AED), and valproic acid (n=1)."
+  "notes": "Small retrospective series (n=6 epilepsy cases out of 28 22q11.2DS patients). Table 1 lists levetiracetam (n=3), benzodiazepine (n=1), phenobarbital (n=1, currently off AED), and valproic acid (n=1). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7: measured clinical treatment outcome using a generic drug class (antiepileptic drug monotherapy). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001250 (Seizure), NCBITaxon:9606 (Homo sapiens)."
 }
