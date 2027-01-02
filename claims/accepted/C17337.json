@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C17337",
   "resurrected_from": null,
   "source_pmid": "PMID:36216515",
   "source_doi": "DOI:10.26508/lsa.202101308",
@@ -7,17 +7,12 @@
   "source_year": 2022,
   "source_date": "2022-10-10",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Gene",
-      "identifier": "NCBIGene:14257",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Gene",
       "identifier": "NCBIGene:21380",
-      "edge_type": "HAS_OBJECT"
+      "edge_type": "HAS_SUBJECT"
     },
     {
       "label": "Phenotype",
@@ -38,7 +33,14 @@
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal brain vasculature morphology",
+    "object_id": "MP:0004950",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
@@ -50,23 +52,27 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
-  "pending_id": "f4aa00c9",
-  "claim_text": "Tbx1Cre-driven endothelial activation of a single-copy murine Vegfr3 transgene (TgVegfr3) in homozygous Tbx1-null (Tbx1Cre/lacZ;TgVegfr3) mouse embryos at E18.5 fully rescues brain microvessel hyperbranching and increased endothelial filopodial density to wild-type levels.",
+  "pending_id": null,
+  "claim_text": "Homozygous Tbx1-null (Tbx1Cre/lacZ) mouse embryos at E18.5 exhibit brain microvessel hyperplasia with a 35.5% increase in vessel branch point density (P = 2.126 x 10^-9) and a 58% increase in endothelial filopodial density (P = 0.0079) compared with wild-type controls.",
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
-  "knowledge_level": "knowledge_assertion",
-  "source_quote": "More importantly, Tbx1Cre/+-induced activation of the Vegfr3 transgene fully rescued both brain vessel phenotypes in Tbx1Cre/+;TgVegfr3 (heterozygous for Tbx1) embryos (Fig 6C\u2013c\u2019) and in Tbx1Cre/lacZ;TgVegfr3 (homozygous for Tbx1) embryos compared with controls (Fig 6E\u2013e\u2019 and F), that is, they returned to wild-type levels.",
+  "knowledge_level": "statistical_association",
+  "source_quote": "Results revealed the presence of brain vessel hyperplasia (+17%, P = 0.0365) and increased filopodial density (+85%, P = 0.0079) in Tbx1 heterozygous (Tbx1Cre/+) embryos (Fig 6B\u2013b\u2019, F, and f) and in Tbx1 homozygous embryos (+35.5% branch points, P = 2.126 \u00d7 10\u22129 and +58% filopodia, P = 0.0079, respectively) (Fig 6D\u2013d\u2019, F, and f).",
   "organism": "mouse",
   "cell_type": "brain endothelial cell",
   "tissue": "embryonic brain microvessels",
-  "genotype": "Tbx1Cre/lacZ;TgVegfr3",
-  "construct": "TgVegfr3 (Cre-activatable single-copy murine Vegfr3 transgene)",
+  "genotype": "Tbx1Cre/lacZ",
   "assay": "anti-GLUT1 immunofluorescence and confocal z-stack branch point and filopodia quantification",
-  "notes": "Split from compound sentence covering heterozygous and homozygous Tbx1 mutant rescue at E18.5 (minimum n=5 embryos/genotype). Demonstrates cell-autonomous rescue since Tbx1Cre recombination in the mouse brain is restricted to ECs. [Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP/CL/UBERON/GO/OBI), and Cellosaurus; RTX-KG2 endpoint unavailable.]",
+  "notes": "Split from compound sentence covering heterozygous Tbx1Cre/+ and homozygous Tbx1Cre/lacZ embryos at E18.5 (minimum n=5 embryos/genotype). [Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer, EBI OLS4 (MP/CL/UBERON/GO/OBI), and Cellosaurus; RTX-KG2 endpoint unavailable.]",
   "organism_id": "NCBITaxon:10090",
   "cell_type_id": "CL:2000044",
   "tissue_id": "UBERON:0003499"
