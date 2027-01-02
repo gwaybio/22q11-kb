@@ -10,7 +10,18 @@
   "source_date": "2022-07-26",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0034964",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,18 +32,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "cavum septum pellucidum",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0009857",
   "genotype": "22q11.2 deletion (FISH or microarray-confirmed)",
   "genotype_id": null,
   "construct": null,
@@ -43,5 +59,5 @@
   "claim_type": "phenotype_association",
   "claim_text": "At 18-22 weeks' gestation on routine obstetrical ultrasound, a fetal cavum septum pellucidum width cut-off >95th percentile per biparietal diameter identifies fetuses with 22q11.2 deletion syndrome with 79.3% sensitivity and 94.7% specificity.",
   "source_quote": "Using a cut-off of >95th percentile of CSP width per biparietal diameter, accurate identification of fetuses with 22q11.2 deletion syndrome is possible with sensitivity and specificity of 79.3% and 94.7%, respectively.",
-  "notes": "BPD-adjusted CSP width threshold evaluated across N = 275 fetuses (29 22q11.2DS, 64 isolated conotruncal anomalies, 182 controls); CSP width showed positive linear correlation with BPD (r2 = 0.43, p < 0.0001)."
+  "notes": "BPD-adjusted CSP width threshold evaluated across N = 275 fetuses (29 22q11.2DS, 64 isolated conotruncal anomalies, 182 controls); CSP width showed positive linear correlation with BPD (r2 = 0.43, p < 0.0001). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0034964, UBERON:0009857, NCBITaxon:9606); claim-only (diagnostic accuracy/BPD-adjusted threshold performance)."
 }

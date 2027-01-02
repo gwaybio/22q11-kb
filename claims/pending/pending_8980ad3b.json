@@ -10,7 +10,23 @@
   "source_date": "2022-07-26",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0034964",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,18 +37,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "cavum septum pellucidum",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0009857",
   "genotype": "22q11.2 deletion (FISH or microarray-confirmed)",
   "genotype_id": null,
   "construct": null,
@@ -43,5 +64,5 @@
   "claim_type": "phenotype_association",
   "claim_text": "Among fetuses with 22q11.2 deletion syndrome evaluated at 18-22 weeks' gestation, mean cavum septum pellucidum width does not differ significantly between those with a conotruncal cardiac defect (5.22 mm, SD = 1.4) and those without a conotruncal cardiac defect (5.7 mm, SD = 1.5; p = 0.362).",
   "source_quote": "These differences persisted amongst fetuses with 22q11.2 deletion syndrome irrespective of the presence (or absence) of a conotruncal defect (5.22 mm; SD=1.4 versus 5.7 mm; SD=1.5; p=0.362) (Figure 4).",
-  "notes": "Demonstrates that mid-pregnancy CSP dilation in 22q11.2DS (n = 29) is independent of co-existing conotruncal cardiac anomalies. Note: Results text contains a minor typo writing '9/20' for the one-third of 22q11.2DS cases with structurally normal hearts (9 of 29 total cases, 20 with conotruncal anomalies)."
+  "notes": "Demonstrates that mid-pregnancy CSP dilation in 22q11.2DS (n = 29) is independent of co-existing conotruncal cardiac anomalies. Note: Results text contains a minor typo writing '9/20' for the one-third of 22q11.2DS cases with structurally normal hearts (9 of 29 total cases, 20 with conotruncal anomalies). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0034964, HP:0001710, UBERON:0009857, NCBITaxon:9606); claim-only (null within-syndrome subgroup comparison, p = 0.362)."
 }

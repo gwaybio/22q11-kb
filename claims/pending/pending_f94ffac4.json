@@ -10,7 +10,33 @@
   "source_date": "2022-07-26",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0034964",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001719",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,18 +47,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "cavum septum pellucidum",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0009857",
   "genotype": "22q11.2 deletion (FISH or microarray-confirmed)",
   "genotype_id": null,
   "construct": null,
@@ -43,5 +74,5 @@
   "claim_type": "phenotype_association",
   "claim_text": "Fetuses with 22q11.2 deletion syndrome, with or without conotruncal cardiac anomalies, have significantly larger mid-pregnancy cavum septum pellucidum widths than fetuses with any subtype of isolated conotruncal cardiac anomaly (tetralogy of Fallot 3.6 mm, SD = 0.91; double outlet right ventricle 3.96 mm, SD = 1.2; other conotruncal lesions 4 mm, SD = 1.5; p = 0.211 across isolated subtypes).",
   "source_quote": "All fetuses with 22q11.2 deletion syndrome – with or without conotruncal anomalies – had significantly larger CSPs than fetuses with any type of isolated conotruncal anomalies. For fetuses with isolated conotruncal anomalies, CSP widths were similar by subtype of conotruncal anomaly: tetralogy of Fallot 3.6 mm (SD=0.91); double outlet right ventricle 3.96 mm (SD=1.2); other conotruncal lesions 4 mm (SD=1.5); p=0.211) (Figure 4).",
-  "notes": "Subgroup analysis across 64 isolated conotruncal cardiac anomaly cases (negative for 22q11.2 deletion and other chromosomal anomalies) vs 29 22q11.2DS cases at 18-22 weeks' gestation."
+  "notes": "Subgroup analysis across 64 isolated conotruncal cardiac anomaly cases (negative for 22q11.2 deletion and other chromosomal anomalies) vs 29 22q11.2DS cases at 18-22 weeks' gestation. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0034964, HP:0001710, HP:0001636, HP:0001719, UBERON:0009857, NCBITaxon:9606); claim-only (multi-subtype comparative/null subgroup analysis across isolated conotruncal lesions)."
 }
