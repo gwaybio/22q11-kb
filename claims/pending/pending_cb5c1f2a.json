@@ -8,7 +8,18 @@
   "source_date": "2016-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7353",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,14 +30,19 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "tissue": "blood",
-  "tissue_id": null,
-  "assay_id": null,
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0000470",
   "pending_id": "cb5c1f2a",
   "claim_text": "Using a normalized UFD1L-to-chromosome-18 peak ratio cutoff of 0.7, the dried blood spot MALDI-TOF-MS assay achieved 100% diagnostic sensitivity and 100% diagnostic specificity for detecting hemizygous 22q11.2 deletion across 54 FISH/microarray-confirmed 22q11.2 deletion syndrome patients and 100 cord blood controls, with no false positives.",
   "claim_type": "clinical_outcome",
@@ -35,5 +51,5 @@
   "knowledge_level": "observation",
   "assay": "PCR and multiplexed single-base extension MALDI-TOF-MS on dried blood spots (UFD1L target vs chromosome 18 internal reference)",
   "source_quote": "A cutoff value of 0.7 showed 100% diagnostic sensitivity and specificity, correctly identifying all patients with the deletion. None of the control samples were outside the reference range.",
-  "notes": "Evaluated in 54 FISH/comparative genomic hybridization microarray-confirmed 22q11.2DS patient DBS and 100 cord blood control DBS (CB-DBS), showing 100% concordance with FISH/microarray. Authors note that prospective population-based newborn DBS validation is still required before routine newborn screening."
+  "notes": "Evaluated in 54 FISH/comparative genomic hybridization microarray-confirmed 22q11.2DS patient DBS and 100 cord blood control DBS (CB-DBS), showing 100% concordance with FISH/microarray. Authors note that prospective population-based newborn DBS validation is still required before routine newborn screening. Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606), SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (OBI); RTX-KG2 helper unavailable locally (No module named literature.rtx_kg2; N/A for claim-only). Entities: MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:7353 (UFD1/UFD1L); context: NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), OBI:0000470 (mass spectrometry assay). Claim-only (semantic_triple: null per DESIGN.md A7): diagnostic assay sensitivity and specificity performance metric (no edge_constraints.yaml predicate applies)."
 }

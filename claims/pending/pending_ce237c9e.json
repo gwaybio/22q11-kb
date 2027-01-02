@@ -8,7 +8,23 @@
   "source_date": "2016-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7353",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7625",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,14 +35,19 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "tissue": "blood",
-  "tissue_id": null,
-  "assay_id": null,
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0000470",
   "pending_id": "ce237c9e",
   "claim_text": "In a patient with a chromosomal microarray-confirmed 1.5-Mb 22q11.2 deletion, a multiplexed MALDI-TOF-MS assay detected hemizygous loss of UFD1L (peak intensity ratio 0.55) alongside intact diploid copy number of ZNF74 (peak intensity ratio 1.0), which lies outside the 1.5-Mb deleted interval.",
   "claim_type": "genetic_association",
@@ -35,5 +56,5 @@
   "knowledge_level": "observation",
   "assay": "multiplexed PCR and single-base extension MALDI-TOF-MS on dried blood spots (UFD1L and ZNF74 targets)",
   "source_quote": "In a preliminary experiment, a sample obtained from a patient with the 1.5-Mb deletion was found to produce a ratio of peak intensity of 0.55 for UFD1L but 1.0 for ZNF74. This result agreed with the diagnostic chromosomal microarray assay showing that the deletion was 1.5 Mb in size and that ZNF74 was not affected in this patient.",
-  "notes": "Preliminary n=1 experiment reported in Discussion demonstrating feasibility of multiplexing UFD1L (within the 1.5-Mb proximal 22q11.2 deleted region) with ZNF74 (outside the 1.5-Mb deleted region) to distinguish 1.5-Mb from larger 3-Mb deletions (note: Discussion text writes 3.5-Mb whereas Introduction specifies the canonical 3-Mb deletion)."
+  "notes": "Preliminary n=1 experiment reported in Discussion demonstrating feasibility of multiplexing UFD1L (within the 1.5-Mb proximal 22q11.2 deleted region) with ZNF74 (outside the 1.5-Mb deleted region) to distinguish 1.5-Mb from larger 3-Mb deletions (note: Discussion text writes 3.5-Mb whereas Introduction specifies the canonical 3-Mb deletion). Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606), SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (OBI); RTX-KG2 helper unavailable locally (No module named literature.rtx_kg2; N/A for claim-only). Entities: MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:7353 (UFD1/UFD1L), NCBIGene:7625 (ZNF74); context: NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), OBI:0000470 (mass spectrometry assay). Claim-only (semantic_triple: null per DESIGN.md A7): multi-locus copy-number assay feasibility observation distinguishing 1.5-Mb vs 3-Mb deletion extent in a single patient."
 }

@@ -8,7 +8,18 @@
   "source_date": "2016-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7353",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,14 +30,19 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "tissue": "blood",
-  "tissue_id": null,
-  "assay_id": null,
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0000470",
   "pending_id": "fc427f22",
   "claim_text": "In a normalized MALDI-TOF-MS dried blood spot assay targeting UFD1L relative to an internal chromosome 18 reference sequence, 54 patients with 22q11.2 deletion syndrome (1 copy) had median peak signal intensity ratios of 0.36 (SND*1) and 0.53 (SND*2), compared with 0.96 (SND*1) and 0.99 (SND*2) in 100 cord blood controls (2 copies).",
   "claim_type": "genetic_association",
@@ -35,5 +51,5 @@
   "knowledge_level": "observation",
   "assay": "PCR and multiplexed single-base extension MALDI-TOF-MS on dried blood spots (UFD1L target vs chromosome 18 internal reference)",
   "source_quote": "In the CB-DBS (with 2 copies of target sequence), the median ratio was 0.96 for SND*1 and 0.99 for SND*2. For the 22q11DS patients (1 copy of target sequence), it was 0.36 for SND* 1 and 0.53 for SND* 2.",
-  "notes": "Main validation cohort: 54 FISH/microarray-confirmed 22q11.2DS patient DBS and 100 cord blood control DBS (CB-DBS), normalized to 1.0 using 4 standard samples per run to compensate for inter-run signal drift. Note minor discrepancy in the Abstract (0.35 for SND*1) versus the Results text (0.36 for SND*1); Results value used here."
+  "notes": "Main validation cohort: 54 FISH/microarray-confirmed 22q11.2DS patient DBS and 100 cord blood control DBS (CB-DBS), normalized to 1.0 using 4 standard samples per run to compensate for inter-run signal drift. Note minor discrepancy in the Abstract (0.35 for SND*1) versus the Results text (0.36 for SND*1); Results value used here. Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606), SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (OBI); RTX-KG2 helper unavailable locally (No module named literature.rtx_kg2; N/A for claim-only). Entities: MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:7353 (UFD1/UFD1L); context: NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), OBI:0000470 (mass spectrometry assay). Claim-only (semantic_triple: null per DESIGN.md A7): quantitative MALDI-TOF-MS diagnostic assay peak signal intensity ratio measurement in pre-confirmed 22q11.2DS vs controls."
 }
