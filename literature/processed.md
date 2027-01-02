@@ -1310,3 +1310,4 @@
 | Failla 2020 | 32736586 | 3 | 2027-01-02 | pending_266a2f9f, pending_8fb5d580, pending_93a5adda |
 | Sandini 2020 | 32792992 | 8 | 2027-01-02 | pending_4e70b6ae, pending_4a49090d, pending_d1b405c0, pending_82035c17, pending_a2175bcd, pending_ccea9185, pending_65d5ba84, pending_1301a796 |
 | Valencia-Peña 2020 | 32807111 | 3 | 2027-01-02 | c3c0b42f,25b1062e,e0706ef9 |
+| Cantonas 2021 | 32747926 | 11 | 2027-01-02 | aca2b0fe, 959f455e, f38fca57, 921d7f53, ffeab52a, 5dbb54a5, cc063110, 4e8f4499, 80c41c99, fdabe762, 93d0bd71 |
