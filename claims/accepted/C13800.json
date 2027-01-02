@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C13800",
   "resurrected_from": null,
   "source_pmid": "PMID:26898776",
   "source_doi": "DOI:10.1016/j.neuron.2016.01.025",
@@ -7,11 +7,11 @@
   "source_year": 2016,
   "source_date": "2016-03-02",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
-      "label": "Drug",
-      "identifier": "CHEBI:91421",
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
       "edge_type": "HAS_SUBJECT"
     },
     {
@@ -20,23 +20,8 @@
       "edge_type": "HAS_OBJECT"
     },
     {
-      "label": "Disease",
-      "identifier": "MONDO:0018923",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
       "label": "AnimalModel",
       "identifier": "MGI:3798964",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Gene",
-      "identifier": "NCBIGene:606496",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Gene",
-      "identifier": "NCBIGene:56637",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -46,9 +31,9 @@
     "same_lab:Gogos_Gordon_Columbia"
   ],
   "semantic_triple": {
-    "subject": "SB 216763",
-    "subject_id": "CHEBI:91421",
-    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
     "object": "abnormal spatial working memory",
     "object_id": "MP:0008428",
     "result_polarity": "positive"
@@ -64,6 +49,11 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -81,12 +71,12 @@
   "assay": "delayed non-match-to-place (DNMTP) T-maze spatial working memory task",
   "assay_id": "OBI:0003712",
   "variant": null,
-  "pending_id": "7a5b12a9",
-  "claim_type": "drug_response",
+  "pending_id": null,
+  "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
-  "knowledge_level": "observation",
-  "claim_text": "Developmental inhibition of Gsk3 with SB-216763 (2 mg/kg i.p. every other day from P7 to P28) reverses the spatial working memory acquisition deficit in adult Df(16)A+/- mice (n = 13) in the DNMTP T-maze task without affecting acquisition in wild-type mice (n = 8).",
-  "source_quote": "This behavioral deficit was reversed by developmental inhibition of Gsk3, such that days to criterion did not significantly differ between WT and SB-treated Df(16)A+/− mice. SB had no effect on acquisition in WT mice.",
-  "notes": "SB-216763 (Gsk3alpha/beta inhibitor) administered every other day P7-P28; tested at 3-5 months of age. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923, CHEBI:91421, MP:0008428, MP:0004994, MP:0004811, NCBIGene:606496, NCBIGene:56637, NCBITaxon:10090, UBERON:0000955, UBERON:4450000, CL:0010012), Alliance/MGI (MGI:3798964), OLS4 OBI (OBI:0003712, OBI:0002189); RTX-KG2 TRAPI v1.4 returned HTTP 404."
+  "knowledge_level": "statistical_association",
+  "claim_text": "Adult Df(16)A+/- mice (3-5 months old, vehicle-treated, n = 12) take significantly longer than wild-type littermates (n = 11) to reach criterion performance (>70% correct for three consecutive days) in the delayed non-match-to-place T-maze spatial working memory task.",
+  "source_quote": "Similar to our previous findings (Sigurdsson et al., 2010; Stark et al., 2008), Df(16)A+/\u2212 mice took significantly longer to reach criterion performance of the task, defined as more than 70% correct for three consecutive days (Figure 1B).",
+  "notes": "Replicates spatial working memory acquisition deficit in Df(16)A+/- mice (RRID:MGI_3802827) modeling the human 22q11.2 microdeletion. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923, CHEBI:91421, MP:0008428, MP:0004994, MP:0004811, NCBIGene:606496, NCBIGene:56637, NCBITaxon:10090, UBERON:0000955, UBERON:4450000, CL:0010012), Alliance/MGI (MGI:3798964), OLS4 OBI (OBI:0003712, OBI:0002189); RTX-KG2 TRAPI v1.4 returned HTTP 404."
 }
