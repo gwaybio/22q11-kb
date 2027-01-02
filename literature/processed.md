@@ -963,3 +963,4 @@
 | de León Reyes 2026 | 41863797 | 7 | 2027-01-01 | pending_afeabcbd, pending_2181f23a, pending_7c14ebc2, pending_58ae0508, pending_ea6261b4, pending_016840a5, pending_b543d9b2 |
 | Wahidy 2026 | 41798565 | 3 | 2027-01-01 | 0a68c05e, 1ce84b51, 6ffc16b2 |
 | Gázquez-Gutiérrez 2026 | 41784265 | 16 | 2027-01-01 | 207653b5, e8c393cf, aa879fa5, 40ec2c4b, 167b44ab, babd3213, 3e233e4e, dfb570c0, 966a0482, 13e99252, b2eb53be, 039731fe, 6ee16377, 9b2e1f2c, bbb3c6b4, 27e4b70b |
+| Pimenta 2026 | 41751504 | 13 | 2027-01-01 | 658804ad, 08be9370, bef632c2, 459d1990, f1128e6e, 994fe875, 82bf50c8, 64744a2a, 3203c2f2, 4daeab8d, 7e8a1069, 46dba43f, bf539817 |
