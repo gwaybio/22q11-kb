@@ -8,7 +8,23 @@
   "source_date": "2023-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "UNII:5085ZFP6SJ",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0100096",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +54,9 @@
   "cell_type": "memory B cell",
   "tissue": "peripheral blood",
   "assay": "flow cytometry",
-  "notes": "n = 16 22q11.2DS adults vs n = 24 healthy donors (Figure 3C). S+ MBCs were also directly correlated with serum IgM concentration (R = 0.53; P = 0.0113)."
+  "notes": "n = 16 22q11.2DS adults vs n = 24 healthy donors (Figure 3C). S+ MBCs were also directly correlated with serum IgM concentration (R = 0.53; P = 0.0113). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and OLS4 (UNII:5085ZFP6SJ tozinameran/BNT162b2 [cross-ref CHEBI:758316, DRUGBANK:DB15696], MONDO, UBERON, CL, OBI); claim-only (semantic_triple: null, DESIGN.md A7).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000787",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0000916"
 }

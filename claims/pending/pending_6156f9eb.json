@@ -8,7 +8,18 @@
   "source_date": "2023-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0100096",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +47,7 @@
   "knowledge_level": "statistical_association",
   "source_quote": "Seven patients received anti–COVID-19 therapies (Table III), showing a shorter duration of infection in comparison with untreated patients (10 days [IQR 10–10] vs 14.5 days [IQR 10–28.5]; P = .0109).",
   "assay": "nasopharyngeal swab qRT-PCR",
-  "notes": "Small subgroup comparison (n = 7 treated with sotrovimab, Paxlovid, or molnupiravir vs untreated SARS-CoV-2-infected 22q11.2DS adults; Table III)."
+  "notes": "Small subgroup comparison (n = 7 treated with sotrovimab, Paxlovid, or molnupiravir vs untreated SARS-CoV-2-infected 22q11.2DS adults; Table III). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and OLS4 (MONDO, HP, UBERON, CL, OBI); claim-only (semantic_triple: null, DESIGN.md A7).",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0000911"
 }

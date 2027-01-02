@@ -8,7 +8,23 @@
   "source_date": "2023-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0100096",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,5 +51,6 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Compared with uninfected patients, those infected with SARS-CoV-2 had a more severe degree of intellectual disability (moderate/severe intellectual disability 62% vs 21%; P = .0020).",
-  "notes": "SARS-CoV-2-positive (n = 21) vs SARS-CoV-2-negative (n = 39) adults with 22q11.2DS (Table IV). Note: Table IV contains a typo printing '13 (620)' instead of '13 (62)'."
+  "notes": "SARS-CoV-2-positive (n = 21) vs SARS-CoV-2-negative (n = 39) adults with 22q11.2DS (Table IV). Note: Table IV contains a typo printing '13 (620)' instead of '13 (62)'. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and OLS4 (MONDO, HP, UBERON, CL, OBI); claim-only (semantic_triple: null, DESIGN.md A7).",
+  "organism_id": "NCBITaxon:9606"
 }
