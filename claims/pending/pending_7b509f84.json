@@ -12,36 +12,68 @@
   "status": "pending",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Basal ganglia calcification",
+    "object_id": "HP:0002135"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002135",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005414",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "basal ganglia",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0010011",
   "genotype": "22q11.2 deletion (hg38 chr22:18897001-21131000)",
   "genotype_id": null,
   "construct": null,
   "assay": "brain computed tomography",
-  "assay_id": null,
+  "assay_id": "OBI:0002986",
   "variant": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "7b509f84",
   "claim_type": "phenotype_association",
   "claim_text": "Brain computed tomography at age 59 years revealed bilateral basal ganglia calcifications in an adult female with 22q11.2 deletion syndrome, hypocalcemia, and treatment-resistant schizophrenia.",
   "source_quote": "Brain computed tomography performed at age 59 years showed bilateral basal ganglia calcifications (Figure 1B).",
-  "notes": "Single case report (n=1, 61-year-old female). Basal ganglia calcifications were documented on brain CT at age 59 (Figure 1B)."
+  "notes": "Single case report (n=1, 61-year-old female). Basal ganglia calcifications were documented on brain CT at age 59 (Figure 1B). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and OLS4 (MONDO:0018923 HAS_PHENOTYPE HP:0002135; context NCBITaxon:9606, UBERON:0010011, OBI:0002986)."
 }

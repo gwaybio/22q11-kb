@@ -14,12 +14,33 @@
   "knowledge_level": "observation",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4130",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005414",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002342",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -30,7 +51,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "whole-genome sequencing (WGS)",
-  "assay_id": null,
+  "assay_id": "OBI:0002117",
   "variant": {
     "text": "c.4652T>G",
     "reference_sequence": "NM_002373"
@@ -40,11 +61,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "1ddf7934",
   "claim_type": "genetic_association",
   "claim_text": "Whole-genome sequencing in a 61-year-old female with 22q11.2 deletion syndrome, moderate intellectual developmental disorder, and treatment-resistant schizophrenia identified a 3 Mb 22q11.2 deletion (hg38 chr22:18897001-21131000) co-occurring with a novel heterozygous nonsense variant in exon 4 of MAP1A (NM_002373: c.4652T>G, p.Leu1551*).",
   "source_quote": "As a result, a 22q11.2 deletion (hg38 chr22:18897001‐21131000) was detected (Figure 1C). Thus, the patient was diagnosed with 22q11.2DS. In addition, a novel heterozygous nonsense variant in exon 4 of MAP1A was detected [NM_002373: c.4652T>G, p.Leu1551*; hg38 chr15:g.43526125T>G] (Figure 1D,E).",
-  "notes": "Single case report (n=1). No other pathogenic variants, including short tandem repeats (STRs), were detected by WGS. Inheritance pattern of the MAP1A variant was unknown."
+  "notes": "Single case report (n=1). No other pathogenic variants, including short tandem repeats (STRs), were detected by WGS. Inheritance pattern of the MAP1A variant was unknown. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and OLS4 (MONDO:0018923, NCBIGene:4130, MONDO:0005414, HP:0002342, NCBITaxon:9606, OBI:0002117). Claim-only (semantic_triple: null) because this is a single-patient dual-hit co-occurrence observation across multiple conditions. VariantValidator declined normalization because paper provided unversioned RefSeq NM_002373."
 }
