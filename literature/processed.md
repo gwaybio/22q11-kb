@@ -1282,3 +1282,4 @@
 | Fischer 2020 | 33472199 | 5 | 2027-01-02 | f6897ae5, b165589c, 1c220fc0, 9a7232e5, 880aa963 |
 | Jesenak 2020 | 33437191 | 4 | 2027-01-02 | pending_53a83e4d, pending_1c8dfc60, pending_38cb98ac, pending_1a33fd23 |
 | Inoue 2021 | 33418503 | 0 | 2027-01-02 | 0 primary claims (Letter/Commentary on PMID:33341442; 7 secondary leads: 606b4231, 55f2fea9, f279cca1, 0c34d383, d51aa3a8, 093f08cd, 4100ef23) |
+| Çivilibal Tang 2020 | 33403146 | 3 | 2027-01-02 | 4ec78b9d, 421a17f7, 2ba177ce |
