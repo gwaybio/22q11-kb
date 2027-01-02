@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "d0d345c8",
+  "claim_id": "C18597",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Among patients with pulmonary atresia, ventricular septal defect, and major aortopulmonary collateral arteries, the presence of confluent central pulmonary arteries does not differ between those with monosomy 22q11 (80%, n=10) and those without monosomy 22q11 (91%, n=11).",
+  "claim_text": "Patients with pulmonary atresia, ventricular septal defect, and major aortopulmonary collateral arteries who have monosomy 22q11 more frequently exhibit arborisation anomalies of the pulmonary vascular bed than those without monosomy 22q11 (90% vs 27%).",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
@@ -12,15 +12,27 @@
   "source_year": 1998,
   "source_date": "1998-02-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of the pulmonary vasculature",
+    "object_id": "HP:0004930",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004930",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -31,11 +43,6 @@
     {
       "label": "Phenotype",
       "identifier": "HP:0031834",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0004414",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -56,7 +63,7 @@
   "assay": "selective angiography; fluorescent in situ hybridisation (FISH) with D22S75 probe (Oncor)",
   "assay_id": null,
   "variant": null,
-  "source_quote": "There was no difference with respect to the presence of confluent central pulmonary arteries between these patients (80%) and the remaining 11 patients (group II) without monosomy 22q11 (91%).",
+  "source_quote": "Patients of group I, however, more often had arborisation anomalies of the pulmonary vascular bed (90% in group I v 27% in group II).",
   "curation_history": [
     {
       "event": "extracted",
@@ -67,7 +74,12 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
-  "notes": "Full text unavailable, extracted from abstract. Negative comparative finding in retrospective cohort of 21 patients with PA/VSD/MAPCAs (group I: monosomy 22q11, n = 10, 80%; group II: no monosomy 22q11, n = 11, 91%). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer (khepri batch_ground), and EBI OLS4 (HPO/MONDO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7) as a null comparative finding (no difference in confluent central pulmonary arteries between subgroups). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008343 (pulmonary atresia with ventricular septal defect), HP:0031834 (Aortopulmonary collateral arteries), HP:0004414 (Abnormality of the pulmonary artery), NCBITaxon:9606 (Homo sapiens), UBERON:0002012 (pulmonary artery)."
+  "notes": "Full text unavailable, extracted from abstract. Retrospective cohort of 21 patients with PA/VSD/MAPCAs (group I: monosomy 22q11, n = 10, 90%; group II: no monosomy 22q11, n = 11, 27%). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer (khepri batch_ground), and EBI OLS4 (HPO/MONDO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0004930 (Abnormality of the pulmonary vasculature), MONDO:0008343 (pulmonary atresia with ventricular septal defect), HP:0031834 (Aortopulmonary collateral arteries), NCBITaxon:9606 (Homo sapiens), UBERON:0002012 (pulmonary artery)."
 }
