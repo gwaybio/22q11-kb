@@ -11,25 +11,49 @@
   "source_date": "2022-09-19",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Cognitive impairment",
+    "object_id": "HP:0100543",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "f703cfd8",
   "claim_text": "Non-psychotic adults with 22q11.2 deletion syndrome have significantly lower full-scale IQ (FSIQ) scores than age- and sex-matched healthy controls (Mann-Whitney U = 4.50, p < 0.001).",
   "source_quote": "However, as expected, patients with 22q11DS had significantly lower FSIQ-scores compared to healthy controls (U = 4.50, p < 0.001).",
   "assay": "Wechsler Adult Intelligence Scale, version 3 (WAIS-III) shortened version",
-  "notes": "Table 1: MRI 22q11DS N=17 (FSIQ mean 76.65, SD 12.32) vs MRI HC N=20 (FSIQ mean 120.21, SD 16.23, 1 missing); PET subgroup N=10 (mean 82.60, SD 12.23). Cohort recruited from Maastricht University 7T 1H-MRS study (PMID:32448020)."
+  "notes": "Table 1: MRI 22q11DS N=17 (FSIQ mean 76.65, SD 12.32) vs MRI HC N=20 (FSIQ mean 120.21, SD 16.23, 1 missing); PET subgroup N=10 (mean 82.60, SD 12.23). Cohort recruited from Maastricht University 7T 1H-MRS study (PMID:32448020). Grounded 2027-01-02 via SRI Name Resolver and SRI Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens)."
 }

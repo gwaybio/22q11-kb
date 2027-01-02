@@ -11,7 +11,33 @@
   "source_date": "2022-09-19",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002354",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P14416",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P35462",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,15 +48,22 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "737cf042",
   "claim_text": "In non-psychotic adults with 22q11.2 deletion syndrome, anterior cingulate cortex dopamine D2/3 receptor availability shows nominal correlations with visual memory, executive functioning, and composite cognitive score that remain unchanged after correcting for ACC volume, although none remain significant after Bonferroni correction.",
   "source_quote": "Furthermore, visual memory, executive functioning, and the composite score were significantly correlated with dopamine D2/3R availability in the ACC (although not significant after Bonferroni correction). The results remained the same after correcting for ACC volume (i.e., left, right, caudal, and rostral ACC volumes combined).",
   "tissue": "anterior cingulate cortex",
+  "tissue_id": "UBERON:0009835",
   "assay": "18F-fallypride positron emission tomography (PET) and Cambridge Neuropsychological Test Automated Battery (CANTAB)",
-  "notes": "N=10 non-psychotic adult 22q11DS patients. Table 4 reports inverse Spearman correlations with ACC 18F-fallypride BPND: visual memory (r = -0.72, p = 0.02), executive functioning (r = -0.74, p = 0.01), composite score (r = -0.78, p = 0.01); Bonferroni threshold p < 0.00555 (none survived correction)."
+  "notes": "N=10 non-psychotic adult 22q11DS patients. Table 4 reports inverse Spearman correlations with ACC 18F-fallypride BPND: visual memory (r = -0.72, p = 0.02), executive functioning (r = -0.74, p = 0.01), composite score (r = -0.78, p = 0.01); Bonferroni threshold p < 0.00555 (none survived correction). Grounded 2027-01-02 via SRI Name Resolver and SRI Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 (nominal correlations not surviving Bonferroni correction). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), HP:0002354 (Memory impairment), UniProtKB:P14416 (DRD2), UniProtKB:P35462 (DRD3), UBERON:0009835 (anterior cingulate cortex), NCBITaxon:9606 (Homo sapiens)."
 }
