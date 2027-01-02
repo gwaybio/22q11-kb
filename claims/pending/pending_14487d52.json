@@ -10,23 +10,51 @@
   "source_date": "2025-11-29",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "UNII:NQX9KB6PCL",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000824",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Somatotropin",
+    "subject_id": "UNII:NQX9KB6PCL",
+    "predicate": "TREATS",
+    "object": "Growth hormone deficiency",
+    "object_id": "HP:0000824",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +71,5 @@
   "claim_type": "drug_response",
   "assay": "clinical height and IGF monitoring during somatotropin therapy",
   "source_quote": "Patient discontinued somatotropin therapy following the achievement of a functional adult height and a normal IGF.",
-  "notes": "Case 2 (n = 1): diagnosed at age 12 with severe hGH deficiency (arginine/L-DOPA stimulation peak hGH 0.51 ng/mL, IGF-1 139 ng/mL [ref 168-576]) and early puberty; treated with somatotropin 2.4 mg daily then 2.6 mg daily alongside carotenall 2500 IU daily and a Mediterranean-style diet, then discontinued after achieving functional adult height and normal IGF."
+  "notes": "Case 2 (n = 1): diagnosed at age 12 with severe hGH deficiency (arginine/L-DOPA stimulation peak hGH 0.51 ng/mL, IGF-1 139 ng/mL [ref 168-576]) and early puberty; treated with somatotropin 2.4 mg daily then 2.6 mg daily alongside carotenall 2500 IU daily and a Mediterranean-style diet, then discontinued after achieving functional adult height and normal IGF. Grounding (2027-01-01): SRI Name Resolver/Node Normalizer + EBI OLS4 HPO (UNII:NQX9KB6PCL, HP:0000824, MONDO:0018923, NCBITaxon:9606); RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }
