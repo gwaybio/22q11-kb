@@ -14,7 +14,23 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001561",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -23,10 +39,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "claim_type": "clinical_outcome",
   "claim_text": "Neonates with de novo 22q11.2 deletion syndrome conceived via assisted reproductive technology had significantly higher neonatal ICU admission rates than spontaneously conceived neonates (70.0% vs. 25.9%, p < 0.001; adjusted OR = 6.74 controlling for polyhydramnios, multiple gestation, and congenital heart disease).",
   "source_quote": "Patients conceived via ART were more likely to be admitted to the intensive care unit (ICU) during the neonatal period than the SC group (adjusted odds ratio = 6.74), even when controlling for polyhydramnios, singleton vs. multiple gestation, and CHD. Of the ART-conceived patients, 70.0% were admitted to the ICU compared to 25.9% of the SC sub-cohort (p-value = <0.001) (Table 7).",
-  "notes": "Note: Abstract reports aOR = 6.3 whereas Results text and Discussion report aOR = 6.74. Multivariate logistic regression controlled for polyhydramnios, singleton vs. multiple gestation, and CHD."
+  "notes": "Note: Abstract reports aOR = 6.3 whereas Results text and Discussion report aOR = 6.74. Multivariate logistic regression controlled for polyhydramnios, singleton vs. multiple gestation, and CHD. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer (MONDO:0018923, HP:0001561 [normalizes to MONDO:0004585], MONDO:0005453, NCBITaxon:9606); claim-only (measured clinical outcome comparing ART vs SC subgroups; RTX-KG2 N/A)."
 }

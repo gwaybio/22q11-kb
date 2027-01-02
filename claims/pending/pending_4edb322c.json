@@ -14,7 +14,23 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001561",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -23,10 +39,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "claim_type": "clinical_outcome",
   "claim_text": "In de novo 22q11.2 deletion syndrome, offspring conceived via assisted reproductive technology had a lower unadjusted mean gestational age than spontaneously conceived offspring (35.8 vs. 38.1 weeks; p = 0.00137), but gestational term did not differ significantly after controlling for polyhydramnios, multiple gestation, and congenital heart disease (p = 0.83018).",
   "source_quote": "Offspring conceived through ART and SC had a mean gestational age of 35.8 weeks and 38.1 weeks, respectively (p-value = 0.00137). Multiple gestation pregnancies were more likely to be delivered preterm (<37 weeks) than singleton pregnancies. However, when controlling for the presence of polyhydramnios, singleton vs. multiple gestation, and presence of CHD, there was no significant difference between the gestational term of the ART and SC groups (p-value = 0.83018) (Table 5).",
-  "notes": "Mean gestational age was recorded for n=495 individuals in the CHOP de novo 22q11.2DS cohort."
+  "notes": "Mean gestational age was recorded for n=495 individuals in the CHOP de novo 22q11.2DS cohort. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer (MONDO:0018923, HP:0001561 [normalizes to MONDO:0004585], MONDO:0005453, NCBITaxon:9606); claim-only (measured clinical outcome / null adjusted subgroup comparison; RTX-KG2 N/A)."
 }

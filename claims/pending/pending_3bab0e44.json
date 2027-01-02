@@ -14,7 +14,18 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001561",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -23,10 +34,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +59,5 @@
   "claim_type": "clinical_outcome",
   "claim_text": "In de novo 22q11.2 deletion syndrome, assisted reproductive technology offspring had a lower unadjusted mean birth weight than spontaneously conceived offspring (5.24 lbs vs. 6.55 lbs), but birth weight did not differ significantly after adjusting for polyhydramnios, gestational term, and singleton versus multiple gestation (p = 0.1809).",
   "source_quote": "Mean ART birth weight was lower than in SC individuals, with mean weights of 5.24 lbs and 6.55 lbs, respectively. The mean birth weight of offspring conceived through ART was not significantly different than the mean birth weight for the SC group when adjusting for the presence of polyhydramnios, gestational term, and singleton vs. multiple gestation (p-value = 0.1809) (Table 6).",
-  "notes": "Birth weight was recorded for n=501 individuals in the CHOP de novo 22q11.2DS cohort; multivariate linear regression adjusted for polyhydramnios, gestational term, and singleton vs. multiple gestation."
+  "notes": "Birth weight was recorded for n=501 individuals in the CHOP de novo 22q11.2DS cohort; multivariate linear regression adjusted for polyhydramnios, gestational term, and singleton vs. multiple gestation. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer (MONDO:0018923, HP:0001561 [normalizes to MONDO:0004585], NCBITaxon:9606); claim-only (measured clinical outcome / null adjusted subgroup comparison; RTX-KG2 N/A)."
 }

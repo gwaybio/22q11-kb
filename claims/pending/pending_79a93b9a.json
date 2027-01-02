@@ -14,7 +14,13 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -23,10 +29,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +54,5 @@
   "claim_type": "clinical_outcome",
   "claim_text": "Among neonates with de novo 22q11.2 deletion syndrome admitted to the ICU, length of stay did not differ statistically between assisted reproductive technology and spontaneously conceived groups (mean 6.64 vs. 4.30 weeks; p = 0.250).",
   "source_quote": "ICU admission length did not differ statistically between the ART and SC groups (p-value = 0.250). The mean lengths of stay for the ART and SC groups were 6.64 weeks and 4.30 weeks, respectively.",
-  "notes": "2-sample t-test comparing neonatal ICU length of stay between ART and SC sub-cohorts in the CHOP de novo 22q11.2DS cohort."
+  "notes": "2-sample t-test comparing neonatal ICU length of stay between ART and SC sub-cohorts in the CHOP de novo 22q11.2DS cohort. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer (MONDO:0018923, NCBITaxon:9606); claim-only (null clinical outcome comparison; RTX-KG2 N/A)."
 }
