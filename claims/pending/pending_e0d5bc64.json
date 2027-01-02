@@ -8,7 +8,23 @@
   "source_date": "2017-04-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004811",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,29 +35,34 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "layer 2/3 cortical neuron",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0010012",
   "tissue": "layer 2/3 of primary visual cortex (V1)",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002436",
   "genotype": "Df(16)A+/-",
-  "genotype_id": null,
+  "genotype_id": "MGI:3798964",
   "construct": null,
   "assay": "in vivo two-photon calcium imaging (GCaMP6s) during full-field drifting grating visual stimulation",
-  "assay_id": null,
+  "assay_id": "OBI:0003855",
   "variant": null,
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "pending_id": "e0d5bc64",
   "claim_text": "Visually responsive layer 2/3 primary visual cortex neurons in Df(16)A+/- mice (n=7 mice, 336 cells) do not differ significantly from wild-type littermates (n=7 mice, 246 cells) in orientation selectivity index (F(1,580)=0.96, p=0.32) or visual grating stimulus response curves (F(1,580)=0.94, p=0.33).",
-  "source_quote": "Interestingly, neurons from Df(16)A+/− mice did not differ from neurons from littermate controls on OSIs (nDf(16)A+/−=7-mice, 336 cells; n WT=7-mice, 246 cells; F(1,580)=0.96, p=.32; Figure 6E) and exhibited equivalent stimulus response curves which did not differ (Figure 6F; Fgrp(1,580)=0.94, p=0.33; FgrpBYorientation(11,580)=0.66, p=.77).",
-  "notes": "Negative result; contrasts with chronic ketamine mice which showed decreased OSI and disinhibited stimulus response curves (Figure 6E-F)."
+  "source_quote": "Interestingly, neurons from Df(16)A+/\u2212 mice did not differ from neurons from littermate controls on OSIs (nDf(16)A+/\u2212=7-mice, 336 cells; n WT=7-mice, 246 cells; F(1,580)=0.96, p=.32; Figure 6E) and exhibited equivalent stimulus response curves which did not differ (Figure 6F; Fgrp(1,580)=0.94, p=0.33; FgrpBYorientation(11,580)=0.66, p=.77).",
+  "notes": "Negative result; contrasts with chronic ketamine mice which showed decreased OSI and disinhibited stimulus response curves (Figure 6E-F). Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer and OLS/MGI (khepri lookup-ids; MGI:3798964 Del(16Dgcr2-Hira)3Aam = Df(16)A+/-); RTX-KG2 check unavailable (literature.rtx_kg2 absent). semantic_triple left null: claim-only (null statistical finding for orientation selectivity index and stimulus response curves)."
 }

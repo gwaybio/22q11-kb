@@ -8,40 +8,68 @@
   "source_date": "2017-04-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004811",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal neuron physiology",
+    "object_id": "MP:0004811",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "layer 2/3 cortical neuron",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0010012",
   "tissue": "layer 2/3 of primary visual cortex (V1)",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002436",
   "genotype": "Df(16)A+/-",
-  "genotype_id": null,
+  "genotype_id": "MGI:3798964",
   "construct": null,
   "assay": "in vivo two-photon calcium imaging (GCaMP6s) with PCA and k-means clustering gap-test analysis",
-  "assay_id": null,
+  "assay_id": "OBI:0003855",
   "variant": null,
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "pending_id": "8dc6927c",
   "claim_text": "In k-means clustering of spontaneous layer 2/3 primary visual cortex ensemble activations during awake rest, Df(16)A+/- mice (n=7) show higher within-cluster distances and significantly smaller reductions in within-cluster distance as cluster number increases compared to wild-type littermates (n=7; F(1,12)=4.40, p<0.05), indicating less distinct ensemble states.",
-  "source_quote": "In general, KET and Df(16)A+/− mice showed higher within cluster distances (Figure 4 I–K) and significantly smaller reductions of within cluster distances with the inclusion of additional clusters in the models (Figure 3L–N; Fket(1,10)=5.33, p<.05; Fdf(16)A+/− (1,12)=4.40, p<.05).",
-  "notes": "Adult male Df(16)A+/- (n=7) vs WT (n=7); k-means clustering (k=2 to 15, compared across k=2 to 5) in VARIMAX-rotated 3-component PCA space (Figure 4I-N; note paper text references Figure 3L-N in parentheses for the Figure 4L-N panel)."
+  "source_quote": "In general, KET and Df(16)A+/\u2212 mice showed higher within cluster distances (Figure 4 I\u2013K) and significantly smaller reductions of within cluster distances with the inclusion of additional clusters in the models (Figure 3L\u2013N; Fket(1,10)=5.33, p<.05; Fdf(16)A+/\u2212 (1,12)=4.40, p<.05).",
+  "notes": "Adult male Df(16)A+/- (n=7) vs WT (n=7); k-means clustering (k=2 to 15, compared across k=2 to 5) in VARIMAX-rotated 3-component PCA space (Figure 4I-N; note paper text references Figure 3L-N in parentheses for the Figure 4L-N panel). Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer and OLS/MGI (khepri lookup-ids; MGI:3798964 Del(16Dgcr2-Hira)3Aam = Df(16)A+/-); RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

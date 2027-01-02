@@ -8,40 +8,68 @@
   "source_date": "2017-04-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004811",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal neuron physiology",
+    "object_id": "MP:0004811",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "layer 2/3 cortical neuron",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0010012",
   "tissue": "layer 2/3 of primary visual cortex (V1)",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002436",
   "genotype": "Df(16)A+/-",
-  "genotype_id": null,
+  "genotype_id": "MGI:3798964",
   "construct": null,
   "assay": "in vivo two-photon calcium imaging (GCaMP6s) during awake rest with pairwise coactivity similarity analysis",
-  "assay_id": null,
+  "assay_id": "OBI:0003855",
   "variant": null,
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "pending_id": "1043fcfa",
   "claim_text": "During awake rest in layer 2/3 of primary visual cortex, Df(16)A+/- mice exhibit significantly increased mean pairwise neuronal coactivity similarity across all cell pairs (F(1,44210)=76.0, p<0.001) without a significant change in the mouse-level proportion of significantly correlated cell pairs above the 99th percentile shuffle threshold (F(1,10)=0.85, p=0.37) compared to wild-type littermates.",
-  "source_quote": "However, these differences were not significant: using a frame shuffling procedure (which maintained the activity level and pattern of each individual neuron), we determined that the proportion of “significantly” similar or putatively functionally correlated cell pairs (actual similarity greater than 99% of shuffled values) for each mouse/circuit were neither increased nor decreased after SAL or KET (Finteraction(1,10)=1.92, p=.20), or in Df(16)A+/− (F (1,10)=0.85, p=.37), even though average cell-cell similarity values were increased in both models (Finteraction(1,132762)=284, p<.0001; FKET(1,65954)=446.4, p<.001; FSAL(1,66812)=1.90, p=.16; Fd(f16)A+/− (1,44210)=76.0, p<.001, Figure 2F,J,M).",
-  "notes": "Adult male Df(16)A+/- (n=7 mice, 336 cells) vs WT (n=7 mice, 408 cells). Mean pairwise similarity increased across cell pairs while the fraction of significantly correlated cell pairs (>99th percentile of 10,000 frame shuffles) was unchanged."
+  "source_quote": "However, these differences were not significant: using a frame shuffling procedure (which maintained the activity level and pattern of each individual neuron), we determined that the proportion of \u201csignificantly\u201d similar or putatively functionally correlated cell pairs (actual similarity greater than 99% of shuffled values) for each mouse/circuit were neither increased nor decreased after SAL or KET (Finteraction(1,10)=1.92, p=.20), or in Df(16)A+/\u2212 (F (1,10)=0.85, p=.37), even though average cell-cell similarity values were increased in both models (Finteraction(1,132762)=284, p<.0001; FKET(1,65954)=446.4, p<.001; FSAL(1,66812)=1.90, p=.16; Fd(f16)A+/\u2212 (1,44210)=76.0, p<.001, Figure 2F,J,M).",
+  "notes": "Adult male Df(16)A+/- (n=7 mice, 336 cells) vs WT (n=7 mice, 408 cells). Mean pairwise similarity increased across cell pairs while the fraction of significantly correlated cell pairs (>99th percentile of 10,000 frame shuffles) was unchanged. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer and OLS/MGI (khepri lookup-ids; MGI:3798964 Del(16Dgcr2-Hira)3Aam = Df(16)A+/-); RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
