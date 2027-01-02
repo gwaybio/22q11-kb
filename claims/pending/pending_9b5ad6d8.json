@@ -12,8 +12,14 @@
   "source_year": 2006,
   "source_date": "2006-04-01",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Correlation matrix values from Table 2: CD56 vs CD8 CC=0.471 (P=0.0012), CD56 vs alphabetaT CC=0.566 (P<0.0001) in patients; n.s. in controls.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Correlation matrix values from Table 2: CD56 vs CD8 CC=0.471 (P=0.0012), CD56 vs alphabetaT CC=0.566 (P<0.0001) in patients; n.s. in controls. Claim-only (inter-subset cell count correlation). Grounded 2027-01-02 via SRI Name Resolver / Node Normalizer + OLS4 (MONDO/HP/CL/UBERON/OBI).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,6 +32,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +44,9 @@
   "organism": "human",
   "tissue": "peripheral blood",
   "cell_type": "T cell",
-  "assay": "flow cytometry"
+  "assay": "flow cytometry",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178",
+  "cell_type_id": "CL:0000084",
+  "assay_id": "OBI:0000916"
 }
