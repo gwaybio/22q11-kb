@@ -925,3 +925,4 @@
 | Mizutani 2026 | 42600032 | 12 | 2027-01-01 | d49a1c0a, 1356aa7b, 503feaac, fc278947, 72eba588, 1a835ef4, 5acf960a, a9566ae5, 69cd8ba5, 814cc69f, b95c4ee3, 8260e840 |
 | Andrés 2026 | 42427120 | 7 | 2027-01-01 | a807395d, 9fd7548a, 4ff2e835, 76dab408, 0058dbaa, 5ee1684e, f7e7dc72 |
 | Grzywna-Rozenek 2026 | 42420940 | 7 | 2027-01-01 | dca68dbf, 8f2c4c1f, 9cdc994c, b9391f58, 70b6807e, f8e7ada4, 269466b2 |
+| Kanehara 2026 | 42367578 | 0 | 2027-01-01 | out of scope (0 claims) |
