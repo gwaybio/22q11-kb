@@ -12,12 +12,40 @@
   "source_year": 2025,
   "source_date": "2025-09-28",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Single case report of a 12-year-old male with FISH-confirmed 22q11.2 deletion. Note minor internal discrepancy in serum calcium at admission (6.8 mg/dL in text vs 6.5 mg/dL in Table 1).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005184",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Single case report of a 12-year-old male with FISH-confirmed 22q11.2 deletion. Note minor internal discrepancy in serum calcium at admission (6.8 mg/dL in text vs 6.5 mg/dL in Table 1). [Grounder 2027-01-01: Grounded via SRI Name Resolver + Node Normalizer + EBI OLS4 (MONDO:0018923 22q11.2 deletion syndrome, HP:0005184 Prolonged QTc interval, HP:0000829 Hypoparathyroidism, HP:0002901 Hypocalcemia, NCBITaxon:9606, UBERON:0000948 heart). RTX-KG2 TRAPI endpoint returned HTTP 404.]",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Prolonged QTc interval",
+    "object_id": "HP:0005184",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "source_quote": "ECG was normal except for a prolonged QTc interval (0.524 seconds) (Figure 2). Blood tests showed hypocalcemia (6.8 mg/dL) and low intact parathyroid hormone (PTH) (14 pg/mL), as well as low urinary calcium to creatinine ratio (0.0005 mg/mg) and normal levels of 25-OH Vitamin D and serum magnesium, leading to the diagnosis of tetany secondary to hypoparathyroidism (Table 1).",
   "bel_notation": null,
@@ -26,18 +54,23 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "heart",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000948",
   "genotype": null,
   "genotype_id": null,
   "construct": null,

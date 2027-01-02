@@ -12,12 +12,30 @@
   "source_year": 2025,
   "source_date": "2025-09-28",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Single case report of a 12-year-old male with FISH-confirmed 22q11.2 deletion (absent TUPLE1 red signal); MRI further characterized the anomaly as a right circumflex aorta with mirror-image branching (left brachiocephalic artery arising first, followed by right common carotid and right subclavian arteries) and a proximal descending aortic bulge.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012020",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Single case report of a 12-year-old male with FISH-confirmed 22q11.2 deletion (absent TUPLE1 red signal); MRI further characterized the anomaly as a right circumflex aorta with mirror-image branching (left brachiocephalic artery arising first, followed by right common carotid and right subclavian arteries) and a proximal descending aortic bulge. [Grounder 2027-01-01: Grounded via SRI Name Resolver + Node Normalizer + EBI OLS4 (MONDO:0018923 22q11.2 deletion syndrome, HP:0012020 Right aortic arch, NCBITaxon:9606, UBERON:0001508 arch of aorta). RTX-KG2 TRAPI endpoint returned HTTP 404.]",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Right aortic arch",
+    "object_id": "HP:0012020",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "source_quote": "Despite a normal echocardiogram, a chest X-ray revealed deviation of the right tracheal wall, prompting MRI evaluation that identified a right aortic arch. This report highlights the diverse phenotypic spectrum of 22q11.2DS, demonstrating that significant vascular anomalies originating from the fourth branchial arch, such as right aortic arch, can occur even in the absence of classic intracardiac malformations.",
   "bel_notation": null,
@@ -26,18 +44,23 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "aortic arch",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001508",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
