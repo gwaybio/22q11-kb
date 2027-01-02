@@ -723,3 +723,4 @@
 | Schizophrenia Working Group of the PGC 2014 | 25056061 | 0 | 2027-01-01 | out of scope (0 claims) |
 | Singh 2017 | 28650482 | 0 | 2027-01-01 | out of scope (0 claims) |
 | Falcone 2010 | 20559426 | 0 | 2027-01-01 | out of scope (0 claims) |
+| Genovese 2016 | 27694994 | 0 | 2027-01-01 | out of scope (0 claims) |
