@@ -8,14 +8,52 @@
   "source_date": "2026-11-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "UMLS:C0071599",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0051881",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007005",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0000423",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "same_lab:Stewart_Anderson",
     "shared_cohort:Pasca_22qDS_iPSC_lines"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Polylactic Acid-Polyglycolic Acid Copolymer",
+    "subject_id": "UMLS:C0071599",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -23,6 +61,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
@@ -33,7 +76,10 @@
   "evidence_strength": 2,
   "evidence_type": "ECO:0000178",
   "knowledge_level": "observation",
-  "source_quote": "Three days of AcNP treatment normalized the mitochondrial polarization of 22qDS +Sz iNeurons (Figure S3A-C), although these 22qDS +Sz neurons retained a higher proportion of hypopolarized mitochondria relative to treated −Sz cells (Figure 5G-H). Using mtMkGO to assess mitochondrial genesis and turnover, we also observed a reduction in the aged mitochondrial population in AcNP-treated +Sz iNeurons (Figure 5H,I).",
+  "source_quote": "Three days of AcNP treatment normalized the mitochondrial polarization of 22qDS +Sz iNeurons (Figure S3A-C), although these 22qDS +Sz neurons retained a higher proportion of hypopolarized mitochondria relative to treated \u2212Sz cells (Figure 5G-H). Using mtMkGO to assess mitochondrial genesis and turnover, we also observed a reduction in the aged mitochondrial population in AcNP-treated +Sz iNeurons (Figure 5H,I).",
   "assay": "live-cell fluorescence imaging (TMRE / MitoTracker Green and mtMkGO)",
-  "notes": "bioRxiv preprint (2026-11-16); 3-day washout (6 days total) further reduced the relative population of depolarized mitochondria (Figure 5G-H, S3A-C). Note: Abstract also mentions increased expression of mitochondrial biogenesis-related transcription factors after AcNP treatment, but that experiment is not detailed in the Results text."
+  "notes": "bioRxiv preprint (2026-11-16); 3-day washout (6 days total) further reduced the relative population of depolarized mitochondria (Figure 5G-H, S3A-C). Note: Abstract also mentions increased expression of mitochondrial biogenesis-related transcription factors after AcNP treatment, but that experiment is not detailed in the Results text. Preclinical in vitro rescue of 22qDS +Sz neuronal mitochondrial polarization and turnover mapped to BENEFICIAL_IN_MODELS_OF (UMLS:C0071599 [cross-ref MESH:D000077182] -> MONDO:0018923; schizophrenia MONDO:0005090 also linked). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and EBI OLS4 (CL/OBI); RTX-KG2 v1.4 TRAPI endpoint unavailable.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000679",
+  "assay_id": "OBI:0003855"
 }

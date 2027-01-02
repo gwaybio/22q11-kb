@@ -8,14 +8,42 @@
   "source_date": "2026-11-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "UMLS:C0071599",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0000423",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "same_lab:Stewart_Anderson",
     "shared_cohort:Pasca_22qDS_iPSC_lines"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Polylactic Acid-Polyglycolic Acid Copolymer",
+    "subject_id": "UMLS:C0071599",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -23,6 +51,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
@@ -35,5 +68,8 @@
   "knowledge_level": "statistical_association",
   "source_quote": "In line with these effects, AcNP-treated +Sz iNeurons displayed a modest but significant decrease in mitophagy signal compared with untreated +Sz cells (Figure 5E,F), suggesting that improved lysosomal acidification is accelerating the previously slowed clearance of damaged mitochondria.",
   "assay": "live-cell fluorescence imaging (Dojindo Mitophagy Detection Kit / Mtphagy dye)",
-  "notes": "bioRxiv preprint (2026-11-16); Figure 5E-F."
+  "notes": "bioRxiv preprint (2026-11-16); Figure 5E-F. Preclinical in vitro rescue of 22qDS +Sz neuronal mitophagy clearance mapped to BENEFICIAL_IN_MODELS_OF (UMLS:C0071599 [cross-ref MESH:D000077182] -> MONDO:0018923; schizophrenia MONDO:0005090 also linked). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and EBI OLS4 (CL/OBI); RTX-KG2 v1.4 TRAPI endpoint unavailable.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000679",
+  "assay_id": "OBI:0003855"
 }

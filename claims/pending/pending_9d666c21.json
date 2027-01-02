@@ -8,14 +8,47 @@
   "source_date": "2026-11-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "UMLS:C0071599",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007042",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006508",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "same_lab:Stewart_Anderson",
     "shared_cohort:Pasca_22qDS_iPSC_lines"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Polylactic Acid-Polyglycolic Acid Copolymer",
+    "subject_id": "UMLS:C0071599",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -23,6 +56,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
@@ -33,7 +71,10 @@
   "evidence_strength": 2,
   "evidence_type": "ECO:0000178",
   "knowledge_level": "observation",
-  "source_quote": "dd30 iNeurons were treated with AcNPs for 72 hours. AcNP treatment decreased lysosomal pH in 22qDS +Sz iNeurons to levels comparable with the 22qDS −Sz group (Figure 5B), and restored lysosomal degradative function as assessed by the DQ-BSA assay (Figure 5C,D).",
+  "source_quote": "dd30 iNeurons were treated with AcNPs for 72 hours. AcNP treatment decreased lysosomal pH in 22qDS +Sz iNeurons to levels comparable with the 22qDS \u2212Sz group (Figure 5B), and restored lysosomal degradative function as assessed by the DQ-BSA assay (Figure 5C,D).",
   "assay": "live-cell lysosomal pH imaging (hLAMP1-RpHluorin2) and DQ-Red BSA assay",
-  "notes": "bioRxiv preprint (2026-11-16); 100 nm Degradex PLGA nanoparticles (1 mg/mL for 72 h); Figure 5A-D."
+  "notes": "bioRxiv preprint (2026-11-16); 100 nm Degradex PLGA nanoparticles (1 mg/mL for 72 h); Figure 5A-D. Preclinical in vitro rescue of 22qDS +Sz neuronal lysosomal pH and degradative function mapped to BENEFICIAL_IN_MODELS_OF (UMLS:C0071599 [cross-ref MESH:D000077182] -> MONDO:0018923; schizophrenia MONDO:0005090 also linked). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and EBI OLS4 (CL/OBI); RTX-KG2 v1.4 TRAPI endpoint unavailable.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000679",
+  "assay_id": "OBI:0003855"
 }

@@ -8,7 +8,23 @@
   "source_date": "2026-11-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006508",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -23,6 +39,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
@@ -36,5 +57,8 @@
   "source_quote": "We then employed the DQ-BSA assay in which red fluorescence emitted by particles bound to BSA becomes de-quenched by hydrolysis within the lysosome. The number of DQ-BSA particles is significantly reduced in the 22qDS +Sz iNeurons (Figure 3D,E).",
   "construct": "CamKII-GFP",
   "assay": "DQ-Red BSA lysosomal proteolysis fluorescence assay",
-  "notes": "bioRxiv preprint (2026-11-16); trend toward increased DQ-BSA puncta size in 22qDS +Sz (Figure 3F); Figure 3D-E."
+  "notes": "bioRxiv preprint (2026-11-16); trend toward increased DQ-BSA puncta size in 22qDS +Sz (Figure 3F); Figure 3D-E. Claim-only (DESIGN.md A7: quantitative lysosomal proteolytic activity comparison across disease subgroups). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and EBI OLS4 (CL/OBI); RTX-KG2 v1.4 TRAPI endpoint unavailable.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000679",
+  "assay_id": "OBI:0003855"
 }

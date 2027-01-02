@@ -8,7 +8,23 @@
   "source_date": "2026-11-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0051881",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -23,6 +39,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
@@ -33,8 +54,11 @@
   "evidence_strength": 2,
   "evidence_type": "ECO:0000178",
   "knowledge_level": "statistical_association",
-  "source_quote": "Remarkably, the TMRE signal was significantly elevated in the 22qDS −Sz iNeurons relative to the controls, consistent with greater hyperpolarization.",
+  "source_quote": "Remarkably, the TMRE signal was significantly elevated in the 22qDS \u2212Sz iNeurons relative to the controls, consistent with greater hyperpolarization.",
   "construct": "CamKII-Electra2",
   "assay": "live-cell fluorescence imaging (TMRE / MitoTracker Green mitochondrial membrane potential)",
-  "notes": "bioRxiv preprint (2026-11-16); Figure 1A-1D, S1A-B."
+  "notes": "bioRxiv preprint (2026-11-16); Figure 1A-1D, S1A-B. Claim-only (DESIGN.md A7: quantitative mitochondrial membrane potential comparison across disease subgroups). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and EBI OLS4 (CL/OBI); RTX-KG2 v1.4 TRAPI endpoint unavailable.",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000679",
+  "assay_id": "OBI:0003855"
 }
