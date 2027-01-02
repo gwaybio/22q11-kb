@@ -8,7 +8,18 @@
   "source_year": 2022,
   "source_date": "2022-01-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,11 +33,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +61,5 @@
   "assay": "longitudinal standardized intelligence testing (WPPSI, SON-R, WISC)",
   "claim_text": "In a longitudinal subgroup of 11 patients with proximal 22q11.2 duplication assessed at median ages 5.2 and 8.8 years, 64% (7/11) showed a relatively stable full-scale IQ trajectory whereas 36% (4/11) showed a growing-into-deficit trajectory (>10 IQ point decline).",
   "source_quote": "The first IQ assessment took place at a median age of 5.2 years (range 3.8–9 years), whereas the second assessment was conducted at a median age of 8.8 years (range 5.10–16.4 years). FSIQ data (n = 11) in Figure 2 illustrate that almost two-third of patients (64%, 7/11) have a relative stable cognitive trajectory, while approximately one-third of patients (36%, 4/11) show a growing into deficit trajectory, displayed by the gap of more than 10 IQ points between the two time points.",
-  "notes": "Small longitudinal subgroup (n = 11) from retrospective chart review of 28 patients with proximal 22q11.2 duplication (UZ Leuven); evidence_strength 2 due to small sample size and non-standardized retrospective follow-up."
+  "notes": "Small longitudinal subgroup (n = 11) from retrospective chart review of 28 patients with proximal 22q11.2 duplication (UZ Leuven); evidence_strength 2 due to small sample size and non-standardized retrospective follow-up. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO): MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), HP:0001249 (Intellectual disability), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null) per DESIGN.md A7: longitudinal cognitive/IQ trajectory outcome. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }

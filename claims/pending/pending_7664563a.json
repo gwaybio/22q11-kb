@@ -8,7 +8,38 @@
   "source_year": 2022,
   "source_date": "2022-01-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001508",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000174",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004322",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001252",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,11 +53,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +81,5 @@
   "assay": "Fisher's exact test with Bonferroni correction",
   "claim_text": "In patients with proximal 22q11.2 duplication, de novo duplications (n = 8) showed nominal or non-significant trends toward higher rates of failure to thrive (p = 0.013), palatal defects (p = 0.129), short stature (p = 0.245), hypotonia (p = 0.305), and congenital heart defects (p = 0.332) compared with familial duplications (n = 13), with no differences surviving Bonferroni correction (alpha = 0.0018).",
   "source_quote": "More patients with de novo duplications demonstrate congenital heart defects (p = 0.332), failure to thrive (p = 0.013), short stature (p = 0.245), palatal defects (p = 0.129), and hypotonia (p = 0.305) compared to patients with familial duplications.",
-  "notes": "Retrospective chart review of 28 patients with proximal 22q11.2 duplication (UZ Leuven); Bonferroni-corrected significance threshold was 0.05/28 = 0.0018 (none reached significance). Cramer's V for failure to thrive was 0.645 (large effect size). Evidence strength 2 due to small subgroup sizes (n = 8 de novo vs n = 13 familial)."
+  "notes": "Retrospective chart review of 28 patients with proximal 22q11.2 duplication (UZ Leuven); Bonferroni-corrected significance threshold was 0.05/28 = 0.0018 (none reached significance). Cramer's V for failure to thrive was 0.645 (large effect size). Evidence strength 2 due to small subgroup sizes (n = 8 de novo vs n = 13 familial). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO): MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), HP:0001508 (Failure to thrive), HP:0000174 (Abnormal palate morphology), HP:0004322 (Short stature), HP:0001252 (Hypotonia), HP:0001627 (Abnormal heart morphology), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null) per DESIGN.md A7: null/non-significant subgroup statistical comparison (de novo vs familial duplications, none surviving Bonferroni correction). RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }

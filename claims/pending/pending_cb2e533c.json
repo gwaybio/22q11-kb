@@ -8,13 +8,46 @@
   "source_year": 2022,
   "source_date": "2022-01-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000707",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001252",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005027",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001250",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Subgroup of 10/28 patients previously published in Van Campenhout et al. 2012 (PMID:22876571)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "chromosome 22q11.2 microduplication syndrome",
+    "subject_id": "MONDO:0012020",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of the nervous system",
+    "object_id": "HP:0000707",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "bel_notation": null,
   "curation_history": [
@@ -22,11 +55,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +83,5 @@
   "assay": "retrospective medical chart review",
   "claim_text": "Neurological abnormalities occurred in 39% (10/26) of assessed patients with proximal 22q11.2 duplication, including muscular hypotonia in 27% (7/26) and epilepsy in 12% (3/26).",
   "source_quote": "Neurological abnormalities are noted in 39% (10/26) including muscular hypotonia in 27% (7/26) and epilepsy in 12% (3/26).",
-  "notes": "Retrospective chart review of 28 patients with proximal 22q11.2 duplication (UZ Leuven); neurological data available for 26 patients."
+  "notes": "Retrospective chart review of 28 patients with proximal 22q11.2 duplication (UZ Leuven); neurological data available for 26 patients. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO): MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), HP:0000707 (Abnormality of the nervous system), HP:0001252 (Hypotonia), MONDO:0005027 (epilepsy), HP:0001250 (Seizure), NCBITaxon:9606 (Homo sapiens). RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }
