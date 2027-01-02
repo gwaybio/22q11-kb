@@ -1139,3 +1139,4 @@
 | Kolar 2023 | 37379469 | 0 | 2027-01-02 | 0 primary claims (review; 7 secondary leads: 0bb2f337, 11bb2647, 0b9d9bc3, fba20570, 535e057f, ce2cf792, aafde8b5) |
 | Jayaprakasan 2023 | 37213949 | 6 | 2027-01-02 | 84ebf646, 2688170d, f8e8c91e, 460d5f96, c06b440b, 7cc2a5bc |
 | Bradt 2023 | 37147537 | 3 | 2027-01-02 | df8eb47e, 46aa9424, ef28ee57 |
+| Delavari 2023 | 37142582 | 9 | 2027-01-02 | bc7bf84a, d3f21f32, ab3a158d, 0819450a, 7e76ed25, 0d9583e1, 1e871a7b, efd1e267, 81928ff2 |
