@@ -7,7 +7,23 @@
   "source_year": 2001,
   "source_date": "2001-06-05",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +35,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "variant": {
     "text": "Val108/158Met",
     "reference_sequence": "Z26491"
@@ -34,6 +56,7 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "assay": "Wechsler Adult Intelligence Scale-Revised (WAIS-R) IQ and Wide Range Achievement Test (WRAT) reading comprehension",
-  "notes": "Negative specificity control (Table 2); no significant differences between Val/Val, Val/Met, and Met/Met genotypes within patients or controls for age, gender, education, WRAT, or IQ.",
+  "assay_id": null,
+  "notes": "Negative specificity control (Table 2); no significant differences between Val/Val, Val/Met, and Met/Met genotypes within patients or controls for age, gender, education, WRAT, or IQ. Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606), SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (HPO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). VariantValidator refused Z26491 (not a versioned RefSeq accession); variant left untouched. Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding for general intelligence (WAIS-R IQ) and reading comprehension (WRAT). Entities: NCBIGene:1312 (COMT), MONDO:0005090 (schizophrenia), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens).",
   "source_quote": "In contrast, no genotype effect was seen on tasks of general academic ability, e.g., WRAT reading scores or IQ, and no differences were seen between genotype groups in other demographic measures (Table 2)."
 }

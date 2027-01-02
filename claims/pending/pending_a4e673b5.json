@@ -7,7 +7,23 @@
   "source_year": 2001,
   "source_date": "2001-06-05",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +35,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "variant": {
     "text": "Val108/158Met",
     "reference_sequence": "Z26491"
@@ -34,6 +56,7 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "assay": "Wisconsin Card Sorting Test (WCST) perseverative errors",
-  "notes": "Tested in both ANOVA and multiple regression models because prior animal studies (Gogos et al. 1998) reported sex-dependent COMT effects.",
+  "assay_id": null,
+  "notes": "Tested in both ANOVA and multiple regression models because prior animal studies (Gogos et al. 1998) reported sex-dependent COMT effects. Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606), SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (HPO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). VariantValidator refused Z26491 (not a versioned RefSeq accession); variant left untouched. Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding for gender main effect and gender-by-genotype interaction on WCST performance. Entities: NCBIGene:1312 (COMT), HP:0033051 (Impaired executive functioning), MONDO:0005090 (schizophrenia), NCBITaxon:9606 (Homo sapiens).",
   "source_quote": "Because prior reports have found an effect of gender on COMT expression in animal models (33), we added gender into both the ANOVA and multiple regression analyses. There was no effect of gender or gender by genotype interaction."
 }

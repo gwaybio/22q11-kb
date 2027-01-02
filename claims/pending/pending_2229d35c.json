@@ -7,11 +7,34 @@
   "source_year": 2001,
   "source_date": "2001-06-05",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "COMT",
+    "subject_id": "NCBIGene:1312",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Impaired executive functioning",
+    "object_id": "HP:0033051",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "bel_notation": null,
   "curation_history": [
@@ -19,11 +42,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "variant": {
     "text": "Val108/158Met",
     "reference_sequence": "Z26491"
@@ -34,6 +63,7 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "assay": "Wisconsin Card Sorting Test (WCST) perseverative errors",
-  "notes": "Effect remained significant in stepwise multiple regression adjusting for diagnosis, age, gender, and education (increment in adjusted r^2 = 0.024, P = 0.003).",
+  "assay_id": null,
+  "notes": "Effect remained significant in stepwise multiple regression adjusting for diagnosis, age, gender, and education (increment in adjusted r^2 = 0.024, P = 0.003). Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606), SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (HPO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). VariantValidator refused Z26491 (not a versioned RefSeq accession); variant left untouched. Entities: NCBIGene:1312 (COMT), HP:0033051 (Impaired executive functioning; Met allele associated with better performance / Val with worse), MONDO:0005090 (schizophrenia), NCBITaxon:9606 (Homo sapiens).",
   "source_quote": "Using multiple regression, the number of Met alleles was parametrically related to perseverative errors t scores [r2 = 0.041, t(228) = 3.29, P = 0.001]. COMT genotype accounted for 4.1% of the variance in performance."
 }

@@ -7,11 +7,29 @@
   "source_year": 2001,
   "source_date": "2001-06-05",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "COMT",
+    "subject_id": "NCBIGene:1312",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "schizophrenia",
+    "object_id": "MONDO:0005090",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "bel_notation": null,
   "curation_history": [
@@ -19,11 +37,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "variant": {
     "text": "Val108/158Met",
     "reference_sequence": "Z26491"
@@ -34,6 +58,7 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "assay": "NlaIII PCR-RFLP genotyping and transmission disequilibrium test (TDT)",
-  "notes": "No meiotic segregation distortion observed in unaffected siblings (n = 117; 77 Val vs 87 Met transmissions).",
+  "assay_id": null,
+  "notes": "No meiotic segregation distortion observed in unaffected siblings (n = 117; 77 Val vs 87 Met transmissions). Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606) and SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). VariantValidator refused Z26491 (not a versioned RefSeq accession); variant left untouched. Entities: NCBIGene:1312 (COMT), MONDO:0005090 (schizophrenia), NCBITaxon:9606 (Homo sapiens).",
   "source_quote": "The Val allele was transmitted 75 times, compared with 51 transmissions of the Met allele. These proportions are different from that predicted by random assortment (\u03c72 = 4.57; P = 0.03) and indicate that the COMT Val allele is weakly associated with schizophrenia. The odds ratio for the Val/Val genotype is 1.5."
 }
