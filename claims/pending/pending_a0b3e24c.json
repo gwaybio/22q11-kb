@@ -8,7 +8,18 @@
   "source_date": "2026-05-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001660",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "agent_type": "text_mining_agent",
@@ -17,6 +28,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -28,5 +44,7 @@
   "tissue": "heart",
   "assay": "whole-genome sequencing and echocardiography",
   "source_quote": "Compared with individuals with the smaller A-B deletion, individuals with the A-D deletion had lower odds of PTA (Table 2; OR = 0.37, 95% CI: 0.18-0.75, q_global = 0.045).",
-  "notes": "Study-wide FDR q_global < 0.05 across 112 fixed-effect contrasts. Two-stage bootstrap sensitivity (500 iterations): median OR = 0.37, P[OR < 1] = 0.90. Authors note small A-B group (n=172 vs A-D n=2,788) limits precision and finding requires independent replication. Preprint (medRxiv, 2026-05-20; J Med Genet update PMID:42875165)."
+  "notes": "Study-wide FDR q_global < 0.05 across 112 fixed-effect contrasts. Two-stage bootstrap sensitivity (500 iterations): median OR = 0.37, P[OR < 1] = 0.90. Authors note small A-B group (n=172 vs A-D n=2,788) limits precision and finding requires independent replication. Preprint (medRxiv, 2026-05-20; J Med Genet update PMID:42875165). Grounding (2027-01-01): SRI Name Resolver/Node Normalizer & EBI OLS4 (MONDO/HP/UBERON/NCBITaxon); RTX-KG2 TRAPI endpoint unreachable.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000948"
 }

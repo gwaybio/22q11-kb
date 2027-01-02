@@ -8,8 +8,35 @@
   "source_date": "2026-05-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001671",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal heart morphology",
+    "object_id": "HP:0001627"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -17,6 +44,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -28,5 +60,7 @@
   "tissue": "heart",
   "assay": "echocardiography and cardiology records",
   "source_quote": "In the cohort, 1,793 individuals (59.4%) had CHD (Table 1). CTDs were present in 1,193 individuals (39.6% of total; 66.5% of CHD), and isolated septal defects were present in 424 (14.1% of total; 23.6% of CHD).",
-  "notes": "Postnatal cohort across 22 international clinical sites; prenatal-only cases excluded. Preprint (medRxiv, 2026-05-20; J Med Genet update PMID:42875165)."
+  "notes": "Postnatal cohort across 22 international clinical sites; prenatal-only cases excluded. Preprint (medRxiv, 2026-05-20; J Med Genet update PMID:42875165). Grounding (2027-01-01): SRI Name Resolver/Node Normalizer & EBI OLS4 (MONDO/HP/UBERON/NCBITaxon); RTX-KG2 TRAPI endpoint unreachable.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000948"
 }

@@ -8,7 +8,13 @@
   "source_date": "2026-05-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "agent_type": "text_mining_agent",
@@ -17,6 +23,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -27,5 +38,6 @@
   "knowledge_level": "statistical_association",
   "assay": "chromosomal microarray, MLPA, or whole-genome sequencing",
   "source_quote": "The proportion of males was similar across deletion groups (Supplementary Table S3), and Pearson chi-square testing confirmed that sex distribution did not vary by deletion type (chi-square = 1.0, df = 2, P = 0.61).",
-  "notes": "Negative association (null result): sex does not vary across LCR22 A-B, A-C, and A-D deletion types. Genetically inferred sex used for n=1,868 with WGS and patient-identified sex for n=1,148 without WGS. Preprint (medRxiv, 2026-05-20; J Med Genet update PMID:42875165)."
+  "notes": "Negative association (null result): sex does not vary across LCR22 A-B, A-C, and A-D deletion types. Genetically inferred sex used for n=1,868 with WGS and patient-identified sex for n=1,148 without WGS. Preprint (medRxiv, 2026-05-20; J Med Genet update PMID:42875165). Grounding (2027-01-01): SRI Name Resolver/Node Normalizer & EBI OLS4 (MONDO/HP/UBERON/NCBITaxon); RTX-KG2 TRAPI endpoint unreachable.",
+  "organism_id": "NCBITaxon:9606"
 }
