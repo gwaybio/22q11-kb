@@ -8,7 +8,18 @@
   "source_date": "2026-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0004975",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,7 +45,8 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "whole-exome sequencing CNV calling (CANOES)",
   "source_quote": "The region where all transcripts with FDR ≤ 10% clustered is located between LCR 22B and 22D (labeled as the “central region”), which do not encompass the critical region for DiGeorge (velo-cardio-facial, MIM: 188400) syndrome (LCR 22A–22B). We observed 22q11.21 central region deletions in four EOAD-affected individuals (0.1%), and this region was also prioritized in the deletion-only analysis (Table S8; 0 control, 0 to 1 [0.01%] LOAD depending on the CNV coordinates).",
-  "notes": "Discovery exome cohort (4,077 EOAD, 8,457 LOAD, 9,559 controls after excluding 17 Mendelian CNV carriers). 13 contiguous genes in 22q11.21 (ZNF74, SCARF2, KLHL22, MED15, PI4KA, SERPIND1, SNAP29, CRKL, LZTR1, THAP7, P2RX6, SLC7A4, LRRC74B) reached FDR 0.0271-0.0386 in EOAD vs control dosage analysis (deletion-only OR = 21.12 [2.25; 2799.03], p = 4.75e-3 for SCARF2/ZNF74/MED15/PI4KA-SLC7A4). Table 4 details the 4 EOAD deletion carriers (onset ages 43, 49, 51, 54 years; 2 CSF-confirmed, 1 neuropathologically confirmed)."
+  "notes": "Discovery exome cohort (4,077 EOAD, 8,457 LOAD, 9,559 controls after excluding 17 Mendelian CNV carriers). 13 contiguous genes in 22q11.21 (ZNF74, SCARF2, KLHL22, MED15, PI4KA, SERPIND1, SNAP29, CRKL, LZTR1, THAP7, P2RX6, SLC7A4, LRRC74B) reached FDR 0.0271-0.0386 in EOAD vs control dosage analysis (deletion-only OR = 21.12 [2.25; 2799.03], p = 4.75e-3 for SCARF2/ZNF74/MED15/PI4KA-SLC7A4). Table 4 details the 4 EOAD deletion carriers (onset ages 43, 49, 51, 54 years; 2 CSF-confirmed, 1 neuropathologically confirmed). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0004975 (Alzheimer disease), NCBITaxon:9606 (Homo sapiens); assay_id left null (composite WES CNV calling). Claim-only (semantic_triple: null) per DESIGN.md A7: multi-gene chromosomal region CNV deletion (LCR 22B-22D) with no single Gene/Mutation CURIE or Disease-to-Disease predicate in edge_constraints.yaml. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }

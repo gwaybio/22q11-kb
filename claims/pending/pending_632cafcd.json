@@ -8,17 +8,55 @@
   "source_date": "2026-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:91179",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0004975",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:84861",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:51586",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "SCARF2",
+    "subject_id": "NCBIGene:91179",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Alzheimer disease",
+    "object_id": "MONDO:0004975",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,7 +67,8 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "SNP genotyping array and whole-exome sequencing CNV dosage analysis",
   "source_quote": "However, we succeeded in replicating the SCARF2-KLHL22-MED15 gene-dosage association at the 22q11.2 locus, as ordinal regression confirmed an EOAD < LOAD < control association (Tables S15 and S16; Figures 3A and S16; replication ORSCARF2 = 0.40 [0.23; 0.66], p = 1.50 × 10−4), with a mega-analysis ORSCARF2 = 0.34 [0.21; 0.53] (p = 5.52 × 10−7), achieving both study-wide and exome-wide significance thresholds (OR to be interpreted per additional gene copy).",
-  "notes": "Replication pooled chip data from EADB, UK Biobank, deCODE, and GR@ACE (32,535 AD including 3,411 EOAD; 359,929 controls) plus African American ADSP exomes (1,442 AD including 182 EOAD; 2,393 controls). Replication OR_SCARF2 = 0.40 [0.23; 0.66], p = 1.50e-4; mega-analysis OR_SCARF2 = 0.34 [0.21; 0.53], p = 5.52e-7 (surpassing exome-wide Bonferroni threshold 2.77e-6). Central 22q11.21 deletions (B-C or B-D) were very rare in replication controls (19/362,321, 0.005%)."
+  "notes": "Replication pooled chip data from EADB, UK Biobank, deCODE, and GR@ACE (32,535 AD including 3,411 EOAD; 359,929 controls) plus African American ADSP exomes (1,442 AD including 182 EOAD; 2,393 controls). Replication OR_SCARF2 = 0.40 [0.23; 0.66], p = 1.50e-4; mega-analysis OR_SCARF2 = 0.34 [0.21; 0.53], p = 5.52e-7 (surpassing exome-wide Bonferroni threshold 2.77e-6). Central 22q11.21 deletions (B-C or B-D) were very rare in replication controls (19/362,321, 0.005%). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: NCBIGene:91179 (SCARF2, index gene in triple), NCBIGene:84861 (KLHL22), NCBIGene:51586 (MED15), MONDO:0004975 (Alzheimer disease), MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens); assay_id left null (composite SNP array + WES). Triple: NCBIGene:91179 GENE_ASSOCIATED_WITH_CONDITION MONDO:0004975 (positive). RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }

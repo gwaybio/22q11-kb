@@ -8,7 +8,18 @@
   "source_date": "2026-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0004975",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,7 +45,8 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "SNP genotyping array and whole-exome sequencing CNV analysis",
   "source_quote": "Interestingly, while our discovery was enriched in EOAD individuals and highlighted at-risk deletions with mirroring duplications in control subjects, our replication was enriched in control individuals and highlighted the protective role of 22q11.21 central duplications with more power than the discovery alone. With an OR of 0.34 [0.18;0.56] in the mega-analysis, duplications appear as a strong AD-risk-decreasing factor.",
-  "notes": "Protection is relative rather than absolute: in discovery, 2 of 4 LOAD 22q11.21 duplication carriers (50%) carried another AD risk factor (APOE4 heterozygosity; one also carried ABCA7 c.4764+5G>A), compared with 3 of 10 (30%) unaffected control duplication carriers."
+  "notes": "Protection is relative rather than absolute: in discovery, 2 of 4 LOAD 22q11.21 duplication carriers (50%) carried another AD risk factor (APOE4 heterozygosity; one also carried ABCA7 c.4764+5G>A), compared with 3 of 10 (30%) unaffected control duplication carriers. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), MONDO:0004975 (Alzheimer disease), NCBITaxon:9606 (Homo sapiens); assay_id left null (composite SNP array + WES). Claim-only (semantic_triple: null) per DESIGN.md A7: chromosomal region duplication CNV protective association with no single Gene/Mutation CURIE or Disease-to-Disease protective predicate in edge_constraints.yaml. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }

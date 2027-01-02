@@ -8,17 +8,45 @@
   "source_date": "2026-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q96GP6",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0097242",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_II76",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "SCARF2",
+    "subject_id": "UniProtKB:Q96GP6",
+    "predicate": "ACTIVATES",
+    "object": "amyloid-beta clearance",
+    "object_id": "GO:0097242",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,10 +57,14 @@
   "evidence_type": "ECO:0000178",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_line": "HMC3",
+  "cell_line_id": "CVCL_II76",
   "cell_type": "microglial cell",
+  "cell_type_id": "CL:0000129",
   "construct": "SCARF2 cDNA overexpression",
   "assay": "flow cytometry",
+  "assay_id": "OBI:0000916",
   "source_quote": "Aβ42 or bead uptake was assessed by flow cytometry. SCARF2 transfection was associated with a significantly increased uptake of Aβ42 peptides compared to the mock condition (Wilcoxon, p = 2.2 × 10−5), while the uptake of latex beads remained unchanged in both conditions (p = 0.11).",
-  "notes": "Functional follow-up of 22q11.21 SCARF2-KLHL22-MED15 locus in human microglial clone 3 (HMC3) cells treated with Abeta42-HiLyte Fluor 647 peptide vs fluorescent latex beads; SCARF2 expression confirmed by western blot. Single-study cellular assay; authors note confirmation in other models and mechanistic elucidation are needed."
+  "notes": "Functional follow-up of 22q11.21 SCARF2-KLHL22-MED15 locus in human microglial clone 3 (HMC3) cells treated with Abeta42-HiLyte Fluor 647 peptide vs fluorescent latex beads; SCARF2 expression confirmed by western blot. Single-study cellular assay; authors note confirmation in other models and mechanistic elucidation are needed. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground), UniProtKB, Cellosaurus, and EBI OLS4 (GO/CL/OBI): UniProtKB:Q96GP6 (SCARF2 / SREC2_HUMAN protein; gene NCBIGene:91179), GO:0097242 (amyloid-beta clearance), CVCL_II76 (HMC3), CL:0000129 (microglial cell), OBI:0000916 (flow cytometry assay), NCBITaxon:9606 (Homo sapiens). Triple: UniProtKB:Q96GP6 ACTIVATES GO:0097242 (positive). RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }
