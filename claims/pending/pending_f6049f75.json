@@ -7,7 +7,13 @@
   "source_year": 2018,
   "source_date": "2018-12-17",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +25,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
@@ -32,5 +43,8 @@
   "source_quote": "We observed that in 22q11DS cell lines the chromosomal contacts within the 22q11.2 deletion region are decreased significantly compared to control cell lines (Fig. 1a). Also strongly reduced are the chromosomal contacts between the 22q11.2 deletion region with the entire remainder of chromosome 22 (Fig. 1a; Supplementary Fig. 5a).",
   "genotype": "heterozygous 3-Mbp 22q11.2 deletion",
   "assay": "Hi-C (hicpipe normalized, 500-kbp bins)",
-  "notes": "5 patient LCLs vs 6 control LCLs; no comparable contiguous intra-chromosomal contact decrease was observed on other autosomes."
+  "notes": "5 patient LCLs vs 6 control LCLs; no comparable contiguous intra-chromosomal contact decrease was observed on other autosomes. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer and EBI OLS4 (MONDO:0018923; claim-only per DESIGN.md A7: no edge_constraints.yaml predicate for chromatin conformation/histone/transcriptome measurements).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0017005",
+  "assay_id": "OBI:0002597"
 }

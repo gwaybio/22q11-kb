@@ -7,7 +7,28 @@
   "source_year": 2018,
   "source_date": "2018-12-17",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0022904",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006119",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
@@ -29,8 +55,11 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000178",
   "knowledge_level": "statistical_association",
-  "source_quote": "Of the 11,374 genes with detectable levels of expression (fragments per kilobase of transcript per million mapped reads (FPKM) > 0.5), 1610 genes showed significantly differential expression (false discovery rate (FDR) < 0.05). Gene ontology analysis indicated that these differentially expressed genes are enriched for genes involved in mitochondrial pathways such as the respiratory chain (n = 32, modified Fisher’s exact test p value = 2.96e−11). KEGG pathway analysis demonstrated enrichment of genes involved in oxidative phosphorylation and neurodegenerative diseases, such as Parkinson’s disease (Fig. 7a).",
+  "source_quote": "Of the 11,374 genes with detectable levels of expression (fragments per kilobase of transcript per million mapped reads (FPKM) > 0.5), 1610 genes showed significantly differential expression (false discovery rate (FDR) < 0.05). Gene ontology analysis indicated that these differentially expressed genes are enriched for genes involved in mitochondrial pathways such as the respiratory chain (n = 32, modified Fisher\u2019s exact test p value = 2.96e\u221211). KEGG pathway analysis demonstrated enrichment of genes involved in oxidative phosphorylation and neurodegenerative diseases, such as Parkinson\u2019s disease (Fig. 7a).",
   "genotype": "heterozygous 3-Mbp 22q11.2 deletion",
   "assay": "RNA-Seq (Cuffdiff2) and DAVID GO/KEGG pathway enrichment",
-  "notes": "5 patient LCLs vs 9 control LCLs; authors caution that disease-specific pathway enrichments (e.g., Parkinson's disease, cardiac) come from LCLs rather than primary brain/cardiac tissue."
+  "notes": "5 patient LCLs vs 9 control LCLs; authors caution that disease-specific pathway enrichments (e.g., Parkinson's disease, cardiac) come from LCLs rather than primary brain/cardiac tissue. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer and EBI OLS4 (MONDO:0018923; claim-only per DESIGN.md A7: no edge_constraints.yaml predicate for chromatin conformation/histone/transcriptome measurements). Pathways/diseases grounded to GO:0022904 (respiratory electron transport chain), GO:0006119 (oxidative phosphorylation), MONDO:0005180 (Parkinson disease).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0017005",
+  "assay_id": "OBI:0001271"
 }
