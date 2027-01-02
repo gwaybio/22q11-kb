@@ -8,11 +8,29 @@
   "source_date": "2022-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001973",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Autoimmune thrombocytopenia",
+    "object_id": "HP:0001973",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,10 +38,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
@@ -43,5 +66,5 @@
   "cell_type": null,
   "tissue": null,
   "source_quote": "There were 5 patients with juvenile idiopathic arthritis (JRA) confirmed on examination (prevalence was 7 × 10−3 in this population compared with 5 × 10−5 in the general population) and 7 patients with immune thrombocytopenia (ITP) defined by severe thrombocytopenia with a platelet count less than 10k and response to immunomodulation, confirmed by a hematologist (prevalence was 1 × 10−2 vs 9 × 10−5 in the general population).",
-  "notes": "CHOP natural history study (1992-2020; 1533 enrolled with confirmed 22q11.2 deletion, 721 with sufficient clinical and hospital-based immunology data; predominantly pediatric cohort)."
+  "notes": "CHOP natural history study (1992-2020; 1533 enrolled with confirmed 22q11.2 deletion, 721 with sufficient clinical and hospital-based immunology data; predominantly pediatric cohort). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer + EBI OLS4 (taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome), HP:0001973 (Autoimmune thrombocytopenia; normalizes to MONDO:0019098); context NCBITaxon:9606 (Homo sapiens). RTX-KG2 TRAPI unavailable (HTTP 404)."
 }

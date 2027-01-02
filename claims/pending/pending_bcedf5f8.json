@@ -8,7 +8,13 @@
   "source_date": "2022-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,14 +26,19 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +54,5 @@
   "cell_type": null,
   "tissue": "blood",
   "source_quote": "Using a random-effects model to account for multiple measurements of the same patient’s T cells, we saw an overall effect of age on CD19 B cells, CD4, and CD4/CD45RA T-cell counts (P <.0001), as expected, but no effect of sex.",
-  "notes": "Longitudinal laboratory data extracted by age at blood draw across 721 distinct patients with confirmed 22q11.2 deletion."
+  "notes": "Longitudinal laboratory data extracted by age at blood draw across 721 distinct patients with confirmed 22q11.2 deletion. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer + EBI OLS4 (taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome); context NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood). Claim-only (semantic_triple: null) per DESIGN.md A7 (longitudinal age/sex covariate effect on multiple lymphocyte counts). RTX-KG2 triple check N/A."
 }
