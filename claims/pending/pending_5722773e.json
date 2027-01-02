@@ -8,7 +8,28 @@
   "source_date": "2025-10-28",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000815",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031100",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0008232",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "supporting_dois": [],
@@ -19,12 +40,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +69,5 @@
   "evidence_type": "ECO:0000180",
   "assay": "serum endocrine hormone panel (FSH, LH, total testosterone, thyroid function, prolactin, AMH, inhibin B)",
   "source_quote": "Additional hormonal evaluations revealed FSH at 34 U/L, LH at 8.8 U/L, total testosterone at 3.54 µg/L, normal thyroid function tests, prolactin at 9.4 mcg/L (5,4–15,4 mcg/L), anti-Müllerian hormone at 1.83 mcg/L (0,7–47,3 mcg/L), and inhibin B at 20.7 pg/mL (151.7–173.9 pg/mL) (Table 2).",
-  "notes": "Single-patient case report (n = 1; 19-year-old 46,XY male with 2.2 Mb 22q11.21 deletion including TSSK2). Markedly low inhibin B with elevated FSH and preserved total testosterone supports impaired Sertoli/germ cell function with spared Leydig cell function. Reference ranges reported in paper: FSH 1.4-18.1 U/L, LH 1.5-9.3 U/L, total testosterone 1.18-9.49 ug/L, prolactin 5.4-15.4 mcg/L, AMH 0.7-47.3 mcg/L, inhibin B 151.7-173.9 pg/mL. Minor paper inconsistency: Table 1 lists age 19 penile length as 10 cm whereas text states 12 cm."
+  "notes": "Single-patient case report (n = 1; 19-year-old 46,XY male with 2.2 Mb 22q11.21 deletion including TSSK2). Markedly low inhibin B with elevated FSH and preserved total testosterone supports impaired Sertoli/germ cell function with spared Leydig cell function. Reference ranges reported in paper: FSH 1.4-18.1 U/L, LH 1.5-9.3 U/L, total testosterone 1.18-9.49 ug/L, prolactin 5.4-15.4 mcg/L, AMH 0.7-47.3 mcg/L, inhibin B 151.7-173.9 pg/mL. Minor paper inconsistency: Table 1 lists age 19 penile length as 10 cm whereas text states 12 cm. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000815 (Hypergonadotropic hypogonadism), HP:0031100 (Decreased circulating inhibin B concentration), HP:0008232 (Elevated circulating follicle stimulating hormone level); context NCBITaxon:9606 (Homo sapiens); multi-analyte panel assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7) as a multi-analyte clinical hormone profile combining abnormal inhibin B/FSH with preserved testosterone/LH/AMH/prolactin/thyroid function. RTX-KG2 triple check N/A (claim-only)."
 }

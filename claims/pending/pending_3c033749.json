@@ -8,8 +8,41 @@
   "source_date": "2025-10-28",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002199",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17823",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hypocalcemic seizures",
+    "object_id": "HP:0002199",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "supporting_dois": [],
   "confidence_score": null,
@@ -19,12 +52,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +81,5 @@
   "evidence_type": "ECO:0000180",
   "assay": "emergency serum biochemical panel (calcium, ionized calcium, phosphorus, ALP, PTH) and chromosomal microarray",
   "source_quote": "Laboratory tests revealed glucose: 88 mg/dL, sodium: 139 mEq/L, potassium: 4.1 mEq/L, calcium: 6.3 mg/dL, ionized calcium (iCa): 0.78 mmol/L, ALP: 467 U/L, albumin: 40 g/L, phosphorus: 7.1 mg/dL, and PTH: 24 ng/L. The patient was diagnosed with hypocalcemic convulsions and was hospitalized, leading to a diagnosis of hypoparathyroidism and initiation of calcitriol therapy.",
-  "notes": "Single-patient case report (n = 1; 46,XY male with prior mild intellectual disability at age 4 and isolated thrombocytopenia with platelet count 100 x 10^9/L at age 8, without cardiac pathology on echocardiography or immunodeficiency). At age 19 on continued calcitriol therapy, laboratory values normalized (calcium 9.8 mg/dL, phosphorus 4.1 mg/dL, ALP 80 U/L, PTH 35 ng/L)."
+  "notes": "Single-patient case report (n = 1; 46,XY male with prior mild intellectual disability at age 4 and isolated thrombocytopenia with platelet count 100 x 10^9/L at age 8, without cardiac pathology on echocardiography or immunodeficiency). At age 19 on continued calcitriol therapy, laboratory values normalized (calcium 9.8 mg/dL, phosphorus 4.1 mg/dL, ALP 80 U/L, PTH 35 ng/L). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002199 (Hypocalcemic seizures); additional nodes HP:0000829 (Hypoparathyroidism), HP:0002901 (Hypocalcemia), CHEBI:17823 (Calcitriol); context NCBITaxon:9606 (Homo sapiens); composite biochemical/microarray assay left ungrounded. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

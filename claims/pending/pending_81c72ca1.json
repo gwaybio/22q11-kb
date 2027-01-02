@@ -8,8 +8,31 @@
   "source_date": "2025-10-28",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000815",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0008734",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hypergonadotropic hypogonadism",
+    "object_id": "HP:0000815",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "supporting_dois": [],
   "confidence_score": null,
@@ -19,12 +42,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +71,5 @@
   "evidence_type": "ECO:0000180",
   "assay": "longitudinal pubertal physical examination and serum hormone profiling",
   "source_quote": "To the best of our knowledge, our patient represents the first documented pediatric case of progressive hypergonadotropic hypogonadism in a male with DiGeorge syndrome, with preserved testosterone production despite rising gonadotropins and no increase in testicular volume. This finding suggests the possibility of early-stage Sertoli or germ cell failure while Leydig cell function is temporarily preserved.",
-  "notes": "Single-patient case report (n = 1; 46,XY male followed ages 13-19 years with chromosomal microarray-confirmed 2.2 Mb 22q11.21 deletion encompassing TBX1, DGCR2, DGCR6, TSSK2, and GP1bβ; no cryptorchidism, chromosomal aneuploidy, chemotherapy/radiotherapy, or orchitis). Testicular volumes were 4 mL bilaterally (age 13), 5 mL right / 6 mL left (age 15), and 6-8 mL (age 19); FSH 43.4 U/L (Table 2 lists 43 U/L), LH 9.0 U/L, total testosterone 2.29 ug/L at age 15; FSH 34 U/L, LH 8.8 U/L, total testosterone 3.54 ug/L at age 19."
+  "notes": "Single-patient case report (n = 1; 46,XY male followed ages 13-19 years with chromosomal microarray-confirmed 2.2 Mb 22q11.21 deletion encompassing TBX1, DGCR2, DGCR6, TSSK2, and GP1bβ; no cryptorchidism, chromosomal aneuploidy, chemotherapy/radiotherapy, or orchitis). Testicular volumes were 4 mL bilaterally (age 13), 5 mL right / 6 mL left (age 15), and 6-8 mL (age 19); FSH 43.4 U/L (Table 2 lists 43 U/L), LH 9.0 U/L, total testosterone 2.29 ug/L at age 15; FSH 34 U/L, LH 8.8 U/L, total testosterone 3.54 ug/L at age 19. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0000815 (Hypergonadotropic hypogonadism; HPO phenotype retained over Node Normalizer's female-specific MONDO:0005387); additional node HP:0008734 (Decreased testicular size); context NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
