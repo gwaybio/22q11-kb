@@ -14,22 +14,55 @@
   "source_tier": "primary",
   "status": "pending",
   "source_quote": "The patient’s initial treatment with olanzapine was poorly tolerated, leading to an unacceptable degree of sedation.",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Olanzapine",
+    "subject_id": "CHEBI:7735",
+    "predicate": "HAS_ADVERSE_EVENT",
+    "object": "Drowsiness",
+    "object_id": "HP:0002329",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:7735",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002329",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
-  "notes": "Single-patient case report (n=1); switched from olanzapine to lurasidone due to sedation."
+  "notes": "Single-patient case report (n=1); switched from olanzapine to lurasidone due to sedation. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer + OLS4 HPO (khepri.core.batch_ground): CHEBI:7735 (Olanzapine), HP:0002329 (Drowsiness; closest HPO term for sedation/somnolence), MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis), NCBITaxon:9606 (Homo sapiens). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
