@@ -8,7 +8,38 @@
   "source_date": "2021-11-17",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:22418",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17260",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21412",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:15227",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +51,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "6cf58d46",
@@ -34,5 +70,7 @@
   "genotype": "Mesp1Cre;ROSA26-GFPf/+",
   "assay": "single-cell RNA-sequencing",
   "source_quote": "We discovered that cluster C15 expresses genes shared by CPM clusters, including Tbx1, Isl1, Wnt5a, Mef2c, Tcf21, and Foxf1 (Fig. 1f and Supplementary Fig. 2e). Based upon this, we suggest that C15 as a multilineage primed progenitor (MLP) population within the CPM.",
-  "notes": "Extracted from Nomaru et al. 2021 (PMID:34789765) Results, Fig. 1f and Supplementary Fig. 2e."
+  "notes": "Extracted from Nomaru et al. 2021 (PMID:34789765) Results, Fig. 1f and Supplementary Fig. 2e. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090) and OLS4 (UBERON/OBI/MP/GO); RTX-KG2 helper unavailable in local khepri package (literature.rtx_kg2 missing) and public TRAPI endpoint returned HTTP 404. Claim-only (semantic_triple: null per DESIGN.md A7; scRNA-seq cell population marker co-expression has no predicate in edge_constraints.yaml).",
+  "organism_id": "NCBITaxon:10090",
+  "assay_id": "OBI:0002631"
 }

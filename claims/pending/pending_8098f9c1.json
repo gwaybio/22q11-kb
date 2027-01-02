@@ -8,11 +8,29 @@
   "source_date": "2021-11-17",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000266",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal heart morphology",
+    "object_id": "MP:0000266",
+    "result_polarity": "negative"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +38,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "8098f9c1",
@@ -33,5 +56,7 @@
   "genotype": "Tbx1Cre/+ and Tbx1+/- (SwissWebster background)",
   "assay": "embryonic morphological analysis",
   "source_quote": "However, we did not observe cardiac defects in Tbx1Cre heterozygous embryos or Tbx1+/− embryos in which a different region of Tbx1 was inactivated, as maintained in the SwissWebster background.",
-  "notes": "Extracted from Nomaru et al. 2021 (PMID:34789765) Discussion, highlighting genetic background dependence of Tbx1 heterozygous cardiac penetrance."
+  "notes": "Extracted from Nomaru et al. 2021 (PMID:34789765) Discussion, highlighting genetic background dependence of Tbx1 heterozygous cardiac penetrance. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090) and OLS4 (UBERON/OBI/MP/GO); RTX-KG2 helper unavailable in local khepri package (literature.rtx_kg2 missing) and public TRAPI endpoint returned HTTP 404. Negative polarity semantic_triple (Tbx1 GENE_ASSOCIATED_WITH_CONDITION MP:0000266, result_polarity: negative) capturing absence of heterozygous cardiac defects on SwissWebster background.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000948"
 }

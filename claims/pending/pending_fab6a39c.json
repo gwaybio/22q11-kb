@@ -8,7 +8,18 @@
   "source_date": "2021-11-17",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P70323",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +31,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "fab6a39c",
@@ -33,5 +49,7 @@
   "genotype": "Tbx13'-Avi;BirA",
   "assay": "ChIP-seq and ATAC-seq",
   "source_quote": "Out of 255 peaks, 176 peaks had a T-box motif (Fig. 8a, Supplementary Fig. 16d, e, and Supplementary Data 13), supporting TBX1 occupancy; 104 peaks (41%) in the ChIP-seq data overlapped with DARs (Fig. 8a, b, P < 0.001, permutation test). Comparing Tbx1 Ctrl and Tbx1 cKO ATAC-seq data in 255 ChIP-seq peak regions, we found that these regions were mostly open and accessible in Ctrl embryos but closed in Tbx1 cKO embryos (Fig. 8c and Supplementary Fig. 16f).",
-  "notes": "Extracted from Nomaru et al. 2021 (PMID:34789765) Results, Fig. 8a-c (3 biological replicates of 20 E9.5 embryos each; permutation test)."
+  "notes": "Extracted from Nomaru et al. 2021 (PMID:34789765) Results, Fig. 8a-c (3 biological replicates of 20 E9.5 embryos each; permutation test). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090) and OLS4 (UBERON/OBI/MP/GO); RTX-KG2 helper unavailable in local khepri package (literature.rtx_kg2 missing) and public TRAPI endpoint returned HTTP 404. Claim-only (semantic_triple: null per DESIGN.md A7; genome-wide ChIP-seq binding peak and ATAC-seq DAR overlap has no predicate in edge_constraints.yaml).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000922"
 }

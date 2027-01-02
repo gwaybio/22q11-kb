@@ -8,7 +8,23 @@
   "source_date": "2021-11-17",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:211323",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:23796",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "1849c61d",
@@ -34,5 +55,8 @@
   "genotype": "wild-type",
   "assay": "RNAscope in situ hybridization",
   "source_quote": "In embryos at E8.5 and E9.5, Nrg1 and Aplnr co-expressing cells are found bilaterally in the lateral part of the caudal pharyngeal apparatus, containing nascent mesoderm that is not yet differentiated to cardiac or skeletal muscle (Fig. 2h–j and Supplementary Fig. 5a, b). At E8.5, Nrg1 and Aplnr are expressed in these regions within the forming second arch (Fig. 2i) and at E9.5, by the forming fourth arch (Fig. 2j), both overlapping with Isl1 expression.",
-  "notes": "Extracted from Nomaru et al. 2021 (PMID:34789765) Results, Fig. 2h-j (n=3 per stage)."
+  "notes": "Extracted from Nomaru et al. 2021 (PMID:34789765) Results, Fig. 2h-j (n=3 per stage). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090) and OLS4 (UBERON/OBI/MP/GO); RTX-KG2 helper unavailable in local khepri package (literature.rtx_kg2 missing) and public TRAPI endpoint returned HTTP 404. Claim-only (semantic_triple: null per DESIGN.md A7; spatial gene co-expression observation has no predicate in edge_constraints.yaml).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0008814",
+  "assay_id": "OBI:0001686"
 }

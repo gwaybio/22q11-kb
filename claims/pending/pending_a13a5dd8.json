@@ -8,7 +8,63 @@
   "source_date": "2021-11-17",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20682",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17260",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:23892",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:15213",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12162",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14165",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:15227",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:22418",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0016477",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0061061",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +76,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "a13a5dd8",
@@ -34,5 +95,7 @@
   "genotype": "Mesp1Cre/+;Tbx1f/f and Tbx1Cre/f",
   "assay": "single-cell RNA-sequencing",
   "source_quote": "In the MLPs, we identified 651 DEGs; 468 genes were decreased and 183 were increased in both Mesp1 and Tbx1 cKO embryos at E9.5 (Fig. 6b, Supplementary Data Gene ontology (GO) analysis was used to identify enriched biological functions of the downregulated genes shared in both Mesp1 and Tbx1 cKO embryos (Supplementary Data 8). Genes affected in MLPs are involved in cell migration, organ development, and muscle development (Fig. 6c; e.g., Sox9, Mef2c, Grem1, Hey1, Bmp7, Fgf10; Foxf1, Wnt5a).",
-  "notes": "Extracted from Nomaru et al. 2021 (PMID:34789765) Results, Fig. 6b-c (adjusted P < 0.05, |log2FC| > 0.25). Minor PMC XML text extraction omission ('7).') preserved verbatim in source_quote."
+  "notes": "Extracted from Nomaru et al. 2021 (PMID:34789765) Results, Fig. 6b-c (adjusted P < 0.05, |log2FC| > 0.25). Minor PMC XML text extraction omission ('7).') preserved verbatim in source_quote. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090) and OLS4 (UBERON/OBI/MP/GO); RTX-KG2 helper unavailable in local khepri package (literature.rtx_kg2 missing) and public TRAPI endpoint returned HTTP 404. Claim-only (semantic_triple: null per DESIGN.md A7; multi-gene conditional knockout DEG perturbation summary has no valid single triple in edge_constraints.yaml).",
+  "organism_id": "NCBITaxon:10090",
+  "assay_id": "OBI:0002631"
 }

@@ -8,7 +8,28 @@
   "source_date": "2021-11-17",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:16392",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:23796",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18510",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +41,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "e80fb993",
@@ -34,5 +60,7 @@
   "genotype": "Mesp1Cre/+;ROSA26-GFPf/+;Tbx1f/f",
   "assay": "single-cell RNA-sequencing",
   "source_quote": "The ratio of the number of Isl1 and Aplnr expressing MLPs in Mesp1Cre Ctrl embryos was reduced in Tbx1 cKO embryos (WT1, 0.246 (70/284 cells); WT2, 0.214 (195/912) vs cKO1, 0.011 (5/474); cKO2, 0.004 (5/1,056)), while the ratio of the number Pax8 expressing MLPs was dramatically increased (WT1, 0.011 (3/284 cells), WT2, 0.003 (3/912); cKO1, 0.395 (187/474); cKO2, 0.181 (191/1,056)), further indicating functional changes in MLPs.",
-  "notes": "Extracted from Nomaru et al. 2021 (PMID:34789765) Results, two biological replicates per genotype."
+  "notes": "Extracted from Nomaru et al. 2021 (PMID:34789765) Results, two biological replicates per genotype. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090) and OLS4 (UBERON/OBI/MP/GO); RTX-KG2 helper unavailable in local khepri package (literature.rtx_kg2 missing) and public TRAPI endpoint returned HTTP 404. Claim-only (semantic_triple: null per DESIGN.md A7; progenitor subpopulation ratio shift upon conditional knockout has no predicate in edge_constraints.yaml).",
+  "organism_id": "NCBITaxon:10090",
+  "assay_id": "OBI:0002631"
 }
