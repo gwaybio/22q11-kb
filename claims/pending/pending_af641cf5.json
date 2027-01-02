@@ -8,7 +8,48 @@
   "source_date": "2024-04-21",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000174",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002715",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001871",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012758",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000924",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +60,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +89,5 @@
   "knowledge_level": "statistical_association",
   "assay": "clinical phenotype assessment and microsatellite/SNP parental-origin genotyping",
   "source_quote": "The main clinical features found in this sample were palatal abnormalities (77%; paternal 78%, maternal 76%), congenital heart diseases (CHDs) (59%; paternal 53%, maternal 66%), immunological or hematological abnormalities (57%; paternal 63%; maternal 52%), neurodevelopmental delay (79%; paternal 78%, maternal 79%), skeletal abnormalities (56%; paternal 47%, maternal 66%), and facial dysmorphisms (95%; paternal 91%, maternal 100%) (Table 1). No statistically significant difference was observed for the frequency of the main clinical manifestations between the groups with the 22q11.2 deletion of maternal or paternal origin, except for seizures (p = 0.0455) and scoliosis (p = 0.0200), which were found only in patients with deletions of maternal origin (Table 1, Figure 2A).",
-  "notes": "Table 1 p-values (Chi-square or Fisher exact test): palatal abnormalities p = 0.4688, CHD p = 0.3592, immunological/hematological p = 0.6497, neurodevelopmental delay p = 0.7049, skeletal abnormalities p = 0.2279; facial dysmorphisms 29/29 maternal vs 29/32 paternal."
+  "notes": "Table 1 p-values (Chi-square or Fisher exact test): palatal abnormalities p = 0.4688, CHD p = 0.3592, immunological/hematological p = 0.6497, neurodevelopmental delay p = 0.7049, skeletal abnormalities p = 0.2279; facial dysmorphisms 29/29 maternal vs 29/32 paternal. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0000174, HP:0001627, HP:0002715, HP:0001871, HP:0012758, HP:0000924, HP:0001999, NCBITaxon:9606); claim-only (semantic_triple: null per DESIGN.md A7: multi-object null statistical finding comparing parental origins)."
 }

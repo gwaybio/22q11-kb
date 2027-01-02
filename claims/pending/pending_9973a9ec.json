@@ -8,7 +8,28 @@
   "source_date": "2024-04-21",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001660",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004935",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +40,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +69,5 @@
   "knowledge_level": "observation",
   "assay": "clinical phenotype assessment and microsatellite/SNP parental-origin genotyping",
   "source_quote": "Among the CHD, tetralogy of Fallot (TOF) was more frequent in patients with deletions of maternal origin, and truncus arteriosus (TA) and pulmonary atresia were found only in patients with deletions in the maternal chromosome 22 (Figure 2B).",
-  "notes": "Table 1 counts: tetralogy of Fallot 4/29 (14%) maternal vs 1/32 (3%) paternal (p = 0.1917, Cramer V = -0.1998); truncus arteriosus 1/29 (3%) maternal vs 0/32 paternal; pulmonary atresia 2/29 (7%) maternal vs 0/32 paternal. Observational / small counts."
+  "notes": "Table 1 counts: tetralogy of Fallot 4/29 (14%) maternal vs 1/32 (3%) paternal (p = 0.1917, Cramer V = -0.1998); truncus arteriosus 1/29 (3%) maternal vs 0/32 paternal; pulmonary atresia 2/29 (7%) maternal vs 0/32 paternal. Observational / small counts. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0001660, HP:0004935, HP:0001636, NCBITaxon:9606); claim-only (semantic_triple: null per DESIGN.md A7: multi-object observational parental-origin comparison)."
 }
