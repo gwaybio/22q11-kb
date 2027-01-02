@@ -11,7 +11,18 @@
   "source_date": "2025-11-28",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -24,11 +35,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -44,6 +60,6 @@
   "pending_id": "209983ac",
   "claim_text": "Among adults with de novo 22q11.2 deletion syndrome (n = 50 proband-parent trios), 84% (42/50) have full-scale IQ scores discordant (non-overlapping 95% confidence intervals) with both parents, while 16% (8/50) overlap with at least one parent.",
   "knowledge_level": "observation",
-  "notes": "Concordance defined as >=1 IQ point overlap between proband and either parent's 95% CI for WASI-II FSIQ. Same Toronto cohort as Fiksinski et al. (2022, PMID:33443009).",
+  "notes": "Concordance defined as >=1 IQ point overlap between proband and either parent's 95% CI for WASI-II FSIQ. Same Toronto cohort as Fiksinski et al. (2022, PMID:33443009). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens); WASI-II has no OBI CURIE (assay_id left null). Claim-only (semantic_triple: null per DESIGN.md A7): measured intrafamilial FSIQ concordance/discordance proportions in proband-parent trios. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "source_quote": "Eighty-four percent (42/50) of probands had a discordant FSIQ score compared to their parents. In eight families (8/50, 16%), there was an overlap between the FSIQ-data of the proband and in at least one of their parents."
 }

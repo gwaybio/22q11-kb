@@ -11,7 +11,18 @@
   "source_date": "2025-11-28",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -24,11 +35,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -44,6 +60,6 @@
   "pending_id": "5fc0443c",
   "claim_text": "In adults with de novo 22q11.2 deletion syndrome (n = 50 trios), the deletion has a more pronounced impact on the Perceptual Reasoning Index (PRI) than on the Verbal Comprehension Index (VCI), with an average 8-point greater biparental mean gap for PRI than VCI (p < 0.001, Cohen's d = 0.508) and lower proband-parent overlap in PRI (12/50, 24%) than in VCI (15/50, 30%).",
   "knowledge_level": "statistical_association",
-  "notes": "Paired comparison of WASI-II VCI and PRI intrafamilial concordance and delta BM in n = 50 adult de novo 22q11.2DS trios (Toronto cohort from Fiksinski et al. 2022, PMID:33443009).",
+  "notes": "Paired comparison of WASI-II VCI and PRI intrafamilial concordance and delta BM in n = 50 adult de novo 22q11.2DS trios (Toronto cohort from Fiksinski et al. 2022, PMID:33443009). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens); WASI-II has no OBI CURIE (assay_id left null). Claim-only (semantic_triple: null per DESIGN.md A7): within-cohort paired comparison of PRI vs VCI biparental mean gaps and concordance proportions. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "source_quote": "A detailed examination of the cognitive data (FSIQ, VCI, and PRI) revealed that a higher proportion of probands exhibited overlapping profiles with their parents in the VCI domain (15/50, 30%) than in the PRI domain (12/50, 24%) (p = < 0.001, Cohen’s D = 0.508) (Supplementary Figs. 1 and 2). On average, there was an 8-point difference in ΔBM between PRI and VCI, indicating that 22q11DS has a more pronounced effect on the PRI domain than on VCI."
 }
