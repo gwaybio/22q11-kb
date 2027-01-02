@@ -690,3 +690,4 @@
 | Wilson 1992 | 1415264 | 5 | 2027-01-01 | c83bf40b, 3f79bbe5, 720e0680, 6dd6be1c, 84fe6116 |
 | Machado 2007 | 17169351 | 12 | 2027-01-01 | c567a2bf,2b0de41b,9c1a6669,ef145733,634f86b8,e782aa02,4741da28,ef48fb0f,58b30cb2,e0f388ac,945636c0,4b916236 |
 | Taylor 2003 | 12765920 | 3 | 2027-01-01 | pending_03b9a792, pending_29a16b82, pending_a9a88ba2 |
+| Stefansson 2002 | 12145742 | 0 | 2027-01-01 | out of scope (0 claims) |
