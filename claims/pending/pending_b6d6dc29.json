@@ -8,7 +8,23 @@
   "source_date": "2021-11-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,20 +35,25 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0003544",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "b6d6dc29",
   "claim_type": "phenotype_association",
@@ -43,5 +64,5 @@
   "assay": "multi-shell diffusion-weighted MRI with tract-based spatial statistics (TBSS)",
   "claim_text": "On multi-shell diffusion-weighted MRI (FWE-corrected p < 0.05, covarying for age, sex, and motion), 22q11.2 deletion carriers (n = 26) exhibit significantly higher white matter fractional anisotropy (FA) than healthy controls (n = 18) across 41% of the white matter skeleton and than 22q11.2 duplication carriers (n = 19) across 66%, whereas 22q11.2 duplication carriers exhibit significantly lower FA than healthy controls across 37% of the skeleton.",
   "source_quote": "Post hoc t tests demonstrated that 22q-del had significantly higher FA than HC in 41% of the WM skeleton, and 22q-dup had significantly lower FA than HC in 37% of the WM skeleton. Further, 22q-del displayed significantly higher FA than 22q-dup in 66% of the WM skeleton (Fig. 1).",
-  "notes": "Overall voxel-wise F-test showed a significant group effect on FA across 54% of the ENIGMA white matter skeleton (5,000 permutations, TFCE, FWE-corrected p < 0.05)."
+  "notes": "Overall voxel-wise F-test showed a significant group effect on FA across 54% of the ENIGMA white matter skeleton (5,000 permutations, TFCE, FWE-corrected p < 0.05). Grounded 2027-01-02 via SRI Name Resolver / Node Normalizer & EBI OLS4 (MONDO:0018923, MONDO:0012020, HP:0002500, UBERON:0003544, OBI:0002985, NCBITaxon:9606). Claim-only (semantic_triple: null): multi-group opposing quantitative FA comparison across 22q11.2 deletion and duplication carriers."
 }

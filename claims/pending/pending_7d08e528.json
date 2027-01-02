@@ -8,7 +8,23 @@
   "source_date": "2021-11-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0034295",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,20 +35,25 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0003544",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "7d08e528",
   "claim_type": "phenotype_association",
@@ -43,5 +64,5 @@
   "assay": "multi-shell diffusion-weighted MRI with TBSS covarying for relative WM or CSF volume",
   "claim_text": "In 22q11.2 deletion carriers versus healthy controls, white matter microstructural differences are largely accounted for by macrostructural volume: adjusting for relative white matter volume eliminates significant differences in FW and F1 and restricts FAT, F2, and Fiso differences, while adjusting for relative CSF volume eliminates significant differences in FAT and F1 and restricts FW, F2, and Fiso differences.",
   "source_quote": "Indeed, when correcting previous analyses for WM volume, differences between 22q-del and HC in FW and F1 were no longer significant, and differences in FAT, F2, and Fiso were more localized (Table 3, Table 4, and Fig. 3). Similarly, when adjusting previous analyses for CSF volume, differences between 22q-del and HC in FAT and F1 were no longer significant, and differences in FW, F2, and Fiso were more localized (Table 3, Table 4, and Fig. 3).",
-  "notes": "Quantitative skeleton percentages (Tables 3 and 4): with CSF volume covariate, 22q-del vs HC FAT drops from 24% to 0%, FW from 49% to 3%, F1 from 8% to 0%, F2 from 28% to 12%, Fiso from 49% to 18%; with WM volume covariate, FAT drops to 1.5%, FW to 0%, F1 to 0%, F2 to 2%, Fiso to 12%."
+  "notes": "Quantitative skeleton percentages (Tables 3 and 4): with CSF volume covariate, 22q-del vs HC FAT drops from 24% to 0%, FW from 49% to 3%, F1 from 8% to 0%, F2 from 28% to 12%, Fiso from 49% to 18%; with WM volume covariate, FAT drops to 1.5%, FW to 0%, F1 to 0%, F2 to 2%, Fiso to 12%. Grounded 2027-01-02 via SRI Name Resolver / Node Normalizer & EBI OLS4 (MONDO:0018923, HP:0002500, HP:0034295, UBERON:0003544, OBI:0002985, NCBITaxon:9606). Claim-only (semantic_triple: null): covariate-adjustment statistical sensitivity analysis (DESIGN.md A7)."
 }

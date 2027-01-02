@@ -8,7 +8,23 @@
   "source_date": "2021-11-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012443",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,20 +35,25 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000955",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "04b6a551",
   "claim_type": "phenotype_association",
@@ -43,5 +64,5 @@
   "assay": "diffusion-weighted MRI macrostructural volumetric segmentation",
   "claim_text": "Across 22q11.2 deletion carriers (n = 26), 22q11.2 duplication carriers (n = 19), and healthy controls (n = 18), ANCOVA (Bonferroni-corrected threshold p < 0.013, covarying for age, sex, and motion) detects no significant overall group effect on total intracranial volume (F = 3.75, p = 0.029) or relative gray matter volume (F = 2.07, p = 0.14).",
   "source_quote": "We did not observe a significant overall group effect on ICV (F = 3.75, df1 = 2, df2 = 58, p = 0.029) or GM volume (F = 2.07, df1 = 2, df2 = 58, p = 0.14).",
-  "notes": "ICV p = 0.029 did not meet the Bonferroni-corrected significance threshold of p < 0.013 across four volumetric ANCOVAs."
+  "notes": "ICV p = 0.029 did not meet the Bonferroni-corrected significance threshold of p < 0.013 across four volumetric ANCOVAs. Grounded 2027-01-02 via SRI Name Resolver / Node Normalizer & EBI OLS4 (MONDO:0018923, MONDO:0012020, HP:0012443, UBERON:0000955, OBI:0002985, NCBITaxon:9606). Claim-only (semantic_triple: null): null statistical finding across groups (DESIGN.md A7)."
 }

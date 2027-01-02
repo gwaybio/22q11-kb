@@ -8,7 +8,23 @@
   "source_date": "2021-11-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,20 +35,25 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0003544",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "d48b67f9",
   "claim_type": "phenotype_association",
@@ -43,5 +64,5 @@
   "assay": "multi-shell diffusion-weighted MRI with TBSS covarying for relative WM or CSF volume",
   "claim_text": "Unlike in 22q11.2 deletion carriers, white matter microstructural abnormalities in 22q11.2 duplication carriers relative to healthy controls (lower FAT, F1, and F2; higher FW and Fiso) remain stable after adding relative CSF volume or relative white matter volume as covariates.",
   "source_quote": "Notably, group differences between 22q-dup and HC remained stable after adding CSF or WM volume as covariates (Table 3, Table 4, and Fig. 3).",
-  "notes": "With CSF or WM volume covariates, 22q-dup vs HC remained lower in FAT (23% with CSF, 7% with WM vs 8% unadjusted), higher in FW (60% vs 59%), lower in F1 (29%/21% vs 26%) and F2 (21%/19% vs 21%), and higher in Fiso (52%/47% vs 48%), supporting distinct underlying pathologies in reciprocal 22q11.2 CNVs."
+  "notes": "With CSF or WM volume covariates, 22q-dup vs HC remained lower in FAT (23% with CSF, 7% with WM vs 8% unadjusted), higher in FW (60% vs 59%), lower in F1 (29%/21% vs 26%) and F2 (21%/19% vs 21%), and higher in Fiso (52%/47% vs 48%), supporting distinct underlying pathologies in reciprocal 22q11.2 CNVs. Grounded 2027-01-02 via SRI Name Resolver / Node Normalizer & EBI OLS4 (MONDO:0012020, MONDO:0018923, HP:0002500, UBERON:0003544, OBI:0002985, NCBITaxon:9606). Claim-only (semantic_triple: null): covariate-adjusted statistical stability comparison (DESIGN.md A7)."
 }
