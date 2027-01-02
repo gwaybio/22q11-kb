@@ -9,7 +9,28 @@
   "source_tier": "primary",
   "status": "pending",
   "semantic_triple": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:6942",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:15551",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0011659",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +41,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "fe65aa80",
@@ -33,5 +59,7 @@
   "tissue": "aortic arch",
   "genotype": "Tbx1neo2/neo2",
   "assay": "gross anatomical dissection",
-  "notes": "Negative result at E13–13.5: Tbx1+/+-carrier (n = 15), Tbx1neo2/neo2-carrier (n = 22), Tbx1neo2/neo2-minoxidil (n = 20). Heart histology at E15–15.5 also showed no septation defects and no alteration of Col2a1/Acan staining."
+  "notes": "Negative result at E13–13.5: Tbx1+/+-carrier (n = 15), Tbx1neo2/neo2-carrier (n = 22), Tbx1neo2/neo2-minoxidil (n = 20). Heart histology at E15–15.5 also showed no septation defects and no alteration of Col2a1/Acan staining. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (MP/UBERON/CL/OBI/CHEBI); RTX-KG2 check unavailable locally (literature.rtx_kg2 absent). Claim-only (DESIGN.md A7: multi-drug negative finding for minoxidil CHEBI:6942 and PGE2 CHEBI:15551 on IAA-B MP:0011659).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001508"
 }

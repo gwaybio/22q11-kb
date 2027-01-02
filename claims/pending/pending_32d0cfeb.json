@@ -8,8 +8,31 @@
   "source_date": "2025-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
-  "related_nodes": [],
+  "semantic_triple": {
+    "subject": "minoxidil",
+    "subject_id": "CHEBI:6942",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "ectopic parathyroid gland",
+    "object_id": "MP:0013574",
+    "result_polarity": "positive"
+  },
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:6942",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0013574",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "32d0cfeb",
@@ -33,5 +61,8 @@
   "tissue": "parathyroid gland",
   "genotype": "Tbx1neo2/neo2",
   "assay": "histology (H&E)",
-  "notes": "Note: the paper text contains a minor typo 'eight8' in the verbatim source_quote. Representative of Tbx1+/+ carrier (n = 8), Tbx1neo2/neo2 carrier (n = 5), and Tbx1neo2/neo2 minoxidil (n = 8)."
+  "notes": "Note: the paper text contains a minor typo 'eight8' in the verbatim source_quote. Representative of Tbx1+/+ carrier (n = 8), Tbx1neo2/neo2 carrier (n = 5), and Tbx1neo2/neo2 minoxidil (n = 8). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (MP/UBERON/CL/OBI/CHEBI); RTX-KG2 check unavailable locally (literature.rtx_kg2 absent). Triple: CHEBI:6942 (minoxidil) BENEFICIAL_IN_MODELS_OF MP:0013574 (ectopic parathyroid gland), positive.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001132",
+  "assay_id": "OBI:0600020"
 }

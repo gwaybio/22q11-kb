@@ -8,8 +8,31 @@
   "source_date": "2025-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
-  "related_nodes": [],
+  "semantic_triple": {
+    "subject": "prostaglandin E2",
+    "subject_id": "CHEBI:15551",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "thymus hypoplasia",
+    "object_id": "MP:0001823",
+    "result_polarity": "positive"
+  },
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:15551",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001823",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "cbe7fdfb",
@@ -33,5 +61,7 @@
   "tissue": "embryonic thymus",
   "genotype": "Tbx1neo2/neo2",
   "assay": "in vivo prenatal drug administration and thymic cell enumeration",
-  "notes": "At E17–17.5 (n = 7), PGE2's effect on Tbx1neo2/neo2 thymic cellularity was more variable and did not reach statistical significance (Fig. 2, E and F)."
+  "notes": "At E17–17.5 (n = 7), PGE2's effect on Tbx1neo2/neo2 thymic cellularity was more variable and did not reach statistical significance (Fig. 2, E and F). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (MP/UBERON/CL/OBI/CHEBI); RTX-KG2 check unavailable locally (literature.rtx_kg2 absent). Triple: CHEBI:15551 (prostaglandin E2 / dinoprostone) BENEFICIAL_IN_MODELS_OF MP:0001823 (thymus hypoplasia), positive (in vivo prenatal rescue).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002370"
 }
