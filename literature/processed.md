@@ -1070,3 +1070,4 @@
 | MacArthur 2024 | 39034963 | 4 | 2027-01-02 | dfc5154d, 9fd7d710, 594b4314, b7948549 |
 | Khongthon 2024 | 38983678 | 8 | 2027-01-02 | 8561a930, 55611839, 11703c87, 5dce7cce, 7a627f92, c94cb42a, e2c07b0f, 8db3b9b3 |
 | Silva 2024 | 38971792 | 9 | 2027-01-02 | pending_81a58e8c, pending_334f141d, pending_38e5cebc, pending_4067b0c4, pending_33600175, pending_8897442f, pending_8e5e9713, pending_2429d8da, pending_546c3365 |
+| Allosso 2024 | 38929841 | 8 | 2027-01-02 | 30b8ed63, 7196fd69, a9de6bdb, 25684a5b, 119f798e, d81db293, 54d225a2, 1351058d |
