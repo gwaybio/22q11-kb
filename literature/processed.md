@@ -997,3 +997,4 @@
 | Pastor 2026 | 41137608 | 15 | 2027-01-01 | pending_37274449, pending_5abe65d9, pending_74432e0a, pending_6389784c, pending_2246dc7e, pending_1fc38bc9, pending_479dae7e, pending_f583cf9f, pending_b22323fb, pending_5e4dd5b9, pending_8de90fa1, pending_c86ef432, pending_2f1c373b, pending_b6003648, pending_39f78afd |
 | Goulart 2025 | 41040272 | 0 | 2027-01-01 | out of scope (0 claims) |
 | Lafranca 2026 | 41046496 | 8 | 2027-01-01 | f089bd0b, 0c54b76a, ad4438b8, e2d07738, ee25d45c, 6a39e68f, 2d43b078, 1837b024 |
+| Ayoub 2025 | 41036238 | 7 | 2027-01-01 | 63c15c72, 687b6df4, 3e726b1f, 4f15e1a1, d3e438d8, 8f23cd79, 5862cdc2 |
