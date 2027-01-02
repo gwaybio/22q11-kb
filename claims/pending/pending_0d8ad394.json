@@ -7,7 +7,18 @@
   "source_year": 2026,
   "source_date": "2026-05-21",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "evidence_strength": 3,
@@ -31,5 +47,8 @@
   "claim_text": "Individuals with 22q11.2 deletion syndrome exhibit significantly greater within-group variability (dispersion) in cortical thickness of the bilateral entorhinal cortex, rostral anterior cingulate cortex, and left precentral gyrus compared with typically developing controls.",
   "source_quote": "In addition, the 22q11DS group showed significantly greater within-group variability in thickness of the bilateral entorhinal cortex, rostral anterior cingulate cortex, and left precentral gyrus compared to controls (Figure 1A).",
   "assay": "T1-weighted structural brain MRI (ENIGMA pipeline, Desikan-Killiany atlas, ComBat harmonization, double generalized linear models)",
-  "notes": "Multisite cross-sectional study (medRxiv preprint); N = 401 22q11DS and N = 351 controls after QC. Increased dispersion in left precentral gyrus and right entorhinal cortex remained significant after adjustment for diagnostic status, antipsychotic medication, and deletion subtype; right rostral anterior cingulate remained significant after diagnostic status and medication use."
+  "notes": "Multisite cross-sectional study (medRxiv preprint); N = 401 22q11DS and N = 351 controls after QC. Increased dispersion in left precentral gyrus and right entorhinal cortex remained significant after adjustment for diagnostic status, antipsychotic medication, and deletion subtype; right rostral anterior cingulate remained significant after diagnostic status and medication use. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923 22q11.2 deletion syndrome; HP:0002538 Abnormal cerebral cortex morphology; UBERON:0000956 cerebral cortex; NCBITaxon:9606 Homo sapiens; OBI:0002985 structural MRI). Claim-only (within-group cortical thickness dispersion/variance finding).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000956",
+  "assay_id": "OBI:0002985"
 }

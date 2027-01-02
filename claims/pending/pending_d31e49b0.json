@@ -7,7 +7,18 @@
   "source_year": 2026,
   "source_date": "2026-05-21",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "evidence_strength": 3,
@@ -31,5 +47,8 @@
   "claim_text": "Regional cortical surface area dispersion in 22q11.2 deletion syndrome spatially correlates with the NIH normative allometric scaling map (r = 0.31, p_spin = 0.013), shows a non-significant trend with the PNC allometric scaling map (r = 0.27, p_spin = 0.055), and does not significantly correlate with developmental (r = 0.03, p_spin = 0.401) or evolutionary (r = 0.07, p_spin = 0.311) cortical expansion maps.",
   "source_quote": "While the dispersion SA map did not exhibit spatial correspondence with the developmental (r = .03, pspin = .401) nor evolutionary (r = .07, pspin = .311) expansion maps, it showed significant spatial correspondence with the NIH allometric scaling map (r = .31, pspin = .013, sFigure 18A-B) and a suggestive but not statistically significant spatial correspondence with the PNC allometric scaling map (r = .27, pspin = .055, sFigure 18C), indicating that regions that exhibit greater variance in SA among 22q11DS tend to correspond to regions that typically expand faster relative to overall brain size in humans.",
   "assay": "T1-weighted structural brain MRI and ENIGMA Toolbox spin permutation testing against normative allometric scaling and cortical expansion maps",
-  "notes": "Multisite cross-sectional study (medRxiv preprint); mean SA map also showed no significant spatial correspondence with any cortical expansion map (r = 0.05 to 0.21, all p_spin > 0.05)."
+  "notes": "Multisite cross-sectional study (medRxiv preprint); mean SA map also showed no significant spatial correspondence with any cortical expansion map (r = 0.05 to 0.21, all p_spin > 0.05). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923 22q11.2 deletion syndrome; HP:0002538 Abnormal cerebral cortex morphology; UBERON:0000956 cerebral cortex; NCBITaxon:9606 Homo sapiens; OBI:0002985 structural MRI). Claim-only (spatial correlation between cortical surface area dispersion and normative allometric scaling/expansion maps).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000956",
+  "assay_id": "OBI:0002985"
 }
