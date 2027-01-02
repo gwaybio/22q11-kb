@@ -7,11 +7,29 @@
   "source_year": 2008,
   "source_date": "2008-06-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Cognitive impairment",
+    "object_id": "HP:0100543",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -19,9 +37,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "7a27e65a",
   "claim_text": "Adolescents with 22q11.2 deletion syndrome (n=18) commit significantly more total source monitoring confusion errors on correctly recognized action statements (19.33+/-8.17) than both age- and IQ-matched controls (n=17, 13.29+/-5.58; Tukey HSD p=0.039) and age-matched typically developing controls (n=17, 12.18+/-7.17; Tukey HSD p=0.012; ANOVA F=5.22, df=2, p=0.009).",
   "claim_type": "phenotype_association",
@@ -30,5 +54,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "However, signiﬁcant differences were found on the total confusions score (F=5.22, df=2, p=0.009). Follow-up Tukey HSD pairwise tests revealed signiﬁcant group differences on 22q11DS and IQcontrols (p=0.039) and 22q11DS and AGEcontrols (p=0.012) contrasts, indicating that participants with 22q11DS made signiﬁcantly more source monitoring confusion errors than both comparison groups (Table 2).",
   "assay": "adapted action monitoring paradigm (Laroi et al. 2005 conditions 3-5)",
-  "notes": "Table 2 and Results; primary finding demonstrating source monitoring deficits in 22q11DS independent of IQ."
+  "notes": "Table 2 and Results; primary finding demonstrating source monitoring deficits in 22q11DS independent of IQ. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (HPO): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0100543 (Cognitive impairment); context NCBITaxon:9606 (Homo sapiens). RTX-KG2 check unavailable (literature.rtx_kg2 absent; TRAPI v1.4 endpoint returned HTTP 404)."
 }
