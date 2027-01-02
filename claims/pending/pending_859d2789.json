@@ -11,7 +11,23 @@
   "source_tier": "primary",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002650",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0000726",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,17 +36,25 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "spine",
+  "tissue_id": "UBERON:0001130",
   "pending_id": "859d2789",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "claim_text": "In patients with 22q11.2 deletion syndrome and non-congenital scoliosis (n = 185), 69% had S-shaped spinal curves, a higher proportion than the 18% previously reported for idiopathic scoliosis in the general population.",
   "source_quote": "Remarkably, the proportion of S-shaped curves was 69%, much higher than the 18% reported earlier for idiopathic scoliosis (Table 1) [23].",
   "assay": "full spine radiography",
-  "notes": "Comparison to idiopathic scoliosis literature value (18%, Abul-Kasim & Ohlin 2010, PMID:20427824) was descriptive without formal statistical testing."
+  "assay_id": null,
+  "notes": "Comparison to idiopathic scoliosis literature value (18%, Abul-Kasim & Ohlin 2010, PMID:20427824) was descriptive without formal statistical testing. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/UBERON): MONDO:0018923 (22q11.2 deletion syndrome, Disease), HP:0002650 (Scoliosis, Phenotype; normalizes to MONDO:0005392, kept as HP Phenotype consistent with accepted claims), MONDO:0000726 (idiopathic scoliosis, Disease); context NCBITaxon:9606 (Homo sapiens), UBERON:0001130 (vertebral column), assay_id null (no exact OBI assay term for full spine radiography). Claim-only (semantic_triple: null per DESIGN.md A7: descriptive morphological comparison of S-shaped curve proportion between 22q11.2DS scoliosis and idiopathic scoliosis). RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }

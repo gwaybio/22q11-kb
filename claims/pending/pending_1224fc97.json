@@ -11,7 +11,33 @@
   "source_tier": "primary",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002650",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002308",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:6000590",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0003312",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,17 +46,25 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "spine",
+  "tissue_id": "UBERON:0001130",
   "pending_id": "1224fc97",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "claim_text": "On complete-spine MRI of 38 patients with 22q11.2 deletion syndrome and non-congenital scoliosis, 10.5% (4/38) had intraspinal anomalies, comprising five total anomalies: one tonsillar herniation, one extradural cyst, one intraspinal lipoma, and two vertebral body abnormalities.",
   "source_quote": "Out of 38 scoliosis patients with 22q11.2DS and an available MRI of the complete spine, four patients (10.5%) had a total of five intraspinal anomalies. The different anomalies were one tonsillar herniation, one extradural cyst, one intraspinal lipoma, and two vertebral body abnormalities.",
   "assay": "magnetic resonance imaging of the complete spine",
-  "notes": "Single specialized 22q11.2DS center MRI cohort (n = 38 after 9 exclusions for congenital spinal anomalies or post-operative-only MRIs). MRIs were clinically indicated (pain, fast progression, or pre-operative screening); prevalence (10.5%) was comparable to 11.4% reported in idiopathic scoliosis."
+  "assay_id": "OBI:0002985",
+  "notes": "Single specialized 22q11.2DS center MRI cohort (n = 38 after 9 exclusions for congenital spinal anomalies or post-operative-only MRIs). MRIs were clinically indicated (pain, fast progression, or pre-operative screening); prevalence (10.5%) was comparable to 11.4% reported in idiopathic scoliosis. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/UBERON/OBI): MONDO:0018923 (22q11.2 deletion syndrome, Disease), HP:0002650 (Scoliosis, Phenotype; normalizes to MONDO:0005392, kept as HP Phenotype consistent with accepted claims), HP:0002308 (Chiari malformation / Cerebellar tonsillar ectopia, Phenotype, for tonsillar herniation), HP:6000590 (Spinal lipoma, Phenotype), HP:0003312 (Abnormal vertebral body morphology, Phenotype); extradural cyst left unmapped (only arachnoid-specific HP:6000849 exists in HPO); context NCBITaxon:9606 (Homo sapiens), UBERON:0001130 (vertebral column), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7: descriptive multi-anomaly MRI screening prevalence across four distinct intraspinal/vertebral findings). RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }
