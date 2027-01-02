@@ -8,7 +8,33 @@
   "source_date": "2025-07-23",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002360",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0001942",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:6000029",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +46,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +74,5 @@
   "assay": "Multidimensional Anxiety Scale for Children 2nd edition (MASC-2) self-report and Sleep Disturbance Scale for Children (SDSC)",
   "claim_text": "Children and adolescents with 22q11.2 deletion syndrome and sleep disturbances (n = 16) report significantly higher self-reported anxiety symptoms on the MASC-2 (total score M = 59.00 vs 52.86, p = 0.018, Cohen's d = 0.73; including GAD, social anxiety, humiliation/rejection, performance fears, physical symptoms, panic, and tense/restless subscales) than those without sleep disturbances (n = 36).",
   "source_quote": "Using t-tests, it was found that participants with sleep disturbances (Group 1) exhibited significantly higher levels of anxiety symptoms compared to those without sleep disturbances (Group 2). The p values and Cohen’s d effect size values derived from the MASC2-Self Report subtests indicated a moderate to high degree of significance in the differences between the subgroups across various subscales.",
-  "notes": "Single-center retrospective exploratory cohort (N = 52, aged 5-18 years; Group 1 n = 16 vs Group 2 n = 36). Independent two-sample t-tests without multiple-comparison correction (Table 2); mean scores did not reach clinical cutoffs."
+  "notes": "Single-center retrospective exploratory cohort (N = 52, aged 5-18 years; Group 1 n = 16 vs Group 2 n = 36). Independent two-sample t-tests without multiple-comparison correction (Table 2); mean scores did not reach clinical cutoffs. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & OLS4 HPO (claim-only per DESIGN.md A7: within-disease subgroup comparison of MASC-2 self-report scores between sleep-disturbance subgroups; RTX-KG2 TRAPI endpoint returned HTTP 404)."
 }

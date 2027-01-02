@@ -8,7 +8,23 @@
   "source_date": "2025-07-23",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002360",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031469",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +36,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "assay": "Children's Depression Inventory 2 (CDI-2) self-report and Sleep Disturbance Scale for Children (SDSC)",
   "claim_text": "Children and adolescents with 22q11.2 deletion syndrome and sleep disturbances (n = 16) exhibit significantly higher negative self-esteem scores on the CDI-2 self-report subscale than those without sleep disturbances (n = 36; M = 50.44 vs 46.83, t(50) = 2.13, p = 0.038, Cohen's d = 0.64).",
   "source_quote": "A statistically significant difference was also observed in the “Negative Self-Esteem” subscale of the CDI-2 (t (50) = 2.13, p = 0.038, d = 0.64), indicating that individuals with sleep problems are more prone to experience low self-esteem and feelings of being unloved.",
-  "notes": "Single-center retrospective exploratory cohort (N = 52, aged 5-18 years; Group 1 n = 16 vs Group 2 n = 36). Uncorrected two-sample t-test (Table 2); mean scores remained below clinical range."
+  "notes": "Single-center retrospective exploratory cohort (N = 52, aged 5-18 years; Group 1 n = 16 vs Group 2 n = 36). Uncorrected two-sample t-test (Table 2); mean scores remained below clinical range. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & OLS4 HPO (claim-only per DESIGN.md A7: within-disease subgroup comparison of CDI-2 Negative Self-Esteem subscale scores; RTX-KG2 TRAPI endpoint returned HTTP 404)."
 }
