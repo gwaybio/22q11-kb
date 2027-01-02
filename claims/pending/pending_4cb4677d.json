@@ -9,7 +9,33 @@
   "source_year": 2020,
   "source_date": "2020-08-18",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011376",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0040106",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0008628",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000389",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,16 +47,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "4cb4677d",
   "claim_type": "phenotype_association",
   "claim_text": "In a 52-year-old male patient with 22q11.2 deletion syndrome and chronic otitis media, temporal bone CT demonstrated bilateral fusion of the vestibule and lateral semicircular canal into a single cavity alongside a dense stapes superstructure, with a normally formed cochlea.",
   "source_quote": "The CT scan showed a dense stapes superstructure, and the vestibule and lateral semicircular canal were fused to a single cavity (Figure 1) These malformations were present bilaterally. The cochlea was formed normally.",
   "tissue": "middle and inner ear",
   "assay": "computed tomography",
-  "notes": "Case 1 of Verheij et al. (2020) case report (n=1 patient). Note missing period after '(Figure 1)' in original PMC XML text."
+  "assay_id": "OBI:0002986",
+  "notes": "Case 1 of Verheij et al. (2020) case report (n=1 patient). Note missing period after '(Figure 1)' in original PMC XML text. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and OLS4 (MONDO:0018923, HP:0011376, HP:0040106, HP:0008628, HP:0000389, NCBITaxon:9606, OBI:0002986); semantic_triple null (multi-phenotype anatomical CT observation); tissue_id left null for composite 'middle and inner ear'."
 }

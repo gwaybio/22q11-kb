@@ -9,11 +9,33 @@
   "source_year": 2020,
   "source_date": "2020-08-18",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011454",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000405",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal malleus morphology",
+    "object_id": "HP:0011454"
+  },
   "source_tier": "primary",
   "bel_notation": null,
   "curation_history": [
@@ -21,16 +43,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "67142ab6",
   "claim_type": "phenotype_association",
   "claim_text": "Intraoperative middle ear inspection in a 10-year-old female patient with 22q11.2 deletion syndrome and conductive hearing loss identified epitympanic fixation of the malleus together with an atrophic, anteriorly fixated manubrium of the malleus.",
   "source_quote": "There was an epitympanic fixation of the malleus, which was curetted. In addition, the manubrium of the malleus was atrophic and anteriorly fixated, and therefore removed.",
   "tissue": "middle ear",
+  "tissue_id": "UBERON:0001756",
   "assay": "middle ear inspection",
-  "notes": "Case 2 of Verheij et al. (2020) case report (n=1 patient); classified in Discussion as a Teunissen and Cremers Class III middle ear anomaly. Removal resulted in a mobile ossicular chain."
+  "notes": "Case 2 of Verheij et al. (2020) case report (n=1 patient); classified in Discussion as a Teunissen and Cremers Class III middle ear anomaly. Removal resulted in a mobile ossicular chain. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and OLS4 (MONDO:0018923 HAS_PHENOTYPE HP:0011454; also HP:0000405, NCBITaxon:9606, UBERON:0001756); no OBI term for middle ear inspection."
 }

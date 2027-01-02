@@ -9,7 +9,23 @@
   "source_year": 2020,
   "source_date": "2020-08-18",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011454",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000365",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,16 +37,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "0c204ce4",
   "claim_type": "clinical_outcome",
   "claim_text": "Following ossicular chain surgery for malleus fixation in a 10-year-old female patient with 22q11.2 deletion syndrome, hearing improved mainly in the low frequencies with a postoperative air-bone gap of 25 dB HL averaged over 0.5-4 kHz.",
   "source_quote": "In our patient, although her hearing improved mainly in the low frequencies, the air-bone gap postoperatively was 25 dB HL, averaged over frequencies 0.5–4 kHz.",
   "tissue": "middle ear",
+  "tissue_id": "UBERON:0001756",
   "assay": "pure tone audiometry",
-  "notes": "Case 2 of Verheij et al. (2020) case report (n=1 patient) following curettage of epitympanic malleus fixation and removal of the atrophic, anteriorly fixated malleus manubrium. Results text also reports improvement at 0.25, 5 [apparent paper typo for 0.5], 1, and 2 kHz."
+  "notes": "Case 2 of Verheij et al. (2020) case report (n=1 patient) following curettage of epitympanic malleus fixation and removal of the atrophic, anteriorly fixated malleus manubrium. Results text also reports improvement at 0.25, 5 [apparent paper typo for 0.5], 1, and 2 kHz. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and OLS4 (MONDO:0018923, HP:0011454, HP:0000365, NCBITaxon:9606, UBERON:0001756); semantic_triple null (claim-only measured surgical/audiometric outcome; no OBI term for pure tone audiometry)."
 }
