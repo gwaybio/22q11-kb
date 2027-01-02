@@ -13,8 +13,27 @@
   "source_date": "2022-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "ANCOVA with total UPenn COVID-19 Stressor List score as dependent variable, controlling for respondent type, CNV type, region, dwelling type, and pandemic wave.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "name": "chromosome 22q11.2 microduplication syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0100096",
+      "name": "COVID-19",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "ANCOVA with total UPenn COVID-19 Stressor List score as dependent variable, controlling for respondent type, CNV type, region, dwelling type, and pandemic wave. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), MONDO:0100096 (COVID-19), NCBITaxon:9606 (Homo sapiens); assay_id left null (online survey). Claim-only (semantic_triple: null, DESIGN.md A7): measured COVID-19 worry survey score associated with medical disruption health effects; RTX-KG2 triple check N/A.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -28,10 +47,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "assay": "Online survey (UPenn COVID-19 Stressor List and medical care disruption questionnaire via REDCap)"
+  "organism_id": "NCBITaxon:9606",
+  "assay": "Online survey (UPenn COVID-19 Stressor List and medical care disruption questionnaire via REDCap)",
+  "assay_id": null
 }
