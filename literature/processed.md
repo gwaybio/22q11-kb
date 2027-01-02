@@ -836,3 +836,4 @@
 | Swillen 1997 | 9192263 | 15 | 2027-01-01 | ebd1a0d0, 5e49257b, 8e4d44ed, 33ab39bc, 345a8799, dcdaf7cd, 83c59ca9, 1d779389, 14f406a4, 65ec1ade, a502fdd4, 9749c667, bbaebd67, 768c5e14, add9de28 |
 | Shifman 2002 | 12402217 | 8 | 2027-01-01 | 7bb5e2c9, 85dcd393, d67dc283, a50e192e, 6cba2409, df1908b5, 375b3ea4, 0d14dfaa |
 | Brzustowicz 2012 | 23248646 | 3 | 2027-01-01 | 66839252, 55302054, 71a9904a |
+| Debbane 2008 | 18005497 | 9 | 2027-01-01 | pending_5eac7423, pending_bd6b6ae2, pending_6727f4c0, pending_1cbbea73, pending_7a27e65a, pending_9aaea9da, pending_69ab5da2, pending_2e713e82, pending_d0ff068e |
