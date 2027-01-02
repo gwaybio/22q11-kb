@@ -8,7 +8,38 @@
   "source_date": "2024-11-08",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:5801",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:2948",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:8382",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007915",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012740",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +50,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +79,5 @@
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "source_quote": "The platelet count remained within a normal range as well. Currently, her prednisone dose has been reduced to 2.5 mg per day, while maintaining the original dose of oral hydroxychloroquine and azathioprine.",
-  "notes": "Single case report; initial regimen was prednisone 10 mg/day and hydroxychloroquine 0.1 g twice daily, with azathioprine 50 mg/day added as a steroid-sparing agent."
+  "notes": "Single case report; initial regimen was prednisone 10 mg/day and hydroxychloroquine 0.1 g twice daily, with azathioprine 50 mg/day added as a steroid-sparing agent. Grounded 2027-01-02 via SRI Name Resolver and SRI Node Normalizer; RTX-KG2 check N/A (claim-only). Claim-only (semantic_triple: null per DESIGN.md A7: three-drug combination maintenance regimen sustaining clinical remission and normal platelet counts). Entities: CHEBI:5801 (Hydroxychloroquine), CHEBI:2948 (Azathioprine), CHEBI:8382 (Prednisone), MONDO:0007915 (systemic lupus erythematosus), MONDO:0012740 (chromosome 22q11.2 deletion syndrome, distal), MONDO:0018923 (22q11.2 deletion syndrome). Context: NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded."
 }

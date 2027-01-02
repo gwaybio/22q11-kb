@@ -8,7 +8,33 @@
   "source_date": "2024-11-08",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012740",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007915",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002097",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001747",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +45,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +74,5 @@
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "source_quote": "The computed tomography scan showed paraseptal emphysema and reduced liver parenchyma density, while B-ultrasonography indicated accessory spleen.",
-  "notes": "Single case report; authors note no prior literature linking paraseptal emphysema to 22q11.2DS and speculate it may relate to autoimmune features."
+  "notes": "Single case report; authors note no prior literature linking paraseptal emphysema to 22q11.2DS and speculate it may relate to autoimmune features. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO); RTX-KG2 check N/A (claim-only). Claim-only (semantic_triple: null per DESIGN.md A7: multi-finding imaging profile across two co-occurring conditions). Entities: MONDO:0012740 (chromosome 22q11.2 deletion syndrome, distal), MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0007915 (systemic lupus erythematosus), HP:0002097 (Emphysema), HP:0001747 (Accessory spleen); reduced liver parenchyma density lacks an exact HPO term and is left ungrounded. Context: NCBITaxon:9606 (Homo sapiens); composite imaging assay left ungrounded."
 }
