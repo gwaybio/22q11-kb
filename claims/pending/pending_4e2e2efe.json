@@ -10,7 +10,18 @@
   "source_date": "2025-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,10 +33,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +59,5 @@
   "claim_type": "genetic_association",
   "knowledge_level": "statistical_association",
   "source_quote": "The results of this study confirm that the prevalence of PD is considerably higher in 22q11.2DS (1.8%) compared to the general population (0.3%, SMR 27.9).",
-  "notes": "SMR analysis restricted to adults aged 40-69 years (n = 192) due to availability of general population prevalence data >=40 years and small sample aged >=70 years (n = 4). Results section reports SMR = 27.9 (95% CI: 14.9-46.8). Reinforces C9300 (PMID:24018986)."
+  "notes": "SMR analysis restricted to adults aged 40-69 years (n = 192) due to availability of general population prevalence data >=40 years and small sample aged >=70 years (n = 4). Results section reports SMR = 27.9 (95% CI: 14.9-46.8). Reinforces C9300 (PMID:24018986). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005180 (Parkinson disease), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7; Disease-to-Disease SMR statistical association matching C9300, no Disease->Disease predicate in edge_constraints.yaml). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

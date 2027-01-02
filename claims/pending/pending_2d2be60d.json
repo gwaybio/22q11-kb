@@ -10,7 +10,18 @@
   "source_date": "2025-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,10 +33,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +59,5 @@
   "claim_type": "phenotype_association",
   "knowledge_level": "statistical_association",
   "source_quote": "When patients with uncertain PD were included, the prevalence was 3.4% (95% CI: 2.2–4.6, n = 29/856) in the total sample, and 23.7% (95% CI: 15.0–32.9, n = 22/93) in those aged 50 years and older. The SMR for this expanded PD definition was 57.3 (95% CI: 37.9–83.4).",
-  "notes": "Secondary analysis incorporating 14 adults with uncertain PD (e.g., deferred definite diagnosis due to antipsychotic medication exposure in 10/14 cases or incomplete documentation of formal criteria)."
+  "notes": "Secondary analysis incorporating 14 adults with uncertain PD (e.g., deferred definite diagnosis due to antipsychotic medication exposure in 10/14 cases or incomplete documentation of formal criteria). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005180 (Parkinson disease), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7; Disease-to-Disease expanded prevalence/SMR sensitivity analysis with no Disease->Disease predicate in edge_constraints.yaml). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

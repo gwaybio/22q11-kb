@@ -10,7 +10,28 @@
   "source_date": "2025-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:35476",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,10 +43,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +69,5 @@
   "claim_type": "clinical_outcome",
   "knowledge_level": "statistical_association",
   "source_quote": "Cox regression analysis did not show any association between sex (HR 0.59, 95% CI 0.21–1.63, P = 0.31), presence of intellectual disability (HR 0.98, 95% CI 0.32–3.05, P = 0.98), or history of antipsychotic medication use (HR 1.74, 95% CI 0.56–5.45, P = 0.34) with age‐specific PD risk (Table S4).",
-  "notes": "Multivariable Cox regression predicting age-specific definite PD risk across n = 821 adults with complete predictor data (Table S4)."
+  "notes": "Multivariable Cox regression predicting age-specific definite PD risk across n = 821 adults with complete predictor data (Table S4). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005180 (Parkinson disease), HP:0001249 (Intellectual disability; normalizes to MONDO:0001071 in Node Normalizer, kept as HP:0001249 Phenotype per project convention), CHEBI:35476 (antipsychotic agent), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7; null multivariable Cox regression predictors including generic antipsychotic drug class). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
