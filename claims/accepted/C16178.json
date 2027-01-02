@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "ff6e3a35",
+  "claim_id": "C16178",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "In a prospective Moroccan pediatric cohort of 22 confirmed 22q11.2 deletion syndrome patients, hypocalcemia occurred in 17 of 22 patients (77.3%), with hypoparathyroidism diagnosed in 8 of the 17 hypocalcemic patients (36.4% of the cohort).",
+  "claim_text": "In a prospective Moroccan pediatric cohort of 22 confirmed 22q11.2 deletion syndrome patients assessed by Doppler echocardiography, congenital cardiac malformations were present in 19 of 22 patients (86.4%).",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
@@ -12,7 +12,7 @@
   "source_year": 2025,
   "source_date": "2025-02-05",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
@@ -21,16 +21,11 @@
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0002901",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0000829",
+      "identifier": "HP:0001627",
       "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "Prospective Moroccan pediatric 22q11.2DS cohort (n=22 confirmed by FISH). Grounding (2027-01-02): SRI Name Resolver, SRI Node Normalizer, EBI OLS4 (MONDO:0018923, HP:0002901 [Hypocalcemia], HP:0000829 [Hypoparathyroidism], NCBITaxon:9606); RTX-KG2 check skipped (literature.rtx_kg2 helper unavailable in worktree).",
+  "notes": "Prospective Moroccan pediatric 22q11.2DS cohort (n=22 confirmed by FISH); inclusion required >=2 major signs of DiGeorge syndrome. Grounding (2027-01-02): SRI Name Resolver, SRI Node Normalizer, EBI OLS4 (MONDO:0018923, HP:0001627 [Abnormal heart morphology], NCBITaxon:9606, UBERON:0000948 [heart]); RTX-KG2 check skipped (literature.rtx_kg2 helper unavailable in worktree).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -38,12 +33,12 @@
     "subject": "22q11.2 deletion syndrome",
     "subject_id": "MONDO:0018923",
     "predicate": "HAS_PHENOTYPE",
-    "object": "Hypocalcemia",
-    "object_id": "HP:0002901",
+    "object": "Abnormal heart morphology",
+    "object_id": "HP:0001627",
     "result_polarity": "positive"
   },
   "bel_notation": null,
-  "source_quote": "Hypocalcemia was present in 17 out of 22 patients, and among these, 8 out of 17 had hypoparathyroidism.",
+  "source_quote": "The results of the Doppler echocardiography are as follows: three cases had no cardiac malformations, while a significant majority, 19/22, had cardiac malformations detailed in Table 2.",
   "curation_history": [
     {
       "event": "extracted",
@@ -54,6 +49,11 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -64,12 +64,12 @@
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue": null,
-  "tissue_id": null,
+  "tissue": "heart",
+  "tissue_id": "UBERON:0000948",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay": null,
+  "assay": "Doppler echocardiography",
   "assay_id": null,
   "variant": null
 }

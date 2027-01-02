@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "b28be2bf",
+  "claim_id": "C16179",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Pulmonary atresia with ventricular septal defect (PA/VSD) occurred in 4 of 22 confirmed pediatric 22q11.2 deletion syndrome patients (18.2%) in a Moroccan cohort.",
+  "claim_text": "Tetralogy of Fallot was the most common congenital heart defect in a Moroccan pediatric cohort of 22q11.2 deletion syndrome, occurring in 8 of 22 confirmed patients (36.4%).",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
@@ -12,36 +12,33 @@
   "source_year": 2025,
   "source_date": "2025-02-05",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Disease",
-      "identifier": "MONDO:0008343",
-      "edge_type": "HAS_OBJECT"
+      "edge_type": "HAS_SUBJECT"
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0010882",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0001629",
+      "identifier": "HP:0001636",
       "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "Prospective Moroccan pediatric 22q11.2DS cohort (n=22 confirmed by FISH). Grounding (2027-01-02): SRI Name Resolver, SRI Node Normalizer, EBI OLS4 (MONDO:0018923, MONDO:0008343 [pulmonary atresia with ventricular septal defect], HP:0010882 [Pulmonary valve atresia], HP:0001629 [Ventricular septal defect], NCBITaxon:9606, UBERON:0000948 [heart]). Claim-only (semantic_triple: null): composite PA/VSD has no single HP phenotype term and HAS_PHENOTYPE requires a Phenotype object; RTX-KG2 check skipped (literature.rtx_kg2 helper unavailable in worktree).",
+  "notes": "Prospective Moroccan pediatric 22q11.2DS cohort (n=22 confirmed by FISH). Grounding (2027-01-02): SRI Name Resolver, SRI Node Normalizer, EBI OLS4 (MONDO:0018923, HP:0001636 [Tetralogy of Fallot], NCBITaxon:9606, UBERON:0000948 [heart]); RTX-KG2 check skipped (literature.rtx_kg2 helper unavailable in worktree).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Tetralogy of Fallot",
+    "object_id": "HP:0001636",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "source_quote": "Pulmonary atresia with ventricular septal defect (PA/VSD) was observed in 4 out of 22 patients, representing a congenital heart defect present at birth.",
+  "source_quote": "Tetralogy of Fallot is the most common cyanotic congenital heart disease in children beyond the neonatal period 26,28,29, accounting for 8 out of 22 cases in our study.",
   "curation_history": [
     {
       "event": "extracted",
@@ -52,6 +49,11 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
