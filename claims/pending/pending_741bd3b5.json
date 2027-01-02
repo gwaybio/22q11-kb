@@ -8,7 +8,28 @@
   "source_date": "2022-11-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18596",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18595",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001823",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -28,11 +54,14 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
-  "source_quote": "We confirmed this by flow cytometric assays. Thus, a statistically significant increase in the percentage of Pdgfrβ+Pdgfrα–/lo cells was evident in the Tbx1neo2/neo2 thymuses relative to controls (Supplemental Figure 12).",
+  "source_quote": "We confirmed this by flow cytometric assays. Thus, a statistically significant increase in the percentage of Pdgfr\u03b2+Pdgfr\u03b1\u2013/lo cells was evident in the Tbx1neo2/neo2 thymuses relative to controls (Supplemental Figure 12).",
   "organism": "mouse",
   "cell_type": "pericyte",
   "tissue": "embryonic thymus",
   "genotype": "Tbx1neo2/neo2",
   "assay": "flow cytometry and single-cell RNA-Seq",
-  "notes": "Corresponds to scRNA-Seq mesenchymal cluster M-5 (Pdgfrb+ pericyte/vascular smooth muscle population), which was overrepresented in Tbx1neo2/neo2 lobes."
+  "notes": "Corresponds to scRNA-Seq mesenchymal cluster M-5 (Pdgfrb+ pericyte/vascular smooth muscle population), which was overrepresented in Tbx1neo2/neo2 lobes. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (MP/HP/GO/UBERON/CL/OBI/CHEBI); RTX-KG2 endpoint returned HTTP 404 / local rtx_kg2 helper unavailable. Claim-only (DESIGN.md A7: quantitative cell-subset proportion shift observation).",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000669",
+  "tissue_id": "UBERON:0002370"
 }

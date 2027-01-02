@@ -8,7 +8,23 @@
   "source_date": "2022-11-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18595",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001823",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -28,11 +49,14 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
-  "source_quote": "However, the Tbx1neo2/neo2 clusters had a statistically significant reduction in mesenchymal cell expansion (Figure 7, D–F). This contrasted with the normal differentiation and expansion of TECs from control and Tbx1neo2/neo2 thymuses, after these cells had been sorted and cultured in EpiCult differentiation media (Figure 7F).",
+  "source_quote": "However, the Tbx1neo2/neo2 clusters had a statistically significant reduction in mesenchymal cell expansion (Figure 7, D\u2013F). This contrasted with the normal differentiation and expansion of TECs from control and Tbx1neo2/neo2 thymuses, after these cells had been sorted and cultured in EpiCult differentiation media (Figure 7F).",
   "organism": "mouse",
   "cell_type": "mesenchymal cell",
   "tissue": "embryonic thymus",
   "genotype": "Tbx1neo2/neo2",
   "assay": "colony-forming unit (CFU) assay",
-  "notes": "CFU/plate cluster counts were similar between genotypes, but cell expansion within clusters was significantly reduced for Tbx1neo2/neo2 mesenchymal cells."
+  "notes": "CFU/plate cluster counts were similar between genotypes, but cell expansion within clusters was significantly reduced for Tbx1neo2/neo2 mesenchymal cells. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (MP/HP/GO/UBERON/CL/OBI/CHEBI); RTX-KG2 endpoint returned HTTP 404 / local rtx_kg2 helper unavailable. Claim-only (DESIGN.md A7: cell-type-specific CFU expansion contrast between mesenchymal cells and TECs).",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0008019",
+  "tissue_id": "UBERON:0002370"
 }

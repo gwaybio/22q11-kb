@@ -8,7 +8,38 @@
   "source_date": "2022-11-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:15218",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0060070",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0120192",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0038112",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007229",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +50,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -28,11 +64,15 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "Pathway analyses revealed that Wnt/β-catenin, tight junction, hepatic fibrosis, hotair, IL-8, integrin, and ILK signaling pathways were all affected in the Tbx1neo2/neo2 mesenchymal subsets relative to control and Foxn1 thymuses (Figure 5D and Supplemental Table 4).",
+  "source_quote": "Pathway analyses revealed that Wnt/\u03b2-catenin, tight junction, hepatic fibrosis, hotair, IL-8, integrin, and ILK signaling pathways were all affected in the Tbx1neo2/neo2 mesenchymal subsets relative to control and Foxn1 thymuses (Figure 5D and Supplemental Table 4).",
   "organism": "mouse",
   "cell_type": "mesenchymal cell",
   "tissue": "embryonic thymus",
   "genotype": "Tbx1neo2/neo2",
   "assay": "single-cell RNA-Seq pathway analysis",
-  "notes": "Several of these same signaling pathways were also impacted in the single endothelial cell cluster (En-1)."
+  "notes": "Several of these same signaling pathways were also impacted in the single endothelial cell cluster (En-1). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (MP/HP/GO/UBERON/CL/OBI/CHEBI); RTX-KG2 endpoint returned HTTP 404 / local rtx_kg2 helper unavailable. Claim-only (DESIGN.md A7: multi-pathway scRNA-Seq dysregulation observation).",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0008019",
+  "tissue_id": "UBERON:0002370",
+  "assay_id": "OBI:0002631"
 }
