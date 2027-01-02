@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "d5e33101",
+  "claim_id": "C17406",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "The age-related increase in the proportion of peripheral blood CD8alphaalpha+ T cells is significantly blunted in patients with 22q11.2 deletion syndrome compared to age-matched controls (ANCOVA slope comparison, P = 0.011).",
+  "claim_text": "Patients with 22q11.2 deletion syndrome exhibit a significantly lower peripheral blood CD4/CD8 T cell ratio than age-matched controls (P = 0.0388).",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
@@ -11,21 +11,33 @@
   "source_title": "Maturational alterations of peripheral T cell subsets and cytokine gene expression in 22q11.2 deletion syndrome.",
   "source_year": 2006,
   "source_date": "2006-04-01",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033222",
       "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "Analysis of covariance comparing regression slopes across age (2-247 months) in 15 patients (n=29-42 samples) vs 32 controls. Claim-only (age-related longitudinal slope comparison; CL lacks peripheral blood CD8alphaalpha+ T cell term). Grounded 2027-01-02 via SRI Name Resolver / Node Normalizer + OLS4 (MONDO/HP/CL/UBERON/OBI).",
+  "notes": "15 patients (43 samples) vs 32 age-matched controls; Mann-Whitney U-test. HP:0033222 (Inverted CD4:CD8 ratio; exact HPO synonym Decreased CD4:CD8 ratio). Grounded 2027-01-02 via SRI Name Resolver / Node Normalizer + OLS4 (MONDO/HP/CL/UBERON/OBI).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Inverted CD4:CD8 ratio",
+    "object_id": "HP:0033222",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
-  "source_quote": "The proportion of CD8αα + cells increased in controls during the observation period, the slope index of which was larger than that in patients ( P = 0·011, patient: y = 0·0014x + 5·5213, control: y = 0·0324x + 2·9278).",
+  "source_quote": "The CD4/CD8 ratio was lower in patients than in controls ( P = 0\u00b70388).",
   "bel_notation": null,
   "curation_history": [
     {
@@ -37,15 +49,21 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
   "tissue": "peripheral blood",
-  "cell_type": "CD8alphaalpha+ T cell",
+  "cell_type": "T cell",
   "assay": "flow cytometry",
   "organism_id": "NCBITaxon:9606",
   "tissue_id": "UBERON:0000178",
+  "cell_type_id": "CL:0000084",
   "assay_id": "OBI:0000916"
 }
