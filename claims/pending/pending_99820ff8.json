@@ -8,9 +8,37 @@
   "source_date": "2024-05-02",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "decreased length of long bones",
+    "object_id": "MP:0004686",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004686",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004359",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002764",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +48,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "99820ff8",
@@ -33,5 +66,6 @@
   "genotype": "Tbx1loxP/KO;Mesp1-Cre",
   "assay": "alizarin red and Alcian blue skeletal staining",
   "source_quote": "In the long bones of the forelimb and hindlimb, Tbx1-KO and Tbx1loxP/KO;Mesp1-Cre neonates showed approximately a 15% reduction in the length of the ossified shaft at the ulna and tibia (Figures 4F and S8C).",
-  "notes": "Distal limb shortening in mesoderm-specific Tbx1-KO neonates. Split from global Tbx1-KO neonates (pending_8a385332)."
+  "notes": "Distal limb shortening in mesoderm-specific Tbx1-KO neonates. Split from global Tbx1-KO neonates (pending_8a385332). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer, OLS4 (MP/HP/UBERON/OBI), Cellosaurus, MGI.",
+  "organism_id": "NCBITaxon:10090"
 }

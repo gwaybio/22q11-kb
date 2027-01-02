@@ -8,9 +8,27 @@
   "source_date": "2024-05-02",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal odontoid process morphology",
+    "object_id": "MP:0004659",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004659",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +38,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "0fb54fa2",
@@ -33,5 +56,8 @@
   "genotype": "Tbx1tm1.1Dsr/Tbx1tm1.1Dsr (Tbx1-KO)",
   "assay": "safranin O/haematoxylin/Fast Green histology and skeletal staining",
   "source_quote": "In Tbx1-KO embryos, the odontoid process was inclined ventrally toward the displaced basioccipital bones, resulting in a forward-inclined neck (Figures 4B and 4C).",
-  "notes": "Observed in sagittal sections of E14.5 Tbx1-KO embryos and neonatal skeletal preparations. Split from mesoderm-specific Tbx1-KO genotype (pending_23ca18ac)."
+  "notes": "Observed in sagittal sections of E14.5 Tbx1-KO embryos and neonatal skeletal preparations. Split from mesoderm-specific Tbx1-KO genotype (pending_23ca18ac). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer, OLS4 (MP/HP/UBERON/OBI), Cellosaurus, MGI.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002413",
+  "genotype_id": "MGI:3510040"
 }

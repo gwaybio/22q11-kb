@@ -8,9 +8,27 @@
   "source_date": "2024-05-02",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal cervical vertebrae morphology",
+    "object_id": "MP:0003048",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003048",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +38,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "52a59797",
@@ -33,5 +56,8 @@
   "genotype": "Tbx1tm1.1Dsr/Tbx1tm1.1Dsr (Tbx1-KO)",
   "assay": "alizarin red and Alcian blue skeletal staining and morphometric measurement",
   "source_quote": "Consistently, Tbx1-KO neonates showed hypoplasia of the cervical vertebrae (Figures 4C and 4D). The dorsal heights and widths of the ossified lesions of the cervical vertebrae were significantly reduced, and the C2 angle was flattened in Tbx1-KO mice (Figures 4C and 4D).",
-  "notes": "n = 4 per genotype; Student's t test (p < 0.05 to p < 0.01; Figure 4D)."
+  "notes": "n = 4 per genotype; Student's t test (p < 0.05 to p < 0.01; Figure 4D). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer, OLS4 (MP/HP/UBERON/OBI), Cellosaurus, MGI.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002413",
+  "genotype_id": "MGI:3510040"
 }
