@@ -8,9 +8,32 @@
   "source_date": "2025-02-11",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Increased mean platelet volume",
+    "object_id": "HP:0011877",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011877",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0009276",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +42,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -26,12 +54,15 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "blood",
+  "tissue_id": "UBERON:0000178",
   "pending_id": "b54e9711",
   "claim_text": "All 4 pediatric DiGeorge syndrome patients identified with proximal 22q11.2 deletions exhibited large platelets on 100% of complete blood counts, consistent with Bernard-Soulier-like features.",
   "claim_type": "genetic_association",
   "source_quote": "In our study, four patients (numbers 2, 3, 4, and 8) were identified to have proximal deletions, and all of them exhibited 100% large platelets on CBC, suggesting features consistent with Bernard-Soulier syndrome.",
   "cell_type": "platelet",
+  "cell_type_id": "CL:0000233",
   "assay": "complete blood count; FISH; chromosomal microarray",
-  "notes": "Patient 3 array (CytoScan) showed a 2,182 kb heterozygous interstitial deletion at 22q11.21 encompassing 47 OMIM genes including TBX1 and GP1BB; patient 2 had FISH (N25, D22S75-), patient 8 had aCGH arr[GRCh37] 22q11.21(18729944_21589480)x1, and patient 4 was diagnosed by FISH."
+  "notes": "Patient 3 array (CytoScan) showed a 2,182 kb heterozygous interstitial deletion at 22q11.21 encompassing 47 OMIM genes including TBX1 and GP1BB; patient 2 had FISH (N25, D22S75-), patient 8 had aCGH arr[GRCh37] 22q11.21(18729944_21589480)x1, and patient 4 was diagnosed by FISH. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and OLS HPO (MONDO:0018923, HP:0011877, MONDO:0009276 Bernard-Soulier syndrome; context NCBITaxon:9606, UBERON:0000178, CL:0000233); RTX-KG2 v1.4 endpoint returned HTTP 404."
 }

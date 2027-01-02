@@ -10,7 +10,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +25,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -26,12 +37,15 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "blood",
+  "tissue_id": "UBERON:0000178",
   "pending_id": "0fc2cd25",
   "claim_text": "Pediatric patients with DiGeorge syndrome (n=8) had a mean platelet count of 194,295/uL (range 4,000-490,000/uL) and a mean platelet volume (MPV) of 10.822 fL (range 8.0-15.1 fL) across routine complete blood counts.",
   "claim_type": "phenotype_association",
   "source_quote": "Patients with DiGeorge syndrome had a mean platelet count of 194,295/µL (range, 4,000-490,000/µL) and mean MPV was 10.822 fL (range, 8.0-15.1 fL).",
   "cell_type": "platelet",
+  "cell_type_id": "CL:0000233",
   "assay": "complete blood count (Siemens Advia 2120i hematology analyzer)",
-  "notes": "Retrospective single-center cohort (n=8; mean 14.25 CBCs per patient, range 6-42). Note: Table 2 lists patient 1 platelet count range as 198-566 (x10^3/uL), slightly above the 490,000/uL upper range stated in the Results text, and Table 2 column headers omit the x10^3 unit."
+  "notes": "Retrospective single-center cohort (n=8; mean 14.25 CBCs per patient, range 6-42). Note: Table 2 lists patient 1 platelet count range as 198-566 (x10^3/uL), slightly above the 490,000/uL upper range stated in the Results text, and Table 2 column headers omit the x10^3 unit. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer (MONDO:0018923; context NCBITaxon:9606, UBERON:0000178, CL:0000233); claim-only (semantic_triple: null per DESIGN.md A7) because it reports quantitative cohort summary measurements rather than a single directional phenotype edge."
 }

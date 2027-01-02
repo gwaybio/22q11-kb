@@ -8,9 +8,27 @@
   "source_date": "2025-02-11",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Thrombocytopenia",
+    "object_id": "HP:0001873",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001873",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +37,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -26,12 +49,15 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "blood",
+  "tissue_id": "UBERON:0000178",
   "pending_id": "50c96799",
   "claim_text": "In a retrospective cohort of 8 pediatric patients with DiGeorge syndrome (22q11.2 deletion syndrome), 7 of 8 (87.5%) experienced thrombocytopenia at least once during follow-up.",
   "claim_type": "phenotype_association",
   "source_quote": "Seven out of eight patients had thrombocytopenia at least once during their follow-up period, while all of them had large platelets at least in 57% of their encounters.",
   "cell_type": "platelet",
+  "cell_type_id": "CL:0000233",
   "assay": "complete blood count (Siemens Advia 2120i hematology analyzer)",
-  "notes": "Thrombocytopenia defined as platelet count <150 x 10^3/uL; cohort of 8 pediatric patients (mean age 5.125 years, 4 males, 4 females; mean 14.25 CBCs per patient, range 6-42). Two patients (patients 2 and 3) had thrombocytopenia in >80% of CBCs (88% and 100%)."
+  "notes": "Thrombocytopenia defined as platelet count <150 x 10^3/uL; cohort of 8 pediatric patients (mean age 5.125 years, 4 males, 4 females; mean 14.25 CBCs per patient, range 6-42). Two patients (patients 2 and 3) had thrombocytopenia in >80% of CBCs (88% and 100%). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and OLS HPO (MONDO:0018923, HP:0001873; context NCBITaxon:9606, UBERON:0000178, CL:0000233); RTX-KG2 v1.4 endpoint returned HTTP 404."
 }
