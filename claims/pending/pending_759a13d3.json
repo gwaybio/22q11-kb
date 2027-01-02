@@ -8,22 +8,55 @@
   "source_date": "2025-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0030820",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000414",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal facial shape",
+    "object_id": "HP:0001999",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +76,5 @@
   "assay": "MLPA (SALSA P250-DiGeorge and P324-22q11) and clinical phenotyping (22q11.2 Consortium criteria)",
   "claim_text": "Suggestive craniofacial dysmorphism (including hooded eyelids and a bulbous nose tip) was present in 100% of MLPA-positive Mexican patients with 22q11.2 deletion syndrome, distinguishing them from MLPA-negative patients with suspected 22q11.2DS.",
   "source_quote": "The observation that all MLPA‐positive patients displayed suggestive facial dysmorphism supports the notion that characteristic facies, including hooded eyelids and a bulbous nose tip, increases the probability of detecting the deletion (Farrera et al. 2019).",
-  "notes": "Table 2 comparison: craniofacial dysmorphism in 43/43 (100%) MLPA-positive vs 32/37 (86.5%) MLPA-negative patients, p = 0.013 (one of only two significantly different features alongside immunodeficiency)."
+  "notes": "Table 2 comparison: craniofacial dysmorphism in 43/43 (100%) MLPA-positive vs 32/37 (86.5%) MLPA-negative patients, p = 0.013 (one of only two significantly different features alongside immunodeficiency). Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer and EBI OLS4 (MONDO, HPO, NCBIGene, UBERON, NCBITaxon); RTX-KG2 TRAPI v1.4 endpoint unavailable (HTTP 404)."
 }

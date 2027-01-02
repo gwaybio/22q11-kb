@@ -8,7 +8,18 @@
   "source_date": "2025-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5625",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +30,22 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +59,5 @@
   "assay": "MLPA (SALSA P324-22q11)",
   "claim_text": "In Mexican patients with typical 22q11.2 deletions, MLPA P324 analysis identified PRODH as the first (most proximal) gene deleted, consistent with its proximity to the LCR22A+ recombination hotspot.",
   "source_quote": "Notably, the P324 kit also identified PRODH as the first gene lost in typical deletions, a relevant finding given that a recombination hotspot (LCR22A+) is near this gene (Guo et al. 2018).",
-  "notes": "Observed across typical 22q11.2 deletions using SALSA MLPA P324-22q11 kit, which contains probes for PRODH not present in P250."
+  "notes": "Observed across typical 22q11.2 deletions using SALSA MLPA P324-22q11 kit, which contains probes for PRODH not present in P250. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer and EBI OLS4 (MONDO, HPO, NCBIGene, UBERON, NCBITaxon); RTX-KG2 TRAPI v1.4 endpoint unavailable (HTTP 404)."
 }

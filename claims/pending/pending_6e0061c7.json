@@ -8,22 +8,45 @@
   "source_date": "2025-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001762",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Talipes equinovarus",
+    "object_id": "HP:0001762",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +66,5 @@
   "assay": "FISH (HIRA/TUPLE1), MLPA (SALSA P250-DiGeorge and P324-22q11), and clinical phenotyping",
   "claim_text": "Varus foot (clubfoot) was observed in 4 of 41 FISH-positive Mexican patients with 22q11.2 deletion syndrome, including a familial case, supporting an association between 22q11.2 deletion syndrome and varus foot.",
   "source_quote": "Varus foot was notable, occurring in 4/41 (5%) of positive patients, a proportion higher than the 3.3% reported in a 2018 study, which found this alteration to be 30 times more prevalent in 22q11.2DS patients than in the general population (Homans et al. 2018). This finding supports the association, particularly as varus foot was observed in a familial case.",
-  "notes": "Note paper arithmetic typo preserved verbatim in source_quote: '4/41 (5%)' — 4/41 is 9.8% (whereas 4/80 total cohort is 5.0%)."
+  "notes": "Note paper arithmetic typo preserved verbatim in source_quote: '4/41 (5%)' — 4/41 is 9.8% (whereas 4/80 total cohort is 5.0%). Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer and EBI OLS4 (MONDO, HPO, NCBIGene, UBERON, NCBITaxon); RTX-KG2 TRAPI v1.4 endpoint unavailable (HTTP 404)."
 }

@@ -8,28 +8,91 @@
   "source_date": "2025-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001642",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002721",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000252",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000540",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000712",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "TBX1",
+    "subject_id": "NCBIGene:6899",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +106,5 @@
   "assay": "MLPA (SALSA P250-DiGeorge and P324-22q11) and clinical phenotyping",
   "claim_text": "An intragenic deletion of TBX1 (exon 2, ~66 bp) in a FISH-negative patient (ID 48) was associated with a 22q11.2 deletion syndrome phenotype comprising pulmonary stenosis, primary immunodeficiency, moderate intellectual disability, hypocalcemia, microcephaly, hypermetropia, emotional lability, and facial dysmorphism.",
   "source_quote": "The patient with an intragenic TBX1 deletion (ID 48) presented pulmonary stenosis, primary immunodeficiency, moderate intellectual disability, hypocalcemia, microcephaly, hypermetropia, emotional lability, and facial dysmorphism. This aligns with previous reports indicating that deletions or pathogenic variants in TBX1 alone are sufficient to produce a 22q11.2DS phenotype (Ping et al. 2016; Delea et al. 2022).",
-  "notes": "Single case (n = 1, patient ID 48; 46,XX, FISH-negative, MLPA ~66 bp TBX1 exon 2 deletion in LCR22A-B per Table 1)."
+  "notes": "Single case (n = 1, patient ID 48; 46,XX, FISH-negative, MLPA ~66 bp TBX1 exon 2 deletion in LCR22A-B per Table 1). Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer and EBI OLS4 (MONDO, HPO, NCBIGene, UBERON, NCBITaxon); RTX-KG2 TRAPI v1.4 endpoint unavailable (HTTP 404)."
 }
