@@ -13,7 +13,33 @@
   "source_date": "2025-06-03",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005403",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "Six out of nine patients with hypocalcemia, cardiac anomalies, and T-cell lymphopenia died. In our cohort, the mortality risk was about 2/3 in patients with hypocalcemia, cardiac anomaly, and lymphopenia (Figure S3).",
@@ -22,10 +48,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "notes": "Retrospective single-center cohort of 72 DiGeorge syndrome (DGS) patients (66 with genetically confirmed 22q11.2 deletion, 6 meeting ESID DGS criteria without detected deletion). Overall cohort mortality was 8.3% (6/72), all among patients with lymphopenia (3 with congenital athymia)."
+  "notes": "Retrospective single-center cohort of 72 DiGeorge syndrome (DGS) patients (66 with genetically confirmed 22q11.2 deletion, 6 meeting ESID DGS criteria without detected deletion). Overall cohort mortality was 8.3% (6/72), all among patients with lymphopenia (3 with congenital athymia). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a clinical mortality risk outcome associated with a composite triad of phenotypes. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008564 (DiGeorge syndrome), HP:0002901 (Hypocalcemia), HP:0001627 (Abnormal heart morphology), HP:0005403 (Decreased total T cell count), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }

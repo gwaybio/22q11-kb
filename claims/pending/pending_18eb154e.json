@@ -13,8 +13,56 @@
   "source_date": "2025-06-03",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001871",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001888",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001903",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001873",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001880",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001875",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of blood and blood-forming tissues",
+    "object_id": "HP:0001871",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "Lymphopenia, anemia, thrombocytopenia, eosinophilia, and neutropenia were found in 30 (41.7%), 16 (22.2%), 15 (20.8%), 10 (13.9%), and 1 (1.4%) patient(s), respectively.",
   "curation_history": [
@@ -22,12 +70,18 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "notes": "Retrospective single-center cohort of 72 DiGeorge syndrome (DGS) patients (66 with genetically confirmed 22q11.2 deletion, 6 meeting ESID DGS criteria without detected deletion).",
+  "notes": "Retrospective single-center cohort of 72 DiGeorge syndrome (DGS) patients (66 with genetically confirmed 22q11.2 deletion, 6 meeting ESID DGS criteria without detected deletion). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008564 (DiGeorge syndrome), HP:0001871 (Abnormality of blood and blood-forming tissues), HP:0001888 (Decreased total lymphocyte count), HP:0001903 (Anemia), HP:0001873 (Thrombocytopenia), HP:0001880 (Increased total eosinophil count), HP:0001875 (Decreased total neutrophil count), NCBITaxon:9606 (Homo sapiens).",
   "tissue": "peripheral blood",
-  "assay": "complete blood count"
+  "assay": "complete blood count",
+  "organism_id": "NCBITaxon:9606"
 }

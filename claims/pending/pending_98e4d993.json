@@ -13,7 +13,43 @@
   "source_date": "2025-06-03",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010701",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002850",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005479",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002720",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004315",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "No patient had panhypogammaglobulinemia. Low IgM (36.2%, n = 25), IgE (32.2%, n = 20), IgA (14.5%, n = 10), and IgG (5.8%, n = 4) levels were detected in the cohort. Two patients displayed elevated IgE values. Among patients with low IgA levels, six had low IgE levels. The association between low IgA and low IgE levels (below 5 IU/ml) was statistically significant (p = 0.011).",
@@ -22,12 +58,18 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "notes": "Retrospective single-center cohort of 72 DiGeorge syndrome (DGS) patients (66 with genetically confirmed 22q11.2 deletion, 6 meeting ESID DGS criteria without detected deletion). Authors note this is the first study to report low serum IgE levels in DGS patients.",
+  "notes": "Retrospective single-center cohort of 72 DiGeorge syndrome (DGS) patients (66 with genetically confirmed 22q11.2 deletion, 6 meeting ESID DGS criteria without detected deletion). Authors note this is the first study to report low serum IgE levels in DGS patients. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-isotype immunoglobulin profile plus within-cohort statistical association between low serum IgA and low serum IgE. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008564 (DiGeorge syndrome), HP:0010701 (Abnormal circulating immunoglobulin concentration), HP:0002850 (Decreased circulating IgM concentration), HP:0005479 (Decreased circulating IgE concentration), HP:0002720 (Decreased circulating IgA concentration), HP:0004315 (Decreased circulating IgG concentration), NCBITaxon:9606 (Homo sapiens).",
   "tissue": "blood serum",
-  "assay": "serum immunoglobulin measurement"
+  "assay": "serum immunoglobulin measurement",
+  "organism_id": "NCBITaxon:9606"
 }

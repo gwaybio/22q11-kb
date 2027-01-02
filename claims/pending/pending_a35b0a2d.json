@@ -13,8 +13,36 @@
   "source_date": "2025-06-03",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5210418",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005403",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Decreased total CD4+ T cell count",
+    "object_id": "HP:5210418",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "T helper cell counts were low in 49.3% (33/67). T cytotoxic and NK cell counts were normal/high in 80.6% (54/67) and 97% (65/67) of patients, respectively.",
   "curation_history": [
@@ -22,13 +50,19 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "notes": "Retrospective single-center cohort of 72 DiGeorge syndrome (DGS) patients (66 with genetically confirmed 22q11.2 deletion, 6 meeting ESID DGS criteria without detected deletion). Results text also reports low CD3+ in 27/67 (40.3%) and normal/high B cells in 52/67 (77.6%).",
+  "notes": "Retrospective single-center cohort of 72 DiGeorge syndrome (DGS) patients (66 with genetically confirmed 22q11.2 deletion, 6 meeting ESID DGS criteria without detected deletion). Results text also reports low CD3+ in 27/67 (40.3%) and normal/high B cells in 52/67 (77.6%). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008564 (DiGeorge syndrome), HP:5210418 (Decreased total CD4+ T cell count), HP:0005403 (Decreased total T cell count), NCBITaxon:9606 (Homo sapiens).",
   "tissue": "peripheral blood",
   "cell_type": "lymphocyte",
-  "assay": "flow cytometry"
+  "assay": "flow cytometry",
+  "organism_id": "NCBITaxon:9606"
 }
