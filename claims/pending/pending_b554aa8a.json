@@ -13,12 +13,45 @@
   "source_date": "2012-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Table 3 lists DGCR2 (22q11.2, DiGeorge syndrome critical region gene 2) in Afrikaner cohort proband trio_091 with Sanger-validated de novo missense SNV c.1163C>G (p.Pro388Arg), and a previously reported de novo CNV deletion in the Afrikaner cohort (Ref 3, Xu et al. 2008, PMID:18511947). Carriers of rare de novo CNVs (>=30 kb) were excluded from exome sequencing; reference transcript sequence not stated in paper.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9993",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Table 3 lists DGCR2 (22q11.2, DiGeorge syndrome critical region gene 2) in Afrikaner cohort proband trio_091 with Sanger-validated de novo missense SNV c.1163C>G (p.Pro388Arg), and a previously reported de novo CNV deletion in the Afrikaner cohort (Ref 3, Xu et al. 2008, PMID:18511947). Carriers of rare de novo CNVs (>=30 kb) were excluded from exome sequencing; reference transcript sequence not stated in paper. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and EBI OLS4 (HPO/UBERON): NCBIGene:9993 (DGCR2) GENE_ASSOCIATED_WITH_CONDITION MONDO:0005090 (schizophrenia), with related nodes HP:0100753 (Schizophrenia), MONDO:0005487 (schizoaffective disorder), MONDO:0018923 (22q11.2 deletion syndrome); context NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); compound WES + Sanger assay left ungrounded. Variant normalization skipped (khepri normalize-variant refused: no reference transcript stated in paper). RTX-KG2 check unavailable (literature.rtx_kg2 module absent and TRAPI v1.4 endpoint returned HTTP 404/timeout).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "DGCR2",
+    "subject_id": "NCBIGene:9993",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "schizophrenia",
+    "object_id": "MONDO:0005090",
+    "result_polarity": "positive"
+  },
   "source_quote": "Five genes (DGCR2, TOP3B, CIT, STAG1 and SMAP2) were altered by both de novo SNVs and CNVs (Table 3), two of them in patients across the two different populations tested. Two of these genes are within the 22q11.2 schizophrenia susceptibility locus.",
   "bel_notation": null,
   "curation_history": [
@@ -26,12 +59,19 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "whole blood",
+  "tissue_id": "UBERON:0000178",
   "assay": "whole-exome sequencing and Sanger sequencing",
   "variant": {
     "text": "c.1163C>G (p.Pro388Arg)",
