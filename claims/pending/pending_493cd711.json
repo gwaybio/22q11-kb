@@ -9,7 +9,23 @@
   "source_tier": "primary",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:28939",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "493cd711",
@@ -33,5 +54,9 @@
   "tissue": "anterior cerebral cortex",
   "genotype": "LgDel",
   "assay": "Xenium spatial transcriptomics",
-  "notes": "P6 mouse anterior forebrain sections (n=5 LgDel, n=5 LgDel+NAC; 347-probe panel); edgeR pseudo-bulk FDR<0.05."
+  "notes": "P6 mouse anterior forebrain sections (n=5 LgDel, n=5 LgDel+NAC; 347-probe panel); edgeR pseudo-bulk FDR<0.05. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer and OLS/MGI (khepri lookup-ids); RTX-KG2 TRAPI endpoint returned HTTP 404.",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0020139",
+  "tissue_id": "UBERON:0000956",
+  "genotype_id": "MGI:3702642"
 }
