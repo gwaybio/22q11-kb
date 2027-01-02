@@ -8,7 +8,23 @@
   "source_date": "2007-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,9 +36,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "b860a34c",
   "claim_type": "genetic_association",
   "evidence_strength": 2,
@@ -31,5 +53,6 @@
   "claim_text": "Within adolescents with 22q11.2 deletion syndrome (n = 13), COMT Val108/158Met (rs165688) Met hemizygotes (n = 6) and Val hemizygotes (n = 7) do not differ significantly on full-scale IQ, demographic variables, or Go/NoGo behavioral performance (hit rate, false alarm rate, Go reaction time, and NoGo error reaction time; Mann-Whitney U test, all P >= 0.17).",
   "source_quote": "In the 22q11.2DS group, seven were COMT Val and six were COMT Met hemizygotes. There were no significant differences within the 22q11.2DS Met vs. Val subgroups on any of the demographic parameters including FSIQ scores, gender, ethnicity, and handedness distribution or performance on the Go/NoGo task including hit and false alarm rates, RT on the Go trials, and NoGo errors (all P values ≥ 0.17).",
   "assay": "Go/NoGo response inhibition behavioral task, WISC-III/WAIS-III full-scale IQ assessment, and PCR-RFLP (NlaIII) COMT Val108/158Met (rs165688) genotyping",
-  "notes": "Small subgroup sample (n = 6 Met vs n = 7 Val hemizygotes; Mann-Whitney U test; graded evidence_strength 2). Authors note in Discussion that functional imaging data were acquired at Time 2 of their longitudinal cohort (Gothelf et al., 2005), where cross-sectional Time 2 IQ did not differ by COMT genotype despite longitudinal VIQ decline in Met carriers."
+  "assay_id": null,
+  "notes": "Small subgroup sample (n = 6 Met vs n = 7 Val hemizygotes; Mann-Whitney U test; graded evidence_strength 2). Authors note in Discussion that functional imaging data were acquired at Time 2 of their longitudinal cohort (Gothelf et al., 2005), where cross-sectional Time 2 IQ did not differ by COMT genotype despite longitudinal VIQ decline in Met carriers. Grounded 2027-01-01 via SRI Name Resolver (taxon NCBITaxon:9606) + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:1312 (COMT), HP:0100543 (Cognitive impairment); context NCBITaxon:9606 (Homo sapiens), assay_id left null (composite behavioral + IQ + PCR-RFLP genotyping assay). Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding of no significant COMT genotype difference on FSIQ, demographics, or Go/NoGo behavioral performance; RTX-KG2 triple check N/A."
 }

@@ -8,7 +8,18 @@
   "source_date": "2007-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,9 +31,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "4b616f0a",
   "claim_type": "genetic_association",
   "evidence_strength": 2,
@@ -31,6 +48,8 @@
   "claim_text": "Within adolescents with 22q11.2 deletion syndrome performing a Go/NoGo response inhibition fMRI task, hemizygous COMT Val108/158Met (rs165688) genotype (n = 6 Met vs n = 7 Val) has no statistically significant effect on activation in the dorsolateral prefrontal cortex (DLPFC, BA 9/46) region of interest.",
   "source_quote": "There were no significantly greater activations in the Val compared to the Met subgroup. There was also no significant effect of genotype on activation in the DLPFC (BA9/46) ROI.",
   "tissue": "dorsolateral prefrontal cortex (BA9/46)",
+  "tissue_id": "UBERON:0009834",
   "assay": "1.5T BOLD fMRI during Go/NoGo response inhibition task (ROI analysis, WFU PickAtlas BA9/46 SVC) and PCR-RFLP (NlaIII) COMT Val108/158Met (rs165688) genotyping",
-  "notes": "Small subgroup sample (n = 6 Met hemizygotes vs n = 7 Val hemizygotes; graded evidence_strength 2). ROI analysis restricted to DLPFC (BA9/46, P < 0.05 SVC)."
+  "assay_id": null,
+  "notes": "Small subgroup sample (n = 6 Met hemizygotes vs n = 7 Val hemizygotes; graded evidence_strength 2). ROI analysis restricted to DLPFC (BA9/46, P < 0.05 SVC). Grounded 2027-01-01 via SRI Name Resolver (taxon NCBITaxon:9606) + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (UBERON): MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:1312 (COMT); context NCBITaxon:9606 (Homo sapiens), UBERON:0009834 (dorsolateral prefrontal cortex), assay_id left null (composite fMRI + PCR-RFLP genotyping assay). Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding of no significant COMT genotype effect on DLPFC fMRI activation; RTX-KG2 triple check N/A."
 }
