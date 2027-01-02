@@ -8,7 +8,23 @@
   "source_date": "2026-11-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007015",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,16 +36,21 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "iPSC-derived blood-brain barrier-like cell (iBBB)",
   "cell_type_id": null,
   "tissue": "blood-brain barrier",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000120",
   "genotype": "22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
@@ -43,5 +64,5 @@
   "knowledge_level": "statistical_association",
   "assay": "phalloidin F-actin immunofluorescence microscopy",
   "source_quote": "Again, the 22qDS(−)SZ iBBBs have a stronger fraction of the total stain organized at cell junction interfaces compared to 22qDS + SZ (Fig. 4B). Thus, iBBB 22qDS + SZ are distinguished from the control and 22qDS(−)SZ by the impaired capacity to organize F-actin at adjacent cell borders.",
-  "notes": "n=3-4 cell lines per group, 6-9 images per cell line, blinded ImageJ quantification, One-way ANOVA p<0.01. bioRxiv preprint (published Dec 2026 in Brain Behav Immun, PMID:43240767)."
+  "notes": "n=3-4 cell lines per group, 6-9 images per cell line, blinded ImageJ quantification, One-way ANOVA p<0.01. bioRxiv preprint (published Dec 2026 in Brain Behav Immun, PMID:43240767). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), GO:0007015 (actin filament organization); context NCBITaxon:9606, UBERON:0000120 (blood brain barrier); cell_type_id left null. Claim-only (semantic_triple: null per DESIGN.md A7; junctional F-actin localization comparison across disease subgroups; RTX-KG2 triple check N/A)."
 }

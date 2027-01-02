@@ -8,7 +8,53 @@
   "source_date": "2026-11-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4571",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4509",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:284486",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:84830",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:374",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:79958",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:54509",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,20 +66,25 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "iPSC-derived blood-brain barrier-like cell (iBBB)",
   "cell_type_id": null,
   "tissue": "blood-brain barrier",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000120",
   "genotype": "22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0001271",
   "variant": null,
   "pending_id": "c73cf50c",
   "claim_text": "Bulk RNA sequencing of human iBBBs identifies 71 genes specifically upregulated in 22qDS(−)SZ iBBBs relative to both healthy control and 22qDS + SZ iBBBs, including mitochondrial genes (MT-TP, MT-ATP8, THEM5), pro-vascular genes (ADTRP, AREG), and actin-dynamics accessory genes (DENND1C, RHOF).",
@@ -43,5 +94,5 @@
   "knowledge_level": "statistical_association",
   "assay": "bulk RNA sequencing (DESeq2)",
   "source_quote": "This resulted in 71 genes enriched in the 22qDS(−)SZ iBBB (Fig. 5D), again including several mitochondrial and structural genes. Among them, two mitochondrially-encoded transcripts: MT-TP, a mitochondrial tRNA, and MT-ATP8, a subunit of the electron transport chain complex V, and THEM5, which localizes to the mitochondria for fatty acid metabolism. Many structural genes upregulated in 22qDS(−)SZ are pro-vascular, including ADTRP [29] and AREG [30], and several are structurally-supportive, such as the actin dynamics-accessory proteins DENND1C [31] and RHOF [32].",
-  "notes": "GEO accession GSE353160; n=3-5 cell lines per group. bioRxiv preprint (published Dec 2026 in Brain Behav Immun, PMID:43240767)."
+  "notes": "GEO accession GSE353160; n=3-5 cell lines per group. bioRxiv preprint (published Dec 2026 in Brain Behav Immun, PMID:43240767). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4: NCBIGene:4571 (MT-TP), NCBIGene:4509 (MT-ATP8), NCBIGene:284486 (THEM5), NCBIGene:84830 (ADTRP), NCBIGene:374 (AREG), NCBIGene:79958 (DENND1C), NCBIGene:54509 (RHOF) [all NCBITaxon:9606], MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia); context NCBITaxon:9606, UBERON:0000120 (blood brain barrier), OBI:0001271 (RNA-seq assay); cell_type_id left null. Claim-only (semantic_triple: null per DESIGN.md A7; multi-gene differential expression set across disease subgroups; RTX-KG2 triple check N/A)."
 }
