@@ -8,7 +8,18 @@
   "source_date": "2016-03-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +47,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "The most commonly reported “rare” recurrent rearrangement in non-syndromic CHDs is a gain (Erdogan et al. 2008; Geng et al. 2014; Glessner et al. 2014; Greenway et al. 2009; Lalani et al. 2013; Serra-Juhe et al. 2012; Silversides et al. 2012; Soemedi et al. 2012a; Tomita-Mitchell et al. 2012; Xie et al. 2014) or loss (Christiansen et al. 2004; Greenway et al. 2009; Soemedi et al. 2012a) of 1q21.1; interestingly, this 1q21.1 CNV was not detected in any of the 22q11DS subjects.",
-  "notes": "Absence of both 1q21.1 gains and losses across 946 22q11.2DS subjects screened by Affymetrix SNP6.0 array."
+  "notes": "Absence of both 1q21.1 gains and losses across 946 22q11.2DS subjects screened by Affymetrix SNP6.0 array. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OBI/NCBITaxon lookup. Claim-only (semantic_triple: null): null cohort observation (absence of recurrent 1q21.1 CNV).",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0001274"
 }

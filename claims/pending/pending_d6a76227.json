@@ -8,7 +8,18 @@
   "source_date": "2016-03-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +47,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "The burden analyses revealed that there was no significant difference in the number or mean size of “ultra rare” CNVs detected in 22q11DS individuals with CHDs compared to those with normal heart anatomy (Tables S6–S9).",
-  "notes": "Ultra-rare CNVs defined as outside the Zarrei et al. (2015) human CNV map CNVRs and <1.0% frequency in dbVar nstd100 (Coe et al. 2014). Evaluated across inclusive and stringent CNV map definitions in 607 CHD cases vs 339 controls."
+  "notes": "Ultra-rare CNVs defined as outside the Zarrei et al. (2015) human CNV map CNVRs and <1.0% frequency in dbVar nstd100 (Coe et al. 2014). Evaluated across inclusive and stringent CNV map definitions in 607 CHD cases vs 339 controls. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OBI/NCBITaxon lookup. Claim-only (semantic_triple: null): null statistical finding on genome-wide ultra-rare CNV burden.",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0001274"
 }

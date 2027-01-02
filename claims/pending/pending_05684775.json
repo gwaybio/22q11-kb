@@ -8,7 +8,18 @@
   "source_date": "2016-03-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +47,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "The analysis revealed that there was no significant difference in the number of rare CNVs detected (7.65 ± 3.80 vs. 7.58 ± 3.59, p = 0.99), or the average size of rare CNVs (47.21 ± 71.81 vs. 45.43 ± 65.91 kb, p = 0.66), between subjects with CHDs including aortic arch anomalies and those with a normal heart (Table 1).",
-  "notes": "Wilcoxon rank sum test across 946 22q11.2DS subjects (607 CHD cases, 339 controls). Separate analyses of rare deletions (Table 2), rare duplications (Table 3), and rare CNVs at <0.1% frequency (Table S1) likewise showed no significant burden difference."
+  "notes": "Wilcoxon rank sum test across 946 22q11.2DS subjects (607 CHD cases, 339 controls). Separate analyses of rare deletions (Table 2), rare duplications (Table 3), and rare CNVs at <0.1% frequency (Table S1) likewise showed no significant burden difference. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OBI/NCBITaxon lookup. Claim-only (semantic_triple: null): null statistical finding on genome-wide rare CNV burden.",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0001274"
 }

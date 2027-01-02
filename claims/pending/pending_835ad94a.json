@@ -8,7 +8,23 @@
   "source_date": "2016-03-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "REACT:R-HSA-376176",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +52,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Signaling by the Robo receptor was also highly overrepresented in CHD cases (Figs. 2, 4).",
-  "notes": "Cytoscape 3 ReactomeFIViz functional interaction network analysis of cardiac-related genes in rare CNVs across 607 22q11.2DS CHD cases vs 339 controls (FDR < 0.05, module size >= 4; present in both all-gene and case-unique networks)."
+  "notes": "Cytoscape 3 ReactomeFIViz functional interaction network analysis of cardiac-related genes in rare CNVs across 607 22q11.2DS CHD cases vs 339 controls (FDR < 0.05, module size >= 4; present in both all-gene and case-unique networks). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OBI/NCBITaxon lookup. Pathway: Signaling by ROBO receptors (REACT:R-HSA-376176). Claim-only (semantic_triple: null): pathway enrichment in CNV network (no Pathway->Phenotype predicate in edge_constraints.yaml).",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0001274"
 }

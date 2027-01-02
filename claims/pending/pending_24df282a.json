@@ -8,7 +8,18 @@
   "source_date": "2016-03-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +47,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "The “HHE” and “Heart_High” gene sets were significantly overrepresented amongst CHD cases in the unique gene analyses (Table 5: all CNVs and duplications).",
-  "notes": "Cohort: 946 22q11.2DS subjects (607 CHD cases, 339 controls). Table 5 Fisher's exact test values for unique genes: HHE all CNVs 102/607 vs 39/339 (OR=1.554, p=0.029), duplications 68/607 vs 23/339 (OR=1.733, p=0.029); Heart_High all CNVs 106/607 vs 40/339 (OR=1.582, p=0.024), duplications 69/607 vs 24/339 (OR=1.683, p=0.040). Not significant when shared case/control genes were retained (Table 4)."
+  "notes": "Cohort: 946 22q11.2DS subjects (607 CHD cases, 339 controls). Table 5 Fisher's exact test values for unique genes: HHE all CNVs 102/607 vs 39/339 (OR=1.554, p=0.029), duplications 68/607 vs 23/339 (OR=1.733, p=0.029); Heart_High all CNVs 106/607 vs 40/339 (OR=1.582, p=0.024), duplications 69/607 vs 24/339 (OR=1.683, p=0.040). Not significant when shared case/control genes were retained (Table 4). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OBI/NCBITaxon lookup. Claim-only (semantic_triple: null): gene-set enrichment (HHE, Heart_High) across rare CNVs without a single gene/pathway CURIE.",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0001274"
 }

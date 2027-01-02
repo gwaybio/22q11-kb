@@ -8,7 +8,38 @@
   "source_date": "2016-03-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001629",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011611",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5894",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:55287",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5781",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +50,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +67,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "The previously reported 3p25 duplication (Greenway et al. 2009), which included the genes RAF1 (MIM 164760) and TMEM40, was detected in a subject with a ventricular septal defect and interrupted aortic arch type B (Fig. S7). A duplication of PTPN11 [MIM 176876] at 12q24.13 was also identified in the same 22q11DS individual (Fig. S7).",
-  "notes": "Singleton rare CNV observation in a 946-subject 22q11.2DS cohort (607 CHD cases, 339 controls)."
+  "notes": "Singleton rare CNV observation in a 946-subject 22q11.2DS cohort (607 CHD cases, 339 controls). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OBI/NCBITaxon lookup. Genes: RAF1 (NCBIGene:5894), TMEM40 (NCBIGene:55287), PTPN11 (NCBIGene:5781); Phenotypes: Ventricular septal defect (HP:0001629), Interrupted aortic arch (HP:0011611). Claim-only (semantic_triple: null): singleton (n=1) multi-CNV/multi-phenotype co-occurrence observation.",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0001274"
 }

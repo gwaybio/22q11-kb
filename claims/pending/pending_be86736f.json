@@ -8,7 +8,23 @@
   "source_date": "2016-03-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4629",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +52,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "One 22q11DS subject with TOF carried a deletion at 16p13.11 that encompassed MYH11 (MIM 160745) (Fig. S5; Table S10), a known CHD risk gene (Zhu et al. 2006).",
-  "notes": "Singleton rare CNV observation validated by qPCR (Table S10) in a 946-subject 22q11.2DS cohort (607 CHD cases, 339 controls)."
+  "notes": "Singleton rare CNV observation validated by qPCR (Table S10) in a 946-subject 22q11.2DS cohort (607 CHD cases, 339 controls). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OBI/NCBITaxon lookup. Gene: MYH11 (NCBIGene:4629); Phenotype: Tetralogy of Fallot (HP:0001636). Claim-only (semantic_triple: null): singleton (n=1) rare 16p13.11 CNV observation in one 22q11.2DS patient rather than a statistical gene-disease association.",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0001274"
 }
