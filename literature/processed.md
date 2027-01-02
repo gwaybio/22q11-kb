@@ -673,3 +673,4 @@
 | Bearden 2005 | 15846854 | 10 | 2026-12-30 | pending_701256bc, pending_48bb4981, pending_283048aa, pending_4fa1d0be, pending_28e4c6fd, pending_7861a76a, pending_2d13ea2d, pending_f2459af6, pending_06477291, pending_6b330603 |
 | Waters 2002 | 12068042 | 0 | 2026-12-30 | out of scope (0 claims) |
 | Jalbrzikowski 2017 | 28367513 | 14 | 2027-01-01 | 9b419f77, 8c73ee9a, b6d79e97, f9076528, 77dc1509, b5602920, 1a27ae6e, d773db34, 6dc3a643, 7cedf65b, daa62a3b, 51161ec7, 33db49f4, e41ad9c5 |
+| Deboer 2007 | 17956622 | 10 | 2027-01-01 | a67759ec, ffc472f7, 488adc28, fc757d86, de74b845, 98ada4b4, 98468b99, e5ff03ee, 49b95125, 6ab110b4 |
