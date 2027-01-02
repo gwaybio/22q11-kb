@@ -13,12 +13,32 @@
   "source_date": "2022-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Cross-sectional UC Davis MIND Institute cohort; IQ assessed via age-appropriate Wechsler scales (WISC-IV, WASI, or WASI-II).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "name": "Cognitive impairment",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Cross-sectional UC Davis MIND Institute cohort; IQ assessed via age-appropriate Wechsler scales (WISC-IV, WASI, or WASI-II). | Grounded 2027-01-02 via SRI Name Resolver & Node Normalizer (MONDO:0018923, HP:0100543; RTX-KG2 TRAPI endpoint unavailable).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Cognitive impairment",
+    "object_id": "HP:0100543",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "Intellectual functioning results were captured for 111/116 TD participants (M = 112.49, SD = 13.29) and 122/129 participants from the 22q11DS group (M = 75.35, SD = 12.51). Consistent with expectations, young people in the 22q11DS group had significantly lower levels of overall intellectual functioning, (t[231] = − 21.97, p < 0.0005), as borderline or mild intellectual disability is characteristic of the syndrome (Schneider et al., 2014; Swillen & McDonald-McGinn, 2015).",
   "curation_history": [
@@ -26,10 +46,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Wechsler Scales of Intelligence (WISC-IV, WASI, WASI-II)"
 }
