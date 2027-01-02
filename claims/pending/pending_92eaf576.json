@@ -12,9 +12,32 @@
   "evidence_strength": 2,
   "knowledge_level": "observation",
   "agent_type": "text_mining_agent",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Gingivitis",
+    "object_id": "HP:0000230",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000230",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002508",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -23,16 +46,21 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "gingiva",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001828",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +71,5 @@
   "claim_type": "phenotype_association",
   "claim_text": "Marginal gingivitis occurs in pediatric patients with molecularly confirmed 22q11.2 deletion syndrome (observed in 2 of 3 reported cases, 66%).",
   "source_quote": "We found periapical inflammation in case 1 (33%). Marginal gingivitis was found in two out of three cases (66%) [11].",
-  "notes": "Diffuse marginal gingivitis observed in Case 1 (14-year-old female) and Case 2 (8-year-old male). Periapical inflammatory disease was also present in Case 1 (tooth 3.5)."
+  "notes": "Diffuse marginal gingivitis observed in Case 1 (14-year-old female) and Case 2 (8-year-old male). Periapical inflammatory disease was also present in Case 1 (tooth 3.5). Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000230 (Gingivitis; normalizes to MONDO:0002508 gingivitis), UBERON:0001828 (gingiva), NCBITaxon:9606 (Homo sapiens)."
 }

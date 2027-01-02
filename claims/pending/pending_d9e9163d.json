@@ -12,9 +12,27 @@
   "evidence_strength": 2,
   "knowledge_level": "observation",
   "agent_type": "text_mining_agent",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hypoplasia of the maxilla",
+    "object_id": "HP:0000327",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000327",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -23,16 +41,21 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "maxilla",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002397",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +66,5 @@
   "claim_type": "phenotype_association",
   "claim_text": "Transverse maxillary hypoplasia of the upper dental arch can occur in pediatric patients with 22q11.2 deletion syndrome (observed in an 8-year-old boy with FISH-confirmed 22q11.2DS).",
   "source_quote": "Intraoral examination revealed diffuse marginal gingivitis, transverse maxillary hypoplasia of the upper arch, widespread hypomineralizations and hypoplastic defects in both dental arches, multiple caries, and insufficient oral hygiene, in mixed dentition (Figure 6, Figure 7 and Figure 8a).",
-  "notes": "Case 2: 8-year-old male with FISH-confirmed 22q11.2DS (familial, mother and sister also affected)."
+  "notes": "Case 2: 8-year-old male with FISH-confirmed 22q11.2DS (familial, mother and sister also affected). Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000327 (Hypoplasia of the maxilla), UBERON:0002397 (maxilla), NCBITaxon:9606 (Homo sapiens)."
 }

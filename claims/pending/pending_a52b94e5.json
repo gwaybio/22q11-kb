@@ -12,9 +12,32 @@
   "evidence_strength": 2,
   "knowledge_level": "observation",
   "agent_type": "text_mining_agent",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Carious teeth",
+    "object_id": "HP:0000670",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000670",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005276",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -23,16 +46,21 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "tooth",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001091",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +71,5 @@
   "claim_type": "phenotype_association",
   "claim_text": "Pediatric patients with molecularly confirmed 22q11.2 deletion syndrome exhibit dental caries of varying severity (observed in all 3 of 3 reported cases).",
   "source_quote": "All patients exhibited caries of varying severity [26], and in two out of three cases, hypomineralization was observed [30].",
-  "notes": "Case series of 3 pediatric patients with molecularly confirmed 22q11.2DS (ages 8, 13, and 14 at dental referral; DMFT scores 13, 11, and 2, with recurrent odontogenic abscesses in all 3 cases)."
+  "notes": "Case series of 3 pediatric patients with molecularly confirmed 22q11.2DS (ages 8, 13, and 14 at dental referral; DMFT scores 13, 11, and 2, with recurrent odontogenic abscesses in all 3 cases). Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000670 (Carious teeth; normalizes to MONDO:0005276 dental caries), UBERON:0001091 (calcareous tooth), NCBITaxon:9606 (Homo sapiens)."
 }
