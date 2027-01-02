@@ -8,7 +8,13 @@
   "source_date": "2003-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14179",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +25,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "assay": "conditional mutagenesis of Fgf8",
   "pending_id": "7b0833ef",
   "claim_text": "Conditional ablation of Fgf8 in the mouse third and fourth pharyngeal endoderm and ectoderm causes pharyngeal glandular defects, demonstrating a discrete role for endoderm-derived FGF8 in pharyngeal gland development.",
@@ -32,5 +44,5 @@
   "knowledge_level": "observation",
   "tissue": "third and fourth pharyngeal endoderm and ectoderm",
   "source_quote": "By contrast, ablation of FGF8 in the third and fourth pharyngeal endoderm and ectoderm caused glandular defects and bicuspid aortic valve, which indicates that the FGF8 endodermal domain has discrete roles in pharyngeal and valvar development.",
-  "notes": "Full text unavailable, extracted from abstract. Evidence strength capped at 3."
+  "notes": "Full text unavailable, extracted from abstract. Evidence strength capped at 3. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090), and OLS4 (HP/MP/UBERON); RTX-KG2 unavailable (literature.rtx_kg2 absent). Entities: NCBIGene:14179 (Fgf8, Mus musculus); context: NCBITaxon:10090 (tissue_id left null: composite third and fourth pharyngeal endoderm and ectoderm). Claim-only (no exact HPO/MP phenotype term for generic pharyngeal glandular defects; UBERON:0003295 is anatomical only)."
 }
