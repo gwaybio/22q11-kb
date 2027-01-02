@@ -10,7 +10,28 @@
   "source_date": "2025-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000708",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100738",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,15 +42,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "0c027587",
   "claim_text": "Among adolescents with 22q11.2 deletion syndrome (n = 208, aged 10-19 years), most individuals score in the subthreshold range across the majority of major neuropsychiatric symptom dimensions, whereas most score in the clinical range on Intellectual Functioning (FSIQ < 70) and in the normal range on Eating Behaviour.",
   "claim_type": "phenotype_association",
   "knowledge_level": "observation",
   "assay": "Semi-structured clinical interviews (K-SADS, DSM-IV interview, ADI-R) and Wechsler intelligence scales",
   "source_quote": "The data revealed that most adolescents had a standardised score that fell in the subclinical range on the majority of major symptom dimensions. Exceptions are the major dimension Intellectual Functioning, in which most scores fell in the clinical range, and the major dimension Eating Behaviour, in which most scores fell in the normal range.",
-  "notes": "Subclinical/subthreshold range defined as standardised score between >=1 clinically present symptom (or IQ 85) and the clinical range cut-off (DSM-IV symptom threshold or IQ 70)."
+  "notes": "Subclinical/subthreshold range defined as standardised score between >=1 clinically present symptom (or IQ 85) and the clinical range cut-off (DSM-IV symptom threshold or IQ 70). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-dimension threshold distribution observation across neuropsychiatric domains. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000708 (Atypical behavior), HP:0001249 (Intellectual disability), HP:0100738 (Abnormal eating behavior), NCBITaxon:9606 (Homo sapiens)."
 }

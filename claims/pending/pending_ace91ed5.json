@@ -10,7 +10,28 @@
   "source_date": "2025-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000729",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012760",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000733",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,15 +42,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "ace91ed5",
   "claim_text": "In adolescents with 22q11.2 deletion syndrome (n = 208, aged 10-19 years), autism spectrum symptoms assessed by the ADI-R are more prominent in social interaction and communication domains than in restricted and repetitive behaviours and stereotyped interests (RRBI).",
   "claim_type": "phenotype_association",
   "knowledge_level": "observation",
   "assay": "Autism Diagnostic Interview-Revised (ADI-R)",
   "source_quote": "In addition, results of the current study indicate that symptoms associated with ASD seem more prominent in the domain of social communication and interaction and less clearly in the domain of restricted and repetitive behaviours in adolescents with 22q11DS.",
-  "notes": "In Table 2 (adolescents without an ASD diagnosis, 55.6% of sample), 90.8% had subthreshold or clinical-range social interaction problems and 82.6% had communication problems, compared to 49.1% for RRBI. Authors note fewer ADI-R items probed RRBI (8 items vs 16 social, 13 communication)."
+  "notes": "In Table 2 (adolescents without an ASD diagnosis, 55.6% of sample), 90.8% had subthreshold or clinical-range social interaction problems and 82.6% had communication problems, compared to 49.1% for RRBI. Authors note fewer ADI-R items probed RRBI (8 items vs 16 social, 13 communication). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a comparative within-dimension ASD symptom profile (social interaction/communication vs RRBI). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000729 (Autistic behavior), HP:0012760 (Reduced social reciprocity), HP:0000733 (Motor stereotypy), NCBITaxon:9606 (Homo sapiens)."
 }

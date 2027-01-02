@@ -10,7 +10,18 @@
   "source_date": "2025-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,15 +32,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "862bc4f0",
   "claim_text": "Among adolescents with 22q11.2 deletion syndrome without a DSM-IV psychotic disorder diagnosis (86.7% of cohort), positive psychotic symptom expression is lower than in the total 22q11.2DS cohort, with 77.2% scoring in the normal range and only 2.92% exceeding the clinical range cut-off.",
   "claim_type": "phenotype_association",
   "knowledge_level": "observation",
   "assay": "Kiddie-Schedule for Affective Disorders and Schizophrenia (K-SADS, Psychosis section)",
   "source_quote": "An exception seems the proportion of individuals with a standardised score exceeding the CRC on the minor symptom dimension ‘positive psychosis symptoms’. Here, it appears that individuals without a diagnostic classification of a psychotic disorder present with lower standardised scores (i.e. fewer symptoms), as compared to the total sample.",
-  "notes": "Per Table 2, positive psychotic symptoms in those without a psychotic disorder diagnosis (86.7% of sample): median 0, IQR 0.81, 77.2% normal, 19.9% subthreshold, 2.92% clinical range (contrast with Other psychotic symptoms: 40.6% clinical range)."
+  "notes": "Per Table 2, positive psychotic symptoms in those without a psychotic disorder diagnosis (86.7% of sample): median 0, IQR 0.81, 77.2% normal, 19.9% subthreshold, 2.92% clinical range (contrast with Other psychotic symptoms: 40.6% clinical range). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a subgroup comparison of positive psychotic symptom severity (without psychotic disorder diagnosis vs total cohort). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis), NCBITaxon:9606 (Homo sapiens)."
 }
