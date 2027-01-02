@@ -8,7 +8,33 @@
   "source_date": "2022-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004935",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001719",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +46,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +74,5 @@
   "knowledge_level": "observation",
   "assay": "two-dimensional echocardiography and MLPA",
   "source_quote": "Cardiac defects (TOF and pulmonic atresia [PA]) were present in 72% of the 22q11.2 DS group, with no cases of DORV.",
-  "notes": "Table 2: 8/11 (72.7%, reported as 72% in Results/Table 2 and 73% in Discussion): 4 (36%) TOF, 4 (36%) PA, 0 DORV; vs 27/37 (73%) total cardiac defects including 11 (30%) DORV in non-deletion group (total cardiac defect comparison p = 1.000)."
+  "notes": "Table 2: 8/11 (72.7%, reported as 72% in Results/Table 2 and 73% in Discussion): 4 (36%) TOF, 4 (36%) PA, 0 DORV; vs 27/37 (73%) total cardiac defects including 11 (30%) DORV in non-deletion group (total cardiac defect comparison p = 1.000). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): multi-phenotype descriptive prevalence observation combining presence of TOF/PA and absence of DORV. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001627 (Abnormal heart morphology), HP:0001636 (Tetralogy of Fallot), HP:0004935 (Pulmonary artery atresia), HP:0001719 (Double outlet right ventricle), NCBITaxon:9606 (Homo sapiens)."
 }

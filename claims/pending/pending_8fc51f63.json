@@ -8,7 +8,18 @@
   "source_date": "2022-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +31,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -33,7 +49,7 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0001914",
   "variant": null,
   "pending_id": "8fc51f63",
   "claim_text": "Among 48 Thai patients presenting with at least two clinical anomalies suggestive of 22q11.2 deletion syndrome (or an isolated conotruncal cardiac defect in newborns), multiplex ligation-dependent probe amplification (MLPA) detected 22q11.2 deletion syndrome in 11/48 (23%) cases.",
@@ -43,5 +59,5 @@
   "knowledge_level": "observation",
   "assay": "multiplex ligation-dependent probe amplification (MLPA)",
   "source_quote": "Participants with at least two anomalies were enrolled, complete patient history and physical examinations were performed, then multiplex ligation-dependent probe amplification (MLPA) analysis for 22q11.2 DS was utilized. We identified 11/48 (23%) cases with 22q11.2 DS.",
-  "notes": "Prospective single-center cohort at Thammasat University Hospital, Thailand (June 2015–May 2018); 50 enrolled, 2 excluded for missing clinical data; ages 3 days–47 years; tested with SALSA MLPA P250-B2 DiGeorge probemix."
+  "notes": "Prospective single-center cohort at Thammasat University Hospital, Thailand (June 2015–May 2018); 50 enrolled, 2 excluded for missing clinical data; ages 3 days–47 years; tested with SALSA MLPA P250-B2 DiGeorge probemix. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): diagnostic detection rate observation in a clinical cohort. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001710 (Conotruncal defect), NCBITaxon:9606 (Homo sapiens), OBI:0001914 (multiplex ligation-mediated amplification)."
 }
