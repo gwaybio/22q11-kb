@@ -7,11 +7,28 @@
   "source_year": 2013,
   "source_date": "2013-10-18",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:387180",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000778",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Mir185",
+    "subject_id": "NCBIGene:387180",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Hypoplasia of the thymus",
+    "object_id": "HP:0000778"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -19,6 +36,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "b0723a1f",
@@ -34,5 +56,8 @@
   "genotype": "C57BL/6 miR-185 Tg-25, Tg-35, and Tg-6 (VA-hCD2-pri-miR-185)",
   "construct": "VA-hCD2 transgenic cassette expressing murine pri-miR-185",
   "assay": "flow cytometry (FACS) and thymic cellularity counts",
-  "notes": "WT n=50, Tg-25 n=20 (130-fold), Tg-35 n=40 (175-fold), Tg-6 n=70 (250-fold); one-way ANOVA with Tukey post hoc test."
+  "notes": "WT n=50, Tg-25 n=20 (130-fold), Tg-35 n=40 (175-fold), Tg-6 n=70 (250-fold); one-way ANOVA with Tukey post hoc test. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/UBERON/CL): NCBIGene:387180 (Mir185), HP:0000778 (Hypoplasia of the thymus); context NCBITaxon:10090 (Mus musculus), UBERON:0002370 (thymus), CL:0000893 (thymocyte); assay_id left null (composite flow cytometry + thymic cellularity counts). RTX-KG2 check unavailable.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002370",
+  "cell_type_id": "CL:0000893"
 }

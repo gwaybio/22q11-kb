@@ -7,7 +7,28 @@
   "source_year": 2013,
   "source_date": "2013-10-18",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:406961",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:51237",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0050852",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0019722",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "960a4b96",
@@ -33,5 +59,8 @@
   "cell_type": "T cell",
   "construct": "miRIDIAN miR-185 hairpin inhibitor (10-40 nM) vs cel-miR-67 negative control inhibitor",
   "assay": "immunoblotting (Mzb1/β-actin) and Fluo-3-AM flow cytometric intracellular calcium flux assay (anti-TCRβ C305.2)",
-  "notes": "MZB1 immunoblotting: 5 independent experiments in >=duplicates; Ca2+ flux: 4 independent experiments; two-tailed unpaired Student's t test."
+  "notes": "MZB1 immunoblotting: 5 independent experiments in >=duplicates; Ca2+ flux: 4 independent experiments; two-tailed unpaired Student's t test. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground), Cellosaurus, and EBI OLS4 (GO/CL): NCBIGene:406961 (MIR185), NCBIGene:51237 (MZB1), GO:0050852 (T cell receptor signaling pathway), GO:0019722 (calcium-mediated signaling); context NCBITaxon:9606 (Homo sapiens), CVCL_0065 (Jurkat), CL:0000084 (T cell); assay_id left null (composite immunoblotting + flow cytometric Ca2+ flux assay). Claim-only (semantic_triple: null per DESIGN.md A7): multi-outcome miRNA antagomir knockdown (MZB1 upregulation + reduced TCR-mediated Ca2+ flux). RTX-KG2 check N/A (claim-only).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_0065",
+  "cell_type_id": "CL:0000084"
 }
