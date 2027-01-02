@@ -10,22 +10,60 @@
   "source_date": "2026-06-11",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "PUBCHEM.COMPOUND:136980453",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008428",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:606496",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "BRD0705",
+    "subject_id": "PUBCHEM.COMPOUND:136980453",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "abnormal spatial working memory",
+    "object_id": "MP:0008428",
+    "result_polarity": "negative"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -33,12 +71,12 @@
   "tissue": null,
   "tissue_id": null,
   "genotype": "Df(16)A+/-",
-  "genotype_id": null,
+  "genotype_id": "MGI:3798964",
   "construct": null,
   "assay": "T-maze spatial delayed non-match-to-sample working memory task",
   "assay_id": null,
   "variant": null,
-  "notes": null,
+  "notes": "Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) + PubChem/ChEMBL: PUBCHEM.COMPOUND:136980453 (BRD0705; CHEMBL4438334 normalizes here), NCBIGene:606496 (Gsk3a), MP:0008428 (abnormal spatial working memory), MONDO:0018923 (22q11.2 deletion syndrome), MGI:3798964 (Df(16)A); context: NCBITaxon:10090 (Mus musculus), assay ungrounded in OBI. Negative directional result (result_polarity: negative): BRD0705 has no significant rescue effect in Df(16)A+/- mice of either sex. RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
   "pending_id": "de6523a8",
   "claim_type": "drug_response",
   "knowledge_level": "observation",

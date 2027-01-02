@@ -10,7 +10,33 @@
   "source_date": "2026-06-11",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:56637",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:606496",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003633",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,24 +47,29 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "prefrontal cortex",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000451",
   "genotype": "Df(16)A+/-",
-  "genotype_id": null,
+  "genotype_id": "MGI:3798964",
   "construct": null,
   "assay": "bulk RNA-seq",
-  "assay_id": null,
+  "assay_id": "OBI:0001271",
   "variant": null,
-  "notes": null,
+  "notes": "Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) + EBI OLS4: NCBIGene:56637 (Gsk3b), NCBIGene:606496 (Gsk3a), MONDO:0018923 (22q11.2 deletion syndrome), MP:0003633 (abnormal nervous system physiology), MGI:3798964 (Df(16)A); context: NCBITaxon:10090 (Mus musculus), UBERON:0000451 (prefrontal cortex), OBI:0001271 (transcription profiling by RNA sequencing assay). Claim-only (semantic_triple: null per DESIGN.md A7): Genotype x Sex expression interaction with opposite directions in male vs female Df(16)A+/- mice. RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
   "pending_id": "88d33252",
   "claim_type": "genetic_association",
   "knowledge_level": "statistical_association",
