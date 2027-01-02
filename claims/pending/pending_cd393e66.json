@@ -14,21 +14,45 @@
   "source_tier": "primary",
   "status": "pending",
   "source_quote": "In addition, thyroidectomies, comprising total thyroidectomy and thyroid lobectomy, accounted for the majority of operative procedures related to chronic HypoPT (71%), and 22q11.2 deletion syndrome comprised more than one-third of nonoperative causes (40%).",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hypoparathyroidism",
+    "object_id": "HP:0000829",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "notes": "From JMDC Inc. Japanese employees' health insurance claims database (2015-2018; N = 2,241,717 denominator; 509 chronic HypoPT cases in 2018, of which 30 were nonoperative [age/sex-standardized prevalence 1.2 per 100,000, 95% CI 0.8-2.0]: 22 congenital disorder-related, 8 metabolic). Table 3 reports 22q11.2 deletion syndrome in 12/30 (40.0%) nonoperative cases (12/22 congenital cases); Abstract and Discussion confirm it was the most common nonoperative cause. Limitations: administrative claims coding without lab confirmation, idiopathic HypoPT and CaSR-related disorders lacking Japanese claim codes were not captured, and elderly >=75 yr were underrepresented.",
+  "notes": "From JMDC Inc. Japanese employees' health insurance claims database (2015-2018; N = 2,241,717 denominator; 509 chronic HypoPT cases in 2018, of which 30 were nonoperative [age/sex-standardized prevalence 1.2 per 100,000, 95% CI 0.8-2.0]: 22 congenital disorder-related, 8 metabolic). Table 3 reports 22q11.2 deletion syndrome in 12/30 (40.0%) nonoperative cases (12/22 congenital cases); Abstract and Discussion confirm it was the most common nonoperative cause. Limitations: administrative claims coding without lab confirmation, idiopathic HypoPT and CaSR-related disorders lacking Japanese claim codes were not captured, and elderly >=75 yr were underrepresented. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0000829 (Hypoparathyroidism; normalizes to MONDO:0001220 in SRI Node Normalizer, kept as HP:0000829 per 22q11-kb accepted phenotype convention); context NCBITaxon:9606 (Homo sapiens). RTX-KG2 TRAPI v1.4 endpoints unavailable (HTTP 404).",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ]
 }
