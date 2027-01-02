@@ -739,3 +739,4 @@
 | Drew 2011 | 21635953 | 18 | 2027-01-01 | e152417b, 437be88f, 2630f401, c44328d9, e31b2e39, 89975bbd, 4c3ddba0, e2dce9eb, d5353ee2, 54964123, 81a65c96, bd657047, 0761ba86, bab2d020, 0dafcc85, d09d473c, 2e5caf90, e704f7e9 |
 | Antshel 2008 | 18788013 | 14 | 2027-01-01 | 22869b84, 471734f2, 184e7e59, d8cb7bbd, 3b300bb5, 6ab9ec6c, c93d36c6, d5e8ae34, adde7d92, 98c4d02e, 2c8afb89, 993f5187, e3dee9f4, cc726983 |
 | Moreno-De-Luca 2010 | 21055719 | 0 | 2027-01-01 | out of scope (0 claims) |
+| Smolka 2005 | 15673663 | 10 | 2027-01-01 | pending_74b28e5f, pending_c298fa3d, pending_87a9b40f, pending_b4679936, pending_6b4201e2, pending_78012878, pending_a1018d8f, pending_b5ed59d4, pending_d745317b, pending_19803f9c |
