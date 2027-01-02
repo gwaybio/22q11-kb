@@ -7,11 +7,29 @@
   "source_year": 2021,
   "source_date": "2021-04-29",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hypocalcemia",
+    "object_id": "HP:0002901",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -19,6 +37,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
@@ -31,5 +54,7 @@
   "source_quote": "Hypocalcemia (average serum calcium level: 1.84 mmol/l, normal range: 2.2–2.55 mmol/l) was often present in patients with the typical 22q11.2 microdeletions—with or without clinical symptoms.",
   "tissue": "peripheral blood",
   "assay": "serum calcium laboratory measurement",
-  "notes": "Table 4 reports hypocalcemia in 5/9 (55.5%) typical LCR A-D deletion carriers versus 0/3 other deletions and 0/4 duplications alone. One typical microdeletion patient (P38) also had severe hypomagnesemia; mean thrombocyte count was low-normal at 156 x 10^9/L."
+  "notes": "Table 4 reports hypocalcemia in 5/9 (55.5%) typical LCR A-D deletion carriers versus 0/3 other deletions and 0/4 duplications alone. One typical microdeletion patient (P38) also had severe hypomagnesemia; mean thrombocyte count was low-normal at 156 x 10^9/L. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606); RTX-KG2 TRAPI endpoint unavailable.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178"
 }
