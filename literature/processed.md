@@ -986,3 +986,4 @@
 | Colijn 2026 | 41320189 | 5 | 2027-01-01 | pending_81b73fa5, pending_a3a96b5e, pending_03dd94ec, pending_0ecb1f64, pending_30e16c89 |
 | Pelgrims 2025 | 41310454 | 6 | 2027-01-01 | a16b7a0f, 209983ac, dc4986d1, 18d15881, 132ebbba, 5fc0443c |
 | Waidner 2025 | 41319030 | 4 | 2027-01-01 | 192de27e, 40233fae, 3eaf3d7b, 14487d52 |
+| Minami 2025 | 41346956 | 12 | 2027-01-01 | 7be0d977, e5fbdeb3, 6060c02a, c6bf7548, 3479cb98, 83ebe7c0, e3cc4b24, b6b8900d, 40d1093f, 26b234f1, e9640875, e8bf6dc8 |
