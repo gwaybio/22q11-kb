@@ -15,7 +15,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000736",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -24,14 +35,20 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "child Attention Network Test (ANT)",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "source_quote": "Orienting, alerting, and overall RT median means did not differ (orienting M difference = 12.79, t = .72; sibling M = 52.25, SD = 54.24; 22q11 M = 39.46, SD = 67.22; alerting M difference = 3.02, t = .15; sibling M = 79.14, SD = 52.01; 22q11 M = 76.13, SD = 78.74).",
-  "notes": "Secondary comparative analysis demonstrating selective sparing of orienting and alerting visual attention networks and overall median RT in 22q11.2DS children (n=32) relative to control siblings (n=20)."
+  "notes": "Secondary comparative analysis demonstrating selective sparing of orienting and alerting visual attention networks and overall median RT in 22q11.2DS children (n=32) relative to control siblings (n=20). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000736 (Short attention span), NCBITaxon:9606 (Homo sapiens); assay_id left null (no exact OBI term for child Attention Network Test). Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding across measured ANT orienting, alerting, and overall median RT metrics. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

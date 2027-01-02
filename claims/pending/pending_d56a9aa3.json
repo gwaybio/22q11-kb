@@ -15,7 +15,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -24,14 +40,20 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "child Attention Network Test (ANT)",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "source_quote": "Network scores were not correlated in either group of children. In only the 22q11 children the larger (less efficient) the executive network score the slower the RT and the lower the accuracy.",
-  "notes": "Intercorrelations (Table 5) showing functional independence of the three attention networks in both groups, with executive network inefficiency significantly correlated with slower RT and lower accuracy exclusively in 22q11.2DS children (not in control siblings: r=0.259 and r=-0.245, ns)."
+  "notes": "Intercorrelations (Table 5) showing functional independence of the three attention networks in both groups, with executive network inefficiency significantly correlated with slower RT and lower accuracy exclusively in 22q11.2DS children (not in control siblings: r=0.259 and r=-0.245, ns). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0033051 (Impaired executive functioning), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens); assay_id left null (no exact OBI term for child Attention Network Test). Claim-only (semantic_triple: null per DESIGN.md A7): intercorrelations among measured ANT network scores, response time, and accuracy (including null inter-network correlations). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
