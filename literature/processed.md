@@ -931,3 +931,4 @@
 | Rukh 2026 | 42318799 | 13 | 2027-01-01 | ee9d7f25, 7b4525d3, 8cb5b3dc, 1d448777, 50dea605, 96cef194, 15ed3033, eaa94f55, 5e673182, 4b0ae215, 7a7f2abd, a822916e, 493cd711 |
 | Passecker 2026 | 42276980 | 11 | 2027-01-01 | c5d45c1a, a0747433, 1b1f762e, de6523a8, cf22dba5, 1e75a340, 5a24e840, 88d33252, f4e4c621, 6d1fbcbe, e337afc3 |
 | Papaioannou 2026 | 42238158 | 0 | 2027-01-01 | out of scope (0 claims) |
+| Boen 2026 | 42238402 | 13 | 2027-01-01 | pending_820df10a,pending_1fa08b7a,pending_0d8ad394,pending_c752b551,pending_29c38c8b,pending_ec0cb673,pending_b1ce012b,pending_4ce6d3d7,pending_ca16c59d,pending_7b0b5f89,pending_6709ce60,pending_00c9e60b,pending_d31e49b0 |
