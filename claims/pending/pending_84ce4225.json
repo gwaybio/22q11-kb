@@ -7,7 +7,23 @@
   "source_year": 2017,
   "source_date": "2017-07-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002354",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,9 +35,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "84ce4225",
   "claim_text": "Individuals with 22q11.2 deletion syndrome differ significantly from community controls in the linear longitudinal trajectory of verbal learning measured by CVLT List A Trial 1 (z = -3.10, P = 0.002, surviving Bonferroni correction; P = 0.008 with curvilinear term; nominally vs siblings P = 0.03), independent of Full-Scale IQ trajectory.",
   "claim_type": "phenotype_association",
@@ -30,5 +52,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "Probands also differed in longitudinal trajectories of verbal learning, as measured by CVLT List A Trial 1 performance although differences were more robust between probands and controls (P = .008) than probands and siblings (P = .03). Dropping the curvilinear term showed a greater difference in the linear trajectories between probands and controls (z = −3.10, P = .002).",
   "assay": "California Verbal Learning Test (CVLT List A Trial 1)",
-  "notes": "Linear mixed model regression across 4 time points (~9 years). Linear difference vs controls survived Bonferroni correction (P <= 0.003) and remained significant when covarying for Full-Scale IQ trajectory."
+  "notes": "Linear mixed model regression across 4 time points (~9 years). Linear difference vs controls survived Bonferroni correction (P <= 0.003) and remained significant when covarying for Full-Scale IQ trajectory. Grounded 2027-01-01 via SRI Name Resolver and SRI Node Normalizer (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a longitudinal developmental trajectory of a measured cognitive outcome (CVLT List A Trial 1). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), HP:0002354 (Memory impairment), NCBITaxon:9606 (Homo sapiens)."
 }

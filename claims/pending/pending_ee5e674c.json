@@ -7,11 +7,29 @@
   "source_year": 2017,
   "source_date": "2017-07-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Psychosis",
+    "object_id": "HP:0000709",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -19,9 +37,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "ee5e674c",
   "claim_text": "In a 9-year longitudinal cohort of 82 young adults with FISH-confirmed 22q11.2 deletion syndrome (mean age 21.2 years at Time 4), 18 individuals (22%) met criteria for prodromal or overt psychosis based on SCID diagnosis or SIPS Positive Symptoms Subscale item score > 2, while 64 did not.",
   "claim_type": "phenotype_association",
@@ -30,5 +54,5 @@
   "knowledge_level": "observation",
   "source_quote": "Individuals who either had a diagnosis of psychosis based on the SCID or whose score on any item of the Positive Symptoms Subscale of the SIPS exceeded 2 were placed in the prodromal/overt psychosis group. This resulted in 18 individuals with, and 64 without, prodromal/overt psychosis.",
   "assay": "Structured Clinical Interview for DSM-IV Axis I Disorders (SCID-I) and Structured Interview for Prodromal Syndromes (SIPS) Positive Symptoms Subscale",
-  "notes": "Single-site longitudinal cohort (SUNY Upstate Medical University; n=82 with 22q11.2DS, Time 3 SIPS imputed when Time 4 unavailable). Rate of 22% prodromal/overt psychosis in early adulthood."
+  "notes": "Single-site longitudinal cohort (SUNY Upstate Medical University; n=82 with 22q11.2DS, Time 3 SIPS imputed when Time 4 unavailable). Rate of 22% prodromal/overt psychosis in early adulthood. Grounded 2027-01-01 via SRI Name Resolver and SRI Node Normalizer (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis; normalizes to MONDO:0005485), NCBITaxon:9606 (Homo sapiens)."
 }
