@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C18529",
   "resurrected_from": null,
   "claim_type": "phenotype_association",
   "evidence_type": "ECO:0000180",
@@ -9,12 +9,12 @@
   "source_year": 2020,
   "source_date": "2020-11-02",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
-      "edge_type": "HAS_SUBJECT"
+      "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Phenotype",
@@ -27,14 +27,7 @@
   "independence_flags": [
     "Two-site cohort from IoPPN London (N=28 22q11.2DS) and UCLA Semel Institute (N=34 22q11.2DS); participants previously published in Gudbrandsen et al. 2019 (PMID:30272146) and overlap with ENIGMA 22q11.2 Working Group multisite cohorts (e.g., PMID:29895892)"
   ],
-  "semantic_triple": {
-    "subject": "22q11.2 deletion syndrome",
-    "subject_id": "MONDO:0018923",
-    "predicate": "HAS_PHENOTYPE",
-    "object": "Abnormal cerebral cortex morphology",
-    "object_id": "HP:0002538",
-    "result_polarity": "positive"
-  },
+  "semantic_triple": null,
   "bel_notation": null,
   "curation_history": [
     {
@@ -46,18 +39,24 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
-  "pending_id": "99e0e84f",
+  "pending_id": null,
   "evidence_strength": 3,
-  "claim_text": "Individuals with 22q11.2 deletion syndrome (n=62) exhibit significantly increased cortical volume relative to controls (n=57) in the right precentral and superior frontal cortex (BA 4/6).",
-  "source_quote": "Increased CV in 22q11.2DS was observed in right precentral and superior frontal (BA 4/6 (Fig. 3a, left panel) (see Supplementary Information S7 for cluster summaries and statistical details).",
-  "tissue": "right precentral and superior frontal cortex",
-  "assay": "3T T1-weighted structural MRI FreeSurfer v6.0.0 vertex-wise cortical volume GLM",
-  "notes": "RFT cluster-corrected p < 0.05 (two-tailed); 6,828 vertices in the right hemisphere showed increased CV (Table 3). Note unclosed parenthesis in source text '(BA 4/6'. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer and OLS4 (MONDO/HP/UBERON/OBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable. tissue_id left null (composite tissue: right precentral and superior frontal cortex).",
+  "claim_text": "Across both hemispheres in 22q11.2 deletion syndrome (cluster-corrected p < 0.05), cortical surface area alterations account for 68.38% of all significantly altered vertices compared to 12.32% for cortical thickness alone, exceeding cortical thickness by a factor of five.",
+  "source_quote": "We firstly observed that there were more differences in SA relative to CT overall, and that the number of vertices with a significant difference in SA exceeded the number of vertices with a significant different in CT by a factor of 5 (i.e. 68.38% vs. 12.32%).",
+  "tissue": "cerebral cortex",
+  "assay": "3T T1-weighted structural MRI FreeSurfer v6.0.0 vertex-wise spatial overlap and permutation simulation (N=5000)",
+  "notes": "Results (Table 2, p < 0.05): 128,471 SA-only (68.38%) vs 23,153 CT-only (12.32%) out of 187,868 altered vertices (chi-square(df=2) = 38.94, p < 0.001). Note source typo 'significant different'. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer and OLS4 (MONDO/HP/UBERON/OBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable. Claim-only (DESIGN.md A7): quantitative ratio of SA-only vs CT-only altered vertices.",
   "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000956",
   "assay_id": "OBI:0002985"
 }

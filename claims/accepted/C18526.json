@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C18526",
   "resurrected_from": null,
   "claim_type": "phenotype_association",
   "evidence_type": "ECO:0000180",
@@ -9,12 +9,12 @@
   "source_year": 2020,
   "source_date": "2020-11-02",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
-      "edge_type": "HAS_SUBJECT"
+      "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Phenotype",
@@ -27,14 +27,7 @@
   "independence_flags": [
     "Two-site cohort from IoPPN London (N=28 22q11.2DS) and UCLA Semel Institute (N=34 22q11.2DS); participants previously published in Gudbrandsen et al. 2019 (PMID:30272146) and overlap with ENIGMA 22q11.2 Working Group multisite cohorts (e.g., PMID:29895892)"
   ],
-  "semantic_triple": {
-    "subject": "22q11.2 deletion syndrome",
-    "subject_id": "MONDO:0018923",
-    "predicate": "HAS_PHENOTYPE",
-    "object": "Abnormal cerebral cortex morphology",
-    "object_id": "HP:0002538",
-    "result_polarity": "positive"
-  },
+  "semantic_triple": null,
   "bel_notation": null,
   "curation_history": [
     {
@@ -46,18 +39,23 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
-  "pending_id": "35adbbf2",
+  "pending_id": null,
   "evidence_strength": 3,
-  "claim_text": "Individuals with 22q11.2 deletion syndrome (n=62) have significantly reduced total cortical surface area compared to age- and gender-matched controls (n=57; t(117) = -5.952, p < 0.001), while total cortical volume and mean cortical thickness do not significantly differ globally.",
-  "source_quote": "Both groups were matched in terms of total cortical volume, and mean CT across the cortex. However, individuals with 22q11.2DS had a significantly reduced total surface area of the brain overall (t(117) = \u2212 5.952, p < 0.001) (see Table 1 for details).",
+  "claim_text": "In 22q11.2 deletion syndrome (cluster-corrected p < 0.05), 34.12% of cortical vertices with increased cortical volume overlap with significant differences in cortical thickness alone, whereas 65.88% are not explained by threshold-level differences in either cortical thickness or surface area alone.",
+  "source_quote": "In contrast, when we examined vertices with an increase in CV, we found that 34.12% of those overlapped with vertices showing a difference in CT only. The remaining 65.88% of volumetric differences, i.e. approximately two-thirds, could not be explained by a difference in either SA or CT.",
   "tissue": "cerebral cortex",
-  "assay": "3T T1-weighted structural MRI FreeSurfer v6.0.0 global cortical morphometry",
-  "notes": "Table 1 reports Total SA 0.20 +/- 0.20 m^2 in 22q11.2DS vs 0.23 +/- 0.20 m^2 in controls (t(117) = -5.95, p < 0.001); Total Grey Vol 0.59 vs 0.64 L (p = 0.201); Average CT 2.72 vs 2.73 mm (p = 0.522). Participants aged 6-31 with WASI IQ >= 60. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer and OLS4 (MONDO/HP/UBERON/OBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable.",
+  "assay": "3T T1-weighted structural MRI FreeSurfer v6.0.0 vertex-wise cortical volume decomposition",
+  "notes": "Table 3 (p < 0.05, 6,828 increased-CV vertices, all in right hemisphere): 2,330 CT-only (34.12%), 0 SA-only, 0 CT+SA, 4,498 unexplained (65.88%). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer and OLS4 (MONDO/HP/UBERON/OBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable. Claim-only (DESIGN.md A7): quantitative decomposition of CV increases into CT-only vs unexplained.",
   "organism_id": "NCBITaxon:9606",
   "tissue_id": "UBERON:0000956",
   "assay_id": "OBI:0002985"

@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C18527",
   "resurrected_from": null,
   "claim_type": "phenotype_association",
   "evidence_type": "ECO:0000180",
@@ -9,7 +9,7 @@
   "source_year": 2020,
   "source_date": "2020-11-02",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
@@ -19,11 +19,6 @@
     {
       "label": "Phenotype",
       "identifier": "HP:0002538",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0100543",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -44,18 +39,23 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
-  "pending_id": "cb726274",
+  "pending_id": null,
   "evidence_strength": 3,
-  "claim_text": "Within individuals with 22q11.2 deletion syndrome (n=62), full-scale IQ is positively correlated with total cortical volume (r = 0.602, p < 0.001) and total cortical surface area (r = 0.400, p = 0.001), whereas neither correlation is significant in typically developing controls (n=57).",
-  "source_quote": "A significant overall association was observed between IQ and total CV (r = 0.392, p < 0.001), as well as total SA (r = 429, p < 0.001), but not average CT (r = \u2212 0.100, p = 0.278). These associations were also significant within the 22q11.2DS group (CV: r = 0.602, p < 0.001; SA: r = 0.400, p = 0.001), but not in the control group (CV: r = 0.185, p = 0.166; SA: r = 0.173, p = 0.194).",
+  "claim_text": "In 22q11.2 deletion syndrome (cluster-corrected p < 0.05), regional cortical volume reductions are predominantly driven by decreases in cortical surface area alone (82%) or by overlapping differences in cortical thickness and surface area (12%).",
+  "source_quote": "Our data also suggests that overall reductions in CV are mainly driven by decreases in SA (82%) or by overlapping differences in CT and SA (12%).",
   "tissue": "cerebral cortex",
-  "assay": "Wechsler Abbreviated Scale of Intelligence (WASI) and 3T T1-weighted structural MRI FreeSurfer v6.0.0",
-  "notes": "Note paper typo in source quote: 'total SA (r = 429, p < 0.001)' is missing the decimal point (0.429). Average CT did not correlate with IQ overall (r = -0.100, p = 0.278). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer and OLS4 (MONDO/HP/UBERON/OBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable. Claim-only (DESIGN.md A7): within-22q11.2DS correlation between full-scale IQ and total cortical volume/surface area.",
+  "assay": "3T T1-weighted structural MRI FreeSurfer v6.0.0 vertex-wise cortical volume decomposition",
+  "notes": "Table 3 (p < 0.05, 78,117 decreased-CV vertices): 64,076 SA-only (82.03%), 358 CT-only (0.46%), 9,445 CT+SA (12.09%), 4,238 unexplained (5.43%); SA vs CT chi-square(df=2) = 80.66, p < 0.001. At p < 0.01 and p < 0.001, SA-only explained 86.52% and 84.04%. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer and OLS4 (MONDO/HP/UBERON/OBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable. Claim-only (DESIGN.md A7): quantitative decomposition of CV reductions into SA vs CT contributions.",
   "organism_id": "NCBITaxon:9606",
   "tissue_id": "UBERON:0000956",
   "assay_id": "OBI:0002985"

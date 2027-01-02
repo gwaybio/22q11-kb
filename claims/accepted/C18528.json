@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C18528",
   "resurrected_from": null,
   "claim_type": "phenotype_association",
   "evidence_type": "ECO:0000180",
@@ -9,7 +9,7 @@
   "source_year": 2020,
   "source_date": "2020-11-02",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
@@ -39,18 +39,23 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
-  "pending_id": "786be254",
+  "pending_id": null,
   "evidence_strength": 3,
-  "claim_text": "Across both hemispheres in 22q11.2 deletion syndrome (cluster-corrected p < 0.05), cortical surface area alterations account for 68.38% of all significantly altered vertices compared to 12.32% for cortical thickness alone, exceeding cortical thickness by a factor of five.",
-  "source_quote": "We firstly observed that there were more differences in SA relative to CT overall, and that the number of vertices with a significant difference in SA exceeded the number of vertices with a significant different in CT by a factor of 5 (i.e. 68.38% vs. 12.32%).",
+  "claim_text": "In 22q11.2 deletion syndrome (cluster-corrected p < 0.05), vertex-wise differences in cortical thickness and surface area overlap in 19.29% of all significantly altered vertices across hemispheres, significantly exceeding chance across 5,000 random difference map simulations (p = 0.0001).",
+  "source_quote": "Furthermore, in 19.29% of all significantly different vertices, we found a difference in both CT and SA, i.e. the patterns of differences in CT and SA overlapped (see Fig. 1c, left panel and Table 2 for details). Simulations revealed that the probability of obtaining the same degree of overlap (i.e. 19.29%) between two randomly generated difference maps is very low (i.e. p = 0.0001). Thus, the observed percentage of overlap indicates that the majority of the differences in CT and SA in individuals with 22q11.2DS are not spatially independent (i.e. non-overlapping).",
   "tissue": "cerebral cortex",
   "assay": "3T T1-weighted structural MRI FreeSurfer v6.0.0 vertex-wise spatial overlap and permutation simulation (N=5000)",
-  "notes": "Results (Table 2, p < 0.05): 128,471 SA-only (68.38%) vs 23,153 CT-only (12.32%) out of 187,868 altered vertices (chi-square(df=2) = 38.94, p < 0.001). Note source typo 'significant different'. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer and OLS4 (MONDO/HP/UBERON/OBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable. Claim-only (DESIGN.md A7): quantitative ratio of SA-only vs CT-only altered vertices.",
+  "notes": "At p < 0.05: 128,471 SA-only (68.38%), 23,153 CT-only (12.32%), 36,244 overlapping CT+SA (19.29%) out of 187,868 altered vertices (chi-square(df=2) = 38.94, p < 0.001; Table 2). Note the Discussion clarifies that ~80% of altered vertices are non-overlapping and overlap decreases at stricter thresholds (9.41% at p < 0.01; 1.83% at p < 0.001). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer and OLS4 (MONDO/HP/UBERON/OBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable. Claim-only (DESIGN.md A7): quantitative spatial overlap of CT and SA vertex-wise differences.",
   "organism_id": "NCBITaxon:9606",
   "tissue_id": "UBERON:0000956",
   "assay_id": "OBI:0002985"
