@@ -11,7 +11,18 @@
   "source_date": "2023-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,26 +33,31 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "brain white matter",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0003544",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "3 T Connectom ultra-strong gradient (300 mT/m) multi-shell diffusion kurtosis MRI (DK-MRI) with principal component analysis",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "b84a2f79",
   "claim_text": "Children with 22q11.2 deletion syndrome (n = 9) do not differ significantly from age- and sex-matched typically developing controls (n = 22) in total white matter tissue complexity biophysical principal component scores derived from diffusion kurtosis imaging (t(29) = 0.355, p = 0.725, Hedge's g = 0.137).",
   "source_quote": "There were no differences in tissue complexity (t(29) = 0.355, p = 0.725, g = 0.137).",
   "knowledge_level": "statistical_association",
-  "notes": "Negative finding: although tissue complexity (kurtosis metrics) showed the strongest age association in typically developing children (n = 92, ages 8-18), neither the tissue complexity BPC nor individual kurtosis metrics (mean, radial, axial kurtosis) differed between 22q11.2DS and ASM controls."
+  "notes": "Negative finding: although tissue complexity (kurtosis metrics) showed the strongest age association in typically developing children (n = 92, ages 8-18), neither the tissue complexity BPC nor individual kurtosis metrics (mean, radial, axial kurtosis) differed between 22q11.2DS and ASM controls. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): claim-only (semantic_triple: null per DESIGN.md A7, null statistical finding); MONDO:0018923 (22q11.2 deletion syndrome), HP:0002500 (Abnormal cerebral white matter morphology), NCBITaxon:9606 (Homo sapiens), UBERON:0003544 (brain white matter), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

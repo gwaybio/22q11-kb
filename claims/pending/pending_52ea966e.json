@@ -11,37 +11,60 @@
   "source_date": "2023-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral white matter morphology",
+    "object_id": "HP:0002500",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "brain white matter",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0003544",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "3 T Connectom ultra-strong gradient (300 mT/m) multi-shell diffusion MRI (b = 500-6000 s/mm2) with principal component analysis",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "52ea966e",
   "claim_text": "Children with 22q11.2 deletion syndrome (n = 9, ages 11.8-15.2 years) exhibit significantly higher total white matter intracellular signal biophysical principal component scores than age- and sex-matched typically developing controls (n = 22; t(29) = 4.136, p < 0.001, Hedge's g = 1.594).",
   "source_quote": "Intracellular signal fraction was increased relative to ASM controls (t(29) = 4.136, p < 0.001, g = 1.594), and lower extracellular mobility (t(29) = − 3.897, p < 0.001, g = 1.502) (Fig. 1b).",
   "knowledge_level": "statistical_association",
-  "notes": "Single small clinical neuroimaging cohort (n = 9 22q11.2DS vs n = 22 age- and sex-matched controls; FDR significance threshold p <= 0.011). Note minor demographic table discrepancy (Methods text reports 9 22q11.2DS: 7F/2M and df = 29, whereas Table 1 lists 6F/2M). In developmental projection, 22q11.2DS profiles resembled older typically developing children."
+  "notes": "Single small clinical neuroimaging cohort (n = 9 22q11.2DS vs n = 22 age- and sex-matched controls; FDR significance threshold p <= 0.011). Note minor demographic table discrepancy (Methods text reports 9 22q11.2DS: 7F/2M and df = 29, whereas Table 1 lists 6F/2M). In developmental projection, 22q11.2DS profiles resembled older typically developing children. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0002500 (Abnormal cerebral white matter morphology), NCBITaxon:9606 (Homo sapiens), UBERON:0003544 (brain white matter), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

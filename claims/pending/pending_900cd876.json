@@ -11,37 +11,60 @@
   "source_date": "2023-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0034295",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Reduced cerebral white matter volume",
+    "object_id": "HP:0034295",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "brain white matter",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0003544",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "TractSeg automated fiber tract segmentation on b = 6000 s/mm2 diffusion MRI with track-density volume quantification",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "900cd876",
   "claim_text": "Children with 22q11.2 deletion syndrome (n = 9) exhibit significant 9-28% volume reductions across most individual brain white matter tracts, independent of tract type or location, compared with age- and sex-matched controls (n = 22) after normalizing for total brain volume.",
   "source_quote": "As shown in Fig. 4c, there were significant reductions in most individual tract volumes for 22q11.2DS. Differences in tract volumes were large, ranging from 9 − 28%, and were present irrespective of tract type or location.",
   "knowledge_level": "statistical_association",
-  "notes": "In Discussion, the authors specify lower white matter tract volume in arcuate fasciculus (AF), cingulum (CG), inferior longitudinal fasciculus (ILF), superior longitudinal fasciculus (SLF), and optic radiation (OR). Tract volumes were normalized for total brain volume."
+  "notes": "In Discussion, the authors specify lower white matter tract volume in arcuate fasciculus (AF), cingulum (CG), inferior longitudinal fasciculus (ILF), superior longitudinal fasciculus (SLF), and optic radiation (OR). Tract volumes were normalized for total brain volume. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0034295 (Reduced cerebral white matter volume), NCBITaxon:9606 (Homo sapiens), UBERON:0003544 (brain white matter), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
