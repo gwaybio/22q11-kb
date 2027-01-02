@@ -11,7 +11,13 @@
   "source_date": "2024-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,16 +28,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "assay_id": null,
   "pending_id": "77514a5f",
   "claim_text": "In an Irish cross-sectional survey of families of children with 22q11.2 deletion syndrome (n=56), family hardiness (Family Hardiness Index) was moderately and positively correlated with family adaptation (Family Member Well-Being Index; r=0.339, p=0.011), with adaptation increasing by 0.62 points (95% CI: 0.15 to 1.08) per one-point increase in hardiness.",
   "knowledge_level": "statistical_association",
   "assay": "cross-sectional postal survey using Family Hardiness Index (FHI) and Family Member Well-Being Index (FMWI)",
   "source_quote": "A moderate, positive, relationship was found between adaptation and family hardiness (r=0.339, p=0.011, n=56), indicating that those with greater hardiness had better adaptation. Adaptation score increased by 0.62 points (95% CI: 0.15 to 1.08) for each one-point increase in family hardiness score.",
-  "notes": "Extracted from PMC11465608 full text (Results, Survey). Irish convenience sample from 22q11 Ireland Support Group (64/141 families responded, 45% response rate; 94% mothers; child ages 10 months to 36 years, median 11.5 years). Mean FHI score was 43.75 (SD 7.44, n=59); R2=11.5%. Note discrepancy in paper: Abstract reports 0.57 points (95% CI: 0.19-0.94) whereas Results reports 0.62 points (95% CI: 0.15 to 1.08)."
+  "notes": "Extracted from PMC11465608 full text (Results, Survey). Irish convenience sample from 22q11 Ireland Support Group (64/141 families responded, 45% response rate; 94% mothers; child ages 10 months to 36 years, median 11.5 years). Mean FHI score was 43.75 (SD 7.44, n=59); R2=11.5%. Note discrepancy in paper: Abstract reports 0.57 points (95% CI: 0.19-0.94) whereas Results reports 0.62 points (95% CI: 0.15 to 1.08). Grounded 2027-01-02 via SRI Name Resolver and SRI Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null) per DESIGN.md A7 as a within-cohort psychosocial survey correlation between family hardiness and family adaptation; RTX-KG2 triple check N/A."
 }
