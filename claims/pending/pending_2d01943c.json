@@ -13,8 +13,29 @@
   "source_date": "2025-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Case 1 of a 2-case clinical report (PMID:40699406; PMC12422993): full-term female newborn (39.5 weeks, 3670 g) conceived via IVF-ICSI to healthy non-consanguineous parents (41-year-old primigravida), with FISH-confirmed 22q11.2 deletion (absence of TUPLE1 signal; SHANK3 x2 control at 22q13.3). Note minor internal inconsistency in paper: Image 1 caption states aberrant left subclavian artery (ALSA), whereas both Case 1 text and surgical description state aberrant right subclavian artery.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011613",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011682",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031632",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Case 1 of a 2-case clinical report (PMID:40699406; PMC12422993): full-term female newborn (39.5 weeks, 3670 g) conceived via IVF-ICSI to healthy non-consanguineous parents (41-year-old primigravida), with FISH-confirmed 22q11.2 deletion (absence of TUPLE1 signal; SHANK3 x2 control at 22q13.3). Note minor internal inconsistency in paper: Image 1 caption states aberrant left subclavian artery (ALSA), whereas both Case 1 text and surgical description state aberrant right subclavian artery. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (HPO): MONDO:0018923 (22q11.2 deletion syndrome), HP:0011613 (Interrupted aortic arch type B), HP:0011682 (Perimembranous ventricular septal defect), HP:0031632 (Aberrant right subclavian artery); context: NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): single-case multi-phenotype clinical constellation (RTX-KG2 triple check N/A).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +47,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
