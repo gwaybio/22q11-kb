@@ -8,28 +8,60 @@
   "source_date": "2024-12-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002650",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002943",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002944",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Scoliosis",
+    "object_id": "HP:0002650"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "spine",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001130",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +75,5 @@
   "knowledge_level": "observation",
   "claim_text": "In a prospective longitudinal cohort of 50 skeletally immature children with 22q11.2 deletion syndrome without initial scoliosis (mean inclusion age 10.7 ± 1.7 years; mean follow-up 4.8 ± 1.6 years to Risser stages 3-5), 24 patients (48%) developed scoliosis (Cobb angle >=10 degrees), equally divided between primary thoracic (n = 12) and primary (thoraco)lumbar (n = 12) curves.",
   "source_quote": "At the end of the follow-up, 8 patients were at Risser stage 3, 21 were at Risser stage 4, and 21 were at Risser stage 5. As expected, 24 (48%) of the 50 subjects had developed scoliosis: 12 had a primary thoracic curve, and 12 had a primary (thoraco)lumbar curve (Table I).",
-  "notes": "UMC Utrecht prospective cohort (n = 50 consecutive 22q11.2DS patients aged 8-13 years, Risser 0-1, baseline Cobb <10 degrees, no congenital vertebral anomalies or additional genetic syndromes). Mean final Cobb angles: 23.8 ± 13.7 degrees (thoracic), 16.3 ± 3.9 degrees ((thoraco)lumbar), 4.0 ± 3.6 degrees (no scoliosis)."
+  "notes": "UMC Utrecht prospective cohort (n = 50 consecutive 22q11.2DS patients aged 8-13 years, Risser 0-1, baseline Cobb <10 degrees, no congenital vertebral anomalies or additional genetic syndromes). Mean final Cobb angles: 23.8 ± 13.7 degrees (thoracic), 16.3 ± 3.9 degrees ((thoraco)lumbar), 4.0 ± 3.6 degrees (no scoliosis). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome, Disease), HP:0002650 (Scoliosis, Phenotype), HP:0002943 (Thoracic scoliosis, Phenotype), HP:0002944 (Thoracolumbar scoliosis, Phenotype); context NCBITaxon:9606 (Homo sapiens), UBERON:0001130 (vertebral column); assay_id left null (no exact OBI term for standing full-spine radiography with Surgimap analysis). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0002650. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
