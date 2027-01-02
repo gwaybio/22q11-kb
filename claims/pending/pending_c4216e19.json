@@ -8,9 +8,52 @@
   "source_date": "2021-09-29",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Paliperidone",
+    "subject_id": "CHEBI:83804",
+    "predicate": "HAS_ADVERSE_EVENT",
+    "object": "Dystonia",
+    "object_id": "HP:0001332",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:83804",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001332",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000473",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002530",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002342",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +62,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "c4216e19",
   "claim_text": "In a 31-year-old male with 22q11.2 deletion syndrome, moderate intellectual disability, and schizophrenia, paliperidone administration was followed by cervical and trunk dystonia that persisted after drug discontinuation and required botulinum toxin treatment.",
   "claim_type": "drug_response",
@@ -31,5 +80,5 @@
   "knowledge_level": "observation",
   "source_quote": "Firstly, we identified a 31-year-old male patient with 22q11.2DS and moderate intellectual disability and schizophrenia who suffered from cervical and trunk dystonia after paliperidone administration. Once the treatment was interrupted, movement disorders persisted, thus requiring treatment with botulinum toxin.",
   "assay": "review of medical records",
-  "notes": "Case 18 in Table 2: de novo 22q11.21 deletion arr 22q11.21(18,919,942-21,440,514)x1 dn with hemizygous COMT loss; patient also received aripiprazole, venlafaxine, and delorazepam, and had comorbid diabetes mellitus."
+  "notes": "Case 18 in Table 2: de novo 22q11.21 deletion arr 22q11.21(18,919,942-21,440,514)x1 dn with hemizygous COMT loss; patient also received aripiprazole, venlafaxine, and delorazepam, and had comorbid diabetes mellitus. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer + EBI OLS4 (khepri.core.batch_ground; NCBITaxon:9606): CHEBI:83804 (Paliperidone), HP:0001332 (Dystonia), HP:0000473 (Torticollis / cervical dystonia), HP:0002530 (Axial dystonia / trunk dystonia), MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), HP:0002342 (Moderate intellectual disability). Botulinum toxin serotype unspecified in text so omitted from related_nodes; assay_id left unset for review of medical records. RTX-KG2 check unavailable (TRAPI endpoint HTTP 404; literature.rtx_kg2 absent)."
 }

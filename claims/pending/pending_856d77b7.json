@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002071",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:35476",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +35,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "856d77b7",
   "claim_text": "The synonymous COMT L136L (rs4818) polymorphism in exon 4 showed no significant deviation from Hardy-Weinberg equilibrium (p = 0.497) and no significant genotype distribution difference (chi-square p = 0.653) between psychiatric patients resistant to antipsychotic-induced extrapyramidal symptoms (APDR, n = 17) and healthy controls (n = 56).",
   "claim_type": "genetic_association",
@@ -31,5 +53,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "The analysis of the L136L polymorphism of the COMT gene in APDR patients showed no significant difference both in the Hardy-Weinberg balance (p = 0.497) and in the Chi-square test analysis (p = 0.653) (Table 4) compared to the control group.",
   "assay": "PCR and DNA sequencing",
-  "notes": "Negative/null control polymorphism located 64 bp from V158M in COMT exon 4 (Table 3: APDR G/G 23.53%, G/C 41.18%, C/C 35.29% vs Controls G/G 17.86%, G/C 50.00%, C/C 32.14%; Table 4 genotype chi-square = 0.924, p = 0.721; Yates chi-square = 0.156, p = 0.653). Supports result_polarity: negative when grounded."
+  "notes": "Negative/null control polymorphism located 64 bp from V158M in COMT exon 4 (Table 3: APDR G/G 23.53%, G/C 41.18%, C/C 35.29% vs Controls G/G 17.86%, G/C 50.00%, C/C 32.14%; Table 4 genotype chi-square = 0.924, p = 0.721; Yates chi-square = 0.156, p = 0.653). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer + EBI OLS4 (khepri.core.batch_ground; NCBITaxon:9606): NCBIGene:1312 (COMT), HP:0002071 (Abnormality of extrapyramidal motor function), CHEBI:35476 (antipsychotic agent). Kept claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding specific to synonymous SNP rs4818 (L136L); encoding a negative gene-level triple on NCBIGene:1312 would falsely negate the positive COMT V158M association in c0fe2647. assay_id left unset for composite PCR and DNA sequencing. RTX-KG2 check unavailable (TRAPI endpoint HTTP 404; literature.rtx_kg2 absent)."
 }

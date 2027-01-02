@@ -8,9 +8,37 @@
   "source_date": "2021-09-29",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "COMT",
+    "subject_id": "NCBIGene:1312",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Dystonia",
+    "object_id": "HP:0001332",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001332",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002071",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:35476",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +47,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "84c58849",
   "claim_text": "In psychiatric patients chronically treated with antipsychotic drugs, homozygous COMT V158M genotypes (G/G Val/Val and A/A Met/Met) were associated with protection against extrapyramidal symptoms (present in 16/17 APDR patients), whereas the heterozygous G/A (Val/Met) genotype was enriched in patients with persistent antipsychotic-induced dystonia (APDS), suggesting G/A as a risk factor.",
   "claim_type": "drug_response",
@@ -31,5 +65,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "These data suggest that G/G and A/A genotype polymorphisms of COMT gene are associated with a protective effect for developing collateral extrapyramidal symptoms in patients treated with APDs; on the other hand, the G/A genotype, almost exclusively present in APDS patients, could be considered as a risk factor for developing dystonia after administration of APDs.",
   "assay": "PCR and DNA sequencing",
-  "notes": "Small preliminary cohort (n = 4 APDS vs n = 17 APDR). Note from Table 2: among the 4 APDS patients, Case 18 had 22q11.2DS with hemizygous COMT deletion (marked - in Table 2), while the 3 non-22q11.2DS APDS patients (Cases 19-21) all carried the G/A (Val/Met) genotype; in the APDR group, 16/17 (94.12%) were homozygous (10 G/G, 6 A/A) and 1/17 (5.88%) was G/A."
+  "notes": "Small preliminary cohort (n = 4 APDS vs n = 17 APDR). Note from Table 2: among the 4 APDS patients, Case 18 had 22q11.2DS with hemizygous COMT deletion (marked - in Table 2), while the 3 non-22q11.2DS APDS patients (Cases 19-21) all carried the G/A (Val/Met) genotype; in the APDR group, 16/17 (94.12%) were homozygous (10 G/G, 6 A/A) and 1/17 (5.88%) was G/A. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer + EBI OLS4 (khepri.core.batch_ground; NCBITaxon:9606): NCBIGene:1312 (COMT), HP:0001332 (Dystonia), HP:0002071 (Abnormality of extrapyramidal motor function), CHEBI:35476 (antipsychotic agent). assay_id left unset for composite PCR and DNA sequencing. RTX-KG2 check unavailable (TRAPI endpoint HTTP 404; literature.rtx_kg2 absent)."
 }
