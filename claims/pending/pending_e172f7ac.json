@@ -8,7 +8,38 @@
   "source_date": "2025-07-09",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001660",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001659",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001650",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:4000141",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012664",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,15 +51,20 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000948",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +79,5 @@
   "tissue": "heart",
   "assay": "transthoracic echocardiography",
   "source_quote": "Bedside transthoracic echocardiography revealed severe aortic regurgitation, left ventricular (LV) dilatation, and a reduced ejection fraction (30%), representing a significant deterioration from a recent echocardiogram conducted 6 months earlier, which had shown normal LV size and function, along with mild aortic stenosis (mean gradient of 18 mm Hg).",
-  "notes": "16-year-old female with DiGeorge syndrome and repaired truncus arteriosus presenting 6 years after bioprosthetic aortic valve replacement in SCAI class D cardiogenic shock (pH 7.25, lactate 5 mmol/L, BNP 12,124 pg/mL)."
+  "notes": "16-year-old female with DiGeorge syndrome and repaired truncus arteriosus presenting 6 years after bioprosthetic aortic valve replacement in SCAI class D cardiogenic shock (pH 7.25, lactate 5 mmol/L, BNP 12,124 pg/mL). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/OBI): MONDO:0018923 (22q11.2 deletion syndrome), HP:0001660 (Truncus arteriosus), HP:0001659 (Aortic regurgitation), HP:0001650 (Aortic valve stenosis), HP:4000141 (Left ventricular dilatation), HP:0012664 (Reduced left ventricular ejection fraction); context NCBITaxon:9606 (Homo sapiens), UBERON:0000948 (heart), assay_id left null (no exact OBI term for transthoracic echocardiography). Claim-only (semantic_triple: null per DESIGN.md A7): longitudinal clinical hemodynamic progression over 6 months. RTX-KG2 triple check N/A."
 }
