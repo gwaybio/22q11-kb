@@ -7,7 +7,18 @@
   "source_date": "2022-04-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "supporting_dois": [],
@@ -20,11 +31,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "4eaeeb78",
   "claim_type": "genetic_association",
   "evidence_strength": 2,
@@ -32,5 +49,5 @@
   "assay": "genome-wide rare CNV burden analysis and multivariable logistic regression",
   "claim_text": "When restricting analysis to the 5,672 high-confidence target genes of 136 miRNAs reported as differentially expressed in 22q11.2 deletion experimental models, the burden of additional rare CNVs overlapping miRNA targets in 22q11.2DS schizophrenia (58/100) versus non-psychotic controls (49/118) shows a weaker effect and is not statistically significant after adjusting for total CNV size, gene count, and sex in logistic regression.",
   "source_quote": "Proceeding with the 136 miRNAs with experimentally supported target genes (n = 5,672, Figure 3, Supplementary Tables S4, S5), and rerunning analyses revealed more modest effect size for miRNA targets overlapped by a rare CNV as a predictor of schizophrenia status, and results no longer reached significance when adjusted for other variables in the logistic regression model (Table 1).",
-  "notes": "Table 1 reports unadjusted Fisher's exact test OR = 1.82 (95% CI = 1.02-3.25, p = 0.0398) and adjusted logistic regression OR = 1.64 (95% CI = 0.91-2.97, p = 0.097) for the 5,672-gene subset (58/100 vs 49/118). Cross-study convergence of DE miRNAs across the 5 experimental models was low (122/156, 78.2% reported in only a single study)."
+  "notes": "Table 1 reports unadjusted Fisher's exact test OR = 1.82 (95% CI = 1.02-3.25, p = 0.0398) and adjusted logistic regression OR = 1.64 (95% CI = 0.91-2.97, p = 0.097) for the 5,672-gene subset (58/100 vs 49/118). Cross-study convergence of DE miRNAs across the 5 experimental models was low (122/156, 78.2% reported in only a single study). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia); context NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): null/non-significant adjusted burden across a 5,672-gene subset of DE miRNA targets; RTX-KG2 triple check N/A."
 }

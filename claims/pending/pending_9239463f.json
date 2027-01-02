@@ -7,7 +7,23 @@
   "source_date": "2022-04-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007399",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "supporting_dois": [],
@@ -20,11 +36,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "9239463f",
   "claim_type": "genetic_association",
   "evidence_strength": 3,
@@ -32,5 +54,5 @@
   "assay": "competitive and self-contained gene set enrichment analysis",
   "claim_text": "In 22q11.2 deletion syndrome individuals with schizophrenia (n = 100), miRNA target genes overlapped by additional rare genome-wide CNVs are significantly enriched for genes involved in nervous system development (competitive OR = 1.93, FDR = 0.0331), converging with nominal self-contained enrichment relative to non-psychotic 22q11.2DS controls.",
   "source_quote": "Using the competitive approach, we observed convergence with the self-contained approach in enrichment, after correcting for multiple testing (FDR <0.05), among miRNA target genes overlapped by rare CNVs in the schizophrenia group for the FMRP targets Ascano (OR = 3.51, FDR = 1.27 × 10–4) and the nervous system development (OR = 1.93, FDR = 0.0331) gene sets (Supplementary Table S10).",
-  "notes": "In self-contained analysis (Table 1), nervous system development was nominally enriched unadjusted (23.0% vs 11.0%, OR = 2.40, p = 0.0271) but not significant after logistic regression adjustment (adjusted OR = 1.85, p = 0.1273) or FDR correction."
+  "notes": "In self-contained analysis (Table 1), nervous system development was nominally enriched unadjusted (23.0% vs 11.0%, OR = 2.40, p = 0.0271) but not significant after logistic regression adjustment (adjusted OR = 1.85, p = 0.1273) or FDR correction. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), GO:0007399 (nervous system development); context NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): gene-set enrichment of nervous system development genes among CNV-overlapped miRNA targets in 22q11.2DS schizophrenia; RTX-KG2 triple check N/A."
 }

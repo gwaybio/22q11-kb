@@ -7,7 +7,23 @@
   "source_date": "2022-04-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0014069",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "supporting_dois": [],
@@ -20,11 +36,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "fd0c77ea",
   "claim_type": "genetic_association",
   "evidence_strength": 2,
@@ -32,5 +54,5 @@
   "assay": "competitive gene set enrichment analysis",
   "claim_text": "In competitive genome-wide enrichment analysis, postsynaptic density genes (OR = 2.24, FDR = 0.0171) and genes with both pre- and post-natal brain expression (OR = 1.61, FDR = 0.0391) are significantly enriched exclusively among miRNA target genes overlapped by additional rare CNVs in the 22q11.2DS schizophrenia group, though neither reached nominal significance in self-contained comparison.",
   "source_quote": "Lastly, we found two gene sets, post synaptic density genes (OR = 2.24, FDR = 0.0171) and genes with both pre- and post-natal brain expression (OR = 1.61, FDR = 0.0391) to be enriched only among miRNA targets in the schizophrenia group (Supplementary Table S10). However, these two gene sets did not reach nominal significance using the self-contained approach (Supplementary Table S8).",
-  "notes": "Competitive enrichment compares genes overlapped by CNVs against a background of 19,203 HGNC protein-coding Ensembl IDs using one-sided Fisher's exact test with Benjamini-Hochberg FDR adjustment per gene set category."
+  "notes": "Competitive enrichment compares genes overlapped by CNVs against a background of 19,203 HGNC protein-coding Ensembl IDs using one-sided Fisher's exact test with Benjamini-Hochberg FDR adjustment per gene set category. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), GO:0014069 (postsynaptic density); context NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): competitive gene-set enrichment of postsynaptic density and pre-/post-natal brain-expressed gene sets among CNV-overlapped miRNA targets; RTX-KG2 triple check N/A."
 }

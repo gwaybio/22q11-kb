@@ -7,7 +7,23 @@
   "source_date": "2022-04-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2332",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "supporting_dois": [],
@@ -20,11 +36,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "b08aa504",
   "claim_type": "genetic_association",
   "evidence_strength": 3,
@@ -32,5 +54,5 @@
   "assay": "competitive and self-contained gene set enrichment analysis",
   "claim_text": "In 22q11.2 deletion syndrome individuals with schizophrenia (n = 100), miRNA target genes overlapped by additional rare genome-wide CNVs are significantly enriched for Fragile X Mental Retardation Protein (FMRP) target genes (Ascano set: competitive OR = 3.51, FDR = 1.27e-4), converging with self-contained enrichment relative to non-psychotic 22q11.2DS controls.",
   "source_quote": "Using the competitive approach, we observed convergence with the self-contained approach in enrichment, after correcting for multiple testing (FDR <0.05), among miRNA target genes overlapped by rare CNVs in the schizophrenia group for the FMRP targets Ascano (OR = 3.51, FDR = 1.27 × 10–4) and the nervous system development (OR = 1.93, FDR = 0.0331) gene sets (Supplementary Table S10).",
-  "notes": "In self-contained analyses (Table 1), both FMRP target sets remained nominally significant after logistic regression adjustment (Ascano: 16.0% vs 6.8%, adjusted OR = 2.73, p = 0.0437; Darnell: 11.0% vs 3.4%, adjusted OR = 3.45, p = 0.0455), though no self-contained gene sets survived FDR < 0.05."
+  "notes": "In self-contained analyses (Table 1), both FMRP target sets remained nominally significant after logistic regression adjustment (Ascano: 16.0% vs 6.8%, adjusted OR = 2.73, p = 0.0437; Darnell: 11.0% vs 3.4%, adjusted OR = 3.45, p = 0.0455), though no self-contained gene sets survived FDR < 0.05. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), NCBIGene:2332 (FMR1; UniProtKB:Q06787 normalizes to NCBIGene:2332); context NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): gene-set enrichment of FMRP target genes among CNV-overlapped miRNA targets rather than variants in FMR1 itself; RTX-KG2 triple check N/A."
 }
