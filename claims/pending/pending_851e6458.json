@@ -12,7 +12,38 @@
   "source_date": "2017-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0032264",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:8871",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:31236",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002329",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002071",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "His clinical presentation was complicated by his extreme sensitivity to psychotropic medications. Risperidone had been overly sedating at just 0.5 mg and Aripiprazole caused sedation and extra-pyramidal side effects at doses higher than 2 mg daily.",
@@ -22,12 +53,18 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
-  "notes": "Single case report (n=1). Subsequent sulpiride titration to 400 mg BD also caused oculogyric dystonia that resolved upon dose reduction to 200 mg BD."
+  "notes": "Single case report (n=1). Subsequent sulpiride titration to 400 mg BD also caused oculogyric dystonia that resolved upon dose reduction to 200 mg BD. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO): MONDO:0018923 (22q11.2 deletion syndrome), HP:0032264 (Anti-NMDA receptor antibody positivity), CHEBI:8871 (Risperidone), CHEBI:31236 (Aripiprazole), HP:0002329 (Drowsiness / sedation), HP:0002071 (Abnormality of extrapyramidal motor function); context NCBITaxon:9606. Claim-only (semantic_triple: null, DESIGN.md A7) as a multi-drug, multi-adverse-event sensitivity/safety profile across risperidone and aripiprazole. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

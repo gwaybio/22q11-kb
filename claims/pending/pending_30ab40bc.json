@@ -12,8 +12,36 @@
   "source_date": "2017-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0008358",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hyperprolinemia",
+    "object_id": "HP:0008358",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "This was elevated at 18.7 μmol/l (normal < 10 μmol/l) and we also observed an elevation of plasma proline levels at 750 μmol/l (normal level < 550).",
   "supporting_dois": [],
@@ -22,13 +50,20 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
-  "notes": "Single case report (n=1, 19-year-old male with confirmed 22q11.2 deletion syndrome and 4-year history of cognitive decline and atypical psychosis).",
-  "tissue": "blood plasma"
+  "notes": "Single case report (n=1, 19-year-old male with confirmed 22q11.2 deletion syndrome and 4-year history of cognitive decline and atypical psychosis). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO): MONDO:0018923 (22q11.2 deletion syndrome), HP:0008358 (Hyperprolinemia), HP:0100543 (Cognitive impairment), HP:0000709 (Psychosis); context NCBITaxon:9606, UBERON:0001969 (blood plasma). RTX-KG2 check unavailable (literature.rtx_kg2 module absent and TRAPI endpoint returned empty response).",
+  "tissue": "blood plasma",
+  "tissue_id": "UBERON:0001969"
 }

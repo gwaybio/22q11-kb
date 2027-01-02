@@ -12,7 +12,33 @@
   "source_date": "2017-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:6887",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000752",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "A trial of Methylphenidate 5 mg TDS improved symptoms significantly for 2 weeks but doubling the dose caused intolerable anxiety, only partially resolved by stopping this medication.",
@@ -22,12 +48,18 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
-  "notes": "Single case report (n=1). Trialed when ADHD was considered as a differential diagnosis prior to metabolic and autoimmune workup."
+  "notes": "Single case report (n=1). Trialed when ADHD was considered as a differential diagnosis prior to metabolic and autoimmune workup. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO): MONDO:0018923 (22q11.2 deletion syndrome), CHEBI:6887 (Methylphenidate), HP:0100543 (Cognitive impairment), HP:0000752 (Hyperactivity), HP:0000739 (Anxiety); context NCBITaxon:9606. Claim-only (semantic_triple: null, DESIGN.md A7) because the claim combines a transient therapeutic response and a dose-dependent adverse event (anxiety) in one summary profile. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

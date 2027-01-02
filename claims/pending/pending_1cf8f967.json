@@ -12,8 +12,36 @@
   "source_date": "2017-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0032264",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Anti-NMDA receptor antibody positivity",
+    "object_id": "HP:0032264",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "Concurrently, due to the high prevalence of immune dysfunction and consequent autoimmune disease in 22q11.2 deletion syndrome, autoantibody testing was performed and revealed a positive result for NMDA-receptor antibodies.",
   "supporting_dois": [],
@@ -22,14 +50,21 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
-  "notes": "Single case report (n=1). Repeat serum NMDA-receptor live antibody testing 6 months after starting B-vitamin supplementation remained positive; lumbar puncture and EEG were not performed.",
+  "notes": "Single case report (n=1). Repeat serum NMDA-receptor live antibody testing 6 months after starting B-vitamin supplementation remained positive; lumbar puncture and EEG were not performed. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO): MONDO:0018923 (22q11.2 deletion syndrome), HP:0032264 (Anti-NMDA receptor antibody positivity), HP:0100543 (Cognitive impairment), HP:0000709 (Psychosis); context NCBITaxon:9606, UBERON:0001977 (blood serum); assay_id omitted (no exact OBI term for live NMDA-receptor antibody test). RTX-KG2 check unavailable (literature.rtx_kg2 module absent and TRAPI endpoint returned empty response).",
   "tissue": "blood serum",
+  "tissue_id": "UBERON:0001977",
   "assay": "NMDA-receptor live antibody test"
 }

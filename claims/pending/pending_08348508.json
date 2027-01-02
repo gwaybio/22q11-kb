@@ -12,7 +12,33 @@
   "source_date": "2017-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17439",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:15640",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002160",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "Repeat testing at 4 weeks showed homocysteine level had fallen to <10 μmol/l and vitamin B12 and folate levels were replete at 880 pmol/l and 23.4 nmol/l, respectively. Continued treatment with vitamin B12 and folinic acid was well tolerated and resulted in a gradual but dramatic and sustained improvement in cognition and daily functioning of the patient, with no other changes to medication during this period.",
@@ -22,12 +48,18 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
-  "notes": "Single case report (n=1). Regimen was daily oral cyanocobalamin 1000 μg (1 mg) and folinic acid 800 μg (0.8 mg). At 6 months, IQCODE cognitive decline score fell from 78/80 at baseline to 34/80 and gait normalized."
+  "notes": "Single case report (n=1). Regimen was daily oral cyanocobalamin 1000 μg (1 mg) and folinic acid 800 μg (0.8 mg). At 6 months, IQCODE cognitive decline score fell from 78/80 at baseline to 34/80 and gait normalized. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO): MONDO:0018923 (22q11.2 deletion syndrome), CHEBI:17439 (Cyanocobalamin), CHEBI:15640 (Leucovorin / folinic acid), HP:0002160 (Hyperhomocystinemia), HP:0100543 (Cognitive impairment); context NCBITaxon:9606. Claim-only (semantic_triple: null, DESIGN.md A7) because the claim reports a two-drug combination regimen (cyanocobalamin + folinic acid) with measured biochemical and functional outcomes. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
