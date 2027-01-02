@@ -10,15 +10,34 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002650",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "spine",
+  "tissue_id": "UBERON:0001130",
   "assay": "full-spine standing radiography",
+  "assay_id": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "0c54b76a",
@@ -28,5 +47,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "A total of 21 patients showed a scoliosis at one point, which disappeared at later follow-up. In this group with disappearing scoliosis, average Cobb angle at scoliosis diagnosis was 13° (range 24°–10°) and after disappearing 6° (range 3°–9°).",
-  "notes": "Independent review by an orthopedic surgeon with >30 years of scoliosis experience confirmed accurate Cobb measurements and indicated most resolving asymmetries resembled postural variation rather than true structural scoliosis."
+  "notes": "Independent review by an orthopedic surgeon with >30 years of scoliosis experience confirmed accurate Cobb measurements and indicated most resolving asymmetries resembled postural variation rather than true structural scoliosis. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer + EBI OLS4 (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome, Disease), HP:0002650 (Scoliosis, Phenotype); context NCBITaxon:9606 (Homo sapiens), UBERON:0001130 (vertebral column); assay_id left null (no exact OBI assay term for full-spine standing radiography). Claim-only (semantic_triple: null per DESIGN.md A7: longitudinal natural-history clinical outcome describing transient scoliosis resolution and Cobb angle change; RTX-KG2 N/A)."
 }

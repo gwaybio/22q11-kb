@@ -8,17 +8,42 @@
   "source_tier": "primary",
   "status": "pending",
   "agent_type": "text_mining_agent",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Scoliosis",
+    "object_id": "HP:0002650"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002650",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "spine",
+  "tissue_id": "UBERON:0001130",
   "assay": "full-spine standing radiography",
+  "assay_id": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "e2d07738",
@@ -28,5 +53,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "There were 175 patients with radiographs before 10 years of age. In this subgroup, 85 (49%) already had a scoliosis, therefore qualifying as Early Onset Scoliosis (EOS).",
-  "notes": "Subgroup analysis of patients with radiographs obtained prior to age 10 in the n = 292 longitudinal 22q11.2DS cohort."
+  "notes": "Subgroup analysis of patients with radiographs obtained prior to age 10 in the n = 292 longitudinal 22q11.2DS cohort. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer + EBI OLS4 (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome, Disease), HP:0002650 (Scoliosis, Phenotype; HPO lacks a separate early-onset scoliosis term); context NCBITaxon:9606 (Homo sapiens), UBERON:0001130 (vertebral column); assay_id left null (no exact OBI assay term for full-spine standing radiography). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0002650. RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }

@@ -10,15 +10,34 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002650",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "spine",
+  "tissue_id": "UBERON:0001130",
   "assay": "full-spine standing radiography",
+  "assay_id": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "ad4438b8",
@@ -28,5 +47,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Of the 13 patients that developed a scoliosis of ≥ 30°, 5 (38%) were boys and 8 (62%) girls, with a mean Cobb angle of 53° ± 16°. In this group, seven patients had surgery (2 boys, 5 girls) and one girl received only brace treatment (Table 2).",
-  "notes": "Mean Cobb angle (53° ± 16°, n = 12) reflects preoperative measurements excluding the brace-treated patient; 5 remaining patients with curves ≥ 30° were under ongoing monitoring without treatment yet."
+  "notes": "Mean Cobb angle (53° ± 16°, n = 12) reflects preoperative measurements excluding the brace-treated patient; 5 remaining patients with curves ≥ 30° were under ongoing monitoring without treatment yet. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer + EBI OLS4 (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome, Disease), HP:0002650 (Scoliosis, Phenotype); context NCBITaxon:9606 (Homo sapiens), UBERON:0001130 (vertebral column); assay_id left null (no exact OBI assay term for full-spine standing radiography). Claim-only (semantic_triple: null per DESIGN.md A7: clinical outcome describing severe scoliosis frequency and surgical/brace treatment utilization; RTX-KG2 N/A)."
 }
