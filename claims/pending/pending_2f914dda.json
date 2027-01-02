@@ -8,7 +8,18 @@
   "source_date": "2020-11-13",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012433",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +31,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "claim_type": "phenotype_association",
@@ -27,9 +43,11 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "experience sampling method (ESM)",
+  "assay_id": null,
   "pending_id": "2f914dda",
   "claim_text": "In daily life during 6-day experience sampling, adults with 22q11.2 deletion syndrome (n = 27) spend significantly less time alone (32.78% vs 44.46%, p < 0.001) and less time with strangers (1.27% vs 6.57%, p < 0.001), and significantly more time with familiar persons (65.95% vs 48.96%, p < 0.001), than matched healthy controls (n = 24).",
   "source_quote": "This comparison revealed that participants with 22q11DS spent significantly less time alone and less time with strangers compared to HCs but significantly more time in the company of familiar persons (Table 2).",
-  "notes": "Post hoc multiple linear regression controlling for age and gender (Table 2: alone T = -14.11, p < 0.001; familiar T = 18.86, p < 0.001; strangers T = -16.59, p < 0.001)."
+  "notes": "Post hoc multiple linear regression controlling for age and gender (Table 2: alone T = -14.11, p < 0.001; familiar T = 18.86, p < 0.001; strangers T = -16.59, p < 0.001). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0012433 (Abnormal social behavior); context NCBITaxon:9606 (Homo sapiens), assay_id null (no OBI term for ESM). Claim-only (semantic_triple: null per DESIGN.md A7): post hoc measured daily-life ESM social context percentages. RTX-KG2 triple check N/A (claim-only)."
 }

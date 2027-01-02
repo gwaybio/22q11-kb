@@ -8,7 +8,13 @@
   "source_date": "2020-11-13",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +26,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "claim_type": "phenotype_association",
@@ -27,9 +38,11 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "experience sampling method (ESM)",
+  "assay_id": null,
   "pending_id": "aa36e5af",
   "claim_text": "Adults with 22q11.2 deletion syndrome (n = 27) do not significantly differ from matched healthy controls (n = 24) in overall daily alone stress (b = 0.31, 95% CI -0.21 to 0.83, p = 0.245) or social stress (b = 0.04, 95% CI -0.39 to 0.46, p = 0.869) during 6-day experience sampling.",
   "source_quote": "Overall, alone stress (b = 0.31 (95% CI −0.21 to 0.83), p = 0.245) and social stress (b = 0.04 (95% CI −0.39 to 0.46), p = 0.869) were not significantly different between the two groups (Table 2).",
-  "notes": "Null finding. Multilevel regression controlling for age and gender (alone stress: 2.91 +/- 1.00 vs 2.61 +/- 0.79; social stress: 2.04 +/- 0.85 vs 2.11 +/- 0.65)."
+  "notes": "Null finding. Multilevel regression controlling for age and gender (alone stress: 2.91 +/- 1.00 vs 2.61 +/- 0.79; social stress: 2.04 +/- 0.85 vs 2.11 +/- 0.65). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome); context NCBITaxon:9606 (Homo sapiens), assay_id null (no OBI term for ESM). Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding (no group difference in daily alone or social stress). RTX-KG2 triple check N/A (claim-only)."
 }
