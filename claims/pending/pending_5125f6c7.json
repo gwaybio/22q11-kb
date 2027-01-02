@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0120181",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0048041",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0188",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +60,9 @@
   "cell_type": "myoblast",
   "construct": "vinculin-GFP; Tbx1 siRNA",
   "assay": "spinning disc confocal live-cell microscopy (FAAS)",
-  "notes": "N=3 biological replicates (*P < 0.05, **P < 0.01). Frame-by-frame analysis also showed unstable focal adhesions (lifetime <30 min) were reduced by nearly 50% in Tbx1KD cells (Fig 1B-C)."
+  "notes": "N=3 biological replicates (*P < 0.05, **P < 0.01). Frame-by-frame analysis also showed unstable focal adhesions (lifetime <30 min) were reduced by nearly 50% in Tbx1KD cells (Fig 1B-C). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090), UniProtKB, Cellosaurus, and EBI OLS4 (GO/CL/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: NCBIGene:21380 (Tbx1), GO:0120181 (focal adhesion disassembly), GO:0048041 (focal adhesion assembly), CVCL_0188 (C2C12). Claim-only (semantic_triple: null, DESIGN.md A7): dual focal adhesion kinetic readout (reduced disassembly rate with unchanged assembly rate upon Tbx1 knockdown).",
+  "organism_id": "NCBITaxon:10090",
+  "cell_line_id": "CVCL_0188",
+  "cell_type_id": "CL:0000056",
+  "assay_id": "OBI:0003857"
 }

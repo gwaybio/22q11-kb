@@ -8,9 +8,37 @@
   "source_date": "2025-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "TBX1",
+    "subject_id": "UniProtKB:P70323",
+    "predicate": "ACTIVATES",
+    "object": "JNK cascade",
+    "object_id": "GO:0007254",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P70323",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007254",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0188",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +47,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +67,9 @@
   "cell_type": "myoblast",
   "construct": "Tbx1 siRNA; TBX1-3xHA",
   "assay": "immunoblotting (anti-P-JNK, anti-total JNK)",
-  "notes": "Fig 2C shows densitometric analysis of P-JNK/total JNK after serum stimulation (*P < 0.05, **P < 0.01 compared with NT control)."
+  "notes": "Fig 2C shows densitometric analysis of P-JNK/total JNK after serum stimulation (*P < 0.05, **P < 0.01 compared with NT control). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090), UniProtKB, Cellosaurus, and EBI OLS4 (GO/CL/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: UniProtKB:P70323 (TBX1) ACTIVATES GO:0007254 (JNK cascade), result_polarity=positive (serum-induced JNK activation scales with Tbx1 dosage across KD and OE).",
+  "organism_id": "NCBITaxon:10090",
+  "cell_line_id": "CVCL_0188",
+  "cell_type_id": "CL:0000056",
+  "assay_id": "OBI:0000854"
 }
