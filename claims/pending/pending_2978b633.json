@@ -11,14 +11,32 @@
   "source_tier": "primary",
   "status": "pending",
   "agent_type": "text_mining_agent",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Language impairment",
+    "object_id": "HP:0002463",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002463",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -35,6 +53,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "2978b633",
@@ -43,5 +66,5 @@
   "assay": "'Frog, where are you?' picture storytelling oral narrative task",
   "claim_text": "During oral picture storytelling, adolescents and young adults with 22q11.2 deletion syndrome (n = 15) exhibit significant microstructural morphosyntactic impairments compared to age- and sex-matched controls (n = 15), with shorter mean length of utterance (p < 0.01), more morphosyntactic errors (p < 0.0001), and fewer distinct verb tenses used (p < 0.0001).",
   "source_quote": "Among the microstructural analyses, significant differences between both groups appeared for the mean length of utterance measure (p <.01), for the number of morphosyntactic errors produced (p <.0001) and the number of different verb tenses used (p <.0001).",
-  "notes": "Table 2 (Mann-Whitney U): MLU 7.22 (SD 0.99) vs 8.40 (SD 1.05), p=0.004; morphosyntactic errors 11.06 (SD 10.02) vs 1.73 (SD 2.35), p<0.001; different verb tenses 2.86 (SD 1.13) vs 5.26 (SD 1.53), p<0.001."
+  "notes": "Table 2 (Mann-Whitney U): MLU 7.22 (SD 0.99) vs 8.40 (SD 1.05), p=0.004; morphosyntactic errors 11.06 (SD 10.02) vs 1.73 (SD 2.35), p<0.001; different verb tenses 2.86 (SD 1.13) vs 5.26 (SD 1.53), p<0.001. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002463 (Language impairment), NCBITaxon:9606."
 }

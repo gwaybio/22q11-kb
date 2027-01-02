@@ -13,12 +13,28 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002463",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002354",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -35,6 +51,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "d85e0e9e",
@@ -43,5 +64,5 @@
   "assay": "oral narrative storytelling task and cued episodic autobiographical memory paradigm",
   "claim_text": "Within adolescents and young adults with 22q11.2 deletion syndrome (n = 15) analyzed separately, oral narrative linguistic skills do not significantly correlate with episodic autobiographical memory abilities after Benjamini-Hochberg correction for multiple comparisons.",
   "source_quote": "However, no significant correlations were found between linguistic skills and autobiographical memory abilities when analyzing the results per group of participants (22q11 DS and control groups separated) and after controlling for multiple comparisons (Table 3).",
-  "notes": "Table 3 (22q11DS group, Spearman rho with BH-adjusted p): past recollection vs microstructure (p_adj=0.943), macrostructure (p_adj=0.943), pragmatics (p_adj=0.943); future thinking vs microstructure (p_adj=0.943), macrostructure (r=0.539, p=0.04, p_adj=0.132), pragmatics (r=0.526, p=0.044, p_adj=0.132). Same null within-group pattern observed for sensory details (Table 4)."
+  "notes": "Table 3 (22q11DS group, Spearman rho with BH-adjusted p): past recollection vs microstructure (p_adj=0.943), macrostructure (p_adj=0.943), pragmatics (p_adj=0.943); future thinking vs microstructure (p_adj=0.943), macrostructure (r=0.539, p=0.04, p_adj=0.132), pragmatics (r=0.526, p=0.044, p_adj=0.132). Same null within-group pattern observed for sensory details (Table 4). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002463 (Language impairment), HP:0002354 (Memory impairment), NCBITaxon:9606. Claim-only (semantic_triple: null) for null within-group correlation finding."
 }

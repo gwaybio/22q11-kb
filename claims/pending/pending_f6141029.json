@@ -13,12 +13,23 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033688",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -35,6 +46,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "f6141029",
@@ -43,5 +59,5 @@
   "assay": "Wechsler MEM / Children's Memory Scale standardized story recall",
   "claim_text": "Adolescents and young adults with 22q11.2 deletion syndrome and normal-range verbal comprehension (n = 15) perform in the average range on standardized immediate and delayed verbal story recall (CMS/MEM), with no statistically significant difference compared to age- and sex-matched controls (n = 15; p > 0.05).",
   "source_quote": "Regarding long-term verbal memory, the scores obtained in the immediate and delayed story recall of the standardized tasks (CMS/MEM) were situated in the average range for all participants and did not reveal statistically significant differences when comparing the clinical and control groups (p >.05).",
-  "notes": "Table 1: immediate recall SS 9.66 (SD 2.55) vs 9.60 (SD 2.67), t(28)=0.07, p=0.944; delayed recall SS 9.53 (SD 2.56) vs 8.86 (SD 2.77), t(28)=0.68, p=0.499. Inclusion criterion for 22q11DS group was normal-range VCI (>70; mean VCI 88.33, SD 8.79)."
+  "notes": "Table 1: immediate recall SS 9.66 (SD 2.55) vs 9.60 (SD 2.67), t(28)=0.07, p=0.944; delayed recall SS 9.53 (SD 2.56) vs 8.86 (SD 2.77), t(28)=0.68, p=0.499. Inclusion criterion for 22q11DS group was normal-range VCI (>70; mean VCI 88.33, SD 8.79). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome), HP:0033688 (Long term memory impairment), NCBITaxon:9606. Claim-only (semantic_triple: null) for null statistical finding (p > 0.05)."
 }

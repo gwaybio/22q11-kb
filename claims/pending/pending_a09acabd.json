@@ -13,12 +13,28 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002354",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -35,6 +51,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "a09acabd",
@@ -43,5 +64,5 @@
   "assay": "Wechsler Verbal Comprehension Index and cued episodic autobiographical memory paradigm (future projection condition)",
   "claim_text": "In adolescents and young adults with 22q11.2 deletion syndrome (n = 15), verbal intellectual functioning (VCI) significantly predicts the number of sensory details produced during episodic future projection (t(13) = 4.137, p = 0.001), but not the number of non-sensory details (t(13) = 0.015, p = 0.988).",
   "source_quote": "An effect of verbal intelligence functioning (VCI) was observed only in the future projection condition and on the number of sensory details (t [13] = 4.137, p =.001) but not for the number of non-sensory details (t [13] = 0.015, p =.988).",
-  "notes": "Robust linear regression in the 22q11DS group (mean VCI 88.33, SD 8.79). No VCI effect was observed in the past recollection condition."
+  "notes": "Robust linear regression in the 22q11DS group (mean VCI 88.33, SD 8.79). No VCI effect was observed in the past recollection condition. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002354 (Memory impairment), HP:0100543 (Cognitive impairment), NCBITaxon:9606. Claim-only (semantic_triple: null) for within-cohort VCI regression predictor finding."
 }
