@@ -8,7 +8,23 @@
   "source_date": "2025-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004325",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +35,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "In the first 2 years of life, 50% of weight measurements were below a z-score of -2 (indicating low or very low weight for age). Between 2 and 10 years of age, the median weight was between z-scores -2 and 0 (appropriate weight for age), and there was a significant increase in weight/age over time (p=0.019).",
   "assay": "WHO Anthro / Stata zanthro weight-for-age z-score calculation; one-way ANOVA across age groups",
-  "notes": "Retrospective single-center cohort (n=29 genetically confirmed DGS patients, 2,774 total anthropometric measurements averaged to 961 age-group measurements, mean follow-up 9 years, HCRP Brazil, 2009-2024). Note: Results and Abstract report 50% of W/A measurements below z-score -2 in the first 2 years, whereas Discussion text mentions '~70%' for low W/A; Results value (50%) is extracted here."
+  "notes": "Retrospective single-center cohort (n=29 genetically confirmed DGS patients, 2,774 total anthropometric measurements averaged to 961 age-group measurements, mean follow-up 9 years, HCRP Brazil, 2009-2024). Note: Results and Abstract report 50% of W/A measurements below z-score -2 in the first 2 years, whereas Discussion text mentions '~70%' for low W/A; Results value (50%) is extracted here. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008564 (DiGeorge syndrome), HP:0004325 (Decreased body weight); context NCBITaxon:9606 (Homo sapiens); composite anthropometric/statistical assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): longitudinal natural-history weight-for-age trajectory showing early-infancy low weight followed by recovery over ages 2-10 years. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
