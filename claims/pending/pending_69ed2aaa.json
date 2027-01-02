@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0004985",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +30,20 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "prefrontal cortex (Brodmann area 9)",
+  "tissue_id": "UBERON:0013540",
   "assay": "TaqMan real-time quantitative PCR",
+  "assay_id": "OBI:0000893",
   "pending_id": "69ed2aaa",
   "claim_text": "In human postmortem prefrontal cortex (Brodmann area 9), all miRNAs under-expressed in schizophrenia relative to psychiatrically healthy controls are also under-expressed in bipolar disorder, and to a greater degree.",
   "claim_type": "phenotype_association",
@@ -32,5 +51,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "A diagnostic classification of either schizophrenia or bipolar disorder, but especially bipolar disorder, seemingly corresponds to reduced miRNA expression levels. All miRNAs that are under-expressed in the schizophrenia group relative to controls are also under-expressed in the bipolar group, and to a greater degree (Figure 1).",
-  "notes": "Postmortem prefrontal cortex (BA9) TaqMan qRT-PCR with Bayesian model averaging (n=35 schizophrenia, n=33 bipolar disorder, n=33 controls); supports shared miRNA under-expression across major psychosis."
+  "notes": "Postmortem prefrontal cortex (BA9) TaqMan qRT-PCR with Bayesian model averaging (n=35 schizophrenia, n=33 bipolar disorder, n=33 controls); supports shared miRNA under-expression across major psychosis. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0005090 schizophrenia, MONDO:0004985 bipolar disorder, UBERON:0013540 Brodmann (1909) area 9, NCBITaxon:9606, OBI:0000893). Claim-only (semantic_triple: null): aggregate cross-diagnosis miRNA expression comparison."
 }

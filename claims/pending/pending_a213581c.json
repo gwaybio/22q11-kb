@@ -10,7 +10,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:406900",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:407014",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:407050",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0004985",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +45,20 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "prefrontal cortex (Brodmann area 9)",
+  "tissue_id": "UBERON:0013540",
   "assay": "TaqMan real-time quantitative PCR",
+  "assay_id": "OBI:0000893",
   "pending_id": "a213581c",
   "claim_text": "Within the co-transcribed chromosome 7 miRNA cluster comprising miR-25, miR-106b, and miR-93, only miR-106b is significantly misexpressed in human postmortem prefrontal cortex (Brodmann area 9) in schizophrenia and bipolar disorder, consistent with selective alteration in miRNA processing or degradation rather than transcriptional co-regulation.",
   "claim_type": "phenotype_association",
@@ -32,5 +66,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "For example, even though miR-25, miR-106b, and miR-93 form a co-transcribed miRNA cluster on chromosome 7, only miR-106b was found to be significantly misexpressed in this study. This observation implies that selective alteration in processing or degradation of certain miRNAs, as opposed to aberrant transcriptional regulation, may underlie their altered expression.",
-  "notes": "miR-106b (posterior probability 100% in Table 2) is also one of the 8 miRNAs under-expressed in the 22q11 hemizygous knockout / Dgcr8 haploinsufficient mouse prefrontal cortex (Stark et al. 2008). None of the 24 miRNAs in Table 2 arise from genomically proximal hairpins."
+  "notes": "miR-106b (posterior probability 100% in Table 2) is also one of the 8 miRNAs under-expressed in the 22q11 hemizygous knockout / Dgcr8 haploinsufficient mouse prefrontal cortex (Stark et al. 2008). None of the 24 miRNAs in Table 2 arise from genomically proximal hairpins. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (NCBIGene:406900 MIR106B, NCBIGene:407014 MIR25, NCBIGene:407050 MIR93, MONDO:0005090 schizophrenia, MONDO:0004985 bipolar disorder, UBERON:0013540 Brodmann (1909) area 9, NCBITaxon:9606, OBI:0000893). Claim-only (semantic_triple: null): multi-object cluster-selectivity contrast across 3 miRNAs and 2 psychiatric disorders."
 }

@@ -10,7 +10,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:407021",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:407029",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0004985",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +40,20 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "prefrontal cortex (Brodmann area 9)",
+  "tissue_id": "UBERON:0013540",
   "assay": "TaqMan real-time quantitative PCR",
+  "assay_id": "OBI:0000893",
   "pending_id": "95f7f5e9",
   "claim_text": "Four miRNAs previously reported as under-expressed in schizophrenia prefrontal cortex by Perkins et al. (miR-92, miR-29a, miR-29b, and miR-30a-5p) replicate with positive evidence (posterior probability >75%) and the same direction of reduced expression in human postmortem prefrontal cortex (Brodmann area 9) in schizophrenia and bipolar disorder.",
   "claim_type": "phenotype_association",
@@ -32,5 +61,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Importantly, 4 of the 15 miRNAs (miR-92, -29a, 29b, 30a-5p) found to be under-expressed by Perkins et. al. also showed a “positive effect” of psychiatric diagnosis (posterior probability >75%) here, and with the same directional effect.",
-  "notes": "Independent replication of 4 of 15 miRNAs under-expressed in BA9 prefrontal cortex in Perkins et al. (2007, PMID:17326821) after Bayesian model averaging for storage time, brain pH, age, and other covariates."
+  "notes": "Independent replication of 4 of 15 miRNAs under-expressed in BA9 prefrontal cortex in Perkins et al. (2007, PMID:17326821) after Bayesian model averaging for storage time, brain pH, age, and other covariates. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (NCBIGene:407021 MIR29A, NCBIGene:407029 MIR30A, MONDO:0005090 schizophrenia, MONDO:0004985 bipolar disorder, UBERON:0013540 Brodmann (1909) area 9, NCBITaxon:9606, OBI:0000893). Ambiguous multi-locus mature miRNAs omitted from related_nodes rather than guessed: miR-29b (MIR29B1 NCBIGene:407024 / MIR29B2 NCBIGene:407025) and miR-92 (MIR92A1 NCBIGene:407048 / MIR92A2 NCBIGene:407049). Claim-only (semantic_triple: null): multi-object replication across 4 miRNAs and 2 psychiatric disorders."
 }
