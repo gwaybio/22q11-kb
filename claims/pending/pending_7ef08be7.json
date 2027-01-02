@@ -8,11 +8,34 @@
   "source_date": "2020-08-26",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0032218",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005359",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Decreased total CD4+ T cell proportion",
+    "object_id": "HP:0032218",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "evidence_strength": 2,
@@ -33,5 +61,9 @@
   "cell_type": "T lymphocyte",
   "tissue": "peripheral blood",
   "assay": "flow cytometry",
-  "notes": "Flow cytometric immunophenotyping in a male infant with 22q11.2 deletion syndrome and athymia."
+  "notes": "Flow cytometric immunophenotyping in a male infant with 22q11.2 deletion syndrome and athymia. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON/CL/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0032218 (Decreased total CD4+ T cell proportion), HP:0005359 (Aplasia of the thymus), NCBITaxon:9606 (Homo sapiens), CL:0000084 (T cell), UBERON:0000178 (blood), OBI:0000916 (flow cytometry assay).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000084",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0000916"
 }
