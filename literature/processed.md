@@ -839,3 +839,4 @@
 | Debbane 2008 | 18005497 | 9 | 2027-01-01 | pending_5eac7423, pending_bd6b6ae2, pending_6727f4c0, pending_1cbbea73, pending_7a27e65a, pending_9aaea9da, pending_69ab5da2, pending_2e713e82, pending_d0ff068e |
 | Balan 2014 | 24482440 | 8 | 2027-01-01 | 45e5f6b7, 04bf297d, 63c1731e, da75e625, 642db73e, e7c2c44b, 48330280, c267192d |
 | Bray 2003 | 12802784 | 9 | 2027-01-01 | db57b209, 77985f7a, fc003356, 4300455a, 0b8b0e06, 185dfe75, d550fdf5, 76f645f2, e7e2fb70 |
+| Chen 2004 | 15457404 | 16 | 2027-01-01 | a524b8a7, bf296516, b0a36d64, 5ec64886, d658c036, 1813385b, a895892b, 59bb2aeb, 68e8c3cc, 9f7762c4, a2bb2768, ed0d74b4, 7dd607ed, 49565e49, 79de9db0, 7641b5c0 |
