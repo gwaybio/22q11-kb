@@ -6,7 +6,18 @@
   "source_year": 2024,
   "source_date": "2024-04-19",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0011429",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "curation_history": [
@@ -14,6 +25,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -21,9 +37,10 @@
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "db39c547",
   "claim_type": "phenotype_association",
   "claim_text": "In a registry cohort of 150 patients with 22q11.2 deletion syndrome from the Brazilian Database on Craniofacial Anomalies, none (0/150) were reported to have juvenile idiopathic arthritis or juvenile rheumatoid arthritis.",
   "source_quote": "Among 150 patients with 22q11.2DS registered in the Brazilian Database on Craniofacial Anomalies (BDCA) of Brazil’s Craniofacial Project, none were reported as having JIA or JRA (unpublished data).",
-  "notes": "Unpublished registry data from the Brazilian Database on Craniofacial Anomalies (BDCA) reported by the authors in the Discussion."
+  "notes": "Unpublished registry data from the Brazilian Database on Craniofacial Anomalies (BDCA) reported by the authors in the Discussion. Grounded 2027-01-02 via SRI Name Resolver (taxon=NCBITaxon:9606), SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (khepri lookup-ids); RTX-KG2 triple check N/A (claim-only). Claim-only (semantic_triple: null) per DESIGN.md A7 as a registry-cohort zero-prevalence natural-history observation (0/150). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0011429 (juvenile idiopathic arthritis); Context: NCBITaxon:9606 (Homo sapiens)."
 }
