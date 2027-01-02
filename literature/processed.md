@@ -1231,3 +1231,4 @@
 | Cook 2022 | 34783994 | 7 | 2027-01-02 | 5ce082ab, 4d894801, b8245fbe, 0675221a, de1102bf, ec3f1551, b2888f84 |
 | Davis 2021 | 34848411 | 5 | 2027-01-02 | 16965a86, 274dffb8, 494af0ef, 60a71963, f72b4fa8 |
 | Tepper 2022 | 34931688 | 8 | 2027-01-02 | f8d269fb, 509dc842, 8f9fb493, ef971bee, c9f8a56a, 0c754a40, 9a9a5879, 1553ad50 |
+| Seitz-Holland 2021 | 34759270 | 10 | 2027-01-02 | pending_b6d6dc29, pending_2c75575c, pending_40f74c8f, pending_87759177, pending_b959385e, pending_c2eea0f4, pending_6a48d359, pending_04b6a551, pending_7d08e528, pending_d48b67f9 |
