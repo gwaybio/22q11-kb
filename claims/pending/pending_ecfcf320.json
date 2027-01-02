@@ -8,7 +8,28 @@
   "source_date": "2023-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002354",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000746",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +40,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "ecfcf320",
   "claim_text": "In individuals with 22q11.2DS (n = 119), longitudinal verbal learning performance on the Verbal Paired Associates task is significantly and negatively correlated with severity of SIPS P1 positive symptoms (unusual thought content and delusional ideation) and with the sum of all five SIPS positive psychotic symptom subscales.",
   "claim_type": "phenotype_association",
@@ -31,5 +58,5 @@
   "knowledge_level": "statistical_association",
   "assay": "Verbal Paired Associates (VPA) subtest and Structured Interview for Psychosis-Risk Syndromes (SIPS)",
   "source_quote": "We also explored the longitudinal correlations between verbal learning performance and PPS severity. Our findings show that verbal learning performance is significantly and negatively correlated with the P1 subscale (i.e. unusual thought content and delusional ideation) as well as with the sum of the five PPS.",
-  "notes": "Supplementary longitudinal correlation analysis (detailed statistics reported in SM Appendix 11, not in main text; strength capped at 2 accordingly)."
+  "notes": "Supplementary longitudinal correlation analysis (detailed statistics reported in SM Appendix 11, not in main text; strength capped at 2 accordingly). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO:0018923, HP:0002354, HP:0000709, HP:0000746, NCBITaxon:9606); claim-only (semantic_triple: null) per DESIGN.md A7 (within-syndrome longitudinal phenotype-to-phenotype correlation); RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
