@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C15839",
   "resurrected_from": null,
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
@@ -10,7 +10,7 @@
   "source_year": 2025,
   "source_date": "2025-12-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
@@ -19,7 +19,12 @@
     },
     {
       "label": "Drug",
-      "identifier": "CHEBI:43355",
+      "identifier": "CHEBI:17203",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5625",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -38,6 +43,11 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -56,8 +66,8 @@
   "assay": "CE-TOFMS and LC-TOFMS urinary metabolomics",
   "assay_id": null,
   "variant": null,
-  "pending_id": "83ebe7c0",
-  "claim_text": "Urinary 3-indoxylsulfuric acid (3-IS) is significantly elevated in individuals with 22q11.2 deletion syndrome (n = 10) compared with age- and sex-matched healthy controls (n = 10; FDR q < 0.20, fold change > 1.5) and shows a strong negative loading on PC2 (r = -0.66).",
-  "source_quote": "In addition, TMAO was elevated, 3‐IS showed a relatively strong loading on PC2 (r = −0.66), and citrulline was decreased in 22qDS, indicating the presence of microbial dysbiosis and intestinal dysfunction.",
-  "notes": "Exploratory cohort (n = 10 22q11.2DS vs n = 10 HC; Abstract reports 3-indoxylsulfuric acid among significantly elevated metabolites at FDR q < 0.20 and FC > 1.5). 3-IS is a tryptophan-derived gut microbial metabolite. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (NCBITaxon:9606; UBERON:0001088); RTX-KG2 local check unavailable (no literature.rtx_kg2 module)."
+  "pending_id": null,
+  "claim_text": "In a post hoc analysis excluding one healthy control outlier, urinary proline shows a 2.1-fold increase in individuals with 22q11.2 deletion syndrome (n = 10) compared with healthy controls (n = 9; Wilcoxon rank-sum test p = 0.022), although proline was excluded from primary analysis due to high missingness.",
+  "source_quote": "Proline, previously reported to be elevated in the blood owing to PRODH haploinsufficiency, 6 , 7 was excluded from the primary analysis because of high missingness. However, a post hoc test after outlier removal showed a 2.1\u2010fold increase (Wilcoxon test, p = 0.022).",
+  "notes": "Post hoc analysis after removing one HC outlier (n = 9 HC vs n = 10 22q11.2DS); proline did not pass the modified 80% missingness filter in the primary analysis. Unadjusted Wilcoxon p = 0.022. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (NCBITaxon:9606; UBERON:0001088); RTX-KG2 local check unavailable (no literature.rtx_kg2 module)."
 }

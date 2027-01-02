@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C15836",
   "resurrected_from": null,
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
@@ -10,28 +10,40 @@
   "source_year": 2025,
   "source_date": "2025-12-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011977",
       "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Drug",
-      "identifier": "CHEBI:17084",
+      "identifier": "CHEBI:545959",
       "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Gene",
-      "identifier": "NCBIGene:6576",
+      "identifier": "NCBIGene:1312",
       "edge_type": "HAS_OBJECT"
     }
   ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Elevated urinary homovanillic acid",
+    "object_id": "HP:0011977",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
@@ -43,6 +55,11 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -61,8 +78,8 @@
   "assay": "CE-TOFMS and LC-TOFMS urinary metabolomics",
   "assay_id": null,
   "variant": null,
-  "pending_id": "6060c02a",
-  "claim_text": "Urinary 2-hydroxyglutaric acid (2-HG) is significantly elevated 1.63-fold in individuals with 22q11.2 deletion syndrome (n = 10) compared with age- and sex-matched healthy controls (n = 10; FDR q < 0.20, fold change > 1.5), replicating prior blood-based 2-HG elevation in 22q11.2DS.",
-  "source_quote": "A 1.63‐fold increase in urinary 2‐HG levels indicates mitochondrial dysfunction. A previous study on 22qDS reported a 1.42‐fold increase in plasma 2‐HG levels, which was attributed to haploinsufficiency of SLC25A1, encoding a mitochondrial citrate transporter.",
-  "notes": "Exploratory cohort (n = 10 22q11.2DS vs n = 10 HC; FDR q < 0.20, FC > 1.5). Cross-biofluid replication of elevated plasma 2-HG in 22q11.2DS previously reported by Napoli et al. 2015 (PMID:26221035; accepted claim C11031). Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (NCBITaxon:9606; UBERON:0001088); RTX-KG2 local check unavailable (no literature.rtx_kg2 module)."
+  "pending_id": null,
+  "claim_text": "Urinary homovanillic acid (HVA) is elevated in individuals with 22q11.2 deletion syndrome (n = 10) compared with age- and sex-matched healthy controls (n = 10) despite COMT haploinsufficiency.",
+  "source_quote": "Despite COMT haploinsufficiency, we observed elevated urinary levels of HVA in patients with 22qDS, possibly due to a p\u2010cresol\u2010driven metabolic shift.",
+  "notes": "Exploratory cohort (n = 10 22q11.2DS vs n = 10 HC). Authors note elevated urinary HVA aligns with prior autism spectrum disorder urine findings and may reflect p-cresol-mediated inhibition of dopamine beta-hydroxylase. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (NCBITaxon:9606; UBERON:0001088); RTX-KG2 local check unavailable (no literature.rtx_kg2 module)."
 }
