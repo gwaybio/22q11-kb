@@ -8,7 +8,23 @@
   "source_date": "2022-07-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002360",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,6 +51,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "assay": "Structured Interview for Psychosis-Risk Syndromes (SIPS); Child Behavior Checklist (CBCL)",
-  "notes": "Poor sleeper defined as SIPS item G1 >= 3 (age >= 10) or CBCL item 100 = 2 (age <= 10). Table 1 counts: baseline 34/107 22qDel, 14/42 22qDup, 3/88 controls; 1-year follow-up 19/62 22qDel, 7/20 22qDup, 1/42 controls.",
-  "source_quote": "About one-third of both CNV groups at each timepoint met the poor sleeper criteria, while <4% of controls met these criteria (Table 1)."
+  "notes": "Poor sleeper defined as SIPS item G1 >= 3 (age >= 10) or CBCL item 100 = 2 (age <= 10). Table 1 counts: baseline 34/107 22qDel, 14/42 22qDup, 3/88 controls; 1-year follow-up 19/62 22qDel, 7/20 22qDup, 1/42 controls. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-group prevalence observation across 22q11.2 deletion and duplication cohorts. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), HP:0002360 (Sleep disturbance), NCBITaxon:9606 (Homo sapiens).",
+  "source_quote": "About one-third of both CNV groups at each timepoint met the poor sleeper criteria, while <4% of controls met these criteria (Table 1).",
+  "organism_id": "NCBITaxon:9606"
 }

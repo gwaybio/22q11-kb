@@ -8,7 +8,28 @@
   "source_date": "2022-07-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002360",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,6 +56,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "assay": "Structured Interview for Psychosis-Risk Syndromes (SIPS)",
-  "notes": "Cross-sectional linear mixed model with 22qDel as reference group (Table 3, Fig. 3): group-by-sleep interaction beta=-0.855, q=0.041.",
-  "source_quote": "There was a significant group-by-sleep interaction for positive symptoms at baseline (Fig. 3). There was a bigger difference in positive symptoms between good and poor sleepers in the 22qDel group compared to the 22qDup group."
+  "notes": "Cross-sectional linear mixed model with 22qDel as reference group (Table 3, Fig. 3): group-by-sleep interaction beta=-0.855, q=0.041. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a CNV group-by-sleep statistical interaction on positive psychosis-risk symptoms. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), HP:0002360 (Sleep disturbance), HP:0000709 (Psychosis), NCBITaxon:9606 (Homo sapiens).",
+  "source_quote": "There was a significant group-by-sleep interaction for positive symptoms at baseline (Fig. 3). There was a bigger difference in positive symptoms between good and poor sleepers in the 22qDel group compared to the 22qDup group.",
+  "organism_id": "NCBITaxon:9606"
 }

@@ -8,7 +8,33 @@
   "source_date": "2022-07-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002360",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031432",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012760",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +45,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,6 +61,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "assay": "Repetitive Behavior Scale (RBS); Social Responsiveness Scale-2nd edition (SRS)",
-  "notes": "Tables 3 and 4: RBS cross-sectional beta=0.787 (q=0.005), longitudinal beta=0.521 (q=0.018); SRS cross-sectional beta=0.652 (q=0.026), longitudinal beta=0.546 (q=0.015); group-by-sleep interactions non-significant (q=0.275 and q=0.595).",
-  "source_quote": "There was a significant effect of sleep categorization on total RBS and total SRS scores at baseline (Table 3, Fig. 2) and across timepoints (Table 4; Supplementary Figure 2). There were no significant group-by-sleep interactions for any autism-related domains."
+  "notes": "Tables 3 and 4: RBS cross-sectional beta=0.787 (q=0.005), longitudinal beta=0.521 (q=0.018); SRS cross-sectional beta=0.652 (q=0.026), longitudinal beta=0.546 (q=0.015); group-by-sleep interactions non-significant (q=0.275 and q=0.595). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a phenotype-to-phenotype measured behavioral scale association (RBS, SRS) across 22q11.2 CNV carriers. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), HP:0002360 (Sleep disturbance), HP:0031432 (Restricted or repetitive behaviors or interests), HP:0012760 (Reduced social reciprocity), NCBITaxon:9606 (Homo sapiens).",
+  "source_quote": "There was a significant effect of sleep categorization on total RBS and total SRS scores at baseline (Table 3, Fig. 2) and across timepoints (Table 4; Supplementary Figure 2). There were no significant group-by-sleep interactions for any autism-related domains.",
+  "organism_id": "NCBITaxon:9606"
 }
