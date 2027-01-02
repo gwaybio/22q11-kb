@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +50,10 @@
   "cell_type": "cortical basal progenitor and neuroblast",
   "genotype": "LgDel (C57Bl/6N hemizygous mmChr. 16 Idd-Hira deletion)",
   "assay": "single-cell RNA sequencing (Parse Biosciences)",
-  "notes": "Normalized cell frequencies from unsorted E14.5 cortical hemispheres (n=5 WT, n=3 LgDel fetuses/2 litters); no aP, bP, or NB clusters were lost or gained, and 21/28 deleted 22q11 orthologs were expressed across subsets at ~50% of WT levels. Source is a bioRxiv preprint (PMID:42845326)."
+  "notes": "Normalized cell frequencies from unsorted E14.5 cortical hemispheres (n=5 WT, n=3 LgDel fetuses/2 litters); no aP, bP, or NB clusters were lost or gained, and 21/28 deleted 22q11 orthologs were expressed across subsets at ~50% of WT levels. Source is a bioRxiv preprint (PMID:42845326). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090) and EBI OLS4 (MP/UBERON/CL/OBI); RTX-KG2 local client unavailable.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000956",
+  "cell_type_id": "CL:0011020",
+  "genotype_id": "MGI:3702642",
+  "assay_id": "OBI:0002631"
 }

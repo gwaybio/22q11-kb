@@ -10,7 +10,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13386",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17263",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13813",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +45,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +65,10 @@
   "cell_type": "Tbr2+ basal progenitor and neuroblast",
   "genotype": "Tbr2eGFP/LgDel (C57Bl/6N hemizygous mmChr. 16 Idd-Hira deletion with Tbr2eGFP BAC transgene)",
   "assay": "targeted bisulfite sequencing (Illumina MiSeq / Bismark)",
-  "notes": "Genomic DNA from FACS-sorted E14.5 Tbr2eGFP+ cortical cells (Methods: n=6 WT, 10 LgDel/8 litters; Results: 5 biological replicates). Source is a bioRxiv preprint (PMID:42845326)."
+  "notes": "Genomic DNA from FACS-sorted E14.5 Tbr2eGFP+ cortical cells (Methods: n=6 WT, 10 LgDel/8 litters; Results: 5 biological replicates). Source is a bioRxiv preprint (PMID:42845326). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090) and EBI OLS4 (MP/UBERON/CL/OBI); RTX-KG2 local client unavailable.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000956",
+  "cell_type_id": "CL:0011020",
+  "genotype_id": "MGI:3702642",
+  "assay_id": "OBI:0000748"
 }

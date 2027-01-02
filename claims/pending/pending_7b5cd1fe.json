@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3702642",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13047",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +55,9 @@
   "cell_type": "layer 2/3 projection neuron",
   "genotype": "LgDel (C57Bl/6N hemizygous mmChr. 16 Idd-Hira deletion)",
   "assay": "BrdU/IdU embryonic birthdating and quantitative immunofluorescence microscopy",
-  "notes": "Total NeuN/RbFox3+ V1 neuron frequency and distribution were also unchanged, and E14.5/E16.5 neurogenesis in primary somatosensory cortex (S1) showed no genotype difference, demonstrating frontal association cortex selectivity. Source is a bioRxiv preprint (PMID:42845326)."
+  "notes": "Total NeuN/RbFox3+ V1 neuron frequency and distribution were also unchanged, and E14.5/E16.5 neurogenesis in primary somatosensory cortex (S1) showed no genotype difference, demonstrating frontal association cortex selectivity. Source is a bioRxiv preprint (PMID:42845326). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090) and EBI OLS4 (MP/UBERON/CL/OBI); RTX-KG2 local client unavailable.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002436",
+  "cell_type_id": "CL:0020139",
+  "genotype_id": "MGI:3702642"
 }
