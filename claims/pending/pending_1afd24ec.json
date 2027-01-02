@@ -12,21 +12,45 @@
   "source_date": "2026-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "Reflecting a similar pattern, there was a negative gene dosage effect of the 22q11.2 CNV (i.e., decreasing ICVF with increasing copy number) on mean ICVF and regional ICVF across all white matter regions (Fig. 1, left panel, sTable 3). Sensitivity analyses revealed that scanner site, cerebral white matter volume, intracranial volume, and cerebrospinal fluid volume did not influence these results (sFigure 4, sTable 5-8).",
-  "notes": "Continuous gene-dosage GAMM (n = 964 participants, 1004 scans; 50 22qDel, 890 controls, 24 22qDup), FDR-corrected across 300 comparisons. Largest dosage effects observed in commissural tracts and corona radiata.",
+  "notes": "Continuous gene-dosage GAMM (n = 964 participants, 1004 scans; 50 22qDel, 890 controls, 24 22qDup), FDR-corrected across 300 comparisons. Largest dosage effects observed in commissural tracts and corona radiata. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), HP:0002500 (Abnormal cerebral white matter morphology); context NCBITaxon:9606 (Homo sapiens), UBERON:0002316 (white matter), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): continuous copy-number gene dosage effect across 22q11.2 deletion (1), control (2), and duplication (3) on white matter ICVF (RTX-KG2 triple check N/A).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
   "tissue": "white matter",
-  "assay": "neurite orientation dispersion and density imaging (NODDI)"
+  "assay": "neurite orientation dispersion and density imaging (NODDI)",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0002316",
+  "assay_id": "OBI:0002985"
 }
