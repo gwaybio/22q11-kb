@@ -8,7 +8,18 @@
   "source_date": "2016-01-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +31,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -34,7 +50,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "targeted resequencing",
-  "assay_id": null,
+  "assay_id": "OBI:0000626",
   "variant": null,
   "pending_id": "7a14b0e5",
   "claim_text": "A hemizygous stop-gain variant in TBX1 removing the last 19 amino acids of exon 9A of a minor isoform was observed in a surviving patient with 22q11.2 deletion syndrome, demonstrating that these C-terminal 19 amino acids of that isoform are not essential for human viability.",
@@ -43,5 +59,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "This stop-gain removes the last 19 amino acids of exon 9A of a minor isoform of the gene.44 Though TBX1 as a whole is considered essential for life, this variant proves that at least the last 19 amino acids of this isoform are not.",
-  "notes": "Single surviving 22q11.2DS patient in the 127-patient cohort carrying a hemizygous TBX1 stop-gain on the non-deleted allele."
+  "notes": "Single surviving 22q11.2DS patient in the 127-patient cohort carrying a hemizygous TBX1 stop-gain on the non-deleted allele. Grounded via SRI Name Resolver + Node Normalizer and OLS4 (2027-01-01); claim-only (semantic_triple: null, DESIGN.md A7) — single-patient viability / minor TBX1 isoform C-terminus non-essentiality observation."
 }

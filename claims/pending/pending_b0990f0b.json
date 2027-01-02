@@ -8,7 +8,33 @@
   "source_date": "2016-01-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5297",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5625",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:91179",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +46,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -34,7 +65,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "targeted resequencing",
-  "assay_id": null,
+  "assay_id": "OBI:0000626",
   "variant": null,
   "pending_id": "b0990f0b",
   "claim_text": "Among seven 22q11.2 protein-coding genes annotated to cause human autosomal recessive disorders, hemizygous protein-altering variants on the non-deleted allele were detected in four genes—PI4KA, PRODH, SCARF2, and SNAP29—in 127 patients with 22q11.2 deletion syndrome.",
@@ -43,5 +74,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Currently seven protein-coding genes within the 22q11.2 deletion region have been annotated to cause autosomal recessive conditions in humans (Table 2). Interestingly, half of these genes have protein-altering mutations in our cohort: PI4KA, PRODH, SCARF2 and SNAP29.",
-  "notes": "Paper text says 'half of these genes' while listing four of seven (PI4KA, PRODH, SCARF2, SNAP29)."
+  "notes": "Paper text says 'half of these genes' while listing four of seven (PI4KA, PRODH, SCARF2, SNAP29). Grounded via SRI Name Resolver + Node Normalizer and OLS4 (2027-01-01); claim-only (semantic_triple: null, DESIGN.md A7) — multi-gene descriptive cohort variant observation."
 }

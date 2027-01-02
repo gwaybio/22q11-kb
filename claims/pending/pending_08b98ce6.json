@@ -8,7 +8,13 @@
   "source_date": "2016-01-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +26,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -34,7 +45,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "targeted resequencing",
-  "assay_id": null,
+  "assay_id": "OBI:0000626",
   "variant": null,
   "pending_id": "08b98ce6",
   "claim_text": "Targeted resequencing of the non-deleted 22q11.2 allele in 127 patients with 22q11.2 deletion syndrome identified 11,913 hemizygous variant positions, including rare protein-altering variants (MAF <=5%) in 25 of 40 genes across 57 patients.",
@@ -43,5 +54,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Considering the remarkable phenotypic variation observed for 22q11DS, we set out to explore the extent of variation in those patients, identifying a total of 11,913 hemizygous variant positions. Rare protein-altering variants are found in 57 patients and in 25 of 40 genes (Table 2).",
-  "notes": "Rare defined as <=5% frequency in 1000 Genomes and in the 127-patient 22q11.2DS cohort (2 rare stop-gains across 5 patients, 1 rare frameshift insertion in 1 patient, 63 rare non-synonymous variants across 55 patients)."
+  "notes": "Rare defined as <=5% frequency in 1000 Genomes and in the 127-patient 22q11.2DS cohort (2 rare stop-gains across 5 patients, 1 rare frameshift insertion in 1 patient, 63 rare non-synonymous variants across 55 patients). Grounded via SRI Name Resolver + Node Normalizer and OLS4 (2027-01-01); claim-only (semantic_triple: null, DESIGN.md A7) — descriptive cohort-level variant catalog summary."
 }

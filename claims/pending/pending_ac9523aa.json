@@ -8,7 +8,18 @@
   "source_date": "2016-01-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +31,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -34,7 +50,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "targeted resequencing",
-  "assay_id": null,
+  "assay_id": "OBI:0000626",
   "variant": null,
   "pending_id": "ac9523aa",
   "claim_text": "In 127 patients with 22q11.2 deletion syndrome, hemizygous protein-altering variants in SNAP29 (rs151146863, chr22:21224655 C>T, and frameshift insertion chr22:21224770 T>TAG) were restricted to single previously reported individuals with atypical phenotypes and were absent in all other patients in the cohort.",
@@ -43,5 +59,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Two non-synonymous variants (rs151146863 and chr22:21224655 C>T) and a frameshift insertion (chr22:21224770 T>TAG) were each found in SNAP29 in single previously reported individuals11 and in no additional patients in our cohort.",
-  "notes": "Genomic coordinates on GRCh37/hg19; previously reported individuals from McDonald-McGinn et al. 2013 (PMID:23231787) who exhibited CEDNIK, Kousseff, or Opitz G/BBB-like atypical phenotypes."
+  "notes": "Genomic coordinates on GRCh37/hg19; previously reported individuals from McDonald-McGinn et al. 2013 (PMID:23231787) who exhibited CEDNIK, Kousseff, or Opitz G/BBB-like atypical phenotypes. Grounded via SRI Name Resolver + Node Normalizer and OLS4 (2027-01-01); claim-only (semantic_triple: null, DESIGN.md A7) — descriptive observation of SNAP29 variant restriction and absence in other cohort patients."
 }

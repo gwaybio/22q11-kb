@@ -8,7 +8,13 @@
   "source_date": "2016-01-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +26,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -34,7 +45,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "targeted resequencing",
-  "assay_id": null,
+  "assay_id": "OBI:0000626",
   "variant": null,
   "pending_id": "fba7a488",
   "claim_text": "In a cohort of 127 patients with 22q11.2 deletion syndrome analyzed by targeted resequencing, 111 carried LCR22-AD deletions, 8 carried LCR22-AB, 2 carried LCR22-AC, 4 carried LCR22-BD, and 2 carried deletions with atypical breakpoints.",
@@ -43,5 +54,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "The deleted region per patient was determined based on plots of coverage and heterozygosity (Figure 1), identifying in total 8 LCR22-AB, 2 LCR22-AC, 111 LCR22-AD and 4 LCR22-BD deletions. Besides identifying common LCR-mediated breakpoints, two deletions were identified with atypical breakpoints.",
-  "notes": "Targeted capture (55 Agilent SureSelect, 72 custom NimbleGen) of chr22:18520000-22170500 (GRCh37) in 127 22q11.2DS patients; atypical deletions labeled LCR22-A+B and LCR22-AC-."
+  "notes": "Targeted capture (55 Agilent SureSelect, 72 custom NimbleGen) of chr22:18520000-22170500 (GRCh37) in 127 22q11.2DS patients; atypical deletions labeled LCR22-A+B and LCR22-AC-. Grounded via SRI Name Resolver + Node Normalizer and OLS4 (2027-01-01); claim-only (semantic_triple: null, DESIGN.md A7) — descriptive cohort breakdown of deletion breakpoint types."
 }
