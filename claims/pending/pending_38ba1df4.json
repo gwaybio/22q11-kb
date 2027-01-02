@@ -7,7 +7,18 @@
   "source_year": 2022,
   "source_date": "2022-09-17",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,12 +32,19 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "lymphoblast",
+  "cell_type_id": "CL:0017005",
   "pending_id": "38ba1df4",
   "claim_text": "In the 22q11.2 deletion syndrome family with a paternal t(11;22)(q23;q11) carrier, optical mapping confirmed single-molecule translocation breakpoints near hg38 chr22:20,318,054-20,351,331 (within LCR22B) and chr11:116,811,929-116,824,680.",
   "claim_type": "genetic_association",
@@ -34,5 +52,5 @@
   "evidence_type": "ECO:0000180",
   "source_quote": "The breakpoint was identified by comparing DLE-1 labels to the hg38 reference map of either chromosome and was found to be near chr22:20,318,054–20,351,331 and chr11:116,811,929–116,824,680. Single DNA molecules confirmed the translocation breakpoints.",
   "assay": "Bionano Genomics optical mapping",
-  "notes": "Results and Fig. 1; consensus map 470 aligned to both chromosome 22 and chromosome 11 and was validated by independent single-chromosome alignments and single DNA molecules."
+  "notes": "Results and Fig. 1; consensus map 470 aligned to both chromosome 22 and chromosome 11 and was validated by independent single-chromosome alignments and single DNA molecules. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0031411 (Abnormal chromosome morphology; t(11;22)(q23;q11) translocation), NCBITaxon:9606 (Homo sapiens), CL:0017005 (lymphoblast); assay_id omitted (Bionano Genomics optical mapping lacks an exact OBI term). Claim-only (semantic_triple: null per DESIGN.md A7): physical genomic coordinate localization of t(11;22)(q23;q11) translocation breakpoints on chr22 (LCR22B) and chr11 has no applicable edge_constraints.yaml predicate; RTX-KG2 triple check N/A."
 }

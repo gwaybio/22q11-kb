@@ -7,7 +7,23 @@
   "source_year": 2022,
   "source_date": "2022-09-17",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0035825",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,12 +37,19 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "lymphoblast",
+  "cell_type_id": "CL:0017005",
   "pending_id": "59285f0f",
   "claim_text": "A carrier of a balanced constitutional reciprocal t(11;22)(q23;q11) translocation can be the parent-of-deletion-origin for 22q11.2 deletion syndrome, generating a de novo ~3 Mbp 22q11.2 deletion in an offspring through non-allelic homologous recombination between the der(22) homolog and the intact chromosome 22 homolog.",
   "claim_type": "genetic_association",
@@ -34,5 +57,5 @@
   "evidence_type": "ECO:0000180",
   "source_quote": "The father who harbors a reciprocal t(11;22) translocation is the parent-of-deletion-origin. Thus, he produced a child with 22q11.2DS when his derivative and normal chromosome 22 participated in NAHR.",
   "assay": "STRP microsatellite genotyping and Bionano Genomics optical mapping",
-  "notes": "Single family case study (n = 4: carrier father, unaffected mother, 22q11.2DS proband, unaffected sibling); parent-of-origin established by 5 informative STRP markers and confirmed by Bionano optical mapping (Figs. 2-4)."
+  "notes": "Single family case study (n = 4: carrier father, unaffected mother, 22q11.2DS proband, unaffected sibling); parent-of-origin established by 5 informative STRP markers and confirmed by Bionano optical mapping (Figs. 2-4). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0031411 (Abnormal chromosome morphology; constitutional t(11;22)(q23;q11) translocation), GO:0035825 (homologous recombination; NAHR), NCBITaxon:9606 (Homo sapiens), CL:0017005 (lymphoblast); assay_id omitted (composite STRP microsatellite genotyping + Bionano Genomics optical mapping lacks an exact OBI term). Claim-only (semantic_triple: null per DESIGN.md A7): cytogenetic parent-of-deletion-origin observation of NAHR between der(22) and intact chr22 in a t(11;22) carrier has no applicable edge_constraints.yaml predicate; RTX-KG2 triple check N/A."
 }

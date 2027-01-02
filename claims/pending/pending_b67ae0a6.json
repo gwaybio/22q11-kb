@@ -7,7 +7,13 @@
   "source_year": 2022,
   "source_date": "2022-09-17",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,12 +27,19 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "lymphoblast",
+  "cell_type_id": "CL:0017005",
   "pending_id": "b67ae0a6",
   "claim_text": "Optical mapping of both parents in this 22q11.2 deletion syndrome family identified four unique LCR22A haplotypes with both parents heterozygous for 160 kbp segmental duplication module copy number and orientation.",
   "claim_type": "genetic_association",
@@ -34,5 +47,5 @@
   "evidence_type": "ECO:0000180",
   "source_quote": "Indeed, upon assembling the haplotypes in the family of 4 in this study, we found similar variability in that there were 4 unique LCR22A haplotypes between the parents. Both parents were heterozygous for LCR22A segmental duplication structures, a common feature found when mapping the LCR22A region across individuals [13].",
   "assay": "Bionano Genomics optical mapping",
-  "notes": "Results (Fig. 2) and Discussion; father carried 1 inverted 160 kbp module on intact chr22 and 3 modules (ref, inv, ref) on der(22), while mother carried 5 modules (inv, inv, ref, inv, ref) on homolog #1 and 1 reference-orientation module on homolog #2."
+  "notes": "Results (Fig. 2) and Discussion; father carried 1 inverted 160 kbp module on intact chr22 and 3 modules (ref, inv, ref) on der(22), while mother carried 5 modules (inv, inv, ref, inv, ref) on homolog #1 and 1 reference-orientation module on homolog #2. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens), CL:0017005 (lymphoblast); assay_id omitted (Bionano Genomics optical mapping lacks an exact OBI term). Claim-only (semantic_triple: null per DESIGN.md A7): descriptive parental LCR22A haplotype and 160 kbp segmental duplication module copy-number/orientation heterozygosity has no applicable edge_constraints.yaml predicate; RTX-KG2 triple check N/A."
 }
