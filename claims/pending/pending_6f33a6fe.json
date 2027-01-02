@@ -8,7 +8,18 @@
   "source_date": "2023-07-21",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9993",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9378",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +49,7 @@
   "cell_line": "HEK 293T",
   "construct": "FLAG-hDGCR2, FLAG-hDGCR2 ΔECD, FLAG-hDGCR2-ECD-Fc, NRXN1β",
   "assay": "cell aggregation assay",
-  "notes": "Fig. 4D-E; n = 9-12 images from three independent experiments, p < 0.001 (one-way ANOVA). ΔECD-expressing cells failed to form aggregates with NRXN1β-expressing cells."
+  "notes": "Fig. 4D-E; n = 9-12 images from three independent experiments, p < 0.001 (one-way ANOVA). ΔECD-expressing cells failed to form aggregates with NRXN1β-expressing cells. Grounded 2027-01-02 via SRI Name Resolver / Node Normalizer (khepri batch-ground); RTX-KG2 helper module unavailable in khepri env. Claim-only (transcellular protein-protein adhesion assay; no Protein-Protein interaction predicate in edge_constraints.yaml).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_0063"
 }

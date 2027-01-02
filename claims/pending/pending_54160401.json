@@ -8,7 +8,23 @@
   "source_date": "2023-07-21",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9993",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9378",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:22871",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +54,8 @@
   "cell_line": "HEK 293T",
   "construct": "FLAG-hDGCR2, FLAG-hDGCR2 ΔECD, FLAG-hDGCR2 ΔICD, NRXN1β-myc/CFP, NLGN1-YFP",
   "assay": "co-immunoprecipitation",
-  "notes": "Fig. 5A-B; facilitation of NRXN1β-NLGN1 co-IP was also shown to be dose-dependent on FLAG-hDGCR2 (Fig. 5B)."
+  "notes": "Fig. 5A-B; facilitation of NRXN1β-NLGN1 co-IP was also shown to be dose-dependent on FLAG-hDGCR2 (Fig. 5B). Grounded 2027-01-02 via SRI Name Resolver / Node Normalizer (khepri batch-ground); RTX-KG2 helper module unavailable in khepri env. Claim-only (ternary protein-protein complex facilitation; no matching predicate in edge_constraints.yaml).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_0063",
+  "assay_id": "OBI:0001700"
 }

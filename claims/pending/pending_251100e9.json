@@ -8,7 +8,28 @@
   "source_date": "2023-07-21",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9993",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:360742",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0020508",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0060996",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +60,8 @@
   "tissue": "hippocampus",
   "construct": "Dgcr2 shRNA (sh-540), FLAG-hDGCR2, FLAG-hDGCR2 ΔECD",
   "assay": "dendritic spine rescue assay",
-  "notes": "Fig. 5C-D; n = 18 neurons per condition, p < 0.005 / p < 0.001 (one-way ANOVA). In parallel, treating primary rat hippocampal neurons with secreted FLAG-hDGCR2-ECD conditioned medium reduced dendritic spine density (Fig. 5E-F, n = 10 neurons/condition, p < 0.001)."
+  "notes": "Fig. 5C-D; n = 18 neurons per condition, p < 0.005 / p < 0.001 (one-way ANOVA). In parallel, treating primary rat hippocampal neurons with secreted FLAG-hDGCR2-ECD conditioned medium reduced dendritic spine density (Fig. 5E-F, n = 10 neurons/condition, p < 0.001). Grounded 2027-01-02 via SRI Name Resolver / Node Normalizer (khepri batch-ground); RTX-KG2 helper module unavailable in khepri env. Claim-only (domain-specific rescue comparison of full-length vs ΔECD hDGCR2 in rat knockdown neurons).",
+  "organism_id": "NCBITaxon:10116",
+  "cell_type_id": "CL:0002608",
+  "tissue_id": "UBERON:0002421"
 }

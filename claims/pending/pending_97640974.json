@@ -8,17 +8,40 @@
   "source_date": "2023-07-21",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13356",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0020508",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Dgcr2",
+    "subject_id": "NCBIGene:13356",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "decreased dendritic spine density",
+    "object_id": "MP:0020508",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +57,8 @@
   "tissue": "hippocampus",
   "genotype": "Dgcr2-LacZ/LacZ",
   "assay": "Golgi staining",
-  "notes": "Fig. 2E-F (referenced as Fig. 2F-G in text); n = 35 wt neurons, n = 40 mt neurons, p < 0.005 (Student's t test). Dgcr2-LacZ/LacZ is a hypomorphic allele with 30-40% reduction in brain DGCR2 (Fig. S2C-D)."
+  "notes": "Fig. 2E-F (referenced as Fig. 2F-G in text); n = 35 wt neurons, n = 40 mt neurons, p < 0.005 (Student's t test). Dgcr2-LacZ/LacZ is a hypomorphic allele with 30-40% reduction in brain DGCR2 (Fig. S2C-D). Grounded 2027-01-02 via SRI Name Resolver / Node Normalizer (khepri batch-ground); RTX-KG2 helper module unavailable in khepri env.",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0020072",
+  "tissue_id": "UBERON:0002421"
 }

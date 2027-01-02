@@ -8,17 +8,40 @@
   "source_date": "2023-07-21",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:13356",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0014376",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Dgcr2",
+    "subject_id": "NCBIGene:13356",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "decreased miniature excitatory postsynaptic current frequency",
+    "object_id": "MP:0014376",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +57,9 @@
   "tissue": "hippocampus",
   "genotype": "Dgcr2-LacZ/LacZ",
   "assay": "whole-cell patch-clamp electrophysiology (mEPSC)",
-  "notes": "Fig. 3A-E; n = 18 neurons from 4 wt mice, n = 13 neurons from 4 mt mice, p < 0.05 (Student's t test). Neither mIPSC frequency/amplitude (Fig. 3F-J) nor paired-pulse facilitation (Fig. 3K-L) differed between wt and mt slices."
+  "notes": "Fig. 3A-E; n = 18 neurons from 4 wt mice, n = 13 neurons from 4 mt mice, p < 0.05 (Student's t test). Neither mIPSC frequency/amplitude (Fig. 3F-J) nor paired-pulse facilitation (Fig. 3K-L) differed between wt and mt slices. Grounded 2027-01-02 via SRI Name Resolver / Node Normalizer (khepri batch-ground); RTX-KG2 helper module unavailable in khepri env.",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0020072",
+  "tissue_id": "UBERON:0002421",
+  "assay_id": "OBI:0002178"
 }
