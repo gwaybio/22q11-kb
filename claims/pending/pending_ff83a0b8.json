@@ -10,7 +10,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:54487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0045",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "ff83a0b8",
@@ -29,9 +50,12 @@
   "evidence_type": "ECO:0000178",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_line": "HEK293",
+  "cell_line_id": "CVCL_0045",
   "construct": "pGL3-promoter-DGG and pGL3-promoter-DGA (human DGCR8 3' UTR)",
   "assay": "dual-luciferase reporter assay",
+  "assay_id": "OBI:0002082",
   "source_quote": "As shown in Figure 1, the luciferase activity of pGL3-promoter-DGG (DGG in short) was about 10% higher than that of pGL3-promoter-DGA (DGA in short), while the luciferase activities of both constructs were significantly lower than that of pGL3-promoter vector with no fragment inserted.",
-  "notes": "Extracted from PMC9051063 full text (issue #2985). Note minor typo in Methods ('rs3557') referring to rs3757."
+  "notes": "Extracted from PMC9051063 full text (issue #2985). Note minor typo in Methods ('rs3557') referring to rs3757. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:9606), Cellosaurus, and EBI OLS4 (OBI); RTX-KG2 check N/A (claim-only). Claim-only (semantic_triple: null) per DESIGN.md A7: quantitative 3' UTR allele reporter activity comparison in HEK293 cells. Entities: NCBIGene:54487 (DGCR8), MONDO:0005090 (schizophrenia), CVCL_0045 (HEK293); context: NCBITaxon:9606, CVCL_0045, OBI:0002082 (reporter gene assay)."
 }

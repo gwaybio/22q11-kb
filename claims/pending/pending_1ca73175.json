@@ -8,9 +8,27 @@
   "source_date": "2022-04-15",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Dgcr8",
+    "subject_id": "NCBIGene:94223",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "increased depression-related behavior",
+    "object_id": "MP:0014414",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:94223",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0014414",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +38,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "1ca73175",
@@ -29,10 +52,12 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "tissue": "hippocampal dentate gyrus",
+  "tissue_id": "UBERON:0001885",
   "genotype": "C57BL/6",
   "construct": "lenti-Dgcr8",
   "assay": "forced swim test",
   "source_quote": "(A) Abandon time showed no significant difference between two groups (p = 0.5854). Abandon time: the time point when the mice initially gave up struggling in the water. (B) The case group showed more immobility than the control group (p = 0.0092).",
-  "notes": "Extracted from PMC9051063 full text (issue #2985). 8-week-old male C57BL/6 mice tested 2 weeks after stereotactic lentivirus injection into dentate gyrus."
+  "notes": "Extracted from PMC9051063 full text (issue #2985). 8-week-old male C57BL/6 mice tested 2 weeks after stereotactic lentivirus injection into dentate gyrus. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:10090) and EBI OLS4 (MP/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: NCBIGene:94223 (Dgcr8, mouse) GENE_ASSOCIATED_WITH_CONDITION MP:0014414 (increased depression-related behavior) [positive]; context: NCBITaxon:10090, UBERON:0001885 (dentate gyrus of hippocampal formation); genotype_id and assay_id left null."
 }

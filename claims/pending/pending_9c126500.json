@@ -8,9 +8,27 @@
   "source_date": "2022-04-15",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Dgcr8",
+    "subject_id": "NCBIGene:94223",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal neuronal migration",
+    "object_id": "MP:0006009",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:94223",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006009",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +38,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "9c126500",
@@ -29,11 +52,14 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "cell_type": "neural progenitor cell",
+  "cell_type_id": "CL:0011020",
   "tissue": "embryonic cerebral cortex",
+  "tissue_id": "UBERON:0000956",
   "genotype": "C57BL/6",
   "construct": "pCAGIG-Dgcr8",
   "assay": "in utero electroporation and confocal cortical slice imaging",
   "source_quote": "However, when pCAGIG-Dgcr8 was transfected into NPCs, the migration process of these transfected neurons was significantly delayed. At E16.5 and the percentage of neurons positioned at CP was much lower (51.40 ± 2.54%).",
-  "notes": "Extracted from PMC9051063 full text (issue #2985). Two-way ANOVA (*p < 0.05; **p < 0.01), 4-5 littermates."
+  "notes": "Extracted from PMC9051063 full text (issue #2985). Two-way ANOVA (*p < 0.05; **p < 0.01), 4-5 littermates. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:10090) and EBI OLS4 (MP/CL/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: NCBIGene:94223 (Dgcr8, mouse) GENE_ASSOCIATED_WITH_CONDITION MP:0006009 (abnormal neuronal migration) [positive]; context: NCBITaxon:10090, CL:0011020 (neural progenitor cell), UBERON:0000956 (cerebral cortex); genotype_id and assay_id left null."
 }
