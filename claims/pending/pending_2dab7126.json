@@ -10,7 +10,28 @@
   "source_date": "2021-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000568",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007941",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000656",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,17 +42,24 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "genotype": "22q11.2 deletion",
   "pending_id": "2dab7126",
   "claim_type": "phenotype_association",
   "claim_text": "A 4-month-old boy with genetically confirmed 22q11.2 deletion (DiGeorge syndrome) exhibited bilateral microphthalmia, restricted left extraocular movements, and an inferior orbital mass protruding into the lower eyelid causing mechanical ectropion and eyelid imbrication.",
   "source_quote": "External examination showed bilateral microphthalmia. The left eye was noted to have restricted extraocular movements and was obscured by an inferior orbital mass protruding into the lower eyelid, causing mechanical ectropion and eyelid imbrication (Figure 1).",
   "tissue": "eye",
+  "tissue_id": "UBERON:0000970",
   "assay": "external ophthalmic examination",
-  "notes": "Single case report of a 4-month-old boy with genetically confirmed 22q11.2 deletion and no family history of ocular abnormalities."
+  "notes": "Single case report of a 4-month-old boy with genetically confirmed 22q11.2 deletion and no family history of ocular abnormalities. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 (HPO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): multi-phenotype single-case external ocular examination profile. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000568 (Microphthalmia), HP:0007941 (Limited extraocular movements), HP:0000656 (Ectropion); eyelid imbrication has no dedicated HPO term; context: NCBITaxon:9606 (Homo sapiens), UBERON:0000970 (eye); external ophthalmic examination has no specific OBI assay term."
 }

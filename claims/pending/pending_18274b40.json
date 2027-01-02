@@ -10,7 +10,23 @@
   "source_date": "2021-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000567",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007968",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,17 +37,24 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "genotype": "22q11.2 deletion",
   "pending_id": "18274b40",
   "claim_type": "phenotype_association",
   "claim_text": "A 4-month-old boy with genetically confirmed 22q11.2 deletion (DiGeorge syndrome) presented with complete left chorioretinal coloboma and bilateral persistent fetal vasculature (PFV) stalks, representing the first reported case of PFV in DiGeorge syndrome.",
   "source_quote": "The posterior segment of the left eye revealed complete chorioretinal coloboma, with visible retrolental persistent fetal vasculature (PFV) stalk. Although the PFV was not easily visualized on dilated examination of the right eye, imaging revealed bilateral PFV stalks.1",
   "tissue": "eye",
+  "tissue_id": "UBERON:0000970",
   "assay": "dilated ophthalmic examination and orbital imaging",
-  "notes": "Single case report. Authors explicitly state that persistent fetal vasculature (PFV) has not previously been described in DiGeorge syndrome. Explicit genetic testing for alternative microphthalmia-associated single-gene mutations was not performed."
+  "notes": "Single case report. Authors explicitly state that persistent fetal vasculature (PFV) has not previously been described in DiGeorge syndrome. Explicit genetic testing for alternative microphthalmia-associated single-gene mutations was not performed. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 (HPO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): multi-phenotype single-case finding (chorioretinal coloboma + bilateral persistent fetal vasculature). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000567 (Chorioretinal coloboma), HP:0007968 (Remnants of the hyaloid vascular system / persistent hyperplastic primary vitreous / PFV); context: NCBITaxon:9606 (Homo sapiens), UBERON:0000970 (eye); composite assay left ungrounded."
 }

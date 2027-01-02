@@ -10,7 +10,28 @@
   "source_date": "2021-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001144",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000656",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000509",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,16 +42,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "genotype": "22q11.2 deletion",
   "pending_id": "b6d220b6",
   "claim_type": "clinical_outcome",
   "claim_text": "In a child with 22q11.2 deletion (DiGeorge syndrome) and a congenital orbital cyst initially managed conservatively, enlargement of the orbital cyst over two years led to mechanical ectropion, eyelid imbrication, and recurrent conjunctivitis requiring surgical cyst excision.",
   "source_quote": "Two years later, he developed recurrent conjunctivitis from mechanical ectropion and eyelid imbrication caused by the enlarging orbital cyst. He subsequently underwent cyst excision.",
   "tissue": "orbit",
-  "notes": "Single case report clinical course: initial conservative observation to preserve orbital expansion was followed by surgical excision after 2 years due to cyst enlargement and lid complications."
+  "tissue_id": "UBERON:0004867",
+  "notes": "Single case report clinical course: initial conservative observation to preserve orbital expansion was followed by surgical excision after 2 years due to cyst enlargement and lid complications. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 (HPO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): longitudinal clinical course and surgical management outcome (no edge_constraints.yaml predicate applies). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001144 (Orbital cyst), HP:0000656 (Ectropion), HP:0000509 (Conjunctivitis); eyelid imbrication has no dedicated HPO term; context: NCBITaxon:9606 (Homo sapiens), UBERON:0004867 (orbital cavity)."
 }
