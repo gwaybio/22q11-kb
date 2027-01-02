@@ -1,6 +1,6 @@
 {
-  "claim_id": null,
-  "pending_id": "b60376f5",
+  "claim_id": "C14256",
+  "pending_id": null,
   "resurrected_from": null,
   "claim_text": "Common single-nucleotide variants in the coding or non-coding regions of TBX1 on the remaining 22q11.2 allele are not significantly associated with risk for conotruncal heart defects (all p > 0.05) in any ancestry subpopulation of 22q11.2DS.",
   "claim_type": "genetic_association",
@@ -11,12 +11,12 @@
   "source_title": "Complete Sequence of the 22q11.2 Allele in 1,053 Subjects with 22q11.2 Deletion Syndrome Reveals Modifiers of Conotruncal Heart Defects.",
   "source_year": 2020,
   "source_date": "2020-01-02",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Gene",
       "identifier": "NCBIGene:6899",
-      "edge_type": "HAS_SUBJECT"
+      "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Phenotype",
@@ -29,18 +29,11 @@
       "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "Negative result for common hemizygous TBX1 variants across Caucasian (n = 669), African-admixed (n = 135), and Hispanic (n = 89) subpopulations. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (HPO/MONDO/UBERON/CL); RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Triple: NCBIGene:6899 (TBX1) GENE_ASSOCIATED_WITH_CONDITION HP:0001710 (Conotruncal defect) with result_polarity: negative (null common-variant association across all subpopulations). Entities: NCBIGene:6899 (TBX1), HP:0001710 (Conotruncal defect), MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens).",
+  "notes": "Negative result for common hemizygous TBX1 variants across Caucasian (n = 669), African-admixed (n = 135), and Hispanic (n = 89) subpopulations. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (HPO/MONDO/UBERON/CL); RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Curator converted to claim-only (semantic_triple: null) per DESIGN.md A7: null modifier association for common hemizygous TBX1 SNVs on the remaining allele should not emit a negative gene-level TBX1 GENE_ASSOCIATED_WITH_CONDITION Conotruncal defect edge that falsely contradicts TBX1 haploinsufficiency causality. Entities: NCBIGene:6899 (TBX1), HP:0001710 (Conotruncal defect), MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": {
-    "subject": "TBX1",
-    "subject_id": "NCBIGene:6899",
-    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
-    "object": "Conotruncal defect",
-    "object_id": "HP:0001710",
-    "result_polarity": "negative"
-  },
+  "semantic_triple": null,
   "source_tier": "primary",
   "source_quote": "Of note, none of the SNVs in the coding or non-coding regions of TBX1 showed association with risk for CTDs (all p > 0.05) in any subpopulation (Figures 4 B and S2 B and S2C).",
   "bel_notation": null,
@@ -54,6 +47,11 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
