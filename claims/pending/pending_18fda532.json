@@ -7,7 +7,18 @@
   "source_year": 2022,
   "source_date": "2022-08-28",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005623",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +48,8 @@
   "organism": "Homo sapiens",
   "tissue": "peripheral blood",
   "assay": "flow cytometry",
-  "notes": "Negative/null association. Table 4 reports CD4+CD45RA+CD31+ %: 81.43 ± 15.21 (ATD+) vs 77.59 ± 12.36 (ATD-), p = 0.174093; CD27+IgM+IgD- %: 8.16 ± 4.94 vs 7.62 ± 9.45, p = 0.399932. Also no difference in CD3+ (p = 0.287), CD3+CD4+ (p = 0.159), or CD3+CD8+ (p = 0.397). Note paper discrepancy: Methods defines switched memory B cells as CD27+IgM-IgD- whereas Results/Table 4 writes CD27+IgM+IgD-."
+  "notes": "Negative/null association. Table 4 reports CD4+CD45RA+CD31+ %: 81.43 ± 15.21 (ATD+) vs 77.59 ± 12.36 (ATD-), p = 0.174093; CD27+IgM+IgD- %: 8.16 ± 4.94 vs 7.62 ± 9.45, p = 0.399932. Also no difference in CD3+ (p = 0.287), CD3+CD4+ (p = 0.159), or CD3+CD8+ (p = 0.397). Note paper discrepancy: Methods defines switched memory B cells as CD27+IgM-IgD- whereas Results/Table 4 writes CD27+IgM+IgD-. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and OLS (HPO/MONDO/UBERON/CL/OBI).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0000916"
 }
