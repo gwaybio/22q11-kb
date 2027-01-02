@@ -1123,3 +1123,4 @@
 | Schleifer 2024 | 37709253 | 6 | 2027-01-02 | 4bea6b73, 25dee1c6, bb1c6aa3, 4ce82c50, 7044b6b9, 11bd0640 |
 | Wang 2023 | 37684689 | 6 | 2027-01-02 | pending_8249457f, pending_f311ec9d, pending_78d52bb7, pending_a7223c6a, pending_e8aebb28, pending_1f126f01 |
 | Sarli 2023 | 37635986 | 7 | 2027-01-02 | 5991af89, 8125260c, f6f316d8, 064f1786, 3267c701, 79ce6560, 56e48dc0 |
+| Van Dooren 2023 | 37585257 | 9 | 2027-01-02 | a452a6bc, b96e6248, b2606f32, 29dcff54, b5bf95a6, 78c4d4a5, 1d3c077b, 1bbbd8b2, 4b7c0af0 |
