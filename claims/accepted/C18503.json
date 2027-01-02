@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C18503",
   "resurrected_from": null,
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
@@ -9,7 +9,7 @@
   "source_year": 2010,
   "source_date": "2010-09-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
@@ -21,7 +21,7 @@
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0025830",
+      "identifier": "HP:0031392",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -50,14 +50,19 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
-  "pending_id": "94c75c36",
-  "claim_text": "Toddler-aged (1-3.5 years) patients with 22q11.2 deletion syndrome show no significant difference in the percentage of peripheral blood Th17 cells (CD3+CD4+IL-17+ lymphocytes) compared to pediatric controls (p = 0.24).",
+  "pending_id": null,
+  "claim_text": "Toddler-aged (1-3.5 years) patients with 22q11.2 deletion syndrome have a significantly lower peripheral blood Th2:Th1 lymphocyte ratio (CD3+CD4+IL-4+IFN-gamma- to CD3+CD4+IL-4-IFN-gamma+) than pediatric controls (p < 0.01).",
   "claim_type": "phenotype_association",
   "knowledge_level": "statistical_association",
-  "source_quote": "There was no significant difference in the percentage of CD3+CD4+IL-17+ lymphocytes (Th17 cells) in Ch22q11.2D patients compared to controls (p=0.24).",
+  "source_quote": "The ratio of CD3+CD4+IL-4+IFN-\u03b3-:CD3+CD4+IL-4-IFN-\u03b3+ (Th2:Th1) was significantly higher in controls than 22q patients (p<0.01).",
   "cell_type": "CD3+CD4+ T cell",
   "assay": "intracellular cytokine staining flow cytometry",
-  "notes": "Null/negative finding in toddler-aged (1-3.5 years) cohort (Figure 2: pediatric patients n=9, pediatric controls n=14; Mann-Whitney U test). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0025830 (Abnormal Th17 T cell proportion); context NCBITaxon:9606 (Homo sapiens), CL:0000624 (CD4-positive, alpha-beta T cell), UBERON:0000178 (blood), OBI:0000916 (flow cytometry assay). Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding; RTX-KG2 check N/A."
+  "notes": "Figure 2: pediatric 22q11.2DS patients n=9, age-matched pediatric controls n=14; exact p=0.0074 (Mann-Whitney U test). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0031392 (Abnormal CD4+ T cell subset proportion); context NCBITaxon:9606 (Homo sapiens), CL:0000624 (CD4-positive, alpha-beta T cell), UBERON:0000178 (blood), OBI:0000916 (flow cytometry assay). Claim-only (semantic_triple: null per DESIGN.md A7): specific Th2:Th1 lymphocyte ratio lacks an exact HPO term; RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
