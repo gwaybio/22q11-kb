@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C13633",
   "resurrected_from": null,
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
@@ -9,35 +9,30 @@
   "source_year": 2016,
   "source_date": "2016-02-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "semantic_triple": {
-    "subject": "Pramipexole",
-    "subject_id": "CHEBI:8356",
+    "subject": "Levodopa",
+    "subject_id": "CHEBI:15765",
     "predicate": "TREATS",
-    "object": "Resting tremor",
-    "object_id": "HP:0002322",
-    "result_polarity": "negative"
+    "object": "Parkinson disease",
+    "object_id": "MONDO:0005180",
+    "result_polarity": "positive"
   },
   "bel_notation": null,
   "related_nodes": [
     {
       "label": "Drug",
-      "identifier": "CHEBI:8356",
+      "identifier": "CHEBI:15765",
       "edge_type": "HAS_SUBJECT"
     },
     {
-      "label": "Phenotype",
-      "identifier": "HP:0002322",
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
       "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Disease",
       "identifier": "MONDO:0017279",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Disease",
-      "identifier": "MONDO:0005180",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -63,11 +58,17 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
-  "pending_id": "d4111cb3",
+  "pending_id": null,
   "claim_type": "drug_response",
-  "claim_text": "Pramipexole (0.5 mg three times daily) did not relieve resting tremor in the left arm of a man with early-onset Parkinson's disease associated with 22q11.2 deletion syndrome and was discontinued.",
-  "source_quote": "He first noticed a resting tremor in his left arm at 39 years of age, for which a nearby neurologist prescribed pramipexole (0.5 mg tid). His tremor was not relieved, and the medication was discontinued.",
-  "notes": "Single case report (n=1). Quote rejoins PDF column-break hyphenation ('discontin- ued.' -> 'discontinued.'). Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer (result_polarity: negative for lack of tremor relief; RTX-KG2 TRAPI endpoint returned HTTP 404)."
+  "claim_text": "Intravenous infusion of 100 mg levodopa improved the total UPDRS part III motor score by 28% in a 43-year-old man with early-onset Parkinson's disease associated with 22q11.2 deletion syndrome.",
+  "source_quote": "The patient\u2019s total Unified Parkinson\u2019s Disease Rating Scale (UPDRS) part III score improved by 28% after the intravenous infusion of 100 mg levodopa.",
+  "assay": "Unified Parkinson's Disease Rating Scale (UPDRS) part III",
+  "notes": "Single case report (n=1); acute levodopa challenge response. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer (RTX-KG2 TRAPI endpoint returned HTTP 404)."
 }
