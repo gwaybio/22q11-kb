@@ -10,26 +10,61 @@
   "source_date": "2022-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0008046",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031805",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007902",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal retinal vascular morphology",
+    "object_id": "HP:0008046",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "86aa7e5e",
   "claim_type": "phenotype_association",
   "claim_text": "DiGeorge (22q11.2 deletion) syndrome can present with retinal vascular dysplasia accompanied by bilateral intraretinal hemorrhage, peripapillary hemorrhage, and unilateral vitreous hemorrhage.",
   "source_quote": "This reports describes novel observations in DiGeorge syndrome which include retinal vascular dysplasia with peripapillary, intraretinal and vitreous hemorrhage. Intraretinal hemorrhage was bilateral whereas vitreous hemorrhage was unilateral.",
   "tissue": "retina",
-  "notes": "Single case report of a 27-month-old boy with DiGeorge (22q11.2 deletion) syndrome born at 32 weeks gestation without neonatal retinopathy of prematurity or retinovascular compromise after cardiac surgery. Paper quote contains original typo 'This reports describes'."
+  "tissue_id": "UBERON:0000966",
+  "notes": "Single case report of a 27-month-old boy with DiGeorge (22q11.2 deletion) syndrome born at 32 weeks gestation without neonatal retinopathy of prematurity or retinovascular compromise after cardiac surgery. Paper quote contains original typo 'This reports describes'. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and OLS4 (HPO/UBERON): MONDO:0018923 (22q11.2 deletion syndrome), HP:0008046 (Abnormal retinal vascular morphology, closest HPO for retinal vascular dysplasia), HP:0031805 (Intraretinal hemorrhage), HP:0007902 (Vitreous hemorrhage), NCBITaxon:9606 (Homo sapiens), UBERON:0000966 (retina); no exact HPO term for peripapillary hemorrhage. Multi-phenotype claim grounded to primary structural phenotype HP:0008046 with accompanying hemorrhages in related_nodes. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

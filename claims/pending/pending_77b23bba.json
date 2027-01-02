@@ -10,7 +10,18 @@
   "source_date": "2022-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007902",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,15 +32,22 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "77b23bba",
   "claim_type": "clinical_outcome",
   "claim_text": "In a child with DiGeorge (22q11.2 deletion) syndrome and persistent central vitreous hemorrhage, sutureless 27-gauge pars plana vitrectomy cleared the vitreous opacity to provide a clear retinal view.",
   "source_quote": "In March 2021, sutureless pars plana vitrectomy with 27-G instrumentation was performed after which clear view to retina has been obtained.",
   "tissue": "vitreous body",
-  "notes": "Single case report (27-month-old boy with DiGeorge syndrome) following two prior intravitreal ranibizumab injections. Subsequent postoperative follow-up noted improved fixation and object following without cataract or lenticular change."
+  "tissue_id": "UBERON:0001798",
+  "notes": "Single case report (27-month-old boy with DiGeorge syndrome) following two prior intravitreal ranibizumab injections. Subsequent postoperative follow-up noted improved fixation and object following without cataract or lenticular change. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and OLS4 (HPO/UBERON): MONDO:0018923 (22q11.2 deletion syndrome), HP:0007902 (Vitreous hemorrhage), NCBITaxon:9606 (Homo sapiens), UBERON:0001798 (vitreous body); claim-only (semantic_triple: null, DESIGN.md A7) because pars plana vitrectomy is a surgical procedure rather than a Drug/Gene/Mutation. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

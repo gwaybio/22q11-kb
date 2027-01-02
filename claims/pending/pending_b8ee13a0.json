@@ -10,26 +10,56 @@
   "source_date": "2022-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "UNII:ZL1R02VT79",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007902",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Ranibizumab",
+    "subject_id": "UNII:ZL1R02VT79",
+    "predicate": "TREATS",
+    "object": "Vitreous hemorrhage",
+    "object_id": "HP:0007902",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "b8ee13a0",
   "claim_type": "drug_response",
   "claim_text": "In a child with DiGeorge (22q11.2 deletion) syndrome and intraocular hemorrhage, two intravitreal injections of ranibizumab improved peripheral vitreous hemorrhage while leaving condensed central vitreous hemorrhage.",
   "source_quote": "Lower Left Panel - color fundus photograph of the left eye following 2 intravitreal injections of ranibizumab showing improved vitreous hemorrhage in the periphery with condensation of hemorrhage centrally (white star).",
   "tissue": "vitreous body",
-  "notes": "Single case report (27-month-old boy with DiGeorge syndrome, off-label intravitreal ranibizumab in Oct and Nov 2020). Case report prose also reports disappearance of retinal hemorrhages after the second injection, though prose states 'right eye' for the first injection while Fig. 1 lower left shows the left eye."
+  "tissue_id": "UBERON:0001798",
+  "notes": "Single case report (27-month-old boy with DiGeorge syndrome, off-label intravitreal ranibizumab in Oct and Nov 2020). Case report prose also reports disappearance of retinal hemorrhages after the second injection, though prose states 'right eye' for the first injection while Fig. 1 lower left shows the left eye. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and OLS4 (HPO/UBERON): UNII:ZL1R02VT79 (Ranibizumab; cross-ref CHEMBL.COMPOUND:CHEMBL1201825, DRUGBANK:DB01270), HP:0007902 (Vitreous hemorrhage), MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens), UBERON:0001798 (vitreous body). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

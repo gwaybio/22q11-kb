@@ -10,27 +10,63 @@
   "source_date": "2022-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012841",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0008046",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0030604",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Retinal vascular tortuosity",
+    "object_id": "HP:0012841",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "3e32da6d",
   "claim_type": "phenotype_association",
   "claim_text": "In DiGeorge (22q11.2 deletion) syndrome, retinal vascular tortuosity, retinal vascular dysplasia, and peripapillary subretinal hyperfluorescent staining can occur without dye leakage on fundus fluorescein angiography.",
   "source_quote": "Angiogram showed right vascular tortuosity without leakage and left peripapillary subretinal hyperfluorescent staining and retinal vascular dysplasia without leakage (Fig. 3 upper panels).",
   "tissue": "retina",
+  "tissue_id": "UBERON:0000966",
   "assay": "fundus fluorescein angiography",
-  "notes": "Single case report (27-month-old boy with DiGeorge syndrome). Fluorescein dye was administered via percutaneous gastric feeding tube due to inaccessible peripheral veins; absence of leakage indicates lack of active neovascularization."
+  "assay_id": null,
+  "notes": "Single case report (27-month-old boy with DiGeorge syndrome). Fluorescein dye was administered via percutaneous gastric feeding tube due to inaccessible peripheral veins; absence of leakage indicates lack of active neovascularization. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and OLS4 (HPO/UBERON/OBI): MONDO:0018923 (22q11.2 deletion syndrome), HP:0012841 (Retinal vascular tortuosity), HP:0008046 (Abnormal retinal vascular morphology), HP:0030604 (Abnormal fundus fluorescein angiography), NCBITaxon:9606 (Homo sapiens), UBERON:0000966 (retina); assay_id left null (no exact OBI term for fundus fluorescein angiography). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
