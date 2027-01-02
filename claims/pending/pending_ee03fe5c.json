@@ -10,7 +10,28 @@
   "source_year": 2020,
   "source_date": "2020-10-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -24,15 +45,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "ee03fe5c",
   "claim_text": "In young adults with 22q11.2 deletion syndrome with prodromal symptoms of schizophrenia (n = 21), fractional anisotropy in the right thalamus-inferior frontal gyrus white matter tract correlates negatively with Verbal IQ (r = -0.491, p = 0.024, FDR-adjusted p = 0.049), whereas no significant correlation is observed in 22q11.2DS without prodromal symptoms (n = 30) or healthy controls (n = 30).",
   "source_quote": "VIQ correlated negatively with FA in the right thalamus-IFG tract (r=−0.491, p=.024), while RD correlated positively with VIQ in the right thalamus-IFG tract (r=0.487, p=.025) in individuals with 22q11DS+PS, such that increased FA and decreased RD were associated with a lower VIQ. FA remained significant (FDR-adjusted p=.049) and RD remained significant at trend level (FDR-adjusted p=.050) after FDR correction for multiple comparisons per sub-circuit in each hemisphere and per each dMRI measure was performed.",
   "tissue": "white matter; right thalamus-inferior frontal gyrus tract",
+  "tissue_id": "UBERON:0002316",
   "assay": "diffusion MRI with UKF two-tensor whole-brain tractography and WMQL; Wechsler Adult Intelligence Scale-3rd edition (WAIS-III)",
-  "notes": "RD in the right thalamus-IFG tract also correlated positively with VIQ at trend level after FDR correction (r=0.487, p=.025, FDR-adjusted p=.050). No significant VIQ correlations were observed in 22q11DS-PS or healthy controls in either hemisphere."
+  "assay_id": "OBI:0002985",
+  "notes": "RD in the right thalamus-IFG tract also correlated positively with VIQ at trend level after FDR correction (r=0.487, p=.025, FDR-adjusted p=.050). No significant VIQ correlations were observed in 22q11DS-PS or healthy controls in either hemisphere. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): claim-only (semantic_triple: null per DESIGN.md A7, within-22q11.2DS correlation between measured DTI fractional anisotropy and Verbal IQ); MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), HP:0002500 (Abnormal cerebral white matter morphology), HP:0100543 (Cognitive impairment); context NCBITaxon:9606 (Homo sapiens), UBERON:0002316 (white matter), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

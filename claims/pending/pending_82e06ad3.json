@@ -10,7 +10,18 @@
   "source_year": 2020,
   "source_date": "2020-10-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -24,15 +35,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "82e06ad3",
   "claim_text": "Axial diffusivity in fronto-striatal-thalamic white matter tracts (thalamus-rMFG, striatum-rMFG, thalamus-IFG, and striatum-IFG) does not differ significantly between young adults with 22q11.2 deletion syndrome (with or without prodromal symptoms; n = 51) and healthy controls (n = 30).",
   "source_quote": "No main effect for group in AD was found in any of the tracts.",
   "tissue": "white matter; fronto-striatal-thalamic tracts",
+  "tissue_id": "UBERON:0002316",
   "assay": "diffusion MRI with UKF two-tensor whole-brain tractography and White Matter Query Language (WMQL)",
-  "notes": "Null finding from LME models testing Group (22q11DS+PS, 22q11DS-PS, healthy controls) and Hemisphere across all four DLPFC and VLPFC fronto-striatal-thalamic tracts. A main effect of hemisphere in AD was present in the striatum-IFG tract (p=.003, FDR=.036), with no Group x Hemisphere interaction."
+  "assay_id": "OBI:0002985",
+  "notes": "Null finding from LME models testing Group (22q11DS+PS, 22q11DS-PS, healthy controls) and Hemisphere across all four DLPFC and VLPFC fronto-striatal-thalamic tracts. A main effect of hemisphere in AD was present in the striatum-IFG tract (p=.003, FDR=.036), with no Group x Hemisphere interaction. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): claim-only (semantic_triple: null per DESIGN.md A7, null statistical finding); MONDO:0018923 (22q11.2 deletion syndrome), HP:0002500 (Abnormal cerebral white matter morphology); context NCBITaxon:9606 (Homo sapiens), UBERON:0002316 (white matter), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
