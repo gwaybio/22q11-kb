@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C17139",
   "resurrected_from": null,
   "source_pmid": "PMID:36790128",
   "source_doi": "DOI:10.1093/hmg/ddad030",
@@ -7,7 +7,7 @@
   "source_year": 2023,
   "source_date": "2023-06-05",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "evidence_type": "ECO:0000179",
   "evidence_strength": 3,
   "agent_type": "text_mining_agent",
@@ -21,14 +21,19 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "semantic_triple": {
     "subject": "Ranbp1",
     "subject_id": "NCBIGene:19385",
     "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
-    "object": "Cleft palate",
-    "object_id": "HP:0000175",
+    "object": "Abnormal vomer morphology",
+    "object_id": "HP:0410000",
     "result_polarity": "positive"
   },
   "bel_notation": null,
@@ -40,7 +45,7 @@
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0000175",
+      "identifier": "HP:0410000",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -48,15 +53,16 @@
   "confidence_score": null,
   "independence_flags": [],
   "organism": "Mus musculus",
-  "pending_id": "9990f857",
-  "claim_text": "Constitutive homozygous Ranbp1 loss of function (Ranbp1-/-) in non-exencephalic E17.5 mouse embryos causes a partially penetrant overt cleft palate (8/17 embryos) spanning the entire secondary palate while sparing the primary palate.",
+  "pending_id": null,
+  "claim_text": "Conditional ablation of Ranbp1 in cranial neural crest-derived mesenchyme (Ranbp1fl/fl;Wnt1-CreCre/+) causes qualitative and quantitative vomer dysmorphology at E17.5 compared to fl/fl controls (P < 0.001).",
   "claim_type": "genetic_association",
-  "knowledge_level": "observation",
-  "source_quote": "Roughly half have an overt cleft palate (8/17 embryos; Fig. 2C and D). In Ranbp1\u2212/\u2212 embryos with a cleft (Fig. 2D, Supplementary Material, Fig. S2B), overt clefting spans the entire secondary palate, but spares the primary (anterior-most) palate, consistent with the lack of a cleft lip phenotype.",
-  "tissue": "secondary palate",
-  "genotype": "Ranbp1-/- (non-exencephalic)",
-  "assay": "gross morphological assessment and scanning electron microscopy",
+  "knowledge_level": "statistical_association",
+  "source_quote": "Similar to their constitutive Ranbp1\u2212/\u2212 counterparts, conditional Ranbp1 deletion alters midline cranial bone formation: the vomer is qualitatively and quantitatively dysmorphic in both nc-KO and ect-KO mutants (Fig. 5H and I; nc-KO versus fl/fl: P < 0.001, ect-KO versus fl/fl: P = 0.003, by one-way ANOVA with \u0160\u00edd\u00e1k's test).",
+  "tissue": "vomer",
+  "cell_type": "cranial neural crest-derived mesenchyme",
+  "genotype": "Ranbp1fl/fl;Wnt1-CreCre/+",
+  "assay": "conditional knockout and vomer morphometric analysis",
   "organism_id": "NCBITaxon:10090",
-  "tissue_id": "UBERON:0001716",
+  "tissue_id": "UBERON:0002396",
   "notes": "Grounded 2027-01-02 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (HP, MP, UBERON, OBI); RTX-KG2 TRAPI unavailable (HTTP 404)."
 }

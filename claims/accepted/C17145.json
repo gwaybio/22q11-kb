@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C17145",
   "resurrected_from": null,
   "source_pmid": "PMID:36790128",
   "source_doi": "DOI:10.1093/hmg/ddad030",
@@ -7,7 +7,7 @@
   "source_year": 2023,
   "source_date": "2023-06-05",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "evidence_type": "ECO:0000179",
   "evidence_strength": 3,
   "agent_type": "text_mining_agent",
@@ -21,14 +21,19 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "semantic_triple": {
     "subject": "Ranbp1",
     "subject_id": "NCBIGene:19385",
     "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
-    "object": "Abnormal vomer morphology",
-    "object_id": "HP:0410000",
+    "object": "Abnormal mandible morphology",
+    "object_id": "HP:0000277",
     "result_polarity": "positive"
   },
   "bel_notation": null,
@@ -40,7 +45,12 @@
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0410000",
+      "identifier": "HP:0000277",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000347",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -48,16 +58,15 @@
   "confidence_score": null,
   "independence_flags": [],
   "organism": "Mus musculus",
-  "pending_id": "5cd8197c",
-  "claim_text": "Conditional ablation of Ranbp1 in cranial neural crest-derived mesenchyme (Ranbp1fl/fl;Wnt1-CreCre/+) causes qualitative and quantitative vomer dysmorphology at E17.5 compared to fl/fl controls (P < 0.001).",
+  "pending_id": null,
+  "claim_text": "Young adult (P40) heterozygous Ranbp1+/- mice exhibit mild micrognathia-like mandibular dysmorphology relative to wild-type littermates, with significantly reduced anterior jaw length (P = 0.016), altered posterior jaw angle (P = 0.005), and altered condyloid process angle (P = 0.010).",
   "claim_type": "genetic_association",
   "knowledge_level": "statistical_association",
-  "source_quote": "Similar to their constitutive Ranbp1\u2212/\u2212 counterparts, conditional Ranbp1 deletion alters midline cranial bone formation: the vomer is qualitatively and quantitatively dysmorphic in both nc-KO and ect-KO mutants (Fig. 5H and I; nc-KO versus fl/fl: P < 0.001, ect-KO versus fl/fl: P = 0.003, by one-way ANOVA with \u0160\u00edd\u00e1k's test).",
-  "tissue": "vomer",
-  "cell_type": "cranial neural crest-derived mesenchyme",
-  "genotype": "Ranbp1fl/fl;Wnt1-CreCre/+",
-  "assay": "conditional knockout and vomer morphometric analysis",
+  "source_quote": "We found statistically significant declines in the length of the anterior jaw (Fig. 7L, \u2018C-D\u2019 measure, P = 0.016), the angle of the posterior jaw (the position of the coronoid process/angle relative to the A\u2013P axis of the jaw, Fig. 7M, P = 0.005) and the angle of the head of the jaw (condyloid process relative to the coronoid process/angle, Fig. 7N, P = 0.010). Together, these dysmorphologies suggest that the Ranbp1+/\u2212 jaw has multiple features that define mild micrognathia, similar to that in the LgDel jaw, as well as a slight upward curve of the lower jaw relative to WT littermates.",
+  "tissue": "mandible",
+  "genotype": "Ranbp1+/-",
+  "assay": "mandibular morphometry",
   "organism_id": "NCBITaxon:10090",
-  "tissue_id": "UBERON:0002396",
+  "tissue_id": "UBERON:0001684",
   "notes": "Grounded 2027-01-02 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (HP, MP, UBERON, OBI); RTX-KG2 TRAPI unavailable (HTTP 404)."
 }
