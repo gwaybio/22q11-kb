@@ -15,14 +15,27 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "name": "DiGeorge syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -35,12 +48,17 @@
   "assay": "DNA probe analysis",
   "assay_id": null,
   "variant": null,
-  "notes": "Full text unavailable, extracted from abstract (PMC1683603 XML download is publisher-restricted and PDF is gated behind PMC download interstitial). Based on n = 2 DiGeorge syndrome probands with interstitial 22q11 deletions.",
+  "notes": "Full text unavailable, extracted from abstract (PMC1683603 XML download is publisher-restricted and PDF is gated behind PMC download interstitial). Based on n = 2 DiGeorge syndrome probands with interstitial 22q11 deletions. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0008564 (DiGeorge syndrome), MONDO:0018923 (22q11.2 deletion syndrome, project anchor), NCBITaxon:9606 (Homo sapiens). Anonymous proximal 22q11 DNA segments D22S9 and D22S43 have no canonical CURIEs in SRI Name Resolver or HGNC; assay_id left null (unspecified DNA probe analysis). Claim-only (semantic_triple: null per DESIGN.md A7): exclusion/flanking locus-retention observation for anonymous markers D22S9 and D22S43. RTX-KG2 check N/A (claim-only; literature.rtx_kg2 unavailable).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ]
 }
