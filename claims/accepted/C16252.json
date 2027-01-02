@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C16252",
   "resurrected_from": null,
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
@@ -9,23 +9,35 @@
   "source_year": 2024,
   "source_date": "2024-12-29",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000365",
       "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0000750",
+      "identifier": "HP:0025268",
       "edge_type": "HAS_OBJECT"
     }
   ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hearing impairment",
+    "object_id": "HP:0000365",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
@@ -37,6 +49,11 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -54,10 +71,10 @@
   "assay": "parent-reported speech development questionnaire",
   "assay_id": null,
   "variant": null,
-  "pending_id": "2916aec1",
-  "claim_text": "In a Polish cohort of 54 children with 22q11.2 deletion syndrome, 94.44% (51/54) attended speech therapy, including 100% of children over 4 years of age.",
-  "claim_type": "clinical_outcome",
+  "pending_id": null,
+  "claim_text": "Diagnosed hearing loss was reported in 26% (14/54) of Polish children with 22q11.2 deletion syndrome, a lower frequency than parent-reported speech disfluencies (55.56%) in the same cohort.",
+  "claim_type": "phenotype_association",
   "knowledge_level": "observation",
-  "source_quote": "When asked whether the respondent attended speech therapy, 94.44% of respondents (51 parents/guardians) gave a positive answer (Table 12). The age of three children not attending speech therapy ranged from 1;0 to 3;11 (years; months), and all children over the age of 4 years participated in speech therapy.",
-  "notes": "Mean speech therapy onset was 22 +/- 17 months, mean duration was 47 +/- 38 months, and 36/51 (70.58%) remained in therapy; duration positively correlated with age (Kendall's tau = 0.540, p < 0.001). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and EBI OLS4 (MONDO, HPO, NCBITaxon:9606); RTX-KG2 TRAPI endpoint unavailable."
+  "source_quote": "In our study on Polish children with 22q11DS, hearing loss was reported in fewer individuals (Figure 9) than disfluencies (Figure 7)\u2014the diagnosis of hearing loss was confirmed by 26% of respondents (n = 14).",
+  "notes": "Parents/guardians were asked whether hearing loss had ever been diagnosed, not the age at onset. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and EBI OLS4 (MONDO, HPO, NCBITaxon:9606); RTX-KG2 TRAPI endpoint unavailable."
 }
