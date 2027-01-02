@@ -13,12 +13,35 @@
   "source_year": 2024,
   "source_date": "2024-03-18",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "N=53 22q11DS (mean SIAS 31.08, SD 16.47), N=34 ASD (mean 46.80, SD 16.27), N=64 TD (mean 22.46, SD 14.49). Note paper typo double comma after p = 0.024 preserved verbatim in source_quote.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:6000029",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005258",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "N=53 22q11DS (mean SIAS 31.08, SD 16.47), N=34 ASD (mean 46.80, SD 16.27), N=64 TD (mean 22.46, SD 14.49). Note paper typo double comma after p = 0.024 preserved verbatim in source_quote. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/NCBITaxon); RTX-KG2 TRAPI unavailable (404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Social anxiety",
+    "object_id": "HP:6000029",
+    "result_polarity": "positive"
+  },
   "source_quote": "Post-hoc analyses showed that TD participants reported lower social anxiety than both participants with 22q11DS (H(2) = -12.712, p = 0.018, η2 = 0.119) and with ASD (H(2) = -45.974, p < 0.001, η2 = 0.489). Moreover, participants with 22q11DS showed lower social anxiety than participants with ASD (H(2) = -27.262, p = 0.024,, η2 = 0.332).",
   "bel_notation": null,
   "curation_history": [
@@ -26,10 +49,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "assay": "Social Interaction Anxiety Scale (SIAS)"
+  "assay": "Social Interaction Anxiety Scale (SIAS)",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": null
 }
