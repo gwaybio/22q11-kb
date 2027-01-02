@@ -7,7 +7,18 @@
   "source_year": 2010,
   "source_date": "2010-01-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +30,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "b7c37d03",
   "claim_text": "The 43 kb TBX1 genomic region spans 24 distinct recombination haplo-blocks with extensive haplotype diversity, and no two participants with 22q11.2 deletion syndrome shared the same TBX1 haplotype.",
   "claim_type": "genetic_association",
@@ -30,6 +47,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "assay": "Sanger resequencing of TBX1 and haplotype/LD analysis (PHASE v2.0, Haploview 4.1)",
+  "assay_id": "OBI:0000626",
   "source_quote": "None of the participants with 22q11.2DS shared the same haplotype. Analysis of recombination breakpoints (haplo-blocks) revealed 24 distinct regions in this 43 kb segment confirming the extensive haplotype diversity.",
-  "notes": "Inferred across 29 children with 22q11.2DS and 95 EGP reference controls (151 haplotypes inferred in controls, none with frequency >= 5%)."
+  "notes": "Inferred across 29 children with 22q11.2DS and 95 EGP reference controls (151 haplotypes inferred in controls, none with frequency >= 5%). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (TBX1=NCBIGene:6899, 22q11.2DS=MONDO:0018923, human=NCBITaxon:9606, DNA sequencing=OBI:0000626); claim-only (descriptive haplotype/recombination structure observation)."
 }
