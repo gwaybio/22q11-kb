@@ -8,7 +8,48 @@
   "source_year": 2026,
   "source_date": "2026-03-25",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:94223",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0043525",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006915",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006338",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0031929",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0000165",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006914",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_C865",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,19 +60,24 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "mouse",
-  "organism_id": null,
-  "cell_line_id": null,
+  "organism_id": "NCBITaxon:10090",
+  "cell_line_id": "CVCL_C865",
   "cell_type_id": null,
   "tissue": null,
   "tissue_id": null,
   "genotype": "Dgcr8 knockout (exon 3 deletion)",
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0001177",
   "variant": null,
   "pending_id": "54daa3a3",
   "claim_text": "Putative mRNA targets of exosome-rescued miRNAs in Dgcr8 knockout embryoid bodies are significantly enriched in apoptosis regulation (GO:0043525, GO:0006915), chromatin remodeling (GO:0006338), mTOR signaling (mmu04150), MAPK signaling (mmu04010), and autophagy (mmu04140).",
@@ -43,5 +89,5 @@
   "cell_type": "embryoid body",
   "assay": "RNA-seq; miRNA-seq; GO and KEGG pathway enrichment analysis",
   "source_quote": "These analyses revealed a strong enrichment of gene sets related to apoptosis and cell survival control, with positive regulation of neuron apoptotic process (GO:0043525) emerging as the most statistically significant term, followed by chromatin remodeling (GO:0006338) and the broader apoptotic process (GO:0006915) category (Figure 5A). In addition, multiple pathways implicated in stress adaptation and differentiation-associated signaling were significantly enriched, including mTOR signaling (mmu04150), MAPK signaling (mmu04010), and autophagy (mmu04140), together with processes related to tissue organization and remodeling, such as tight junction (mmu04530), wound healing (GO:0042060), anatomical structure morphogenesis (GO:0009653), and positive regulation of cell migration (GO:0030335) (Figure 5A).",
-  "notes": "Section 2.5; integrated GO/KEGG enrichment of putative mRNA targets of the 55 rescue-pattern miRNAs."
+  "notes": "Section 2.5; integrated GO/KEGG enrichment of putative mRNA targets of the 55 rescue-pattern miRNAs. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; taxon NCBITaxon:10090), Cellosaurus API, and EBI OLS4 (UBERON/OBI): NCBIGene:94223 (Dgcr8, mouse), GO:0043525 (positive regulation of neuron apoptotic process), GO:0006915 (apoptotic process), GO:0006338 (chromatin remodeling), GO:0031929 (TOR signaling, mapping KEGG mmu04150), GO:0000165 (MAPK cascade, mapping KEGG mmu04010), GO:0006914 (autophagy, mapping KEGG mmu04140), CVCL_C865 (v6.5 mESC), NCBITaxon:10090 (Mus musculus), OBI:0001177 (RNA sequencing assay; alongside miRNA-seq OBI:0001922); cell_type_id left null (embryoid body is UBERON:0014374, not a CL cell type); genotype_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): multi-pathway GO/KEGG enrichment of putative mRNA targets; RTX-KG2 N/A (no triple)."
 }
