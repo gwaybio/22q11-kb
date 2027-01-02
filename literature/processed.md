@@ -741,3 +741,4 @@
 | Moreno-De-Luca 2010 | 21055719 | 0 | 2027-01-01 | out of scope (0 claims) |
 | Smolka 2005 | 15673663 | 10 | 2027-01-01 | pending_74b28e5f, pending_c298fa3d, pending_87a9b40f, pending_b4679936, pending_6b4201e2, pending_78012878, pending_a1018d8f, pending_b5ed59d4, pending_d745317b, pending_19803f9c |
 | Shashi 2010 | 20488547 | 11 | 2027-01-01 | 39138bfd,d9620308,6e61bb66,3db0375f,27479155,82ac5d54,9b587515,e1757380,df1f110a,2917a1c2,e959dd66 |
+| Cai 2008 | 18925931 | 3 | 2027-01-01 | c1983dbb,cc5a4ac1,6b7e0731 |
