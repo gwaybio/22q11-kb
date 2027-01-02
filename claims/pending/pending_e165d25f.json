@@ -11,7 +11,14 @@
   "source_date": "2017-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -25,12 +32,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -46,5 +58,5 @@
   "pending_id": "e165d25f",
   "claim_text": "Among 642 patients with confirmed 22q11.2 deletion syndrome (LCR22A-LCR22D) seen at a tertiary specialty center (CHOP, 1993-2015), 50.6% (325/642) were diagnosed prenatally or during the first year of life, while the remainder had highly variable ages at diagnosis.",
   "source_quote": "The study population consisted of 642 patients with 22q11.2 deletion syndrome. Of these, 325 (50.6%) patients were diagnosed prenatally or in their first year of life; the remainder had highly variable ages at diagnosis (Table 1).",
-  "notes": "Table 1 breakdown: 30 (4.7%) prenatal, 295 (46.0%) birth year, 297 diagnosed ages 1-20, 20 (3.1%) diagnosed at age 21+. Abstract reports 50.7% (4.7% + 46.0% rounding) vs 50.6% (325/642) in Results. Genetic diagnosis confirmed by microarray, FISH, or MLPA; breakpoints outside LCR22A-LCR22D excluded."
+  "notes": "Table 1 breakdown: 30 (4.7%) prenatal, 295 (46.0%) birth year, 297 diagnosed ages 1-20, 20 (3.1%) diagnosed at age 21+. Abstract reports 50.7% (4.7% + 46.0% rounding) vs 50.6% (325/642) in Results. Genetic diagnosis confirmed by microarray, FISH, or MLPA; breakpoints outside LCR22A-LCR22D excluded. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), context NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): age-at-diagnosis natural-history distribution; RTX-KG2 triple check N/A."
 }

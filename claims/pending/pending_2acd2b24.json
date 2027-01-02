@@ -11,7 +11,20 @@
   "source_date": "2017-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "name": "Abnormal heart morphology",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -25,12 +38,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -46,5 +64,5 @@
   "pending_id": "2acd2b24",
   "claim_text": "Among 642 patients with 22q11.2 deletion syndrome, 94.0% (n = 601) had cardiac abnormalities or were referred for cardiology examination and incurred substantially higher modeled pediatric healthcare costs ($751,535) than those without a cardiology consult (n = 41, 6.0%; $143,805).",
   "source_quote": "Patients with cardiac abnormities or who were referred for cardiology examination (n = 601; 94.0%) had average costs of $751,535, which was substantially higher than the $143,805 for patients that did not receive a cardiology consult (n = 41; 6.0%).",
-  "notes": "Verbatim source_quote preserves the paper's typographical spelling 'abnormities'. Single tertiary specialty center (CHOP) referral cohort."
+  "notes": "Verbatim source_quote preserves the paper's typographical spelling 'abnormities'. Single tertiary specialty center (CHOP) referral cohort. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0001627 (Abnormal heart morphology; normalizes to MONDO:0005453 congenital heart disease in Node Normalizer, retained as HP:0001627 Phenotype to match repo convention), context NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): modeled pediatric healthcare cost stratified by cardiac abnormality/cardiology consult; RTX-KG2 triple check N/A."
 }

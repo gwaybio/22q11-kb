@@ -11,7 +11,14 @@
   "source_date": "2017-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -25,12 +32,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -46,5 +58,5 @@
   "pending_id": "d6ef1b10",
   "claim_text": "Among pediatric patients with 22q11.2 deletion syndrome seen at CHOP, modeled pediatric healthcare costs were higher for patients living within 30 miles of the specialty center ($775,321; n = 257) than for patients living more distally ($698,151; n = 401).",
   "source_quote": "For the patients that lived within 30 miles of CHOP (n = 257), the estimated costs were slightly higher ($775,321) compared to patients living more distally (n = 401; $698,151).",
-  "notes": "Geographic stratification used first three digits of patient postal ZIP code to assess potential under-ascertainment of costs for distant referrals. Note that subgroup counts sum to 658 vs. total cohort n = 642 in the published text/Table 3."
+  "notes": "Geographic stratification used first three digits of patient postal ZIP code to assess potential under-ascertainment of costs for distant referrals. Note that subgroup counts sum to 658 vs. total cohort n = 642 in the published text/Table 3. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), context NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): modeled pediatric healthcare cost stratified by geographic distance from specialty center; RTX-KG2 triple check N/A."
 }
