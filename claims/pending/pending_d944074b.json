@@ -8,7 +8,23 @@
   "source_date": "2022-03-09",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0032180",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,21 +36,26 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "dried blood spot",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "direct infusion high-resolution mass spectrometry (DI-HRMS)",
-  "assay_id": null,
+  "assay_id": "OBI:0000470",
   "variant": null,
   "pending_id": "d944074b",
   "claim_text": "Within 22q11.2 deletion syndrome patients, a Boruta-selected dried blood spot metabolic signature distinguishes low-IQ (IQ < 62) from high-IQ (IQ > 69) patients with a random forest out-of-bag error of 10.0% (AUROC 0.98, sensitivity 0.91, specificity 0.83) and a logistic regression AUROC of 0.75 (sensitivity 0.67, specificity 0.83).",
@@ -43,5 +64,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "RF analysis measuring the relevance of the features selected by Boruta in distinguishing patients with a lower IQ (IQ < 62) from patients with a higher IQ (IQ > 69) resulted in an out-of-bag error of 10.0% (AUROC = 0.98, sensitivity = 0.91, specificity = 0.83). LR measuring the relevance of these features selected by Boruta resulted in an AUROC of 0.75 (sensitivity = 0.67, specificity = 0.83).",
-  "notes": "Small within-patient tertile subgroup without independent external validation; Boruta feature selection preceded model evaluation."
+  "notes": "Small within-patient tertile subgroup without independent external validation; Boruta feature selection preceded model evaluation. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 (HPO/UBERON/OBI); RTX-KG2 triple check N/A. Claim-only (semantic_triple: null per DESIGN.md A7): quantitative within-22q11.2DS IQ-tertile classification model performance metrics (OOB error, AUROC, sensitivity, specificity). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0032180 (Abnormal circulating metabolite concentration), HP:0100543 (Cognitive impairment); context: NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), OBI:0000470 (mass spectrometry assay)."
 }
