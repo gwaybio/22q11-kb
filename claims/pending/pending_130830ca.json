@@ -13,8 +13,19 @@
   "source_date": "2021-03-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Full text unavailable, extracted from abstract. PMC8887694 (NIHMS1776223), which is linked to PMID:33632484 in PubMed/PMC, actually contains the author manuscript of the companion CCRC/PHIS 18-month cost-comparison study (n=324, 6 centers, 2011-2017; cites PMID:33632484 as ref 8), and the JACC publisher page is gated by a Cloudflare challenge. If the true full text of PMID:33632484 becomes available locally, re-extract exact DiGeorge syndrome counts/percentages in SR vs PR and any multivariable mortality/reintervention associations for DiGeorge syndrome.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Full text unavailable, extracted from abstract. PMC8887694 (NIHMS1776223), which is linked to PMID:33632484 in PubMed/PMC, actually contains the author manuscript of the companion CCRC/PHIS 18-month cost-comparison study (n=324, 6 centers, 2011-2017; cites PMID:33632484 as ref 8), and the JACC publisher page is gated by a Cloudflare challenge. If the true full text of PMID:33632484 becomes available locally, re-extract exact DiGeorge syndrome counts/percentages in SR vs PR and any multivariable mortality/reintervention associations for DiGeorge syndrome. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome, project anchor for DiGeorge syndrome; MONDO:0008564 narrower), HP:0001636 (Tetralogy of Fallot; normalizes to MONDO:0008542 in Node Normalizer, kept as HP:0001636 Phenotype for corpus consistency), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): clinical management comparison (staged vs primary repair frequency of DiGeorge syndrome in symptomatic ToF neonates; no edge_constraints.yaml predicate applies). RTX-KG2 check unavailable (no triple; literature.rtx_kg2 absent).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +37,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
