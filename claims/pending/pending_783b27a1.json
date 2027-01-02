@@ -10,26 +10,60 @@
   "source_date": "2022-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:8871",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Risperidone",
+    "subject_id": "CHEBI:8871",
+    "predicate": "TREATS",
+    "object": "Psychosis",
+    "object_id": "HP:0000709",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "783b27a1",
   "claim_text": "Risperidone treatment titrated from 2 mg/day to 6 mg/day ameliorated psychotic symptoms in an adult patient with 22q11.2 deletion syndrome and schizophrenia, reducing his Positive and Negative Syndrome Scale (PANSS) score by 21% over two months.",
   "claim_type": "drug_response",
   "source_quote": "He was prescribed risperidone 2 mg/day, later increasing it to 6 mg/day. Two months after admission, his psychotic symptoms were ameliorated, and the Positive and Negative Syndrome Scale score decreased by 21%.",
   "assay": "Positive and Negative Syndrome Scale (PANSS)",
-  "notes": "Single-patient clinical case report (38-year-old Japanese male with 2.5 Mb 22q11.2 deletion and schizophrenia). Anxiety and fear of leaving the hospital persisted despite amelioration of psychotic symptoms."
+  "notes": "Single-patient clinical case report (38-year-old Japanese male with 2.5 Mb 22q11.2 deletion and schizophrenia). Anxiety and fear of leaving the hospital persisted despite amelioration of psychotic symptoms. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): CHEBI:8871 (Risperidone), HP:0000709 (Psychosis), MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia); context NCBITaxon:9606 (Homo sapiens). Triple CHEBI:8871 TREATS HP:0000709 (positive) consistent with edge_constraints.yaml and accepted claim C17204. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent; TRAPI endpoint returned HTTP 404)."
 }

@@ -10,7 +10,28 @@
   "source_date": "2022-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005258",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,15 +42,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "827cd320",
   "claim_text": "An adult patient with genetically confirmed 22q11.2 deletion syndrome had a WAIS-IV IQ of 47 and met DSM-5 diagnostic criteria for autism spectrum disorder, moderate intellectual disability, and schizophrenia.",
   "claim_type": "phenotype_association",
   "source_quote": "The patient's IQ (Wechsler Adult Intelligence Scale 4th Edition) was 47. According to the DSM‐5, he was diagnosed with 22q11.2 DS, autism spectrum disorder, moderate intellectual disability, and schizophrenia.",
   "assay": "Wechsler Adult Intelligence Scale 4th Edition (WAIS-IV) and DSM-5 clinical psychiatric evaluation",
-  "notes": "Single-patient clinical case report (38-year-old Japanese male with 2.5 Mb 22q11.2 deletion; first psychotic symptoms emerged at age 22 with auditory hallucinations and delusions of persecution)."
+  "notes": "Single-patient clinical case report (38-year-old Japanese male with 2.5 Mb 22q11.2 deletion; first psychotic symptoms emerged at age 22 with auditory hallucinations and delusions of persecution). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005258 (autism spectrum disorder), HP:0002342 (Moderate intellectual disability), MONDO:0005090 (schizophrenia); context NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): compound multi-diagnosis neuropsychiatric observation with quantitative WAIS-IV IQ score. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }
