@@ -13,12 +13,45 @@
   "source_date": "2025-02-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Prospective series (Jan 2021-Jan 2024) of Moroccan pediatric patients (0-5 years) selected for >=2 major signs of DiGeorge syndrome and confirmed by FISH (n=22).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000414",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000316",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000319",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Prospective series (Jan 2021-Jan 2024) of Moroccan pediatric patients (0-5 years) selected for >=2 major signs of DiGeorge syndrome and confirmed by FISH (n=22). Grounding (2027-01-02): SRI Name Resolver, SRI Node Normalizer, EBI OLS4 (MONDO:0018923, HP:0001999 [Abnormal facial shape], HP:0000414 [Bulbous nose], HP:0000316 [Hypertelorism], HP:0000319 [Smooth philtrum], NCBITaxon:9606); RTX-KG2 check skipped (literature.rtx_kg2 helper unavailable in worktree).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal facial shape",
+    "object_id": "HP:0001999",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "Almost all patients had facial dysmorphia (21 out of 22), described as a bulbous nose, hypertelorism, flattened philtrum, and other features detailed in Table 1.",
   "curation_history": [
@@ -26,12 +59,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,

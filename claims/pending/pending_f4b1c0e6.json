@@ -13,8 +13,24 @@
   "source_date": "2025-02-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Prospective Moroccan pediatric 22q11.2DS cohort (n=22 confirmed by FISH).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000717",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Prospective Moroccan pediatric 22q11.2DS cohort (n=22 confirmed by FISH). Grounding (2027-01-02): SRI Name Resolver, SRI Node Normalizer, EBI OLS4 (MONDO:0018923, HP:0000739 [Anxiety], HP:0000717 [Autism], NCBITaxon:9606). Claim-only (semantic_triple: null): multi-object claim reporting two distinct behavioral/psychiatric phenotypes (anxiety and autism) without a single umbrella term; RTX-KG2 check skipped (literature.rtx_kg2 helper unavailable in worktree).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +42,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,

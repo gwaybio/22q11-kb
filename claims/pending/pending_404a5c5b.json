@@ -13,12 +13,45 @@
   "source_date": "2025-02-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Prospective Moroccan pediatric 22q11.2DS cohort (n=22 confirmed by FISH); Discussion confirms 7 patients total had skeletal abnormalities.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000924",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002650",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001762",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001763",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Prospective Moroccan pediatric 22q11.2DS cohort (n=22 confirmed by FISH); Discussion confirms 7 patients total had skeletal abnormalities. Grounding (2027-01-02): SRI Name Resolver, SRI Node Normalizer, EBI OLS4 (MONDO:0018923, HP:0000924 [Abnormality of the skeletal system], HP:0002650 [Scoliosis], HP:0001762 [Talipes equinovarus], HP:0001763 [Pes planus], NCBITaxon:9606); RTX-KG2 check skipped (literature.rtx_kg2 helper unavailable in worktree).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of the skeletal system",
+    "object_id": "HP:0000924",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "Three patients had scoliosis, three had clubfoot, and one had pes planus.",
   "curation_history": [
@@ -26,12 +59,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
