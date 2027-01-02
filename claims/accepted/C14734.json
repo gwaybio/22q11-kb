@@ -1,11 +1,11 @@
 {
-  "claim_id": null,
-  "pending_id": "2c824107",
+  "claim_id": "C14734",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "In humans homozygous for the COMT Val158 allele (rs4680 Val/Val), peripheral blood mononuclear cell DNA methylation of the COMT Val158 allele interacts with lifetime stress to modulate prefrontal cortical activity during working memory, such that greater stress and lower methylation are associated with reduced cortical efficiency.",
-  "claim_type": "genetic_association",
+  "claim_text": "In peripheral blood mononuclear cells of humans homozygous for the COMT Val158 allele (rs4680 Val/Val), DNA methylation of the COMT Val158 allele is inversely associated with COMT mRNA expression and COMT protein levels.",
+  "claim_type": "molecular_function",
   "evidence_strength": 2,
-  "evidence_type": "ECO:0000180",
+  "evidence_type": "ECO:0000178",
   "source_pmid": "PMID:21543598",
   "source_doi": "DOI:10.1523/JNEUROSCI.6631-10.2011",
   "source_title": "Stress-related methylation of the catechol-O-methyltransferase Val 158 allele predicts human prefrontal cognition and activity.",
@@ -13,13 +13,18 @@
   "source_date": "2011-05-04",
   "source_tier": "primary",
   "source_quote": "We report that methylation of the Val(158) allele measured from peripheral blood mononuclear cells (PBMCs) of Val/Val humans is associated negatively with lifetime stress and positively with WM performance; it interacts with stress to modulate prefrontal activity during WM, such that greater stress and lower methylation are related to reduced cortical efficiency; and it is inversely related to mRNA expression and protein levels, potentially explaining the in vivo effects.",
-  "status": "pending",
+  "status": "accepted",
   "semantic_triple": null,
   "bel_notation": null,
   "related_nodes": [
     {
       "label": "Gene",
       "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P21964",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -36,6 +41,11 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -50,5 +60,5 @@
     "text": "Val(158) (rs4680)",
     "reference_sequence": "not stated"
   },
-  "notes": "Full text unavailable, extracted from abstract (PMC6632869 XML restricted by publisher; PMC HTML gated by reCAPTCHA and jneurosci.org gated by Cloudflare). Methylation was measured in PBMCs and neural activity was assessed in prefrontal cortex during working memory. Sample size and test statistics are not reported in the abstract; evidence_strength set to 2. COMT is a core 22q11.2 deletion syndrome locus gene. Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606) + SRI Node Normalizer (khepri.core.batch_ground): NCBIGene:1312 (COMT); context NCBITaxon:9606 (Homo sapiens), CL:2000001 (peripheral blood mononuclear cell), UBERON:0000178 (blood). Variant not normalized (reference_sequence not stated in abstract). Claim-only (semantic_triple: null per DESIGN.md A7): epigenetic-by-stress interaction modulating prefrontal cortical efficiency during working memory; RTX-KG2 triple check N/A."
+  "notes": "Full text unavailable, extracted from abstract (PMC6632869 XML restricted by publisher; PMC HTML gated by reCAPTCHA and jneurosci.org gated by Cloudflare). Sample size and test statistics are not reported in the abstract; evidence_strength set to 2. COMT is a core 22q11.2 deletion syndrome locus gene. Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606) + SRI Node Normalizer (khepri.core.batch_ground): NCBIGene:1312 (COMT), UniProtKB:P21964 (COMT protein); context NCBITaxon:9606 (Homo sapiens), CL:2000001 (peripheral blood mononuclear cell), UBERON:0000178 (blood). Variant not normalized (reference_sequence not stated in abstract). Claim-only (semantic_triple: null per DESIGN.md A7): allele-specific DNA methylation inverse association with COMT mRNA expression and protein levels (no predicate for cis-methylation regulation; self-referential edges forbidden); RTX-KG2 triple check N/A."
 }
