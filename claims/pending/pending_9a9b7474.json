@@ -8,7 +8,28 @@
   "source_date": "2015-07-22",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:54584",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5154",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +58,8 @@
   "tissue": "peripheral blood",
   "assay": "Illumina Human V4-HT-12 microarray",
   "source_quote": "This network is associated with cellular development, and cellular growth and proliferation. According to IPA, 10 different molecules in this network are associated with axon guidance signaling, including genes MTORC1, GNB1L and PDGFA, which were all down-regulated in 22q11DS patients.",
-  "notes": "From Fig 2D caption; Results text confirms axon guidance signaling was the top canonical pathway in this IPA network, with the majority of DE genes down-regulated in 22q11DS patients."
+  "notes": "From Fig 2D caption; Results text confirms axon guidance signaling was the top canonical pathway in this IPA network, with the majority of DE genes down-regulated in 22q11DS patients. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer and EBI OLS4; claim-only (semantic_triple: null per DESIGN.md A7). Multi-gene IPA network down-regulation. Entities: MONDO:0018923, GO:0007411 (axon guidance), NCBIGene:54584 (GNB1L), NCBIGene:5154 (PDGFA). Note: 'MTORC1' in the source text refers to the multi-subunit TORC1 complex (GO:0031931) rather than a single HGNC gene symbol, so it is omitted from Gene related_nodes.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0001463"
 }

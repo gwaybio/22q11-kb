@@ -8,7 +8,13 @@
   "source_date": "2015-07-22",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +25,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +43,8 @@
   "tissue": "peripheral blood",
   "assay": "Illumina Human V4-HT-12 microarray",
   "source_quote": "Four hundred probes were DE in 22q11DS vs. controls (p < .005, Fig 2A, S2 Table). We observed a significant over-representation of down-regulated probes within the 22q11.2 locus, accounting for 13% of down-regulated genes in 22q11DS (p < .0006); however, there was significant variability in expression levels of these genes (S1 Fig).",
-  "notes": "Fig 2A specifies 245 down-regulated and 155 up-regulated probes among the 400 DE probes (LIMMA, age-regressed, ComBat batch-corrected, uncorrected p < 0.005; Bonferroni-corrected hypergeometric test for TDR enrichment). Secondary analyses using unaffected relatives only (r = 0.975) or age-matched unrelated controls (N = 39; r = 0.91) yielded highly correlated fold changes."
+  "notes": "Fig 2A specifies 245 down-regulated and 155 up-regulated probes among the 400 DE probes (LIMMA, age-regressed, ComBat batch-corrected, uncorrected p < 0.005; Bonferroni-corrected hypergeometric test for TDR enrichment). Secondary analyses using unaffected relatives only (r = 0.975) or age-matched unrelated controls (N = 39; r = 0.91) yielded highly correlated fold changes. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer and EBI OLS4; claim-only (semantic_triple: null per DESIGN.md A7). Transcriptome-wide DE probe count and 22q11.2 locus enrichment. Entities: MONDO:0018923 (22q11.2 deletion syndrome).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0001463"
 }

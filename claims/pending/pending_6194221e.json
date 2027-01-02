@@ -8,7 +8,28 @@
   "source_date": "2015-07-22",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005258",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0000902",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006955",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +58,8 @@
   "tissue": "peripheral blood",
   "assay": "Illumina Human V4-HT-12 microarray",
   "source_quote": "The top GO category (q≤.05) associated with the DE genes was cell morphogenesis involved in differentiation (Fig 3B). The top IPA network associated with DE genes in 22q11DS-ASD+ was related to immune response (S3 Fig).",
-  "notes": "Preceding sentences in the same paragraph report N = 16 22q11DS-ASD+ vs N = 24 22q11DS-ASD- (131 DE probes; 45% brain-expressed, hypergeometric p = 0.56). Note internal sample-size typos in Fig 3A caption ('N = 34' without ASD; 54 down-regulated, 77 up-regulated) and S4 Table caption ('N = 15 vs N = 25'). Strength 2 due to small subgroup size and uncorrected p < 0.005 DE threshold."
+  "notes": "Preceding sentences in the same paragraph report N = 16 22q11DS-ASD+ vs N = 24 22q11DS-ASD- (131 DE probes; 45% brain-expressed, hypergeometric p = 0.56). Note internal sample-size typos in Fig 3A caption ('N = 34' without ASD; 54 down-regulated, 77 up-regulated) and S4 Table caption ('N = 15 vs N = 25'). Strength 2 due to small subgroup size and uncorrected p < 0.005 DE threshold. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer and EBI OLS4; claim-only (semantic_triple: null per DESIGN.md A7). Subgroup GO and IPA pathway enrichment. Entities: MONDO:0018923, MONDO:0005258 (autism spectrum disorder), GO:0000902 (cell morphogenesis; GO:0000904 'cell morphogenesis involved in differentiation' is obsolete in GO), GO:0006955 (immune response).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0001463"
 }

@@ -8,7 +8,23 @@
   "source_date": "2015-07-22",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +53,8 @@
   "tissue": "peripheral blood",
   "assay": "Illumina Human V4-HT-12 microarray",
   "source_quote": "We observed significant overlap between our psychosis WGCNA module and multiple modules associated with idiopathic schizophrenia in whole blood obtained in a large Dutch sample (Fig 5A,) [58]. One module that significantly overlapped with our Purple module (p = 2.7e-07), was also observed in an independent antipsychotic-naïve schizophrenia dataset [58].",
-  "notes": "External cross-dataset validation against de Jong et al. (2012) idiopathic schizophrenia whole-blood WGCNA modules (Salmon module in Fig 5A); permutation testing placed the observed overlap 9 standard deviations from the empirical null median."
+  "notes": "External cross-dataset validation against de Jong et al. (2012) idiopathic schizophrenia whole-blood WGCNA modules (Salmon module in Fig 5A); permutation testing placed the observed overlap 9 standard deviations from the empirical null median. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer and EBI OLS4; claim-only (semantic_triple: null per DESIGN.md A7). Cross-cohort WGCNA module overlap between 22q11.2DS psychosis and idiopathic schizophrenia. Entities: MONDO:0018923, HP:0000709 (Psychosis), MONDO:0005090 (schizophrenia).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0001463"
 }

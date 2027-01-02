@@ -8,7 +8,38 @@
   "source_date": "2015-07-22",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006457",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006084",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0009060",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0009451",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +50,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +68,8 @@
   "tissue": "peripheral blood",
   "assay": "Illumina Human V4-HT-12 microarray",
   "source_quote": "GO categories (q≤.05) associated with this module were related to protein folding, acetyl-co metabolic processes, and aerobic respiration (Fig A in S5 Fig). Pathway analyses revealed that the top network associated with this module was RNA post-transcriptional modification (Fig B in S5 Fig).",
-  "notes": "Source text writes 'acetyl-co metabolic processes' (preserved verbatim in source_quote). Discussion also notes immune response GO terms in the Purple module did not survive FDR correction (q = 0.07-0.08), though the module included immune-related genes such as TLR7."
+  "notes": "Source text writes 'acetyl-co metabolic processes' (preserved verbatim in source_quote). Discussion also notes immune response GO terms in the Purple module did not survive FDR correction (q = 0.07-0.08), though the module included immune-related genes such as TLR7. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer and EBI OLS4; claim-only (semantic_triple: null per DESIGN.md A7). WGCNA Purple module GO and IPA enrichment. Entities: MONDO:0018923, HP:0000709 (Psychosis), GO:0006457 (protein folding), GO:0006084 (acetyl-CoA metabolic process), GO:0009060 (aerobic respiration), GO:0009451 (RNA modification).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0001463"
 }
