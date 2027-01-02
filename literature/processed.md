@@ -1286,3 +1286,4 @@
 | Dideum 2020 | 33363922 | 6 | 2027-01-02 | 964a64c0, c3a0abd1, 18d87dfc, 3ad62277, 0242911a, 92bcddeb |
 | Oliveras-Cordero 2020 | 33354454 | 4 | 2027-01-02 | a1e6a3f6, 150f3fe1, 5c5d3da4, 7385cba2 |
 | Zhang 2020 | 33385002 | 8 | 2027-01-02 | pending_2fb0c812, pending_d1e0bb53, pending_d098a278, pending_de86d2af, pending_6eba1f10, pending_3023ccdd, pending_13232237, pending_f0013edf |
+| Yamauchi 2021 | 33269541 | 5 | 2027-01-02 | 2cf3c4f3, 046b35fd, 36a39dc1, 8e312699, 45972de2 |
