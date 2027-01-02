@@ -9,7 +9,23 @@
   "source_date": "2024-01-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005485",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012443",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,17 +38,25 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "cb7a3ca3",
   "claim_text": "In demographically matched individuals with 22q11.2 deletion syndrome, history of psychotic disorder (n = 58) compared to no history of psychotic symptoms (n = 59) is not significantly associated with gray matter volume structural brain patterns after FDR correction, with only a nominal uncorrected increase in medial occipital SBP 12 (p = 0.031).",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "source_quote": "We observed that the psychosis subgroup showed nominally higher loading scores in a medial occipital pattern (SBP 12) relative to the subgroup without psychosis (p = .031 uncorrected; Figure 4). However, these differences did not survive FDR correction.",
   "tissue": "brain",
+  "tissue_id": "UBERON:0000955",
   "assay": "structural T1-weighted brain MRI with source-based morphometry (SS-Detect)",
-  "notes": "Demographically matched subgroup analysis (n = 58 22q11DS with psychosis vs n = 59 without psychosis, matched by site, sex, and age; adjusted for age, sex, TIV, and site). Univariate VBM also detected no significant GMV differences between groups."
+  "assay_id": "OBI:0002985",
+  "notes": "Demographically matched subgroup analysis (n = 58 22q11DS with psychosis vs n = 59 without psychosis, matched by site, sex, and age; adjusted for age, sex, TIV, and site). Univariate VBM also detected no significant GMV differences between groups. Claim-only (semantic_triple: null) per A7 (null statistical association between psychotic disorder history and GMV SBPs after FDR correction). Grounded via SRI Name Resolver/Node Normalizer and OLS (2027-01-02): MONDO:0018923, MONDO:0005485, HP:0012443, NCBITaxon:9606, UBERON:0000955, OBI:0002985."
 }

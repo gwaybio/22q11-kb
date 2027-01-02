@@ -9,7 +9,23 @@
   "source_date": "2024-01-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012443",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "NCIT:C115125",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,17 +38,25 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "979a3cf4",
   "claim_text": "The 12 gray matter volume structural brain patterns that differ between individuals with 22q11.2 deletion syndrome and typically developing controls are not significantly associated with intelligence quotient (IQ) after FDR correction (q < 0.05), and case-control differences remain robust after removing IQ effects.",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "source_quote": "All of these results were robust to removing the effect of IQ from the loading scores in the analyses. Post hoc analyses with IQ as the dependent variable showed that the SBPs that demonstrated differences between 22q11DS individuals and controls did not show significant associations with IQ (FDR correction q < 0.05).",
   "tissue": "brain",
+  "tissue_id": "UBERON:0000955",
   "assay": "structural T1-weighted brain MRI with source-based morphometry (SS-Detect) and IQ assessment",
-  "notes": "Post hoc GLM with IQ as dependent variable and each of the 12 case-control-differing SBPs as independent variable (covariates: TIV, age, sex, site, group) in participants with IQ data (n = 442 22q11DS, n = 219 controls)."
+  "assay_id": "OBI:0002985",
+  "notes": "Post hoc GLM with IQ as dependent variable and each of the 12 case-control-differing SBPs as independent variable (covariates: TIV, age, sex, site, group) in participants with IQ data (n = 442 22q11DS, n = 219 controls). Claim-only (semantic_triple: null) per A7 (null statistical association between structural brain patterns and IQ). Grounded via SRI Name Resolver/Node Normalizer and OLS (2027-01-02): MONDO:0018923, HP:0012443, NCIT:C115125, NCBITaxon:9606, UBERON:0000955, OBI:0002985."
 }

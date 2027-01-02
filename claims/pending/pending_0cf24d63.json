@@ -9,7 +9,18 @@
   "source_date": "2024-01-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,17 +33,25 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "0cf24d63",
   "claim_text": "In 22q11.2 deletion syndrome, carriers of the larger typical A-D deletion (n = 107) exhibit significantly lower gray matter volume covariance than carriers of the smaller proximal nested A-B deletion (n = 22) in frontal (SBP 9, p = 0.007), medial occipital (SBP 12, p = 0.004), and frontoparietal (SBP 17, p < 0.001) structural brain patterns.",
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "source_quote": "For the SBPs, we observed three SBPs with higher loading scores in the A‐B deletion group than the A‐D deletion group (Figure 3). These patterns included SBP 9 (frontal pattern; p = .007), SBP 12 (medial occipital pattern; p = .004), and SBP 17 (frontoparietal pattern; p < .001).",
   "tissue": "cerebral cortex",
+  "tissue_id": "UBERON:0000956",
   "assay": "structural T1-weighted brain MRI with source-based morphometry (SS-Detect) and MLPA",
-  "notes": "Matched subgroup analysis (n = 22 A-B vs n = 107 A-D, matched by site, sex, and closest age; FDR q < 0.05; adjusted for age, sex, TIV, and site; unchanged after removing IQ effects). Small A-B sample size noted as limitation."
+  "assay_id": "OBI:0002985",
+  "notes": "Matched subgroup analysis (n = 22 A-B vs n = 107 A-D, matched by site, sex, and closest age; FDR q < 0.05; adjusted for age, sex, TIV, and site; unchanged after removing IQ effects). Small A-B sample size noted as limitation. Claim-only (semantic_triple: null) per A7 (within-syndrome deletion-size subgroup comparison of GMV covariance). Grounded via SRI Name Resolver/Node Normalizer and OLS (2027-01-02): MONDO:0018923, HP:0002538, NCBITaxon:9606, UBERON:0000956, OBI:0002985."
 }
