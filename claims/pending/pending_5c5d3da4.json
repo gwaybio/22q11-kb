@@ -10,23 +10,60 @@
   "source_date": "2020-11-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004313",
+      "name": "Decreased circulating immunoglobulin concentration",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004315",
+      "name": "Decreased circulating IgG concentration",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0016030",
+      "name": "Evans syndrome",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Decreased circulating immunoglobulin concentration",
+    "object_id": "HP:0004313",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +80,5 @@
   "claim_type": "phenotype_association",
   "claim_text": "A patient with 22q11.2 deletion syndrome and recurrent Evans syndrome developed profound persistent hypogammaglobulinemia with IgG levels of 150-250 mg/dL over 10 years of follow-up.",
   "source_quote": "Over the next 10 years, she developed profound persistent hypogammaglobulinemia with most measurements showing immunoglobulin G (IgG) levels between 150-250 mg/dL, for which she received monthly immunoglobulin replacement.",
-  "notes": "Single-patient longitudinal case report (N=1 female, FISH-confirmed 22q11.2 deletion). Baseline immunoglobulin levels were normal to low-normal at age 3, worsened by age 7, and progressed to persistent hypogammaglobulinemia over the subsequent 10 years."
+  "notes": "Single-patient longitudinal case report (N=1 female, FISH-confirmed 22q11.2 deletion). Baseline immunoglobulin levels were normal to low-normal at age 3, worsened by age 7, and progressed to persistent hypogammaglobulinemia over the subsequent 10 years. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0004313 (Decreased circulating immunoglobulin concentration), plus HP:0004315 (Decreased circulating IgG concentration) and MONDO:0016030 (Evans syndrome); context NCBITaxon:9606 (Homo sapiens). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

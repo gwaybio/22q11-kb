@@ -10,7 +10,38 @@
   "source_date": "2020-11-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "UMLS:C5834387",
+      "name": "Intravenous immunoglobulin (IVIg)",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002048",
+      "name": "thrombocytopenia due to immune destruction",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0020108",
+      "name": "autoimmune hemolytic anemia",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004313",
+      "name": "Decreased circulating immunoglobulin concentration",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,12 +52,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +79,5 @@
   "claim_type": "drug_response",
   "claim_text": "Monthly intravenous immunoglobulin replacement markedly reduced immune thrombocytopenia and autoimmune hemolytic anemia events in a patient with 22q11.2 deletion syndrome and progressive hypogammaglobulinemia.",
   "source_quote": "Over time, her baseline immunoglobulin production decreased significantly. After monthly IVIG replacement, she had a marked reduction in ITP or AIHA events.",
-  "notes": "Single-patient longitudinal case report (N=1 female, FISH-confirmed 22q11.2 deletion). During 10-year follow-up on monthly IVIG replacement, she had occasional ITP relapses, no further AIHA episodes, and no recurrent infections or hospitalizations in the last 5 years."
+  "notes": "Single-patient longitudinal case report (N=1 female, FISH-confirmed 22q11.2 deletion). During 10-year follow-up on monthly IVIG replacement, she had occasional ITP relapses, no further AIHA episodes, and no recurrent infections or hospitalizations in the last 5 years. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): UMLS:C5834387 (Intravenous immunoglobulin (IVIg)), MONDO:0002048 (thrombocytopenia due to immune destruction / ITP), MONDO:0020108 (autoimmune hemolytic anemia / AIHA), MONDO:0018923 (22q11.2 deletion syndrome), HP:0004313 (Decreased circulating immunoglobulin concentration); context NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null) per DESIGN.md A7 (multi-object clinical outcome reducing both ITP and AIHA events). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

@@ -10,7 +10,20 @@
   "source_date": "2020-11-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0016030",
+      "name": "Evans syndrome",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,12 +34,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +61,5 @@
   "claim_type": "phenotype_association",
   "claim_text": "22q11.2 deletion syndrome can present with recurrent Evans syndrome episodes over longitudinal clinical follow-up.",
   "source_quote": "We describe a case of 22q11.2DS and recurrent ES episodes, which involves a 13-year history of longitudinal follow-up care.",
-  "notes": "Single-patient case report (N=1 female, FISH-confirmed 22q11.2 deletion). Presented at age 3 with severe ITP and DAT-positive AIHA (anti-small-e antibodies), followed by recurrent ITP and a severe refractory recurrent ES episode at age 7."
+  "notes": "Single-patient case report (N=1 female, FISH-confirmed 22q11.2 deletion). Presented at age 3 with severe ITP and DAT-positive AIHA (anti-small-e antibodies), followed by recurrent ITP and a severe refractory recurrent ES episode at age 7. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0016030 (Evans syndrome); context NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null) per DESIGN.md A7 (Disease-Disease presentation; no edge_constraints.yaml predicate maps Disease to Disease). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
