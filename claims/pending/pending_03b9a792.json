@@ -13,23 +13,52 @@
   "source_date": "2003-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hypocalcemia",
+    "object_id": "HP:0002901",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "fluorescent in situ hybridisation; blood sampling for hypocalcaemia and hypoparathyroidism",
   "source_quote": "In this population of patients with 22q11 deletion syndrome, 13% of the total or 30% of those biochemically assessed had evidence of reduced serum calcium concentrations. It is likely that 13-30% of patients with 22q11 deletion syndrome have possible hypoparathyroidism outside the neonatal period.",
-  "notes": "Full text unavailable, extracted from abstract (PMC1763111 HTML contains abstract, Figure 1 caption, and references; PDF endpoint is bot-gated and BMJ/EPMC return 403). Cohort: 61 identified (23 untraceable, 1 unable to give informed consent), 27 biochemically assessed, 10 notes review only; 4 previously identified hypoparathyroidism, 1 new case, 3 borderline hypocalcaemia.",
+  "notes": "Full text unavailable, extracted from abstract (PMC1763111 HTML contains abstract, Figure 1 caption, and references; PDF endpoint is bot-gated and BMJ/EPMC return 403). Cohort: 61 identified (23 untraceable, 1 unable to give informed consent), 27 biochemically assessed, 10 notes review only; 4 previously identified hypoparathyroidism, 1 new case, 3 borderline hypocalcaemia. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002901 (Hypocalcemia), with additional Phenotype node HP:0000829 (Hypoparathyroidism, normalized to MONDO:0001220 in SRI Node Normalizer; kept as HP:0000829 per 22q11-kb accepted phenotype convention); context NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded. RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ]
 }

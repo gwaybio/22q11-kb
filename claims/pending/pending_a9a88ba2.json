@@ -13,23 +13,47 @@
   "source_date": "2003-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hypoparathyroidism",
+    "object_id": "HP:0000829",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "fluorescent in situ hybridisation; blood sampling for hypocalcaemia and hypoparathyroidism",
   "source_quote": "We have shown that previously undiagnosed asymptomatic hypoparathyroidism occurs in patients with 22q11 deletion syndrome and conclude that screening of this population should be considered.",
-  "notes": "Full text unavailable, extracted from abstract (PMC1763111 HTML contains abstract, Figure 1 caption, and references; PDF endpoint is bot-gated and BMJ/EPMC return 403). Evidence strength 2 (preliminary) because one newly identified asymptomatic hypoparathyroidism case was detected among 27 biochemically assessed subjects (alongside 4 previously identified cases and 3 borderline hypocalcaemia cases).",
+  "notes": "Full text unavailable, extracted from abstract (PMC1763111 HTML contains abstract, Figure 1 caption, and references; PDF endpoint is bot-gated and BMJ/EPMC return 403). Evidence strength 2 (preliminary) because one newly identified asymptomatic hypoparathyroidism case was detected among 27 biochemically assessed subjects (alongside 4 previously identified cases and 3 borderline hypocalcaemia cases). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0000829 (Hypoparathyroidism, normalized to MONDO:0001220 in SRI Node Normalizer; kept as HP:0000829 per 22q11-kb accepted phenotype convention); context NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded. RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ]
 }
