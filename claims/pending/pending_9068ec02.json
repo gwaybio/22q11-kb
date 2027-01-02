@@ -7,7 +7,18 @@
   "source_date": "2024-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018820",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "curation_history": [
@@ -15,11 +26,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "9068ec02",
   "claim_text": "In a retrospective Nationwide Children's Hospital clinic cohort of 255 patients with molecularly confirmed 22q11.2 deletion syndrome manually reviewed for TANGO2 deficiency disorder features, 140 patients (54.9%) met initial screening criteria of at least one major or two minor features, and 7 patients were ultimately classified as high risk for comorbid TANGO2 deficiency disorder.",
   "claim_type": "phenotype_association",
@@ -27,5 +44,5 @@
   "evidence_type": "ECO:0000180",
   "assay": "manual medical chart review",
   "source_quote": "In Cohort 2, 255 patients had molecularly confirmed 22q11.2DS, and 140 of these (54.9%) had either one major or two minor criteria identified by at least one initial reviewer (Supplemental Table 1), prompting additional full group review (Figure 2B). Seven patients were ultimately identified as high-risk for TDD.",
-  "notes": "Cohort 2 (Nationwide Children's Hospital, N=255 molecularly confirmed 22q11.2DS patients). Major criteria: rhabdomyolysis, metabolic crisis, tachyarrhythmia, developmental regression, ataxia. Minor criteria: seizures, hypoglycemia, hypothyroidism, prolonged QT/other arrhythmia, spasticity, cardiomyopathy."
+  "notes": "Cohort 2 (Nationwide Children's Hospital, N=255 molecularly confirmed 22q11.2DS patients). Major criteria: rhabdomyolysis, metabolic crisis, tachyarrhythmia, developmental regression, ataxia. Minor criteria: seizures, hypoglycemia, hypothyroidism, prolonged QT/other arrhythmia, spasticity, cardiomyopathy. Grounded 2027-01-02 via SRI Name Resolver (taxon=NCBITaxon:9606) + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 triple check N/A (claim-only). Claim-only (semantic_triple: null) per DESIGN.md A7 as a cohort clinical screening and risk-stratification observation (no Disease->Disease predicate in edge_constraints.yaml). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0018820 (recurrent metabolic encephalomyopathic crises-rhabdomyolysis-cardiac arrhythmia-intellectual disability syndrome / TANGO2 deficiency disorder); Context: NCBITaxon:9606 (Homo sapiens); manual chart review assay left ungrounded."
 }

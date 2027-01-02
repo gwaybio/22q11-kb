@@ -7,7 +7,18 @@
   "source_date": "2024-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018820",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "curation_history": [
@@ -15,11 +26,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "e0a12844",
   "claim_text": "In a retrospective University of Michigan cohort of 180 patients with molecularly confirmed 22q11.2 deletion syndrome identified via EMR text-mining, 60 patients (33.3%) had at least one confirmed clinical feature consistent with TANGO2 deficiency disorder, stratified as 39 low-risk, 14 moderate-risk, and 6 high-risk patients.",
   "claim_type": "phenotype_association",
@@ -27,5 +44,5 @@
   "evidence_type": "ECO:0000180",
   "assay": "EMERSE electronic medical record text-mining and manual chart review",
   "source_quote": "Of the 180 patients, 60 (33.3%) had at least one confirmed clinical feature consistent with TDD (Figure 2A). Of the 60 patients with a confirmed clinical feature of TDD, 39 were deemed low risk for TDD, while 14 and 6 patients were deemed moderate- and high-risk, respectively (Figure 2A, Supplemental Figure 1A).",
-  "notes": "Cohort 1 (University of Michigan, N=180 molecularly confirmed 22q11.2DS patients screened from 2,772,611 digitized records using EMERSE for 22q11.2DS plus rhabdomyolysis, cardiomyopathy, arrhythmia, or ataxia)."
+  "notes": "Cohort 1 (University of Michigan, N=180 molecularly confirmed 22q11.2DS patients screened from 2,772,611 digitized records using EMERSE for 22q11.2DS plus rhabdomyolysis, cardiomyopathy, arrhythmia, or ataxia). Grounded 2027-01-02 via SRI Name Resolver (taxon=NCBITaxon:9606) + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 triple check N/A (claim-only). Claim-only (semantic_triple: null) per DESIGN.md A7 as a cohort clinical screening and risk-stratification observation (no Disease->Disease predicate in edge_constraints.yaml). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0018820 (recurrent metabolic encephalomyopathic crises-rhabdomyolysis-cardiac arrhythmia-intellectual disability syndrome / TANGO2 deficiency disorder); Context: NCBITaxon:9606 (Homo sapiens); composite EMR text-mining/chart review assay left ungrounded."
 }
