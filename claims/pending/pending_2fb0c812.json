@@ -8,7 +8,38 @@
   "source_date": "2020-12-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:54487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0010150",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_7759",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_1899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_1218",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_7751",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +50,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
@@ -43,5 +79,5 @@
   "cell_line": null,
   "assay": "RT-qPCR and Western blot",
   "source_quote": "The mRNA (Figure 1A) and protein (Figure 1B) expressions of E7 in HPV-positive cell lines were higher than those of HPV-negative cell lines. Besides, the content of DGCR8 was also much higher in HPV-positive cell lines than that in HPV-negative cell lines (Figures 1A,B).",
-  "notes": "Compared HPV-positive (UM-SCC-47, UPCI-SCC-090) vs HPV-negative (FaDu, UM-SCC-4) human HNSCC cell lines (n=3 replicates; ***p < 0.001 in Fig 1 legend). Note Results text writes UM-SCC-090 for UPCI-SCC-090."
+  "notes": "Compared HPV-positive (UM-SCC-47, UPCI-SCC-090) vs HPV-negative (FaDu, UM-SCC-4) human HNSCC cell lines (n=3 replicates; ***p < 0.001 in Fig 1 legend). Note Results text writes UM-SCC-090 for UPCI-SCC-090. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and Cellosaurus API (claim-only: comparative expression observation; tissue_id left null as tumor identity is MONDO:0010150)."
 }

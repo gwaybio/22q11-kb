@@ -8,7 +8,53 @@
   "source_date": "2020-12-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:54487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:406899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:836",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:142",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:3014",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006915",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006974",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0010150",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_1218",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +65,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
-  "cell_line_id": null,
+  "organism_id": "NCBITaxon:9606",
+  "cell_line_id": "CVCL_1218",
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "head and neck squamous cell carcinoma",
@@ -43,5 +94,5 @@
   "cell_line": "FaDu",
   "assay": "Western blot",
   "source_quote": "Cleaved caspase-3, cleaved PARP, and γH2AX decreased after hsa-miR-106a silencing upon DGCR8 overexpression (Figure 4E). It indicated that hsa-miR-106a promoted DNA damage and apoptosis induced by radiation in FaDu under radiation condition.",
-  "notes": "Note the immediately following sentence in Results text contains an apparent typo/omission (\"neither DGCR8 nor miR-106a had effects on DNA damage and apoptosis caused by radiation\", likely intended as non-radiation condition)."
+  "notes": "Note the immediately following sentence in Results text contains an apparent typo/omission (\"neither DGCR8 nor miR-106a had effects on DNA damage and apoptosis caused by radiation\", likely intended as non-radiation condition). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and Cellosaurus API (claim-only: multi-marker miRNA-mediated apoptosis/DNA damage rescue; tissue_id left null as tumor identity is MONDO:0010150)."
 }

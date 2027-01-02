@@ -8,7 +8,23 @@
   "source_date": "2020-12-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:54487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0010150",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0071479",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +35,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
@@ -43,5 +64,5 @@
   "cell_line": null,
   "assay": "colony formation assay",
   "source_quote": "As shown in Figures 2F,G, high expression of DGCR8 increased the sensitivity of cells to radiation and low expression of DGCR8 decreased the sensitivity of cells to radiation. However, DGCR8 rarely affected cell proliferation in non-radiation conditions (Figures 2D,E).",
-  "notes": "Flagged for Verifier: Abstract Results reverses the cell-line/perturbation directions for clone formation compared to Results text and Figure 2F-G; Methods states 4 Gy radiation whereas Results Fig 3F mentions 2 Gy."
+  "notes": "Flagged for Verifier: Abstract Results reverses the cell-line/perturbation directions for clone formation compared to Results text and Figure 2F-G; Methods states 4 Gy radiation whereas Results Fig 3F mentions 2 Gy. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer (claim-only: measured cellular radiosensitivity/clonogenic survival response; tissue_id left null as tumor identity is MONDO:0010150)."
 }
