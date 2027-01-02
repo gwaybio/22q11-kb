@@ -1,10 +1,10 @@
 {
-  "claim_id": null,
-  "pending_id": "b6c09a25",
+  "claim_id": "C15709",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "Among patients with 22q11.2 deletion syndrome, FCRL5 mRNA expression in peripheral blood atypical memory B cells is significantly higher in patients with recurrent infections than in those without recurrent infections (p = 0.012).",
+  "claim_text": "In peripheral blood atypical memory B cells, FCRL5 mRNA expression is significantly higher in patients with 22q11.2 deletion syndrome than in healthy controls (p = 3.1 x 10^-5), whereas significant FCRL4 expression is not detected.",
   "claim_type": "phenotype_association",
-  "evidence_strength": 2,
+  "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "source_pmid": "PMID:41629437",
   "source_doi": "DOI:10.1007/s10875-026-01987-2",
@@ -12,7 +12,7 @@
   "source_year": 2026,
   "source_date": "2026-02-03",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
@@ -20,22 +20,22 @@
       "edge_type": "HAS_OBJECT"
     },
     {
-      "label": "Phenotype",
-      "identifier": "HP:0002719",
+      "label": "Gene",
+      "identifier": "NCBIGene:83416",
       "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Gene",
-      "identifier": "NCBIGene:83416",
+      "identifier": "NCBIGene:83417",
       "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "Subcohort comparison within 22q11.2DS PBMC scRNA-seq cohort: N = 6 with recurrent infections vs N = 7 without. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002719 (Recurrent infections), NCBIGene:83416 (FCRL5); context NCBITaxon:9606, UBERON:0000178, OBI:0002631 (cell_type_id left null: no exact CL term for atypical memory B cell). Claim-only (semantic_triple: null per DESIGN.md A7, within-disease subcohort differential mRNA expression). RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "notes": "PBMC scRNA-seq cohort (N = 13 22q11.2DS vs N = 11 healthy controls). FCRL5+ atypical memory B cells correspond to CD21lo B cells. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:83416 (FCRL5), NCBIGene:83417 (FCRL4); context NCBITaxon:9606, UBERON:0000178, OBI:0002631 (cell_type_id left null: no exact CL term for atypical memory B cell). Claim-only (semantic_triple: null per DESIGN.md A7, cell-type-specific differential mRNA expression and null detection). RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "semantic_triple": null,
-  "source_quote": "FCRL5 was expressed primarily in the atypical memory B cells and was significantly higher in the patients with 22q11.2DS compared to controls (p = 3.1 × 10 − 5). It was also higher in the patients with recurrent infections compared to those without recurrent infections with p = 0.012.",
+  "source_quote": "We did not detect significant expression of FCRL4. FCRL5 was expressed primarily in the atypical memory B cells and was significantly higher in the patients with 22q11.2DS compared to controls (p = 3.1 \u00d7 10 \u2212 5).",
   "bel_notation": null,
   "curation_history": [
     {
@@ -47,6 +47,11 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
