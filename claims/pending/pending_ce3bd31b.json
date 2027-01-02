@@ -8,7 +8,33 @@
   "source_date": "2021-04-09",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002905",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100512",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -23,10 +49,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +74,5 @@
   "claim_type": "phenotype_association",
   "claim_text": "An adult patient (age 56) with CytoScan HD Array-confirmed 22q11.2 deletion syndrome presented on ICU admission with severe hypocalcaemia (albumin-corrected calcium 1.04 mmol/l), hyperphosphataemia (4.17 mmol/l), vitamin D deficiency (25-OH vitamin D 21 nmol/l), and hypoparathyroidism (PTH 0.75 pmol/l).",
   "source_quote": "Laboratory tests on ICU admission showed: C-reactive protein: 46 mg/l (reference value: 0–8 mg/l), haemoglobin: 10.0 mmol/l (8.0–10.5 mmol/l), leucocytes: 7.3×109/l (4.0–10.0×109/l), creatinine: 255 μmol/l (65–115 μmol/l), sodium: 179 mmol/l (135–145 mmol/l), magnesium: 0.86 mmol/l (0.65–1.00 mmol/l), calcium corrected for albumin: 1.04 mmol/l (2.15–2.55 mmol/l), phosphate: 4.17 mmol/l (0.70–1.45 mmol/l), 25-OH vitamin D: 21 nmol/l (50–250 nmol/l) and PTH: 0.75 pmol/l (1.6–8.2 pmol/l).",
-  "notes": "Single adult case report (56-year-old Caucasian male); 22q11.2 deletion confirmed by CytoScan HD Array (Affymetrix). Albumin-corrected calcium normalized to 2.34 mmol/l and phosphate to 1.06 mmol/l on the general ward following calcium gluconate, calcium carbonate, and alfacalcidol therapy."
+  "notes": "Single adult case report (56-year-old Caucasian male); 22q11.2 deletion confirmed by CytoScan HD Array (Affymetrix). Albumin-corrected calcium normalized to 2.34 mmol/l and phosphate to 1.06 mmol/l on the general ward following calcium gluconate, calcium carbonate, and alfacalcidol therapy. Grounding (2027-01-02, SRI Name Resolver + Node Normalizer + OLS4/HPO): claim-only (multi-phenotype clinical presentation); assay_id left null (no exact OBI term for general serum biochemistry)."
 }

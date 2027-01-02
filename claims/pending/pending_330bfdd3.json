@@ -8,11 +8,34 @@
   "source_date": "2021-04-09",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005184",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Prolonged QTc interval",
+    "object_id": "HP:0005184",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
@@ -23,10 +46,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -37,11 +65,11 @@
   "genotype_id": null,
   "construct": null,
   "assay": "electrocardiography",
-  "assay_id": null,
+  "assay_id": "OBI:0003899",
   "variant": null,
   "pending_id": "330bfdd3",
   "claim_type": "phenotype_association",
   "claim_text": "An adult patient with 22q11.2 deletion syndrome presenting with severe hypocalcaemia exhibited a prolonged electrocardiographic QTc interval of 620 ms without other ECG abnormalities.",
   "source_quote": "Electrocardiography showed a prolonged QTC interval of 620 ms but no other abnormalities.",
-  "notes": "Single adult case report (56-year-old Caucasian male with CytoScan HD Array-confirmed 22q11.2 deletion presenting with albumin-corrected serum calcium of 1.04 mmol/l)."
+  "notes": "Single adult case report (56-year-old Caucasian male with CytoScan HD Array-confirmed 22q11.2 deletion presenting with albumin-corrected serum calcium of 1.04 mmol/l). Grounding (2027-01-02, SRI Name Resolver + Node Normalizer + OLS4/HPO/OBI): MONDO:0018923 HAS_PHENOTYPE HP:0005184 (Prolonged QTc interval) with HP:0002901 (Hypocalcemia) as presenting context; RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }
