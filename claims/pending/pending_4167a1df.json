@@ -10,26 +10,54 @@
   "source_date": "2023-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:3766",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005414",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Clozapine",
+    "subject_id": "CHEBI:3766",
+    "predicate": "TREATS",
+    "object": "treatment-refractory schizophrenia",
+    "object_id": "MONDO:0005414",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "4167a1df",
   "claim_text": "In a Japanese female patient with 22q11.2 deletion syndrome and treatment-resistant schizophrenia, cautious gradual upward titration of clozapine produced marked symptom improvement and obviated the need for isolation with no discernible adverse effects.",
   "claim_type": "drug_response",
   "source_quote": "We ultimately decided to switch her medication to clozapine, which was administered with caution and gradually titrated upward, with no discernable adverse effects, resulting in a marked improvement in her symptoms and obviated the need for isolation.",
-  "notes": "Single case report (N=1). Clozapine was gradually titrated upward from 12.5 mg/day to 300 mg/day while discontinuing lithium (which lowers seizure threshold), with no seizures or other discernible adverse effects reported."
+  "notes": "Single case report (N=1). Clozapine was gradually titrated upward from 12.5 mg/day to 300 mg/day while discontinuing lithium (which lowers seizure threshold), with no seizures or other discernible adverse effects reported. Grounding (2027-01-02, SRI Name Resolver + Node Normalizer): CHEBI:3766 (Clozapine) TREATS MONDO:0005414 (treatment-refractory schizophrenia) in 22q11.2DS (MONDO:0018923). RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404."
 }
