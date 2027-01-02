@@ -8,29 +8,60 @@
   "source_date": "2011-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0034221",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "schizophrenia",
+    "subject_id": "MONDO:0005090",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal temporal lobe morphology",
+    "object_id": "HP:0034221",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "5286d369",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "claim_text": "In whole-brain voxel-based morphometry adjusting for age, sex, total intracranial volume, IQ, and major congenital cardiac disease, adults with 22q11.2 deletion syndrome and schizophrenia (n = 29) exhibit significant gray matter volumetric deficits in the left superior temporal gyrus (Brodmann area 22; t = 4.87, df = 57, FDR-corrected p = 0.029; 1,810 voxels) compared with nonpsychotic 22q11.2DS adults (n = 34).",
   "source_quote": "Consistent with our hypothesis, compared with the nonpsychotic group, the schizophrenia group showed significant gray matter volumetric deficits in the left superior temporal gyrus (t=4.87, df=57, false discovery rate corrected p=0.029; Brodmann’s area 22; Talairach coordinates, x=–58, y=–23, z=2; cluster size=1,810 voxels of 1 mm3) (Figure 1).",
   "tissue": "left superior temporal gyrus",
+  "tissue_id": "UBERON:0002769",
   "assay": "structural brain MRI (1.5-T) with whole-brain voxel-based morphometry (VBM)",
-  "notes": "Talairach coordinates x=-58, y=-23, z=2; cluster size 1,810 voxels of 1 mm3. Results remained significant when scan sequence (SPGR vs IR-SPGR) was added as a covariate (t=4.72, df=56, FDR-corrected p=0.031; cluster size 1,158 voxels)."
+  "assay_id": "OBI:0002985",
+  "notes": "Talairach coordinates x=-58, y=-23, z=2; cluster size 1,810 voxels of 1 mm3. Results remained significant when scan sequence (SPGR vs IR-SPGR) was added as a covariate (t=4.72, df=56, FDR-corrected p=0.031; cluster size 1,158 voxels). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0005090 (schizophrenia) HAS_PHENOTYPE HP:0034221 (Abnormal temporal lobe morphology), with MONDO:0018923 (22q11.2 deletion syndrome); context NCBITaxon:9606 (Homo sapiens), UBERON:0002769 (superior temporal gyrus; UBERON has no lateralized left STG term), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

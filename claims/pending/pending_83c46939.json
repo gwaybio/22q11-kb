@@ -8,7 +8,23 @@
   "source_date": "2011-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0034221",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,18 +35,26 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "83c46939",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "claim_text": "Among adults with 22q11.2 deletion syndrome and schizophrenia (n = 29), within-group post hoc regression analyses show no significant effect of duration of illness (mean 8.3 years, SD 7.8), daily chlorpromazine-equivalent antipsychotic dose (mean 283.5 mg, SD 290.0), or PANSS positive symptom severity (mean 16.8, SD 5.2) on temporal lobe or superior temporal gyrus gray matter volumes.",
   "source_quote": "Post hoc within-group analyses showed no significant effect of duration of illness, chlorpromazine-equivalent antipsychotic dose, or positive symptom severity on any of these gray matter volumetric results in the schizophrenia group (data not shown).",
   "tissue": "temporal lobe",
+  "tissue_id": "UBERON:0001871",
   "assay": "structural brain MRI (1.5-T) with region-of-interest (ROI) volumetry",
-  "notes": "Negative within-group post hoc regression finding reported as data not shown (evidence_strength capped at 2 per rubric for unpresented data). Covariates: total intracranial volume, IQ, sex, age, and major congenital cardiac disease."
+  "assay_id": "OBI:0002985",
+  "notes": "Negative within-group post hoc regression finding reported as data not shown (evidence_strength capped at 2 per rubric for unpresented data). Covariates: total intracranial volume, IQ, sex, age, and major congenital cardiac disease. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), HP:0034221 (Abnormal temporal lobe morphology); context NCBITaxon:9606 (Homo sapiens), UBERON:0001871 (temporal lobe), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): null within-group post hoc regression of illness duration, antipsychotic dose equivalent, and PANSS positive severity on brain volumes. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
