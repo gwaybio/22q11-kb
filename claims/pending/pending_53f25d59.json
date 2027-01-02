@@ -11,7 +11,20 @@
   "source_date": "2026-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "name": "Anxiety",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "supporting_dois": [],
@@ -22,14 +35,20 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "53f25d59",
   "claim_text": "Within one week after a single 30-minute outpatient music therapy session for children and adolescents with 22q11.2 deletion syndrome, parents/caregivers reported a noticeable-to-big reduction in their child's overall anxiety (mean 3.77, SD 1.36 on a 1-5 scale) and a big-to-significant improvement in their usual overall clinic experience that day (mean 4.41, SD 1.09).",
   "source_quote": "When parents/caregivers were called within the week following the clinic session, they reported a noticeable‐to‐big change in their child's overall anxiety following the music therapy session (M = 3.77, SD = 1.36). Furthermore, parents/caregivers reported that having the music therapy session made a big‐to‐significant change or improvement in their overall clinic experience that day, compared to other days (M = 4.41, SD = 1.09).",
   "knowledge_level": "observation",
   "assay": "parent/caregiver follow-up phone questionnaire (5-point rating scale)",
-  "notes": "Descriptive post-session follow-up ratings collected by phone within one week of the clinic visit (scale: 1 no change to 5 significant change)."
+  "notes": "Descriptive post-session follow-up ratings collected by phone within one week of the clinic visit (scale: 1 no change to 5 significant change). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; RTX-KG2 check unavailable: literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000739 (Anxiety); context: NCBITaxon:9606 (Homo sapiens); follow-up phone questionnaire assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): descriptive caregiver follow-up ratings after non-pharmacological music therapy."
 }

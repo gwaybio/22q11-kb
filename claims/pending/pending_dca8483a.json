@@ -11,7 +11,20 @@
   "source_date": "2026-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "name": "Anxiety",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "supporting_dois": [],
@@ -22,14 +35,20 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "dca8483a",
   "claim_text": "In children and adolescents with 22q11.2 deletion syndrome, a single 30-minute outpatient music therapy session significantly reduced observed anxious (negative) behaviours and shifted positive-to-negative behaviour proportions across eye gaze (chi-square = 28.54), facial expression (chi-square = 23.84), and bodily expression (chi-square = 27.73; all p < 0.001; n = 18).",
   "source_quote": "Two‐way chi‐square test results for children's positive and negative behaviours observed pre‐post the music therapy session were statistically significant. The proportions of pre and post behaviours were different for the positive and negative behaviour types: eye gaze, χ 2 (1, N = 590) = 28.54, p = < 0.001; facial expression, χ 2 (1, N = 293) = 23.84, p = < 0.001; and bodily expression, χ 2 (1, N = 256) = 27.73, p = < 0.001. The frequencies are shown in Table 2. It can be seen that negative behaviours decreased and most positive behaviours increased pre‐post the session.",
   "knowledge_level": "statistical_association",
   "assay": "video-based observational behavioural coding (ELAN v5.2; 1-min clips at session start and end)",
-  "notes": "18 of 25 participants had complete codable video recordings (7 excluded due to incomplete recordings or being out of view). Negative behaviours decreased in all three domains; positive facial and bodily expressions increased while positive eye-gaze counts went from 212 pre to 186 post."
+  "notes": "18 of 25 participants had complete codable video recordings (7 excluded due to incomplete recordings or being out of view). Negative behaviours decreased in all three domains; positive facial and bodily expressions increased while positive eye-gaze counts went from 212 pre to 186 post. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; RTX-KG2 check unavailable: literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000739 (Anxiety); context: NCBITaxon:9606 (Homo sapiens); video behavioural coding assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): non-pharmacological music therapy intervention on observed behavioural coding proportions."
 }

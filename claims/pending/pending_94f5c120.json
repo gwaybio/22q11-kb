@@ -11,7 +11,20 @@
   "source_date": "2026-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "name": "Anxiety",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "supporting_dois": [],
@@ -22,14 +35,20 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "94f5c120",
   "claim_text": "In children and adolescents with 22q11.2 deletion syndrome attending outpatient clinic visits, a single 30-minute music therapy session significantly reduced parent/caregiver-reported child anxiety (median VAS decreased from 3 pre-session to 0 post-session, exact sign test p < 0.001; n = 25).",
   "source_quote": "The results of non‐parametric exact sign tests for paired observations showed a statistically significant median decrease in parent reports of their child's anxiety pre‐post the music therapy session (median parent VAS scores: pre = 3, post = 0, p < 0.001).",
   "knowledge_level": "statistical_association",
   "assay": "Visual Analogue Scale (0-10 cm parent/caregiver report of child anxiety)",
-  "notes": "Within-subjects uncontrolled single-session intervention in 25 children/adolescents aged 6-17 years (mean 9.04, SD 2.91) with 22q11.2DS and parent-reported elevated clinic anxiety; no concurrent medical procedure."
+  "notes": "Within-subjects uncontrolled single-session intervention in 25 children/adolescents aged 6-17 years (mean 9.04, SD 2.91) with 22q11.2DS and parent-reported elevated clinic anxiety; no concurrent medical procedure. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground; RTX-KG2 check unavailable: literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000739 (Anxiety); context: NCBITaxon:9606 (Homo sapiens); VAS assay has no exact OBI term and is left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): non-pharmacological music therapy intervention on measured VAS anxiety outcome (TREATS requires Drug subject)."
 }

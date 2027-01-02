@@ -11,7 +11,14 @@
   "source_date": "2026-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "supporting_dois": [],
@@ -22,14 +29,21 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "28930a9d",
   "claim_text": "In children and adolescents with 22q11.2 deletion syndrome attending outpatient clinic visits, a single 30-minute music therapy session did not significantly decrease electrocardiograph-measured heart rate (median 94 BPM pre-session vs 88 BPM post-session, Wilcoxon signed-rank z = -1.09, p = 0.28; n = 13).",
   "source_quote": "Participant rankings of pre‐ and post‐session heart rate were compared using the Wilcoxon Signed‐Rank test. The median rank for pre‐session heart rate (Mdn = 94, range = 53) did not significantly differ from the median rank for post‐session heart rate (Mdn = 88, range = 40), z (13) = −1.09, p = 0.28.",
   "knowledge_level": "statistical_association",
   "assay": "two-lead electrocardiograph (E-Motion Faros, 2-minute mean heart rate in BPM)",
-  "notes": "Negative result; 8 of 25 children were excluded from heart rate analysis due to parent-reported current heart issues and 4 were missing due to technical reasons (n = 13 analyzed)."
+  "assay_id": "OBI:0003899",
+  "notes": "Negative result; 8 of 25 children were excluded from heart rate analysis due to parent-reported current heart issues and 4 were missing due to technical reasons (n = 13 analyzed). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 OBI (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome); context: NCBITaxon:9606 (Homo sapiens), OBI:0003899 (electrocardiogram assay); physiological heart rate (BPM) is a quantitative clinical measurement rather than an HPO abnormality. Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding for non-pharmacological music therapy intervention on measured heart rate."
 }
