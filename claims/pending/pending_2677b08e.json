@@ -7,7 +7,23 @@
   "source_year": 2024,
   "source_date": "2024-02-28",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P21333",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2316",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "evidence_strength": 2,
@@ -30,6 +51,8 @@
   "claim_text": "Plasma Filamin-A (FLNA) expression is significantly lower in individuals with 22q11.2 deletion syndrome compared to typically developing controls.",
   "claim_type": "phenotype_association",
   "source_quote": "We found a lower expression of Filamin A in 22qDS (Table 2) suggesting its contribution to the observed psychiatric issues.",
-  "notes": "Table 2 reports FLNA (UniProt P21333) decreased in 22q11.2DS vs TD (logFC = -0.395, raw P = 0.00017, adj. P = 0.04036). n = 16 22q11.2DS vs n = 14 TD.",
-  "pending_id": "2677b08e"
+  "notes": "Table 2 reports FLNA (UniProt P21333) decreased in 22q11.2DS vs TD (logFC = -0.395, raw P = 0.00017, adj. P = 0.04036). n = 16 22q11.2DS vs n = 14 TD. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (MONDO:0018923, UniProtKB:P21333, NCBIGene:2316, UBERON:0001969, NCBITaxon:9606); claim-only (differential plasma protein level observation).",
+  "pending_id": "2677b08e",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0001969"
 }

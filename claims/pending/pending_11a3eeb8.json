@@ -7,7 +7,23 @@
   "source_year": 2024,
   "source_date": "2024-02-28",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P02776",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5196",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "evidence_strength": 2,
@@ -30,6 +51,8 @@
   "claim_text": "Plasma platelet factor 4 (PF4) is significantly differentially expressed in individuals with 22q11.2 deletion syndrome compared to typically developing healthy controls.",
   "claim_type": "phenotype_association",
   "source_quote": "Cardiovascular anomalies are common in 22qDS patients and could be triggered by altered functioning of the platelet factor 4 (PlF4), which we observed to be differentially expressed in the 22qDS as compared to HC (Table 2).",
-  "notes": "Table 2 reports PF4/PLF4 (UniProt P02776) decreased in 22q11.2DS vs TD (logFC = -0.438, raw P = 0.00014, adj. P = 0.04036). n = 16 22q11.2DS vs n = 14 TD.",
-  "pending_id": "11a3eeb8"
+  "notes": "Table 2 reports PF4/PLF4 (UniProt P02776) decreased in 22q11.2DS vs TD (logFC = -0.438, raw P = 0.00014, adj. P = 0.04036). n = 16 22q11.2DS vs n = 14 TD. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (MONDO:0018923, UniProtKB:P02776, NCBIGene:5196, UBERON:0001969, NCBITaxon:9606); claim-only (differential plasma protein level observation).",
+  "pending_id": "11a3eeb8",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0001969"
 }

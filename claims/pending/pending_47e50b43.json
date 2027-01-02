@@ -7,7 +7,23 @@
   "source_year": 2024,
   "source_date": "2024-02-28",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P60709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:60",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "evidence_strength": 2,
@@ -30,6 +51,8 @@
   "claim_text": "Plasma cytoplasmic beta-actin (ACTB) is significantly differentially expressed in individuals with 22q11.2 deletion syndrome compared to typically developing controls.",
   "claim_type": "phenotype_association",
   "source_quote": "Interestingly, in this study, we observed a significant differential expression of the β-actin protein in 22qDS participants [Table 2].",
-  "notes": "Table 2 reports ACTB (UniProt P60709) decreased in 22q11.2DS vs TD (logFC = -0.582, raw P = 0.00019, adj. P = 0.04036). n = 16 22q11.2DS vs n = 14 TD.",
-  "pending_id": "47e50b43"
+  "notes": "Table 2 reports ACTB (UniProt P60709) decreased in 22q11.2DS vs TD (logFC = -0.582, raw P = 0.00019, adj. P = 0.04036). n = 16 22q11.2DS vs n = 14 TD. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (MONDO:0018923, UniProtKB:P60709, NCBIGene:60, UBERON:0001969, NCBITaxon:9606); claim-only (differential plasma protein level observation).",
+  "pending_id": "47e50b43",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0001969"
 }

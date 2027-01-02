@@ -7,7 +7,18 @@
   "source_year": 2024,
   "source_date": "2024-02-28",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:15891",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "evidence_strength": 2,
@@ -30,6 +46,8 @@
   "claim_text": "Fasting plasma taurine levels are significantly decreased in individuals with 22q11.2 deletion syndrome (n = 16) compared to typically developing healthy controls (n = 14) after Benjamini-Hochberg FDR adjustment (adjusted P = 0.04036).",
   "claim_type": "phenotype_association",
   "source_quote": "Within the 628 detected metabolites (Fig. 2), 53 showed statistically significant changes in level (P < 0.05), including several omega-3-polyunsaturated fatty acids, and 3 were statistically significant after FDR adjustment (adjusted P < 0.05). Among them, taurine (Adjp = 0.04036; Fig. 3a) and Arachidonic acid (Adjp = 0.04036; Fig. 3b) showed a significantly decreased level in 22qDS compared to HC even after Benjamini–Hochberg false discovery rate adjustment.",
-  "notes": "Baseline V1 untargeted LC-MS metabolomics (628 detected metabolites; 53 nominal P < 0.05; 3 FDR-significant). Small single-cohort study (n = 16 22q11.2DS, n = 14 HC, ages 7-17 years).",
-  "pending_id": "4964e2fb"
+  "notes": "Baseline V1 untargeted LC-MS metabolomics (628 detected metabolites; 53 nominal P < 0.05; 3 FDR-significant). Small single-cohort study (n = 16 22q11.2DS, n = 14 HC, ages 7-17 years). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (MONDO:0018923, CHEBI:15891, UBERON:0001969, NCBITaxon:9606); claim-only (plasma metabolite level change; no Disease->Drug predicate in edge_constraints.yaml).",
+  "pending_id": "4964e2fb",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0001969"
 }

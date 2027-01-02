@@ -7,11 +7,34 @@
   "source_year": 2024,
   "source_date": "2024-02-28",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:3053",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P05546",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "SERPIND1",
+    "subject_id": "NCBIGene:3053",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -19,6 +42,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "evidence_strength": 2,
@@ -30,6 +58,8 @@
   "claim_text": "Plasma expression of heparin cofactor II (SERPIND1, encoded within the 22q11.2 deleted region) is significantly decreased in individuals with 22q11.2 deletion syndrome compared to typically developing controls.",
   "claim_type": "genetic_association",
   "source_quote": "Similarly, we observed a decreased expression of heparin cofactor II (HCII), mapping within the deleted region of 22qDS, in participants with 22qDS (Table 2) supporting its role in the pathogenesis of the disorder.",
-  "notes": "Table 2 reports 3 FDR-significant SERPIND1/HEP2 (UniProt P05546) peptides decreased in 22q11.2DS vs TD: logFC = -0.296 (adj. P = 0.00128), logFC = -0.244 (adj. P = 0.02712), and logFC = -0.128 (adj. P = 0.04036), plus a 4th peptide at logFC = -0.330 (adj. P = 0.05055). n = 16 22q11.2DS vs n = 14 TD.",
-  "pending_id": "ef4ae7c2"
+  "notes": "Table 2 reports 3 FDR-significant SERPIND1/HEP2 (UniProt P05546) peptides decreased in 22q11.2DS vs TD: logFC = -0.296 (adj. P = 0.00128), logFC = -0.244 (adj. P = 0.02712), and logFC = -0.128 (adj. P = 0.04036), plus a 4th peptide at logFC = -0.330 (adj. P = 0.05055). n = 16 22q11.2DS vs n = 14 TD. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (NCBIGene:3053, UniProtKB:P05546, MONDO:0018923, UBERON:0001969, NCBITaxon:9606); RTX-KG2 TRAPI unavailable (HTTP 404).",
+  "pending_id": "ef4ae7c2",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0001969"
 }
