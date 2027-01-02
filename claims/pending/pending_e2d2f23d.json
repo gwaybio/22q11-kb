@@ -12,20 +12,48 @@
   "source_year": 2010,
   "source_date": "2010-11-24",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Fig. 4a-d; 17-67 boutons per slice, 7 slices per genotype.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0005445",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007269",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Fig. 4a-d; 17-67 boutons per slice, 7 slices per genotype. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and OLS/accepted-claim registry; RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal neurotransmitter secretion",
+    "object_id": "MP:0005445",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
-  "source_quote": "We found that the average rate of FM 1-43 destaining, which was measured as the reciprocal value of FM 1-43 destaining half-times (1/t1/2), was faster for boutons from Df(16)1/+ mice (0.0562 ± 0.0022 s−1) than for boutons of WT mice (0.0481 ± 0.0019 s−1; n = 7 slices for both genotypes, 17–67 boutons per slice; p = 0.019) (Fig. 4c,d).",
+  "source_quote": "We found that the average rate of FM 1-43 destaining, which was measured as the reciprocal value of FM 1-43 destaining half-times (1/t1/2), was faster for boutons from Df(16)1/+ mice (0.0562 \u00b1 0.0022 s\u22121) than for boutons of WT mice (0.0481 \u00b1 0.0019 s\u22121; n = 7 slices for both genotypes, 17\u201367 boutons per slice; p = 0.019) (Fig. 4c,d).",
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +62,8 @@
   "tissue": "hippocampus, CA1 stratum radiatum",
   "cell_type": "CA3 pyramidal neuron presynaptic bouton",
   "genotype": "Df(16)1/+ (C57BL/6 background, 16-20 weeks)",
-  "assay": "two-photon FM 1-43 dye-unloading assay"
+  "assay": "two-photon FM 1-43 dye-unloading assay",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0014554",
+  "cell_type_id": "CL:0020068"
 }

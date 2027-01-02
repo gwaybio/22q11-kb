@@ -12,20 +12,48 @@
   "source_year": 2010,
   "source_date": "2010-11-24",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Fig. 3a and Supplemental Fig. S4a.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002919",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:1990926",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Fig. 3a and Supplemental Fig. S4a. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and OLS/accepted-claim registry; RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "enhanced paired-pulse facilitation",
+    "object_id": "MP:0002919",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
-  "source_quote": "We found that PPF in slices from mature Df(16)1/+ mice was greater than that of WT littermates (p < 0.01; 23–29 slices/six to eight mice) (Fig. 3a). In contrast, PPF in slices from young Df1(16)/+ mice was not elevated compared with that in slices from WT littermates (p > 0.05; 18–19 slices/five to six mice) (supplemental Fig. S4a, available at www.jneurosci.org as supplemental material).",
+  "source_quote": "We found that PPF in slices from mature Df(16)1/+ mice was greater than that of WT littermates (p < 0.01; 23\u201329 slices/six to eight mice) (Fig. 3a). In contrast, PPF in slices from young Df1(16)/+ mice was not elevated compared with that in slices from WT littermates (p > 0.05; 18\u201319 slices/five to six mice) (supplemental Fig. S4a, available at www.jneurosci.org as supplemental material).",
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +62,9 @@
   "tissue": "hippocampus, CA1 stratum radiatum",
   "cell_type": "CA3-CA1 pyramidal neuron",
   "genotype": "Df(16)1/+ (C57BL/6 background)",
-  "assay": "extracellular field EPSP paired-pulse facilitation recording"
+  "assay": "extracellular field EPSP paired-pulse facilitation recording",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0014554",
+  "cell_type_id": "CL:0000598",
+  "assay_id": "OBI:0000454"
 }

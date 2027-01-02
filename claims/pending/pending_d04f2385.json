@@ -12,20 +12,48 @@
   "source_year": 2010,
   "source_date": "2010-11-24",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Fig. 3b-e and Supplemental Fig. S4b-c.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002206",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:1990926",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Fig. 3b-e and Supplemental Fig. S4b-c. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and OLS/accepted-claim registry; RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal CNS synaptic transmission",
+    "object_id": "MP:0002206",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
-  "source_quote": "Thus, synaptic facilitation was significantly increased in mature Df(16)1/+ mice compared with WT littermates if induced by a 50 Hz stimulation train (p < 0.05; 10–17 neurons) (Fig. 3b,c) or a 100 Hz (p < 0.05; 9–17 neurons) stimulation train (Fig. 3d,e). In contrast, no enhancement of synaptic facilitation was observed in younger Df(16)1/+ mice (p > 0.05; six to eight neurons) (supplemental Fig. S4b,c, available at www.jneurosci.org as supplemental material).",
+  "source_quote": "Thus, synaptic facilitation was significantly increased in mature Df(16)1/+ mice compared with WT littermates if induced by a 50 Hz stimulation train (p < 0.05; 10\u201317 neurons) (Fig. 3b,c) or a 100 Hz (p < 0.05; 9\u201317 neurons) stimulation train (Fig. 3d,e). In contrast, no enhancement of synaptic facilitation was observed in younger Df(16)1/+ mice (p > 0.05; six to eight neurons) (supplemental Fig. S4b,c, available at www.jneurosci.org as supplemental material).",
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +62,9 @@
   "tissue": "hippocampus, CA1",
   "cell_type": "CA1 pyramidal neuron",
   "genotype": "Df(16)1/+ (C57BL/6 background)",
-  "assay": "whole-cell patch-clamp short-term plasticity recording"
+  "assay": "whole-cell patch-clamp short-term plasticity recording",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0003881",
+  "cell_type_id": "CL:0020072",
+  "assay_id": "OBI:0002178"
 }
