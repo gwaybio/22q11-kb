@@ -8,7 +8,18 @@
   "source_date": "2008-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012740",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +30,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -32,7 +48,7 @@
   "tissue_id": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0001393",
   "variant": null,
   "pending_id": "a1e8ebc4",
   "claim_text": "In five unrelated patients with 22q11.2 distal deletions analyzed by high-resolution oligonucleotide microarray, breakpoint junctions consistently mapped to the proximal portion of LCR22-4, LCR22-5, and LCR22-6.",
@@ -43,5 +59,5 @@
   "genotype": "22q11.2 distal deletion (LCR22-4 to LCR22-5 or LCR22-4 to LCR22-6)",
   "assay": "high-density oligonucleotide array-based CGH (Agilent 244K Whole Human Genome Oligo Microarray Kit)",
   "source_quote": "In all of the cases that were analyzed with a high-resolution oligonucleotide microarray, breakpoint analyses revealed similar junctions. This breakpoint is located in the proximal part of the three relevant LCR22s: LCR22-4, LCR22-5, and LCR22-6 ( Figure 4 ).",
-  "notes": "The authors note that this proximal portion of LCR22-4, LCR22-5, and LCR22-6 contains the BCRL module in all three LCRs, supporting NAHR mediated by the BCRL module."
+  "notes": "The authors note that this proximal portion of LCR22-4, LCR22-5, and LCR22-6 contains the BCRL module in all three LCRs, supporting NAHR mediated by the BCRL module. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer (khepri batch-ground), and JAX HPO API; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0012740 (chromosome 22q11.2 deletion syndrome, distal), HP:0031411 (Abnormal chromosome morphology), NCBITaxon:9606 (Homo sapiens), OBI:0001393 (comparative genomic hybridization by array). Claim-only (semantic_triple: null per DESIGN.md A7): physical breakpoint junction localization within LCR22-4/5/6."
 }

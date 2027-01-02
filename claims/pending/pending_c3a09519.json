@@ -8,7 +8,18 @@
   "source_date": "2008-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012740",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +30,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -32,7 +48,7 @@
   "tissue_id": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0003094",
   "variant": null,
   "pending_id": "c3a09519",
   "claim_text": "Parental FISH analysis of 11 available parents of six unrelated patients with 22q11.2 distal deletions (LCR22-4 to LCR22-5 or LCR22-4 to LCR22-6) revealed no parental deletion, indicating de novo origin in at least five of the six cases.",
@@ -43,5 +59,5 @@
   "genotype": "22q11.2 distal deletion (LCR22-4 to LCR22-5 or LCR22-4 to LCR22-6)",
   "assay": "fluorescence in situ hybridization (FISH) with BAC clone RP11-36N5 or RP11-296H20",
   "source_quote": "Furthermore, FISH analysis using the same probes on the parental samples from each of the eleven available parents showed no evidence of a deletion ( Figure 2 ), indicating a de novo deletion in at least five cases and potentially in the sixth.",
-  "notes": "Paternal sample was unavailable for patient 4; both parents were tested and normal for patients 1, 2, 3, 5, and 6."
+  "notes": "Paternal sample was unavailable for patient 4; both parents were tested and normal for patients 1, 2, 3, 5, and 6. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer (khepri batch-ground), and JAX HPO API; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0012740 (chromosome 22q11.2 deletion syndrome, distal), HP:0031411 (Abnormal chromosome morphology), NCBITaxon:9606 (Homo sapiens), OBI:0003094 (fluorescence in situ hybridization). Claim-only (semantic_triple: null per DESIGN.md A7): parental inheritance / de novo origin observation."
 }

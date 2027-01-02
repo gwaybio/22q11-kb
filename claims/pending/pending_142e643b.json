@@ -8,22 +8,45 @@
   "source_date": "2008-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012740",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001622",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "chromosome 22q11.2 deletion syndrome, distal",
+    "subject_id": "MONDO:0012740",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Premature birth",
+    "object_id": "HP:0001622",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +66,5 @@
   "genotype": "22q11.2 distal deletion (LCR22-4 to LCR22-5 or LCR22-4 to LCR22-6)",
   "assay": "clinical assessment",
   "source_quote": "Although prematurity is not a common feature of chromosomal aberration, and has not been described as part of DGS/VCFS, at least four of our six patients were born prematurely (between 32 and 36 weeks of gestation), the fifth was born during or after the 37 th week of gestation, and the sixth was born during the 38 th week of gestation.",
-  "notes": "Table 1 reports gestational ages of 32, 33, 38, 36, 35, and 37 weeks (mean 35.2 weeks) across the six patients."
+  "notes": "Table 1 reports gestational ages of 32, 33, 38, 36, 35, and 37 weeks (mean 35.2 weeks) across the six patients. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer (khepri batch-ground), and JAX HPO API; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0012740 (chromosome 22q11.2 deletion syndrome, distal), HP:0001622 (Premature birth), NCBITaxon:9606 (Homo sapiens)."
 }

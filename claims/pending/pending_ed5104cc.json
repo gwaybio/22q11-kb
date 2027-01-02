@@ -8,22 +8,55 @@
   "source_date": "2008-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012740",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001510",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001511",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0008897",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "chromosome 22q11.2 deletion syndrome, distal",
+    "subject_id": "MONDO:0012740",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Growth delay",
+    "object_id": "HP:0001510",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +76,5 @@
   "genotype": "22q11.2 distal deletion (LCR22-4 to LCR22-5 or LCR22-4 to LCR22-6)",
   "assay": "clinical anthropometric assessment",
   "source_quote": "Birth weight of four patients was below the 5 th percentile for gestational age, and the birth weight of the other two was in the 5 th –10 th percentile range. 26 Five of the patients had postnatal growth restriction as well.",
-  "notes": "Patient 1 (who also had a 47,XYY karyotype) had postnatal growth delay up to age 6 years before mid-childhood growth acceleration and obesity at age 11; patient 3 had celiac disease but had growth delay prior to gluten exposure and no catch-up growth on a gluten-free diet."
+  "notes": "Patient 1 (who also had a 47,XYY karyotype) had postnatal growth delay up to age 6 years before mid-childhood growth acceleration and obesity at age 11; patient 3 had celiac disease but had growth delay prior to gluten exposure and no catch-up growth on a gluten-free diet. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer (khepri batch-ground), and JAX HPO API; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0012740 (chromosome 22q11.2 deletion syndrome, distal), HP:0001510 (Growth delay), HP:0001511 (Fetal growth restriction), HP:0008897 (Postnatal growth retardation), NCBITaxon:9606 (Homo sapiens)."
 }

@@ -8,7 +8,23 @@
   "source_date": "2008-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012740",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +35,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -32,7 +53,7 @@
   "tissue_id": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0001393",
   "variant": null,
   "pending_id": "f4910984",
   "claim_text": "In a clinical cohort of over 8,000 individuals referred for targeted BAC array-based CGH for suspected chromosomal aberrations, 60 patients had 22q11.2 rearrangements, of whom 10% (6/60) carried deletions distal to the common DGS/VCFS ~3 Mb region, compared to 55% (33/60) with the ~3 Mb deletion.",
@@ -43,5 +64,5 @@
   "genotype": "22q11.2 rearrangement (distal deletion vs common ~3 Mb, ~1.5 Mb, or ~4 Mb deletion)",
   "assay": "targeted BAC array-based comparative genomic hybridization (CGH)",
   "source_quote": "Sixty patients were identified with rearrangement in the 22q11.2 region. Thirty-three patients (55%) had a ∼3 Mb deletion, one had a ∼1.5 Mb deletion, one had a ∼4 Mb deletion, and six (10%) had deletions distal to the DGS/VCFS common region.",
-  "notes": "Retrospective clinical array-CGH cohort of >8,000 individuals referred for suspected chromosomal aberrations at Baylor College of Medicine. Ten additional patients (17%) had a ~3 Mb duplication and 9 (15%) had atypical duplications."
+  "notes": "Retrospective clinical array-CGH cohort of >8,000 individuals referred for suspected chromosomal aberrations at Baylor College of Medicine. Ten additional patients (17%) had a ~3 Mb duplication and 9 (15%) had atypical duplications. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer (khepri batch-ground), and JAX HPO API; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0012740 (chromosome 22q11.2 deletion syndrome, distal), MONDO:0018923 (22q11.2 deletion syndrome), HP:0031411 (Abnormal chromosome morphology), NCBITaxon:9606 (Homo sapiens), OBI:0001393 (comparative genomic hybridization by array). Claim-only (semantic_triple: null per DESIGN.md A7): clinical cohort rearrangement frequency distribution."
 }
