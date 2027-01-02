@@ -13,8 +13,19 @@
   "source_date": "2010-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "SSRS data available for n = 58 children with 22q11.2DS (and n = 37 controls). Lower Hollingshead score indicates higher SES; age-partialed Pearson r = -0.37 (p < 0.01, Table 3).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012760",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "SSRS data available for n = 58 children with 22q11.2DS (and n = 37 controls). Lower Hollingshead score indicates higher SES; age-partialed Pearson r = -0.37 (p < 0.01, Table 3). Grounded 2027-01-01 via SRI Name Resolver and SRI Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7: measured social skills outcome (SSRS) associated with parental socioeconomic status. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0012760 (Reduced social responsiveness), NCBITaxon:9606 (Homo sapiens).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -28,12 +39,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
