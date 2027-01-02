@@ -1241,3 +1241,4 @@
 | Nicotera 2021 | 34679357 | 4 | 2027-01-02 | c4216e19, c0fe2647, 84c58849, 856d77b7 |
 | Chandramohan 2021 | 34597781 | 6 | 2027-01-02 | pending_1685cd99, pending_18274b40, pending_2dab7126, pending_f6042a7d, pending_1e5d9b91, pending_b6d220b6 |
 | Favicchia 2021 | 34552467 | 10 | 2027-01-02 | 77727a23, f2c6f4d9, c9ece225, f70dd2ec, f1a9bea2, dcbde997, 4ea1e373, 9e659ba9, 47b3b2d9, 0255e740 |
+| Verbesselt 2022 | 34491614 | 12 | 2027-01-02 | 8629f4fd, b13cbcf4, 6001102c, 6616c8fd, 350dad40, cb2e533c, e35609c0, 5948477c, 66c3870c, d8b2056e, e28f16ad, 7664563a |
