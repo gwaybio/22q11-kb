@@ -13,12 +13,60 @@
   "source_date": "2025-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Single case report (n=1). Patient was concurrently started on lorazepam (Ativan) for catatonia and had comorbid HIV, syphilis, and pulmonary hypertension.",
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:7735",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012332",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001649",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000822",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005109",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100754",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Single case report (n=1). Patient was concurrently started on lorazepam (Ativan) for catatonia and had comorbid HIV, syphilis, and pulmonary hypertension. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/ChEBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: CHEBI:7735 (Olanzapine), HP:0012332 (Abnormal autonomic nervous system physiology), HP:0001649 (Tachycardia), HP:0000822 (Hypertension), MONDO:0008564 (DiGeorge syndrome), MONDO:0005109 (HIV infectious disease), HP:0100754 (Mania), HP:0000709 (Psychosis), NCBITaxon:9606 (Homo sapiens).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Olanzapine",
+    "subject_id": "CHEBI:7735",
+    "predicate": "HAS_ADVERSE_EVENT",
+    "object": "Abnormal autonomic nervous system physiology",
+    "object_id": "HP:0012332",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "When psychiatry was first consulted, the patient was started on Ativan for catatonia and Zyprexa for mood instability and psychosis. However, Zyprexa was later discontinued due to signs of autonomic instability, such as tachycardia and hypertension.",
   "curation_history": [
@@ -26,12 +74,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
