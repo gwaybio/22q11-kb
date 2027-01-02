@@ -11,7 +11,23 @@
   "source_date": "2025-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002025",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031469",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,14 +38,20 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "24d46857",
   "claim_text": "In individuals with 22q11.2 deletion syndrome (N=32), overall psychopathology severity measured by the PANSS total score is negatively correlated with self-esteem on the Self-Esteem Rating Scale (Spearman's rho=-0.391, p=0.036).",
   "source_quote": "PANSS‐T negatively correlated with SLoF‐T scores (ρ = −0.698; p < 0.001), with SLoF‐sf (ρ = −0.643; p < 0.001) and with SERS (ρ = −0.391; p = 0.036).",
   "assay": "Positive And Negative Syndrome Scale (PANSS); Self-Esteem Rating Scale (SERS)",
-  "notes": "Spearman's rank correlation across pooled FISH-confirmed 22q11.2DS sample (DEL n=22, DEL-SCZ n=10; cross-sectional, unadjusted for covariates). Authors note PANSS also captures depressive symptoms. Evidence strength 2 (preliminary, small single-center cohort)."
+  "notes": "Spearman's rank correlation across pooled FISH-confirmed 22q11.2DS sample (DEL n=22, DEL-SCZ n=10; cross-sectional, unadjusted for covariates). Authors note PANSS also captures depressive symptoms. Evidence strength 2 (preliminary, small single-center cohort). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0002025 (psychiatric disorder), HP:0031469 (Low self-esteem); context NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null) per DESIGN.md A7 (within-cohort Spearman correlation between psychometric scales); RTX-KG2 triple check N/A."
 }
