@@ -13,8 +13,26 @@
   "source_tier": "primary",
   "status": "pending",
   "source_quote": "The results of the newborn immunologic studies in the chromosome 22q11.2 deletion group were significantly different from those of a group of newborns with cardiac disease due to other causes. Peripheral blood T-cell numbers were decreased in the chromosome 22q11.2 deletion group, although T-cell function was largely preserved.",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005403",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Decreased total T cell count",
+    "object_id": "HP:0005403",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "supporting_dois": [],
   "confidence_score": null,
@@ -24,12 +42,20 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "T cell",
+  "cell_type_id": "CL:0000084",
   "tissue": "peripheral blood",
-  "notes": "Full text unavailable, extracted from abstract (PMC95796 XML download is restricted by publisher, Europe PMC fullTextXML returned HTTP 502, and PMC HTML is gated by reCAPTCHA). Evidence strength capped at 3 per abstract-only rule. Prospective cohort of 19 patients studied between 1994 and 1997 compared against newborns with cardiac disease due to other causes."
+  "tissue_id": "UBERON:0000178",
+  "notes": "Full text unavailable, extracted from abstract (PMC95796 XML download is restricted by publisher, Europe PMC fullTextXML returned HTTP 502, and PMC HTML is gated by reCAPTCHA). Evidence strength capped at 3 per abstract-only rule. Prospective cohort of 19 patients studied between 1994 and 1997 compared against newborns with cardiac disease due to other causes. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (MONDO:0018923 22q11.2 deletion syndrome, HP:0005403 Decreased total T cell count, NCBITaxon:9606 Homo sapiens, CL:0000084 T cell, UBERON:0000178 blood). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
