@@ -11,7 +11,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:30860",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +31,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,6 +47,7 @@
   "knowledge_level": "observation",
   "genotype": "Tbx1+/-",
   "assay": "liquid chromatography-tandem mass spectrometry (LC-MS/MS) targeted metabolomics",
-  "source_quote": "Interestingly, we did not observe any significant variations in MMA concentration in non-CNS tissues of adult male and female Tbx1+/− mice (Fig S2), indicating that this phenotype is brain-specific. Moreover, MMA was undetectable in the brain of preterm WT and Tbx1+/− embryos (n = 5 for genotype).",
-  "notes": "Non-CNS tissues profiled in Fig S2 were heart, skeletal muscle, and liver from adult male and female Tbx1+/- (n = 4) and WT (n = 4) mice; embryonic brains were preterm WT and Tbx1+/- (n = 5 per genotype)."
+  "source_quote": "Interestingly, we did not observe any significant variations in MMA concentration in non-CNS tissues of adult male and female Tbx1+/\u2212 mice (Fig S2), indicating that this phenotype is brain-specific. Moreover, MMA was undetectable in the brain of preterm WT and Tbx1+/\u2212 embryos (n = 5 for genotype).",
+  "notes": "Non-CNS tissues profiled in Fig S2 were heart, skeletal muscle, and liver from adult male and female Tbx1+/- (n = 4) and WT (n = 4) mice; embryonic brains were preterm WT and Tbx1+/- (n = 5 per genotype). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090 for mouse genes); RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404 (not queried). Claim-only (tissue-specificity and developmental-stage observation with null findings in non-CNS tissues and embryos).",
+  "organism_id": "NCBITaxon:10090"
 }

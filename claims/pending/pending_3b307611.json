@@ -11,7 +11,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:213435",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:71149",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:50530",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +41,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,6 +58,9 @@
   "tissue": "brain",
   "genotype": "Tbx1+/-",
   "assay": "RNA QuanTiseq whole-genome transcriptomics",
-  "source_quote": "The results showed that there were very few differentially expressed genes (DEGs) in Tbx1+/− versus WT brains (n = 3 out of 15,392 expressed genes, Mylk3, 4933413G19Rik, and Mfap5) (Fig S4D and Table S2).",
-  "notes": "Contralateral brain hemispheres from Group 3 PBS-treated 8-week-old male mice; edgeR glmLRT with FDR < 0.05. Authors note adult brain Tbx1 expression is restricted to ~1.5% of brain cells (endothelial cells)."
+  "source_quote": "The results showed that there were very few differentially expressed genes (DEGs) in Tbx1+/\u2212 versus WT brains (n = 3 out of 15,392 expressed genes, Mylk3, 4933413G19Rik, and Mfap5) (Fig S4D and Table S2).",
+  "notes": "Contralateral brain hemispheres from Group 3 PBS-treated 8-week-old male mice; edgeR glmLRT with FDR < 0.05. Authors note adult brain Tbx1 expression is restricted to ~1.5% of brain cells (endothelial cells). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090 for mouse genes); RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404 (not queried). 4933413G19Rik resolves to NCBIGene:71149 (Tex52). Claim-only (global transcriptomic observation).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000955",
+  "assay_id": "OBI:0001271"
 }

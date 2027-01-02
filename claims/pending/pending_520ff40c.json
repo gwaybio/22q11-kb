@@ -11,7 +11,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17439",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006631",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007411",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +41,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,6 +58,9 @@
   "tissue": "brain",
   "genotype": "Tbx1+/-",
   "assay": "RNA QuanTiseq whole-genome transcriptomics and DAVID functional annotation",
-  "source_quote": "For Group 2 DEGs (WT-unique genes), the analysis did not identify any specific pathways. Conversely, for Group 3 DEGs (Tbx1+/−-unique genes), we identified pathways involved in the fatty acid metabolism (mainly down-regulated genes) and axon guidance process (up-regulated genes) (Fig 5B).",
-  "notes": "RNA QuanTiseq on Group 3 male contralateral brain hemispheres: 1,639 DEGs in Tbx1+/- (+vB12 vs +PBS) and 1,831 DEGs in WT (+vB12 vs +PBS), with 816 common (Group 1, enriched for Parkinson's/Huntington's/oxidative phosphorylation), 1,015 WT-unique (Group 2), and 823 Tbx1+/--unique (Group 3)."
+  "source_quote": "For Group 2 DEGs (WT-unique genes), the analysis did not identify any specific pathways. Conversely, for Group 3 DEGs (Tbx1+/\u2212-unique genes), we identified pathways involved in the fatty acid metabolism (mainly down-regulated genes) and axon guidance process (up-regulated genes) (Fig 5B).",
+  "notes": "RNA QuanTiseq on Group 3 male contralateral brain hemispheres: 1,639 DEGs in Tbx1+/- (+vB12 vs +PBS) and 1,831 DEGs in WT (+vB12 vs +PBS), with 816 common (Group 1, enriched for Parkinson's/Huntington's/oxidative phosphorylation), 1,015 WT-unique (Group 2), and 823 Tbx1+/--unique (Group 3). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090 for mouse genes); RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404 (not queried). Claim-only (transcriptomic pathway enrichment with opposite-direction pathways).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000955",
+  "assay_id": "OBI:0001271"
 }

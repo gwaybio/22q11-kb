@@ -11,7 +11,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3623881",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17387",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:73067",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:85095",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:73074",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +46,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +64,8 @@
   "genotype": "Df1/+",
   "assay": "liquid chromatography-tandem mass spectrometry (LC-MS/MS) targeted metabolomics",
   "source_quote": "In addition, C16 (hexadecanoylcarnitine), C16:1OH (3-hydroxyhexadecenoylcarnitine), C12:1 (dodecenoylcarnitine), C5 (valerylcarnitine), C5OH (3-hydroxyisovalerylcarnitine/3-hydroxy-2-methylbutyrylcarnitine), C18 (octadecanoylcarnitine), and C10:1 (decenoylcarnitine) were increased in the Df1/+ brain; conversely, C6DC (methylglutarylcarnitine) was reduced (Fig S1B and Table S1).",
-  "notes": "Group 2 male Df1/+ vs WT mice (n = 6 per genotype); whole-brain targeted LC-MS/MS."
+  "notes": "Group 2 male Df1/+ vs WT mice (n = 6 per genotype); whole-brain targeted LC-MS/MS. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090 for mouse genes); RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404 (not queried). Claim-only (multi-metabolite acylcarnitine profile in Df1/+ brain).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000955",
+  "genotype_id": "MGI:3623881"
 }

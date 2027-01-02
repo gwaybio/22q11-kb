@@ -9,9 +9,32 @@
   "source_date": "2025-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "cyanocobalamin",
+    "subject_id": "CHEBI:17439",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "decreased prepulse inhibition",
+    "object_id": "MP:0009142",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17439",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009142",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,6 +59,7 @@
   "knowledge_level": "statistical_association",
   "genotype": "Tbx1+/-",
   "assay": "prepulse inhibition of acoustic startle response",
-  "source_quote": "Results showed that PBS-treated Tbx1+/− mice had impaired PPI, as expected (Figs 6B and S6), whereas in vB12-treated Tbx1+/− mice, the PPI response was indistinguishable from that of controls (Figs 6B and S7). No difference in PPI response was found in WT mice treated with vB12 compared with PBS-treated WT mice.",
-  "notes": "Two-way repeated-measures ANOVA: genotype F1,56 = 14.832, P = 0.0003; treatment F1,56 = 4.386, P = 0.0408; genotype x treatment trend F1,56 = 3.466, P = 0.0679; prepulse F2,112 = 186.922, P < 0.0001. Also reinforces Paylor et al. (2006) C8265 for baseline PPI impairment in Tbx1+/- mice."
+  "source_quote": "Results showed that PBS-treated Tbx1+/\u2212 mice had impaired PPI, as expected (Figs 6B and S6), whereas in vB12-treated Tbx1+/\u2212 mice, the PPI response was indistinguishable from that of controls (Figs 6B and S7). No difference in PPI response was found in WT mice treated with vB12 compared with PBS-treated WT mice.",
+  "notes": "Two-way repeated-measures ANOVA: genotype F1,56 = 14.832, P = 0.0003; treatment F1,56 = 4.386, P = 0.0408; genotype x treatment trend F1,56 = 3.466, P = 0.0679; prepulse F2,112 = 186.922, P < 0.0001. Also reinforces Paylor et al. (2006) C8265 for baseline PPI impairment in Tbx1+/- mice. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090 for mouse genes); RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404 (not queried).",
+  "organism_id": "NCBITaxon:10090"
 }

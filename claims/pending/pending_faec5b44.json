@@ -11,7 +11,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3623881",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:30860",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +41,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +59,8 @@
   "genotype": "Df1/+",
   "assay": "liquid chromatography-tandem mass spectrometry (LC-MS/MS) targeted metabolomics",
   "source_quote": "We analysed the whole brain tissue isolated from Df1/+ and WT (control) male mice (n = 6 per genotype, Table S1, Group 2 in Fig S1C). Results showed that the mean concentration of MMA was threefold higher in Df1/+ brains compared with WT brains (Figs 3 and S1A), Df1/+ (PBS).",
-  "notes": "Group 2 mice (intercross of Tbx1+/- and Df1/+ on C57BL/6N background), PBS-treated males (n = 6 per genotype)."
+  "notes": "Group 2 mice (intercross of Tbx1+/- and Df1/+ on C57BL/6N background), PBS-treated males (n = 6 per genotype). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090 for mouse genes); RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404 (not queried). Claim-only (quantitative metabolite concentration measurement in Df1/+ brain).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000955",
+  "genotype_id": "MGI:3623881"
 }

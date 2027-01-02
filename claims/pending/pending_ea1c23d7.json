@@ -11,7 +11,23 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17439",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3623881",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:30860",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,6 +53,9 @@
   "tissue": "brain",
   "genotype": "Df1/+",
   "assay": "liquid chromatography-tandem mass spectrometry (LC-MS/MS) targeted metabolomics",
-  "source_quote": "The results confirmed that Tbx1+/− and Df1/+ brains have increased concentrations of MMA compared with WT controls (all animals were PBS-treated), and they showed that although vB12 treatment had no impact on MMA in WT animals, it was restored to WT levels in both of these mutants (Fig 3).",
-  "notes": "Group 2 mice treated postnatally with cyanocobalamin (20 mg/kg i.p. twice weekly for 4 weeks from 4 weeks of age) vs PBS; ordinary one-way ANOVA with Holm-Sidak multiple comparisons. Split by genotype from Tbx1+/- claim (pending_33ae53e6)."
+  "source_quote": "The results confirmed that Tbx1+/\u2212 and Df1/+ brains have increased concentrations of MMA compared with WT controls (all animals were PBS-treated), and they showed that although vB12 treatment had no impact on MMA in WT animals, it was restored to WT levels in both of these mutants (Fig 3).",
+  "notes": "Group 2 mice treated postnatally with cyanocobalamin (20 mg/kg i.p. twice weekly for 4 weeks from 4 weeks of age) vs PBS; ordinary one-way ANOVA with Holm-Sidak multiple comparisons. Split by genotype from Tbx1+/- claim (pending_33ae53e6). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090 for mouse genes); RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404 (not queried). Claim-only (biochemical brain MMA concentration restoration in Df1/+; no exact MP/HP phenotype CURIE for brain MMA).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000955",
+  "genotype_id": "MGI:3623881"
 }

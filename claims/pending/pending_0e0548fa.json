@@ -11,7 +11,33 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17439",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17596",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:18237",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:26666",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,18 +46,25 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Mus musculus",
   "pending_id": "0e0548fa",
-  "claim_text": "In 8-week-old male Tbx1+/- mouse brain hemispheres, postnatal vitamin B12 treatment (20 mg/kg twice weekly for 4 weeks) selectively rebalances three baseline metabolic alterations—inosine, glutamate, and short-chain fatty acids (SCFAs)—back to wild-type levels by NMR metabolomics.",
+  "claim_text": "In 8-week-old male Tbx1+/- mouse brain hemispheres, postnatal vitamin B12 treatment (20 mg/kg twice weekly for 4 weeks) selectively rebalances three baseline metabolic alterations\u2014inosine, glutamate, and short-chain fatty acids (SCFAs)\u2014back to wild-type levels by NMR metabolomics.",
   "claim_type": "drug_response",
   "evidence_strength": 3,
   "knowledge_level": "statistical_association",
   "tissue": "brain",
   "genotype": "Tbx1+/-",
   "assay": "1D and 2D NMR metabolomics",
-  "source_quote": "In only three cases did vB12 treatment rebalance a metabolic alteration observed in untreated Tbx1+/− mice, namely, inosine, glutamate, and short-chain fatty acids (SCFAs) (Figs 4C and S3B). The biosynthetic and catabolic pathways of these metabolites are related to mitochondrial activity.",
-  "notes": "Group 3 male mice; four-group OPLS-DA model R2 = 0.93, Q2 = 0.71, CV-ANOVA P = 0.00055. vB12 had only a mild effect in WT mice (6 genotype-independent metabolites: citrate, acetate, aspartate, ethanolamine, formate, fumarate)."
+  "source_quote": "In only three cases did vB12 treatment rebalance a metabolic alteration observed in untreated Tbx1+/\u2212 mice, namely, inosine, glutamate, and short-chain fatty acids (SCFAs) (Figs 4C and S3B). The biosynthetic and catabolic pathways of these metabolites are related to mitochondrial activity.",
+  "notes": "Group 3 male mice; four-group OPLS-DA model R2 = 0.93, Q2 = 0.71, CV-ANOVA P = 0.00055. vB12 had only a mild effect in WT mice (6 genotype-independent metabolites: citrate, acetate, aspartate, ethanolamine, formate, fumarate). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090 for mouse genes); RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404 (not queried). Claim-only (multi-metabolite NMR rebalancing by vitamin B12).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000955"
 }

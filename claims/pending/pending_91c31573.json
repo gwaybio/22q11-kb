@@ -11,7 +11,28 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006541",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006536",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006531",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +41,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,6 +58,8 @@
   "tissue": "brain",
   "genotype": "Tbx1+/-",
   "assay": "1D and 2D NMR metabolomics and MetaboAnalyst pathway analysis",
-  "source_quote": "Using the discriminating metabolites and considering only the pathways with an impact of >40%, we found glutamine and glutamate metabolism (P = 7.65 × 10−4, impact 100%); alanine, aspartate, and glutamate metabolism (P = 1.91 × 10−2, impact 41%); and taurine and hypotaurine metabolism (P = 7.13 × 10−2, impact 42%) to be potentially altered in Tbx1+/− brains.",
-  "notes": "Taurine and hypotaurine metabolism also had impact 42% (P = 7.13e-2, above 0.05). Pathway analysis performed with MetaboAnalyst on NMR-discriminating metabolites from PBS-treated male Tbx1+/- vs WT brain hemispheres."
+  "source_quote": "Using the discriminating metabolites and considering only the pathways with an impact of >40%, we found glutamine and glutamate metabolism (P = 7.65 \u00d7 10\u22124, impact 100%); alanine, aspartate, and glutamate metabolism (P = 1.91 \u00d7 10\u22122, impact 41%); and taurine and hypotaurine metabolism (P = 7.13 \u00d7 10\u22122, impact 42%) to be potentially altered in Tbx1+/\u2212 brains.",
+  "notes": "Taurine and hypotaurine metabolism also had impact 42% (P = 7.13e-2, above 0.05). Pathway analysis performed with MetaboAnalyst on NMR-discriminating metabolites from PBS-treated male Tbx1+/- vs WT brain hemispheres. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (NCBITaxon:10090 for mouse genes); RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404 (not queried). Claim-only (MetaboAnalyst pathway enrichment across multiple metabolic pathways).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000955"
 }
