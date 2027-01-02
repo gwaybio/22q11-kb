@@ -11,7 +11,13 @@
   "source_date": "2021-11-22",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,12 +28,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -37,11 +48,11 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0003717",
   "variant": null,
   "pending_id": "91ef0aab",
   "claim_text": "In a 9-year-old male with 22q11.2 deletion syndrome, six 45-minute sessions of ground-based (non-riding) equine-assisted intervention significantly increased parasympathetic heart rate variability parameters (SDNN, RMSSD, and HF; Cohen's d = 2.795, p = 0.046 each) without appreciably changing heart rate (d = 0.172).",
   "source_quote": "In this participant, as shown in Table 2, there are no appreciable changes in HR after the intervention sessions with horses (HR: d = 0.172). However, a significant and large effect was observed after the horse intervention, evidenced by the increase in several parameters of HRV, which can be related to parasympathetic nervous system activation (SDNN: d = 2.795, p = 0.046; RMSSD: d = 2.795, p = 0.046; HF: d = 2.795, p = 0.046) and by the decrease in stress levels (d = 2.795, p = 0.046).",
   "assay": "photoplethysmography heart rate variability (HRV) analysis (CorSense and Kubios HRV)",
-  "notes": "Single-case pilot study (Participant 1, n=1, 6 sessions, typical de novo 22q11.2 deletion confirmed by FISH and aCGH 400K, comorbid ASD and moderate intellectual disability); paired Wilcoxon test and single-case Cohen's d."
+  "notes": "Single-case pilot study (Participant 1, n=1, 6 sessions, typical de novo 22q11.2 deletion confirmed by FISH and aCGH 400K, comorbid ASD and moderate intellectual disability); paired Wilcoxon test and single-case Cohen's d. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (OBI); RTX-KG2 triple check N/A (claim-only). Claim-only (semantic_triple: null) per DESIGN.md A7 as a measured clinical physiological outcome (HRV parameters SDNN, RMSSD, HF and HR) of a non-drug behavioral intervention (equine-assisted intervention). Entities: MONDO:0018923 (22q11.2 deletion syndrome); Context: NCBITaxon:9606 (Homo sapiens), OBI:0003717 (heart rate variability assay)."
 }

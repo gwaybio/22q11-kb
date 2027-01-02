@@ -11,7 +11,18 @@
   "source_date": "2021-11-22",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001300",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,12 +33,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -37,11 +53,11 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0003717",
   "variant": null,
   "pending_id": "cf55f030",
   "claim_text": "In a 20-year-old male with 22q11.2 deletion syndrome and comorbid Parkinsonism, five 45-minute sessions of active horseback-riding equine-assisted intervention produced a non-significant moderate decrease in parasympathetic heart rate variability indicators (SDNN: d = 1.293, p = 0.225; RMSSD: d = 1.293, p = 0.225; HF: d = 0.931, p = 0.345) and a non-significant slight heart rate increase (d = 0.368, p = 0.686).",
   "source_quote": "This participant showed a slight increase in HR after the intervention, but not significant (d = 0.368, p = 0.686), as shown in Table 3. However, a moderate decrease in HRV main indicators related to parasympathetic nervous system activation was observed (SDNN: d = 1.293, p = 0.225; RMSSD: d = 1.293, p = 0.225; HF: d = 0.931, p = 0.345).",
   "assay": "photoplethysmography heart rate variability (HRV) analysis (CorSense and Kubios HRV)",
-  "notes": "Single-case pilot study (Participant 2, n=1, 5 recorded sessions with active horseback riding; typical de novo 22q11.2 deletion, comorbid Parkinsonism, OCD, depression with psychotic symptoms, mild intellectual disability; authors note possible confounding by physical exercise eustress, Parkinsonism circadian HRV effects, and regular medications)."
+  "notes": "Single-case pilot study (Participant 2, n=1, 5 recorded sessions with active horseback riding; typical de novo 22q11.2 deletion, comorbid Parkinsonism, OCD, depression with psychotic symptoms, mild intellectual disability; authors note possible confounding by physical exercise eustress, Parkinsonism circadian HRV effects, and regular medications). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/OBI); RTX-KG2 triple check N/A (claim-only). Claim-only (semantic_triple: null) per DESIGN.md A7 as a non-significant measured clinical physiological outcome (HRV parameters and HR) of a non-drug behavioral intervention (equine-assisted intervention). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001300 (Parkinsonism; SRI Node Normalizer maps to MONDO:0021095, retained as HP:0001300 Phenotype per project convention); Context: NCBITaxon:9606 (Homo sapiens), OBI:0003717 (heart rate variability assay)."
 }
