@@ -10,7 +10,43 @@
   "source_date": "2022-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0100096",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005044",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025502",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002025",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0021094",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,12 +57,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +84,5 @@
   "claim_text": "Despite baseline COVID-19 risk factors (hypertension, overweight, psychiatric diagnoses, and immunodeficiency) and low vaccination rates, none of the 41 surveyed COVID-19-infected patients with 22q11.2 deletion or duplication syndromes required ICU admission.",
   "claim_type": "clinical_outcome",
   "source_quote": "The results are largely reassuring in that while the baseline health suggests significant risk factors for severe disease (hypertension, overweight, psychiatric diagnoses, and immunodeficiency) and in spite of low vaccination rates, the cohort did well with only 41 infections and only one brief hospitalization among those infected. No patient went to the ICU.",
-  "notes": "Authors note that the 1/41 (2%) hospitalization rate is not higher than the ~6% hospitalization rate reported by CDC for unvaccinated general-population adults aged 18-29 years infected with SARS-CoV-2. Combined 22q11.2del (n = 32) and 22q11.2dup (n = 9) cohort; predominantly pediatric/young adult (median cohort age 13 y)."
+  "notes": "Authors note that the 1/41 (2%) hospitalization rate is not higher than the ~6% hospitalization rate reported by CDC for unvaccinated general-population adults aged 18-29 years infected with SARS-CoV-2. Combined 22q11.2del (n = 32) and 22q11.2dup (n = 9) cohort; predominantly pediatric/young adult (median cohort age 13 y). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HPO/NCBITaxon); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a measured clinical outcome (zero ICU admissions in a combined 22q11.2del/dup COVID-19 cohort). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), MONDO:0100096 (COVID-19), MONDO:0005044 (hypertensive disorder), HP:0025502 (Overweight), MONDO:0002025 (psychiatric disorder), MONDO:0021094 (immunodeficiency disease), NCBITaxon:9606 (Homo sapiens)."
 }
