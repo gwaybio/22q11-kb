@@ -8,28 +8,51 @@
   "source_date": "2022-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031545",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "same_cohort_as_PMID:24610337"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormally low T cell receptor excision circle level",
+    "object_id": "HP:0031545",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -45,5 +68,5 @@
   "assay": "T-cell receptor excision circle (TREC) quantification",
   "claim_text": "At long-term follow-up (median age 15.8 years), individuals with 22q11.2 deletion syndrome and low neonatal TRECs (n = 10) have persistently lower whole-blood TREC levels (477 copies/10^6 cells) than both matched healthy controls (3,195 copies/10^6 cells) and 22q11.2DS individuals with normal neonatal TRECs (1,710 copies/10^6 cells), whereas normal-TREC 22q11.2DS individuals do not differ from controls.",
   "source_quote": "In the 22q11Low individuals, the TRECs were lower (477 copies/106 cells), compared with healthy controls (3,195 copies/106 cells) and the 22q11Normal group (1,710 copies/106 cells). No difference in TRECs was noted between the 22q11Normal group and the healthy controls (Fig. 1a and Supplementary Table S5).",
-  "notes": "Matched long-term follow-up cohort (22q11Low n=10, 22q11Normal n=10, HC n=10; Kruskal-Wallis with Dunn's multiple-comparison correction, P < 0.05). Neonatal TREC median 8.1 copies/uL (range 1.2-16.0) in 22q11Low vs 62.5 copies/uL (range 43.0-96.0) in 22q11Normal."
+  "notes": "Matched long-term follow-up cohort (22q11Low n=10, 22q11Normal n=10, HC n=10; Kruskal-Wallis with Dunn's multiple-comparison correction, P < 0.05). Neonatal TREC median 8.1 copies/uL (range 1.2-16.0) in 22q11Low vs 62.5 copies/uL (range 43.0-96.0) in 22q11Normal. Grounding (2027-01-02): SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/CL/UBERON/OBI); RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }

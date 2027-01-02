@@ -8,28 +8,51 @@
   "source_date": "2022-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002850",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "same_cohort_as_PMID:24610337"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Decreased circulating total IgM",
+    "object_id": "HP:0002850",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001977",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -45,5 +68,5 @@
   "assay": "serum immunoglobulin quantification",
   "claim_text": "Individuals with 22q11.2 deletion syndrome and low neonatal TRECs have significantly lower serum IgM concentrations than matched healthy controls (0.5 vs. 0.8 g/L), whereas serum IgG and IgA concentrations do not differ from controls and no immunoglobulin isotype differs between low-TREC and normal-TREC 22q11.2DS groups.",
   "source_quote": "Immunoglobulin M levels were lower in the 22q11Low group than in healthy controls (0.5 vs. 0.8 g/L), whereas there were no differences of IgG or IgA levels. There were no differences in any of the isotypes between the 22q11Low group and the 22q11Normal group (Fig. 3c).",
-  "notes": "22q11Low (n=10), 22q11Normal (n=10), HC (n=10); Kruskal-Wallis with Dunn's test (P < 0.05). None of the 22q11DS subjects had hypogammaglobulinemia."
+  "notes": "22q11Low (n=10), 22q11Normal (n=10), HC (n=10); Kruskal-Wallis with Dunn's test (P < 0.05). None of the 22q11DS subjects had hypogammaglobulinemia. Grounding (2027-01-02): SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/CL/UBERON/OBI); RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }
