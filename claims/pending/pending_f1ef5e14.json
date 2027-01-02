@@ -13,7 +13,23 @@
   "source_date": "2024-02-27",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,11 +41,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "protein-protein interaction network (BioGRID and HPRD) construction and hypergeometric gene over-representation analysis with Benjamini-Hochberg FDR correction",
-  "notes": "22q11.2 deletion syndrome differentially expressed genes were taken from Lin et al. (2016, PMID:27846841; iPSC-derived neurons from schizophrenia and schizoaffective disorder patients with 22q11.2 deletion) and expanded to their PPI interactome using BioGRID and HPRD; DGN4 (1,803 genes, prenatally expressed and shared between PD and SZ interactomes) was the only DGN enriched in this 22q11 deletion interactome (exact enrichment p-value reported in Supplementary Note S5; study significance threshold BH FDR-adjusted p < 0.05). Erratum PMID:38480791 corrected only Acknowledgements funding and did not affect scientific results."
+  "notes": "22q11.2 deletion syndrome differentially expressed genes were taken from Lin et al. (2016, PMID:27846841; iPSC-derived neurons from schizophrenia and schizoaffective disorder patients with 22q11.2 deletion) and expanded to their PPI interactome using BioGRID and HPRD; DGN4 (1,803 genes, prenatally expressed and shared between PD and SZ interactomes) was the only DGN enriched in this 22q11 deletion interactome (exact enrichment p-value reported in Supplementary Note S5; study significance threshold BH FDR-adjusted p < 0.05). Erratum PMID:38480791 corrected only Acknowledgements funding and did not affect scientific results. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), MONDO:0005180 (Parkinson disease); context: NCBITaxon:9606 (Homo sapiens); composite computational assay left ungrounded (assay_id null); paper-defined gene cluster DGN4 lacks a canonical pathway/gene CURIE. Claim-only (semantic_triple: null per DESIGN.md A7: computational PPI interactome enrichment of a study-defined gene cluster; no edge_constraints.yaml predicate applies; RTX-KG2 triple check N/A)."
 }
