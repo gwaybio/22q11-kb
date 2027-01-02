@@ -13,8 +13,19 @@
   "source_date": "2006-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Computational reanalysis of the ~180-kb human LCR22-2/LCR22-4 BAC sequence alignment from Pavlicek et al. (2005, PMID:16251458) using the 700-bp sliding-window hotspot index (MSVs/(SNPs+PSVs)) with 10,000 random permutations (95th and 99th percentiles, Fig. 8). The remainder of Lindsay et al. (2006) characterizes CMT1A-REPs on chromosome 17p11.2-12 (out of scope for 22q11.2DS). Putative LCR22 NAHR hotspots were not experimentally validated against VCFS/22q11.2DS patient breakpoints in this study (strength 2).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0035825",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Computational reanalysis of the ~180-kb human LCR22-2/LCR22-4 BAC sequence alignment from Pavlicek et al. (2005, PMID:16251458) using the 700-bp sliding-window hotspot index (MSVs/(SNPs+PSVs)) with 10,000 random permutations (95th and 99th percentiles, Fig. 8). The remainder of Lindsay et al. (2006) characterizes CMT1A-REPs on chromosome 17p11.2-12 (out of scope for 22q11.2DS). Putative LCR22 NAHR hotspots were not experimentally validated against VCFS/22q11.2DS patient breakpoints in this study (strength 2). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome; project anchor over narrower MONDO:0008644 velocardiofacial syndrome), GO:0035825 (homologous recombination; closest GO biological process for NAHR), NCBITaxon:9606 (Homo sapiens); LCR22-2 and LCR22-4 segmental duplications lack canonical HGNC/NCBIGene CURIEs and are left ungrounded; custom sliding-window permutation hotspot-index assay lacks an exact OBI term (assay_id left null). Claim-only (semantic_triple: null per DESIGN.md A7): computational prediction of putative NAHR hotspots in LCR22 segmental duplications; no edge_constraints.yaml predicate applies; RTX-KG2 triple check N/A.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -28,12 +39,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "prediction",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
