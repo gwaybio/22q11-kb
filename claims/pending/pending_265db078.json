@@ -8,7 +8,28 @@
   "source_date": "2026-10-08",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000175",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001611",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0009088",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +40,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +69,5 @@
   "evidence_type": "ECO:0000180",
   "assay": "blinded perceptual speech rating (Percentage of Phonemes Correct, PPC)",
   "source_quote": "Articulation, quantified by PPC, also demonstrated an increase, moving from a median of 70.5% (pre‐MRWT, n = 9) to 92% (post‐MRWT, n = 9; W+ = 45, p = 0.004, r = 0.96).",
-  "notes": "Retrospective observational pilot study without a control group (n = 9 children aged 3-9 years with genetically confirmed 22q11.2DS, >=12 months post-palatoplasty, concurrent routine speech therapy). All 9/9 participants showed higher post-MRWT PPC% (Table 1); inter-rater reliability Cohen's kappa ~= 0.89."
+  "notes": "Retrospective observational pilot study without a control group (n = 9 children aged 3-9 years with genetically confirmed 22q11.2DS, >=12 months post-palatoplasty, concurrent routine speech therapy). All 9/9 participants showed higher post-MRWT PPC% (Table 1); inter-rater reliability Cohen's kappa ~= 0.89. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000175 (Cleft palate), HP:0001611 (Hypernasal speech), HP:0009088 (Speech articulation difficulties), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null, DESIGN.md A7): measured clinical speech outcome of a non-drug behavioral intervention (MRWT; TREATS requires Drug). RTX-KG2 helper unavailable in local khepri environment (no module 'literature.rtx_kg2')."
 }
