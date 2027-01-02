@@ -8,11 +8,29 @@
   "source_date": "2007-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:57057",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "TBX20",
+    "subject_id": "NCBIGene:57057",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "congenital heart disease",
+    "object_id": "MONDO:0005453",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +38,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "585e497d",
@@ -30,7 +53,10 @@
   "knowledge_level": "observation",
   "source_quote": "Mutations were present in ∼0.6% (2 of 352) of CHD-affected patients screened, a prevalence similar to that for NKX2-5 mutations. 4 , 5 However, among patients showing a family history of CHD in this study, ∼5% (2 of 39) carried a TBX20 mutation.",
   "organism": "Homo sapiens",
-  "tissue": "leukocyte",
   "assay": "PCR amplification and direct DNA sequencing of TBX20 coding exons",
-  "notes": "Cohort of 352 unrelated CHD probands (175 ASD, 63 VSD, 115 other CHD; 39 with positive family history of CHD; 76% white). Both pathogenic mutations (I152M and Q195X) were found in white probands with ASD and familial CHD."
+  "notes": "Cohort of 352 unrelated CHD probands (175 ASD, 63 VSD, 115 other CHD; 39 with positive family history of CHD; 76% white). Both pathogenic mutations (I152M and Q195X) were found in white probands with ASD and familial CHD. [Grounded 2027-01-01 via SRI Name Resolver / Node Normalizer + OLS4; RTX-KG2 TRAPI unavailable (404).]",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000738",
+  "assay_id": "OBI:0000626",
+  "cell_type": "leukocyte"
 }
