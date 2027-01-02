@@ -13,12 +13,40 @@
   "source_date": "2009-04-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Two UK schizophrenia/schizoaffective cases (sample IDs 19338B6 and 19326F4) carried the same 2,516 kb deletion on chromosome 22 (17,275,227-19,791,017 bp, NCBI Build 36/hg18; 43 RefSeq genes) versus 0 of 2,792 WTCCC controls. Both deletions were detected on Affymetrix GeneChip 500K Mapping Arrays (250K NspI and StyI) and confirmed on Agilent Human Genome CGH 4x44K microarrays. Other loci reported in this study (17p12, 16p13.1, 15q11.2, 1q21.1, 15q13.3, PWS/AS, NRXN1) are out of scope for 22q11.2DS.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005487",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Two UK schizophrenia/schizoaffective cases (sample IDs 19338B6 and 19326F4) carried the same 2,516 kb deletion on chromosome 22 (17,275,227-19,791,017 bp, NCBI Build 36/hg18; 43 RefSeq genes) versus 0 of 2,792 WTCCC controls. Both deletions were detected on Affymetrix GeneChip 500K Mapping Arrays (250K NspI and StyI) and confirmed on Agilent Human Genome CGH 4x44K microarrays. Other loci reported in this study (17p12, 16p13.1, 15q11.2, 1q21.1, 15q13.3, PWS/AS, NRXN1) are out of scope for 22q11.2DS. Grounding (2027-01-01): SRI Name Resolver + Node Normalizer via khepri.core.batch_ground (MONDO:0018923, HP:0100753, MONDO:0005090, MONDO:0005487); context IDs verified via khepri lookup-ids (NCBITaxon:9606, OBI:0001274); RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 module absent).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Schizophrenia",
+    "object_id": "HP:0100753",
+    "result_polarity": "positive"
+  },
   "source_quote": "However, two were observed twice in patients and not in controls, making them nominally significantly associated with schizophrenia (Fisher's exact test, P = 0.02). The first one is the 22q11.2 deletion, which is already known to be associated with schizophrenia (2,3,4,5,16).",
   "bel_notation": null,
   "curation_history": [
@@ -26,12 +54,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -42,6 +75,6 @@
   "genotype_id": null,
   "construct": null,
   "assay": "Affymetrix GeneChip Human Mapping 250K NspI and StyI arrays (500K) with Agilent Human Genome CGH 4x44K validation",
-  "assay_id": null,
+  "assay_id": "OBI:0001274",
   "variant": null
 }
