@@ -13,8 +13,34 @@
   "source_date": "2026-01-09",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Negative finding (Mann-Whitney U test, Supplementary Table 11); contrasts with volumetric alterations reported in Rogdaki et al. 2021 (PMID:33981004, ref 12). Grounder: set result_polarity: negative if grounding to a volumetric alteration predicate.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0045007",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002339",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031982",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002453",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Negative finding (Mann-Whitney U test, Supplementary Table 11); contrasts with volumetric alterations reported in Rogdaki et al. 2021 (PMID:33981004, ref 12). Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer & OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0045007 (Abnormal substantia nigra morphology), HP:0002339 (Abnormal caudate nucleus morphology), HP:0031982 (Abnormal putamen morphology), HP:0002453 (Abnormal globus pallidus morphology), NCBITaxon:9606 (Homo sapiens), OBI:0002985 (magnetic resonance imaging assay); tissue_id left null (multi-region grouping across midbrain SN and basal ganglia). Claim-only (semantic_triple: null) per DESIGN.md A7: null volumetric finding across 4 nuclei; a negative HAS_PHENOTYPE triple on general morphology would over-negate non-volumetric abnormalities.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +52,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -42,6 +73,6 @@
   "genotype_id": null,
   "construct": null,
   "assay": "structural T1-weighted MRI volumetry",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null
 }

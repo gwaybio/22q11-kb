@@ -13,8 +13,19 @@
   "source_date": "2026-01-09",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Combined QSM and R2* interpretation distinguishes paramagnetic iron reduction from diamagnetic (myelin/calcium) changes. Cohort: 32 individuals with 22q11.2DS vs 49 healthy controls; no significant group-by-age difference was observed in the control region (globus pallidus: QSM p=0.16, R2* p=0.21).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011031",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Combined QSM and R2* interpretation distinguishes paramagnetic iron reduction from diamagnetic (myelin/calcium) changes. Cohort: 32 individuals with 22q11.2DS vs 49 healthy controls; no significant group-by-age difference was observed in the control region (globus pallidus: QSM p=0.16, R2* p=0.21). Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer & OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0011031 (Abnormality of iron homeostasis), NCBITaxon:9606 (Homo sapiens), OBI:0002985 (magnetic resonance imaging assay); tissue_id left null (multi-region nigrostriatal grouping across SN, caudate, and putamen). Claim-only (semantic_triple: null) per DESIGN.md A7: age-stratified (>~20 y) regional brain iron reduction across three nuclei; HP:0011031 is systemic/non-specific.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +37,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -42,6 +58,6 @@
   "genotype_id": null,
   "construct": null,
   "assay": "quantitative susceptibility mapping (QSM) and R2* MRI",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null
 }
