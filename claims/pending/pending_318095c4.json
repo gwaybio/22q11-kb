@@ -8,23 +8,56 @@
   "source_date": "2025-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:3766",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005414",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0032388",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Clozapine",
+    "subject_id": "CHEBI:3766",
+    "predicate": "TREATS",
+    "object": "treatment-refractory schizophrenia",
+    "object_id": "MONDO:0005414",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +76,5 @@
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "source_quote": "To our knowledge, this is the first published report documenting the marked effectiveness of clozapine in the treatment of TRS in a patient with comorbid 22q11.2 DS and PNH, without any significant adverse events.",
-  "notes": "Single case report (17-year-old Japanese female). Clozapine was slowly titrated over 24 weeks to 350 mg/day (blood concentration 503 ng/mL); PANSS total score decreased from 160 (Week 0) to 144 (Week 4), 121 (Week 8), 97 (Week 16), and 89 (Week 24), GAF improved from 10 at admission to 55 at discharge (hospital day 252), and clinical remission was maintained for 15 months post-discharge."
+  "notes": "Single case report (17-year-old Japanese female). Clozapine was slowly titrated over 24 weeks to 350 mg/day (blood concentration 503 ng/mL); PANSS total score decreased from 160 (Week 0) to 144 (Week 4), 121 (Week 8), 97 (Week 16), and 89 (Week 24), GAF improved from 10 at admission to 55 at discharge (hospital day 252), and clinical remission was maintained for 15 months post-discharge. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: CHEBI:3766 TREATS MONDO:0005414 (positive). Entities: CHEBI:3766 (Clozapine), MONDO:0005414 (treatment-refractory schizophrenia), MONDO:0018923 (22q11.2 deletion syndrome), HP:0032388 (Periventricular nodular heterotopia); Context: NCBITaxon:9606 (Homo sapiens); assay_id left null (composite PANSS/GAF clinical rating scales)."
 }

@@ -8,7 +8,33 @@
   "source_date": "2025-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:3766",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001250",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005414",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0032388",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +45,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -35,7 +66,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "routine electroencephalography (EEG) and clinical monitoring",
-  "assay_id": null,
+  "assay_id": "OBI:0002186",
   "variant": null,
   "pending_id": "ff0a1535",
   "claim_text": "Clozapine introduced with a slow titration strategy caused no epileptic activity on electroencephalography or clinical monitoring during the post-initiation period in an adolescent patient with 22q11.2 deletion syndrome, treatment-resistant schizophrenia, and periventricular nodular heterotopia.",
@@ -43,5 +74,5 @@
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "source_quote": "As a result, we introduced clozapine with extreme caution, employing a slow titration strategy. No epileptic activity was observed either on EEG or through clinical monitoring during the post‐initiation period.",
-  "notes": "Single case report (17-year-old Japanese female). No prophylactic antiepileptic drugs were administered after clozapine initiation; routine EEG showed no significant abnormalities and no clinical seizures occurred during 24 weeks of slow titration up to 350 mg/day (blood concentration 503 ng/mL) and 15 months of post-discharge outpatient follow-up."
+  "notes": "Single case report (17-year-old Japanese female). No prophylactic antiepileptic drugs were administered after clozapine initiation; routine EEG showed no significant abnormalities and no clinical seizures occurred during 24 weeks of slow titration up to 350 mg/day (blood concentration 503 ng/mL) and 15 months of post-discharge outpatient follow-up. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null): single-patient slow-titration safety observation with absence of epileptic EEG/clinical activity rather than cohort-level adverse-event incidence or refutation. Entities: CHEBI:3766 (Clozapine), HP:0001250 (Seizure), MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005414 (treatment-refractory schizophrenia), HP:0032388 (Periventricular nodular heterotopia); Context: NCBITaxon:9606 (Homo sapiens), OBI:0002186 (electroencephalography assay)."
 }
