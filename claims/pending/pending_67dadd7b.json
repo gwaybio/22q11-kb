@@ -13,12 +13,45 @@
   "source_date": "2023-01-18",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Single case report (n=1, 10-year-old boy with partial DGS and ALPS-like features) refractory to first-line ITP therapies (high-dose dexamethasone and IVIG). Sirolimus was given as monotherapy without additional immunosuppressive agents; platelet recovery persisted without hematologic abnormalities through 1-year follow-up.",
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:9168",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5210419",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002719",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001892",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Single case report (n=1, 10-year-old boy with partial DGS and ALPS-like features) refractory to first-line ITP therapies (high-dose dexamethasone and IVIG). Sirolimus was given as monotherapy without additional immunosuppressive agents; platelet recovery persisted without hematologic abnormalities through 1-year follow-up. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 (HPO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: CHEBI:9168 (Sirolimus) TREATS HP:5210419 (Autoimmune cytopenia), result_polarity: positive. Entities: CHEBI:9168 (Sirolimus), HP:5210419 (Autoimmune cytopenia), MONDO:0018923 (22q11.2 deletion syndrome), HP:0002719 (Recurrent infections), HP:0001892 (Abnormal bleeding); context: NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); composite assay left ungrounded.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "sirolimus",
+    "subject_id": "CHEBI:9168",
+    "predicate": "TREATS",
+    "object": "autoimmune cytopenia",
+    "object_id": "HP:5210419",
+    "result_polarity": "positive"
+  },
   "source_quote": "In light of the clinical ALPS-like manifestations, sirolimus therapy was initiated (1.5 mg/m2, actual blood concentration range: 4.0–5.2 ng/ml) without the addition of other immunosuppressive agents. After 1 month of sirolimus treatment, the whole blood cell counts were gradually restored (Figure 1G), with a decrease in the severity and frequency of infections and bleeding episodes.",
   "bel_notation": null,
   "curation_history": [
@@ -26,18 +59,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
