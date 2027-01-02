@@ -8,11 +8,29 @@
   "source_date": "2023-01-27",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:45783",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "imatinib",
+    "subject_id": "CHEBI:45783",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,20 +38,25 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": "DEL1, DEL2, DEL3 (22q11.2DS hiPSC lines) and WT1, WT2, WT3 (matched healthy control hiPSC lines)",
   "cell_line_id": null,
   "cell_type": "hiPSC-derived human brain microvascular endothelial cell (HBMEC)",
-  "cell_type_id": null,
+  "cell_type_id": "CL:2000044",
   "tissue": "induced blood-brain barrier (iBBB)",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000120",
   "genotype": "22q11.2 deletion (hemizygous microdeletion)",
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0003857",
   "variant": null,
   "pending_id": "a107189b",
   "claim_text": "In 22q11.2DS patient-iPSC-derived iBBBs, baseline endothelial glycocalyx heparan sulfate intensity is reduced to 25–55% of matched healthy control iBBBs; imatinib treatment at 2, 10, or 50 uM for 2 h restores heparan sulfate intensity to control levels, whereas 10 uM imatinib for 1 h does not.",
@@ -43,5 +66,5 @@
   "knowledge_level": "observation",
   "assay": "Confocal immunofluorescence microscopy (anti-heparan sulfate 10E4 epitope)",
   "source_quote": "Without imatinib treatment, the intensity of HS at 22q11.2DS iBBBs is only 25–55% that of WT iBBBs in the three paired iBBBs, indicating the disrupted glycocalyx in the deletion iBBB. Consistent with the effect on permeability to Dex-70k, treatment with imatinib at 2, 10, and 50 µM for 2 h can recover the glycocalyx at the deletion iBBB to the level of the WT iBBB, but 10 µM for 1 h cannot.",
-  "notes": "n = 3 samples per case from 3 independent differentiations (3 fields per sample) across three DEL/WT hiPSC pairs."
+  "notes": "n = 3 samples per case from 3 independent differentiations (3 fields per sample) across three DEL/WT hiPSC pairs. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, NCBITaxon:9606) and EBI OLS4 (CL/UBERON/OBI/CHEBI); RTX-KG2 TRAPI check unavailable locally (literature.rtx_kg2 absent). Triple: CHEBI:45783 (Imatinib) BENEFICIAL_IN_MODELS_OF MONDO:0018923 (22q11.2 deletion syndrome), positive; endogenous glycocalyx heparan sulfate (CHEBI:28815) noted here rather than labeled as Drug; context NCBITaxon:9606, CL:2000044, UBERON:0000120, OBI:0003857."
 }

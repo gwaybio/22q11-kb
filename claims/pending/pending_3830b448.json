@@ -8,7 +8,13 @@
   "source_date": "2023-01-27",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,16 +26,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": "DEL1, DEL2, DEL3 (22q11.2DS hiPSC lines) and WT1, WT2, WT3 (matched healthy control hiPSC lines)",
   "cell_line_id": null,
   "cell_type": "hiPSC-derived human brain microvascular endothelial cell (HBMEC)",
-  "cell_type_id": null,
+  "cell_type_id": "CL:2000044",
   "tissue": "induced blood-brain barrier (iBBB)",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000120",
   "genotype": "22q11.2 deletion (hemizygous microdeletion)",
   "genotype_id": null,
   "construct": null,
@@ -43,5 +54,5 @@
   "knowledge_level": "observation",
   "assay": "Trans-endothelial electrical resistance (TEER) seeding-density titration (Figures S1 and S2)",
   "source_quote": "However, for the DEL iBBB, the much higher seeding density of 1 million/cm2 did not generate the higher TEER for the DEL iBBB after culturing for 1 and 2 days, compared to our seeding density, 50 k or 0.05 million/cm2. Furthermore, many cells were dead in the DEL iBBB after culturing for 3 days at 1 million/cm2 seeding density.",
-  "notes": "In contrast to WT iBBBs (which reached ~630 Ohm cm2 at day 1 and ~4300 Ohm cm2 at day 2 at 1 million/cm2), DEL iBBBs required the lower seeding density of 50 k/cm2 to form stable TEER over 6-7 days."
+  "notes": "In contrast to WT iBBBs (which reached ~630 Ohm cm2 at day 1 and ~4300 Ohm cm2 at day 2 at 1 million/cm2), DEL iBBBs required the lower seeding density of 50 k/cm2 to form stable TEER over 6-7 days. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, NCBITaxon:9606) and EBI OLS4 (CL/UBERON): MONDO:0018923 (22q11.2 deletion syndrome); context NCBITaxon:9606, CL:2000044, UBERON:0000120; patient hiPSC lines and TEER assay lack Cellosaurus/OBI IDs. Claim-only (semantic_triple: null per DESIGN.md A7: in vitro seeding-density model validation observation; RTX-KG2 check N/A)."
 }

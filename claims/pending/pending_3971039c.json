@@ -8,11 +8,39 @@
   "source_date": "2023-01-27",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:45783",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q07157",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O00501",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "imatinib",
+    "subject_id": "CHEBI:45783",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,20 +48,25 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": "DEL1, DEL2, DEL3 (22q11.2DS hiPSC lines) and WT1, WT2, WT3 (matched healthy control hiPSC lines)",
   "cell_line_id": null,
   "cell_type": "hiPSC-derived human brain microvascular endothelial cell (HBMEC)",
-  "cell_type_id": null,
+  "cell_type_id": "CL:2000044",
   "tissue": "induced blood-brain barrier (iBBB)",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000120",
   "genotype": "22q11.2 deletion (hemizygous microdeletion)",
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0003857",
   "variant": null,
   "pending_id": "3971039c",
   "claim_text": "In 22q11.2DS patient-iPSC-derived iBBBs, baseline junctional intensity of tight junction proteins ZO-1 and claudin-5 is reduced compared to matched healthy control iBBBs, and imatinib treatment (2, 10, or 50 uM for 2 h, or 10 uM for 1 h) restores ZO-1 and claudin-5 intensity to control levels.",
@@ -43,5 +76,5 @@
   "knowledge_level": "observation",
   "assay": "Confocal immunofluorescence microscopy (ZO-1 and claudin-5 intensity profiling)",
   "source_quote": "Without imatinib treatment, the intensity profiles of ZO-1 and CLN-5 at 22q11.2DS iBBBs are lower than those of WT iBBBs in the three paired iBBBs, indicating that those tight junctions are compromised in the deletion iBBB. Consistent with the effect on TEER, treatment with imatinib at 2, 10, and 50 µM imatinib for 2 h and 10 µM for 1 h (data not shown) can rescue the compromised ZO-1 and CLN-5 to the comparable levels of WT iBBB.",
-  "notes": "n = 3 samples per case from 3 independent differentiations; 60-90 cell-cell junctions quantified per condition across three DEL/WT hiPSC pairs."
+  "notes": "n = 3 samples per case from 3 independent differentiations; 60-90 cell-cell junctions quantified per condition across three DEL/WT hiPSC pairs. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, NCBITaxon:9606), UniProtKB, and EBI OLS4 (CL/UBERON/OBI); RTX-KG2 TRAPI check unavailable locally (literature.rtx_kg2 absent). Triple: CHEBI:45783 (Imatinib) BENEFICIAL_IN_MODELS_OF MONDO:0018923 (22q11.2 deletion syndrome), positive; additional entities UniProtKB:Q07157 (ZO-1/TJP1 protein), UniProtKB:O00501 (Claudin-5/CLDN5 protein); context NCBITaxon:9606, CL:2000044, UBERON:0000120, OBI:0003857."
 }

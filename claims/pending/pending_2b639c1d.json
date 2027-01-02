@@ -8,11 +8,29 @@
   "source_date": "2023-01-27",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:45783",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "imatinib",
+    "subject_id": "CHEBI:45783",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,16 +38,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": "DEL1, DEL2, DEL3 (22q11.2DS hiPSC lines) and WT1, WT2, WT3 (matched healthy control hiPSC lines)",
   "cell_line_id": null,
   "cell_type": "hiPSC-derived human brain microvascular endothelial cell (HBMEC)",
-  "cell_type_id": null,
+  "cell_type_id": "CL:2000044",
   "tissue": "induced blood-brain barrier (iBBB)",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000120",
   "genotype": "22q11.2 deletion (hemizygous microdeletion)",
   "genotype_id": null,
   "construct": null,
@@ -43,5 +66,5 @@
   "knowledge_level": "observation",
   "assay": "Trans-endothelial electrical resistance (TEER) measurement (EVOM2 Volt/Ohm Meter)",
   "source_quote": "Interestingly, treatment with 2, 10, and 50 µM of imatinib for 1 h and 2 h can bring back the decreased TEER in the 22q11.2DS iBBB to the level of the WT iBBB. However, we did not see any effects of imatinib on the TEER of WT iBBBs within the tested dose range and duration.",
-  "notes": "n >= 6 samples per case from >= 3 independent differentiations across three DEL/WT hiPSC pairs."
+  "notes": "n >= 6 samples per case from >= 3 independent differentiations across three DEL/WT hiPSC pairs. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, NCBITaxon:9606) and EBI OLS4 (CL/UBERON); RTX-KG2 TRAPI check unavailable locally (literature.rtx_kg2 absent). Triple: CHEBI:45783 (Imatinib) BENEFICIAL_IN_MODELS_OF MONDO:0018923 (22q11.2 deletion syndrome), positive (preclinical hiPSC-derived iBBB rescue); context NCBITaxon:9606, CL:2000044, UBERON:0000120."
 }
