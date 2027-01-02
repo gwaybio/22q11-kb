@@ -782,3 +782,4 @@
 | Edelmann 2001 | 11157784 | 9 | 2027-01-01 | pending_49878a0f, pending_e64acf85, pending_5e4d757d, pending_83537866, pending_abfd5c91, pending_ea105709, pending_8dd390ce, pending_96c70f12, pending_2a4ead81 |
 | Bassett 2009 | 19246480 | 11 | 2027-01-01 | c7cecca7, 9b484de2, 1c8b36d6, 2aa81c99, b51ed177, 47617ced, 59c2225a, 90054e4b, 5889167f, 4d486dde, af78567a |
 | Borders 2017 | 29142665 | 7 | 2027-01-01 | 922589eb,f1439710,3e611d60,62b2eaff,94fcddeb,51ee7e08,5d1d0b08 |
+| Benn 2017 | 29178641 | 7 | 2027-01-01 | e165d25f, 101de45d, d3ca1276, 2acd2b24, 5b4ed427, 63ce1a13, d6ef1b10 |
