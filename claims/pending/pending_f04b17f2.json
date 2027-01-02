@@ -10,7 +10,44 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "identifier": "NCBIGene:6899",
+      "label": "Gene",
+      "name": "TBX1",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "identifier": "HP:0001626",
+      "label": "Phenotype",
+      "name": "Abnormality of the cardiovascular system",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "identifier": "MONDO:0004994",
+      "label": "Disease",
+      "name": "cardiomyopathy",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "identifier": "MONDO:0005025",
+      "label": "Disease",
+      "name": "endocarditis",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "identifier": "MONDO:0021661",
+      "label": "Disease",
+      "name": "coronary atherosclerosis",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "identifier": "MONDO:0024644",
+      "label": "Disease",
+      "name": "myocardial ischemia",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +56,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,6 +72,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "assay": "MultiXcan transcriptomic imputation phenome-wide association study (PheWAS) across 1,531 phecodes in BioVU",
-  "source_quote": "TBX1, a gene at 22q11.2 tied to heart development, had other chronic ischemic heart disease, unspecified (P = 0.001), endocarditis (P = 0.0046), cardiomyopathy (P = 0.0055), and coronary atherosclerosis (P = 0.0076) among its top 1% phenome associations [28–31].",
-  "notes": "Suggestive (top 1% of 1,531 phecodes, not phenome-wide significant) in 48,630 genotyped BioVU non-CNV carriers."
+  "source_quote": "TBX1, a gene at 22q11.2 tied to heart development, had other chronic ischemic heart disease, unspecified (P = 0.001), endocarditis (P = 0.0046), cardiomyopathy (P = 0.0055), and coronary atherosclerosis (P = 0.0076) among its top 1% phenome associations [28\u201331].",
+  "notes": "Suggestive (top 1% of 1,531 phecodes, not phenome-wide significant) in 48,630 genotyped BioVU non-CNV carriers. Grounded via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) on 2027-01-02; RTX-KG2 module unavailable in local khepri env. Claim-only (semantic_triple: null): multi-object suggestive PheWAS across four cardiovascular phenotypes.",
+  "organism_id": "NCBITaxon:9606"
 }

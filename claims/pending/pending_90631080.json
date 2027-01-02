@@ -8,9 +8,40 @@
   "source_date": "2021-10-29",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "AIFM3",
+    "subject_id": "NCBIGene:150209",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "mood disorder",
+    "object_id": "MONDO:0005371"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "identifier": "NCBIGene:150209",
+      "label": "Gene",
+      "name": "AIFM3",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "identifier": "MONDO:0005371",
+      "label": "Disease",
+      "name": "mood disorder",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "identifier": "MONDO:0004985",
+      "label": "Disease",
+      "name": "bipolar disorder",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "identifier": "HP:0100851",
+      "label": "Phenotype",
+      "name": "Abnormal emotion/affect behavior",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +50,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,6 +66,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "assay": "MultiXcan transcriptomic imputation PheWAS in BioVU and S-MultiXcan GWAS lookup in UK Biobank",
-  "source_quote": "The following genes were associated at P < 0.05 and also in the top 5th percentile within at least one of the GWAS discovery or replication datasets (Additional file 7: Table S6): SEPT1 (psychosis—in UK Biobank schizophrenia 20002_1289 P = 0.03), AIFM3 (mood disorders—in UK Biobank bipolar F31 P = 0.04), SCARF2 (mood disorders—in UK Biobank bipolar F31 P = 0.003), HIC2 (mood disorders—in UK Biobank bipolar 20002_1991, P = 0.004), ZNF48 (bariatric surgery—in UK Biobank BMI 3.7 × 10−6).",
-  "notes": "Suggestive (top 1%, P = 0.006 in Table 2) in BioVU PheWAS; P = 0.04 (top 5th percentile) in UK Biobank bipolar disorder F31."
+  "source_quote": "The following genes were associated at P <\u20090.05 and also in the top 5th percentile within at least one of the GWAS discovery or replication datasets (Additional file 7: Table S6): SEPT1 (psychosis\u2014in UK Biobank schizophrenia 20002_1289 P = 0.03), AIFM3 (mood disorders\u2014in UK Biobank bipolar F31 P = 0.04), SCARF2 (mood disorders\u2014in UK Biobank bipolar F31 P = 0.003), HIC2 (mood disorders\u2014in UK Biobank bipolar 20002_1991, P = 0.004), ZNF48 (bariatric surgery\u2014in UK Biobank BMI 3.7 \u00d7 10\u22126).",
+  "notes": "Suggestive (top 1%, P = 0.006 in Table 2) in BioVU PheWAS; P = 0.04 (top 5th percentile) in UK Biobank bipolar disorder F31. Grounded via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) on 2027-01-02; RTX-KG2 module unavailable in local khepri env.",
+  "organism_id": "NCBITaxon:9606"
 }

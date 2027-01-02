@@ -10,7 +10,26 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "identifier": "MONDO:0018923",
+      "label": "Disease",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "identifier": "MONDO:0012020",
+      "label": "Disease",
+      "name": "chromosome 22q11.2 microduplication syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "identifier": "HP:0000118",
+      "label": "Phenotype",
+      "name": "Phenotypic abnormality",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +38,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,6 +54,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "assay": "Extreme predicted expression PheWAS and one-tailed Wilcoxon rank sum enrichment test in BioVU",
-  "source_quote": "We found that in all four cases (16p11.2 deletions, 16p11.2 duplications, 22q11.2 deletions, 22q11.2 duplications), the top traits in the “extreme expression non-carrier” group were more likely to rank near the top of the CNV carrier traits than would be expected by chance; the distribution was significantly shifted for 22q11.2 genes (P = 8.9 × 10−15, mean rank 487/1795, 22q11.2 deletions; P = 6.1 × 10−8, mean rank 563/1784, 22q11.2 duplications; P = 0.18, mean rank 770/1816, 16p11.2 deletions; P = 0.45, mean rank 805/1816, 16p11.2 duplications; Additional file 3: Fig. S6).",
-  "notes": "Compares top 10% PheWAS traits of extreme-expression non-carriers (top 2% of 48,600 individuals by number of extreme-expressed 22q11.2 genes) against ranked carrier vs. non-carrier PheWAS traits."
+  "source_quote": "We found that in all four cases (16p11.2 deletions, 16p11.2 duplications, 22q11.2 deletions, 22q11.2 duplications), the top traits in the \u201cextreme expression non-carrier\u201d group were more likely to rank near the top of the CNV carrier traits than would be expected by chance; the distribution was significantly shifted for 22q11.2 genes (P = 8.9 \u00d7 10\u221215, mean rank 487/1795, 22q11.2 deletions; P = 6.1 \u00d7 10\u22128, mean rank 563/1784, 22q11.2 duplications; P = 0.18, mean rank 770/1816, 16p11.2 deletions; P = 0.45, mean rank 805/1816, 16p11.2 duplications; Additional file 3: Fig. S6).",
+  "notes": "Compares top 10% PheWAS traits of extreme-expression non-carriers (top 2% of 48,600 individuals by number of extreme-expressed 22q11.2 genes) against ranked carrier vs. non-carrier PheWAS traits. Grounded via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) on 2027-01-02; RTX-KG2 module unavailable in local khepri env. Claim-only (semantic_triple: null): aggregate extreme-expression enrichment across 22q11.2 CNV genes for deletion and duplication traits.",
+  "organism_id": "NCBITaxon:9606"
 }

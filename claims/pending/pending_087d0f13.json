@@ -8,9 +8,28 @@
   "source_date": "2021-10-29",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Cleft palate",
+    "object_id": "HP:0000175"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "identifier": "MONDO:0018923",
+      "label": "Disease",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "identifier": "HP:0000175",
+      "label": "Phenotype",
+      "name": "Cleft palate",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +38,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,6 +54,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "assay": "Electronic health record phenome-wide association study (PheWAS) across 1,795 phecodes in Vanderbilt BioVU Synthetic Derivative",
-  "source_quote": "Congenital anomalies such as cleft palate (P = 9.4 × 10−80) were also over-represented.",
-  "notes": "Carrier vs. non-carrier PheWAS in Vanderbilt Synthetic Derivative (n = 388 22q11.2 deletion carriers vs. >700,000 controls; Bonferroni threshold P < 2.8 x 10^-5)."
+  "source_quote": "Congenital anomalies such as cleft palate (P = 9.4 \u00d7 10\u221280) were also over-represented.",
+  "notes": "Carrier vs. non-carrier PheWAS in Vanderbilt Synthetic Derivative (n = 388 22q11.2 deletion carriers vs. >700,000 controls; Bonferroni threshold P < 2.8 x 10^-5). Grounded via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) on 2027-01-02; RTX-KG2 module unavailable in local khepri env.",
+  "organism_id": "NCBITaxon:9606"
 }

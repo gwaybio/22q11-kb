@@ -8,9 +8,28 @@
   "source_date": "2021-10-29",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hyperkalemia",
+    "object_id": "HP:0002153"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "identifier": "MONDO:0018923",
+      "label": "Disease",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "identifier": "HP:0002153",
+      "label": "Phenotype",
+      "name": "Hyperkalemia",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +38,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,6 +54,7 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "assay": "Electronic health record phenome-wide association study (PheWAS) across 1,795 phecodes in Vanderbilt BioVU Synthetic Derivative",
-  "source_quote": "Very few traits over-represented in 22q11.2 deletion carriers were novel; one of these was hyperpotassemia (P = 1.4 × 10−10).",
-  "notes": "Novel clinical association identified in BioVU carrier vs. non-carrier EHR PheWAS (n = 388 22q11.2 deletion carriers vs. >700,000 controls; present in >= 5% of carriers, Bonferroni threshold P < 2.8 x 10^-5)."
+  "source_quote": "Very few traits over-represented in 22q11.2 deletion carriers were novel; one of these was hyperpotassemia (P = 1.4 \u00d7 10\u221210).",
+  "notes": "Novel clinical association identified in BioVU carrier vs. non-carrier EHR PheWAS (n = 388 22q11.2 deletion carriers vs. >700,000 controls; present in >= 5% of carriers, Bonferroni threshold P < 2.8 x 10^-5). Grounded via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) on 2027-01-02; RTX-KG2 module unavailable in local khepri env.",
+  "organism_id": "NCBITaxon:9606"
 }

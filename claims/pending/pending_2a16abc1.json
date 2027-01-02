@@ -10,7 +10,38 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "identifier": "MONDO:0018923",
+      "label": "Disease",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "identifier": "MONDO:0005090",
+      "label": "Disease",
+      "name": "schizophrenia",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "identifier": "MONDO:0004985",
+      "label": "Disease",
+      "name": "bipolar disorder",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "identifier": "MONDO:0005258",
+      "label": "Disease",
+      "name": "autism spectrum disorder",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "identifier": "EFO:0004340",
+      "label": "Phenotype",
+      "name": "body mass index",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +50,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +67,6 @@
   "knowledge_level": "statistical_association",
   "assay": "MultiXcan and S-MultiXcan transcriptomic imputation GWAS association analysis using GTEx v7 models",
   "source_quote": "No individual genes at or near 22q11.2 had predicted expression significantly associated with any of the five traits (Additional file 6: Table S5, Additional File 3: Fig. S4).",
-  "notes": "Negative result across 52 coding and 30 noncoding genes at/near 22q11.2 tested in PGC schizophrenia, bipolar disorder, ASD, GIANT BMI, and Savage et al. IQ GWAS datasets (Bonferroni threshold P < 7.9 x 10^-5)."
+  "notes": "Negative result across 52 coding and 30 noncoding genes at/near 22q11.2 tested in PGC schizophrenia, bipolar disorder, ASD, GIANT BMI, and Savage et al. IQ GWAS datasets (Bonferroni threshold P < 7.9 x 10^-5). Grounded via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) on 2027-01-02; RTX-KG2 module unavailable in local khepri env. Claim-only (semantic_triple: null): null statistical finding across 82 genes and 5 traits.",
+  "organism_id": "NCBITaxon:9606"
 }
