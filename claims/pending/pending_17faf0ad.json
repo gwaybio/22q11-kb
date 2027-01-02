@@ -16,21 +16,44 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018835",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0015492",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "notes": "Observed in a 7.5-year-old girl with 1.4-Mb 22q11 deletion syndrome presenting with hepatosplenomegaly, diffuse adenopathies, and MPO-AAV.",
+  "organism_id": "NCBITaxon:9606",
+  "notes": "Observed in a 7.5-year-old girl with 1.4-Mb 22q11 deletion syndrome presenting with hepatosplenomegaly, diffuse adenopathies, and MPO-AAV. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0018835 (nodular regenerative hyperplasia of the liver), MONDO:0015492 (anti-neutrophil cytoplasmic antibody-associated vasculitis); Context: NCBITaxon:9606 (Homo sapiens), UBERON:0002107 (liver); assay (hepatic biopsy) left ungrounded (no exact OBI term). Claim-only (semantic_triple: null per DESIGN.md A7): co-occurring Disease entities in a single case report (no Disease->Disease predicate in edge_constraints.yaml).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "tissue": "liver",
+  "tissue_id": "UBERON:0002107",
   "assay": "hepatic biopsy"
 }
