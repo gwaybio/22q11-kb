@@ -811,3 +811,4 @@
 | Antshel 2017 | 27798222 | 8 | 2027-01-01 | pending_ee5e674c, pending_240d8814, pending_84ce4225, pending_74297c0e, pending_8273368b, pending_f82df926, pending_2537abc3, pending_202724fa |
 | Wagner 2017 | 28527096 | 12 | 2027-01-01 | d6e39ff1, b8091f58, 0ea7f5aa, cf25f35c, bad44b1a, 52720ef7, 71db2eed, 96068c19, b06eea37, cc528166, 3d495d83, ccf49a40 |
 | Halder 2008 | 18691436 | 4 | 2027-01-01 | 7dc9e249,f44d3361,b2f18af5,18355114 |
+| Koczkowska 2017 | 27629806 | 9 | 2027-01-01 | 3da69a6e, 995185d0, 362f8afd, c152f7c5, 39e143fc, 16055cdf, 40fb2cbd, eb123b49, 32c6290a |
