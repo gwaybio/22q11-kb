@@ -7,7 +7,18 @@
   "source_date": "2010-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -18,13 +29,18 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "evidence_type": "ECO:0000180",
   "evidence_strength": 3,
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -42,5 +58,5 @@
   "claim_text": "In youth with 22q11.2 deletion syndrome (n = 70), worse childhood performance on Wisconsin Card Sorting Test Nonperseverative Errors (z = -3.25, p < 0.001), Tower of London Total Number of Moves (z = 2.18, p = 0.029), and Continuous Performance Test errors of omission (z = 2.18, p = 0.029) significantly predicts higher adolescent positive prodromal psychotic symptoms on the SOPS.",
   "source_quote": "In order of predictive power, the WCST Nonperseverative Error Standard Score (z = −3.25, p < .001), the Tower of London Total Number of Moves (z = 2.18, p = .029) and CPT number of errors of omission (z = 2.18, p = .029) were significant predictors of Time 2 positive symptoms. Across all three psychological tests, worse performance at Time 1 was predictive of higher number of SOPS positive symptoms at Time 2.",
   "assay": "WCST, Tower of London, Continuous Performance Test (CPT), and SOPS; zero-inflated Poisson regression",
-  "notes": "Zero-inflated Poisson regression predicting Time 2 SOPS positive symptom subscale."
+  "notes": "Zero-inflated Poisson regression predicting Time 2 SOPS positive symptom subscale. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404 (not corroborated via RTX-KG2). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null, DESIGN.md A7 — longitudinal cognitive predictor of clinical outcome)."
 }

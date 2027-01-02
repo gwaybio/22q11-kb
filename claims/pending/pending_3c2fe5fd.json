@@ -7,24 +7,52 @@
   "source_date": "2010-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000716",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002009",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Depression",
+    "object_id": "HP:0000716",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "evidence_type": "ECO:0000180",
   "evidence_strength": 3,
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -42,5 +70,5 @@
   "claim_text": "In mid-adolescence (mean age 15.0 years), 64% of youth with 22q11.2 deletion syndrome (n = 70) meet DSM-IV diagnostic criteria for major depressive disorder, compared with 30% of their unaffected siblings (n = 27).",
   "source_quote": "Given that 64% of our VCFS and 30% of our sibling participants met DSM-IV diagnostic criteria for a major depressive disorder diagnosis at Time 2, we sought to examine Time 1 variables which may be significant predictors.",
   "assay": "K-SADS-PL structured psychiatric interview (DSM-IV)",
-  "notes": "Time 2 prevalence in prospective longitudinal cohort."
+  "notes": "Time 2 prevalence in prospective longitudinal cohort. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404 (not corroborated via RTX-KG2). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000716 (Depression), MONDO:0002009 (major depressive disorder), NCBITaxon:9606 (Homo sapiens)."
 }

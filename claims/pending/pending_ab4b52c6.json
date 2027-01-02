@@ -7,24 +7,52 @@
   "source_date": "2010-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005485",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Psychosis",
+    "object_id": "HP:0000709",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "evidence_type": "ECO:0000180",
   "evidence_strength": 3,
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -42,5 +70,5 @@
   "claim_text": "In mid-adolescence (mean age 15.0 years), approximately 20% (14/70) of youth with 22q11.2 deletion syndrome exhibit significant positive prodromal psychotic symptoms on the Scale of Prodromal Symptoms (SOPS), while none meet DSM-IV criteria for a psychotic disorder.",
   "source_quote": "While no adolescents with VCFS were diagnosed with a psychotic disorder, significant prodromal psychotic symptoms were observed in approximately 20% of our VCFS sample.",
   "assay": "Scale of Prodromal Symptoms (SOPS) and K-SADS-PL (DSM-IV)",
-  "notes": "Significant positive prodromal symptoms defined as >=1 of 5 SOPS positive items rated >=2 (n = 14/70 VCFS; 0/27 siblings; 1/25 community controls)."
+  "notes": "Significant positive prodromal symptoms defined as >=1 of 5 SOPS positive items rated >=2 (n = 14/70 VCFS; 0/27 siblings; 1/25 community controls). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 v1.4 TRAPI endpoint returned HTTP 404 (not corroborated via RTX-KG2). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis), MONDO:0005485 (psychotic disorder), NCBITaxon:9606 (Homo sapiens)."
 }
