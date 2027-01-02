@@ -16,14 +16,57 @@
   "status": "pending",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "chromosome 22q11.2 deletion syndrome, distal",
+    "subject_id": "MONDO:0012740",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal heart morphology",
+    "object_id": "HP:0001627",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012740",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8216",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:23119",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -36,12 +79,17 @@
   "assay": "MLPA (kits P023B, P250, P324-A1), microsatellite segregation analysis, and Illumina Human610-Quad SNP array-CGH",
   "assay_id": null,
   "variant": null,
-  "notes": "Patient 1: 7-month-old male infant with surgically corrected ostium secundum ASD, multiple muscular and perimembranous VSDs, triangular facies with slightly small chin and broad nose, postnatal growth delay (height <5th centile, weight <3rd centile), and delayed motor milestones. De novo paternal 1092.027 kb deletion (rs165626-rs12170039, NCBI Build 36) confirmed by MLPA (SNAP29, LZTR1, LCRD 06317-L10754, HIC2, LCRD 06321-L05796), STR segregation (D22S311, D22S1709, CATCH 38), and SNP array-CGH. Evidence strength 2 (single case report).",
+  "notes": "Patient 1: 7-month-old male infant with surgically corrected ostium secundum ASD, multiple muscular and perimembranous VSDs, triangular facies with slightly small chin and broad nose, postnatal growth delay (height <5th centile, weight <3rd centile), and delayed motor milestones. De novo paternal 1092.027 kb deletion (rs165626-rs12170039, NCBI Build 36) confirmed by MLPA (SNAP29, LZTR1, LCRD 06317-L10754, HIC2, LCRD 06321-L05796), STR segregation (D22S311, D22S1709, CATCH 38), and SNP array-CGH. Evidence strength 2 (single case report). Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606) + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: triple MONDO:0012740 (chromosome 22q11.2 deletion syndrome, distal) HAS_PHENOTYPE HP:0001627 (Abnormal heart morphology / congenital heart disease); additional entities HP:0001999 (Abnormal facial shape), MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:9342 (SNAP29), NCBIGene:8216 (LZTR1), NCBIGene:23119 (HIC2); context NCBITaxon:9606 (Homo sapiens), assay_id null (composite MLPA + STR + SNP array-CGH). RTX-KG2 check unavailable locally (literature.rtx_kg2 absent).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ]
 }
