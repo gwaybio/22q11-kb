@@ -13,12 +13,30 @@
   "source_date": "1996-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Discussion (p. 63). 3/27 (11.1%) after excluding the 6 patients with recognised syndromic diagnoses (2 trisomy 21, 3 velocardiofacial syndrome, 1 partial DiGeorge syndrome) from the 33 tested children.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Discussion (p. 63). 3/27 (11.1%) after excluding the 6 patients with recognised syndromic diagnoses (2 trisomy 21, 3 velocardiofacial syndrome, 1 partial DiGeorge syndrome) from the 33 tested children. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HPO/UBERON/OBI/NCBITaxon); RTX-KG2 local helper unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001636 (Tetralogy of Fallot), NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), OBI:0003094 (fluorescence in-situ hybridization assay).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Tetralogy of Fallot",
+    "object_id": "HP:0001636",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "In this study we identified three patients (11%) who have tetralogy of Fallot as the only clinical feature of an underlying chromosome 22q11 microdeletion.",
   "curation_history": [
@@ -26,22 +44,27 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "chromosome 22q11 fluorescence in situ hybridisation (FISH) using cosmids sc11.1, E0472, sc4.1, and D0832",
-  "assay_id": null,
+  "assay_id": "OBI:0003094",
   "variant": null
 }
