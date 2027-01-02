@@ -13,7 +13,18 @@
   "source_date": "1987-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,11 +36,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "orcein, trypsin-Giemsa, and C band chromosome staining",
-  "notes": "Single-patient cytogenetic case report; karyotyping performed on lymphocytes and fibroblasts with normal parental and sibling karyotypes."
+  "notes": "Single-patient cytogenetic case report; karyotyping performed on lymphocytes and fibroblasts with normal parental and sibling karyotypes. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0008564 (DiGeorge syndrome), MONDO:0018923 (22q11.2 deletion syndrome, project anchor); context NCBITaxon:9606 (Homo sapiens), assay_id omitted (composite cytogenetic staining panel). Claim-only (semantic_triple: null per DESIGN.md A7): cytogenetic breakpoint characterization of derivative chromosome t(3;22); no edge_constraints.yaml predicate applies; RTX-KG2 triple check N/A."
 }
