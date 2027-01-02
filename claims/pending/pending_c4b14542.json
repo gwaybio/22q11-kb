@@ -13,8 +13,24 @@
   "source_date": "2008-02-19",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "N=2 female patients (EZ-117 and EZ-238) with 22q11.2 microdeletion and early-onset hebephrenic schizophrenia (12-13 years).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "N=2 female patients (EZ-117 and EZ-238) with 22q11.2 microdeletion and early-onset hebephrenic schizophrenia (12-13 years). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (MONDO/HPO); RTX-KG2 TRAPI (kg2cploverdb.transltr.io) checked for MONDO:0018923-MONDO:0005090/HP:0100753: 3 edges across infores:omim and infores:semmeddb (16 PMIDs). Claim-only (semantic_triple: null per DESIGN.md A7): clinical subtype and age-of-onset natural-history observation (hebephrenic/disorganized schizophrenia maps to MONDO:0005090 in MONDO / UMLS:C0036347 in SRI, with no subtype-specific HPO term). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), HP:0100753 (Schizophrenia); context: NCBITaxon:9606 (Homo sapiens).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,10 +42,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "clinical psychiatric diagnosis (DSM-IV), MLPA, and FISH"
 }

@@ -13,12 +13,35 @@
   "source_date": "2008-02-19",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Cohort of 190 unrelated Caucasian DSM-IV schizophrenia patients from Sabadell and Terrassa, Spain (note paper text has a minor arithmetic discrepancy listing 153 men and 40 women = 193 vs N=190 total). Both deleted cases (EZ-117, EZ-238) had DQ < 0.65 across HIRA, TBX1, COMT, and ZDHHC8 probes on both in-house MLPA and commercial SALSA P023 MLPA kits, confirmed by FISH.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Cohort of 190 unrelated Caucasian DSM-IV schizophrenia patients from Sabadell and Terrassa, Spain (note paper text has a minor arithmetic discrepancy listing 153 men and 40 women = 193 vs N=190 total). Both deleted cases (EZ-117, EZ-238) had DQ < 0.65 across HIRA, TBX1, COMT, and ZDHHC8 probes on both in-house MLPA and commercial SALSA P023 MLPA kits, confirmed by FISH. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (MONDO/HPO); RTX-KG2 TRAPI (kg2cploverdb.transltr.io) checked for MONDO:0018923-MONDO:0005090/HP:0100753: 3 edges across infores:omim and infores:semmeddb (16 PMIDs, e.g. PMID:11257239, PMID:30345199). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0100753 (Schizophrenia; normalizes to MONDO:0005090 in Node Normalizer, kept as HP:0100753 for HAS_PHENOTYPE Phenotype range), MONDO:0005090 (schizophrenia); context: NCBITaxon:9606 (Homo sapiens).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Schizophrenia",
+    "object_id": "HP:0100753",
+    "result_polarity": "positive"
+  },
   "source_quote": "Among the 190 schizophrenic patients analyzed, we identify two cases (EZ-117 and EZ-238) with the 22q11.2 microdeletion. This incidence of about 1% is in agreement with previous estimates in the literature [23,24].",
   "bel_notation": null,
   "curation_history": [
@@ -26,10 +49,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "multiplex ligation-dependent probe amplification (MLPA) and fluorescence in situ hybridization (FISH)"
 }
