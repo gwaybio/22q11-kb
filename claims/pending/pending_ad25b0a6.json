@@ -8,11 +8,29 @@
   "source_date": "2015-04-30",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral white matter morphology",
+    "object_id": "HP:0002500",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
@@ -21,9 +39,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "ad25b0a6",
   "claim_text": "Children with 22q11.2 deletion syndrome exhibit significantly higher mean diffusivity (MD) in the left hemisphere body of the fornix compared with typically developing children, whereas no group difference in MD is observed in the right hemisphere.",
   "claim_type": "phenotype_association",
@@ -31,6 +55,8 @@
   "evidence_type": "ECO:0000180",
   "source_quote": "In the left hemisphere only, mean MD value was higher in the children with 22q11.2DS than in the TD children.",
   "tissue": "fornix",
+  "tissue_id": "UBERON:0000052",
   "assay": "probabilistic diffusion tensor imaging (DTI) tractography",
-  "notes": "45 children with FISH-confirmed 22q11.2DS (n=39 with reconstructed left fornix) vs 38 matched TD children; Welch Two-Sample t-test or Mann-Whitney U-test (p < 0.05)."
+  "assay_id": "OBI:0002985",
+  "notes": "45 children with FISH-confirmed 22q11.2DS (n=39 with reconstructed left fornix) vs 38 matched TD children; Welch Two-Sample t-test or Mann-Whitney U-test (p < 0.05). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HP/OBI): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002500 (Abnormal cerebral white matter morphology); context NCBITaxon:9606 (Homo sapiens), UBERON:0000052 (fornix of brain), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

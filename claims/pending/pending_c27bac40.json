@@ -8,7 +8,23 @@
   "source_date": "2015-04-30",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025517",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,9 +37,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "c27bac40",
   "claim_text": "In children with 22q11.2 deletion syndrome, smaller right hippocampal formation volume is significantly correlated with lower averaged fornix fractional anisotropy (FA) and higher averaged fornix radial diffusivity (RD) in the right hemisphere after controlling for age and gender, a correlation absent in typically developing children.",
   "claim_type": "phenotype_association",
@@ -31,6 +53,8 @@
   "evidence_type": "ECO:0000180",
   "source_quote": "After controlling for the effect of age and gender, smaller hippocampal formation volumes were correlated with reduced averaged fornix FA and higher averaged fornix RD in the right hemisphere in the 22q11.2DS group but not in the TD group (Table 4, Fig. 3).",
   "tissue": "hippocampal formation and fornix",
+  "tissue_id": null,
   "assay": "probabilistic diffusion tensor imaging (DTI) tractography and structural T1-weighted MRI",
-  "notes": "Linear regression models controlling for age and gender; correlations were further enhanced when restricting fornix FA and RD to the significant posterior fornix segments."
+  "assay_id": "OBI:0002985",
+  "notes": "Linear regression models controlling for age and gender; correlations were further enhanced when restricting fornix FA and RD to the significant posterior fornix segments. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HP/OBI): MONDO:0018923 (22q11.2 deletion syndrome), HP:0025517 (Hypoplastic hippocampus), HP:0002500 (Abnormal cerebral white matter morphology); context NCBITaxon:9606 (Homo sapiens), OBI:0002985 (magnetic resonance imaging assay); tissue_id left null because claim spans two structures: hippocampal formation (UBERON:0002421) and fornix of brain (UBERON:0000052). Claim-only (semantic_triple: null per DESIGN.md A7): within-group structure-structure correlation between hippocampal volume and fornix diffusivity metrics. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

@@ -8,7 +8,18 @@
   "source_date": "2015-04-30",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,9 +32,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "a5e12480",
   "claim_text": "Along-tract diffusion profiling reveals that fractional anisotropy (FA) reductions in children with 22q11.2 deletion syndrome occur predominantly in the bilateral posterior body of the fornix where fibers emerge from the hippocampus (segments 24-45, p < 0.05, FDR corrected), with additional small anterior reductions.",
   "claim_type": "phenotype_association",
@@ -31,6 +48,8 @@
   "evidence_type": "ECO:0000180",
   "source_quote": "Along the trajectory, we found that FA values varied considerably within the tracts, revealing that children with 22q11.2DS had significantly lower FA than TD children in the posterior (steps 24 to 45, p<0.05, FDR corrected) area bilaterally (large gray area in Fig. 2A, B), reflecting the region where fornix fibers depart from the posterior hippocampus. In addition, group differences in FA were also detected at small anterior regions (steps 1 to 3; step 10 to 13 on the left tracts; and step 1 to 5; step 11 to 13 on the right tracts; p<0.05, FDR corrected; small grey area in Fig. 2A, B).",
   "tissue": "fornix",
+  "tissue_id": "UBERON:0000052",
   "assay": "probabilistic diffusion tensor imaging (DTI) tractography",
-  "notes": "Fornix body divided into 45 segments from anterior (septal) to posterior (caudal hippocampal) end; Welch Two-Sample t-tests with FDR correction. One child per group excluded from left-hemisphere segment analysis due to <50/1000 fibers."
+  "assay_id": "OBI:0002985",
+  "notes": "Fornix body divided into 45 segments from anterior (septal) to posterior (caudal hippocampal) end; Welch Two-Sample t-tests with FDR correction. One child per group excluded from left-hemisphere segment analysis due to <50/1000 fibers. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HP/OBI): MONDO:0018923 (22q11.2 deletion syndrome), HP:0002500 (Abnormal cerebral white matter morphology); context NCBITaxon:9606 (Homo sapiens), UBERON:0000052 (fornix of brain), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): sub-regional along-tract spatial localization profile of white matter FA reductions. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
