@@ -1066,3 +1066,4 @@
 | Ghosh 2024 | 39040748 | 0 | 2027-01-02 | out of scope (0 claims) |
 | Williams 2025 | 39056299 | 5 | 2027-01-02 | pending_5d0feed4, pending_9e0601be, pending_a7ba8534, pending_435b044d, pending_22e2be0b |
 | Kuenstner 2024 | 39049863 | 5 | 2027-01-02 | 2709d5e3, f74c6294, 49537639, 6425d83d, a54fc149 |
+| Gur 2025 | 39048645 | 6 | 2027-01-02 | c85687f4, abaff962, d632ba22, a81bea9e, 596e6b7b, 6499b17b |
