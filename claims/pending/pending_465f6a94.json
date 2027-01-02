@@ -9,7 +9,23 @@
   "source_date": "2012-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000175",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,17 +36,25 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "palate",
+  "tissue_id": "UBERON:0001716",
   "pending_id": "465f6a94",
   "claim_text": "Across 16 tagSNPs and two 5'-flanking SNPs at the remaining TBX1 locus genotyped in 737 patients with 22q11.2 deletion syndrome (54 with overt cleft palate), two SNPs 26 kb upstream of exon 1 (rs4819835 and rs5748410) showed nominal association with overt cleft palate but none remained significant after multiple-testing correction.",
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "knowledge_level": "statistical_association",
   "assay": "SNP genotyping",
+  "assay_id": "OBI:0000435",
   "source_quote": "The SNPs (MAF 0.07–0.44) were used to genotype 737 subjects, 54 of which expressed the CP phenotype [Guo et al., 2011]. We found two nearby SNPs (824 bp apart), rs4819835 and rs5748410, 26 kb upstream of the first exon that showed nominal significance but failed to show significance after correcting for multiple testing (Fig 2; Fig 3).",
-  "notes": "Chi-square test across 737 self-reported Caucasian 22q11.2DS patients (54 CP vs 683 non-CP). Null association after multiple-testing correction; indicates common variants in TBX1 are not a major risk factor for overt CP in 22q11.2DS."
+  "notes": "Chi-square test across 737 self-reported Caucasian 22q11.2DS patients (54 CP vs 683 non-CP). Null association after multiple-testing correction; indicates common variants in TBX1 are not a major risk factor for overt CP in 22q11.2DS. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer and EBI OLS4 (NCBIGene:6899, MONDO:0018923, HP:0000175, NCBITaxon:9606, UBERON:0001716, OBI:0000435); claim-only (null statistical tagSNP association after multiple-testing correction)."
 }
