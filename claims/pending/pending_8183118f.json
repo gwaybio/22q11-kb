@@ -8,22 +8,50 @@
   "source_date": "2024-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001513",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025502",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Obesity",
+    "object_id": "HP:0001513",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +71,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "As shown in Table 4, a recent BMI was available in 52 patients (69%) with 35 (67%) of them being overweight (BMI ≥ 25 kg/m2) and 20 patients (38%) being obese (BMI ≥ 30 kg/m2). Four patients (5%) underwent bariatric surgery.",
-  "notes": "Table 4 breakdown among 52 adults with BMI: BMI <= 25 in 17/52 (33%), BMI 25-29 in 15/52 (29%), BMI 30-35 in 12/52 (23%), and BMI >= 35 in 8/52 (15%)."
+  "notes": "Table 4 breakdown among 52 adults with BMI: BMI <= 25 in 17/52 (33%), BMI 25-29 in 15/52 (29%), BMI 30-35 in 12/52 (23%), and BMI >= 35 in 8/52 (15%). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HP/CHEBI/UBERON/NCBITaxon); RTX-KG2 TRAPI v1.4 endpoint returned HTTP 404."
 }
