@@ -8,7 +8,18 @@
   "source_year": 2026,
   "source_date": "2026-01-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0035825",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_tier": "primary",
@@ -17,6 +28,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -27,5 +43,7 @@
   "knowledge_level": "observation",
   "assay": "Bionano Saphyr DLE-1 optical mapping and short tandem repeat polymorphism (STRP) parent-of-origin analysis",
   "source_quote": "In contrast to White genomes where 12 NAHR scenarios involve this haplotype misaligning with a DP-LCR22 SD22-4 in LCR22D, no Black PoDO has this configuration. In fact, every Black NAHR LCR22A haplotype had >=3 copies of SD22s.",
-  "notes": "Evidence strength 2 due to small Black PoDO cohort (n = 5)."
+  "notes": "Evidence strength 2 due to small Black PoDO cohort (n = 5). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), GO:0035825 (homologous recombination), NCBITaxon:9606 (Homo sapiens); assay_id left null (no exact OBI term for Bionano Saphyr DLE-1 optical mapping / STRP). Claim-only (semantic_triple: null per DESIGN.md A7): absence of single-copy SD22-4-R LCR22A NAHR haplotype and >=3 SD22 copy count in Black 22q11.2DS PoDOs; RTX-KG2 triple check N/A.",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": null
 }

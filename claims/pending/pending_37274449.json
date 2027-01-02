@@ -8,7 +8,13 @@
   "source_year": 2026,
   "source_date": "2026-01-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_tier": "primary",
@@ -17,6 +23,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -27,5 +38,7 @@
   "knowledge_level": "observation",
   "assay": "Bionano Saphyr DLE-1 optical mapping",
   "source_quote": "The 212 haplotypes produced 68 unique LCR22A haplotype combinations of SD22-3, SD22-4, and SD22-5 (Figure 1C). Of these, 43/212 configurations (20.3%) were present only once, with the remaining 25/212 (11.7%) in >=2 copies. There were 3.5x more haplotypes private to Black genomes (42) than White genomes (12), leaving 14 configurations shared between both groups.",
-  "notes": "Unaffected cohort: 66 Black genomes (132 haplotypes) and 40 White genomes (80 haplotypes)."
+  "notes": "Unaffected cohort: 66 Black genomes (132 haplotypes) and 40 White genomes (80 haplotypes). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens); assay_id left null (no exact OBI term for Bionano Saphyr DLE-1 optical mapping / STRP). Claim-only (semantic_triple: null per DESIGN.md A7): population diversity of LCR22A SD22-3/SD22-4/SD22-5 haplotype combinations in unaffected Black vs White genomes; RTX-KG2 triple check N/A.",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": null
 }

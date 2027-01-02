@@ -8,7 +8,18 @@
   "source_year": 2026,
   "source_date": "2026-01-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0035825",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_tier": "primary",
@@ -17,6 +28,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -27,5 +43,7 @@
   "knowledge_level": "observation",
   "assay": "Bionano Saphyr DLE-1 optical mapping and short tandem repeat polymorphism (STRP) parent-of-origin analysis",
   "source_quote": "In White genomes, 24/30 (80%) NAHR events involve an SD22 in the telomeric-most position of LCR22A, which directly participates in the mis-alignment. In normal White genomes, 80% of LCR22A haplotypes have telomeric SD22-4-Rs (Figure 4B). Interestingly, Black PoDOs have only 2/5 (40%) NAHR events like this, and normal Black genomes have a decreased incidence of these haplotypes as well (55.3%).",
-  "notes": "Small Black PoDO sample size (n = 5) compared with White PoDOs (n = 30)."
+  "notes": "Small Black PoDO sample size (n = 5) compared with White PoDOs (n = 30). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), GO:0035825 (homologous recombination), NCBITaxon:9606 (Homo sapiens); assay_id left null (no exact OBI term for Bionano Saphyr DLE-1 optical mapping / STRP). Claim-only (semantic_triple: null per DESIGN.md A7): telomeric-most LCR22A SD22 participation frequency in White vs Black 22q11.2DS PoDO NAHR events; RTX-KG2 triple check N/A.",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": null
 }

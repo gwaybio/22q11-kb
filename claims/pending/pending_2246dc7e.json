@@ -8,7 +8,13 @@
   "source_year": 2026,
   "source_date": "2026-01-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_tier": "primary",
@@ -17,6 +23,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -27,5 +38,7 @@
   "knowledge_level": "statistical_association",
   "assay": "Bionano Saphyr DLE-1 optical mapping",
   "source_quote": "Interestingly, the shared haplotypes between the 2 groups (see Figure 1C) are significantly shorter (<=4 copies of SD22s and mean = 357,857 bp) than haplotypes unique to either group and contain less copy number variation (all unique vs shared: Welch t-statistic, p-value = 6.71e-06, White unique haplotypes vs shared: Welch t-statistic, p-value = 0.004751, Black unique haplotypes vs shared: Welch t-statistic, p-value = 6.948e-06).",
-  "notes": "Private LCR22A haplotypes had similar mean lengths in Black (710,000 bp) and White (708,333 bp) genomes."
+  "notes": "Private LCR22A haplotypes had similar mean lengths in Black (710,000 bp) and White (708,333 bp) genomes. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens); assay_id left null (no exact OBI term for Bionano Saphyr DLE-1 optical mapping / STRP). Claim-only (semantic_triple: null per DESIGN.md A7): length and CNV comparison between shared and ancestry-private LCR22A haplotypes in unaffected genomes; RTX-KG2 triple check N/A.",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": null
 }

@@ -8,7 +8,18 @@
   "source_year": 2026,
   "source_date": "2026-01-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0035825",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_tier": "primary",
@@ -17,6 +28,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -27,5 +43,7 @@
   "knowledge_level": "observation",
   "assay": "Bionano Saphyr DLE-1 optical mapping and short tandem repeat polymorphism (STRP) parent-of-origin analysis",
   "source_quote": "Here, 13 of the 30 (43.3%) LCR22A NAHR haplotypes contain a single SD22-4-R. In the 13 NAHR events consisting of this haplotype, the LCR22A SD22-4 mis-aligns with its DP-LCR22, the LCR22D SD22-4-R.",
-  "notes": "12/13 occur within SD22-4 boundaries; 1/13 occurs in a centromeric paralogous sequence at GRCh38 chr22:21,101,987-21,137,158."
+  "notes": "12/13 occur within SD22-4 boundaries; 1/13 occurs in a centromeric paralogous sequence at GRCh38 chr22:21,101,987-21,137,158. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), GO:0035825 (homologous recombination), NCBITaxon:9606 (Homo sapiens); assay_id left null (no exact OBI term for Bionano Saphyr DLE-1 optical mapping / STRP). Claim-only (semantic_triple: null per DESIGN.md A7): LCR22A single SD22-4-R haplotype frequency and misalignment with LCR22D SD22-4-R in White 22q11.2DS PoDO NAHR events; RTX-KG2 triple check N/A.",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": null
 }

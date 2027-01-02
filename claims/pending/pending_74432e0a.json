@@ -8,7 +8,13 @@
   "source_year": 2026,
   "source_date": "2026-01-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_tier": "primary",
@@ -17,6 +23,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -27,5 +38,7 @@
   "knowledge_level": "statistical_association",
   "assay": "Bionano Saphyr DLE-1 optical mapping",
   "source_quote": "In contrast, the SD22-4-R in the telomeric-most position appears more frequently in White genomes (80.0%), compared to Black genomes (55.3%) (Chi-squared test p-value 0.00047).",
-  "notes": "Measured across 212 unaffected haplotypes (132 Black, 80 White)."
+  "notes": "Measured across 212 unaffected haplotypes (132 Black, 80 White). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens); assay_id left null (no exact OBI term for Bionano Saphyr DLE-1 optical mapping / STRP). Claim-only (semantic_triple: null per DESIGN.md A7): ancestry frequency comparison of telomeric-most LCR22A SD22-4-R in unaffected White vs Black genomes; RTX-KG2 triple check N/A.",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": null
 }

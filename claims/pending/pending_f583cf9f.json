@@ -8,7 +8,18 @@
   "source_year": 2026,
   "source_date": "2026-01-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0035825",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_tier": "primary",
@@ -17,6 +28,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -27,5 +43,7 @@
   "knowledge_level": "statistical_association",
   "assay": "Bionano Saphyr DLE-1 optical mapping and short tandem repeat polymorphism (STRP) parent-of-origin analysis",
   "source_quote": "In NAHR haplotypes, White PoDOs have this module in 26/30 haplotypes (86.7%) while Black PoDOs have 5/5 (100.0%). There is a significant difference between all 4 groups overall (Welch’s ANOVA one-way analysis of means, P-value = 0.01333) but pairwise comparisons reveal only Black normal genomes and White PoDOs as significantly different (0.026, Bonferroni-adjusted P-value of pairwise t-tests with pooled SD).",
-  "notes": "Authors note only interspersed <700 bp sequences covering 25% of this 64 kbp module pair with <85% identity, so mechanistic role in NAHR remains unclear."
+  "notes": "Authors note only interspersed <700 bp sequences covering 25% of this 64 kbp module pair with <85% identity, so mechanistic role in NAHR remains unclear. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), GO:0035825 (homologous recombination), NCBITaxon:9606 (Homo sapiens); assay_id left null (no exact OBI term for Bionano Saphyr DLE-1 optical mapping / STRP). Claim-only (semantic_triple: null per DESIGN.md A7): LCR22D inverted ~64 kbp module frequency across unaffected and 22q11.2DS PoDO NAHR haplotype groups; RTX-KG2 triple check N/A.",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": null
 }

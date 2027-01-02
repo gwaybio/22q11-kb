@@ -8,7 +8,18 @@
   "source_year": 2026,
   "source_date": "2026-01-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0035825",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_tier": "primary",
@@ -17,6 +28,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -27,5 +43,7 @@
   "knowledge_level": "statistical_association",
   "assay": "Bionano Saphyr DLE-1 optical mapping and short tandem repeat polymorphism (STRP) parent-of-origin analysis",
   "source_quote": "There is a linear relationship between frequency of a haplotype in the White population and its participation in NAHR of White PoDOs (Pearson’s Correlation Coefficient = 0.910914 at p-value = 4.606e-13 for the comparison between White normal haplotype frequencies and White PoDO haplotype frequencies.",
-  "notes": "No significant correlation was observed in Black genomes (r = 0.1298, p = 0.3359), which authors note is limited by small Black PoDO sample size (n = 5)."
+  "notes": "No significant correlation was observed in Black genomes (r = 0.1298, p = 0.3359), which authors note is limited by small Black PoDO sample size (n = 5). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), GO:0035825 (homologous recombination), NCBITaxon:9606 (Homo sapiens); assay_id left null (no exact OBI term for Bionano Saphyr DLE-1 optical mapping / STRP). Claim-only (semantic_triple: null per DESIGN.md A7): correlation between unaffected population LCR22A haplotype frequency and 22q11.2DS NAHR participation in White PoDOs; RTX-KG2 triple check N/A.",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": null
 }

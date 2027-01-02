@@ -8,7 +8,13 @@
   "source_year": 2026,
   "source_date": "2026-01-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_tier": "primary",
@@ -17,6 +23,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -27,5 +38,7 @@
   "knowledge_level": "observation",
   "assay": "Bionano Saphyr DLE-1 optical mapping",
   "source_quote": "As in LCR22A, there is a greater frequency of full-length or truncated SD22-4-I in Black (15.9%) compared to White genomes. No White LCR22D haplotypes contain SD22-4-Is (Figure 2B).",
-  "notes": "SD22-4 is the predominant directly paralogous LCR22 module mediating 22q11.2DS NAHR."
+  "notes": "SD22-4 is the predominant directly paralogous LCR22 module mediating 22q11.2DS NAHR. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens); assay_id left null (no exact OBI term for Bionano Saphyr DLE-1 optical mapping / STRP). Claim-only (semantic_triple: null per DESIGN.md A7): ancestry frequency comparison of LCR22D inverted SD22-4-I modules in unaffected Black vs White genomes; RTX-KG2 triple check N/A.",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": null
 }
