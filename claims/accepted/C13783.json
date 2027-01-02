@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C13783",
   "resurrected_from": null,
   "evidence_type": "ECO:0000179",
   "evidence_strength": 3,
@@ -9,7 +9,7 @@
   "source_year": 2007,
   "source_date": "2007-10-15",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Gene",
@@ -18,7 +18,12 @@
     },
     {
       "label": "Phenotype",
-      "identifier": "MP:0000352",
+      "identifier": "MP:0008063",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12367",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -29,8 +34,8 @@
     "subject": "Tbx1",
     "subject_id": "NCBIGene:21380",
     "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
-    "object": "decreased cell proliferation",
-    "object_id": "MP:0000352",
+    "object": "increased otic epithelial cell apoptosis",
+    "object_id": "MP:0008063",
     "result_polarity": "positive"
   },
   "bel_notation": null,
@@ -44,6 +49,11 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -51,20 +61,20 @@
   "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": "CL:0008019",
-  "tissue_id": "UBERON:0009500",
+  "cell_type_id": null,
+  "tissue_id": "UBERON:0001844",
   "genotype_id": null,
   "construct": null,
   "assay_id": null,
   "variant": null,
   "claim_type": "genetic_association",
-  "knowledge_level": "statistical_association",
-  "claim_text": "At E12.5, mesoderm-specific deletion of Tbx1 (Mesp1Cre/+; Tbx1flox/lacZ) strongly reduces the mitotic index of periotic mesenchymal cells compared with controls (p=0.002, n=3, t-test).",
-  "source_quote": "Next, we asked whether mesenchymal cells may have a reduced mitotic index. Indeed, results showed a strong reduction in cell proliferation activity in M-ko embryos ( Fig. 6C ) (p=0.002, n=3, t-test).",
-  "tissue": "periotic mesenchyme",
-  "cell_type": "mesenchymal cell",
+  "knowledge_level": "observation",
+  "claim_text": "At E12.5, mesoderm-specific Tbx1 deletion (Mesp1Cre/+; Tbx1flox/lacZ) increases cleaved Caspase 3-positive apoptosis approximately twofold in the basal cochlea of mouse embryos compared with controls, while apoptosis appears unchanged elsewhere in the cochlea.",
+  "source_quote": "Apoptosis was increased in the basal cochlea of mutant embryos (approx. twice as many cCasp3+ cells), while it appeared unchanged elsewhere ( Fig. 7B, B\u2019 ).",
+  "tissue": "cochlea (basal portion)",
+  "cell_type": "cochlear epithelial cell",
   "genotype": "Mesp1Cre/+; Tbx1flox/lacZ",
-  "assay": "anti-phospho-Histone H3 (Ser10) immunohistochemistry",
-  "notes": "Figure 6C; demonstrates cell-autonomous requirement of Tbx1 for periotic mesenchymal proliferation. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (NCBITaxon:10090).",
-  "pending_id": "ba67f1cf"
+  "assay": "anti-cleaved Caspase 3 immunohistochemistry",
+  "notes": "Figure 7A-B'. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (NCBITaxon:10090).",
+  "pending_id": null
 }
