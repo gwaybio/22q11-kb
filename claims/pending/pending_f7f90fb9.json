@@ -18,7 +18,28 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000122",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000105",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000126",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -27,21 +48,26 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "kidney",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002113",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "renal ultrasound; chromosomal microarray",
   "assay_id": null,
   "variant": null,
-  "notes": "Case report of a 27-year-old pregnant woman diagnosed with 22q11.2 deletion syndrome in the third trimester; maternal history noted she was born with a single kidney, and renal function tests were within normal pregnancy ranges."
+  "notes": "Case report of a 27-year-old pregnant woman diagnosed with 22q11.2 deletion syndrome in the third trimester; maternal history noted she was born with a single kidney, and renal function tests were within normal pregnancy ranges. Grounding (2027-01-01): claim-only (multi-phenotype renal observation: unilateral renal agenesis, compensatory hypertrophy/enlarged kidney, hydronephrosis); SRI Name Resolver/Node Normalizer and OLS4 HPO (MONDO:0018923, HP:0000122, HP:0000105, HP:0000126, NCBITaxon:9606, UBERON:0002113)."
 }

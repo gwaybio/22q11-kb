@@ -18,7 +18,33 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:28940",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:22984",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17823",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -27,21 +53,26 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "serial serum calcium measurement",
   "assay_id": null,
   "variant": null,
-  "notes": "At 32 weeks gestation (baseline 25(OH)D 35 nmol/L, 1,25(OH)2D 504 pmol/L), prescribed vitamin D3 5000 IU/day, calcium citrate 500 mg twice daily, and >=1200 mg dietary calcium; inpatient at 37 weeks received calcium carbonate 1500 mg/day and vitamin D3 4000 IU/day. Note: Case presentation text contains a likely typo stating 'while she was not taking supplements' for weeks 32-36, contradicting Table 1 ('Continued vitamin D3 5000 IU/day, calcium citrate 500 mg twice per day')."
+  "notes": "At 32 weeks gestation (baseline 25(OH)D 35 nmol/L, 1,25(OH)2D 504 pmol/L), prescribed vitamin D3 5000 IU/day, calcium citrate 500 mg twice daily, and >=1200 mg dietary calcium; inpatient at 37 weeks received calcium carbonate 1500 mg/day and vitamin D3 4000 IU/day. Note: Case presentation text contains a likely typo stating 'while she was not taking supplements' for weeks 32-36, contradicting Table 1 ('Continued vitamin D3 5000 IU/day, calcium citrate 500 mg twice per day'). Grounding (2027-01-01): claim-only (combination therapy of cholecalciferol + oral calcium maintaining stable serum calcium); SRI Name Resolver/Node Normalizer and OLS4 HPO (MONDO:0018923, HP:0000829, CHEBI:28940, CHEBI:22984, CHEBI:17823, NCBITaxon:9606, UBERON:0000178)."
 }
