@@ -8,7 +8,33 @@
   "source_date": "2021-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:6430609",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0030424",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0008168",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0009410",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "semantic_triple": null,
@@ -18,15 +44,20 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
-  "tissue_id": null,
-  "genotype_id": null,
+  "tissue_id": "UBERON:0000955",
+  "genotype_id": "MGI:6430609",
   "construct": null,
   "assay_id": null,
   "variant": null,
@@ -45,5 +76,5 @@
   "independence_flags": [
     "Same mouse rs-fMRI cohort as Reinwald et al. 2020 (PMID:32170065)"
   ],
-  "notes": "STRING database functional enrichment of spatially associated 22q11.2 deletion genes across all 9 tested rs-fMRI networks; hypoconnected regions were additionally enriched for transit peptide, LRR C-/N-terminal domains, and methyltransferase activity."
+  "notes": "STRING database functional enrichment of spatially associated 22q11.2 deletion genes across all 9 tested rs-fMRI networks; hypoconnected regions were additionally enriched for transit peptide, LRR C-/N-terminal domains, and methyltransferase activity. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer + EBI OLS4 (UBERON/OBI/MP/GO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 (multi-gene STRING functional enrichment summary across 22q11.2 deletion genes). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MGI:6430609 (Df(h22q11)/+), GO:0030424 (axon), GO:0008168 (methyltransferase activity), GO:0009410 (response to xenobiotic stimulus / response to drug); Context: NCBITaxon:10090, UBERON:0000955 (brain), MGI:6430609."
 }

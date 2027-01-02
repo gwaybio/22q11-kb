@@ -8,7 +8,23 @@
   "source_date": "2021-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:27037",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "semantic_triple": null,
@@ -18,17 +34,22 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000955",
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0001463",
   "variant": null,
   "pending_id": "d795fe81",
   "claim_text": "In human post-mortem brain tissue (three datasets, combined N=151), COMT and TRMT2A are significantly co-expressed overall (beta=0.23, p=0.004) with a significant diagnosis interaction (p=0.01), showing co-expression in healthy controls (rho=0.46, p=4.1e-5) that is absent in schizophrenia patients (p>0.75).",
@@ -43,5 +64,5 @@
   "genotype": null,
   "assay": "post-mortem brain gene expression microarray co-expression analysis",
   "independence_flags": [],
-  "notes": "Three human post-mortem brain microarray datasets from GEO/dbGaP (combined N=151), residualized for age, age^2, sex, and 10 surrogate variables (sva); individual COMT and TRMT2A expression levels did not significantly differ between patients and controls; p-values uncorrected under discovery-validation design."
+  "notes": "Three human post-mortem brain microarray datasets from GEO/dbGaP (combined N=151), residualized for age, age^2, sex, and 10 surrogate variables (sva); individual COMT and TRMT2A expression levels did not significantly differ between patients and controls; p-values uncorrected under discovery-validation design. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer + EBI OLS4 (UBERON/OBI/MP/GO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 (gene-gene co-expression correlation with schizophrenia diagnosis interaction in post-mortem brain). Entities: NCBIGene:1312 (human COMT, NCBITaxon:9606), NCBIGene:27037 (human TRMT2A, NCBITaxon:9606), MONDO:0005090 (schizophrenia); Context: NCBITaxon:9606 (Homo sapiens), UBERON:0000955 (brain), OBI:0001463 (transcription profiling by array assay)."
 }

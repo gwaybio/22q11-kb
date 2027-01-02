@@ -8,7 +8,23 @@
   "source_date": "2021-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:27037",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "semantic_triple": null,
@@ -18,17 +34,22 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
   "tissue_id": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0001463",
   "variant": null,
   "pending_id": "7e3889a4",
   "claim_text": "In two independent human lymphoblastoid cell line datasets (N=407 and N=449), COMT and TRMT2A are weakly but significantly co-expressed independent of schizophrenia diagnosis (beta=0.17, p=4e-4 and beta=0.10, p=0.04, respectively).",
@@ -43,5 +64,5 @@
   "genotype": null,
   "assay": "lymphoblastoid cell line gene expression microarray co-expression analysis",
   "independence_flags": [],
-  "notes": "LCLBATCH1 (N=407: 187 schizophrenia, 220 HC) and LCLBATCH2 (N=449: 225 schizophrenia, 224 HC) from GEO/dbGaP, residualized for age, age^2, sex, and 10 surrogate variables (sva); p-values uncorrected under discovery-validation design."
+  "notes": "LCLBATCH1 (N=407: 187 schizophrenia, 220 HC) and LCLBATCH2 (N=449: 225 schizophrenia, 224 HC) from GEO/dbGaP, residualized for age, age^2, sex, and 10 surrogate variables (sva); p-values uncorrected under discovery-validation design. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer + EBI OLS4 (UBERON/OBI/MP/GO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 (gene-gene co-expression correlation independent of schizophrenia diagnosis in LCLs). Entities: NCBIGene:1312 (human COMT, NCBITaxon:9606), NCBIGene:27037 (human TRMT2A, NCBITaxon:9606), MONDO:0005090 (schizophrenia); Context: NCBITaxon:9606 (Homo sapiens), cell_type_id null (no CL term for lymphoblastoid cell), OBI:0001463 (transcription profiling by array assay)."
 }
