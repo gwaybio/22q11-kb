@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C17214",
   "resurrected_from": null,
   "source_pmid": "PMID:36735193",
   "source_doi": "DOI:10.1007/s10875-023-01443-5",
@@ -7,7 +7,7 @@
   "source_year": 2023,
   "source_date": "2023-05-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
@@ -44,6 +44,16 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "verified",
+      "date": "2027-01-02",
+      "agent": "verifier"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -61,12 +71,12 @@
   "assay": "flow cytometry (Beckman Cytoflex)",
   "assay_id": "OBI:0000916",
   "variant": null,
-  "pending_id": "8b376956",
+  "pending_id": null,
   "claim_text": "In a subcohort of 16 patients with chromosome 22q11.2 duplication syndrome who underwent expanded B cell profiling, 25% had low switched memory B cells.",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "We therefore examined the B cell subsets in our cohort in the subset of 16 patients who had expanded B cell profiling. Twenty-five percent of patients had low switched memory B cells.",
-  "notes": "Small subcohort (n=16). Note internal discrepancy in paper: Results reports 25% of 16 patients had low switched memory B cells, whereas Discussion states 'one patient had low switched memory B cells'. Also in this subcohort: 0% had low naive B cells, 40% had elevated CD19+CD27+IgM+ B cells, and transitional B cells were low in 13.3% and raised in 26.6%. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer + EBI OLS4 (CL/UBERON/OBI): MONDO:0012020 HAS_PHENOTYPE HP:0030388 (Decreased class-switched memory B cell proportion); context NCBITaxon:9606, CL:0000972, UBERON:0000178, OBI:0000916. RTX-KG2 TRAPI endpoint unavailable (404)."
+  "notes": "Small subcohort (n=16). Note internal discrepancy in paper: Results reports 25% of 16 patients had low switched memory B cells, whereas Discussion states 'one patient had low switched memory B cells'. Verifier (2027-01-02, SUPPORTED) resolved this via Table 4 (CD19+CD27+IgM- panel, n=15 rows with published /16 denominator): 4/16 (25%) had low count % only (Results) while 1/16 (6.3%) had concordant low absolute + % counts (Discussion). Also in this subcohort: 0% had low naive B cells, 40% had elevated CD19+CD27+IgM+ B cells, and transitional B cells were low in 13.3% and raised in 26.6%. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer + EBI OLS4 (CL/UBERON/OBI): MONDO:0012020 HAS_PHENOTYPE HP:0030388 (Decreased class-switched memory B cell proportion); context NCBITaxon:9606, CL:0000972, UBERON:0000178, OBI:0000916. RTX-KG2 TRAPI endpoint unavailable (404)."
 }
