@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "2ebac3e5",
+  "claim_id": "C17377",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "At initial auxological assessment using WHO growth curves, 64.8% (24/37) of Colombian pediatric patients with 22q11.2 deletion syndrome had short stature (height z-score < -2 SD), with a cohort mean height z-score of -2.36 SD.",
+  "claim_text": "Feeding disorders were present in 32.4% of Colombian pediatric patients with 22q11.2 deletion syndrome.",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
@@ -12,7 +12,7 @@
   "source_year": 2023,
   "source_date": "2023-02-27",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
@@ -21,11 +21,11 @@
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0004322",
+      "identifier": "HP:0011968",
       "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "Initial assessment of n=37 FISH-confirmed 22q11.2DS patients; mean weight z-score -1.89 SD and mean BMI z-score -0.46 SD. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0004322 (Short stature), NCBITaxon:9606 (Homo sapiens).",
+  "notes": "12/37 patients (32.4%) in Colombian pediatric 22q11.2DS cohort. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0011968 (Feeding difficulties), NCBITaxon:9606 (Homo sapiens).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -33,11 +33,11 @@
     "subject": "22q11.2 deletion syndrome",
     "subject_id": "MONDO:0018923",
     "predicate": "HAS_PHENOTYPE",
-    "object": "Short stature",
-    "object_id": "HP:0004322",
+    "object": "Feeding difficulties",
+    "object_id": "HP:0011968",
     "result_polarity": "positive"
   },
-  "source_quote": "Regarding the auxological evaluation, according to WHO curves in the first assessment, the average z-score for height was -2.36 SD, for weight, it was -1.89 SD, and for BMI, it was -0.46 SD. In this first assessment, 24 patients (64.8%) were classified as short stature.",
+  "source_quote": "Although the focus was on endocrinological findings and growth characterization, the frequencies of other conditions typical of the syndrome are also described, such as heart disease which was present in 75.6% of patients, feeding disorders in 32.4% of patients and immunodeficiency in 10.8% of cases, all with prevalences similar to those previously reported in different cohorts (32,33,34).",
   "bel_notation": null,
   "curation_history": [
     {
@@ -49,11 +49,16 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "assay": "auxological anthropometry evaluated against WHO growth curves",
+  "assay": "retrospective medical record review",
   "organism_id": "NCBITaxon:9606"
 }
