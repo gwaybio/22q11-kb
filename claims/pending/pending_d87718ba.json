@@ -10,7 +10,18 @@
   "source_date": "2024-11-27",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001300",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,12 +32,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +59,5 @@
   "claim_type": "phenotype_association",
   "claim_text": "In a 47-year-old male with 22q11.2 deletion syndrome (~2.5 Mb heterozygous deletion), left-sided parkinsonism presented with a normal presynaptic dopaminergic transport (DaT) scan, supporting medication-induced parkinsonism rather than neurodegenerative presynaptic dopaminergic denervation.",
   "source_quote": "Due to the symptoms constellation, a genetic analysis was done which revealed presence of DiGeorge syndrome. However, his DaTscan was normal and hence a possibility of medication induced parkinsonism was considered.",
-  "notes": "Single clinical case report (n=1, 47-year-old Caucasian male with ~2.5 Mb heterozygous 22q11.2 deletion and non-lesional right temporal lobe epilepsy). Highlights that parkinsonism in 22q11.2DS can be drug-induced with normal presynaptic dopaminergic imaging."
+  "notes": "Single clinical case report (n=1, 47-year-old Caucasian male with ~2.5 Mb heterozygous 22q11.2 deletion and non-lesional right temporal lobe epilepsy). Highlights that parkinsonism in 22q11.2DS can be drug-induced with normal presynaptic dopaminergic imaging. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a diagnostic imaging observation (normal DaTscan supporting medication-induced rather than neurodegenerative parkinsonism). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001300 (Parkinsonism), NCBITaxon:9606 (Homo sapiens); assay_id left null (no exact OBI term for DaTscan)."
 }

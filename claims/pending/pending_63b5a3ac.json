@@ -10,7 +10,28 @@
   "source_date": "2024-11-27",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002850",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005403",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031394",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,18 +42,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +69,5 @@
   "claim_type": "phenotype_association",
   "claim_text": "An adult male with 22q11.2 deletion syndrome (~2.5 Mb heterozygous deletion) exhibited immunological abnormalities including low serum IgM, low absolute CD3+ T-cell count, and a reduced CD4/CD8 ratio in the absence of active infection.",
   "source_quote": "Further blood evaluation showed low IgM level, low absolute CD3 cell count and CD4/CD8 ratio.",
-  "notes": "Single clinical case report (n=1, 47-year-old male with 22q11.2DS). Referred to infectious disease specialist; no active infection was present."
+  "notes": "Single clinical case report (n=1, 47-year-old male with 22q11.2DS). Referred to infectious disease specialist; no active infection was present. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-phenotype immunological laboratory observation (low IgM, low CD3+ T-cell count, reduced CD4/CD8 ratio). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002850 (Decreased circulating IgM concentration), HP:0005403 (Decreased total T cell count), HP:0031394 (Abnormal CD4:CD8 ratio), UBERON:0000178 (blood), NCBITaxon:9606 (Homo sapiens)."
 }
