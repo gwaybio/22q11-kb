@@ -874,3 +874,4 @@
 | Pulichino 2003 | 12651888 | 0 | 2027-01-01 | out of scope (0 claims) |
 | Gonzalez 2009 | 19082649 | 0 | 2027-01-01 | out of scope (0 claims) |
 | Mesbah 2008 | 18723448 | 14 | 2027-01-01 | d67e58a3, 11362c32, 342b2c7d, 49de2ddf, 47c3d4c7, 4b315b0a, c0e8809e, 791a6100, bd62f28f, d5bd371c, 81b6494f, 87c2b3d9, cb8ca720, dce409cf |
+| Benson 1999 | 10587520 | 11 | 2027-01-01 | 28e6b49f, 4c024f41, bdf4a776, 6e484b35, d28a4223, 91c246a2, f1248f38, 78c214bd, f8471ce5, 4cbb8563, 9c529aa9 |
