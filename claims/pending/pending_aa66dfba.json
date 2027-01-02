@@ -8,7 +8,18 @@
   "source_date": "2017-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +32,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +61,5 @@
   "claim_text": "In 22q11.2 deletion syndrome (n=329), individuals with schizophrenia (n=158) and non-psychotic adults aged >=25 years (n=171) do not differ significantly in the total number or total genomic length of additional rare autosomal CNVs (<0.1% in population controls) outside the 22q11.2 deletion region (median 173 kb vs 184 kb; p=0.48).",
   "source_quote": "There were no overall between-group differences in the total number of rare CNVs (deletions and/or duplications, Table S4), or in the total genomic length of rare CNVs per subject (median: 173 kb, range: 12 kb-3.6 Mb, vs median: 184 kb, range: 11 kb–1.9 Mb for schizophrenia and non-psychotic groups, respectively; p=0.48).",
   "assay": "Affymetrix Genome-Wide Human SNP Array 6.0 CNV analysis (Birdsuite, iPattern, Affymetrix Genotyping Console)",
-  "notes": "Rarity adjudicated against 9,611 European-ancestry population controls (<0.1%); 726 rare autosomal CNVs in 291/329 (88.4%) subjects. Restricting to rare exonic CNVs showed similar non-significant results."
+  "notes": "Rarity adjudicated against 9,611 European-ancestry population controls (<0.1%); 726 rare autosomal CNVs in 291/329 (88.4%) subjects. Restricting to rare exonic CNVs showed similar non-significant results. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome), HP:0100753 (Schizophrenia); context NCBITaxon:9606 (Homo sapiens); claim-only (semantic_triple: null) per DESIGN.md A7 (null statistical finding for genome-wide rare autosomal CNV burden). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

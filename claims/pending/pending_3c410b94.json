@@ -8,7 +8,23 @@
   "source_date": "2017-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000707",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +37,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +66,5 @@
   "claim_text": "In 22q11.2 deletion syndrome (n=329), individuals with schizophrenia have a significantly higher burden of additional rare autosomal exonic duplications overlapping six of 19 tested functional gene-sets (BH-FDR <10%, nominal p<0.05) compared to non-psychotic adults aged >=25 years, with the Nervous System Phenotype gene-set remaining independently significant in stepwise logistic regression (p=0.00062); no gene-set enrichment is observed for rare deletions.",
   "source_quote": "Compared to the non-psychotic group, after multiple test correction (BH-FDR<10% and nominal p-value <0.05), the schizophrenia group had significantly more individuals with rare exonic duplications overlapping genes from six of the 19 gene-sets assessed (Table 2). There were no between-group differences for deletions. Of the six significantly enriched gene-sets, only the top-ranking Nervous System Phenotype gene-set remained significant (p=0.00062) in the stepwise logistic regression model (Table 2); overlap of the gene signal with the other five gene-sets is shown in Table S6.",
   "assay": "Affymetrix Genome-Wide Human SNP Array 6.0 CNV gene-set enrichment analysis (cnvGSA logistic regression deviance test with sex covariate)",
-  "notes": "37 rare duplications in 32 22q11.2DS-schizophrenia subjects contributed to the Nervous System Phenotype gene-set enrichment."
+  "notes": "37 rare duplications in 32 22q11.2DS-schizophrenia subjects contributed to the Nervous System Phenotype gene-set enrichment. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome), HP:0100753 (Schizophrenia), HP:0000707 (Abnormality of the nervous system); context NCBITaxon:9606 (Homo sapiens); claim-only (semantic_triple: null) per DESIGN.md A7 (multi-gene-set CNV duplication enrichment burden finding). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

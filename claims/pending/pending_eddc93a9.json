@@ -8,7 +8,18 @@
   "source_date": "2017-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +32,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +61,5 @@
   "claim_text": "Multigenic additional rare exonic deletions identified in individuals with 22q11.2 deletion syndrome and schizophrenia include a 410 kb 1q21.1 deletion at the TAR locus and a 600 kb 16p12.2 deletion.",
   "source_quote": "Multigenic rare deletions in the schizophrenia group included a 410 kb 1q21.1 deletion (at the TAR locus) and a 600 kb 16p12.2 deletion, both previously associated with schizophrenia in general population samples (3).",
   "assay": "Affymetrix Genome-Wide Human SNP Array 6.0 CNV analysis",
-  "notes": "Specific multigenic second-hit rare deletions observed in 22q11.2DS-schizophrenia cases."
+  "notes": "Specific multigenic second-hit rare deletions observed in 22q11.2DS-schizophrenia cases. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome), HP:0100753 (Schizophrenia); specific 1q21.1 TAR-locus (410 kb) and 16p12.2 (600 kb) deletion loci left unmapped to MONDO disease terms to avoid conflating with distinct distal 1q21.1 / 16p12.2-p11.2 syndromes; context NCBITaxon:9606 (Homo sapiens); claim-only (semantic_triple: null) per DESIGN.md A7 (case-level observation of multigenic second-hit deletions). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

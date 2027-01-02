@@ -8,7 +8,23 @@
   "source_date": "2017-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:54487",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,11 +37,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +66,5 @@
   "claim_text": "In 22q11.2 deletion syndrome, restricting rare CNV gene-set burden analysis for schizophrenia to predicted targets of DGCR8-regulated miRNAs significantly improves burden enrichment over the full gene-set only for the Muscle/Cardiovascular gene-set after permutation for gene-set size.",
   "source_quote": "Secondary gene-set analyses, restricting to genes predicted to be affected by DGCR8 haploinsufficiency (9, 20), showed significant improvement in the burden analysis results over that for the full gene-set only for the Muscle/Cardiovascular gene-set, after permutation to account for gene-set size (data not shown).",
   "assay": "cnvGSA gene-set burden analysis restricted to predicted DGCR8 haploinsufficiency miRNA targets",
-  "notes": "Secondary analysis across the 19 functional gene-sets with permutation control for gene-set size."
+  "notes": "Secondary analysis across the 19 functional gene-sets with permutation control for gene-set size. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, taxon NCBITaxon:9606) and OLS4 HPO: NCBIGene:54487 (DGCR8, human), MONDO:0018923 (22q11.2 deletion syndrome), HP:0100753 (Schizophrenia); context NCBITaxon:9606 (Homo sapiens); claim-only (semantic_triple: null) per DESIGN.md A7 (secondary permutation analysis of DGCR8-miRNA-target gene-set burden enrichment). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
