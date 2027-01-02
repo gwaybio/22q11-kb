@@ -10,7 +10,33 @@
   "source_date": "2023-04-18",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:22984",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17823",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,14 +47,20 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "c06b440b",
   "claim_text": "Daily supplementation with calcium and active vitamin D maintained endocrine control of hypocalcemia and hypoparathyroidism in a child with DiGeorge syndrome.",
   "claim_type": "clinical_outcome",
   "source_quote": "His endocrine evaluation for initial hypocalcemia and hypo-functioning parathyroid was well-maintained with adequate daily supplementation of calcium and active vitamin D.",
-  "notes": "Single-patient case report (n=1). Initial neonatal presentation included hypocalcemic seizure in the second week of life with serum calcium 6.2 mg/dL, phosphorus 7 mg/dL, and PTH 6 pg/mL."
+  "notes": "Single-patient case report (n=1). Initial neonatal presentation included hypocalcemic seizure in the second week of life with serum calcium 6.2 mg/dL, phosphorus 7 mg/dL, and PTH 6 pg/mL. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer + EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), CHEBI:22984 (calcium), CHEBI:17823 (calcitriol / active vitamin D), HP:0002901 (Hypocalcemia), HP:0000829 (Hypoparathyroidism), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7) as a multi-agent combination supplementation clinical outcome with multiple targets. RTX-KG2 TRAPI v1.4 returned HTTP 404."
 }

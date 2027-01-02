@@ -10,7 +10,28 @@
   "source_date": "2023-04-18",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002783",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001508",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011951",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,14 +42,20 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "460d5f96",
   "claim_text": "Percutaneous endoscopic gastrostomy (PEG) tube placement at 19 months of age in a child with DiGeorge syndrome, recurrent lower respiratory tract infections, and poor weight gain reduced subsequent lower respiratory tract infections and aspiration pneumonia and supported adequate weight gain.",
   "claim_type": "clinical_outcome",
   "source_quote": "After the PEG placement, the patient was gradually introduced to feeds, and once it was established that they were well-tolerated, the feeds were increased to full feeds. Subsequently, the child had fewer episodes of LRTI and aspiration pneumonia during follow-up care and gained adequate weight for his age.",
-  "notes": "Single-patient case report (n=1). PEG placed at 19 months after 18 months of Ryle's tube feeding with poor weight gain and reduced suckling reflex on VFSS; enabled achieving 10 kg body weight for definitive cardiac surgery at 43 months."
+  "notes": "Single-patient case report (n=1). PEG placed at 19 months after 18 months of Ryle's tube feeding with poor weight gain and reduced suckling reflex on VFSS; enabled achieving 10 kg body weight for definitive cardiac surgery at 43 months. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer + EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002783 (Recurrent lower respiratory tract infections), HP:0001508 (Failure to thrive / poor weight gain), HP:0011951 (Aspiration pneumonia), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7) as a procedural (PEG) clinical outcome with multiple endpoints. RTX-KG2 TRAPI v1.4 returned HTTP 404."
 }

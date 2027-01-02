@@ -10,26 +10,49 @@
   "source_date": "2023-04-18",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001344",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Absent speech",
+    "object_id": "HP:0001344"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "84ebf646",
   "claim_text": "DiGeorge syndrome (22q11.2 deletion syndrome) can manifest with a complete absence of speech in childhood.",
   "claim_type": "phenotype_association",
   "source_quote": "A seven-year-old male child was brought to the psychiatry outpatient department of a tertiary care hospital with a complaint of an absence of speech. The patient was diagnosed with DGS at birth.",
   "assay": "clinical examination",
-  "notes": "Single-patient case report (n=1, 7-year-old male with FISH-confirmed 22q11.2 TUPLE gene deletion). Patient had no spontaneous speech (vocalizations limited to grunts, moans, and occasional cries), no oral motor dysfunction, and no hearing loss on audiological evaluation."
+  "notes": "Single-patient case report (n=1, 7-year-old male with FISH-confirmed 22q11.2 TUPLE gene deletion). Patient had no spontaneous speech (vocalizations limited to grunts, moans, and occasional cries), no oral motor dysfunction, and no hearing loss on audiological evaluation. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer + EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001344 (Absent speech), NCBITaxon:9606 (Homo sapiens); assay_id left null (no exact OBI term for clinical examination). RTX-KG2 TRAPI v1.4 returned HTTP 404."
 }

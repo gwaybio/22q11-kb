@@ -10,7 +10,18 @@
   "source_date": "2023-04-18",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001344",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,14 +32,20 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "7cc2a5bc",
   "claim_text": "In a child with DiGeorge syndrome and complete absence of speech, speech and language training produced no noticeable progress in speaking or writing words, whereas activity-based occupational therapy improved gross motor skills.",
   "claim_type": "clinical_outcome",
   "source_quote": "Despite undergoing speech and language training, there has not been any noticeable progress in his ability to speak or write words; instead, he makes sounds like hooting. On the other hand, his gross motor skills have improved with activity-based occupational therapy.",
-  "notes": "Single-patient case report (n=1, 7-year-old male with FISH-confirmed 22q11.2 deletion and global developmental delay). Speech therapy focused on augmentative and alternative communication (sign language and picture-based communication boards)."
+  "notes": "Single-patient case report (n=1, 7-year-old male with FISH-confirmed 22q11.2 deletion and global developmental delay). Speech therapy focused on augmentative and alternative communication (sign language and picture-based communication boards). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer + EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001344 (Absent speech), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7) as a behavioral/rehabilitation therapy clinical outcome with mixed speech and gross motor results. RTX-KG2 TRAPI v1.4 returned HTTP 404."
 }
