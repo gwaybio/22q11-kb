@@ -719,3 +719,4 @@
 | Bergen 2019 | 30392412 | 4 | 2027-01-01 | b9e2e241, 832dda34, 986609cf, bd34fedb |
 | Rees 2019 | 30420267 | 0 | 2027-01-01 | out of scope (0 claims) |
 | Kirov 2012 | 22083728 | 0 | 2027-01-01 | out of scope (0 claims) |
+| Pardiñas 2018 | 29483656 | 0 | 2027-01-01 | out of scope (0 claims) |
