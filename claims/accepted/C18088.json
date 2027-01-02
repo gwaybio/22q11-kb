@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C18088",
   "resurrected_from": null,
   "source_pmid": "PMID:34052829",
   "source_doi": "DOI:10.1038/s41398-021-01456-x",
@@ -7,7 +7,7 @@
   "source_year": 2021,
   "source_date": "2021-05-29",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "semantic_triple": null,
@@ -21,6 +21,11 @@
     {
       "label": "Drug",
       "identifier": "CHEBI:50949",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -40,8 +45,8 @@
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue": "frontal and temporal cortex",
-  "tissue_id": null,
+  "tissue": "frontal cortex",
+  "tissue_id": "UBERON:0001870",
   "genotype": "22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
@@ -57,14 +62,19 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
-  "pending_id": "1af25c2c",
-  "claim_text": "In individuals with 22q11.2 deletion syndrome, long-term SSRI treatment (n=36 with MRI) is associated with attenuated cortical thinning (less negative age slopes) in frontal regions (bilateral rostral and caudal middle frontal, bilateral superior frontal, left medial orbitofrontal, left pars opercularis, right pars triangularis, right lateral orbitofrontal) and left superior temporal sulcus compared with unmedicated deletion carriers (n=27 with MRI; FDR-corrected group x age p < 0.05).",
+  "pending_id": null,
+  "claim_text": "In 22q11.2 deletion syndrome individuals with psychotic symptoms, long-term SSRI treatment (n=23 with MRI) is associated with attenuated cortical thinning in right frontal regions (caudal middle frontal, rostral middle frontal, pars triangularis, and precentral gyrus) compared with psychotic deletion carriers not treated with SSRIs (n=26 with MRI; FDR-corrected group x age p <= 0.005).",
   "claim_type": "drug_response",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "assay": "3T T1-weighted structural MRI (Siemens Trio/Prisma); FreeSurfer v6.0 Desikan parcellation cortical thickness; linear mixed-effects model",
   "source_quote": "Differences in CT between deletion carriers treated and not treated with SSRIs were found in frontal and temporal regions, whereas CT differences between psychotic deletion carriers treated and not treated with SSRIs were found in frontal regions only (Fig. 3). Overall, volume and CT of individuals not treated with SSRIs tended to decrease over time, in contrast to those treated with SSRIs.",
-  "notes": "MRI subset: 36 SSRI-treated (84 scans) vs 27 unmedicated (79 scans), covaried for scanner type, FDR-corrected across 68 Desikan regions (Table 2). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (lookup-ids): MONDO:0018923 (22q11.2 deletion syndrome), CHEBI:50949 (serotonin uptake inhibitor / SSRIs), HP:0002538 (Abnormal cerebral cortex morphology); context NCBITaxon:9606, OBI:0002985 (magnetic resonance imaging assay); tissue_id left null for composite 'frontal and temporal cortex'. Claim-only (semantic_triple: null, DESIGN.md A7): generic drug class (SSRIs) and measured cortical thickness trajectories. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
+  "notes": "Psychotic MRI subset: 23 SSRI-treated (60 scans) vs 26 non-SSRI (70 scans), covaried for scanner type, FDR-corrected (Table 3: right caudal middle frontal p < 0.001, rostral middle frontal p = 0.002, pars triangularis p = 0.005, precentral gyrus p = 0.003). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (lookup-ids): MONDO:0018923 (22q11.2 deletion syndrome), CHEBI:50949 (serotonin uptake inhibitor / SSRIs), HP:0000709 (Psychosis), HP:0002538 (Abnormal cerebral cortex morphology); context NCBITaxon:9606, UBERON:0001870 (frontal cortex), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null, DESIGN.md A7): generic drug class (SSRIs) and measured frontal cortical thickness trajectories. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
