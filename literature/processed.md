@@ -920,3 +920,4 @@
 | Miller 2026 | 42635044 | 14 | 2027-01-01 | pending_201ff96e,pending_5976f139,pending_04ace9b6,pending_3296f965,pending_52ecf574,pending_153ec3ad,pending_d94e6ed1,pending_983c9a70,pending_c1f46083,pending_312d8a54,pending_ed44718c,pending_93dc3df0,pending_b576cd80,pending_6b5779a3 |
 | Ueki 2026 | 42601939 | 7 | 2027-01-01 | e71af792, 3f90e1e2, d2f73b66, 04551e71, e9403825, 394d617e, 523ff2dc |
 | Forrer 2026 | 42502641 | 6 | 2027-01-01 | 3ba5b8aa,b980eecb,329da8a8,37fe7556,c3fbcb8c,e6d7b784 |
+| Latrèche 2026 | 42565881 | 10 | 2027-01-01 | e49256e9, 44d52c94, 8ab03a25, 9e797e19, fcdf6c25, ea843da2, 19bf7a63, 95f3b8d7, e3459a0a, ddf952e0 |
