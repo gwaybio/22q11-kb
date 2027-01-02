@@ -7,7 +7,18 @@
   "source_year": 2017,
   "source_date": "2017-10-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002463",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,9 +30,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "f4028b93",
   "claim_text": "In children with 22q11.2 deletion syndrome (n=27), emotional elaborations on the Action Picture Test correlate positively with Communicative Role-Taking total score (rs = 0.51, p = 0.007) and correct A answers (rs = 0.59, p = 0.001), whereas illogical elaborations correlate negatively with CRT total score (rs = -0.64, p < 0.001) and correct A answers (rs = -0.61, p = 0.001).",
   "claim_type": "phenotype_association",
@@ -30,5 +47,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "In the 22q11.2DS group, the number of emotional elaborations in Action Picture Test (APT) was positively correlated with the Communicative Role-Taking (CRT) total score (rs = .51, p = .007) and the number of correct A answers (rs = .59, p = .001). A higher number of illogical elaborations in the APT task was correlated with a lower CRT total score (rs = -.64, p < .001) and a lower number of correct answers (rs = -.61, p = .001).",
   "assay": "Action Picture Test (APT) and Communicative Role-Taking (CRT) task",
-  "notes": "Spearman correlations across full 22q11.2DS cohort (n=27). Table VII also shows strong positive correlations of receptive vocabulary age equivalents (RVAE) and expressive language screening scores (ELSCS) with APT ITS (rs=0.67 and 0.66, p<0.01) and CRT total score (rs=0.56 and 0.62, p<0.01), and negative correlations with I-units and illogical elaborations."
+  "notes": "Spearman correlations across full 22q11.2DS cohort (n=27). Table VII also shows strong positive correlations of receptive vocabulary age equivalents (RVAE) and expressive language screening scores (ELSCS) with APT ITS (rs=0.67 and 0.66, p<0.01) and CRT total score (rs=0.56 and 0.62, p<0.01), and negative correlations with I-units and illogical elaborations. Grounding (2027-01-01, SRI Name Resolver + Node Normalizer): MONDO:0018923 (22q11.2 deletion syndrome), HP:0002463 (Language impairment), NCBITaxon:9606. Claim-only (semantic_triple: null, DESIGN.md A7): within-cohort statistical correlations between measured APT and CRT scores. RTX-KG2 helper unavailable in local khepri environment."
 }

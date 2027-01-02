@@ -7,7 +7,18 @@
   "source_year": 2017,
   "source_date": "2017-10-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002463",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,9 +30,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "c8d435a5",
   "claim_text": "Children with 22q11.2 deletion syndrome (n=18) produce significantly more utterances during the Action Picture Test perspective-taking task than both chronologically age-matched typically developing peers (median 25.50 vs 20.50; T = 26.50, p = 0.018, r = -0.40) and younger receptive vocabulary-matched controls (median 25.50 vs 19.00; T = 29.00, p = 0.014, r = -0.41).",
   "claim_type": "phenotype_association",
@@ -30,5 +47,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "Children with 22q11.2DS used significantly more utterances and produced shorter sentences.",
   "assay": "Action Picture Test (APT, Dutch adaptation RTNA) barrier-game perspective-taking task",
-  "notes": "Dutch-speaking 22q11.2DS group (n=18) pairwise matched to CA TD (n=18) and younger RVAE TD (n=18) controls; Wilcoxon Signed Rank Test with FDR correction (Table V). 95% CI for r: [-0.64, -0.08] vs CA TD and [-0.65, -0.09] vs RVAE TD."
+  "notes": "Dutch-speaking 22q11.2DS group (n=18) pairwise matched to CA TD (n=18) and younger RVAE TD (n=18) controls; Wilcoxon Signed Rank Test with FDR correction (Table V). 95% CI for r: [-0.64, -0.08] vs CA TD and [-0.65, -0.09] vs RVAE TD. Grounding (2027-01-01, SRI Name Resolver + Node Normalizer): MONDO:0018923 (22q11.2 deletion syndrome), HP:0002463 (Language impairment), NCBITaxon:9606. Claim-only (semantic_triple: null, DESIGN.md A7): measured quantitative task outcome (utterance count on APT). RTX-KG2 helper unavailable in local khepri environment."
 }

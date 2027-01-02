@@ -7,7 +7,18 @@
   "source_year": 2017,
   "source_date": "2017-10-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002463",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,9 +30,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "5bc0e268",
   "claim_text": "Children with 22q11.2 deletion syndrome (n=18) produce significantly more elaborations on non-core visual details during the Action Picture Test barrier-game perspective-taking task than younger typically developing children matched for receptive vocabulary age equivalents, resulting in ambiguous and confusing contributions.",
   "claim_type": "phenotype_association",
@@ -30,5 +47,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "Compared to younger RVAE matched controls, they added significantly more information regarding visual details. Frequent use of irrelevant elaborations made the contributions of children with 22q11.2DS ambiguous and confusing.",
   "assay": "Action Picture Test (APT) utterance elaboration coding",
-  "notes": "Dutch-speaking 22q11.2DS (n=18) vs younger RVAE-matched TD controls (n=18); Figure 3 and Discussion."
+  "notes": "Dutch-speaking 22q11.2DS (n=18) vs younger RVAE-matched TD controls (n=18); Figure 3 and Discussion. Grounding (2027-01-01, SRI Name Resolver + Node Normalizer): MONDO:0018923 (22q11.2 deletion syndrome), HP:0002463 (Language impairment), NCBITaxon:9606. Claim-only (semantic_triple: null, DESIGN.md A7): measured quantitative task outcome (non-core visual detail elaborations on APT). RTX-KG2 helper unavailable in local khepri environment."
 }

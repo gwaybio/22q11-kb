@@ -7,7 +7,18 @@
   "source_year": 2017,
   "source_date": "2017-10-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002463",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,9 +30,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "6aaee105",
   "claim_text": "English-speaking (n=9) and Dutch-speaking (n=9) children with 22q11.2 deletion syndrome matched on chronological age and receptive vocabulary do not differ significantly in Action Picture Test Information Transfer Score (both median 79.00; T = 17.00, p = 0.514), MLU (p = 0.110), ML5LU (p = 0.123), or Communicative Role-Taking total score (median 11.00 vs 13.00; p = 0.497), indicating cross-cultural consistency.",
   "claim_type": "phenotype_association",
@@ -30,5 +47,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "Both English- and Dutch-speaking children with 22q11.2DS showed impoverished information transfer and an increased number of elaborations, suggesting a cross-cultural syndrome-specific feature.",
   "assay": "Action Picture Test (APT) and Communicative Role-Taking (CRT) task",
-  "notes": "Cross-cultural Study 1: n=9 English-speaking (CHOP, USA) pairwise matched to n=9 Dutch-speaking (UZ Leuven, Belgium) children with 22q11.2DS on CA (+/-6 mo) and PPVT-III SS (+/-0.5 SD). Strength 2 due to small subgroup sample size (n=9 per group)."
+  "notes": "Cross-cultural Study 1: n=9 English-speaking (CHOP, USA) pairwise matched to n=9 Dutch-speaking (UZ Leuven, Belgium) children with 22q11.2DS on CA (+/-6 mo) and PPVT-III SS (+/-0.5 SD). Strength 2 due to small subgroup sample size (n=9 per group). Grounding (2027-01-01, SRI Name Resolver + Node Normalizer): MONDO:0018923 (22q11.2 deletion syndrome), HP:0002463 (Language impairment), NCBITaxon:9606. Claim-only (semantic_triple: null, DESIGN.md A7): null statistical comparison between English- and Dutch-speaking 22q11.2DS subgroups on APT/CRT scores. RTX-KG2 helper unavailable in local khepri environment."
 }

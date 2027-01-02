@@ -7,7 +7,23 @@
   "source_year": 2017,
   "source_date": "2017-10-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002463",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002474",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,9 +35,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "fad3e9ab",
   "claim_text": "Children with 22q11.2 deletion syndrome (n=18) produce a significantly lower proportion of complete grammatical sentences containing core message components (T-units) on the Action Picture Test than both chronologically age-matched (median 0.56 vs 0.73; T = 131.00, p = 0.010, r = -0.43) and younger receptive vocabulary-matched typically developing controls (median 0.56 vs 0.75; T = 136.00, p = 0.005, r = -0.47).",
   "claim_type": "phenotype_association",
@@ -30,5 +52,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "Compared to both chronological age (CA) and younger Receptive Vocabulary Age Equivalent (RVAE) matched TD children, children with 22q11.2 DS produced less complete sentences containing core message components (T-units).",
   "assay": "Action Picture Test (APT) utterance categorization (T-units and I-units)",
-  "notes": "Dutch-speaking 22q11.2DS (n=18) vs CA TD (n=18) and RVAE TD (n=18); Wilcoxon Signed Rank Test with FDR control (Table VI). Proportion of ungrammatical core-information I-units was also significantly higher vs CA TD (median 0.04 vs 0.00; T=6.00, p=0.016, r=-0.40) but not vs RVAE TD (p=0.508)."
+  "notes": "Dutch-speaking 22q11.2DS (n=18) vs CA TD (n=18) and RVAE TD (n=18); Wilcoxon Signed Rank Test with FDR control (Table VI). Proportion of ungrammatical core-information I-units was also significantly higher vs CA TD (median 0.04 vs 0.00; T=6.00, p=0.016, r=-0.40) but not vs RVAE TD (p=0.508). Grounding (2027-01-01, SRI Name Resolver + Node Normalizer): MONDO:0018923 (22q11.2 deletion syndrome), HP:0002463 (Language impairment), HP:0002474 (Expressive language delay), NCBITaxon:9606. Claim-only (semantic_triple: null, DESIGN.md A7): measured quantitative grammatical sentence proportion (T-units on APT). RTX-KG2 helper unavailable in local khepri environment."
 }

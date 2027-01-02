@@ -7,7 +7,18 @@
   "source_year": 2017,
   "source_date": "2017-10-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002463",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,9 +30,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "8436848b",
   "claim_text": "English-speaking children with 22q11.2 deletion syndrome (n=9) produce significantly more associative elaborations during the Action Picture Test perspective-taking task than age- and vocabulary-matched Dutch-speaking children with 22q11.2 deletion syndrome (n=9; Wilcoxon T = 45.00, p = 0.008, r = -0.63, 95% CI [-0.84, -0.23]).",
   "claim_type": "phenotype_association",
@@ -30,5 +47,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "However, English-speaking children with 22q11.2DS made significantly more associative elaborations than Dutch-speaking children with 22q11.2DS (T = 45.00, p =.008, r = -.63, 95% CI [-.84, -.23]).",
   "assay": "Action Picture Test (APT) utterance elaboration coding",
-  "notes": "Cross-cultural Study 1: n=9 English-speaking vs n=9 Dutch-speaking children with 22q11.2DS. Strength 2 due to small subgroup sample size (n=9 per group). Authors hypothesize subtle US vs Belgian cultural/educational differences."
+  "notes": "Cross-cultural Study 1: n=9 English-speaking vs n=9 Dutch-speaking children with 22q11.2DS. Strength 2 due to small subgroup sample size (n=9 per group). Authors hypothesize subtle US vs Belgian cultural/educational differences. Grounding (2027-01-01, SRI Name Resolver + Node Normalizer): MONDO:0018923 (22q11.2 deletion syndrome), HP:0002463 (Language impairment), NCBITaxon:9606. Claim-only (semantic_triple: null, DESIGN.md A7): within-syndrome subgroup comparison on measured APT associative elaborations. RTX-KG2 helper unavailable in local khepri environment."
 }
