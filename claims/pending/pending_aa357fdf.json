@@ -13,7 +13,13 @@
   "source_date": "2025-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "In the second model, adding the CFPB-FWBS financial well-being score reveals a significant positive association with psychological quality of life, and the model’s overall fit improves notably. In the third model, Professional Activity is added and also shows a significant positive relationship.",
@@ -22,14 +28,20 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
   "assay": "WHOQOL-BREF and CFPB Financial Well-Being Scale",
-  "notes": "Stepwise logistic regression of WHOQOL Psychological Domain (Table 5, Model 3, N=134, Nagelkerke R2=0.432): CFPB-FWBS OR=1.132 (p<0.001), professional activity OR=3.183 (p=0.027).",
+  "notes": "Stepwise logistic regression of WHOQOL Psychological Domain (Table 5, Model 3, N=134, Nagelkerke R2=0.432): CFPB-FWBS OR=1.132 (p<0.001), professional activity OR=3.183 (p=0.027). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (MONDO:0018923 22q11.2 deletion syndrome; NCBITaxon:9606 Homo sapiens). Claim-only (semantic_triple: null, DESIGN.md A7): multivariable predictors of caregiver WHOQOL-BREF psychological QoL; no RTX-KG2 triple applicable.",
   "supporting_dois": [],
   "confidence_score": null,
-  "independence_flags": []
+  "independence_flags": [],
+  "organism_id": "NCBITaxon:9606"
 }

@@ -13,7 +13,13 @@
   "source_date": "2025-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "In Model 2, the inclusion of Professional Activity significantly improves the model, revealing that being professionally active is associated with lower caregiver burden. Model 3 adds Higher Education, which is positively associated with greater burden, and both predictors remain significant.",
@@ -22,14 +28,20 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
   "assay": "Zarit Burden Interview",
-  "notes": "Stepwise logistic regression of ZBI score >=41 (Table 8, N=134): Model 3 professional activity OR=0.168 (p<0.001), higher education OR=2.578 (p=0.042); Model 4 (Nagelkerke R2=0.218) professional activity OR=0.191 (p<0.001), higher education OR=3.154 (p=0.020).",
+  "notes": "Stepwise logistic regression of ZBI score >=41 (Table 8, N=134): Model 3 professional activity OR=0.168 (p<0.001), higher education OR=2.578 (p=0.042); Model 4 (Nagelkerke R2=0.218) professional activity OR=0.191 (p<0.001), higher education OR=3.154 (p=0.020). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (MONDO:0018923 22q11.2 deletion syndrome; NCBITaxon:9606 Homo sapiens). Claim-only (semantic_triple: null, DESIGN.md A7): multivariable predictors of caregiver burden (Zarit Burden Interview); no RTX-KG2 triple applicable.",
   "supporting_dois": [],
   "confidence_score": null,
-  "independence_flags": []
+  "independence_flags": [],
+  "organism_id": "NCBITaxon:9606"
 }

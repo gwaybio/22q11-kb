@@ -13,7 +13,13 @@
   "source_date": "2025-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "In the final model, the CFPB-FWBS financial well-being score is introduced and shows a significant negative association with burden, indicating that higher financial well-being is linked to lower caregiver burden.",
@@ -22,14 +28,20 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
   "assay": "Zarit Burden Interview and CFPB Financial Well-Being Scale",
-  "notes": "Stepwise logistic regression of ZBI score >=41 (Table 8, Model 4, N=134, Nagelkerke R2=0.218): CFPB-FWBS OR=0.963 (p=0.031).",
+  "notes": "Stepwise logistic regression of ZBI score >=41 (Table 8, Model 4, N=134, Nagelkerke R2=0.218): CFPB-FWBS OR=0.963 (p=0.031). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (MONDO:0018923 22q11.2 deletion syndrome; NCBITaxon:9606 Homo sapiens). Claim-only (semantic_triple: null, DESIGN.md A7): financial well-being predictor of caregiver burden (Zarit Burden Interview); no RTX-KG2 triple applicable.",
   "supporting_dois": [],
   "confidence_score": null,
-  "independence_flags": []
+  "independence_flags": [],
+  "organism_id": "NCBITaxon:9606"
 }

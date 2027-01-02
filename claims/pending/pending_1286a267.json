@@ -13,7 +13,13 @@
   "source_date": "2025-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "In the second model, the CFPB-FWBS financial well-being score is added and shows a significant positive relationship with social quality of life, improving the model’s fit. In the third model, the Number of Diagnoses is included and reveals a significant negative association, indicating that a higher number of diagnoses is linked to lower social well-being.",
@@ -22,14 +28,20 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
   "assay": "WHOQOL-BREF and CFPB Financial Well-Being Scale",
-  "notes": "Stepwise logistic regression of WHOQOL Social Relationships Domain (Table 6, Model 3, N=134, Nagelkerke R2=0.151): CFPB-FWBS OR=1.053 (p=0.018), number of diagnoses OR=0.200 (p=0.039).",
+  "notes": "Stepwise logistic regression of WHOQOL Social Relationships Domain (Table 6, Model 3, N=134, Nagelkerke R2=0.151): CFPB-FWBS OR=1.053 (p=0.018), number of diagnoses OR=0.200 (p=0.039). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (MONDO:0018923 22q11.2 deletion syndrome; NCBITaxon:9606 Homo sapiens). Claim-only (semantic_triple: null, DESIGN.md A7): multivariable predictors of caregiver WHOQOL-BREF social relationships QoL; no RTX-KG2 triple applicable.",
   "supporting_dois": [],
   "confidence_score": null,
-  "independence_flags": []
+  "independence_flags": [],
+  "organism_id": "NCBITaxon:9606"
 }
