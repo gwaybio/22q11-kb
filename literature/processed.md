@@ -1072,3 +1072,4 @@
 | Silva 2024 | 38971792 | 9 | 2027-01-02 | pending_81a58e8c, pending_334f141d, pending_38e5cebc, pending_4067b0c4, pending_33600175, pending_8897442f, pending_8e5e9713, pending_2429d8da, pending_546c3365 |
 | Allosso 2024 | 38929841 | 8 | 2027-01-02 | 30b8ed63, 7196fd69, a9de6bdb, 25684a5b, 119f798e, d81db293, 54d225a2, 1351058d |
 | Favre 2024 | 38961462 | 11 | 2027-01-02 | 4af6416e, 68f674d9, 922f25bc, dbc2eee4, f0f0b385, 33f4b883, 3e2c4384, e775a476, eb85942f, 500f1ad9, b990015b |
+| Khainza 2024 | 38918721 | 1 | 2027-01-02 | 8299cb70 |
