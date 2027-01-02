@@ -10,7 +10,33 @@
   "source_date": "2023-10-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011613",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001629",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:28304",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:15365",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,16 +47,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "3f3266b1",
   "claim_text": "Following neonatal cardiac corrective surgery for interrupted aortic arch type B with VSD in a newborn with 22q11.2 deletion, 5 days of intubation and 10 days of antibiotics and anticoagulation led to an uneventful recovery with good biventricular circulation and discharge after 2 weeks.",
   "claim_type": "clinical_outcome",
   "tissue": "heart",
+  "tissue_id": "UBERON:0000948",
   "assay": "clinical follow-up",
   "source_quote": "She remained intubated for 5 days after surgery and received a 10-day course of antibiotics and anticoagulant medication (heparin initially followed by acetylsalicylic acid (ASA)). Following an uneventful recovery and with a satisfactory postoperative result with good biventricular circulation, the newborn was discharged after 2 weeks.",
-  "notes": "Single-patient case report (n=1); surgery performed at day 7 of life; favorable clinical evolution reported at 7 weeks postnatal follow-up under multidisciplinary care."
+  "notes": "Single-patient case report (n=1); surgery performed at day 7 of life; favorable clinical evolution reported at 7 weeks postnatal follow-up under multidisciplinary care. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0011613 (Interrupted aortic arch type B), HP:0001629 (Ventricular septal defect), CHEBI:28304 (Heparin), CHEBI:15365 (Acetylsalicylic acid), NCBITaxon:9606 (Homo sapiens), UBERON:0000948 (heart). semantic_triple left null (measured postoperative clinical outcome; DESIGN.md A7). RTX-KG2 check unavailable (literature.rtx_kg2 absent; TRAPI v1.4 endpoint HTTP 404)."
 }

@@ -10,7 +10,23 @@
   "source_date": "2023-10-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011613",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:26333",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,16 +37,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "bb0e4a96",
   "claim_text": "In a neonate with prenatally diagnosed 22q11.2 deletion syndrome and interrupted aortic arch type B, tertiary pediatric cardiology admission and preoperative prostaglandin therapy enabled successful neonatal cardiac surgical repair.",
   "claim_type": "clinical_outcome",
   "tissue": "heart",
+  "tissue_id": "UBERON:0000948",
   "assay": "clinical follow-up",
   "source_quote": "As a result of accurate prenatal diagnosis, our patient was admitted to a tertiary pediatric cardiology unit where the surgical intervention was performed successfully after receiving adequate prostaglandin therapy.",
-  "notes": "Single-patient case report (n=1); vaginal delivery at 40 weeks (3420 g, Apgar 8/9/10); prostaglandins administered via Swan-Ganz catheter prior to day-7 median sternotomy repair (extended latero-terminal aortic arch anastomosis, VSD bovine pericardial patch closure, PDA closure)."
+  "notes": "Single-patient case report (n=1); vaginal delivery at 40 weeks (3420 g, Apgar 8/9/10); prostaglandins administered via Swan-Ganz catheter prior to day-7 median sternotomy repair (extended latero-terminal aortic arch anastomosis, VSD bovine pericardial patch closure, PDA closure). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0011613 (Interrupted aortic arch type B), CHEBI:26333 (prostaglandin), NCBITaxon:9606 (Homo sapiens), UBERON:0000948 (heart). semantic_triple left null (clinical surgical outcome and generic drug class; DESIGN.md A7). RTX-KG2 check unavailable (literature.rtx_kg2 absent; TRAPI v1.4 endpoint HTTP 404)."
 }

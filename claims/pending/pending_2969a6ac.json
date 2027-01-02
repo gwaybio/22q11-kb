@@ -10,27 +10,52 @@
   "source_date": "2023-10-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000414",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Bulbous nose",
+    "object_id": "HP:0000414",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "2969a6ac",
   "claim_text": "In a human fetus with 22q11.2 deletion syndrome, prenatal fetal profile ultrasound imaging across gestational ages demonstrated a bulbous nasal tip.",
   "claim_type": "phenotype_association",
   "tissue": "nose",
+  "tissue_id": "UBERON:0000004",
   "assay": "prenatal ultrasound",
   "source_quote": "Fetal profile images at various gestational ages throughout the pregnancy revealed a bulbous nasal tip which is frequently associated with 22q11.2 DS, but without being pathognomonic (Figure 4).",
-  "notes": "Single-patient case report (n=1); 3D fetal facial reconstruction confirmed the bulbous nose without other specific prenatal facial features."
+  "notes": "Single-patient case report (n=1); 3D fetal facial reconstruction confirmed the bulbous nose without other specific prenatal facial features. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0000414 (Bulbous nose); NCBITaxon:9606 (Homo sapiens), UBERON:0000004 (nose). RTX-KG2 check unavailable (literature.rtx_kg2 absent; TRAPI v1.4 endpoint HTTP 404)."
 }
