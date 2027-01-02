@@ -10,19 +10,42 @@
   "source_date": "2020-11-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Two-site cohort from IoPPN London (N=28 22q11.2DS) and UCLA Semel Institute (N=34 22q11.2DS); participants previously published in Gudbrandsen et al. 2019 (PMID:30272146) and overlap with ENIGMA 22q11.2 Working Group multisite cohorts (e.g., PMID:29895892)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral cortex morphology",
+    "object_id": "HP:0002538",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +57,8 @@
   "source_quote": "In contrast, for measures of SA, individuals with 22q11.2DS showed comparable values or no difference in SA in the left and right posterior cingulate cortex (respectively) during early childhood, followed by a steeper decline across age, with no intersecting growth curves, potentially due to the restricted age range examined (see Fig. 2b) (see Supplementary Information S5 for details and cluster statistics).",
   "tissue": "posterior cingulate cortex",
   "assay": "3T T1-weighted structural MRI FreeSurfer v6.0.0 vertex-wise age-by-group interaction GLM",
-  "notes": "Significant linear age-by-group interaction (RFT cluster-corrected p < 0.05); no significant age^2-by-group interaction clusters. Cross-sectional sample aged 6-31 years."
+  "notes": "Significant linear age-by-group interaction (RFT cluster-corrected p < 0.05); no significant age^2-by-group interaction clusters. Cross-sectional sample aged 6-31 years. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer and OLS4 (MONDO/HP/UBERON/OBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0022353",
+  "assay_id": "OBI:0002985"
 }

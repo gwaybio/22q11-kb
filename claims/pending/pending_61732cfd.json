@@ -10,7 +10,18 @@
   "source_date": "2020-11-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -23,6 +34,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +50,8 @@
   "source_quote": "Furthermore, in 19.29% of all significantly different vertices, we found a difference in both CT and SA, i.e. the patterns of differences in CT and SA overlapped (see Fig. 1c, left panel and Table 2 for details). Simulations revealed that the probability of obtaining the same degree of overlap (i.e. 19.29%) between two randomly generated difference maps is very low (i.e. p = 0.0001). Thus, the observed percentage of overlap indicates that the majority of the differences in CT and SA in individuals with 22q11.2DS are not spatially independent (i.e. non-overlapping).",
   "tissue": "cerebral cortex",
   "assay": "3T T1-weighted structural MRI FreeSurfer v6.0.0 vertex-wise spatial overlap and permutation simulation (N=5000)",
-  "notes": "At p < 0.05: 128,471 SA-only (68.38%), 23,153 CT-only (12.32%), 36,244 overlapping CT+SA (19.29%) out of 187,868 altered vertices (chi-square(df=2) = 38.94, p < 0.001; Table 2). Note the Discussion clarifies that ~80% of altered vertices are non-overlapping and overlap decreases at stricter thresholds (9.41% at p < 0.01; 1.83% at p < 0.001)."
+  "notes": "At p < 0.05: 128,471 SA-only (68.38%), 23,153 CT-only (12.32%), 36,244 overlapping CT+SA (19.29%) out of 187,868 altered vertices (chi-square(df=2) = 38.94, p < 0.001; Table 2). Note the Discussion clarifies that ~80% of altered vertices are non-overlapping and overlap decreases at stricter thresholds (9.41% at p < 0.01; 1.83% at p < 0.001). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer and OLS4 (MONDO/HP/UBERON/OBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable. Claim-only (DESIGN.md A7): quantitative spatial overlap of CT and SA vertex-wise differences.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000956",
+  "assay_id": "OBI:0002985"
 }

@@ -10,19 +10,42 @@
   "source_date": "2020-11-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Two-site cohort from IoPPN London (N=28 22q11.2DS) and UCLA Semel Institute (N=34 22q11.2DS); participants previously published in Gudbrandsen et al. 2019 (PMID:30272146) and overlap with ENIGMA 22q11.2 Working Group multisite cohorts (e.g., PMID:29895892)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral cortex morphology",
+    "object_id": "HP:0002538",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,8 +54,11 @@
   "pending_id": "35adbbf2",
   "evidence_strength": 3,
   "claim_text": "Individuals with 22q11.2 deletion syndrome (n=62) have significantly reduced total cortical surface area compared to age- and gender-matched controls (n=57; t(117) = -5.952, p < 0.001), while total cortical volume and mean cortical thickness do not significantly differ globally.",
-  "source_quote": "Both groups were matched in terms of total cortical volume, and mean CT across the cortex. However, individuals with 22q11.2DS had a significantly reduced total surface area of the brain overall (t(117) = − 5.952, p < 0.001) (see Table 1 for details).",
+  "source_quote": "Both groups were matched in terms of total cortical volume, and mean CT across the cortex. However, individuals with 22q11.2DS had a significantly reduced total surface area of the brain overall (t(117) = \u2212 5.952, p < 0.001) (see Table 1 for details).",
   "tissue": "cerebral cortex",
   "assay": "3T T1-weighted structural MRI FreeSurfer v6.0.0 global cortical morphometry",
-  "notes": "Table 1 reports Total SA 0.20 +/- 0.20 m^2 in 22q11.2DS vs 0.23 +/- 0.20 m^2 in controls (t(117) = -5.95, p < 0.001); Total Grey Vol 0.59 vs 0.64 L (p = 0.201); Average CT 2.72 vs 2.73 mm (p = 0.522). Participants aged 6-31 with WASI IQ >= 60."
+  "notes": "Table 1 reports Total SA 0.20 +/- 0.20 m^2 in 22q11.2DS vs 0.23 +/- 0.20 m^2 in controls (t(117) = -5.95, p < 0.001); Total Grey Vol 0.59 vs 0.64 L (p = 0.201); Average CT 2.72 vs 2.73 mm (p = 0.522). Participants aged 6-31 with WASI IQ >= 60. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer and OLS4 (MONDO/HP/UBERON/OBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000956",
+  "assay_id": "OBI:0002985"
 }

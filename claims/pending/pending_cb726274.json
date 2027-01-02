@@ -10,7 +10,23 @@
   "source_date": "2020-11-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -23,6 +39,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,8 +52,11 @@
   "pending_id": "cb726274",
   "evidence_strength": 3,
   "claim_text": "Within individuals with 22q11.2 deletion syndrome (n=62), full-scale IQ is positively correlated with total cortical volume (r = 0.602, p < 0.001) and total cortical surface area (r = 0.400, p = 0.001), whereas neither correlation is significant in typically developing controls (n=57).",
-  "source_quote": "A significant overall association was observed between IQ and total CV (r = 0.392, p < 0.001), as well as total SA (r = 429, p < 0.001), but not average CT (r = − 0.100, p = 0.278). These associations were also significant within the 22q11.2DS group (CV: r = 0.602, p < 0.001; SA: r = 0.400, p = 0.001), but not in the control group (CV: r = 0.185, p = 0.166; SA: r = 0.173, p = 0.194).",
+  "source_quote": "A significant overall association was observed between IQ and total CV (r = 0.392, p < 0.001), as well as total SA (r = 429, p < 0.001), but not average CT (r = \u2212 0.100, p = 0.278). These associations were also significant within the 22q11.2DS group (CV: r = 0.602, p < 0.001; SA: r = 0.400, p = 0.001), but not in the control group (CV: r = 0.185, p = 0.166; SA: r = 0.173, p = 0.194).",
   "tissue": "cerebral cortex",
   "assay": "Wechsler Abbreviated Scale of Intelligence (WASI) and 3T T1-weighted structural MRI FreeSurfer v6.0.0",
-  "notes": "Note paper typo in source quote: 'total SA (r = 429, p < 0.001)' is missing the decimal point (0.429). Average CT did not correlate with IQ overall (r = -0.100, p = 0.278)."
+  "notes": "Note paper typo in source quote: 'total SA (r = 429, p < 0.001)' is missing the decimal point (0.429). Average CT did not correlate with IQ overall (r = -0.100, p = 0.278). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer and OLS4 (MONDO/HP/UBERON/OBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable. Claim-only (DESIGN.md A7): within-22q11.2DS correlation between full-scale IQ and total cortical volume/surface area.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000956",
+  "assay_id": "OBI:0002985"
 }

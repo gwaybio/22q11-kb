@@ -10,19 +10,42 @@
   "source_date": "2020-11-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Two-site cohort from IoPPN London (N=28 22q11.2DS) and UCLA Semel Institute (N=34 22q11.2DS); participants previously published in Gudbrandsen et al. 2019 (PMID:30272146) and overlap with ENIGMA 22q11.2 Working Group multisite cohorts (e.g., PMID:29895892)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cerebral cortex morphology",
+    "object_id": "HP:0002538",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,8 +54,11 @@
   "pending_id": "0748bb37",
   "evidence_strength": 3,
   "claim_text": "Individuals with 22q11.2 deletion syndrome (n=62) exhibit significantly increased cortical thickness relative to controls (n=57) bilaterally in the dorsolateral prefrontal cortices (BA 8-11/24/32/46-47), medial occipital lobe (BA 17-19), pre- and post-central gyrus (BA 1-5), supramarginal gyrus (BA 40), and left middle temporal gyrus (BA 20-21/32/38).",
-  "source_quote": "Following correction for multiple comparisons (RFT-based cluster corrected, p < 0.05), individuals with 22q11.2DS relative to controls had significantly increased CT bilaterally in several spatially distributed clusters across the brain, including the dorsolateral-prefrontal cortices (DLPFC; approximate Brodmann area(s) [BA] 8–11/24/32/46–47), medial regions of the occipital lobe (BA 17–19), pre-and-post central gyrus (BA 1–5), supramarginal gyrus (BA 40), and left middle temporal gyrus (BA 20–21/32/38).",
+  "source_quote": "Following correction for multiple comparisons (RFT-based cluster corrected, p < 0.05), individuals with 22q11.2DS relative to controls had significantly increased CT bilaterally in several spatially distributed clusters across the brain, including the dorsolateral-prefrontal cortices (DLPFC; approximate Brodmann area(s) [BA] 8\u201311/24/32/46\u201347), medial regions of the occipital lobe (BA 17\u201319), pre-and-post central gyrus (BA 1\u20135), supramarginal gyrus (BA 40), and left middle temporal gyrus (BA 20\u201321/32/38).",
   "tissue": "cerebral cortex",
   "assay": "3T T1-weighted structural MRI FreeSurfer v6.0.0 vertex-wise cortical thickness GLM",
-  "notes": "GLM controlled for site, gender, IQ, relatedness, total SA, and linear/quadratic age; RFT cluster-corrected p < 0.05 (two-tailed). Cluster peaks remained stable at p < 0.01 and p < 0.001 with fewer clusters at p < 0.001."
+  "notes": "GLM controlled for site, gender, IQ, relatedness, total SA, and linear/quadratic age; RFT cluster-corrected p < 0.05 (two-tailed). Cluster peaks remained stable at p < 0.01 and p < 0.001 with fewer clusters at p < 0.001. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer and OLS4 (MONDO/HP/UBERON/OBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000956",
+  "assay_id": "OBI:0002985"
 }
