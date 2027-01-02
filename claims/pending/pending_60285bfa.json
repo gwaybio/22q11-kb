@@ -13,7 +13,33 @@
   "source_date": "2021-04-21",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0010173",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000786",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000151",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012673",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,11 +51,18 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "pelvic magnetic resonance imaging (T2-weighted)",
-  "notes": "Single-patient case report (n=1, 15-year-old Caucasian 46,XX girl with de novo 22q11.21 microduplication chr22:18890162-21900621). Ultrasound had shown a hypoplastic uterus (23 mm longitudinal diameter), while MRI confirmed absence of uterus and upper 2/3 of vagina; ovaries were in place and normal in size with small subcortical follicles, external genitalia and secondary sexual characteristics were normal, and standard blood biochemical tests were within normal range, establishing MRKH type 1 syndrome."
+  "assay_id": "OBI:0002985",
+  "notes": "Single-patient case report (n=1, 15-year-old Caucasian 46,XX girl with de novo 22q11.21 microduplication chr22:18890162-21900621). Ultrasound had shown a hypoplastic uterus (23 mm longitudinal diameter), while MRI confirmed absence of uterus and upper 2/3 of vagina; ovaries were in place and normal in size with small subcortical follicles, external genitalia and secondary sexual characteristics were normal, and standard blood biochemical tests were within normal range, establishing MRKH type 1 syndrome. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (MONDO/HP/OBI); RTX-KG2 local client unavailable (No module named 'literature.rtx_kg2'). Claim-only (semantic_triple: null, DESIGN.md A7) because the claim reports multiple co-occurring phenotypes (HP:0000786 primary amenorrhea, HP:0000151 aplasia of the uterus, HP:0012673 aplasia of the upper vagina) in a proband with both MONDO:0012020 and MONDO:0010173."
 }

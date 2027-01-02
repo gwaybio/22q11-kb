@@ -13,7 +13,83 @@
   "source_date": "2021-04-21",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0010173",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8318",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2812",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8216",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5297",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5625",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:65078",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:91179",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:3053",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6576",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:128989",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,13 +101,22 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "cell_type": "peripheral blood leukocyte",
+  "cell_type_id": "CL:0000738",
   "assay": "array-based comparative genomic hybridization (ISCA Consortium v2 4x180K oligo platform, hg19/GRCh37)",
-  "notes": "Single-patient case report (n=1, 15-year-old Caucasian 46,XX girl). Note minor internal rounding discrepancy in paper: Abstract and Fig. 4 report 3.01 Mb (matching 21900621 - 18890162 = 3,010,459 bp) while Results text says approximately 3.1 Mb. The 22q11.21 duplication was confirmed by FISH using a TBX1 probe (Cytocell LPU 014-S/LPU 014), and familial segregation across both parents, two unaffected brothers, and one sister (all with normal karyotypes and a-CGH) confirmed de novo origin. Note: paper writes PIK4A (alias for PI4KA)."
+  "assay_id": "OBI:0001393",
+  "notes": "Single-patient case report (n=1, 15-year-old Caucasian 46,XX girl). Note minor internal rounding discrepancy in paper: Abstract and Fig. 4 report 3.01 Mb (matching 21900621 - 18890162 = 3,010,459 bp) while Results text says approximately 3.1 Mb. The 22q11.21 duplication was confirmed by FISH using a TBX1 probe (Cytocell LPU 014-S/LPU 014), and familial segregation across both parents, two unaffected brothers, and one sister (all with normal karyotypes and a-CGH) confirmed de novo origin. Note: paper writes PIK4A (alias for PI4KA). Grounded 2027-01-02 via SRI Name Resolver (taxon=NCBITaxon:9606 for genes), SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (MONDO/UBERON/CL/OBI); RTX-KG2 local client unavailable (No module named 'literature.rtx_kg2'). Claim-only (semantic_triple: null, DESIGN.md A7) because the claim reports co-occurrence of a multi-gene (~3.1 Mb, 13 OMIM-morbid genes) 22q11.21 microduplication (MONDO:0012020) with MRKH type 1 syndrome (MONDO:0010173), with no Disease-Disease predicate in edge_constraints.yaml."
 }
