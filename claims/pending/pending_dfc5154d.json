@@ -14,12 +14,38 @@
   "knowledge_level": "observation",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011613",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001719",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001629",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -37,11 +63,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "dfc5154d",
   "claim_type": "phenotype_association",
   "claim_text": "DiGeorge syndrome can manifest with complex congenital cardiac anomalies comprising type B interrupted aortic arch, double outlet right ventricle, and ventricular septal defect requiring multiple childhood cardiac operations.",
   "source_quote": "He has a history of DiGeorge syndrome and congenital cardiac anomalies including type B interrupted aortic arch, double outlet right ventricle, and VSD requiring multiple operations in childhood.",
-  "notes": "Single-patient clinical case report of a 42-year-old man with DiGeorge syndrome (n = 1)."
+  "notes": "Single-patient clinical case report of a 42-year-old man with DiGeorge syndrome (n = 1). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO): MONDO:0008564 (DiGeorge syndrome), MONDO:0018923 (22q11.2 deletion syndrome, project anchor), HP:0011613 (Interrupted aortic arch type B), HP:0001719 (Double outlet right ventricle), HP:0001629 (Ventricular septal defect), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): composite multi-phenotype congenital cardiac presentation with surgical history. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

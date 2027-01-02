@@ -14,12 +14,38 @@
   "knowledge_level": "observation",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005146",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -37,11 +63,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "b7948549",
   "claim_type": "clinical_outcome",
   "claim_text": "Childhood hospitalizations for congenital heart disease surgery in a patient with DiGeorge syndrome resulted in severe post-traumatic stress disorder (PTSD) and anxiety, leading to absent medical follow-up until adulthood.",
   "source_quote": "Hospitalizations in childhood resulted in severe post-traumatic stress disorder and anxiety (not currently on psychiatric medications), which led to absent follow-up until the current presentation.",
-  "notes": "Single-patient clinical case report of a 42-year-old man with DiGeorge syndrome (n = 1); PTSD also drove the patient's strong preference to avoid redo open surgery."
+  "notes": "Single-patient clinical case report of a 42-year-old man with DiGeorge syndrome (n = 1); PTSD also drove the patient's strong preference to avoid redo open surgery. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO): MONDO:0008564 (DiGeorge syndrome), MONDO:0018923 (22q11.2 deletion syndrome, project anchor), MONDO:0005453 (congenital heart disease), MONDO:0005146 (post-traumatic stress disorder), HP:0000739 (Anxiety), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): psychosocial/clinical outcome of childhood surgical hospitalizations resulting in PTSD, anxiety, and lost follow-up. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
