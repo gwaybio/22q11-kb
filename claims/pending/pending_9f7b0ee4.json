@@ -8,7 +8,13 @@
   "source_date": "2022-06-08",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +25,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,6 +42,9 @@
   "knowledge_level": "statistical_association",
   "tissue": "brain",
   "assay": "resting-state fMRI functional connectome nodal strength",
-  "notes": "Negative result for unimodal functional nodal strength across 245 Brainnetome ROIs; post-hoc ROI-to-ROI connectivity did show group differences (Fig. 2S/3S).",
-  "source_quote": "In terms of node strengths of the functional connectome, no significant group difference was found."
+  "notes": "Negative result for unimodal functional nodal strength across 245 Brainnetome ROIs; post-hoc ROI-to-ROI connectivity did show group differences (Fig. 2S/3S). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens), UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null, DESIGN.md A7): null statistical finding (no significant between-group difference in resting-state functional connectome nodal strength). RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "source_quote": "In terms of node strengths of the functional connectome, no significant group difference was found.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000955",
+  "assay_id": "OBI:0002985"
 }

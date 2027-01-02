@@ -8,7 +8,13 @@
   "source_date": "2022-06-08",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +25,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,6 +42,8 @@
   "knowledge_level": "statistical_association",
   "tissue": "inferior temporal cortex, superior parietal lobule, lateral occipital cortex, and subcortical brain regions",
   "assay": "resting-state fMRI and diffusion-weighted MRI (graph signal processing structural decoupling index)",
-  "notes": "Age and motion (average FD after scrubbing) included as nuisance regressors; FDR-corrected. Table 2 subcortical regions with higher FSD include right rostral hippocampus (q=0.0228), right ventral caudate (q=0.0116), right dorsolateral putamen (q=0.0071), and right medial prefrontal/rostral temporal thalamus (q=0.0149/0.0409).",
-  "source_quote": "Comparing the average regional SDI between patients with 22q11DS and HCs, 48 out of 245 brain regions remained significantly different across the groups after multiple comparisons correction (Fig. 1D). Regions with significantly higher FSD in patients with 22q11DS (yellow nodes) were mainly clustered in inferior temporal, superior parietal, lateral occipital cortex and subcortical areas."
+  "notes": "Age and motion (average FD after scrubbing) included as nuisance regressors; FDR-corrected. Table 2 subcortical regions with higher FSD include right rostral hippocampus (q=0.0228), right ventral caudate (q=0.0116), right dorsolateral putamen (q=0.0071), and right medial prefrontal/rostral temporal thalamus (q=0.0149/0.0409). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens), OBI:0002985 (magnetic resonance imaging assay); tissue_id left null (multiple distinct cortical and subcortical brain regions). Claim-only (semantic_triple: null, DESIGN.md A7): quantitative multimodal fMRI-dMRI structural decoupling index (SDI) comparison without an exact HPO phenotype term. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "source_quote": "Comparing the average regional SDI between patients with 22q11DS and HCs, 48 out of 245 brain regions remained significantly different across the groups after multiple comparisons correction (Fig. 1D). Regions with significantly higher FSD in patients with 22q11DS (yellow nodes) were mainly clustered in inferior temporal, superior parietal, lateral occipital cortex and subcortical areas.",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0002985"
 }

@@ -8,7 +8,18 @@
   "source_date": "2022-06-08",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,6 +47,8 @@
   "knowledge_level": "statistical_association",
   "tissue": "inferior temporal gyrus, superior temporal gyrus, parahippocampal gyrus, and putamen",
   "assay": "resting-state fMRI, diffusion-weighted MRI (structural decoupling index), and Structured Interview for Prodromal Syndrome (SIPS)",
-  "notes": "Behavioral PLS-C LC1 (p=0.017, N=55). Table 3 negative brain saliences (stronger FSD with more severe positive symptoms): inferior temporal gyrus BA 20 (-2.47 to -3.32), superior temporal gyrus (-2.34 to -2.48), parahippocampal gyrus including bilateral entorhinal cortex BA 28/34 (-3.35 L, -3.45 R) and rostral BA 35/36 (-3.54 R), and right ventromedial putamen (-2.85).",
-  "source_quote": "On the contrary, brain activity is more aligned with structure in inferior and superior temporal gyrus, parahippocampal gyrus, and putamen (blue regions in Fig. 2A)."
+  "notes": "Behavioral PLS-C LC1 (p=0.017, N=55). Table 3 negative brain saliences (stronger FSD with more severe positive symptoms): inferior temporal gyrus BA 20 (-2.47 to -3.32), superior temporal gyrus (-2.34 to -2.48), parahippocampal gyrus including bilateral entorhinal cortex BA 28/34 (-3.35 L, -3.45 R) and rostral BA 35/36 (-3.54 R), and right ventromedial putamen (-2.85). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis; normalizes to MONDO:0005485 in SRI Node Normalizer, kept as HP:0000709 for SIPS positive psychotic symptom severity), NCBITaxon:9606 (Homo sapiens), OBI:0002985 (magnetic resonance imaging assay); tissue_id left null (multiple regions: inferior/superior temporal gyrus, parahippocampal gyrus, putamen). Claim-only (semantic_triple: null, DESIGN.md A7): within-22q11.2DS multivariate PLS-C correlation between SIPS positive psychotic symptom severity and regional SDI. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "source_quote": "On the contrary, brain activity is more aligned with structure in inferior and superior temporal gyrus, parahippocampal gyrus, and putamen (blue regions in Fig. 2A).",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0002985"
 }

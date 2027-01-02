@@ -8,7 +8,18 @@
   "source_date": "2022-06-08",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,6 +47,9 @@
   "knowledge_level": "statistical_association",
   "tissue": "brain",
   "assay": "resting-state fMRI and diffusion-weighted MRI connectome nodal strength with PLS-C and SIPS",
-  "notes": "Negative result demonstrating that multimodal function-structure dependency (SDI) captures psychosis-related regional alterations not detected by unimodal nodal strength measures alone.",
-  "source_quote": "PLS-C analysis performed for functional and structural node strength measures separately in both cases resulted in no significant components."
+  "notes": "Negative result demonstrating that multimodal function-structure dependency (SDI) captures psychosis-related regional alterations not detected by unimodal nodal strength measures alone. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis; normalizes to MONDO:0005485 in SRI Node Normalizer, kept as HP:0000709 for SIPS positive psychotic symptom severity), NCBITaxon:9606 (Homo sapiens), UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null, DESIGN.md A7): null statistical finding (no significant PLS-C association between unimodal nodal strength and positive psychotic symptom severity). RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "source_quote": "PLS-C analysis performed for functional and structural node strength measures separately in both cases resulted in no significant components.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000955",
+  "assay_id": "OBI:0002985"
 }
