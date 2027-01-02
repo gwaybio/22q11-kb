@@ -11,7 +11,18 @@
   "source_date": "2022-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -24,15 +35,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "161b2f10",
   "claim_text": "During facial emotion identification, an emotional memory network component (PC5: hippocampus, amygdala, entorhinal cortex, ventromedial prefrontal cortex, and bilateral hand sensorimotor activation with thalamus, anterior cingulate cortex, and insula suppression) shows a single early peak around 7.5 s in 22q11.2 deletion syndrome (n=58) rather than the biphasic profile (4.5 s negative, 13.5 s positive) in controls (n=58) (Time4 x 22q, beta = -5.5e-4, p = 5.4e-4, df = 2200).",
   "source_quote": "However, individuals with 22q11.2DS had only one early peak around 7.5 s (Fig. 2b, c; Time4 × 22q, β = −5.5 × 10−4, p = 5.4 × 10−4, df = 2200). The spatial map of PC5 showed engagement of the hippocampus, amygdala, entorhinal cortex, ventromedial prefrontal cortex, and bilateral hand motor sensorimotor cortices with suppression of thalamus, anterior cingulate cortex, and insula (Fig. 2a).",
   "tissue": "brain",
+  "tissue_id": "UBERON:0000955",
   "assay": "task-based BOLD fMRI (emotion identification task)",
-  "notes": "Multilevel growth model on CPCA PC5 temporal scores controlling for age, sex, total brain volume, mean framewise displacement, and handedness."
+  "assay_id": "OBI:0002985",
+  "notes": "Multilevel growth model on CPCA PC5 temporal scores controlling for age, sex, total brain volume, mean framewise displacement, and handedness. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0012638 (Abnormal nervous system physiology), NCBITaxon:9606 (Homo sapiens), UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): quantitative task-based BOLD fMRI CPCA PC5 temporal activation dynamics have no exact HPO phenotype term. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

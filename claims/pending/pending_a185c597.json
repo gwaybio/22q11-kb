@@ -11,7 +11,23 @@
   "source_date": "2022-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -24,15 +40,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "a185c597",
   "claim_text": "In 22q11.2 deletion syndrome, spatial differences in cortical thickness do not show statistically significant alignment beyond spatial covariance expectations with any of the five task-evoked facial emotion identification fMRI activation patterns (PC1-PC5; all pspinFDR > 0.05 across 500 spatial-covariance-preserving permutations).",
   "source_quote": "The MAV of cortical thickness within any PC map did not differ from that which would be expected due to spatial covariance (Fig. 4a; all pspinFDR > 0.05).",
   "tissue": "cerebral cortex",
+  "tissue_id": "UBERON:0000956",
   "assay": "structural T1-weighted MRI and task-based BOLD fMRI (spatial permutation spin test)",
-  "notes": "Null structure-function alignment finding: cortical thickness difference map from Sun et al. (PMID:29895892) tested against bootstrap-thresholded (p < 1e-4) cortical loadings of PC1-PC5 using 500 permutations."
+  "assay_id": "OBI:0002985",
+  "notes": "Null structure-function alignment finding: cortical thickness difference map from Sun et al. (PMID:29895892) tested against bootstrap-thresholded (p < 1e-4) cortical loadings of PC1-PC5 using 500 permutations. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002538 (Abnormal cerebral cortex morphology), HP:0012638 (Abnormal nervous system physiology), NCBITaxon:9606 (Homo sapiens), UBERON:0000956 (cerebral cortex), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): null statistical spatial structure-function alignment finding between cortical thickness differences and task-based fMRI PC1-PC5 maps. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
