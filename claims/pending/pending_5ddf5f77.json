@@ -8,7 +8,33 @@
   "source_date": "2025-07-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002616",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001166",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001962",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031972",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,15 +46,20 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0010172",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +74,5 @@
   "tissue": "aortic root",
   "assay": "echocardiogram",
   "source_quote": "Subsequently, a 9-year-old girl was referred to us for episodic palpitation and lightheadedness. Her clinical examination was normal except for arachnodactyly. Echocardiogram showed a structurally normal heart with a trileaflet aortic valve and aortic root dilatation [Figure 1b and Video 3]. The root measured 27.4 mm (z-score: +2.78).",
-  "notes": "Case report (Patient 2). CNV analysis confirmed a partial 22q11 deletion encompassing TBX1 (reported as 0.364 Mbp, chr 22:19711356-19748823) and no causative variant in aortopathy genes. Refs #2768."
+  "notes": "Case report (Patient 2). CNV analysis confirmed a partial 22q11 deletion encompassing TBX1 (reported as 0.364 Mbp, chr 22:19711356-19748823) and no causative variant in aortopathy genes. Refs #2768. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-phenotype single-case clinical and echocardiographic observation with quantitative measurements. Entities: MONDO:0018923 (22q11.2 deletion syndrome; project anchor confirmed in notes), HP:0002616 (Aortic root aneurysm / dilatation), HP:0001166 (Arachnodactyly), HP:0001962 (Palpitations), HP:0031972 (Presyncope / lightheadedness); Context: NCBITaxon:9606 (Homo sapiens), UBERON:0010172 (bulb of aorta / aortic root); assay_id left null (no exact OBI term for echocardiogram)."
 }

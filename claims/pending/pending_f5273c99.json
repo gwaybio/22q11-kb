@@ -8,7 +8,33 @@
   "source_date": "2025-07-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002616",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0006664",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0030966",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,15 +46,20 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0010172",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +74,5 @@
   "tissue": "aortic root",
   "assay": "echocardiogram",
   "source_quote": "A 2-year-old girl was referred to us for evaluation of suboptimal weight gain. The child exhibited some facial features suggestive of DiGeorge syndrome. Echocardiogram showed a moderate-sized atrial septal defect. The aortic valve was trileaflet, and the aortic root was dilated, measuring 18.6 mm (z-score: +2.7) [Figure 1a and Video 1]. There was a crossed origin of the pulmonary arteries, although both branches were unobstructed [Video 2].",
-  "notes": "Case report (Patient 1). CNV analysis confirmed a 2.91 Mbp 22q11 deletion (chr 22: 18653509-21563411) and no causative variant in aortopathy genes. Refs #2768."
+  "notes": "Case report (Patient 1). CNV analysis confirmed a 2.91 Mbp 22q11 deletion (chr 22: 18653509-21563411) and no causative variant in aortopathy genes. Refs #2768. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-phenotype single-case echocardiographic observation with quantitative measurements (aortic root dilatation, moderate ASD, crossed pulmonary arteries). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008564 (DiGeorge syndrome), HP:0002616 (Aortic root aneurysm / dilatation), MONDO:0006664 (atrial septal defect; normalized from HP:0001631), HP:0030966 (Abnormal pulmonary artery morphology; closest HPO for crossed pulmonary arteries); Context: NCBITaxon:9606 (Homo sapiens), UBERON:0010172 (bulb of aorta / aortic root); assay_id left null (no exact OBI term for echocardiogram)."
 }

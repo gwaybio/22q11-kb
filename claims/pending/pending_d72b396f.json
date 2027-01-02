@@ -8,7 +8,23 @@
   "source_date": "2025-07-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005561",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +36,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -32,7 +53,7 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0000537",
   "variant": null,
   "pending_id": "d72b396f",
   "claim_text": "In a pediatric patient evaluated for suspected aortopathy with no potentially causative variant in aortopathy genes, copy number variant analysis identified a partial deletion of the 22q11 region (reported as 0.364 Mbp, chr 22:19711356-19748823) encompassing the TBX1 gene.",
@@ -43,5 +64,5 @@
   "tissue": null,
   "assay": "copy number variant analysis",
   "source_quote": "Both children underwent genetic testing because of a suspected aortopathy. No potentially causative variant was identified in the aortopathy genes. However, a deletion of the 22q11 region was identified in both children on copy number variant analysis (a 2.91 Mbp deletion (chr 22: 18653509-21563411) in the first child and a 0.364 Mbp partial deletion (chr 22:19711356-19748823) in the second child, which included the TBX1 gene).",
-  "notes": "Case report (Patient 2: 9-year-old girl with isolated aortic root dilatation 27.4 mm, z-score +2.78, structurally normal heart, arachnodactyly, negative ophthalmological evaluation). Paper typo note: deletion size is stated as 0.364 Mbp while coordinates chr 22:19711356-19748823 span 37,467 bp; quoted verbatim. Refs #2768."
+  "notes": "Case report (Patient 2: 9-year-old girl with isolated aortic root dilatation 27.4 mm, z-score +2.78, structurally normal heart, arachnodactyly, negative ophthalmological evaluation). Paper typo note: deletion size is stated as 0.364 Mbp while coordinates chr 22:19711356-19748823 span 37,467 bp; quoted verbatim. Refs #2768. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a single-patient diagnostic CNV finding of a partial 22q11 deletion encompassing TBX1 in suspected aortopathy. Entities: MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:6899 (TBX1), MONDO:0005561 (aortic disorder); Context: NCBITaxon:9606 (Homo sapiens), OBI:0000537 (copy number variation profiling assay)."
 }
