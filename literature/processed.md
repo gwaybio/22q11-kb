@@ -713,3 +713,4 @@
 | Bakker 2016 | 27828960 | 15 | 2027-01-01 | f5c91ccc, c58decab, 963fdffe, d3fd962f, 9f2ec225, fcc2dc8a, a57b3a83, 5b2bfe98, 1d4dccb2, bb60e6f7, f9596d68, 532c654b, 9b75e60e, a3424972, 611860ff |
 | Niemi 2018 | 30258228 | 0 | 2027-01-01 | out of scope (0 claims) |
 | Chow 2011 | 21362743 | 9 | 2027-01-01 | 02c78f71, 7f15414a, fb33c3d7, 5286d369, 751e107e, fff28df9, ef08ce25, 1803d2b7, 83c46939 |
+| Fromer 2014 | 24463507 | 0 | 2027-01-01 | out of scope (0 claims) |
