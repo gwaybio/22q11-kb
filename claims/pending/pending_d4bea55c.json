@@ -13,11 +13,29 @@
   "source_date": "2009-02-24",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002023",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Anal atresia",
+    "object_id": "HP:0002023",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "She had an imperforate anus (with no fistula) requiring a colostomy, which was reversed when she was 18 months old.",
   "curation_history": [
@@ -25,12 +43,19 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "anus",
+  "tissue_id": "UBERON:0001245",
   "assay": "MLPA and array CGH",
-  "notes": "Single case report (n=1). Proband with de novo ~1.4-Mb atypical 22q11.2 deletion spanning LCR4 (19,405,634-20,797,302 bp minimum)."
+  "notes": "Single case report (n=1). Proband with de novo ~1.4-Mb atypical 22q11.2 deletion spanning LCR4 (19,405,634-20,797,302 bp minimum). Grounded via SRI Name Resolver + SRI Node Normalizer (accessed 2027-01-01); HP:0002023 (Anal atresia / imperforate anus) retained for Phenotype node; RTX-KG2 TRAPI endpoint unavailable during batch check."
 }
