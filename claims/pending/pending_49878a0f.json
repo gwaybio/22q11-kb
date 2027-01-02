@@ -8,7 +8,23 @@
   "source_date": "2001-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8214",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5625",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +36,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -36,7 +57,7 @@
   "assay": "BAC/PAC/cosmid physical mapping and PCR marker analysis",
   "assay_id": null,
   "variant": null,
-  "notes": "Physical map of human 22q11 sc11.1a and sc11.1b loci (~1 Mb apart, inverted orientation). A full-length HERV-K101 provirus distinguishes proximal sc11.1a between POX2-2 and D22S1660.",
+  "notes": "Physical map of human 22q11 sc11.1a and sc11.1b loci (~1 Mb apart, inverted orientation). A full-length HERV-K101 provirus distinguishes proximal sc11.1a between POX2-2 and D22S1660. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606); RTX-KG2 N/A (claim-only). Claim-only (semantic_triple: null per DESIGN.md A7): physical map / genomic locus architecture of two inverted sc11.1 repeat loci. Entities: NCBIGene:8214 (DGCR6), NCBIGene:5625 (PRODH), MONDO:0018923 (22q11.2 deletion syndrome); context: NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded.",
   "pending_id": "49878a0f",
   "claim_text": "On human chromosome 22q11, the duplicated sc11.1 repeat exists as two inverted loci demarcated by markers 444P24Sp6 and D22S1660 that each contain DGCR6 and PRODH sequences, with proximal sc11.1a adjacent to the proximal 1.5 Mb/3 Mb VCFS/DGS deletion breakpoint LCR22 and distal sc11.1b adjacent to the distal 1.5 Mb breakpoint LCR22.",
   "claim_type": "molecular_function",

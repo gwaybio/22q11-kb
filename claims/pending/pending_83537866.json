@@ -8,7 +8,28 @@
   "source_date": "2001-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q14129",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O35347",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O73770",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P22468",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +41,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -36,7 +62,7 @@
   "assay": "multiple protein sequence alignment",
   "assay_id": null,
   "variant": null,
-  "notes": "Highest homology between vertebrate DGCR6 and Drosophila gdl (31% overall identity) spans human amino acids 140-188.",
+  "notes": "Highest homology between vertebrate DGCR6 and Drosophila gdl (31% overall identity) spans human amino acids 140-188. Grounded 2027-01-01 via UniProtKB REST API + SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 N/A (claim-only). Claim-only (semantic_triple: null per DESIGN.md A7): multi-object cross-species protein homology comparison across four orthologs. Entities: UniProtKB:Q14129 (human DGCR6, NCBIGene:8214), UniProtKB:O35347 (mouse Dgcr6, NCBIGene:13353), UniProtKB:O73770 (chicken DGCR6, NCBIGene:395907), UniProtKB:P22468 (Drosophila gdl, NCBIGene:3772583); context: NCBITaxon:9606 (Homo sapiens).",
   "pending_id": "83537866",
   "claim_text": "Human DGCR6 shares 92% amino acid identity with mouse Dgcr6, 77% amino acid identity with chicken Dgcr6, and 30-35% amino acid identity with the Drosophila melanogaster gonadal (gdl) homolog.",
   "claim_type": "molecular_function",

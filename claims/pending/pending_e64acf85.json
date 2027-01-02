@@ -8,11 +8,28 @@
   "source_date": "2001-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8214",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:85359",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "DGCR6",
+    "subject_id": "NCBIGene:8214",
+    "predicate": "HOMOLOGOUS_TO",
+    "object": "DGCR6L",
+    "object_id": "NCBIGene:85359"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,23 +37,28 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "fetal spleen",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002106",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "cDNA PCR amplification, subcloning, and Sanger sequencing",
   "assay_id": null,
   "variant": null,
-  "notes": "GenBank accessions AF228707 (DGCR6) and AF228708 (DGCR6L); 32 single-nucleotide differences between the two cDNAs. Note: source text contains typo DGCRL for DGCR6L.",
+  "notes": "GenBank accessions AF228707 (DGCR6) and AF228708 (DGCR6L); 32 single-nucleotide differences between the two cDNAs. Note: source text contains typo DGCRL for DGCR6L. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 (UBERON); RTX-KG2 unavailable (literature.rtx_kg2 absent). Triple: NCBIGene:8214 (DGCR6) HOMOLOGOUS_TO NCBIGene:85359 (DGCR6L); context: NCBITaxon:9606 (Homo sapiens), UBERON:0002106 (spleen); composite assay left ungrounded.",
   "pending_id": "e64acf85",
   "claim_text": "Human chromosome 22q11 contains two functional paralogous genes, proximal DGCR6 (in sc11.1a, PAC 423N14) and distal DGCR6L (in sc11.1b, BAC 444P24), which yield ~1200 bp cDNAs sharing 97% nucleotide sequence identity and share an identical genomic structure of five exons of equal length with conserved intron/exon boundaries.",
   "claim_type": "molecular_function",
