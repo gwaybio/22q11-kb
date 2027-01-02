@@ -8,7 +8,18 @@
   "source_date": "2026-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001197",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,10 +32,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "a16b94f3",
   "claim_text": "Among 47 confirmed true-positive prenatal 22q11.2 deletion syndrome cases with ultrasound data, 40.4% (19/47; median gestational age 11 weeks) lacked 22q11.2DS-associated prenatal ultrasound anomalies, including 16 with no reported ultrasound anomalies and 3 with non-specific anomalies.",
   "claim_type": "phenotype_association",
@@ -33,5 +50,5 @@
   "knowledge_level": "observation",
   "assay": "prenatal ultrasound",
   "source_quote": "The remaining 19 (40.4%; median gestational age 11 weeks) true-positive cases with ultrasound data did not have reported findings suggestive of 22q11.2DS; 3 had anomalies not commonly associated with 22q11.2DS, and 16 reported no ultrasound anomalies (Table 2).",
-  "notes": "Demonstrates that a substantial proportion of prenatally confirmed 22q11.2DS cases would not be detected by ultrasound-based anomaly screening alone."
+  "notes": "Demonstrates that a substantial proportion of prenatally confirmed 22q11.2DS cases would not be detected by ultrasound-based anomaly screening alone. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer (MONDO:0018923, HP:0001197, NCBITaxon:9606); claim-only (semantic_triple: null, DESIGN.md A7) for natural-history / incomplete prenatal ultrasound penetrance observation; RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }

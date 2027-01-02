@@ -8,7 +8,18 @@
   "source_date": "2026-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001197",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,10 +32,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "158361b0",
   "claim_text": "Among pregnancies with a high-risk SNP-based prenatal cfDNA screening result for 22q11.2 deletion syndrome and 22q11.2DS-associated prenatal ultrasound anomalies (n=31), the positive predictive value was 90.3% (28 true positives and 3 false positives; 95% CI: 74.2%-98.0%).",
   "claim_type": "clinical_outcome",
@@ -33,5 +50,5 @@
   "knowledge_level": "statistical_association",
   "assay": "SNP-based prenatal cell-free DNA (cfDNA) screening, prenatal ultrasound, and confirmatory genetic testing",
   "source_quote": "The right bar shows the PPV among all screen-positive cases with 22q11.2DS-associated ultrasound anomalies (n = 31; 28 true positives and 3 false positives; 90.3%, 95% CI, 74.2%–98.0%), defined as any cardiac defect, any renal anomaly, increased nuchal translucency, absent or hypoplastic thymus, or presence of a cystic hygroma or cleft palate.",
-  "notes": "22q11.2DS-associated ultrasound anomalies were defined as any cardiac defect, any renal anomaly, increased nuchal translucency, absent or hypoplastic thymus, cystic hygroma, or cleft palate."
+  "notes": "22q11.2DS-associated ultrasound anomalies were defined as any cardiac defect, any renal anomaly, increased nuchal translucency, absent or hypoplastic thymus, cystic hygroma, or cleft palate. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer (MONDO:0018923, HP:0001197, NCBITaxon:9606); claim-only (semantic_triple: null, DESIGN.md A7) for stratified diagnostic PPV clinical performance metric; RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }
