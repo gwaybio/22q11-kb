@@ -11,31 +11,52 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0017146",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002353",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Cardiff_ECHO_cohort_shared_with_Donnelly2022_PMID:36039635"
   ],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "brain",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000955",
   "genotype": "22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
   "assay": "overnight ambulatory sleep-wake EEG with conductance-based thalamocortical Dynamic Causal Modelling",
-  "assay_id": null,
+  "assay_id": "OBI:0002186",
   "variant": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "4f5f804f",
@@ -45,5 +66,5 @@
   "evidence_type": "ECO:0007672",
   "knowledge_level": "prediction",
   "source_quote": "Across all vigilance states, increases in NMDA-R gain consistently produced the largest and most reliable improvements in alignment with sibling PSDs. These effects were particularly pronounced during N2 and N3 sleep, yielding effect sizes of 0.32 and 0.45, respectively (Fig. 3A).",
-  "notes": "In silico virtual pharmacology perturbation of global receptor gain parameters (AMPA, NMDA, GABA-A, GABA-B) in a conductance-based thalamocortical DCM fitted to Cz sleep-wake EEG from the Cardiff University ECHO study (22q11.2DS n=28, age M=14.6 SD=3.4; sibling controls n=17, age M=13.7 SD=3.4). Effect size = proportional reduction in MSE between group-averaged PSDs; statistical significance assessed via 1,000 permutations. Implicates NMDA receptor hypofunction; preclinical experimental validation in mouse models is pending."
+  "notes": "In silico virtual pharmacology perturbation of global receptor gain parameters (AMPA, NMDA, GABA-A, GABA-B) in a conductance-based thalamocortical DCM fitted to Cz sleep-wake EEG from the Cardiff University ECHO study (22q11.2DS n=28, age M=14.6 SD=3.4; sibling controls n=17, age M=13.7 SD=3.4). Effect size = proportional reduction in MSE between group-averaged PSDs; statistical significance assessed via 1,000 permutations. Implicates NMDA receptor hypofunction; preclinical experimental validation in mouse models is pending. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO:0018923, GO:0017146, HP:0002353, NCBITaxon:9606, UBERON:0000955, OBI:0002186); claim-only (semantic_triple: null, DESIGN.md A7 — in silico receptor-class DCM gain perturbation with no single-gene/drug Biolink predicate); RTX-KG2 triple check N/A."
 }

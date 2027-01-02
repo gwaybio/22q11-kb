@@ -11,31 +11,52 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0017146",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002353",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Cardiff_ECHO_cohort_shared_with_Donnelly2022_PMID:36039635"
   ],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "brain",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000955",
   "genotype": "22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
   "assay": "overnight ambulatory sleep-wake EEG with conductance-based thalamocortical Dynamic Causal Modelling",
-  "assay_id": null,
+  "assay_id": "OBI:0002186",
   "variant": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "d0f7af71",
@@ -45,5 +66,5 @@
   "evidence_type": "ECO:0007672",
   "knowledge_level": "prediction",
   "source_quote": "These analyses revealed that the observed alignment benefits were primarily driven by increased NMDA-R conductance on the self-connections of superficial pyramidal cells, and on the NMDA-R connections from spiny stellate cells to pyramidal cells in the superficial layers (supplementary materials 7.6).",
-  "notes": "Targeted individual parameter perturbation analysis (scaling each NMDA-R synaptic conductance parameter by alpha in [0, 2] while holding others fixed) in the Cardiff University ECHO sleep EEG cohort (22q11.2DS n=28, sibling controls n=17). Computational prediction from group-averaged Cz PSDs."
+  "notes": "Targeted individual parameter perturbation analysis (scaling each NMDA-R synaptic conductance parameter by alpha in [0, 2] while holding others fixed) in the Cardiff University ECHO sleep EEG cohort (22q11.2DS n=28, sibling controls n=17). Computational prediction from group-averaged Cz PSDs. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO:0018923, GO:0017146, HP:0002353, NCBITaxon:9606, UBERON:0000955, OBI:0002186); claim-only (semantic_triple: null, DESIGN.md A7 — in silico circuit-level NMDA-R conductance localization); RTX-KG2 triple check N/A."
 }
