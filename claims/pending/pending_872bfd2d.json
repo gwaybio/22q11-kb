@@ -17,14 +17,25 @@
   "knowledge_level": "statistical_association",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "overlapping_cohorts: CLOZUK, ISC, and MGS samples previously analyzed in Rees et al. 2014 (PMID:24311552, PMID:24217254) and ISC 2008 (PMID:18668038)"
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -35,7 +46,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "genome-wide SNP microarray CNV calling",
-  "assay_id": null,
+  "assay_id": "OBI:0001274",
   "variant": null,
   "source_quote": "Moreover, association of individual CNV loci was not affected when statistical tests were used that accounted for gender. These results confirm that associations between schizophrenia and 11 specific risk CNVs and the protective 22q11.2 duplication are robust to differences in gender proportion in case and control samples.",
   "curation_history": [
@@ -43,7 +54,12 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
-  "notes": "Table 1: 22q11.2 duplication observed in 2/13,276 schizophrenia cases (0.01% in males, 0.02% in females) vs 17/17,863 controls (0.07% in males, 0.12% in females); unadjusted two-sided Fisher's exact test OR = 0.15 (95% CI 0.02-0.67), P = 0.0043; gender-stratified two-sided Cochran-Mantel-Haenszel exact test OR = 0.18 (95% CI 0.02-0.77), P = 0.014. Combined CLOZUK, ISC, and MGS cohorts (9,172 male and 4,104 female cases; 8,807 male and 9,056 female controls)."
+  "notes": "Table 1: 22q11.2 duplication observed in 2/13,276 schizophrenia cases (0.01% in males, 0.02% in females) vs 17/17,863 controls (0.07% in males, 0.12% in females); unadjusted two-sided Fisher's exact test OR = 0.15 (95% CI 0.02-0.67), P = 0.0043; gender-stratified two-sided Cochran-Mantel-Haenszel exact test OR = 0.18 (95% CI 0.02-0.77), P = 0.014. Combined CLOZUK, ISC, and MGS cohorts (9,172 male and 4,104 female cases; 8,807 male and 9,056 female controls). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (khepri lookup-ids): MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), MONDO:0005090 (schizophrenia), NCBITaxon:9606 (Homo sapiens), OBI:0001274 (genotyping by array assay); genotype_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): protective Disease-to-Disease statistical association has no valid predicate in edge_constraints.yaml. RTX-KG2 TRAPI check unavailable locally (literature.rtx_kg2 absent)."
 }

@@ -15,16 +15,39 @@
   "status": "pending",
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Schizophrenia",
+    "object_id": "HP:0100753",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "overlapping_cohorts: CLOZUK, ISC, and MGS samples previously analyzed in Rees et al. 2014 (PMID:24311552, PMID:24217254) and ISC 2008 (PMID:18668038)"
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -35,7 +58,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "genome-wide SNP microarray CNV calling",
-  "assay_id": null,
+  "assay_id": "OBI:0001274",
   "variant": null,
   "source_quote": "Moreover, association of individual CNV loci was not affected when statistical tests were used that accounted for gender. These results confirm that associations between schizophrenia and 11 specific risk CNVs and the protective 22q11.2 duplication are robust to differences in gender proportion in case and control samples.",
   "curation_history": [
@@ -43,7 +66,12 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
-  "notes": "Table 1: 22q11.2 deletion observed in 48/13,276 schizophrenia cases (0.32% in males, 0.46% in females) vs 0/17,863 controls (0.00% in males, 0.00% in females); unadjusted two-sided Fisher's exact test OR = NA (95% CI 16.90-inf), P = 1.61e-18; gender-stratified two-sided Cochran-Mantel-Haenszel exact test OR = NA (95% CI 18.14-inf), P = 7.70e-19. Combined CLOZUK, ISC, and MGS cohorts (9,172 male and 4,104 female cases; 8,807 male and 9,056 female controls)."
+  "notes": "Table 1: 22q11.2 deletion observed in 48/13,276 schizophrenia cases (0.32% in males, 0.46% in females) vs 0/17,863 controls (0.00% in males, 0.00% in females); unadjusted two-sided Fisher's exact test OR = NA (95% CI 16.90-inf), P = 1.61e-18; gender-stratified two-sided Cochran-Mantel-Haenszel exact test OR = NA (95% CI 18.14-inf), P = 7.70e-19. Combined CLOZUK, ISC, and MGS cohorts (9,172 male and 4,104 female cases; 8,807 male and 9,056 female controls). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (khepri lookup-ids): MONDO:0018923 (22q11.2 deletion syndrome), HP:0100753 (Schizophrenia), MONDO:0005090 (schizophrenia), NCBITaxon:9606 (Homo sapiens), OBI:0001274 (genotyping by array assay); genotype_id left null. Triple: MONDO:0018923 HAS_PHENOTYPE HP:0100753 (positive). RTX-KG2 TRAPI check unavailable locally (literature.rtx_kg2 absent)."
 }
