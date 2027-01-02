@@ -1,10 +1,10 @@
 {
-  "claim_id": null,
-  "pending_id": "2ce9d8f9",
+  "claim_id": "C17970",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "In a preliminary qualitative analysis of adult participants with 22q11.2 deletion syndrome without medication (n = 5), participants report no daily-life executive functioning problems on the self-reported BRIEF questionnaire (mean T-score < 65), contrasting with caregiver-reported clinical impairments.",
-  "claim_type": "phenotype_association",
-  "evidence_strength": 2,
+  "claim_text": "In methylphenidate-naive individuals with 22q11.2 deletion syndrome (n = 16) treated with long-acting methylphenidate (Concerta, 0.7 mg/kg), electrocardiogram QTc interval changes on day 6 of treatment do not exceed the 30-millisecond safety cutoff.",
+  "claim_type": "drug_response",
+  "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "source_pmid": "PMID:34453525",
   "source_doi": "DOI:10.1093/ijnp/pyab057",
@@ -12,8 +12,8 @@
   "source_year": 2022,
   "source_date": "2022-03-17",
   "source_tier": "primary",
-  "source_quote": "In a complementary qualitative analysis based on 5 participants who completed the BRIEF self-report, without medication, participants reported no problems in any of the daily-life EF examined (mean T-score < 65).",
-  "status": "pending",
+  "source_quote": "Changes in QTc values did not exceed the cut-off of 30 milliseconds on the electrocardiogram done on day 6 after beginning of treatment.",
+  "status": "accepted",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
@@ -27,12 +27,17 @@
   "genotype": "22q11.2 deletion (confirmed by quantitative fluorescent PCR)",
   "genotype_id": null,
   "construct": null,
-  "assay": "Behavior Rating Inventory of Executive Function (BRIEF) adult self-report questionnaire",
+  "assay": "Electrocardiogram (ECG) QTc interval measurement at baseline and day 6 of methylphenidate treatment",
   "assay_id": null,
   "variant": null,
   "semantic_triple": null,
   "bel_notation": null,
   "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:6887",
+      "edge_type": "HAS_OBJECT"
+    },
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
@@ -40,14 +45,14 @@
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0033051",
+      "identifier": "HP:0005184",
       "edge_type": "HAS_OBJECT"
     }
   ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "notes": "Preliminary qualitative observation in n = 5 adult participants; sample size insufficient to assess change with MPH. Authors note this discrepancy suggests impaired self-assessment of executive dysfunction. Grounded via SRI Name Resolver / Node Normalizer (2027-01-02; RTX-KG2 TRAPI unavailable).",
+  "notes": "Cardiac safety assessment in n = 16 MPH-naive participants (baseline exclusion: QTc > 460 ms or contraindicated cardiovascular disease). Grounded via SRI Name Resolver / Node Normalizer (2027-01-02; RTX-KG2 TRAPI unavailable).",
   "curation_history": [
     {
       "event": "extracted",
@@ -58,6 +63,11 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ]
 }
