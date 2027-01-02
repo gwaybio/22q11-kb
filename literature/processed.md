@@ -889,3 +889,4 @@
 | Gerber 2003 | 12851458 | 0 | 2027-01-01 | out of scope (0 claims) |
 | Das Chakraborty 2012 | 22832905 | 12 | 2027-01-01 | 76607ebd, ce5a1e3a, 415de306, 534c8a5c, 27c2a5e9, cdae3613, 83cdf3a9, 9d9ad618, e19995c5, e50cc3bd, 42336801, c73eb357 |
 | Ogilvie 2009 | 19239688 | 5 | 2027-01-01 | abd0ff13,8cdb74d5,d4bea55c,66c19a71,5b12dd35 |
+| Vu 2026 | 43161594 | 8 | 2027-01-01 | f137574e, 343fbf74, b9776bca, 5f9d6345, 5b93bd7b, ace01bd2, db8fe233, 7e80a015 |
