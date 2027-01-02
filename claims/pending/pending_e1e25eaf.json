@@ -8,7 +8,13 @@
   "source_date": "2021-07-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +25,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9598",
   "cell_line_id": null,
   "cell_type_id": null,
   "tissue": null,
@@ -43,5 +54,5 @@
   "cell_type": "EBV-transformed lymphoblastoid and fibroblast cell lines",
   "assay": "LCR22-specific fiber-FISH",
   "source_quote": "In contrast to the human variability, no structural variation was observed in any of the ten chromosomes of LCR22-A investigated in the chimpanzee samples (Supplementary Figure 12).",
-  "notes": "n = 5 chimpanzees (4 EBV-transformed cell lines: Pan troglodytes 7, 8, 15, 17; 1 fibroblast cell line: AG 06939A; 10 chromosomes total), independently confirmed by the panTro6 (Clint_PTRv2) reference locus chr22:2,635,159-2,386,886. Minimal ancestral LCR22-A haplotype comprises core duplicons SD22-1, SD22-6, and SD22-5, lacking human SD22-2, SD22-3, and SD22-4."
+  "notes": "n = 5 chimpanzees (4 EBV-transformed cell lines: Pan troglodytes 7, 8, 15, 17; 1 fibroblast cell line: AG 06939A; 10 chromosomes total), independently confirmed by the panTro6 (Clint_PTRv2) reference locus chr22:2,635,159-2,386,886. Minimal ancestral LCR22-A haplotype comprises core duplicons SD22-1, SD22-6, and SD22-5, lacking human SD22-2, SD22-3, and SD22-4. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome, project anchor for LCR22-A locus), NCBITaxon:9598 (Pan troglodytes); cell_type_id left null (mixed lymphoblastoid and fibroblast cell lines), assay_id left null (no exact OBI term for fiber-FISH), LCR22-A/SD22 duplicons lack canonical gene CURIEs. Claim-only (semantic_triple: null per DESIGN.md A7: comparative primate LCR22-A haplotype structure observation; RTX-KG2 triple check N/A)."
 }

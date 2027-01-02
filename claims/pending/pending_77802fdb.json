@@ -8,7 +8,13 @@
   "source_date": "2021-07-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +25,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9598",
   "cell_line_id": null,
   "cell_type_id": null,
   "tissue": null,
@@ -43,5 +54,5 @@
   "cell_type": "EBV-transformed lymphoblastoid and fibroblast cell lines",
   "assay": "LCR22-specific fiber-FISH",
   "source_quote": "One variant, an internal inversion (indicated by the magenta arrow in Figures 4C,D), is present in 37% of the human haplotypes. The same variant was observed in a heterozygous state in two LCR22-D chimpanzee chromosomes (Figure 4E and Supplementary Figure 12), suggesting this variant precedes the split of the human lineage.",
-  "notes": "Observed across 5 chimpanzees (10 chromosomes) by fiber-FISH; consistent with prior chimpanzee Bionano optical mapping by Kronenberg et al. (2018)."
+  "notes": "Observed across 5 chimpanzees (10 chromosomes) by fiber-FISH; consistent with prior chimpanzee Bionano optical mapping by Kronenberg et al. (2018). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome, project anchor for LCR22-D locus), NCBITaxon:9598 (Pan troglodytes); cell_type_id left null (mixed lymphoblastoid and fibroblast cell lines), assay_id left null (no exact OBI term for fiber-FISH). Claim-only (semantic_triple: null per DESIGN.md A7: shared primate LCR22-D inversion polymorphism observation; RTX-KG2 triple check N/A)."
 }

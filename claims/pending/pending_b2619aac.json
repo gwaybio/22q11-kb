@@ -8,7 +8,13 @@
   "source_date": "2021-07-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +25,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9544",
   "cell_line_id": null,
-  "cell_type_id": null,
+  "cell_type_id": "CL:1000497",
   "tissue": null,
   "tissue_id": null,
   "genotype": null,
@@ -43,5 +54,5 @@
   "cell_type": "kidney cell line",
   "assay": "BAC and LCR22-specific fiber-FISH",
   "source_quote": "However, investigating this locus in the rhesus monkey by fiber-FISH uncovered the presence of this LCR22-C/D inversion, without the larger LCR22-A/F inversion (Figure 2F). Therefore, this LCR22-C/D inversion probably represents the ancient LCR22 block organization, while an inversion in a common ancestor of the other great apes created the haplotype as present nowadays in human.",
-  "notes": "n = 1 rhesus monkey (ECACC kidney cell line); Bionano mapping against human hg38 had too low a mapping rate (11X), so rhesus 22q11.2 macro-organization is derived from BAC fiber-FISH."
+  "notes": "n = 1 rhesus monkey (ECACC kidney cell line); Bionano mapping against human hg38 had too low a mapping rate (11X), so rhesus 22q11.2 macro-organization is derived from BAC fiber-FISH. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome, project anchor for syntenic 22q11.2 LCR22 locus), NCBITaxon:9544 (Macaca mulatta), CL:1000497 (kidney cell); assay_id left null (no exact OBI term for fiber-FISH). Claim-only (semantic_triple: null per DESIGN.md A7: comparative primate LCR22-C/D ancestral orientation observation; RTX-KG2 triple check N/A)."
 }

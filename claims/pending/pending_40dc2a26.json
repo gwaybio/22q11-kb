@@ -8,7 +8,13 @@
   "source_date": "2021-07-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +25,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9600",
   "cell_line_id": null,
-  "cell_type_id": null,
+  "cell_type_id": "CL:0017005",
   "tissue": null,
   "tissue_id": null,
   "genotype": null,
@@ -43,5 +54,5 @@
   "cell_type": "EBV-transformed lymphoblastoid cell line",
   "assay": "Bionano optical mapping (DLE-1) and BAC fiber-FISH",
   "source_quote": "In contrast, three large rearrangements were observed in the syntenic 22q11.2 locus of the orangutan (Figures 2D,E). First, the region between LCR22-F and -H, including LCR22-G, is inverted. Second, an inversion is present between the LCR22-A and -F blocks. Third, the orientation between LCR22-C and -D is not inverted compared with the human reference.",
-  "notes": "Bionano optical mapping (340X coverage against ponAbe3; 71X against hg38) with 75X and 100X single-molecule read coverage across the LCR22-F/H inversion breakpoints, validated by BAC fiber-FISH."
+  "notes": "Bionano optical mapping (340X coverage against ponAbe3; 71X against hg38) with 75X and 100X single-molecule read coverage across the LCR22-F/H inversion breakpoints, validated by BAC fiber-FISH. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome, project anchor for syntenic 22q11.2 LCR22 locus), NCBITaxon:9600 (Pongo pygmaeus), CL:0017005 (lymphoblast); cell_line_id left null (Pongo pygmaeus 8 lacks Cellosaurus accession), assay_id left null (composite Bionano optical mapping and BAC fiber-FISH lacks an exact OBI term). Claim-only (semantic_triple: null per DESIGN.md A7: comparative primate syntenic 22q11.2 rearrangement observation; RTX-KG2 triple check N/A)."
 }

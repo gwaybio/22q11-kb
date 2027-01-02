@@ -8,7 +8,13 @@
   "source_date": "2021-07-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +25,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9599",
   "cell_line_id": null,
   "cell_type_id": null,
   "tissue": null,
@@ -43,5 +54,5 @@
   "cell_type": "EBV-transformed lymphoblastoid and fibroblast cell lines",
   "assay": "LCR22-specific fiber-FISH",
   "source_quote": "First, the SD22-5 (green) duplicon, the distal delineating LCR22-A end in other great apes, is located in the middle of the allele, surrounded by SD22-6 duplicons. Second, tandem repeats of probe compositions (indicated between brackets in Figure 3C) characterize the proximal and distal end of the allele. This characteristic is different from the interspersed mosaic nature of the LCR22s in humans. In addition, structural variation is observed within these repeats in the six orangutan samples (Supplementary Table 3).",
-  "notes": "n = 6 orangutans (5 Pongo pygmaeus EBV cell lines: 6, 7, 8, 9, 10; 1 Pongo abelii fibroblast cell line). Orangutan tandem-repeat variation involves SD22-1 and probes A3/A2 (fixed in humans), distinct from human mosaic CNV of SD22-2, SD22-3, SD22-4, and SD22-6."
+  "notes": "n = 6 orangutans (5 Pongo pygmaeus EBV cell lines: 6, 7, 8, 9, 10; 1 Pongo abelii fibroblast cell line). Orangutan tandem-repeat variation involves SD22-1 and probes A3/A2 (fixed in humans), distinct from human mosaic CNV of SD22-2, SD22-3, SD22-4, and SD22-6. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome, project anchor for LCR22-A locus), NCBITaxon:9599 (Pongo); cell_type_id left null (mixed lymphoblastoid and fibroblast cell lines), assay_id left null (no exact OBI term for fiber-FISH). Claim-only (semantic_triple: null per DESIGN.md A7: comparative primate LCR22-A tandem-repeat structural variation observation; RTX-KG2 triple check N/A)."
 }

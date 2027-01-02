@@ -8,7 +8,43 @@
   "source_date": "2021-07-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5297",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:3053",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1399",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:150209",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8216",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +55,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9593",
   "cell_line_id": null,
-  "cell_type_id": null,
+  "cell_type_id": "CL:0017005",
   "tissue": null,
   "tissue_id": null,
   "genotype": null,
@@ -43,5 +84,5 @@
   "cell_type": "EBV-transformed lymphoblastoid cell line",
   "assay": "Bionano optical mapping (DLE-1) and fiber-FISH",
   "source_quote": "In contrast to the reference, our optical map includes a 900-kb insertion, which contains the region between the LCR22-C and LCR22-D allele (Supplementary Figure 3). Part of the sequence of this region is represented in an unassembled contig chrUn_NW_022154665v1 of the gorilla reference genome. This contig contains the genes PI4KA, SERPIND1, SNAP29, CRKL, AIFM3, and LZTR1, located in the human genome between LCR22-C and -D, has a length of ∼300 kb and therefore is incomplete. Based on the large LCR22-D expansions identified by our fiber-FISH assemblies, it can be postulated that the remainder of the 900 kb insertion is LCR22-D sequence.",
-  "notes": "Bionano optical mapping (297X effective coverage against gorGor6; 185X against hg38) combined with fiber-FISH assemblies showing large LCR22-D expansions accounting for the remainder of the 900 kb gap."
+  "notes": "Bionano optical mapping (297X effective coverage against gorGor6; 185X against hg38) combined with fiber-FISH assemblies showing large LCR22-D expansions accounting for the remainder of the 900 kb gap. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome, project anchor), NCBIGene:5297 (PI4KA), NCBIGene:3053 (SERPIND1), NCBIGene:9342 (SNAP29), NCBIGene:1399 (CRKL), NCBIGene:150209 (AIFM3), NCBIGene:8216 (LZTR1), NCBITaxon:9593 (Gorilla gorilla), CL:0017005 (lymphoblast); cell_line_id left null (Gorilla gorilla 1 lacks Cellosaurus accession), assay_id left null (composite Bionano optical mapping and fiber-FISH lacks an exact OBI term). Claim-only (semantic_triple: null per DESIGN.md A7: reference genome gap and unassembled contig localization observation in gorGor6; RTX-KG2 triple check N/A)."
 }

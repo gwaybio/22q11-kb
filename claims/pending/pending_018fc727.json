@@ -8,7 +8,23 @@
   "source_date": "2021-07-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:613",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0035825",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +35,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9596",
   "cell_line_id": null,
   "cell_type_id": null,
   "tissue": null,
@@ -43,5 +64,5 @@
   "cell_type": "EBV-transformed lymphoblastoid and fibroblast cell lines",
   "assay": "LCR22-specific fiber-FISH",
   "source_quote": "As demonstrated by Demaerel et al. (2019), the region of overlap between LCR22-A and LCR22-D is within a long stretch of homology encompassing SD22-4 flanked by SD22-6 on both sides, where recombination was shown to have taken place in case of an LCR22-A/D deletion. This locus is not present in any of the LCR22 blocks of the Pan genus. Pastor et al. (2020) narrowed this region to SD22-6, the duplicon encompassing the FAM230 gene member. Guo et al. (2015) predicted the rearrangement breakpoint was located in the BCR (Breakpoint Cluster Region) locus, present in the distal part of SD22-4 (end of arrow). This locus was present twice in the Pan haplotype, once in LCR22-C and once in LCR22-D, but in opposite orientation preventing recombination leading to deletions and duplications.",
-  "notes": "Synthesizes fiber-FISH de novo assemblies across Pan troglodytes (n = 5) and Pan paniscus (n = 1), demonstrating why human-specific expansion of SD22-4 and SD22-6 in LCR22-A and LCR22-D introduced substrates for 22q11.2DS NAHR."
+  "notes": "Synthesizes fiber-FISH de novo assemblies across Pan troglodytes (n = 5) and Pan paniscus (n = 1), demonstrating why human-specific expansion of SD22-4 and SD22-6 in LCR22-A and LCR22-D introduced substrates for 22q11.2DS NAHR. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:613 (BCR), GO:0035825 (homologous recombination; NAHR), NCBITaxon:9596 (Pan); cell_type_id left null (mixed lymphoblastoid and fibroblast cell lines), assay_id left null (no exact OBI term for fiber-FISH), SD22-4/SD22-6 duplicons lack canonical gene CURIEs. Claim-only (semantic_triple: null per DESIGN.md A7: comparative primate absence of human NAHR homology substrate observation; RTX-KG2 triple check N/A)."
 }
