@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "70161f69",
+  "claim_id": "C17116",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "In a child with 22q11.2 deletion-associated complete DiGeorge anomaly and disseminated Mycobacterium kansasii infection who underwent cultured thymus tissue implantation (CTTI), prolonged antimycobacterial therapy achieved durable clearance without recurrence for nearly 4 years off therapy and tolerance of live varicella and MMR vaccines at 5 years post-CTTI.",
+  "claim_text": "In a child with 22q11.2 deletion-associated complete DiGeorge anomaly and disseminated Mycobacterium kansasii infection who underwent cultured thymus tissue implantation (CTTI), naive T cells appeared 6.8 months post-CTTI and persisted for more than 6 years.",
   "claim_type": "clinical_outcome",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
@@ -12,8 +12,8 @@
   "source_year": 2023,
   "source_date": "2023-02-13",
   "source_tier": "primary",
-  "source_quote": "The patient tolerated live varicella and measles, mumps, rubella vaccines 5 years after CTTI. Patient 3 is now 6.5 years post-CTTI and has been off all antimycobacterial therapy for almost 4 years with no signs of recurrence of Mycobacteria.",
-  "status": "pending",
+  "source_quote": "In Patient 3, na\u00efve T cells appeared 6.8 months after CTTI, and have persisted for over six years.",
+  "status": "accepted",
   "semantic_triple": null,
   "bel_notation": null,
   "related_nodes": [
@@ -52,8 +52,14 @@
   "knowledge_level": "observation",
   "organism": "human",
   "organism_id": "NCBITaxon:9606",
+  "cell_type": "na\u00efve T cell",
+  "cell_type_id": "CL:0000898",
+  "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "genotype": "chromosome 22q11.2 deletion",
-  "notes": "Patient 3 had cDGA with chromosome 22q11.2 deletion, PJP, and disseminated Mycobacterium kansasii; underwent CTTI at 17.4 months without pre- or post-transplant immunosuppression, received multi-drug antimycobacterial therapy (clarithromycin, rifampin, isoniazid, moxifloxacin, IV linezolid, IV amikacin) plus interferon-gamma infusions until 37 months post-CTTI. Claim-only (semantic_triple: null, DESIGN.md A7 measured clinical outcome and generic multi-drug antimycobacterial regimen). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and EBI OLS4 (MONDO:0018923, MONDO:0008564, UMLS:C0275706, HP:0032283, UMLS:C5558533, NCBITaxon:9606).",
+  "assay": "flow cytometry",
+  "assay_id": "OBI:0000916",
+  "notes": "Patient 3 had chromosome 22q11.2 deletion, absent TRECs on newborn screening, 0 CD3+ cells/mm3 at 38 days of age, and disseminated Mycobacterium kansasii prior to CTTI at 17.4 months without immunosuppression; naive T cells were defined as CD3+CD45RA+CD62L+. Claim-only (semantic_triple: null, DESIGN.md A7 measured clinical outcome). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and EBI OLS4 (MONDO:0018923, MONDO:0008564, UMLS:C0275706, HP:0032283, UMLS:C5558533, NCBITaxon:9606, CL:0000898, UBERON:0000178, OBI:0000916).",
   "curation_history": [
     {
       "event": "extracted",
@@ -64,6 +70,11 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ]
 }
