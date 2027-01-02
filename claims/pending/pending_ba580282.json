@@ -8,7 +8,23 @@
   "source_date": "2023-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011873",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011876",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +52,7 @@
   "knowledge_level": "statistical_association",
   "cell_type": "platelet",
   "source_quote": "Similar to data in a non-deleted population ,10 we demonstrate a decline in platelet count with age that is accelerated to childhood and a gender difference showing instead that males have lower platelet counts (Figure 1A) (p=0.018) without significant gender differences in MPV (Figure 1B).",
-  "notes": "Longitudinal EHR cohort of 825 patients with 22q11.2DS."
+  "notes": "Longitudinal EHR cohort of 825 patients with 22q11.2DS. Grounded 2027-01-02 via SRI Name Resolver and SRI Node Normalizer (taxon NCBITaxon:9606); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a within-disease sex-stratified quantitative comparison of platelet count and null sex difference for MPV. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0011873 (Abnormal platelet count), HP:0011876 (Abnormal platelet volume), NCBITaxon:9606 (Homo sapiens), CL:0000233 (platelet).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000233"
 }

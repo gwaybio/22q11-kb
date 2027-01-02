@@ -8,7 +8,28 @@
   "source_date": "2023-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2812",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011873",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011876",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +58,8 @@
   "cell_type": "platelet",
   "assay": "flow cytometry",
   "source_quote": "Although, GP1b expression is correlated with platelet count and inversely correlated with MPV across both cohorts (p = 0.031, p = 0.0012, respectively, SF4), expression level does not explain more variance than deletion status alone (p = 0.21, p = 0.45, respectively). Although 22q11.2 deletions encompassing GP1BB appear to cause approximately half normal levels of expression of GPIb, variation in expression of GPIb beyond that mediated by the deletion does not affect platelet indices.",
-  "notes": "Note: paper text uses 'GP1b' in the first sentence and 'GPIb' in the second; preserved verbatim."
+  "notes": "Note: paper text uses 'GP1b' in the first sentence and 'GPIb' in the second; preserved verbatim. Grounded 2027-01-02 via SRI Name Resolver and SRI Node Normalizer (taxon NCBITaxon:9606); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a statistical variance-explained / null incremental association finding for GPIb surface expression beyond GP1BB deletion status. Entities: MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:2812 (GP1BB), HP:0011873 (Abnormal platelet count), HP:0011876 (Abnormal platelet volume), NCBITaxon:9606 (Homo sapiens), CL:0000233 (platelet), OBI:0000916 (flow cytometry assay).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000233",
+  "assay_id": "OBI:0000916"
 }
