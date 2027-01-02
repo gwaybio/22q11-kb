@@ -8,8 +8,46 @@
   "source_date": "2016-10-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:63638",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0031332",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19125",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:268860",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0051932",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:16865",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "vigabatrin",
+    "subject_id": "CHEBI:63638",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "abnormal inhibitory postsynaptic current amplitude",
+    "object_id": "MP:0031332",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "supporting_dois": [],
   "confidence_score": null,
@@ -20,6 +58,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "b66cf406",
@@ -28,11 +71,15 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "In parallel experiments employing an identical stimulus paradigm, enhancing net GABA production in Prodh(−/−) mice with the irreversible GABA-transaminase inhibitor vigabatrin (1500mg/kg, IP injection 2.5 days prior to recording; Gale and Iadarola, 1980) led to the near elimination of the enhanced synaptic depression in response to 33Hz stimulus trains seen in untreated (Figure 1) or vehicle-treated Prodh(−/−) mice (Figures 5F, 5G; p = 0.041, 2-way RM ANOVA; no effect on short-term plasticity during the first 5 responses, p = 0.13, 2-way RM ANOVA).",
+  "source_quote": "In parallel experiments employing an identical stimulus paradigm, enhancing net GABA production in Prodh(\u2212/\u2212) mice with the irreversible GABA-transaminase inhibitor vigabatrin (1500mg/kg, IP injection 2.5 days prior to recording; Gale and Iadarola, 1980) led to the near elimination of the enhanced synaptic depression in response to 33Hz stimulus trains seen in untreated (Figure 1) or vehicle-treated Prodh(\u2212/\u2212) mice (Figures 5F, 5G; p = 0.041, 2-way RM ANOVA; no effect on short-term plasticity during the first 5 responses, p = 0.13, 2-way RM ANOVA).",
   "organism": "mouse",
   "cell_type": "layer II/III pyramidal neuron",
   "tissue": "medial prefrontal cortex",
   "genotype": "Prodh(-/-)",
   "assay": "whole-cell voltage-clamp electrophysiology in acute brain slices",
-  "notes": "Pharmacological rescue of high-frequency GABAergic transmission deficit in Prodh(-/-) mice by vigabatrin (1500 mg/kg IP 2.5 days pre-recording; 2-way RM ANOVA p=0.041)."
+  "notes": "Pharmacological rescue of high-frequency GABAergic transmission deficit in Prodh(-/-) mice by vigabatrin (1500 mg/kg IP 2.5 days pre-recording; 2-way RM ANOVA p=0.041). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground), UniProtKB, and EBI OLS4 (UBERON/CL/OBI/MP/GO); RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 absent). Triple: CHEBI:63638 (vigabatrin) BENEFICIAL_IN_MODELS_OF MP:0031332 (abnormal inhibitory postsynaptic current amplitude in Prodh-/- mice); context: NCBITaxon:10090, CL:0000598, UBERON:4450000, OBI:0002178; genotype_id left null.",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000598",
+  "tissue_id": "UBERON:4450000",
+  "assay_id": "OBI:0002178"
 }

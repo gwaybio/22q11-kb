@@ -8,8 +8,41 @@
   "source_date": "2016-10-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17203",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q99259",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:16865",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:16015",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0009449",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "L-proline",
+    "subject_id": "CHEBI:17203",
+    "predicate": "INHIBITS",
+    "object": "human GAD67",
+    "object_id": "UniProtKB:Q99259",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "supporting_dois": [],
   "confidence_score": null,
@@ -20,6 +53,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "c74a2dcf",
@@ -28,9 +66,10 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000181",
   "knowledge_level": "observation",
-  "source_quote": "HPLC analysis of the reaction products of these assays showed that reactions that included 5mM L-proline had reduced GABA synthesis by approximately 25% compared to those that included 1mM L-proline (Figures 5A, 5B; hGAD67: p = 4.3 × 10−8; mouse PFC GAD fraction: p = 0.013, unpaired t-tests). A more comprehensive inhibition study further indicated that L-proline inhibition of GAD67 was competitive and characterized by a Ki of 7.8mM (Figure 5C).",
+  "source_quote": "HPLC analysis of the reaction products of these assays showed that reactions that included 5mM L-proline had reduced GABA synthesis by approximately 25% compared to those that included 1mM L-proline (Figures 5A, 5B; hGAD67: p = 4.3 \u00d7 10\u22128; mouse PFC GAD fraction: p = 0.013, unpaired t-tests). A more comprehensive inhibition study further indicated that L-proline inhibition of GAD67 was competitive and characterized by a Ki of 7.8mM (Figure 5C).",
   "organism": "human",
   "construct": "heterologously expressed human GAD67 in BL21 E. coli",
   "assay": "in vitro GAD enzymatic activity assay with HPLC GABA quantification",
-  "notes": "Cell-free GAD reaction at 37 C for 1 hr with 5 mM L-glutamate substrate; split from mouse PFC cytosolic GAD fraction context per DESIGN.md A5."
+  "notes": "Cell-free GAD reaction at 37 C for 1 hr with 5 mM L-glutamate substrate; split from mouse PFC cytosolic GAD fraction context per DESIGN.md A5. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground), UniProtKB, and EBI OLS4 (UBERON/CL/OBI/MP/GO); RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 absent). Triple: CHEBI:17203 (L-proline) INHIBITS UniProtKB:Q99259 (human GAD67/DCE1_HUMAN, competitive Ki=7.8 mM); context: NCBITaxon:9606; assay_id left null (compound enzyme + HPLC assay).",
+  "organism_id": "NCBITaxon:9606"
 }

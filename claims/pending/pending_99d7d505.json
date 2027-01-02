@@ -8,8 +8,26 @@
   "source_date": "2016-10-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19125",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004994",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "Prodh",
+    "subject_id": "NCBIGene:19125",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal brain wave pattern",
+    "object_id": "MP:0004994",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "supporting_dois": [],
   "confidence_score": null,
@@ -20,6 +38,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "99d7d505",
@@ -28,10 +51,13 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "We found a robust reduction in 30–80 Hz gamma power in Prodh(−/−) mice (Figure 4A, 4C, 4D; mean normalized power, WT: 2.0 ± 0.1, Prodh(−/−): 1.4 ± 0.1; Wilcoxon rank-sum test, p= 0.000174, Bonferroni-corrected). Low frequency power was not significantly affected (Figure 4B–4D; mean 1–4 Hz power, WT: 110.3 ± 9.6, Prodh(−/−): 117.3 ± 3.4, p= 0.14; mean 4–12 Hz power, WT: 32.5 ± 2.4, Prodh(−/−): 35.8 ± 2.1, p= 0.21;mean 12–30 Hz power, WT: 20.5 ± 1.4, Prodh(−/−): 19 ± 0.5, p= 0.76, Bonferroni-corrected).",
+  "source_quote": "We found a robust reduction in 30\u201380 Hz gamma power in Prodh(\u2212/\u2212) mice (Figure 4A, 4C, 4D; mean normalized power, WT: 2.0 \u00b1 0.1, Prodh(\u2212/\u2212): 1.4 \u00b1 0.1; Wilcoxon rank-sum test, p= 0.000174, Bonferroni-corrected). Low frequency power was not significantly affected (Figure 4B\u20134D; mean 1\u20134 Hz power, WT: 110.3 \u00b1 9.6, Prodh(\u2212/\u2212): 117.3 \u00b1 3.4, p= 0.14; mean 4\u201312 Hz power, WT: 32.5 \u00b1 2.4, Prodh(\u2212/\u2212): 35.8 \u00b1 2.1, p= 0.21;mean 12\u201330 Hz power, WT: 20.5 \u00b1 1.4, Prodh(\u2212/\u2212): 19 \u00b1 0.5, p= 0.76, Bonferroni-corrected).",
   "organism": "mouse",
   "tissue": "medial prefrontal cortex",
   "genotype": "Prodh(-/-)",
   "assay": "in vivo local field potential (LFP) recording during linear track task",
-  "notes": "3-4 month old male Prodh(-/-) mice vs WT littermates; multitaper PSD at running speed 20-25 cm/s; most profound gamma power deficit at ~38 Hz."
+  "notes": "3-4 month old male Prodh(-/-) mice vs WT littermates; multitaper PSD at running speed 20-25 cm/s; most profound gamma power deficit at ~38 Hz. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground), UniProtKB, and EBI OLS4 (UBERON/CL/OBI/MP/GO); RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 absent). Triple: NCBIGene:19125 (Prodh, mouse) GENE_ASSOCIATED_WITH_CONDITION MP:0004994 (abnormal brain wave pattern; 30-80 Hz gamma-band oscillation power reduction); context: NCBITaxon:10090, UBERON:4450000, OBI:0002189; genotype_id left null.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:4450000",
+  "assay_id": "OBI:0002189"
 }

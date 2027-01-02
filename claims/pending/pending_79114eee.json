@@ -8,7 +8,28 @@
   "source_date": "2016-10-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:44111",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19125",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0051932",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:16865",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "supporting_dois": [],
@@ -20,6 +41,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "79114eee",
@@ -28,11 +54,15 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "Furthermore, in contrast to findings in WT, GAD blockade with 3-MPA in Prodh(−/−) brain slices did not lead to further increases in synaptic depression of IPSCs during 33Hz stimulus trains (Figure 5E; p = 0.87, 2-way RM ANOVA) consistent with a near-maximal impact of basal GAD-blockade upon GABA-ergic transmission in Prodh(−/−) mice.",
+  "source_quote": "Furthermore, in contrast to findings in WT, GAD blockade with 3-MPA in Prodh(\u2212/\u2212) brain slices did not lead to further increases in synaptic depression of IPSCs during 33Hz stimulus trains (Figure 5E; p = 0.87, 2-way RM ANOVA) consistent with a near-maximal impact of basal GAD-blockade upon GABA-ergic transmission in Prodh(\u2212/\u2212) mice.",
   "organism": "mouse",
   "cell_type": "layer II/III pyramidal neuron",
   "tissue": "medial prefrontal cortex",
   "genotype": "Prodh(-/-)",
   "assay": "whole-cell voltage-clamp electrophysiology in acute brain slices",
-  "notes": "Occlusion experiment: 3-MPA causes no additional depression during 33 Hz stimulus trains in Prodh(-/-) mPFC slices (2-way RM ANOVA, p=0.87)."
+  "notes": "Occlusion experiment: 3-MPA causes no additional depression during 33 Hz stimulus trains in Prodh(-/-) mPFC slices (2-way RM ANOVA, p=0.87). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground), UniProtKB, and EBI OLS4 (UBERON/CL/OBI/MP/GO); RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): occlusion / null statistical finding (3-MPA produces no further increase in GABAergic IPSC depression in Prodh-/- slices, p=0.87); context: NCBITaxon:10090, CL:0000598, UBERON:4450000, OBI:0002178; genotype_id left null.",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000598",
+  "tissue_id": "UBERON:4450000",
+  "assay_id": "OBI:0002178"
 }

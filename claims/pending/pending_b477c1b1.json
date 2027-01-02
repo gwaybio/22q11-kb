@@ -8,7 +8,23 @@
   "source_date": "2016-10-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19125",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0051932",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:16865",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "supporting_dois": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "b477c1b1",
@@ -28,11 +49,15 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "Although accelerated IPSC decay kinetics could cause reduced synaptic summation leading to an observation of enhanced synaptic depression similar to that observed in Prodh(−/−) mice, comparison of IPSC decay rates during stimulus trains revealed no differences between genotypes further indicating that postsynaptic GABA receptor function is largely unaltered in hyperprolinemic mice, thus ruling out this potential post-synaptic mechanism (Figures 3C, 3D; IPSC decay rate, 10Hz: p = 0.51; 33Hz: p = 0.15, 2-way RM ANOVA).",
+  "source_quote": "Although accelerated IPSC decay kinetics could cause reduced synaptic summation leading to an observation of enhanced synaptic depression similar to that observed in Prodh(\u2212/\u2212) mice, comparison of IPSC decay rates during stimulus trains revealed no differences between genotypes further indicating that postsynaptic GABA receptor function is largely unaltered in hyperprolinemic mice, thus ruling out this potential post-synaptic mechanism (Figures 3C, 3D; IPSC decay rate, 10Hz: p = 0.51; 33Hz: p = 0.15, 2-way RM ANOVA).",
   "organism": "mouse",
   "cell_type": "layer II/III pyramidal neuron",
   "tissue": "medial prefrontal cortex",
   "genotype": "Prodh(-/-)",
   "assay": "whole-cell voltage-clamp electrophysiology in acute brain slices",
-  "notes": "2-way RM ANOVA comparison of IPSC decay rates during 10 Hz (p=0.51) and 33 Hz (p=0.15) trains."
+  "notes": "2-way RM ANOVA comparison of IPSC decay rates during 10 Hz (p=0.51) and 33 Hz (p=0.15) trains. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground), UniProtKB, and EBI OLS4 (UBERON/CL/OBI/MP/GO); RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding (IPSC decay rates unchanged during 10 Hz and 33 Hz trains in Prodh-/- vs WT mice); context: NCBITaxon:10090, CL:0000598, UBERON:4450000, OBI:0002178; genotype_id left null.",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000598",
+  "tissue_id": "UBERON:4450000",
+  "assay_id": "OBI:0002178"
 }

@@ -8,8 +8,36 @@
   "source_date": "2016-10-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19125",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0031332",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0051932",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:16865",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "Prodh",
+    "subject_id": "NCBIGene:19125",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal inhibitory postsynaptic current amplitude",
+    "object_id": "MP:0031332",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "supporting_dois": [],
   "confidence_score": null,
@@ -20,6 +48,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "daf5961b",
@@ -28,11 +61,15 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "We found that paired-pulse ratios of the amplitudes of IPSCs were not significantly different between genotypes (Figures 1A, 1B; p > 0.05 at all inter-stimulus intervals, unpaired t-test) indicating that the presynaptic probability of GABA release was unaltered in Prodh(−/−) mice. Upon assessing depression of the amplitude of IPSCs during physiologically relevant stimulus trains, however, we found significantly increased synaptic depression in Prodh(−/−) mice at both 10Hz and 33Hz (Figures 1C, 1D, S2A, S2B; 10Hz: p = 0.042; 33Hz: p = 0.038, 2-way RM ANOVA), suggesting the possibility of presynaptic depletion of GABA (Zucker and Regehr, 2002).",
+  "source_quote": "We found that paired-pulse ratios of the amplitudes of IPSCs were not significantly different between genotypes (Figures 1A, 1B; p > 0.05 at all inter-stimulus intervals, unpaired t-test) indicating that the presynaptic probability of GABA release was unaltered in Prodh(\u2212/\u2212) mice. Upon assessing depression of the amplitude of IPSCs during physiologically relevant stimulus trains, however, we found significantly increased synaptic depression in Prodh(\u2212/\u2212) mice at both 10Hz and 33Hz (Figures 1C, 1D, S2A, S2B; 10Hz: p = 0.042; 33Hz: p = 0.038, 2-way RM ANOVA), suggesting the possibility of presynaptic depletion of GABA (Zucker and Regehr, 2002).",
   "organism": "mouse",
   "cell_type": "layer II/III pyramidal neuron",
   "tissue": "medial prefrontal cortex",
   "genotype": "Prodh(-/-)",
   "assay": "whole-cell voltage-clamp electrophysiology in acute brain slices",
-  "notes": "4-6 week old male Prodh(-/-) mice vs WT littermates; recordings at 0 mV with CNQX (10 uM) and d-APV (50 uM); 2-way RM ANOVA (10 Hz p=0.042, 33 Hz p=0.038)."
+  "notes": "4-6 week old male Prodh(-/-) mice vs WT littermates; recordings at 0 mV with CNQX (10 uM) and d-APV (50 uM); 2-way RM ANOVA (10 Hz p=0.042, 33 Hz p=0.038). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground), UniProtKB, and EBI OLS4 (UBERON/CL/OBI/MP/GO); RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 absent). Triple: NCBIGene:19125 (Prodh, mouse) GENE_ASSOCIATED_WITH_CONDITION MP:0031332 (abnormal inhibitory postsynaptic current amplitude); context: NCBITaxon:10090, CL:0000598, UBERON:4450000, OBI:0002178; genotype_id left null (allele not specified in text).",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000598",
+  "tissue_id": "UBERON:4450000",
+  "assay_id": "OBI:0002178"
 }

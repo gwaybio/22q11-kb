@@ -8,8 +8,36 @@
   "source_date": "2016-10-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17203",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0009449",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:16865",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:16015",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "L-proline",
+    "subject_id": "CHEBI:17203",
+    "predicate": "INHIBITS",
+    "object": "GABA biosynthetic process",
+    "object_id": "GO:0009449",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "supporting_dois": [],
   "confidence_score": null,
@@ -20,6 +48,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "2efcf13b",
@@ -28,9 +61,11 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000181",
   "knowledge_level": "observation",
-  "source_quote": "HPLC analysis of the reaction products of these assays showed that reactions that included 5mM L-proline had reduced GABA synthesis by approximately 25% compared to those that included 1mM L-proline (Figures 5A, 5B; hGAD67: p = 4.3 × 10−8; mouse PFC GAD fraction: p = 0.013, unpaired t-tests).",
+  "source_quote": "HPLC analysis of the reaction products of these assays showed that reactions that included 5mM L-proline had reduced GABA synthesis by approximately 25% compared to those that included 1mM L-proline (Figures 5A, 5B; hGAD67: p = 4.3 \u00d7 10\u22128; mouse PFC GAD fraction: p = 0.013, unpaired t-tests).",
   "organism": "mouse",
   "tissue": "prefrontal cortex",
   "assay": "in vitro GAD enzymatic activity assay with HPLC GABA quantification",
-  "notes": "Cell-free mouse PFC cytosolic fraction GAD assay at 37 C for 1 hr with 5 mM L-glutamate substrate; split from human GAD67 context per DESIGN.md A5."
+  "notes": "Cell-free mouse PFC cytosolic fraction GAD assay at 37 C for 1 hr with 5 mM L-glutamate substrate; split from human GAD67 context per DESIGN.md A5. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground), UniProtKB, and EBI OLS4 (UBERON/CL/OBI/MP/GO); RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 absent). Triple: CHEBI:17203 (L-proline) INHIBITS GO:0009449 (GABA biosynthetic process; mouse PFC cytosolic GAD fraction); context: NCBITaxon:10090, UBERON:0000451; assay_id left null (compound enzyme + HPLC assay).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000451"
 }

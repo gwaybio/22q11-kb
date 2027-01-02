@@ -8,7 +8,23 @@
   "source_date": "2016-10-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19125",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0035249",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:16015",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "supporting_dois": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "0716e832",
@@ -28,11 +49,15 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "Similar to GABA-ergic transmission, we also found that paired-pulse ratios of the amplitudes of EPSCs were not significantly different between genotypes (Figures 1E, 1F; p > 0.05 at all inter-stimulus intervals, unpaired t-test) indicating that the presynaptic probability of glutamate release was likewise unaltered in Prodh(−/−) mice. In contrast to GABA-ergic transmission, however, we found that the depression of the amplitude of the EPSCs during stimulus trains was not significantly different between genotypes (Figures 1G, 1H, S2C, S2D; 10Hz: p = 0.73; 33Hz: p = 0.96, 2-way RM ANOVA) suggesting that presynaptic depletion of releasable glutamate during trains was unaltered in Prodh(−/−) mice.",
+  "source_quote": "Similar to GABA-ergic transmission, we also found that paired-pulse ratios of the amplitudes of EPSCs were not significantly different between genotypes (Figures 1E, 1F; p > 0.05 at all inter-stimulus intervals, unpaired t-test) indicating that the presynaptic probability of glutamate release was likewise unaltered in Prodh(\u2212/\u2212) mice. In contrast to GABA-ergic transmission, however, we found that the depression of the amplitude of the EPSCs during stimulus trains was not significantly different between genotypes (Figures 1G, 1H, S2C, S2D; 10Hz: p = 0.73; 33Hz: p = 0.96, 2-way RM ANOVA) suggesting that presynaptic depletion of releasable glutamate during trains was unaltered in Prodh(\u2212/\u2212) mice.",
   "organism": "mouse",
   "cell_type": "layer II/III pyramidal neuron",
   "tissue": "medial prefrontal cortex",
   "genotype": "Prodh(-/-)",
   "assay": "whole-cell voltage-clamp electrophysiology in acute brain slices",
-  "notes": "Negative/specificity finding: evoked glutamatergic transmission recorded at -70 mV is unaffected in Prodh(-/-) mPFC slices (2-way RM ANOVA: 10 Hz p=0.73, 33 Hz p=0.96)."
+  "notes": "Negative/specificity finding: evoked glutamatergic transmission recorded at -70 mV is unaffected in Prodh(-/-) mPFC slices (2-way RM ANOVA: 10 Hz p=0.73, 33 Hz p=0.96). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground), UniProtKB, and EBI OLS4 (UBERON/CL/OBI/MP/GO); RTX-KG2 TRAPI check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding (glutamatergic EPSC paired-pulse ratios and train depression unaltered in Prodh-/- mice); context: NCBITaxon:10090, CL:0000598, UBERON:4450000, OBI:0002178; genotype_id left null.",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000598",
+  "tissue_id": "UBERON:4450000",
+  "assay_id": "OBI:0002178"
 }
