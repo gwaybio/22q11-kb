@@ -14,8 +14,29 @@
   "source_tier": "primary",
   "source_quote": "An immunology workup was ordered and showed a C-reactive protein 0.9 mg/dL (0.0-0.5 mg/dL), a low CD4+ T cell count of 347/mcL (474-1,585/mcL), immunoglobulin A deficiency <5 mg/dL (70-400 mg/dL) with normal immunoglobulin G, and immunoglobulin M levels.",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Single-patient case report (21-year-old woman with confirmed 22q11.2 / TUPLE1 deletion). Lymphocyte mitogen response was normal (Table 1).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5210418",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002720",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011227",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Single-patient case report (21-year-old woman with confirmed 22q11.2 / TUPLE1 deletion). Lymphocyte mitogen response was normal (Table 1). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 HPO; RTX-KG2 check N/A (claim-only). Claim-only (semantic_triple: null) per DESIGN.md A7 because the claim asserts multiple co-equal immune abnormalities (CD4+ T-cell lymphopenia, severe IgA deficiency, and elevated CRP). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:5210418 (Decreased total CD4+ T cell count), HP:0002720 (Decreased circulating IgA concentration), HP:0011227 (Elevated circulating C-reactive protein concentration); context: NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +47,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,

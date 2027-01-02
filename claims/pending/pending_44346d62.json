@@ -14,24 +14,82 @@
   "source_tier": "primary",
   "source_quote": "A 21-year-old woman with a history of parietal lobe agenesis, global developmental delays, left-sided hearing loss, frequent otitis media as a child, cleft palate repair as an infant, chronic pain, and major depressive disorders was referred to an immunology clinic for the evaluation of daily fevers of unknown origin that had been ongoing for 15 months.",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Single-patient case report of a 21-year-old woman subsequently confirmed to have partial DiGeorge syndrome by chromosomal microarray/FISH for the DiGeorge (TUPLE1) critical region.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033399",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7290",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000175",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001263",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000365",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000403",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012532",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002009",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Single-patient case report of a 21-year-old woman subsequently confirmed to have partial DiGeorge syndrome by chromosomal microarray/FISH for the DiGeorge (TUPLE1) critical region. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 HPO (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Triple: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0033399 (Persistent fever); additional entities: NCBIGene:7290 (HIRA/TUPLE1), HP:0000175 (Cleft palate), HP:0001263 (Global developmental delay), HP:0000365 (Hearing impairment), HP:0000403 (Recurrent otitis media), HP:0012532 (Chronic pain), MONDO:0002009 (major depressive disorder); parietal lobe agenesis lacks an exact HPO term; context: NCBITaxon:9606 (Homo sapiens); generic assay left ungrounded.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Persistent fever",
+    "object_id": "HP:0033399",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,

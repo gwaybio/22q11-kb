@@ -14,8 +14,24 @@
   "source_tier": "primary",
   "source_quote": "Both the anti-thyroid peroxidase and antithyroglobulin antibodies were elevated at 242 IU/mL (0-34 IU/mL) and 424 IU/mL (0-115 IU/mL), respectively.",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Single-patient case report (21-year-old woman with confirmed 22q11.2 / TUPLE1 deletion).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025379",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0032069",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Single-patient case report (21-year-old woman with confirmed 22q11.2 / TUPLE1 deletion). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 HPO; RTX-KG2 check N/A (claim-only). Claim-only (semantic_triple: null) per DESIGN.md A7 because the claim reports two co-equal thyroid autoantibody elevations (anti-TPO and anti-thyroglobulin). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0025379 (Anti-thyroid peroxidase antibody positivity), HP:0032069 (Anti-thyroglobulin antibody positivity); context: NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +42,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,

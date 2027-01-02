@@ -14,24 +14,52 @@
   "source_tier": "primary",
   "source_quote": "Laboratory tests showed a hemoglobin of 13.8 g/dL, white blood cell count of 5560/mcL, normal electrolytes except calcium of 8.56 mg/dL (8.8-10.5 g/dL), and magnesium of 2.0 mg/dL (1.6-2.4 mg/dL). Parathyroid hormone level was 17 pg/mL (15-65 pg/mL), and vitamin D level was 23 ng/mL (30-100 ng/mL).",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Single-patient case report (21-year-old woman with confirmed 22q11.2 / TUPLE1 deletion); echocardiogram ruled out structural cardiac defects. Note: paper prints calcium reference range units as g/dL (likely typo for mg/dL); patient also had documented hypocalcemia 7.5-8.7 six months prior.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100512",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Single-patient case report (21-year-old woman with confirmed 22q11.2 / TUPLE1 deletion); echocardiogram ruled out structural cardiac defects. Note: paper prints calcium reference range units as g/dL (likely typo for mg/dL); patient also had documented hypocalcemia 7.5-8.7 six months prior. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 HPO (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Triple: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002901 (Hypocalcemia); additional phenotype: HP:0100512 (Decreased circulating vitamin D concentration); context: NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hypocalcemia",
+    "object_id": "HP:0002901",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
