@@ -14,7 +14,43 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0001866",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:39867",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:7735",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100754",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031589",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -23,10 +59,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -42,6 +83,6 @@
   "claim_type": "drug_response",
   "claim_text": "In a young adult with 22q11.2 deletion syndrome and Bipolar I Disorder presenting with mania, psychosis, and suicidal ideation, inpatient treatment with valproic acid (500 mg daily) and olanzapine (10 mg, tapered) improved mood and sleep and resolved psychotic symptoms and suicidal ideation.",
   "source_quote": "The patient was admitted for inpatient psychiatric stabilization and restarted on valproic acid 500 mg daily and olanzapine 10 mg which was tapered during admission as symptoms improved. During hospitalization, her mood and sleep progressively improved, psychotic symptoms resolved, and she no longer endorsed suicidal thoughts.",
-  "notes": "Single case report (n=1). Patient was discharged on valproic acid and olanzapine with outpatient psychiatric follow-up and medication-adherence counseling.",
+  "notes": "Single case report (n=1). Patient was discharged on valproic acid and olanzapine with outpatient psychiatric follow-up and medication-adherence counseling. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 HPO: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0001866 (bipolar I disorder), CHEBI:39867 (Valproic acid), CHEBI:7735 (Olanzapine), HP:0100754 (Mania), HP:0000709 (Psychosis), HP:0031589 (Suicidal ideation); context NCBITaxon:9606 (Homo sapiens), assay ungrounded in OBI. Claim-only (semantic_triple: null per DESIGN.md A7): two-drug combination regimen improving multiple psychiatric outcomes in a single case; cannot reduce to a single Drug TREATS edge; RTX-KG2 triple check N/A.",
   "pending_id": "18f02750"
 }
