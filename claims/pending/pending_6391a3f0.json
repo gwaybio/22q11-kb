@@ -10,7 +10,28 @@
   "source_date": "2023-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0006958",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000365",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3623881",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,20 +42,25 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001393",
   "genotype": "Df1/+",
-  "genotype_id": null,
+  "genotype_id": "MGI:3623881",
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002176",
   "variant": null,
   "pending_id": "6391a3f0",
   "claim_text": "Contralateral cortical auditory evoked potential (AEP) P1-N1 and N1-P2 wave amplitudes and ABR wave I and AEP P1, N1, and P2 latencies do not differ significantly between adult Df1/+ mice (overall or stratified by hearing impairment) and wild-type littermates in response to an 80-dB SPL click.",
@@ -43,5 +69,5 @@
   "tissue": "auditory cortex",
   "assay": "cortical auditory evoked potential (AEP) recording",
   "source_quote": "More surprisingly, there were no significant differences between Df1/+ and WT mice in either P1-N1 or N1-P2 cortical AEP wave amplitudes, even when Df1/+ mice with and without HI were considered separately (unpaired t test, WT vs. Df1/+ overall, P1-N1: p = .82 and N1-P2: p = .22; one-way ANOVA, WT vs. Df1/+ NHI vs. Df1/+ HI, group differences P1-N1: F2,76 = 0.025, p = .98 and N1-P2: F2,76 = 1.20, p = .31) (Figures 3E, F and 4C–F). There were also no significant differences in latencies of ABR wave I or cortical AEP waves P1, N1, or P2 between WT and Df1/+ animals, either overall or when HI in Df1/+ mice was taken into account (Figure S1).",
-  "notes": "Negative result: WT vs Df1/+ overall unpaired t test P1-N1 p=.82, N1-P2 p=.22; one-way ANOVA across WT, Df1/+ NHI, and Df1/+ HI: P1-N1 F(2,76)=0.025, p=.98; N1-P2 F(2,76)=1.20, p=.31. Sample: 20 WT (39 recordings), 20 Df1/+ (40 recordings)."
+  "notes": "Negative result: WT vs Df1/+ overall unpaired t test P1-N1 p=.82, N1-P2 p=.22; one-way ANOVA across WT, Df1/+ NHI, and Df1/+ HI: P1-N1 F(2,76)=0.025, p=.98; N1-P2 F(2,76)=1.20, p=.31. Sample: 20 WT (39 recordings), 20 Df1/+ (40 recordings). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO/MP/UBERON/CL/OBI/MGI); RTX-KG2 local client unavailable (No module named 'literature.rtx_kg2'). Claim-only (semantic_triple: null, DESIGN.md A7): null statistical finding across cortical AEP amplitudes and ABR/AEP latencies. Context: NCBITaxon:10090, MGI:3623881, UBERON:0001393 (auditory cortex), OBI:0002176 (electrophysiology assay)."
 }

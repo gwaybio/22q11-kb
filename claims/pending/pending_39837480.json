@@ -10,31 +10,64 @@
   "source_date": "2023-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000365",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0006958",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3623881",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hearing impairment",
+    "object_id": "HP:0000365",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0016490",
   "genotype": "Df1/+",
-  "genotype_id": null,
+  "genotype_id": "MGI:3623881",
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002176",
   "variant": null,
   "pending_id": "39837480",
   "claim_text": "Hearing impairment in Df1/+ 22q11.2DS model mice emerges before adulthood (<6 weeks of age; median click ABR threshold 35 vs 32.5 dB SPL in wild-type, Wilcoxon rank-sum p = .012) and persists into adulthood (>6 weeks, p = .0027 vs wild-type; no significant change within Df1/+ between <6 and >6 weeks, p = .26).",
@@ -43,5 +76,5 @@
   "tissue": "auditory system",
   "assay": "longitudinal click-evoked auditory brainstem response (ABR)",
   "source_quote": "Even among mice <6 weeks old, i.e., before puberty in mice (28), click ABR thresholds were elevated in Df1/+ ears compared with WT ears (median [95% CI]: Df1/+ 35 [30–45] dB SPL vs. WT 32.5 [30–37.2] dB SPL; Wilcoxon rank-sum test, p = .012) (Figure 2A). Moreover, early HI tended to persist in affected ears. In mice for which click ABR measurements could be obtained at both young and adult ages (<6 weeks and >6 weeks), we found significant differences in ear ABR thresholds between Df1/+ and WT animals within both age groups, but no significant differences between ages within genotype (Wilcoxon rank-sum tests, Df1/+ vs. WT: <6 weeks, p = .020; >6 weeks, p = .0027; Wilcoxon signed-rank tests, <6 vs. >6 weeks: Df1/+, p = .26; WT, p = 1) (Figure 2B).",
-  "notes": "Independent NIMH cohort tested from 3 weeks of age (<6 weeks: n=27 Df1/+, n=6 WT; paired <6 vs >6 weeks longitudinal subset: n=7 Df1/+, n=4 WT). Similar results were observed with 8 and 16 kHz tone ABR thresholds."
+  "notes": "Independent NIMH cohort tested from 3 weeks of age (<6 weeks: n=27 Df1/+, n=6 WT; paired <6 vs >6 weeks longitudinal subset: n=7 Df1/+, n=4 WT). Similar results were observed with 8 and 16 kHz tone ABR thresholds. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO/MP/UBERON/CL/OBI/MGI); RTX-KG2 local client unavailable (No module named 'literature.rtx_kg2'). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0000365 (Hearing impairment); also linked HP:0006958 (Abnormal auditory evoked potentials) and MGI:3623881 (Df1). Context: NCBITaxon:10090, MGI:3623881, UBERON:0016490 (auditory system), OBI:0002176 (electrophysiology assay)."
 }

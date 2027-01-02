@@ -10,7 +10,28 @@
   "source_date": "2023-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0020592",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000365",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3623881",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,20 +42,25 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
+  "cell_type_id": "CL:4023018",
   "tissue_id": null,
   "genotype": "Df1/+",
-  "genotype_id": null,
+  "genotype_id": "MGI:3623881",
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0001986",
   "variant": null,
   "pending_id": "231e50c3",
   "claim_text": "In secondary motor cortex (M2), parvalbumin-positive (PV+) interneuron density and overall NeuN+ neuronal density do not differ significantly between adult Df1/+ and wild-type mice overall (PV+ p = .46) or when Df1/+ mice are stratified by hearing impairment status (PV+ ANOVA F(2,56) = 1.04, p = .36).",
@@ -43,5 +69,5 @@
   "tissue": "secondary motor cortex (M2)",
   "assay": "immunohistochemistry",
   "source_quote": "PV+ cell density in M2 did not differ between WT and Df1/+ mice (unpaired t test, p = .46) (Figure 6E) or between WT mice, Df1/+ NHI mice, and Df1/+ mice with HI (one-way ANOVA, F2,56 = 1.04, group difference p = .36) (Figure 6F). There were also no significant differences between animal groups in NeuN+ cell density in M2 (Figure S2E, F).",
-  "notes": "Negative result demonstrating regional specificity of the PV+ density reduction to A1 rather than frontal M2. PV+ M2 sample: 25 WT (43 hemispheres), 21 Df1/+ (36 hemispheres); with ABR: 19 WT (31 hemispheres), 7 Df1/+ NHI (11 hemispheres), 9 Df1/+ HI (17 hemispheres). NeuN+ M2: 14 WT (25 hemispheres), 12 Df1/+ (20 hemispheres)."
+  "notes": "Negative result demonstrating regional specificity of the PV+ density reduction to A1 rather than frontal M2. PV+ M2 sample: 25 WT (43 hemispheres), 21 Df1/+ (36 hemispheres); with ABR: 19 WT (31 hemispheres), 7 Df1/+ NHI (11 hemispheres), 9 Df1/+ HI (17 hemispheres). NeuN+ M2: 14 WT (25 hemispheres), 12 Df1/+ (20 hemispheres). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO/MP/UBERON/CL/OBI/MGI); RTX-KG2 local client unavailable (No module named 'literature.rtx_kg2'). Claim-only (semantic_triple: null, DESIGN.md A7): null statistical finding for M2 PV+ and NeuN+ neuronal density in Df1/+ mice. Context: NCBITaxon:10090, MGI:3623881, CL:4023018 (pvalb GABAergic interneuron), OBI:0001986 (immunohistochemistry); tissue_id left null (no exact UBERON term for rodent M2)."
 }
