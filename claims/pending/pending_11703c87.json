@@ -13,8 +13,19 @@
   "source_date": "2024-07-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Nine Thai non-dysmorphology clinicians (3 interns, 3 pediatric residents, 3 pediatricians) evaluated 64 frontal facial photographs (16 22q11.2 DS, 16 WS, 32 unaffected) before and after viewing Face2Gene suggestions.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008678",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Nine Thai non-dysmorphology clinicians (3 interns, 3 pediatric residents, 3 pediatricians) evaluated 64 frontal facial photographs (16 22q11.2 DS, 16 WS, 32 unaffected) before and after viewing Face2Gene suggestions. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008678 (Williams syndrome), NCBITaxon:9606 (Homo sapiens); assay left ungrounded (no specific OBI term for Face2Gene DeepGestalt). Claim-only (semantic_triple: null per DESIGN.md A7: clinical decision-support diagnostic accuracy/sensitivity/specificity improvement; RTX-KG2 triple check N/A).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,10 +37,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Face2Gene DeepGestalt facial photo analysis"
 }

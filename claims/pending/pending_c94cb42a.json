@@ -13,8 +13,19 @@
   "source_date": "2024-07-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Figure 2B additionally reports P=0.004 for the 22q11.2 DS vs unaffected binary comparison (n=16 22q11.2 DS, n=16 WS, n=32 unaffected Thai participants).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008678",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Figure 2B additionally reports P=0.004 for the 22q11.2 DS vs unaffected binary comparison (n=16 22q11.2 DS, n=16 WS, n=32 unaffected Thai participants). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008678 (Williams syndrome), NCBITaxon:9606 (Homo sapiens); assay left ungrounded (no specific OBI term for Face2Gene RESEARCH ROC analysis). Claim-only (semantic_triple: null per DESIGN.md A7: binary ROC AUC diagnostic discrimination metrics; RTX-KG2 triple check N/A).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,10 +37,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Face2Gene RESEARCH binary comparison ROC analysis"
 }
