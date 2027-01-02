@@ -15,25 +15,43 @@
   "status": "pending",
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Decreased total T cell count",
+    "object_id": "HP:0005403",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005403",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "T cell",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000084",
   "tissue": null,
   "tissue_id": null,
   "genotype": "22q11.2 deletion (DiGeorge syndrome, FISH-confirmed)",
   "genotype_id": null,
   "construct": null,
   "assay": "fluorescence in situ hybridization (FISH)",
-  "assay_id": null,
+  "assay_id": "OBI:0003094",
   "variant": null,
   "source_quote": "Preoperatively, DiGeorge syndrome patients exhibited a significantly lower T cell count, 2.9±5.79/L, compared to the control group, 11.5±4.09/L (p≤0.0001).",
   "curation_history": [
@@ -41,7 +59,12 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
-  "notes": "Single-center retrospective matched cohort (2018-2022; n=27 DiGeorge syndrome, n=54 controls matched 1:2 on cardiac surgery, age, and RACHS-1 score). In PMC XML body text, '10^9/L' rendered as '5.79/L' and '4.09/L'; Table 1 confirms units of 10^9/L (2.9±5.7 vs 11.5±4.0, p<0.0001)."
+  "notes": "Single-center retrospective matched cohort (2018-2022; n=27 DiGeorge syndrome, n=54 controls matched 1:2 on cardiac surgery, age, and RACHS-1 score). In PMC XML body text, '10^9/L' rendered as '5.79/L' and '4.09/L'; Table 1 confirms units of 10^9/L (2.9±5.7 vs 11.5±4.0, p<0.0001). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/OBI/CL/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent / TRAPI endpoint unreachable). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0005403 (Decreased total T cell count), NCBITaxon:9606 (Homo sapiens), CL:0000084 (T cell), OBI:0003094 (fluorescence in-situ hybridization assay)."
 }
