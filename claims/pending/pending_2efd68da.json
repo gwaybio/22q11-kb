@@ -8,7 +8,38 @@
   "source_date": "2022-01-07",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:81809",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:24451",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:85431",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:113976",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0097707",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0286",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,16 +50,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
-  "cell_line_id": null,
-  "cell_type_id": null,
+  "organism_id": "NCBITaxon:10116",
+  "cell_line_id": "CVCL_0286",
+  "cell_type_id": "CL:0000746",
   "tissue_id": null,
   "genotype": null,
   "genotype_id": null,
-  "assay_id": null,
+  "assay_id": "OBI:0000854",
   "variant": null,
   "pending_id": "2efd68da",
   "claim_text": "Overexpression of Tgfb2 in rat H9c2 cardiomyocytes significantly reduces HO-1 protein levels and increases NOX4 and ACSL4 protein levels (P < 0.05).",
@@ -43,5 +79,5 @@
   "construct": "GV141-TGF-β2",
   "assay": "Western blotting",
   "source_quote": "In addition, overexpression of TGF-β2 reduced the protein levels of HO-1 and increased the protein levels of NOX4 and ACSL4 (P < 0.05) (Figure 3(d)).",
-  "notes": "Section 3.3, Figure 3(d); 3 independent experiments in H9c2 cardiomyocytes."
+  "notes": "Section 3.3, Figure 3(d); 3 independent experiments in H9c2 cardiomyocytes. | Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer, OLS4 (UBERON/CL/GO/OBI), and Cellosaurus; RTX-KG2 v1.4 endpoint returned empty. Claim-only (multi-object HO-1/NOX4/ACSL4 with opposing protein level changes)."
 }

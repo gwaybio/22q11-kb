@@ -8,7 +8,23 @@
   "source_date": "2022-01-07",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:81809",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0097707",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0286",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +35,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
-  "cell_line_id": null,
-  "cell_type_id": null,
+  "organism_id": "NCBITaxon:10116",
+  "cell_line_id": "CVCL_0286",
+  "cell_type_id": "CL:0000746",
   "tissue_id": null,
   "genotype": null,
   "genotype_id": null,
@@ -43,5 +64,5 @@
   "construct": "GV141-TGF-β2",
   "assay": "FerroOrange fluorescence imaging, MitoSOX fluorescence imaging, transmission electron microscopy",
   "source_quote": "The Fe2+ concentrations and mitochondrial ROS levels were highly increased in TGF-β2-overexpressing cells (P < 0.05) (Figures 3(h) and 3(i)). Electron microscopy of TGF-β2-overexpressing cells showed vacuolization of mitochondria and rupture of the outer mitochondrial membrane (Figure 3(j)).",
-  "notes": "Section 3.3, Figures 3(h)-3(j); 3 independent experiments in H9c2 cardiomyocytes."
+  "notes": "Section 3.3, Figures 3(h)-3(j); 3 independent experiments in H9c2 cardiomyocytes. | Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer, OLS4 (UBERON/CL/GO/OBI), and Cellosaurus; RTX-KG2 v1.4 endpoint returned empty. Claim-only (cellular Fe2+, mitochondrial ROS, and ultrastructural hallmarks upon Tgfb2 overexpression)."
 }

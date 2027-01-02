@@ -8,23 +8,56 @@
   "source_date": "2022-01-07",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:173086",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0097707",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:81809",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_0286",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "ferrostatin-1",
+    "subject_id": "CHEBI:173086",
+    "predicate": "INHIBITS",
+    "object": "ferroptosis",
+    "object_id": "GO:0097707",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
-  "organism_id": null,
-  "cell_line_id": null,
-  "cell_type_id": null,
+  "organism_id": "NCBITaxon:10116",
+  "cell_line_id": "CVCL_0286",
+  "cell_type_id": "CL:0000746",
   "tissue_id": null,
   "genotype": null,
   "genotype_id": null,
@@ -43,5 +76,5 @@
   "construct": "GV141-TGF-β2",
   "assay": "C11-BODIPY581/591 flow cytometry, MDA assay, CCK-8 assay",
   "source_quote": "The results showed that TGF-β2 overexpression increased the intracellular lipid ROS and MDA levels, and Fer-1 rescued the elevated MDA levels (P < 0.05) (Figures 3(e) and 3(f)). Fer-1 reversed the decrease in cell survival induced by TGF-β2 overexpression at 72 h after transfection (P < 0.05) (Figure 3(g)).",
-  "notes": "Section 3.3, Figures 3(e)-3(g); 3 independent experiments in H9c2 cardiomyocytes."
+  "notes": "Section 3.3, Figures 3(e)-3(g); 3 independent experiments in H9c2 cardiomyocytes. | Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer, OLS4 (UBERON/CL/GO/OBI), and Cellosaurus; RTX-KG2 v1.4 endpoint returned empty. Triple: ferrostatin-1 (CHEBI:173086) INHIBITS ferroptosis (GO:0097707)."
 }
