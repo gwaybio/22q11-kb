@@ -7,7 +7,23 @@
   "source_year": 2021,
   "source_date": "2021-06-22",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12741",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:6430609",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -28,12 +49,16 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
-  "source_quote": "In contrast to our in vitro findings, claudin-5 mRNA and protein levels were reduced in the brains of 22qDS mice compared to wild-type ( Fig. 2E−G ).",
+  "source_quote": "In contrast to our in vitro findings, claudin-5 mRNA and protein levels were reduced in the brains of 22qDS mice compared to wild-type ( Fig. 2E\u2212G ).",
   "organism": "mouse",
   "cell_line": null,
   "cell_type": "brain endothelial cell",
   "tissue": "prefrontal cortex",
   "genotype": "Df(h22q11)/+",
   "assay": "quantitative PCR, western blot, and immunofluorescence microscopy",
-  "notes": "Fig. 2E-I; mRNA n = 11, western blot PFC n = 11 wild-type and 10 22qDS, immunofluorescence PFC n = 10 (5 tight junctions per mouse)."
+  "notes": "Fig. 2E-I; mRNA n = 11, western blot PFC n = 11 wild-type and 10 22qDS, immunofluorescence PFC n = 10 (5 tight junctions per mouse). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer + EBI OLS4 (NCBITaxon:9606 for human, NCBITaxon:10090 for mouse); RTX-KG2 module unavailable. Claim-only (differential mRNA/protein expression in animal model).",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:2000044",
+  "tissue_id": "UBERON:0000451",
+  "genotype_id": "MGI:6430609"
 }
