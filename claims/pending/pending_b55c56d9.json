@@ -8,7 +8,23 @@
   "source_date": "2024-04-25",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001300",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P37840",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,20 +35,25 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001836",
   "genotype": "22q11.2 deletion (FISH or array-CGH confirmed)",
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0000661",
   "variant": null,
   "pending_id": "b55c56d9",
   "claim_text": "Salivary total alpha-synuclein concentration measured by ELISA does not differ significantly between adults with 22q11.2 deletion syndrome without parkinsonism (n = 10) and age- and sex-comparable healthy subjects (n = 10; pairwise P = 0.9).",
@@ -43,5 +64,5 @@
   "tissue": "saliva",
   "assay": "Anti-Alpha-Synuclein Quantitative ELISA (SensoLyte 55,550)",
   "source_quote": "Salivary total α‐synuclein concentration was significantly lower in Park (+) in comparison with Park (−) patients and HS, whereas no differences were detected when comparing Park (−) and HS ( P = 0.007; pairwise comparisons: Park [+] vs. Park [−] P = 0.02, Park [+] vs. HS P = 0.02, Park [−] vs. HS P = 0.9) (Fig. 1A ).",
-  "notes": "Negative finding from Kruskal-Wallis post-hoc pairwise comparison between 22q11.2DS Park- (n = 10) and healthy subjects (n = 10)."
+  "notes": "Negative finding from Kruskal-Wallis post-hoc pairwise comparison between 22q11.2DS Park- (n = 10) and healthy subjects (n = 10). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer, UniProtKB (P37840), and OLS (OBI/HP/UBERON); claim-only (semantic_triple: null; null statistical comparison of salivary biomarker concentration)."
 }

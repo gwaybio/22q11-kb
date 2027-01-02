@@ -8,7 +8,23 @@
   "source_date": "2024-04-25",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001300",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P37840",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,20 +35,25 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001977",
   "genotype": "22q11.2 deletion (FISH or array-CGH confirmed)",
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0000661",
   "variant": null,
   "pending_id": "475f1bda",
   "claim_text": "In adults with 22q11.2 deletion syndrome, serum total alpha-synuclein concentration measured by ELISA does not differ significantly between patients with parkinsonism (median 2.03, IQR 1.95-2.27; n = 10) and without parkinsonism (median 2.09, IQR 1.95-3.02; n = 10; P = 0.47), and does not correlate with salivary total alpha-synuclein concentration (Spearman rho = 0.17, P = 0.5).",
@@ -43,5 +64,5 @@
   "tissue": "serum",
   "assay": "Anti-Alpha-Synuclein Quantitative ELISA (SensoLyte 55,550)",
   "source_quote": "Conversely, serum total α‐synuclein did not differ between Park (+) (2.03, interquartile range [IQR] = 1.95–2.27) and Park (−) (2.09, IQR = 1.95–3.02) ( P = 0.47), and did not correlate with salivary total α‐synuclein concentrations (ρ = 0.17, P = 0.5).",
-  "notes": "Negative finding comparing serum total alpha-synuclein via Mann-Whitney U test and Spearman correlation with salivary levels in 22q11.2DS adults (n = 20)."
+  "notes": "Negative finding comparing serum total alpha-synuclein via Mann-Whitney U test and Spearman correlation with salivary levels in 22q11.2DS adults (n = 20). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer, UniProtKB (P37840), and OLS (OBI/HP/UBERON); claim-only (semantic_triple: null; null statistical comparison and correlation of serum biomarker concentration)."
 }
