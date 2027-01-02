@@ -1181,3 +1181,4 @@
 | Abe 2022 | 36090132 | 2 | 2027-01-02 | 6f28fc11, e6b7cbe2 |
 | Donnelly 2022 | 36039635 | 9 | 2027-01-02 | pending_d2aa41fb,pending_5ae9b069,pending_ab8bb02e,pending_6fc64f83,pending_a24a6f9e,pending_462a886b,pending_0500c05a,pending_ea7cb654,pending_7c5cdea3 |
 | Bhalla 2022 | 36136514 | 13 | 2027-01-02 | 40120d3b, 3ccb77a5, ab1d4eaf, 914be542, d34b391c, 741bd3b5, eced706c, 35fbc2f3, 2f1cae42, 998136c2, c6cd4bda, 891353da, 3f875523 |
+| Lasprilla-Tovar 2023 | 35984227 | 13 | 2027-01-02 | 5bced84f, e4cfbf65, d3f2f5e2, ab66621a, 58c73c78, 02c22752, 4f4c5075, 9c918c9c, 92c3a6a2, 2ebac3e5, 24e58be8, 432e01e9, 8b7c87ee |
