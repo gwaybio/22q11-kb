@@ -905,3 +905,4 @@
 | Delavari 2026 | 43009478 | 6 | 2027-01-01 | aab0bd97, ef3f3cbd, e2588d5d, 575c52dc, d6f98ce7, 464d1dd7 |
 | Bou Hussein 2026 | 42898278 | 3 | 2027-01-01 | pending_65a1159c, pending_cb45085f, pending_660ceaae |
 | Roalf 2026 | 42999204 | 11 | 2027-01-01 | d852b5a0, ed391fd7, 2fbc9b15, 03a1db28, 8e8c7896, bfe76f5a, 24683b09, 67f0ac0c, a2729914, bdb7fcb8, b6f15195 |
+| Boxem 2026 | 42964640 | 7 | 2027-01-01 | 14d3a8b1, 9d66fd0a, 0bb039b0, 68a5227e, 5daba8cf, b9ad7349, 3817753c |
