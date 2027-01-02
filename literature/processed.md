@@ -1281,3 +1281,4 @@
 | Rebolledo-Jaramillo 2021 | 33450921 | 11 | 2027-01-02 | 04b12525,a1c43122,f436170a,c115fc4c,b5a9ae6c,fb39ebc1,7d4bee1b,7dd1bfdb,d858d454,bc78aa5e,631e998b |
 | Fischer 2020 | 33472199 | 5 | 2027-01-02 | f6897ae5, b165589c, 1c220fc0, 9a7232e5, 880aa963 |
 | Jesenak 2020 | 33437191 | 4 | 2027-01-02 | pending_53a83e4d, pending_1c8dfc60, pending_38cb98ac, pending_1a33fd23 |
+| Inoue 2021 | 33418503 | 0 | 2027-01-02 | 0 primary claims (Letter/Commentary on PMID:33341442; 7 secondary leads: 606b4231, 55f2fea9, f279cca1, 0c34d383, d51aa3a8, 093f08cd, 4100ef23) |
