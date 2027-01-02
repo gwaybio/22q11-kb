@@ -12,12 +12,40 @@
   "source_year": 2025,
   "source_date": "2025-09-01",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Genetic dosage rescue demonstrating causal role of Ripply3 (a Tbx1 transcriptional corepressor) in mammalian midface morphogenesis (3D micro-CT morphometry, Fig 4 and S5 Fig).",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:170765",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0012085",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000435",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3714529",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Genetic dosage rescue demonstrating causal role of Ripply3 (a Tbx1 transcriptional corepressor) in mammalian midface morphogenesis (3D micro-CT morphometry, Fig 4 and S5 Fig). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090), Alliance/MGI, and EBI OLS4 (MP/UBERON/OBI): NCBIGene:170765 (mouse Ripply3) GENE_ASSOCIATED_WITH_CONDITION MP:0012085 (midface hypoplasia); also MP:0000435 (shortened head/brachycephaly) and MGI:3714529 (Dp(16Lipi-Zbtb21)1Yey); tissue UBERON:0003129 (skull), assay OBI:0002986 (computed tomography imaging assay), genotype_id null (compound genotype Dp(16)1Yey/Ripply3tm1b). RTX-KG2 TRAPI v1.4 check for NCBIGene:170765 -> MP:0012085 returned HTTP 404.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Ripply3",
+    "subject_id": "NCBIGene:170765",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "midface hypoplasia",
+    "object_id": "MP:0012085",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "source_quote": "We noticed a phenotypical shape rescue in the midface, with increased dimension in maxillary bones, alveolar process, and premaxilla. The mandible presented the same changes found in Dp(16)1Yey (Fig 4D).",
   "bel_notation": null,
@@ -26,22 +54,27 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Mus musculus",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "skull and mandible",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0003129",
   "genotype": "Dp(16)1Yey/Ripply3tm1b",
   "genotype_id": null,
   "construct": null,
   "assay": "micro-computed tomography 3D geometric morphometrics",
-  "assay_id": null,
+  "assay_id": "OBI:0002986",
   "variant": null
 }
