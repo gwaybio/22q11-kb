@@ -837,3 +837,4 @@
 | Shifman 2002 | 12402217 | 8 | 2027-01-01 | 7bb5e2c9, 85dcd393, d67dc283, a50e192e, 6cba2409, df1908b5, 375b3ea4, 0d14dfaa |
 | Brzustowicz 2012 | 23248646 | 3 | 2027-01-01 | 66839252, 55302054, 71a9904a |
 | Debbane 2008 | 18005497 | 9 | 2027-01-01 | pending_5eac7423, pending_bd6b6ae2, pending_6727f4c0, pending_1cbbea73, pending_7a27e65a, pending_9aaea9da, pending_69ab5da2, pending_2e713e82, pending_d0ff068e |
+| Balan 2014 | 24482440 | 8 | 2027-01-01 | 45e5f6b7, 04bf297d, 63c1731e, da75e625, 642db73e, e7c2c44b, 48330280, c267192d |
