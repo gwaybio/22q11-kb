@@ -8,11 +8,39 @@
   "source_date": "2021-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005679",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0009183",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0980767",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Dupuytren contracture",
+    "object_id": "HP:0005679",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,19 +48,24 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0003625",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002564",
   "variant": null,
   "pending_id": "a1f27bcb",
   "claim_text": "Histopathologically confirmed pediatric Dupuytren's disease (lipofibromatosis), consisting of lobulated mature adipose tissue traversed by fascicles of mature fibroblasts without atypia or mitotic activity, can underlie fifth-digit camptodactyly in 22q11.2 deletion syndrome.",
@@ -43,5 +76,5 @@
   "tissue": "fifth digit",
   "assay": "histopathology",
   "source_quote": "The formal histopathology of the specimen demonstrated lobulated mature adipose tissue transversed by fascicles of mature fibroblasts. The proliferation demonstrated no atypia or mitotic activity and was consistent with lipofibromatosis / Dupuytren's disease.",
-  "notes": "Single clinical case report (n=1): histopathology of the excised volar ulnar fibroelastic band from the 5-year-old female with interstitial 22q11.2 deletion (DiGeorge syndrome). Authors note in Discussion that this is the first report of pediatric Dupuytren's disease in 22q11.2DS. Note: paper spells 'traversed' as 'transversed' verbatim in the quote."
+  "notes": "Single clinical case report (n=1): histopathology of the excised volar ulnar fibroelastic band from the 5-year-old female with interstitial 22q11.2 deletion (DiGeorge syndrome). Authors note in Discussion that this is the first report of pediatric Dupuytren's disease in 22q11.2DS. Note: paper spells 'traversed' as 'transversed' verbatim in the quote. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO/UBERON/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0005679 (Dupuytren contracture); additional related nodes: HP:0009183 (Joint contracture of the 5th finger / 5th finger camptodactyly), MONDO:0980767 (lipofibromatosis). Context: NCBITaxon:9606 (Homo sapiens), UBERON:0003625 (manual digit 5), OBI:0002564 (histopathology assay)."
 }

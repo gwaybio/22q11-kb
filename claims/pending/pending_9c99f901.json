@@ -8,11 +8,29 @@
   "source_date": "2021-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0009183",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Joint contracture of the 5th finger",
+    "object_id": "HP:0009183",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,19 +38,24 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0003625",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002441",
   "variant": null,
   "pending_id": "9c99f901",
   "claim_text": "Bilateral fifth-digit camptodactyly caused by a tight volar ulnar fibrous band occurs as a rare clinical manifestation of 22q11.2 deletion syndrome, as observed in a 5-year-old girl.",
@@ -43,5 +66,5 @@
   "tissue": "fifth digit",
   "assay": "clinical examination",
   "source_quote": "We present the case of a 5 year-old girl with bilateral fifth digit camptodactyly caused by a fibrous band, and the surgical management of this condition. The current report adds to the body of evidence that camptodactyly is a rare clinical feature of 22q11.2 deletion syndrome, and may serve as a diagnostic aid in these patients.",
-  "notes": "Single clinical case report (n=1): 5-year-old female with interstitial 22q11.2 deletion diagnosed at age 3 by SNP microanalysis following history of ventricular septal defect (written 'ventral septal defect' in paper), mild right cardiac hypertrophy, early learning difficulty, and hypocalcemia. Plain x-ray showed no bony abnormality; PIP joint flexed to 90 degrees at rest; intraoperatively a tight fibrous band extended from the abductor digiti minimi insertion to the DIP joint adjacent to the ulnar neurovascular bundle."
+  "notes": "Single clinical case report (n=1): 5-year-old female with interstitial 22q11.2 deletion diagnosed at age 3 by SNP microanalysis following history of ventricular septal defect (written 'ventral septal defect' in paper), mild right cardiac hypertrophy, early learning difficulty, and hypocalcemia. Plain x-ray showed no bony abnormality; PIP joint flexed to 90 degrees at rest; intraoperatively a tight fibrous band extended from the abductor digiti minimi insertion to the DIP joint adjacent to the ulnar neurovascular bundle. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/UBERON/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0009183 (Joint contracture of the 5th finger; exact synonym '5th finger camptodactyly'). Context: NCBITaxon:9606 (Homo sapiens), UBERON:0003625 (manual digit 5), OBI:0002441 (physical examination of an organism)."
 }
