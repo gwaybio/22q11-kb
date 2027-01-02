@@ -13,12 +13,68 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001508",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000252",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000369",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000358",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000391",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000343",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000319",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000278",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000219",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000414",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -29,17 +85,22 @@
   "genotype_id": null,
   "construct": null,
   "assay": "physical examination",
-  "assay_id": null,
+  "assay_id": "OBI:0002441",
   "variant": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "knowledge_level": "observation",
-  "notes": "Single-patient case report of a 12-month-old female with FISH-confirmed heterozygous 22q11.2 microdeletion (weight 6.5 kg <3rd percentile, length 67 cm 3rd percentile, head circumference 44 cm <-2 SD).",
+  "notes": "Single-patient case report of a 12-month-old female with FISH-confirmed heterozygous 22q11.2 microdeletion (weight 6.5 kg <3rd percentile, length 67 cm 3rd percentile, head circumference 44 cm <-2 SD). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4 HPO/OBI: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001508 (Failure to thrive), HP:0000252 (Microcephaly), HP:0000369 (Low-set ears), HP:0000358 (Posteriorly rotated ears), HP:0000391 (Thickened helices), HP:0000343 (Long philtrum), HP:0000319 (Smooth philtrum), HP:0000278 (Retrognathia), HP:0000219 (Thin upper lip vermilion), HP:0000414 (Bulbous nose); context NCBITaxon:9606 (Homo sapiens), OBI:0002441 (physical examination of an organism). Claim-only (semantic_triple: null per DESIGN.md A7): multi-phenotype dysmorphology and growth presentation. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "pending_id": "bbbf8bff",
   "claim_text": "Infantile 22q11.2 deletion syndrome can present with severe failure to thrive, microcephaly, and craniofacial dysmorphism including low-set posteriorly rotated ears with thick helices, long smooth philtrum, retrognathia, thin upper lip, and bulbous nasal tip.",
   "claim_type": "phenotype_association",

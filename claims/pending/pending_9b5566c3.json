@@ -11,20 +11,58 @@
   "source_tier": "primary",
   "status": "pending",
   "agent_type": "text_mining_agent",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hypoparathyroidism",
+    "object_id": "HP:0000829",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002905",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002917",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031817",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": "heterozygous 22q11.2 microdeletion",
   "genotype_id": null,
   "construct": null,
@@ -36,10 +74,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "knowledge_level": "observation",
-  "notes": "Single-patient case report of a 12-month-old female with FISH-confirmed heterozygous 22q11.2 microdeletion who developed severe hypocalcemic tetany (Total Ca 5.3-6.2 mg/dL, Ionized Ca 0.80 mmol/L, phosphate 10.4 mg/dL, magnesium 1.39 mg/dL, PTH 18.5 pg/mL).",
+  "notes": "Single-patient case report of a 12-month-old female with FISH-confirmed heterozygous 22q11.2 microdeletion who developed severe hypocalcemic tetany (Total Ca 5.3-6.2 mg/dL, Ionized Ca 0.80 mmol/L, phosphate 10.4 mg/dL, magnesium 1.39 mg/dL, PTH 18.5 pg/mL). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4 HPO/UBERON: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0000829 (Hypoparathyroidism), with defining biochemical phenotypes HP:0002901 (Hypocalcemia), HP:0002905 (Hyperphosphatemia), HP:0002917 (Hypomagnesemia), HP:0031817 (Decreased circulating parathyroid hormone level); context NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); assay_id left null (composite lab panel). RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "pending_id": "9b5566c3",
   "claim_text": "Infantile 22q11.2 deletion syndrome can present with severe primary hypoparathyroidism characterized by severe hypocalcemia, hyperphosphatemia, hypomagnesemia, and inappropriately low parathyroid hormone levels.",
   "claim_type": "phenotype_association",

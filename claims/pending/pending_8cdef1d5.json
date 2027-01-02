@@ -13,12 +13,28 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7273",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005021",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -29,20 +45,31 @@
   "genotype_id": null,
   "construct": null,
   "assay": "whole exome sequencing",
-  "assay_id": null,
+  "assay_id": "OBI:0002118",
   "variant": {
     "text": "c.9577C>T, p.Arg3193*",
-    "reference_sequence": "NM_001267550.2"
+    "reference_sequence": "NM_001267550.2",
+    "genomic_hgvs": "NC_000002.12:g.178766507G>A",
+    "mane_c_hgvs": "NM_001267550.2:c.9577C>T",
+    "mane_p_hgvs": "NP_001254479.2:p.(Arg3193Ter)",
+    "tool": "VariantValidator",
+    "tool_version": "4.0.1.dev7+gbdab9c72f",
+    "normalized_date": "2027-01-01"
   },
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "knowledge_level": "observation",
-  "notes": "Dual molecular diagnosis in a 12-month-old female born to first-cousin consanguineous parents; WES also found a NEXN VUS (NM_144573.3:c.1582_1584del, p.Glu528del) and an incidental pathogenic ANO5 variant (NM_213599.2:c.1086T>A, p.Tyr362*). Parental segregation and functional validation were not performed.",
+  "notes": "Dual molecular diagnosis in a 12-month-old female born to first-cousin consanguineous parents; WES also found a NEXN VUS (NM_144573.3:c.1582_1584del, p.Glu528del) and an incidental pathogenic ANO5 variant (NM_213599.2:c.1086T>A, p.Tyr362*). Parental segregation and functional validation were not performed. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground), EBI OLS4 OBI, and VariantValidator 4.0.1.dev7+gbdab9c72f (normalized on c.9577C>T with NM_001267550.2): MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:7273 (TTN), MONDO:0005021 (dilated cardiomyopathy); context NCBITaxon:9606 (Homo sapiens), OBI:0002118 (exome sequencing assay). Claim-only (semantic_triple: null per DESIGN.md A7): dual-molecular-diagnosis co-occurrence observation. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "pending_id": "8cdef1d5",
   "claim_text": "A heterozygous 22q11.2 microdeletion can co-occur with a pathogenic heterozygous TTN nonsense variant (NM_001267550.2:c.9577C>T, p.Arg3193*) in an infant with dilated cardiomyopathy and syndromic 22q11.2 deletion features.",
   "claim_type": "genetic_association",
