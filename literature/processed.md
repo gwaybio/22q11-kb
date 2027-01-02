@@ -866,3 +866,4 @@
 | Cunliffe 1994 | 7906224 | 8 | 2027-01-01 | pending_f9583435, pending_cf015b30, pending_33e018e8, pending_2501e1ce, pending_e326f465, pending_7e49f83b, pending_80734218, pending_ad3ca864 |
 | Catón 2009 | 19233155 | 12 | 2027-01-01 | 27b46f3c, df81e773, 895cb4cc, 18eba74c, 964d82cf, 0f5e850b, f17d2452, 5794df27, 5a8ff66e, bd3c6ff7, dc3816d7, 32069845 |
 | Andreou 2007 | 17846996 | 0 | 2027-01-01 | out of scope (0 claims) |
+| Takeuchi 2011 | 21304516 | 16 | 2027-01-01 | ebaf09b2,e79bb93e,c944a336,c32bc4a9,c6cc53d3,8cd407e7,80df6ee5,6889ba90,841a08af,f5836d06,4d8526e4,5ea3b400,0a5a0a13,89575e5c,56aa8ca8,3db8c711 |
