@@ -13,8 +13,19 @@
   "source_date": "2023-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "3.0 T DTI probabilistic tractography across bilateral amygdala-fusiform (Amy-FG), amygdala-lateral orbitofrontal cortex (Amy-lOFC), and lateral orbitofrontal cortex-fusiform (lOFC-FG) pathways, controlling for age and sex (MANOVA/ANOVA; Table 3).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "3.0 T DTI probabilistic tractography across bilateral amygdala-fusiform (Amy-FG), amygdala-lateral orbitofrontal cortex (Amy-lOFC), and lateral orbitofrontal cortex-fusiform (lOFC-FG) pathways, controlling for age and sex (MANOVA/ANOVA; Table 3). Grounded 2027-01-02 via SRI Node Normalizer + EBI OLS4 (MONDO:0018923, HP:0002500, NCBITaxon:9606, OBI:0002985); claim-only (null statistical finding across remaining DTI metrics/volumes); tissue_id left null (multi-tract compound region).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,11 +37,18 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "3.0 T diffusion tensor imaging (DTI) probabilistic tractography",
+  "assay_id": "OBI:0002985",
   "tissue": "temporo-amygdala-orbitofrontal white matter pathways"
 }

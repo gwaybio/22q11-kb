@@ -13,12 +13,30 @@
   "source_date": "2023-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Cross-sectional case-control study of children and adolescents aged 7-14 years with 22q11.2DS (n = 28; 12 females) vs typically developing controls (n = 29; 12 females); independent samples t-test on BASC-2 PRS Social Skills T-scores (Table 1).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012433",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Cross-sectional case-control study of children and adolescents aged 7-14 years with 22q11.2DS (n = 28; 12 females) vs typically developing controls (n = 29; 12 females); independent samples t-test on BASC-2 PRS Social Skills T-scores (Table 1). Grounded 2027-01-02 via SRI Node Normalizer + EBI OLS4 (MONDO:0018923, HP:0012433, NCBITaxon:9606); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal social behavior",
+    "object_id": "HP:0012433",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "Parents of children with 22q11.2DS reported significantly lower levels of social skills in their children compared to what was reported by parents of TD children.",
   "curation_history": [
@@ -26,10 +44,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Behavioral Assessment System for Children Parent Rating Scale, Second Edition (BASC-2 PRS) Social Skills subscale"
 }

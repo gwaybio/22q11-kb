@@ -13,8 +13,29 @@
   "source_date": "2023-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Optimal cut-points determined by Youden-Index (R cutpointr/ROCR; Table 5, Fig. 5A-B) in the same cross-sectional pediatric cohort without external validation; graded strength 2 (preliminary).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5200118",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012433",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Optimal cut-points determined by Youden-Index (R cutpointr/ROCR; Table 5, Fig. 5A-B) in the same cross-sectional pediatric cohort without external validation; graded strength 2 (preliminary). Grounded 2027-01-02 via SRI Node Normalizer + EBI OLS4 (MONDO:0018923, HP:0002500, HP:5200118, HP:0012433, NCBITaxon:9606, OBI:0002985); claim-only (ROC/AUC predictive performance metrics); tissue_id left null.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,11 +47,18 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "3.0 T diffusion tensor imaging (DTI) probabilistic tractography with Receiver Operating Characteristic (ROC) analysis",
+  "assay_id": "OBI:0002985",
   "tissue": "right amygdala to fusiform gyrus white matter pathway"
 }

@@ -13,12 +13,30 @@
   "source_date": "2023-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Children and adolescents aged 7-14 years with 22q11.2DS (n = 28) vs typically developing controls (n = 29); multiple regression controlling for age, sex, and task reaction time with Bonferroni correction (p < 0.007; Table 2).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5200118",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Children and adolescents aged 7-14 years with 22q11.2DS (n = 28) vs typically developing controls (n = 29); multiple regression controlling for age, sex, and task reaction time with Bonferroni correction (p < 0.007; Table 2). Grounded 2027-01-02 via SRI Node Normalizer + EBI OLS4 (MONDO:0018923, HP:5200118, NCBITaxon:9606); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Difficulty recognizing another's emotions",
+    "object_id": "HP:5200118",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "Children with 22q11.2DS scored significantly lower than TD children on overall emotion face target identification accuracy. There were no differences in reaction times between the groups (see Table 2).",
   "curation_history": [
@@ -26,10 +44,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Face in the Cloud facial emotion recognition task"
 }
