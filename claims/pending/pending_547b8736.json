@@ -10,7 +10,13 @@
   "source_date": "2009-02-25",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,16 +27,24 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "pending_id": "547b8736",
   "claim_type": "genetic_association",
   "knowledge_level": "observation",
   "assay": "quantitative real-time PCR (qPCR)",
+  "assay_id": "OBI:0000893",
   "claim_text": "Among three Taiwanese 22q11.2 deletion syndrome probands showing identical 1.70 Mb deletions by MLPA, TaqMan qPCR revealed deletion size heterogeneity: probands B02 and B12 had additional distal haploinsufficiency at probe T3M (log2 ratios -1.15 and -0.95), whereas proband B01 retained normal dosage at T3M (log2 ratio +0.22).",
   "source_quote": "However, the size of the deletion in proband B01 was smaller than in B02 and B12. As shown in Figure 4b, an additional haploinsufficiency for probe T3M was detected from probands B02 and B12 (log2 ratios -1.15 and -0.95, respectively) but not from subject B01 (log2 ratio +0.22).",
-  "notes": "Note on paper typo: the sentence immediately following this quote in Results swaps B01 and B02/B12 when reporting the 2.38 Mb (A3M-T3M) vs 2.27 Mb (A3M-LZTR1-2) sizes; Discussion confirms B02 and B12 carry the longer deletion extending to T3M."
+  "notes": "Note on paper typo: the sentence immediately following this quote in Results swaps B01 and B02/B12 when reporting the 2.38 Mb (A3M-T3M) vs 2.27 Mb (A3M-LZTR1-2) sizes; Discussion confirms B02 and B12 carry the longer deletion extending to T3M. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923; NCBITaxon:9606, UBERON:0000178, OBI:0000893). Claim-only (semantic_triple: null): deletion size heterogeneity at distal probe T3M across probands."
 }

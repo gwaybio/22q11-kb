@@ -10,7 +10,13 @@
   "source_date": "2009-02-25",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,16 +27,24 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "pending_id": "7ac9d8be",
   "claim_type": "genetic_association",
   "knowledge_level": "statistical_association",
   "assay": "quantitative real-time PCR (qPCR)",
+  "assay_id": "OBI:0000893",
   "claim_text": "TaqMan quantitative real-time PCR across eight chromosome 22q11 probes detected genomic copy number imbalance in 4 of 12 Taiwanese infants suspected of 22q11.2 deletion syndrome (B01, B02, B03, and B12) and in 0 of 18 healthy controls, and genomic copy number changes were significantly associated with clinical manifestations of 22q11.2DS (Fisher's exact test, P < 0.01).",
   "source_quote": "Genomic imbalance was detected in four of these babies (B01, B02, B03 and B12), but no detectable changes were found in the other eight babies or in the healthy controls. Changes in genomic copy numbers were also significantly associated with clinical manifestations (P < 0.01 by Fisher's exact test).",
-  "notes": "qPCR assayed eight probes (BID-2, CO3M, A3M, HIRA-2, M3M, LZTR1-2, T3M, TO3M) normalized to GAPDH across 3.6 Mb on chromosome 22q11."
+  "notes": "qPCR assayed eight probes (BID-2, CO3M, A3M, HIRA-2, M3M, LZTR1-2, T3M, TO3M) normalized to GAPDH across 3.6 Mb on chromosome 22q11. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923; NCBITaxon:9606, UBERON:0000178, OBI:0000893). Claim-only (semantic_triple: null): diagnostic cohort detection and statistical association of 22q11 copy number imbalance with 22q11.2DS clinical manifestations."
 }

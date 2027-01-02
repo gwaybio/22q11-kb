@@ -10,7 +10,13 @@
   "source_date": "2009-02-25",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,16 +27,24 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "pending_id": "e34db1ee",
   "claim_type": "genetic_association",
   "knowledge_level": "observation",
   "assay": "array comparative genomic hybridization (array-CGH)",
+  "assay_id": "OBI:0001393",
   "claim_text": "Whole-genome array-CGH (Agilent 44A) in two Taiwanese patients with phenotypes resembling 22q11.2 deletion syndrome detected no chromosomal copy number imbalance outside chromosome 22q.",
   "source_quote": "Based on phenotypes resembling that of 22q11DS, two suspected patients were examined with array-CGH for whole genome defects [4,38]. However, no chromosomal imbalance was detected, with the exception of chromosome 22q.",
-  "notes": "Array-CGH corroborated the chromosome 22q11 deletion in proband B01 and the absence of deletions on non-22q chromosomes seen by MLPA."
+  "notes": "Array-CGH corroborated the chromosome 22q11 deletion in proband B01 and the absence of deletions on non-22q chromosomes seen by MLPA. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923; NCBITaxon:9606, UBERON:0000178, OBI:0001393). Claim-only (semantic_triple: null): negative whole-genome array-CGH finding outside chromosome 22q."
 }

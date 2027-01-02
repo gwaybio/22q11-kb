@@ -10,7 +10,23 @@
   "source_date": "2009-02-25",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7290",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8216",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,16 +37,23 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "pending_id": "0a8ca487",
   "claim_type": "genetic_association",
   "knowledge_level": "observation",
   "assay": "multiplex ligation-dependent probe amplification (MLPA)",
   "claim_text": "In 12 Taiwanese children suspected of 22q11.2 deletion syndrome and 18 healthy controls assayed by SALSA P023 MLPA, hemizygous 22q11 deletion spanning probes HIRA-1 to LZTR1-1 (1.70 Mb) was detected in 3 of 12 probands (B01, B02, and B12) and in 0 of 18 healthy controls.",
   "source_quote": "As shown in Figure 2a, none of the healthy control subjects showed haploinsufficiency for any probes (range of log2 ratios, -0.304 to +0.299). In contrast, loss of DNA dosage was found in three of the suspected 22q11DS infants (B01, B02 and B12) on chromosome 22q with an identical deletion (1.70 Mb) from probes HIRA-1 to LZTR1-1 (range of log2 ratio, -0.690 to +1.059; Figure 2b).",
-  "notes": "Taiwanese pediatric cohort (12 suspected 22q11DS patients, mean age 2.5 years; 18 healthy controls, mean age 5.4 years). Note: paper text states '+1.059' in the deleted log2 ratio range, an apparent sign typo for '-1.059' given the -0.515 haploinsufficiency threshold."
+  "notes": "Taiwanese pediatric cohort (12 suspected 22q11DS patients, mean age 2.5 years; 18 healthy controls, mean age 5.4 years). Note: paper text states '+1.059' in the deleted log2 ratio range, an apparent sign typo for '-1.059' given the -0.515 haploinsufficiency threshold. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923, NCBIGene:7290 HIRA, NCBIGene:8216 LZTR1; NCBITaxon:9606, UBERON:0000178). Claim-only (semantic_triple: null): cohort detection frequency of a multi-gene 1.70 Mb 22q11 deletion spanning HIRA-1 to LZTR1-1."
 }
