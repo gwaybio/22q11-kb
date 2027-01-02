@@ -8,7 +8,23 @@
   "source_date": "2024-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001629",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012718",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +35,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "9cd4e138",
   "claim_text": "22q11.2 deletion syndrome can present in a newborn with a ventricular septal defect and structural congenital gastrointestinal anomalies without other commonly described syndromic features.",
   "claim_type": "phenotype_association",
@@ -30,5 +52,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "We report a newborn infant with 22q11.2 DS who presented with a constellation of structural congenital GI anomalies. However, except for a ventricular septal defect (VSD), this infant had no other anomalies that are commonly described in this syndrome.",
-  "notes": "Single case report (n=1; female newborn with CMA-confirmed 2.5-Mb LCR22 A-D deletion arr[GRCh37] 22q11.21(18916827_21465662)x1 encompassing >=74 genes including TBX1 and DGCR8). Echocardiogram showed a 5-mm perimembranous VSD (later complicated by congestive heart failure treated with furosemide and enalapril), while serum calcium, palate, thymic size on chest radiograph, and newborn TREC screen were normal."
+  "notes": "Single case report (n=1; female newborn with CMA-confirmed 2.5-Mb LCR22 A-D deletion arr[GRCh37] 22q11.21(18916827_21465662)x1 encompassing >=74 genes including TBX1 and DGCR8). Echocardiogram showed a 5-mm perimembranous VSD (later complicated by congestive heart failure treated with furosemide and enalapril), while serum calcium, palate, thymic size on chest radiograph, and newborn TREC screen were normal. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 (HPO): Claim-only (semantic_triple: null per DESIGN.md A7) because the claim describes a compound multi-phenotype presentation (VSD plus structural congenital GI anomalies) with absence of other typical syndromic features rather than a single binary relationship. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001629 (Ventricular septal defect), HP:0012718 (Abnormal gastrointestinal tract morphology); context NCBITaxon:9606 (Homo sapiens). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

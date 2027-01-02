@@ -8,7 +8,28 @@
   "source_date": "2024-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001629",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012718",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001508",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +40,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "94187802",
   "claim_text": "In this newborn with 22q11.2 deletion syndrome, ventricular septal defect, and multiple congenital gastrointestinal anomalies, outpatient follow-up to 6 months showed poor weight gain (weight Z-score -2.39) treated with increased caloric intake alongside age-appropriate developmental milestones.",
   "claim_type": "clinical_outcome",
@@ -30,5 +57,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "In the outpatient setting, the patient met her developmental milestones during routine visits, with the most recent visit being at 6 months of age. She experienced poor weight gain (body weight 5,540 g, length 63.5 cm, head circumference 40.7 cm, with respective Z-scores of −2.39, −1.15, and −0.86), which was treated with increased caloric intake.",
-  "notes": "Single case report (n=1; female infant with CMA-confirmed 2.5-Mb LCR22 A-D 22q11.21 deletion). She subsequently underwent diaphragmatic hernia repair at 8 months of age, with VSD closure planned once appropriate weight criteria were met."
+  "notes": "Single case report (n=1; female infant with CMA-confirmed 2.5-Mb LCR22 A-D 22q11.21 deletion). She subsequently underwent diaphragmatic hernia repair at 8 months of age, with VSD closure planned once appropriate weight criteria were met. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 (HPO): Claim-only (semantic_triple: null per DESIGN.md A7) as a measured longitudinal clinical outcome (growth Z-scores, caloric intervention, developmental milestones). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001629 (Ventricular septal defect), HP:0012718 (Abnormal gastrointestinal tract morphology), HP:0001508 (Failure to thrive / poor weight gain); context NCBITaxon:9606 (Homo sapiens). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
