@@ -12,29 +12,50 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "SUNY Upstate Medical University longitudinal 22q11DS cohort (Kates lab); 39/54 (72.2%) overlap with PMID:26855683 and partial overlap with PMID:28383675"
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000956",
   "genotype": "22q11.2 deletion (FISH-confirmed)",
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "f21104b7",
@@ -45,5 +66,5 @@
   "tissue": "parietal lobe; frontal lobe; precuneus; superior frontal gyrus",
   "assay": "resting-state fMRI (3T Siemens Tim Trio, 5-min BOLD); FreeSurfer Desikan-Killiany 68-ROI atlas; CONN toolbox ROI-to-ROI functional connectivity; Structured Interview for Prodromal Syndromes (SIPS); zero-inflated Poisson (ZIP) regression",
   "source_quote": "After correction for multiple comparisons, (pFDR < 0.05) a ZIP regression analysis reported increased functional connectivity between the left precuneus and right superior frontal was positively associated with positive symptoms (z = 5.72, p = 0.008).",
-  "notes": "Tested across ROI-to-ROI connections significantly altered in 22q11DS vs controls using Fisher-transformed correlation coefficients and summed SIPS Positive Symptoms subscale scores (FDR-corrected p < 0.05)."
+  "notes": "Tested across ROI-to-ROI connections significantly altered in 22q11DS vs controls using Fisher-transformed correlation coefficients and summed SIPS Positive Symptoms subscale scores (FDR-corrected p < 0.05). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a within-22q11DS quantitative regression of resting-state fMRI functional connectivity against SIPS positive psychotic symptom severity. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0012638 (Abnormal nervous system physiology), HP:0000709 (Psychosis); Context: NCBITaxon:9606 (Homo sapiens), UBERON:0000956 (cerebral cortex), OBI:0002985 (magnetic resonance imaging assay)."
 }
