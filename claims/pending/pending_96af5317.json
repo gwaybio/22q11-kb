@@ -8,7 +8,18 @@
   "source_date": "2022-12-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002616",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "agent_type": "text_mining_agent",
@@ -17,6 +28,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -28,5 +44,7 @@
   "tissue": "aortic root",
   "assay": "transthoracic echocardiography",
   "source_quote": "The risk of ARD was significantly directly related to skeletal and connective tissue disorders (OR 12.82, 95% CI 1.43–115.31; p = 0.023) and inversely related to BMI (OR 0.86, 95% CI 0.77–0.97; p = 0.011).",
-  "notes": "Stepwise multiple logistic regression in N = 74 cohort; patients with ARD had lower median BMI (21.4 vs 22.2 kg/m^2, p = 0.005)."
+  "notes": "Stepwise multiple logistic regression in N = 74 cohort; patients with ARD had lower median BMI (21.4 vs 22.2 kg/m^2, p = 0.005). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (nodenormalization-sri.renci.org) & EBI OLS4 (HP/MONDO/UBERON). Claim-only (statistical risk-factor association between continuous BMI and ARD within 22q11.2DS).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0010172"
 }

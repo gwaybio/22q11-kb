@@ -8,8 +8,26 @@
   "source_date": "2022-12-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002616",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Aortic root aneurysm",
+    "object_id": "HP:0002616",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -17,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -28,5 +51,7 @@
   "tissue": "aortic root",
   "assay": "transthoracic echocardiography",
   "source_quote": "Twenty-four patients (32.4%) showed ARD in terms of VS Z-score (2.43; IQR 2.08–3.01), eight (33.3%) of a moderate/severe degree.",
-  "notes": "Single-center cohort of 74 patients aged >=16 years with genetically confirmed 22q11.2DS and no major intracardiac CHDs; mild Z-score 2-3, moderate 3.01-4, severe >4."
+  "notes": "Single-center cohort of 74 patients aged >=16 years with genetically confirmed 22q11.2DS and no major intracardiac CHDs; mild Z-score 2-3, moderate 3.01-4, severe >4. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (nodenormalization-sri.renci.org) & EBI OLS4 (HP/MONDO/UBERON). HP:0002616 (Aortic root aneurysm) includes aortic root dilation; UBERON:0010172 (bulb of aorta). RTX-KG2 TRAPI endpoint returned HTTP 404.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0010172"
 }

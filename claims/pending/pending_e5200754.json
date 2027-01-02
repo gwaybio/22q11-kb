@@ -8,8 +8,26 @@
   "source_date": "2022-12-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004970",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Ascending tubular aorta aneurysm",
+    "object_id": "HP:0004970",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -17,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -28,5 +51,7 @@
   "tissue": "ascending aorta",
   "assay": "transthoracic echocardiography",
   "source_quote": "Nineteen patients (25.7%) showed a dilation of the ascending aorta (AAD) (Z-score 2.7; IQR 2.4–3.2). Six (31.6% of the total patients with AAD) had a moderate/severe degree, including two patients with a Z-score > 4 and one patient with a Z-score > 5.",
-  "notes": "Single-center cohort of 74 adolescents/adults with 22q11.2DS without major intracardiac CHDs."
+  "notes": "Single-center cohort of 74 adolescents/adults with 22q11.2DS without major intracardiac CHDs. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (nodenormalization-sri.renci.org) & EBI OLS4 (HP/MONDO/UBERON). HP:0004970 (Ascending tubular aorta aneurysm) covers ascending aorta dilation; UBERON:0001496 (ascending aorta). RTX-KG2 TRAPI endpoint returned HTTP 404.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0001496"
 }

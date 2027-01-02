@@ -8,7 +8,23 @@
   "source_date": "2022-12-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002616",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001659",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "agent_type": "text_mining_agent",
@@ -17,6 +33,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -28,5 +49,7 @@
   "tissue": "aortic root",
   "assay": "transthoracic echocardiography",
   "source_quote": "None of the patients with ARD had cardiovascular complications during the study period. Only three patients with ARD presented a mild aortic valve insufficiency, not hemodynamically significant.",
-  "notes": "Small ARD subgroup (n = 24) with limited follow-up duration (2015-2021)."
+  "notes": "Small ARD subgroup (n = 24) with limited follow-up duration (2015-2021). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (nodenormalization-sri.renci.org) & EBI OLS4 (HP/MONDO/UBERON). Claim-only (clinical outcome / natural-history follow-up in ARD subgroup, DESIGN.md A7); HP:0001659 (Aortic regurgitation / aortic valve insufficiency).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0010172"
 }

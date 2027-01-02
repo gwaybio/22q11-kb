@@ -8,7 +8,23 @@
   "source_date": "2022-12-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002616",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012303",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "agent_type": "text_mining_agent",
@@ -17,6 +33,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
@@ -28,5 +49,7 @@
   "tissue": "aortic root",
   "assay": "transthoracic echocardiography",
   "source_quote": "Otherwise, no relationship between the risk of ARD and the presence of aortic arch/epiaortic vessel anomalies has been detected (OR 3.02, 95% CI 0.89–10.27; p = 0.076) (Table 4).",
-  "notes": "Negative finding in multivariable logistic regression (despite univariate p = 0.012); N = 74."
+  "notes": "Negative finding in multivariable logistic regression (despite univariate p = 0.012); N = 74. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (nodenormalization-sri.renci.org) & EBI OLS4 (HP/MONDO/UBERON). Claim-only (null statistical finding between phenotypes within 22q11.2DS); HP:0012303 (Abnormal aortic arch morphology).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0010172"
 }
