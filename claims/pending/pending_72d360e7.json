@@ -13,11 +13,29 @@
   "source_date": "1991-10-01",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011682",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Perimembranous ventricular septal defect",
+    "object_id": "HP:0011682",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "The ventricular septal defect required surgical repair when he was 4 years old. At 11 years of age he had had no symptoms of immunodeficiency or hypocalcaemia and his serum calcium concentration and total blood T lymphocyte count were within normal limits.",
   "curation_history": [
@@ -25,12 +43,19 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "heart",
+  "tissue_id": "UBERON:0000948",
   "assay": "echocardiography; cardiac catheterisation; serum calcium; total blood T lymphocyte count",
-  "notes": "Case 2 (second child, male) in a single family case report; also had narrow palpebral fissures, high arched palate, and right inguinal hernia. Transcribed verbatim from PMC1024729 scanned page 309."
+  "notes": "Case 2 (second child, male) in a single family case report; also had narrow palpebral fissures, high arched palate, and right inguinal hernia. Transcribed verbatim from PMC1024729 scanned page 309. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer and OLS4 (HP/UBERON); immunodeficiency (HP:0002721) and hypocalcemia (HP:0002901) were absent; RTX-KG2 TRAPI endpoint unavailable."
 }
