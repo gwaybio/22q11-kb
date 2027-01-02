@@ -8,7 +8,18 @@
   "source_date": "2018-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,10 +33,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +61,5 @@
   "knowledge_level": "statistical_association",
   "assay": "Parent-reported BRIEF / BRIEF-A Global Executive Composite (GEC) analyzed by 2x2 repeated measures ANOVA",
   "source_quote": "A 2×2 repeated measures ANOVA examining the effects of time (from T1 to T4) and diagnostic status (22q vs. control) on the BRIEF-A GEC revealed main effects of both time (F(1, 50) = 18.87, p < .001, η2 = .27) and diagnosis (F(1, 50) = 48.91, p < .001, η2 = .49), such that parent-reported EF problems declined slightly from time 1 to time 4 in both groups, and EF was more impaired in 22q11DS than controls at both times. Consistent with our hypothesis, there was no significant interaction between group and time (F(1, 50) = .16, p = .69), suggesting that participants with 22q11DS begin with, and maintain significantly greater parent- reported impairments in EF compared to control participants.",
-  "notes": "Indicates that participants with 22q11DS begin with and maintain significantly greater parent-reported EF impairments over 9 years compared to controls."
+  "notes": "Indicates that participants with 22q11DS begin with and maintain significantly greater parent-reported EF impairments over 9 years compared to controls. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606); RTX-KG2 TRAPI endpoint unavailable (non-JSON response). Claim-only (DESIGN.md A7): 9-year longitudinal trajectory ANOVA (time effect, diagnosis main effect, null group-by-time interaction)."
 }

@@ -8,7 +8,23 @@
   "source_date": "2018-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000708",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,10 +38,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +66,5 @@
   "knowledge_level": "statistical_association",
   "assay": "Stepwise linear regression of Time 4 Adult Self-Report (ASR) internalizing problems on Time 1 PCA executive functioning factors",
   "source_quote": "Stepwise linear regression revealed no significant effects of childhood EF on ASR young adult self-reported internalizing problems among individuals with 22q11DS.",
-  "notes": "Null finding (negative polarity) from stepwise linear regression controlling for baseline dependent variable."
+  "notes": "Null finding (negative polarity) from stepwise linear regression controlling for baseline dependent variable. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606); RTX-KG2 TRAPI endpoint unavailable (non-JSON response). Claim-only (DESIGN.md A7): null longitudinal regression finding (childhood EF vs adult internalizing problems)."
 }

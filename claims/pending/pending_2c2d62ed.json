@@ -8,7 +8,23 @@
   "source_date": "2018-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033687",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100851",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,10 +38,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +66,5 @@
   "knowledge_level": "statistical_association",
   "assay": "Moderation regression analysis of Time 4 TEIQue-SF emotional intelligence with study group x PCA factor 4 interaction",
   "source_quote": "When control participants were included in the model predicting emotional intelligence, and study group was examined as a moderator with factors 4 and 5, there was a significant study group x factor 4 interaction (B = .512, p < .05). Inconsistent with our hypothesis, this suggests that the relationship between visual working memory and young adult emotional intelligence is different for individuals with and without 22q11DS. More specifically, worse childhood visual working memory is associated with lower TEIQue-SF emotional intelligence for individuals with 22q11DS, but not for individuals without 22q11DS.",
-  "notes": "Uncorrected for multiple testing; authors note findings are preliminary pending replication."
+  "notes": "Uncorrected for multiple testing; authors note findings are preliminary pending replication. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606); RTX-KG2 TRAPI endpoint unavailable (non-JSON response). Claim-only (DESIGN.md A7): statistical moderation interaction (study group x childhood visual working memory on adult emotional intelligence)."
 }

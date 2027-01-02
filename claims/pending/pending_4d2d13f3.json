@@ -8,7 +8,23 @@
   "source_date": "2018-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012760",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -22,10 +38,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +66,5 @@
   "knowledge_level": "statistical_association",
   "assay": "Stepwise linear regression (reduced model) of Time 4 Social Adjustment Scale - Self-Report (SAS-SR) Total Composite on Time 1 PCA executive functioning factors",
   "source_quote": "When only factors 2, 5, and 6 were included in the model, the model was significant (F = 2.884, p < .05), with factor 5 (parent report of child EF; B = 9.40, p < .01) significantly predicting social adjustment, after covarying for childhood adaptive behavior. When baseline IQ was added as a covariate in the model, factor 5 remained significant, suggesting that EF is a unique predictor of SAS-SR young adult self-reported social adjustment. When control participants were included in the model predicting social adjustment, and study group was examined as a moderator with factor 5, there was not a significant interaction (p > .05).",
-  "notes": "Full 6-factor model was non-significant (F = 1.884, p = 0.132); reduced model tested factors 2, 5, and 6. Higher SAS-SR scores indicate greater social impairment. Uncorrected for multiple testing."
+  "notes": "Full 6-factor model was non-significant (F = 1.884, p = 0.132); reduced model tested factors 2, 5, and 6. Higher SAS-SR scores indicate greater social impairment. Uncorrected for multiple testing. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606); RTX-KG2 TRAPI endpoint unavailable (non-JSON response). Claim-only (DESIGN.md A7): longitudinal predictor-outcome regression (childhood EF predicting adult social adjustment impairment)."
 }
