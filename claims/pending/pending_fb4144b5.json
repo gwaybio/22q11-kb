@@ -12,14 +12,57 @@
   "status": "pending",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Apnea",
+    "object_id": "HP:0002104",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002104",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002871",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002870",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001601",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001903",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -35,6 +78,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "fb4144b5",
@@ -43,5 +91,5 @@
   "tissue": null,
   "assay": "laryngoscopy; polysomnography; fluorescent in situ hybridization (TUPLE1 probe)",
   "source_quote": "In this case, apneic attacks were thought to be mixed-obstructive due to laryngomalacia and central due to hypocalcemia and anemia -both of which are known complications of 22q11.2 DS [3].",
-  "notes": "Single case report (n=1, term male infant born at 38 weeks gestation, 2978 g, admitted at 29 days of age). Anemia (Hb 6.6 g/dL) was attributed to poor hematopoiesis, frequent blood draws, and physiological effects of early infancy."
+  "notes": "Single case report (n=1, term male infant born at 38 weeks gestation, 2978 g, admitted at 29 days of age). Anemia (Hb 6.6 g/dL) was attributed to poor hematopoiesis, frequent blood draws, and physiological effects of early infancy. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 HPO; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002104 (Apnea); additional phenotypes: HP:0002871 (Central apnea), HP:0002870 (Obstructive sleep apnea), HP:0001601 (Laryngomalacia), HP:0002901 (Hypocalcemia), HP:0001903 (Anemia); context: NCBITaxon:9606 (Homo sapiens); composite assay left ungrounded."
 }

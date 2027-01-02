@@ -12,19 +12,47 @@
   "status": "pending",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hypoparathyroidism",
+    "object_id": "HP:0000829",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P01270",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": "22q11.2 deletion (FISH-confirmed, TUPLE1 probe)",
   "genotype_id": null,
   "construct": null,
@@ -35,6 +63,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "28f1c31e",
@@ -43,5 +76,5 @@
   "tissue": "blood",
   "assay": "serum intact parathyroid hormone (PTH) assay; fluorescent in situ hybridization (TUPLE1 probe)",
   "source_quote": "A closer examination of the endocrine revealed low intact parathyroid hormone (PTH) levels (16 pg/mL, reference range 10-65 pg/mL) in relation to hypocalcemia. The persistent trends in PTH levels contributed to the diagnosis of primary hypoparathyroidism.",
-  "notes": "Single case report (n=1). Admission blood tests showed albumin-corrected hypocalcemia (8.6 mg/dL) and slightly elevated serum phosphorus (7.0 mg/dL)."
+  "notes": "Single case report (n=1). Admission blood tests showed albumin-corrected hypocalcemia (8.6 mg/dL) and slightly elevated serum phosphorus (7.0 mg/dL). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 HPO/UBERON; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0000829 (Hypoparathyroidism); additional entities: HP:0002901 (Hypocalcemia), UniProtKB:P01270 (parathyroid hormone protein; normalizes to NCBIGene:5741); context: NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); composite assay left ungrounded."
 }
