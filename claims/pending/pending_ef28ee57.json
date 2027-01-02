@@ -8,7 +8,23 @@
   "source_date": "2023-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:16335",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011716",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -26,22 +47,22 @@
   "evidence_type": "ECO:0000180",
   "evidence_strength": 2,
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "heart",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000948",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0003899",
   "variant": null,
   "pending_id": "ef28ee57",
   "claim_type": "drug_response",
   "claim_text": "In a young man with DiGeorge syndrome and junctional ectopic tachycardia, administration of adenosine transiently blocks the junctional rhythm with resumption of slowed sinus rhythm, followed by gradual heart rate acceleration and return of the junctional rhythm.",
   "source_quote": "After the administration of adenosine (Fig. 2), the junctional rhythm is blocked while the sinus rhythm resumes but is slowed down. After the short period of normal sinus rhythm, the heart rate gradually increases and the junctional rhythm takes over again.",
   "assay": "12-lead resting electrocardiogram (ECG) after 12 mg adenosine",
-  "notes": "Single case report (Rhythm Puzzle - Answer; companion question article is PMID:37147536). Dose of 12 mg adenosine is reported in Fig. 2 caption; the gradual rate increase before junctional rhythm resumes is termed a 'warm-up pattern'."
+  "notes": "Single case report (Rhythm Puzzle - Answer; companion question article is PMID:37147536). Dose of 12 mg adenosine is reported in Fig. 2 caption; the gradual rate increase before junctional rhythm resumes is termed a 'warm-up pattern'. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and OLS4 (CHEBI:16335 Adenosine; MONDO:0008564 DiGeorge syndrome; HP:0011716 Junctional ectopic tachycardia; NCBITaxon:9606; UBERON:0000948; OBI:0003899). Claim-only (semantic_triple: null) because adenosine produced transient diagnostic blockade with warm-up recurrence rather than therapeutic treatment (TREATS does not apply)."
 }
