@@ -8,7 +8,28 @@
   "source_date": "2026-08-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011025",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,16 +42,24 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "brain",
+  "tissue_id": "UBERON:0000955",
   "assay": "resting-state BOLD fMRI",
+  "assay_id": "OBI:0002985",
   "pending_id": "575c52dc",
   "claim_text": "Among individuals with 22q11.2DS, those who developed positive psychotic symptoms (PPS+, n = 46) showed an earlier developmental reduction in resting-state cerebrovascular reactivity than nonPPS carriers (n = 66) in the anterior cingulate cortex, globus pallidus, parietal lobe clusters, and inferior sagittal, transverse, and straight sinuses (PLS-C p = 0.002).",
   "claim_type": "clinical_outcome",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "source_quote": "This component revealed a multivariate brain pattern mainly within Inferior Sagittal sinus, ACC Transverse sinus, Straight sinus, GP, and clusters within the parietal lobe (Fig. 2a). These clusters showed a prominent negative loading on the PPS+ group (Fig. 2b) as well as a positive age-interaction loading.",
-  "notes": "Geneva-22q11.2DS longitudinal cohort; PPS+ defined as SIPS positive symptom subscale score >= 3 on at least one visit (n = 46 PPS+, n = 66 nonPPS; 1 participant <6y excluded from SIPS). PLS-C (1000 permutations, p = 0.002; |BSR| > 3) showed a significant effect of delta-age and its interaction with group, with PPS+ exhibiting low CVR early in development whereas nonPPS reached similar levels later with aging."
+  "notes": "Geneva-22q11.2DS longitudinal cohort; PPS+ defined as SIPS positive symptom subscale score >= 3 on at least one visit (n = 46 PPS+, n = 66 nonPPS; 1 participant <6y excluded from SIPS). PLS-C (1000 permutations, p = 0.002; |BSR| > 3) showed a significant effect of delta-age and its interaction with group, with PPS+ exhibiting low CVR early in development whereas nonPPS reached similar levels later with aging. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis), HP:0012638 (Abnormal nervous system physiology), HP:0011025 (Abnormal cardiovascular system physiology; cerebrovascular reactivity), NCBITaxon:9606 (Homo sapiens), UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): within-22q11.2DS clinical subgroup comparison of regional resting-state BOLD fMRI CVR trajectories. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
