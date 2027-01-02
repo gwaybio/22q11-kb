@@ -18,7 +18,18 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0010518",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -27,10 +38,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +59,5 @@
   "assay": "FISH; MLPA; molecular genetic testing",
   "assay_id": null,
   "variant": null,
-  "notes": "Proband S. carried a maternally inherited 3 Mb 22q11.2 LCR22A-LCR22D deletion, while his maternal cousin had X-linked Wiskott-Aldrich syndrome due to a maternally inherited hemizygous WAS missense variant NM_000377.2:c.1421T>C, p.(Met474Thr) without a 22q11.2 deletion on buccal swab MLPA."
+  "notes": "Proband S. carried a maternally inherited 3 Mb 22q11.2 LCR22A-LCR22D deletion, while his maternal cousin had X-linked Wiskott-Aldrich syndrome due to a maternally inherited hemizygous WAS missense variant NM_000377.2:c.1421T>C, p.(Met474Thr) without a 22q11.2 deletion on buccal swab MLPA. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923, MONDO:0010518, NCBITaxon:9606); claim-only (semantic_triple: null) because familial co-occurrence of two distinct diseases in different relatives has no valid Disease-to-Disease predicate."
 }
