@@ -13,12 +13,35 @@
   "source_date": "2026-03-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Figure S9; negative/specificity finding showing intact non-spatial object recognition memory in Df16(A)+/- mice of both sexes.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001458",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Figure S9; negative/specificity finding showing intact non-spatial object recognition memory in Df16(A)+/- mice of both sexes. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (MP/MGI): MONDO:0018923 (22q11.2 deletion syndrome), MP:0001458 (abnormal object recognition memory), MGI:3798964 (Df(16)A); context: NCBITaxon:10090 (Mus musculus), assay_id left null (no exact OBI term for novel object recognition test). Negative polarity triple (result_polarity: negative) reflects preserved object recognition memory. RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal object recognition memory",
+    "object_id": "MP:0001458",
+    "result_polarity": "negative"
+  },
   "source_quote": "Finally, Df16(A)+/− mice also performed the novel object recognition test (Figures S9A and S9B).64 Male and female Df16(A)+/− mice showed intact discrimination between a novel and a familiar object (Figures S9C–S9H).",
   "bel_notation": null,
   "curation_history": [
@@ -26,11 +49,19 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "Df16(A)+/-",
-  "assay": "novel object recognition test"
+  "genotype_id": "MGI:3798964",
+  "assay": "novel object recognition test",
+  "assay_id": null
 }

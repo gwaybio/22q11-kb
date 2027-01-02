@@ -13,12 +13,35 @@
   "source_date": "2026-03-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Figure 4A-G; n = 20 WT males, 22 Df16(A)+/- males, 20 WT females, 16 Df16(A)+/- females (2- to 4-month-old mice on C57BL6/J background).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001463",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Figure 4A-G; n = 20 WT males, 22 Df16(A)+/- males, 20 WT females, 16 Df16(A)+/- females (2- to 4-month-old mice on C57BL6/J background). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (MP/MGI): MONDO:0018923 (22q11.2 deletion syndrome), MP:0001463 (abnormal spatial learning), MGI:3798964 (Df(16)A); context: NCBITaxon:10090 (Mus musculus), assay_id left null (no exact OBI term for object location test). RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "abnormal spatial learning",
+    "object_id": "MP:0001463",
+    "result_polarity": "positive"
+  },
   "source_quote": "In the object location test of spatial memory, we observed a decrease in the ability to discriminate between a novel or familiar position (Figures 4A–4C), indicating disrupted spatial memory. This decrease was observed in male and female mutants.",
   "bel_notation": null,
   "curation_history": [
@@ -26,11 +49,19 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "Df16(A)+/-",
-  "assay": "object location test"
+  "genotype_id": "MGI:3798964",
+  "assay": "object location test",
+  "assay_id": null
 }

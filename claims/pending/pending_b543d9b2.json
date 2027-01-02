@@ -13,8 +13,24 @@
   "source_date": "2026-03-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Figure 6 and S13D-F; n = 5 WT and 4 Df16(A)+/- male mice, 4 WT and 4 Df16(A)+/- female mice (3 observations per mouse).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0008221",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Figure 6 and S13D-F; n = 5 WT and 4 Df16(A)+/- male mice, 4 WT and 4 Df16(A)+/- female mice (3 observations per mouse). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (MP/UBERON/CL/MGI): MONDO:0018923 (22q11.2 deletion syndrome), MP:0008221 (abnormal hippocampal commissure morphology), MGI:3798964 (Df(16)A); context: NCBITaxon:10090 (Mus musculus), UBERON:0002191 (subiculum), CL:0020072 (CA1 pyramidal cell), assay_id left null (no exact OBI term for CTB retrograde tracing). Claim-only (semantic_triple: null per DESIGN.md A7): quantitative tract-tracing anatomical projection measurement. RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,13 +42,23 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "genotype": "Df16(A)+/-",
+  "genotype_id": "MGI:3798964",
   "assay": "cholera toxin subunit B retrograde tracing",
+  "assay_id": null,
   "tissue": "dorsal subiculum",
-  "cell_type": "CA1 pyramidal neuron"
+  "tissue_id": "UBERON:0002191",
+  "cell_type": "CA1 pyramidal neuron",
+  "cell_type_id": "CL:0020072"
 }
