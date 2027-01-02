@@ -1,17 +1,17 @@
 {
-  "claim_id": null,
-  "pending_id": "4bd78303",
+  "claim_id": "C14857",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "In human 293T cells, a Gal4-Xenopus ET fusion protein represses basal transcription from a herpes simplex virus thymidine kinase promoter in a dose-dependent manner, reducing luciferase activity by 60% at 25 ng and by >90% at 500 ng of expression plasmid.",
+  "claim_text": "In COS-7 cells, Gal4-Xenopus ET represses basal transcription in cotransfection reporter assays similarly to its repression in 293T cells (data not shown).",
   "claim_type": "molecular_function",
-  "evidence_strength": 3,
+  "evidence_strength": 2,
   "evidence_type": "ECO:0000178",
   "source_pmid": "PMID:10468588",
   "source_doi": "DOI:10.1073/pnas.96.18.10212",
   "source_title": "Transcription repression by Xenopus ET and its human ortholog TBX3, a gene involved in ulnar-mammary syndrome.",
   "source_year": 1999,
   "source_date": "1999-08-31",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Protein",
@@ -24,7 +24,7 @@
       "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "Fig. 1C; duplicate assays repeated at least three times. [Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground), UniProtKB REST API (AF173940 -> UniProtKB:Q9PUM1 / NCBIGene:373612 tbx3.L), EBI OLS4 (GO/OBI), and Cellosaurus; RTX-KG2 TRAPI endpoint returned HTTP 404. Triple: UniProtKB:Q9PUM1 (tbx3.L, normalizes to NCBIGene:373612) INHIBITS GO:0006366.]",
+  "notes": "Capped at strength 2 because data are not shown; split from HeLa context; organism left null as paper names only COS-7 cells. [Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground), UniProtKB REST API (AF173940 -> UniProtKB:Q9PUM1 / NCBIGene:373612 tbx3.L), EBI OLS4 (GO/OBI), and Cellosaurus; RTX-KG2 TRAPI endpoint returned HTTP 404. Triple: UniProtKB:Q9PUM1 (tbx3.L, normalizes to NCBIGene:373612) INHIBITS GO:0006366; organism_id left null per organism:null.]",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -37,7 +37,7 @@
     "result_polarity": "positive"
   },
   "source_tier": "primary",
-  "source_quote": "ET was found to repress the transcription of the luciferase gene in a dose-dependent manner (Fig. 1 C ). The luciferase activity was decreased by 60% when 25 ng of ET-expressing plasmid was used, whereas >90% of luciferase activity was reduced with 500 ng of ET-expressing plasmid.",
+  "source_quote": "To test whether repression of transcription by ET is cell type-specific, cotransfection experiments were carried out with HeLa and COS-7 cells, and results similar to those obtained from the 293T cells were observed (data not shown).",
   "bel_notation": null,
   "curation_history": [
     {
@@ -49,15 +49,19 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "organism": "Homo sapiens",
-  "cell_line": "293T",
+  "organism": null,
+  "cell_line": "COS-7",
   "construct": "Gal4-ET",
   "assay": "luciferase reporter assay",
-  "organism_id": "NCBITaxon:9606",
-  "cell_line_id": "CVCL_0063",
+  "cell_line_id": "CVCL_0224",
   "assay_id": "OBI:0002082"
 }
