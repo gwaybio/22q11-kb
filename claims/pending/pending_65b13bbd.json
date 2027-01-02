@@ -10,17 +10,45 @@
   "source_date": "2024-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4129",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "MAOB",
+    "subject_id": "NCBIGene:4129",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +61,9 @@
   "source_quote": "For example, mDA-neurons from 22DM_287(+) displayed reduced expression of MAOB, whereas mDA-neurons from 22DF_191(−) had elevated expression of DBH (Fig. 2B).",
   "cell_line": "22DM_287(+)",
   "assay": "Human Dopamine and Serotonin Pathway RT2 Profiler PCR array",
-  "notes": "Cell-line specific finding in 22DM_287(+) only (n=3 independent differentiations); MAOB is X-linked and 22DM_287(+) is male while 22DF_191(-) is female."
+  "notes": "Cell-line specific finding in 22DM_287(+) only (n=3 independent differentiations); MAOB is X-linked and 22DM_287(+) is male while 22DF_191(-) is female. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OLS4 (CL:2000097, OBI:0000893, GO).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:2000097",
+  "cell_line_id": null,
+  "assay_id": "OBI:0000893"
 }
