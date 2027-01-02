@@ -10,28 +10,51 @@
   "source_date": "2024-04-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0006927",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Unilateral polymicrogyria",
+    "object_id": "HP:0006927",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002813",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +66,5 @@
   "source_quote": "An MRI of the brain revealed polymicrogyria diffusely throughout the right hemisphere. He was diagnosed with the 22q11.2 deletion syndrome at one year of age.",
   "tissue": "right cerebral hemisphere",
   "assay": "brain MRI and fluorescence in situ hybridization",
-  "notes": "Single case report (4-year-old male with FISH-confirmed 22q11.2 deletion, congenital left-sided paralysis, mild developmental delay, and no hypocalcemia, congenital heart disease, or craniofacial anomalies). Note: the Case presentation text contains a laterality typo ('diffuse left hemisphere'), whereas the Abstract, Figure 1 caption ('diffuse right hemisphere polymicrogyria and atrophy'), EEG, right hemispherotomy, and Conclusions consistently confirm right hemisphere involvement."
+  "notes": "Single case report (4-year-old male with FISH-confirmed 22q11.2 deletion, congenital left-sided paralysis, mild developmental delay, and no hypocalcemia, congenital heart disease, or craniofacial anomalies). Note: the Case presentation text contains a laterality typo ('diffuse left hemisphere'), whereas the Abstract, Figure 1 caption ('diffuse right hemisphere polymicrogyria and atrophy'), EEG, right hemispherotomy, and Conclusions consistently confirm right hemisphere involvement. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0006927 (Unilateral polymicrogyria); context NCBITaxon:9606 (Homo sapiens), UBERON:0002813 (right cerebral hemisphere); composite assay left ungrounded. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
