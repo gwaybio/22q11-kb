@@ -13,7 +13,33 @@
   "source_date": "2020-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002205",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005249",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000403",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001508",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,12 +51,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +74,5 @@
   "assay": null,
   "assay_id": null,
   "variant": null,
-  "notes": "Single clinical case report (n=1, 10-year-old male with de novo 1.15 Mb LCR22 B-D central 22q11.2 microdeletion). Poor weight gain later required gastrostomy tube placement with Nissen fundoplication; repeat sweat chloride and CFTR genetic testing ruled out cystic fibrosis."
+  "notes": "Single clinical case report (n=1, 10-year-old male with de novo 1.15 Mb LCR22 B-D central 22q11.2 microdeletion). Poor weight gain later required gastrostomy tube placement with Nissen fundoplication; repeat sweat chloride and CFTR genetic testing ruled out cystic fibrosis. Grounded 2027-01-02 via SRI Name Resolver and SRI Node Normalizer; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (multi-phenotype clinical outcome / natural-history observation). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002205 (Recurrent respiratory infections), MONDO:0005249 (pneumonia), HP:0000403 (Recurrent otitis media), HP:0001508 (Failure to thrive), NCBITaxon:9606 (Homo sapiens)."
 }

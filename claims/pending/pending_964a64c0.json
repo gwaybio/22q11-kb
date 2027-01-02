@@ -13,11 +13,29 @@
   "source_date": "2020-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000164",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of the dentition",
+    "object_id": "HP:0000164",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "Our patient has a 1.15 Mb microdeletion involving LCR22 B‐D [hg19] (20,312,560‐21,465,659) known as a B‐D nested deletion (Figure 1) and exhibits the novel phenotype of abnormal dentition.",
   "curation_history": [
@@ -25,12 +43,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +66,5 @@
   "assay": "chromosomal microarray",
   "assay_id": null,
   "variant": null,
-  "notes": "Single clinical case report (n=1, 10-year-old male). The 1.15 Mb LCR22 B-D deletion does not include TBX1 and was confirmed de novo (both biological parents tested negative by chromosomal microarray)."
+  "notes": "Single clinical case report (n=1, 10-year-old male). The 1.15 Mb LCR22 B-D deletion does not include TBX1 and was confirmed de novo (both biological parents tested negative by chromosomal microarray). Grounded 2027-01-02 via SRI Name Resolver and SRI Node Normalizer; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000164 (Abnormality of the dentition), NCBITaxon:9606 (Homo sapiens)."
 }
