@@ -13,11 +13,29 @@
   "source_date": "2021-11-09",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000649",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormality of visual evoked potentials",
+    "object_id": "HP:0000649",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "Analyses confirmed participants with 22q exhibited a significantly greater N2pc area amplitude than TD participants, U = 493.00, p = 0.004, effect size r = -0.32.",
   "agent_type": "text_mining_agent",
@@ -27,10 +45,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -41,7 +64,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "event-related potential (ERP) electroencephalography during Distractor Target visual flanker task",
-  "assay_id": null,
+  "assay_id": "OBI:0002186",
   "variant": null,
-  "notes": "Cross-sectional ERP study of antipsychotic-naive youth (12-18 years) with 22q11.2DS (n=35) vs typically developing youth (n=45); N2pc negative area amplitude measured 150-370 ms post-stimulus across P3/P4, P7/P8, O1/O2 (Mann-Whitney U = 493.00, p = 0.004, r = -0.32), indexing greater attentional capture by target-colored distractors."
+  "notes": "Cross-sectional ERP study of antipsychotic-naive youth (12-18 years) with 22q11.2DS (n=35) vs typically developing youth (n=45); N2pc negative area amplitude measured 150-370 ms post-stimulus across P3/P4, P7/P8, O1/O2 (Mann-Whitney U = 493.00, p = 0.004, r = -0.32), indexing greater attentional capture by target-colored distractors. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer & OLS/OBI (MONDO:0018923, HP:0000649, NCBITaxon:9606, OBI:0002186); RTX-KG2 lookup unavailable."
 }
