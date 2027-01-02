@@ -809,3 +809,4 @@
 | Duijff 2012 | 22661678 | 11 | 2027-01-01 | b64317d7, fd929aa1, e77e0d5c, 231cc076, 6df25d7b, 19daa15a, 4c0eabc5, f1f23962, d510436a, 07492e99, 4961fcf0 |
 | Vingerhoets 2024 | 39523675 | 15 | 2027-01-01 | 27cede9b, 4b345903, ea4ed4b6, b52764a7, 9c59b78f, 00a7006c, f42c4523, a2d02863, 535b263e, 0bb7f853, 01fe211e, da8bcd78, 293364af, eab190a8, 96c461c0 |
 | Antshel 2017 | 27798222 | 8 | 2027-01-01 | pending_ee5e674c, pending_240d8814, pending_84ce4225, pending_74297c0e, pending_8273368b, pending_f82df926, pending_2537abc3, pending_202724fa |
+| Wagner 2017 | 28527096 | 12 | 2027-01-01 | d6e39ff1, b8091f58, 0ea7f5aa, cf25f35c, bad44b1a, 52720ef7, 71db2eed, 96068c19, b06eea37, cc528166, 3d495d83, ccf49a40 |
