@@ -13,12 +13,40 @@
   "source_date": "1989-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Single case report (n=1) with partial monosomy 22 del(22)(pter-q11.3) and probable trisomy 20p. An oral solution (1 ug/ml) was prepared due to capsule administration difficulties; after 1 month the dose was reduced to 0.50 ug/day without hypercalcaemia, and discontinuation at age 1 year led to recurrence of hypocalcaemia requiring re-institution.",
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17823",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Single case report (n=1) with partial monosomy 22 del(22)(pter-q11.3) and probable trisomy 20p. An oral solution (1 ug/ml) was prepared due to capsule administration difficulties; after 1 month the dose was reduced to 0.50 ug/day without hypercalcaemia, and discontinuation at age 1 year led to recurrence of hypocalcaemia requiring re-institution. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Semantic triple: CHEBI:17823 (Calcitriol) TREATS HP:0002901 (Hypocalcemia), positive clinical response with dechallenge/rechallenge. Entities: CHEBI:17823 (Calcitriol), HP:0002901 (Hypocalcemia), MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008564 (DiGeorge syndrome), NCBITaxon:9606 (Homo sapiens), UBERON:0001977 (blood serum).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Calcitriol",
+    "subject_id": "CHEBI:17823",
+    "predicate": "TREATS",
+    "object": "Hypocalcemia",
+    "object_id": "HP:0002901",
+    "result_polarity": "positive"
+  },
   "source_quote": "Since the hypocalcaemia did not respond to intravenous administration of calcium, treatment with 1,25-dihydroxycholecalciferol (RocaltrolR, Roche) was started. Initially, 0.25 ug was given daily, but this had no effect and the dose was increased to 0.75 ug daily. With this dose the serum calcium level was restored to normal.",
   "bel_notation": null,
   "curation_history": [
@@ -26,18 +54,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "serum",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001977",
   "genotype": "46,XX,-22,+der(22)t(20;22)(pter-q11;q11-qter); del(22)(pter-q11.3) with probable trisomy 20p",
   "genotype_id": null,
   "construct": null,

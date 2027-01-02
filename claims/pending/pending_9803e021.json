@@ -13,12 +13,40 @@
   "source_date": "1989-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Single case report (n=1) with partial monosomy 22 del(22)(pter-q11.3) and probable trisomy 20p. Presented at 13 days of age with cyanotic spells and apnoea.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001643",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002092",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Single case report (n=1) with partial monosomy 22 del(22)(pter-q11.3) and probable trisomy 20p. Presented at 13 days of age with cyanotic spells and apnoea. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Semantic triple: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0001643 (Patent ductus arteriosus), with secondary pulmonary hypertension (HP:0002092) and DiGeorge syndrome (MONDO:0008564) in related_nodes. Entities: MONDO:0018923, MONDO:0008564, HP:0001643 (Patent ductus arteriosus), HP:0002092 (Pulmonary arterial hypertension), NCBITaxon:9606 (Homo sapiens), UBERON:0000948 (heart).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Patent ductus arteriosus",
+    "object_id": "HP:0001643",
+    "result_polarity": "positive"
+  },
   "source_quote": "Physical examination revealed signs of pulmonary hypertension and at subsequent two-dimensional echocardiography persistent ductus arteriosus was diagnosed. This was later verified at heart catheterisation and ligated at the age of one year.",
   "bel_notation": null,
   "curation_history": [
@@ -26,18 +54,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "heart",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000948",
   "genotype": "46,XX,-22,+der(22)t(20;22)(pter-q11;q11-qter); del(22)(pter-q11.3) with probable trisomy 20p",
   "genotype_id": null,
   "construct": null,
