@@ -13,7 +13,28 @@
   "source_date": "2023-03-09",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:472",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:672",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:675",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,11 +46,18 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
   "assay": "exome sequencing",
-  "notes": "Secondary/incidental cancer predisposition findings in 5/86 postnatal 22q11.2DS patients; all patients were informed and referred to oncology."
+  "notes": "Secondary/incidental cancer predisposition findings in 5/86 postnatal 22q11.2DS patients; all patients were informed and referred to oncology. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-gene cohort incidental cancer-susceptibility variant summary. Entities: MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:472 (ATM), NCBIGene:672 (BRCA1), NCBIGene:675 (BRCA2), NCBITaxon:9606 (Homo sapiens), OBI:0002118 (exome sequencing assay).",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0002118"
 }
