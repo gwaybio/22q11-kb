@@ -1144,3 +1144,4 @@
 | Modasi 2023 | 37078394 | 12 | 2027-01-02 | 3abbbac4,057f8124,d766c289,42625de4,665745ce,f3badc79,8453d7b7,b7133ba2,f48e14b7,421c4db3,bf48e04c,1d0a8b21 |
 | Borna 2023 | 37006241 | 6 | 2027-01-02 | df4548b3, 473f89aa, 6b15ef3e, 9fa898dd, 4cc6c64f, ddabd199 |
 | Denkboy Öngen Y et al. (2023) J Clin Res Pediatr Endocrinol | 37074225 | 10 | 2027-01-02 | pending_fa68cb02, pending_5284929c, pending_9ef1bee1, pending_622a1e72, pending_c0bf36ab, pending_0db8fae7, pending_baeae89c, pending_6cb25fbf, pending_7762e836, pending_3c49e37c |
+| Gur 2023 | 36987693 | 8 | 2027-01-02 | b3bda42d,2b7d75d1,7141622a,c856cd66,ed1f15fb,3367e029,0d897301,132b83ba |
