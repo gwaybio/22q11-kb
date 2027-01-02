@@ -10,7 +10,23 @@
   "source_date": "2026-02-09",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001252",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,15 +37,21 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "d7432d77",
   "claim_type": "phenotype_association",
   "claim_text": "In a single-center Sudanese cohort of 19 pediatric patients with FISH-confirmed DiGeorge syndrome, hypotonia was reported in 4 patients (21.1%) and intellectual disability in 2 patients (10.5%).",
   "source_quote": "The least common presenting complaints were hypotonia in 4 (21.1%) and intellectual disability in 2 (10.5%) patients.",
   "assay": "clinical evaluation",
-  "notes": "Single-center Sudanese cohort (n=19; ages 2 months to 3 years, mean 11 +/- 8.6 months; all FISH-confirmed 22q11.2 deletion). Young age at presentation may underestimate intellectual disability prevalence."
+  "notes": "Single-center Sudanese cohort (n=19; ages 2 months to 3 years, mean 11 +/- 8.6 months; all FISH-confirmed 22q11.2 deletion). Young age at presentation may underestimate intellectual disability prevalence. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO): MONDO:0018923 (22q11.2 deletion syndrome), HP:0001252 (Hypotonia), HP:0001249 (Intellectual disability), NCBITaxon:9606 (Homo sapiens); assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): multi-phenotype presenting complaint frequency observation (RTX-KG2 triple check N/A)."
 }

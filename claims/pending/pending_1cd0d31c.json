@@ -10,26 +10,55 @@
   "source_date": "2026-02-09",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0032807",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hypocalcemia",
+    "object_id": "HP:0002901",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "1cd0d31c",
   "claim_type": "phenotype_association",
   "claim_text": "In a single-center Sudanese cohort of 19 pediatric patients with FISH-confirmed DiGeorge syndrome, laboratory testing detected hypocalcemia in all 4 neonatal patients (21.1%) who had a history of neonatal convulsions.",
   "source_quote": "Laboratory tests showed hypocalcemia in all four neonatal patients (21.1%) with a previous history of neonatal convulsions.",
   "assay": "serum calcium measurement",
-  "notes": "Single-center Sudanese cohort (n=19; all FISH-confirmed 22q11.2 deletion). Discussion notes serum calcium testing was performed only after development of neonatal convulsions."
+  "notes": "Single-center Sudanese cohort (n=19; all FISH-confirmed 22q11.2 deletion). Discussion notes serum calcium testing was performed only after development of neonatal convulsions. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO): MONDO:0018923 (22q11.2 deletion syndrome), HP:0002901 (Hypocalcemia), HP:0032807 (Neonatal seizure), NCBITaxon:9606 (Homo sapiens); assay_id left null. RTX-KG2 TRAPI v1.4/v1.5 returned HTTP 404 (unavailable)."
 }

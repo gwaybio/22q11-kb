@@ -10,7 +10,28 @@
   "source_date": "2026-02-09",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000252",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000325",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,15 +42,21 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "eedbe8ad",
   "claim_type": "phenotype_association",
   "claim_text": "In a single-center Sudanese cohort of 19 pediatric patients with FISH-confirmed DiGeorge syndrome, 12 patients (63.2%) exhibited dysmorphic features, with microcephaly and a triangular face each observed in 7 patients (36.8%).",
   "source_quote": "Twelve patients (63.2%) exhibited dysmorphic features. Among the studied group of patients, microcephaly and a triangular face were seen in 7 patients (36.8%).",
   "assay": "clinical physical examination",
-  "notes": "Single-center Sudanese cohort (n=19; ages 2 months to 3 years; all FISH-confirmed 22q11.2 deletion)."
+  "notes": "Single-center Sudanese cohort (n=19; ages 2 months to 3 years; all FISH-confirmed 22q11.2 deletion). Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO): MONDO:0018923 (22q11.2 deletion syndrome), HP:0001999 (Abnormal facial shape), HP:0000252 (Microcephaly), HP:0000325 (Triangular face), NCBITaxon:9606 (Homo sapiens); assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): multi-phenotype dysmorphic feature frequency observation (RTX-KG2 triple check N/A)."
 }

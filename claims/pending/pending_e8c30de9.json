@@ -10,7 +10,18 @@
   "source_date": "2026-02-09",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7290",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,15 +32,21 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "e8c30de9",
   "claim_type": "genetic_association",
   "claim_text": "In Sudanese pediatric patients with clinically suspected DiGeorge syndrome, conventional GTG-banded cytogenetic karyotyping was suggestive but non-conclusive, whereas complementary TUPLE1 FISH analysis confirmed the diagnosis by detecting a hemizygous microdeletion in the chromosome 22 DiGeorge critical region.",
   "source_quote": "Conventional cytogenetic analyses were suggestive but non-conclusive {46,XY,?del(22) and 46,XX,?del(22)} for DGS. The complementary FISH analysis confirmed the diagnosis by detecting the microdeletion in the DGCR of chromosome 22.",
   "assay": "conventional GTG-banded karyotyping and TUPLE1 FISH",
-  "notes": "All 19/19 patients (10 female: 46,XX,del(22)(q11); 9 male: 46,XY,del(22)(q11)) had non-conclusive G-banding and confirmatory hemizygous 22q11.2 DGCR microdeletion detected by locus-specific TUPLE1 FISH probe."
+  "notes": "All 19/19 patients (10 female: 46,XX,del(22)(q11); 9 male: 46,XY,del(22)(q11)) had non-conclusive G-banding and confirmatory hemizygous 22q11.2 DGCR microdeletion detected by locus-specific TUPLE1 FISH probe. Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606), SRI Node Normalizer, and EBI OLS4 (MONDO): MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:7290 (HIRA, alias TUPLE1), NCBITaxon:9606 (Homo sapiens); assay_id left null (composite GTG-banded karyotyping and FISH). Claim-only (semantic_triple: null per DESIGN.md A7): diagnostic assay yield comparison between conventional karyotyping and TUPLE1 FISH (RTX-KG2 triple check N/A)."
 }
