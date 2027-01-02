@@ -17,7 +17,7 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -30,18 +30,41 @@
   "assay": "Behavior Rating Inventory of Executive Function (BRIEF) caregiver-reported questionnaire",
   "assay_id": null,
   "variant": null,
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Impaired executive functioning",
+    "object_id": "HP:0033051",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "notes": "Baseline (off-medication) caregiver-reported BRIEF T-scores combining child and adult versions in n = 23; Table 1 and Supplementary Table 7.",
+  "notes": "Baseline (off-medication) caregiver-reported BRIEF T-scores combining child and adult versions in n = 23; Table 1 and Supplementary Table 7. Grounded via SRI Name Resolver / Node Normalizer (2027-01-02; RTX-KG2 TRAPI unavailable).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ]
 }

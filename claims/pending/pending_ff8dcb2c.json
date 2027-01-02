@@ -17,7 +17,7 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -30,18 +30,61 @@
   "assay": "Caregiver clinical interview of 18 DSM-5 ADHD criteria A symptoms (within-subject with vs. without methylphenidate)",
   "assay_id": null,
   "variant": null,
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "methylphenidate",
+    "subject_id": "CHEBI:6887",
+    "predicate": "TREATS",
+    "object": "attention deficit-hyperactivity disorder",
+    "object_id": "MONDO:0007743",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:6887",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007743",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000736",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000752",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100710",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "notes": "n = 20 (16 MPH-naive treated for 13 days at 0.7 mg/kg; 4 chronic consumers on usual dose mean 0.67 mg/kg vs. 13-day interruption). Table 1 reports very large effect sizes for total and inattentive symptoms and large effect size for hyperactivity symptoms.",
+  "notes": "n = 20 (16 MPH-naive treated for 13 days at 0.7 mg/kg; 4 chronic consumers on usual dose mean 0.67 mg/kg vs. 13-day interruption). Table 1 reports very large effect sizes for total and inattentive symptoms and large effect size for hyperactivity symptoms. Grounded via SRI Name Resolver / Node Normalizer (2027-01-02; RTX-KG2 TRAPI unavailable).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ]
 }
