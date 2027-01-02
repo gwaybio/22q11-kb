@@ -1288,3 +1288,4 @@
 | Zhang 2020 | 33385002 | 8 | 2027-01-02 | pending_2fb0c812, pending_d1e0bb53, pending_d098a278, pending_de86d2af, pending_6eba1f10, pending_3023ccdd, pending_13232237, pending_f0013edf |
 | Yamauchi 2021 | 33269541 | 5 | 2027-01-02 | 2cf3c4f3, 046b35fd, 36a39dc1, 8e312699, 45972de2 |
 | Ichinose 2020 | 33313431 | 4 | 2027-01-02 | fda54310, 2e1f63e9, 6ee630c1, 28449886 |
+| Adamson 2020 | 33283588 | 9 | 2027-01-02 | 95681fa5, 4dff28b6, 3d9c1ce3, 4b578721, a90ddfa6, 97b9aa1a, d470ad9a, c8eab8c5, 34ea1fab |
