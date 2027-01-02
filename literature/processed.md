@@ -1259,3 +1259,4 @@
 | Carr 2022 | 34137284 | 0 | 2027-01-02 | 0 primary claims (22q11.2DS excluded from cohort; 2 secondary leads: 7356f1f5, 9eb4017f) |
 | Moore 2021 | 34126928 | 6 | 2027-01-02 | f313608c, b4901648, 4cc08b5a, 772b8ae6, f1c5bc78, 0859903d |
 | Van de Woestyne 2022 | 34115224 | 7 | 2027-01-02 | bf971fae,15a73056,2b0d3083,80955cd9,aa0ff6ab,b91f2e85,2d46c213 |
+| Pineda 2021 | 34104029 | 5 | 2027-01-02 | af2128fb, 2f70b501, 199bc59f, b076abdd, 92bdb9b4 |
