@@ -1186,3 +1186,4 @@
 | Kanaya 2006 | 16542369 | 15 | 2027-01-02 | pending_7de080bc, pending_904cbc38, pending_c31a2da0, pending_3678afe5, pending_5c43a82f, pending_3d230acb, pending_64f1433e, pending_d5e33101, pending_5251f796, pending_568f5438, pending_9b5ad6d8, pending_aa35dcf6, pending_88a223cc, pending_12271a81, pending_5d878bb7 |
 | Brunet 2008 | 18284679 | 5 | 2027-01-02 | pending_a96a8657, pending_b82a5d76, pending_06079a7d, pending_c4b14542, pending_f504fc80 |
 | Pylypjuk 2022 | 35923603 | 5 | 2027-01-02 | e0b53174,8980ad3b,f94ffac4,11050334,4707efb1 |
+| Ivanov 2003 | 14594915 | 6 | 2027-01-02 | 74eaf4d2, 213e18e9, ffecda18, 62b0ad12, 46b0daa4, 65c2bc7d |
