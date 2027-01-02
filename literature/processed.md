@@ -1256,3 +1256,4 @@
 | Gur 2021 | 34213087 | 6 | 2027-01-02 | e2e9a1bc, c48e33aa, fcc3a2d4, 901c729b, 96c7c2f7, 2242e47c |
 | Crowley 2022 | 34144109 | 12 | 2027-01-02 | de6c8f64, 3e3eac50, bcedf5f8, 7d7f40a7, 0cd1676e, 5ea52a5a, debccdc5, b807da9e, 0c63a495, 793d3c9c, c42a1725, 72168b7d |
 | Yousaf 2021 | 34136241 | 3 | 2027-01-02 | pending_b7225906, pending_5f4bda23, pending_d8d59e17 |
+| Carr 2022 | 34137284 | 0 | 2027-01-02 | 0 primary claims (22q11.2DS excluded from cohort; 2 secondary leads: 7356f1f5, 9eb4017f) |
