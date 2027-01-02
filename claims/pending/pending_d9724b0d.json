@@ -13,11 +13,29 @@
   "source_date": "2023-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Cognitive impairment",
+    "object_id": "HP:0100543",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "The patient has a mild cognitive impairment but no other clinical features of the DiGeorge syndrome.",
   "curation_history": [
@@ -25,10 +43,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "notes": "Single-patient case presentation (Netherlands Heart Journal Rhythm Puzzle - Question; companion Answer article is PMID:37147537). Patient also has repaired tetralogy of Fallot."
+  "organism_id": "NCBITaxon:9606",
+  "notes": "Single-patient case presentation (Netherlands Heart Journal Rhythm Puzzle - Question; companion Answer article is PMID:37147537). Patient also has repaired tetralogy of Fallot. Grounded 2027-01-02 via SRI Name Resolver and SRI Node Normalizer: MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment; closest HPO phenotype term for mild cognitive impairment), NCBITaxon:9606 (Homo sapiens). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
