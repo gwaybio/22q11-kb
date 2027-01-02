@@ -12,14 +12,30 @@
   "knowledge_level": "observation",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005260",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7290",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "AGRE cohort overlap with Bucan et al. 2009 (C11775): probands AU001804 and AU004903"
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -29,13 +45,18 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0003094",
   "variant": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "cc5a4ac1",
@@ -45,5 +66,5 @@
   "evidence_type": "ECO:0000180",
   "assay": "fluorescence in situ hybridization (FISH)",
   "source_quote": "FISH analysis was used to confirm the duplications (Figure 2C) using a commercial test probe (TUPLE1, Vysis), two additional test probes (b186O8 and p901P22) within the duplication, one probe (b36N5) (data not shown) to define the distal breakpoint and one control probe (ARSA, Vysis) in 22q13. All three test probes (TUPLE1, b186O8 and p901P22) were clearly triplicated, demonstrating a duplication in 22q11.2 with a direct orientation, corresponding to the longer (3 Mb) of the two recurrent CNVs observed in this region [26].",
-  "notes": "FISH was performed on metaphase spreads and interphase nuclei from established lymphoblastoid cell lines of probands AU001804 and AU004903, using probe b36N5 to define the distal breakpoint and ARSA (22q13) as a two-copy control."
+  "notes": "FISH was performed on metaphase spreads and interphase nuclei from established lymphoblastoid cell lines of probands AU001804 and AU004903, using probe b36N5 to define the distal breakpoint and ARSA (22q13) as a two-copy control. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and khepri lookup-ids: MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), MONDO:0005260 (autism), NCBIGene:7290 (HIRA; alias TUPLE1 commercial FISH probe locus), NCBITaxon:9606 (Homo sapiens), OBI:0003094 (fluorescence in situ hybridization assay). Claim-only (semantic_triple: null) per DESIGN.md A7: structural FISH confirmation of duplication size and orientation in two autism probands with no Disease->Disease predicate in edge_constraints.yaml. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }
