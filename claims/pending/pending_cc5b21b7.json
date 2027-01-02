@@ -9,7 +9,23 @@
   "source_date": "2012-03-22",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "REACT:R-HSA-422475",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +54,9 @@
   "evidence_type": "ECO:0000178",
   "knowledge_level": "statistical_association",
   "source_quote": "Canonical pathways identified by the IPA in which the uploaded gene set participates more than can be expected by chance (p<.05) are Natural Killer (NK)-cell signaling (p = .0004), neurotrophin/Trk signaling (p = .003), Fibroblast Growth Factor (FGF) signaling (p = .006), leukocyte extravasation signaling (p = .007), neuregulin signaling (p = .002), complement and coagulation cascades (p = .002), Platelet Derived Growth Factor (PDGF) signaling (p = .003), ERK/MAPK signaling (p = .003), axonal guidance signaling (p = .047), and Huntington's disease signaling (p = .049).",
-  "notes": "IPA canonical pathway analysis of combined 22q11DS PBMC gene set (29 LAP genes + 262 transcripts at uncorrected p < 0.05, FC > 1.5; n = 7 patients vs 7 controls)."
+  "notes": "IPA canonical pathway analysis of combined 22q11DS PBMC gene set (29 LAP genes + 262 transcripts at uncorrected p < 0.05, FC > 1.5; n = 7 patients vs 7 controls). Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606), SRI Node Normalizer, EBI OLS4 (OBI), Reactome Content Service, and NCBI Gene; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7: IPA pathway enrichment in DE PBMC genes and no Pathway-Disease predicate in edge_constraints.yaml. Entities: MONDO:0018923 (22q11.2 deletion syndrome), GO:0007411 (axon guidance), REACT:R-HSA-422475 (Axon guidance).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:2000001",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0001463"
 }

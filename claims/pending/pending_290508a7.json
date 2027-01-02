@@ -9,7 +9,38 @@
   "source_date": "2012-03-22",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7353",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:51586",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:54584",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +51,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +69,9 @@
   "evidence_type": "ECO:0000178",
   "knowledge_level": "observation",
   "source_quote": "We show decreased expression of several genes present in the 22q11 deleted region. Among these are the genes which have been previously associated with schizophrenia, COMT, Ufd1L, PCQAP [4], and GNB1L [5].",
-  "notes": "Observed in 7 22q11DS patients (3 with psychosis, 4 without) vs 7 age- and gender-matched controls using Affymetrix U133 Plus 2.0 microarrays."
+  "notes": "Observed in 7 22q11DS patients (3 with psychosis, 4 without) vs 7 age- and gender-matched controls using Affymetrix U133 Plus 2.0 microarrays. Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606), SRI Node Normalizer, EBI OLS4 (OBI), Reactome Content Service, and NCBI Gene; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-gene expression decrease across 4 genes (COMT, UFD1/UFD1L, MED15/PCQAP, GNB1L); no single subject-object edge. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), NCBIGene:1312 (COMT), NCBIGene:7353 (UFD1/UFD1L), NCBIGene:51586 (MED15/PCQAP), NCBIGene:54584 (GNB1L).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:2000001",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0001463"
 }

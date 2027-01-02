@@ -9,7 +9,33 @@
   "source_date": "2012-03-22",
   "status": "pending",
   "source_tier": "primary",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0072359",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007399",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0061448",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007267",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +46,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +64,9 @@
   "evidence_type": "ECO:0000178",
   "knowledge_level": "statistical_association",
   "source_quote": "Combining these with the genes identified by LAP (n = 29) and uploading these in the IPA generated 128 genes available for building networks and investigating relationships. Seven functional networks are considered to be significantly associated with the uploaded gene set according to IPA criteria (IPA score>3) These networks are involved in (among others) cardiovascular disease, cardiovascular system development and function, nervous system development and function, connective tissue development and function, cell signaling, and cell-to-cell signaling and interaction.",
-  "notes": "Note: the 262-transcript list used an uncorrected t-test p < 0.05 and FC > 1.5 threshold combined with the 29 LAP-identified 22q11 genes; n = 7 patients vs 7 matched controls."
+  "notes": "Note: the 262-transcript list used an uncorrected t-test p < 0.05 and FC > 1.5 threshold combined with the 29 LAP-identified 22q11 genes; n = 7 patients vs 7 matched controls. Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606), SRI Node Normalizer, EBI OLS4 (OBI), Reactome Content Service, and NCBI Gene; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7: multi-network IPA enrichment summary and no Disease-Pathway predicate in edge_constraints.yaml. Entities: MONDO:0018923 (22q11.2 deletion syndrome), GO:0072359 (circulatory system development), GO:0007399 (nervous system development), GO:0061448 (connective tissue development), GO:0007267 (cell-cell signaling).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:2000001",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0001463"
 }
