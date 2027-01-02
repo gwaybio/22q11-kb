@@ -16,7 +16,13 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,16 +31,24 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "peripheral blood mononuclear cell",
+  "cell_type_id": "CL:2000001",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "variant": {
     "text": "Val(158) (rs4680)",
     "reference_sequence": "not stated"
   },
-  "notes": "Full text unavailable, extracted from abstract (PMC6632869 XML restricted by publisher; PMC HTML gated by reCAPTCHA and jneurosci.org gated by Cloudflare). Sample size and test statistics are not reported in the abstract; evidence_strength set to 2. COMT is a core 22q11.2 deletion syndrome locus gene."
+  "notes": "Full text unavailable, extracted from abstract (PMC6632869 XML restricted by publisher; PMC HTML gated by reCAPTCHA and jneurosci.org gated by Cloudflare). Sample size and test statistics are not reported in the abstract; evidence_strength set to 2. COMT is a core 22q11.2 deletion syndrome locus gene. Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606) + SRI Node Normalizer (khepri.core.batch_ground): NCBIGene:1312 (COMT); context NCBITaxon:9606 (Homo sapiens), CL:2000001 (peripheral blood mononuclear cell), UBERON:0000178 (blood). Variant not normalized (reference_sequence not stated in abstract). Claim-only (semantic_triple: null per DESIGN.md A7): allele-specific DNA methylation association with lifetime stress; RTX-KG2 triple check N/A."
 }
