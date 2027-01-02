@@ -8,7 +8,13 @@
   "source_date": "2005-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +26,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -33,7 +44,7 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002567",
   "variant": null,
   "pending_id": "6ce435d4",
   "claim_text": "In a 176,245-bp alignment of human BAC clones spanning LCR22-2 and LCR22-4 on chromosome 22q11.2, excluding simple repeats yields 2,308 gap-free polymorphic positions comprising 1,058 LCR22-2 SNPs, 443 LCR22-4 SNPs, 688 paralogous sequence variants (PSVs), 114 shared polymorphism sites (SPSs), and 5 nonshared polymorphism sites (NPSs).",
@@ -43,5 +54,5 @@
   "knowledge_level": "observation",
   "assay": "Global multiple sequence alignment of anchored human BAC clones spanning LCR22-2 and LCR22-4",
   "source_quote": "We detected a total of 2492 non-gap (gap-free), polymorphic positions in the 176,245-bp-long alignment. Next, we excluded all positions that mapped to simple repeats. From the 2308 remaining positions, there were 1058 SNPs in LCR22-2, 443 SNPs in LCR22-4, 688 PSVs, 114 SPSs, and five NPSs.",
-  "notes": "2,492 total gap-free polymorphic positions before simple-repeat exclusion; after exclusion, proportions are 65% LCR-specific SNPs, 29.8% PSVs, 4.9% SPSs, and 0.2% NPSs (Discussion)."
+  "notes": "2,492 total gap-free polymorphic positions before simple-repeat exclusion; after exclusion, proportions are 65% LCR-specific SNPs, 29.8% PSVs, 4.9% SPSs, and 0.2% NPSs (Discussion). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome, 22q11.2 LCR22 locus anchor); context NCBITaxon:9606 (Homo sapiens), OBI:0002567 (sequence alignment). Claim-only (semantic_triple: null per DESIGN.md A7): descriptive inventory of polymorphic site classes across LCR22-2 and LCR22-4 segmental duplications has no applicable predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }

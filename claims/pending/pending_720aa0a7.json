@@ -8,7 +8,13 @@
   "source_date": "2005-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +26,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +54,5 @@
   "knowledge_level": "observation",
   "assay": "SNP density calculation from anchored human BAC clone alignments of LCR22-2 and LCR22-4",
   "source_quote": "The density of single nucleotide variants was quite high compared to the genome average of 1 SNP/kb (Li and Sadler 1991; Wang et al. 1998; Cargill et al. 1999). After removing simple repeats and the first 20 kb from both LCRs (because of the lack of polymorphism in this regions LCR22-4, we cannot separate potential SNPs from SPSs/NPSs), we detected 6.4 SNPs/kb in LCR22-2 and 3.0 SNPs/kb in LCR22-4.",
-  "notes": "Proximal 20 kb excluded because LCR22-4 clones AC008018 and AP000550 are almost identical in that segment. Minor typo in source quote ('in this regions LCR22-4') preserved verbatim."
+  "notes": "Proximal 20 kb excluded because LCR22-4 clones AC008018 and AP000550 are almost identical in that segment. Minor typo in source quote ('in this regions LCR22-4') preserved verbatim. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome, 22q11.2 LCR22 locus anchor); context NCBITaxon:9606 (Homo sapiens), assay_id left null (downstream SNP density calculation). Claim-only (semantic_triple: null per DESIGN.md A7): quantitative SNP density comparison across LCR22-2 and LCR22-4 segmental duplications has no applicable predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }

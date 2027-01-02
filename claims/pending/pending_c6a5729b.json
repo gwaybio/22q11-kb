@@ -8,7 +8,23 @@
   "source_date": "2005-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006310",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0035822",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +36,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "knowledge_level": "statistical_association",
   "assay": "Binomial sliding-window clustering analysis of shared polymorphism sites across LCR22-2 and LCR22-4",
   "source_quote": "One such cluster is located at positions 35–40 kb corresponding to the pseudogene ψGGTLA. A large region of high SPS density is located at positions 65–165 kb. There are particularly SPS-rich regions at positions 75–83 kb and within pseudogenes ψDKFZp434P211 and ψBCR.",
-  "notes": "Fig. 2E binomial probabilistic model (p <= 0.05 down to p <= 1e-05) after excluding simple repeats; SPS clusters represent candidate hotspots for inter-LCR recombination/gene conversion."
+  "notes": "Fig. 2E binomial probabilistic model (p <= 0.05 down to p <= 1e-05) after excluding simple repeats; SPS clusters represent candidate hotspots for inter-LCR recombination/gene conversion. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and HGNC REST API: MONDO:0018923 (22q11.2 deletion syndrome, 22q11.2 LCR22 locus anchor), GO:0006310 (DNA recombination), GO:0035822 (gene conversion); context NCBITaxon:9606 (Homo sapiens), assay_id left null (no exact OBI term). Individual NCBIGene CURIEs for multi-copy LCR22-2/LCR22-4 pseudogene families (ψGGTLA, ψDKFZp434P211, ψBCR) were not assigned due to paralog ambiguity across LCR22 repeats (matching C10120). Claim-only (semantic_triple: null per DESIGN.md A7): spatial clustering of shared polymorphism hotspots across segmental duplications; RTX-KG2 triple check N/A."
 }

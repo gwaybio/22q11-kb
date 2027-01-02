@@ -8,7 +8,18 @@
   "source_date": "2005-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006310",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +31,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +59,5 @@
   "knowledge_level": "observation",
   "assay": "Sequence alignment and flanking repeat analysis of large indels in human LCR22-2 and LCR22-4 BAC clones",
   "source_quote": "Two of the indels can be characterized as shared polymorphism regions, because the gap and the full-length variant are found in both the LCR22-2 and LCR22-4 clones. We examined the flanking regions, and it appears that the two different deletions were stimulated by Alu-mediated rearrangements (Fig. 6; Supplemental Fig. 3S).",
-  "notes": "Both shared indels map within the 65–165 kb high-SPS, low-PSV region: a 153-bp AluSx-mediated indel at alignment positions 77,473–77,635 (within the 75–83 kb SPS hotspot) and a 1,470-bp indel (Abstract: gaps up to 1.5 kb long can be transferred between LCR22s). Flanking Alu elements are in the same orientation."
+  "notes": "Both shared indels map within the 65–165 kb high-SPS, low-PSV region: a 153-bp AluSx-mediated indel at alignment positions 77,473–77,635 (within the 75–83 kb SPS hotspot) and a 1,470-bp indel (Abstract: gaps up to 1.5 kb long can be transferred between LCR22s). Flanking Alu elements are in the same orientation. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome, 22q11.2 LCR22 locus anchor), GO:0006310 (DNA recombination); context NCBITaxon:9606 (Homo sapiens), assay_id left null (composite alignment and repeat analysis). Claim-only (semantic_triple: null per DESIGN.md A7): observation of shared Alu-mediated indel polymorphisms between LCR22-2 and LCR22-4 segmental duplications; RTX-KG2 triple check N/A."
 }

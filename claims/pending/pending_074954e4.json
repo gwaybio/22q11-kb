@@ -8,7 +8,23 @@
   "source_date": "2005-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2679",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:728441",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +36,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -33,7 +54,7 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0000626",
   "variant": null,
   "pending_id": "074954e4",
   "claim_text": "PCR amplification and Sanger sequencing of anchored human genomic clones confirms four shared polymorphic sites (SPSs) in a 551-bp GGT pseudogene interval (chr22:17,149,097–17,149,647, 17 kb downstream of the PSV locus), with both T-T-A-T/C and C-C-G-C haplotypes present in LCR22-2 and LCR22-4 clones.",
@@ -43,5 +64,5 @@
   "knowledge_level": "observation",
   "assay": "PCR amplification and ABI 3730 automated DNA sequencing of anchored human BAC and PAC clones",
   "source_quote": "In contrast, the 551-bp PCR product for the GGT locus (Chr22: 17,149,097–17,149,647), 17 kb downstream from the PSV PCR product, contains four shared polymorphic sites. There is a T-T-A-T/C and a C-C-G-C sequence in LCR22-2 clones; similarly, both occur in alleles in LCR22-4 clones (Fig. 5B; Supplemental Fig. 2BS).",
-  "notes": "Clones from RPCI-11, RPCI PAC, and CTC libraries; the putative ancestral GGT locus in LCR22-8 carries C-T-A-C at these four sites (Fig. 5B)."
+  "notes": "Clones from RPCI-11, RPCI PAC, and CTC libraries; the putative ancestral GGT locus in LCR22-8 carries C-T-A-C at these four sites (Fig. 5B). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and HGNC REST API: MONDO:0018923 (22q11.2 deletion syndrome, 22q11.2 LCR22 locus anchor), NCBIGene:2679 (GGT3P, LCR22-2/LCR22A GGT pseudogene, matching C13543), NCBIGene:728441 (GGT2P, LCR22-4/LCR22D GGT pseudogene, matching C13543); context NCBITaxon:9606 (Homo sapiens), OBI:0000626 (DNA sequencing). Claim-only (semantic_triple: null per DESIGN.md A7): Sanger validation of four shared polymorphic sites and shared haplotypes across LCR22-2 and LCR22-4 GGT pseudogene copies; RTX-KG2 triple check N/A."
 }
