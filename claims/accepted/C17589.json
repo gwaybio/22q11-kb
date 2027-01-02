@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C17589",
   "resurrected_from": null,
   "evidence_strength": 2,
   "evidence_type": "ECO:0000178",
@@ -9,11 +9,11 @@
   "source_year": 2024,
   "source_date": "2024-11-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Gene",
-      "identifier": "NCBIGene:3170",
+      "identifier": "NCBIGene:10000",
       "edge_type": "HAS_SUBJECT"
     },
     {
@@ -31,8 +31,8 @@
   "confidence_score": null,
   "independence_flags": [],
   "semantic_triple": {
-    "subject": "FOXA2",
-    "subject_id": "NCBIGene:3170",
+    "subject": "AKT3",
+    "subject_id": "NCBIGene:10000",
     "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
     "object": "22q11.2 deletion syndrome",
     "object_id": "MONDO:0018923",
@@ -49,19 +49,24 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
   "cell_type": "midbrain dopaminergic neuron",
-  "pending_id": "db6f6234",
+  "pending_id": null,
   "claim_type": "molecular_function",
-  "knowledge_level": "observation",
-  "claim_text": "Day 50 midbrain dopaminergic neurons derived from 22q11.2 deletion carrier hiPSC lines (22DM_287(+) and 22DF_191(-)) lack detectable FOXA2 mRNA expression irrespective of clinical schizophrenia diagnosis, whereas neurotypical control mDA-neurons highly express FOXA2.",
-  "source_quote": "Intriguingly, control mDA-neurons highly expressed FOXA2, whilst 22q11.2 mDA-neurons did not have detectable levels of FOXA2 expression, irrespective of clinical presentation (Fig. 1E).",
-  "cell_line": null,
-  "assay": "qPCR",
-  "notes": "Pilot study; n=3 independent differentiations per hiPSC line across 2 22q11.2 deletion lines and 3 neurotypical control lines. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OLS4 (CL:2000097, OBI:0000893, GO).",
+  "knowledge_level": "statistical_association",
+  "claim_text": "Day 50 midbrain dopaminergic neurons derived from the 22q11.2 deletion carrier hiPSC line 22DM_287(+) (donor with schizophrenia) show differential expression of the dopamine signaling gene AKT3 relative to controls, whereas 22DF_191(-) mDA-neurons do not.",
+  "source_quote": "Of the genes involved in DA signaling, ADCY2, CREB1 and AKT3 were of note as these genes were only differentially expressed in the 22DM_287(+) mDA-neurons (Fig. 2D).",
+  "cell_line": "22DM_287(+)",
+  "assay": "Human Dopamine and Serotonin Pathway RT2 Profiler PCR array",
+  "notes": "Cell-line specific differential expression in 22DM_287(+) only (n=3 independent differentiations). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OLS4 (CL:2000097, OBI:0000893, GO).",
   "organism_id": "NCBITaxon:9606",
   "cell_type_id": "CL:2000097",
   "cell_line_id": null,

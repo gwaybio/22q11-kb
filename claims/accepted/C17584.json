@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C17584",
   "resurrected_from": null,
   "evidence_strength": 2,
   "evidence_type": "ECO:0000178",
@@ -9,21 +9,16 @@
   "source_year": 2024,
   "source_date": "2024-11-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Gene",
-      "identifier": "NCBIGene:4129",
+      "identifier": "NCBIGene:1621",
       "edge_type": "HAS_SUBJECT"
     },
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Disease",
-      "identifier": "MONDO:0005090",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -31,8 +26,8 @@
   "confidence_score": null,
   "independence_flags": [],
   "semantic_triple": {
-    "subject": "MAOB",
-    "subject_id": "NCBIGene:4129",
+    "subject": "DBH",
+    "subject_id": "NCBIGene:1621",
     "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
     "object": "22q11.2 deletion syndrome",
     "object_id": "MONDO:0018923",
@@ -49,19 +44,24 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
   "cell_type": "midbrain dopaminergic neuron",
-  "pending_id": "65b13bbd",
+  "pending_id": null,
   "claim_type": "molecular_function",
   "knowledge_level": "statistical_association",
-  "claim_text": "Day 50 midbrain dopaminergic neurons derived from the 22q11.2 deletion carrier hiPSC line 22DM_287(+) (donor with schizophrenia, ASD, mild ID, and elevated in vivo dopamine synthesis capacity) display significantly reduced MAOB mRNA expression compared to neurotypical control mDA-neurons.",
-  "source_quote": "For example, mDA-neurons from 22DM_287(+) displayed reduced expression of MAOB, whereas mDA-neurons from 22DF_191(−) had elevated expression of DBH (Fig. 2B).",
-  "cell_line": "22DM_287(+)",
+  "claim_text": "Day 50 midbrain dopaminergic neurons derived from the 22q11.2 deletion carrier hiPSC line 22DF_191(-) (donor with cardiac defects, elevated in vivo dopamine synthesis capacity, and no psychiatric diagnosis) display significantly elevated DBH mRNA expression compared to neurotypical control mDA-neurons.",
+  "source_quote": "For example, mDA-neurons from 22DM_287(+) displayed reduced expression of MAOB, whereas mDA-neurons from 22DF_191(\u2212) had elevated expression of DBH (Fig. 2B).",
+  "cell_line": "22DF_191(\u2212)",
   "assay": "Human Dopamine and Serotonin Pathway RT2 Profiler PCR array",
-  "notes": "Cell-line specific finding in 22DM_287(+) only (n=3 independent differentiations); MAOB is X-linked and 22DM_287(+) is male while 22DF_191(-) is female. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OLS4 (CL:2000097, OBI:0000893, GO).",
+  "notes": "Cell-line specific finding in 22DF_191(-) only (n=3 independent differentiations); authors speculate elevated DBH may reflect a compensatory dopamine-degrading mechanism. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606) and OLS4 (CL:2000097, OBI:0000893, GO).",
   "organism_id": "NCBITaxon:9606",
   "cell_type_id": "CL:2000097",
   "cell_line_id": null,
