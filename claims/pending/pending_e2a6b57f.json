@@ -13,12 +13,40 @@
   "source_date": "2022-08-31",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "US NIS 2005-2017 adult hospitalizations (n = 6,563) with DiGeorge syndrome (ICD-9 27911 / ICD-10 D821).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000716",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002009",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005371",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "US NIS 2005-2017 adult hospitalizations (n = 6,563) with DiGeorge syndrome (ICD-9 27911 / ICD-10 D821). Grounding (2027-01-02): SRI Name Resolver + Node Normalizer + OLS HPO; RTX-KG2 TRAPI unavailable.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Depression",
+    "object_id": "HP:0000716",
+    "result_polarity": "positive"
+  },
   "source_quote": "In the patients with mood disorders, 8% had Major Depressive Disorder and 7% had bipolar depression.",
   "bel_notation": null,
   "curation_history": [
@@ -26,12 +54,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,

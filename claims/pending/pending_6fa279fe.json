@@ -13,8 +13,19 @@
   "source_date": "2022-08-31",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Adjusted for age, sex, race, illness severity, and hospital characteristics (bed size, location, unique hospital identifier).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005084",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Adjusted for age, sex, race, illness severity, and hospital characteristics (bed size, location, unique hospital identifier). Grounding (2027-01-02): SRI Name Resolver + Node Normalizer + OLS HPO; RTX-KG2 TRAPI unavailable.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +37,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,

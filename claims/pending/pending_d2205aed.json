@@ -13,12 +13,35 @@
   "source_date": "2022-08-31",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "US NIS 2005-2017 adult hospitalizations (n = 6,563) with DiGeorge syndrome (ICD-9 27911 / ICD-10 D821). Reported in Discussion.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0007018",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007743",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "US NIS 2005-2017 adult hospitalizations (n = 6,563) with DiGeorge syndrome (ICD-9 27911 / ICD-10 D821). Reported in Discussion. Grounding (2027-01-02): SRI Name Resolver + Node Normalizer + OLS HPO; RTX-KG2 TRAPI unavailable.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Attention deficit hyperactivity disorder",
+    "object_id": "HP:0007018",
+    "result_polarity": "positive"
+  },
   "source_quote": "ADHD was diagnosed in 3.4% of the population, which is similar to the 4.4% prevalence rate in the general population [19].",
   "bel_notation": null,
   "curation_history": [
@@ -26,12 +49,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
