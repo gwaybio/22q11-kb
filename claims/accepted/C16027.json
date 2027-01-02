@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C16027",
   "resurrected_from": null,
   "source_pmid": "PMID:40667205",
   "source_doi": "DOI:10.1101/2025.06.20.660782",
@@ -7,11 +7,11 @@
   "source_year": 2025,
   "source_date": "2025-06-21",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Gene",
-      "identifier": "NCBIGene:22065",
+      "identifier": "NCBIGene:58869",
       "edge_type": "HAS_SUBJECT"
     },
     {
@@ -24,8 +24,8 @@
   "confidence_score": null,
   "independence_flags": [],
   "semantic_triple": {
-    "subject": "Trpc3",
-    "subject_id": "NCBIGene:22065",
+    "subject": "Pex5l",
+    "subject_id": "NCBIGene:58869",
     "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
     "object": "22q11.2 deletion syndrome",
     "object_id": "MONDO:0018923",
@@ -42,6 +42,11 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -54,8 +59,8 @@
   "genotype_id": null,
   "assay_id": "OBI:0002631",
   "variant": null,
-  "pending_id": "c95be54b",
-  "claim_text": "Single-nucleus RNA sequencing of dorsal striatum reveals significantly elevated expression of Trpc3 (encoding the TRPC3 Ca2+-permeable cation channel) in cholinergic interneurons of Df(16)1/+ mice compared to wild-type littermates (p < 0.01).",
+  "pending_id": null,
+  "claim_text": "Single-nucleus RNA sequencing of dorsal striatum reveals significantly elevated expression of Pex5l (encoding TRIP8b, an auxiliary subunit of HCN channels) in cholinergic interneurons of Df(16)1/+ mice compared to wild-type littermates (p < 0.01).",
   "claim_type": "genetic_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
@@ -66,5 +71,5 @@
   "construct": null,
   "assay": "single-nucleus RNA sequencing (10X Genomics) with DESeq2 pseudobulk differential expression",
   "source_quote": "Both terms include two genes (Pex5l, which encodes TRIP8b, an auxiliary subunit of hyperpolarization-activated cyclic nucleotide-gated [HCN] channels and Trpc3, which encodes the non-selective Ca2+-permeable transient receptor potential 3 channel [TRPC3]) that were increased in Df(16)1/+ CHIs and highly expressed in CHIs relative to other cell types in the dorsal striatum (Figures 6G, H).",
-  "notes": "bioRxiv preprint (PMC12262551; GEO: GSE293229). n=4 Df(16)1/+ and n=4 WT 2-month-old littermates of both sexes; 35,167 dorsal striatal nuclei total including 373 CHI nuclei (~1%). Differential expression threshold p < 0.01; enriched in GO terms 'monoatomic ion channel complex' and 'cation channel complex'. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090) and EBI OLS4 (CL/UBERON/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: NCBIGene:22065 (mouse Trpc3), MONDO:0018923 (22q11.2 deletion syndrome); context: NCBITaxon:10090, CL:0000108 (cholinergic neuron), UBERON:0005382 (dorsal striatum), OBI:0002631 (single-cell transcription profiling by RNA sequencing assay)."
+  "notes": "bioRxiv preprint (PMC12262551; GEO: GSE293229). Note: the paper's Summary contains a typo spelling Pex5l as 'Pex51'; Results and Discussion correctly use Pex5l. n=4 Df(16)1/+ and n=4 WT mice; 373 CHI nuclei; differential expression threshold p < 0.01. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:10090) and EBI OLS4 (CL/UBERON/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: NCBIGene:58869 (mouse Pex5l), MONDO:0018923 (22q11.2 deletion syndrome); context: NCBITaxon:10090, CL:0000108 (cholinergic neuron), UBERON:0005382 (dorsal striatum), OBI:0002631 (single-cell transcription profiling by RNA sequencing assay)."
 }
