@@ -14,17 +14,48 @@
   "knowledge_level": "observation",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "name": "22q11.2 deletion syndrome",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "name": "pulmonary atresia with ventricular septal defect",
+      "identifier": "MONDO:0008343",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "name": "Pulmonic regurgitation",
+      "identifier": "HP:0010444",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "name": "Right ventricular dilatation",
+      "identifier": "HP:0005133",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "name": "Sick sinus syndrome",
+      "identifier": "HP:0011704",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000948",
   "genotype": "22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
@@ -35,6 +66,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "82a77a8e",
@@ -43,5 +79,5 @@
   "tissue": "heart",
   "assay": "clinical cardiac evaluation",
   "source_quote": "Thirteen years later, the patient underwent replacement of the conduit due to severe pulmonary regurgitation and right ventricular dilation with a valved Medtronic Hancock conduit (size 20). Two months before her admission, a dual-chamber pacemaker was implanted for sinus node dysfunction.",
-  "notes": "Single case report (n=1) of a 31-year-old female with confirmed 22q11.2 deletion who underwent complete PA-VSD repair at age 2 (VSD patch closure and 14 mm non-valved Hemashield RV-PA conduit), conduit replacement at age 15, and dual-chamber pacemaker implantation at age 31."
+  "notes": "Single case report (n=1) of a 31-year-old female with confirmed 22q11.2 deletion who underwent complete PA-VSD repair at age 2 (VSD patch closure and 14 mm non-valved Hemashield RV-PA conduit), conduit replacement at age 15, and dual-chamber pacemaker implantation at age 31. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HP): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0008343 (pulmonary atresia with ventricular septal defect), HP:0010444 (Pulmonic regurgitation; normalizes to MONDO:0001927 in Node Normalizer, kept as HP Phenotype), HP:0005133 (Right ventricular dilatation), HP:0011704 (Sick sinus syndrome; normalizes to MONDO:0001823 in Node Normalizer, kept as HP Phenotype); context NCBITaxon:9606 (Homo sapiens), UBERON:0000948 (heart); human genotype_id and assay_id left null. Claim-only (semantic_triple: null, DESIGN.md A7: single-patient multi-phenotype postoperative complications); RTX-KG2 N/A."
 }
