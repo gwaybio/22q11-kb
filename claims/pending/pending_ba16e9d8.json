@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12741",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:O54942",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +31,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "ba16e9d8",
@@ -30,8 +46,12 @@
   "knowledge_level": "observation",
   "source_quote": "Considering that occludin was expressed in epithelial cells but not in most of the endothelial cells in nonneuronal tissues, these findings indicated that claudin-5/TMVCF was expressed in endothelial cells of all segments of blood vessels but not in epithelial cells delineating the alveolar space in the lung.",
   "organism": "Mus musculus",
+  "organism_id": "NCBITaxon:10090",
   "cell_type": "endothelial cell",
+  "cell_type_id": "CL:0000115",
   "tissue": "lung",
+  "tissue_id": "UBERON:0002048",
   "assay": "immunofluorescence microscopy",
-  "notes": "Anti-claudin-5/6 pAb completely overlapped with anti-VE-cadherin mAb (Fig. 4a-c), did not overlap with anti-occludin mAb (Fig. 4d-f), and anti-claudin-6 pAb gave no detectable signal."
+  "assay_id": "OBI:0003855",
+  "notes": "Anti-claudin-5/6 pAb completely overlapped with anti-VE-cadherin mAb (Fig. 4a-c), did not overlap with anti-occludin mAb (Fig. 4d-f), and anti-claudin-6 pAb gave no detectable signal. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground, NCBITaxon:10090), UniProtKB, and OLS4: NCBIGene:12741 (Cldn5), UniProtKB:O54942 (Claudin-5), NCBITaxon:10090 (Mus musculus), CL:0000115 (endothelial cell), UBERON:0002048 (lung), OBI:0003855 (fluorescence microscopy assay). Claim-only (semantic_triple: null per DESIGN.md A7: tissue/cell-type expression observation; no valid predicate in edge_constraints.yaml; RTX-KG2 N/A)."
 }
