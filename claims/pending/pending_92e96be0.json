@@ -10,7 +10,23 @@
   "source_date": "2023-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0800105",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:6539",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,15 +37,20 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "92e96be0",
   "claim_type": "clinical_outcome",
   "claim_text": "In a 14-year-old female with 22q11.2 deletion syndrome and lorazepam-refractory acute catatonia receiving bitemporal electroconvulsive therapy, tapering lorazepam prolonged ECT-induced seizure duration from under 20 seconds to consistently over 20 seconds and achieved a good clinical response.",
   "source_quote": "Specifically, ECT-induced seizures were less than twenty seconds for treatments one through four. Therefore, lorazepam was tapered, which resulted in a seizure duration consistently over twenty seconds and good clinical response.",
-  "notes": "Case report (n=1, 14-year-old female diagnosed with 22q11.2 deletion syndrome). ECT was initiated on hospital day 14 with bitemporal electrode placement, brief pulse, and maximum charge of 576 mC; initial response was partial during treatments 1-4 when seizure duration was <20 s, improving after lorazepam taper. At most recent outpatient follow-up, patient participated in psychotherapy, spoke spontaneously, and ate and drank independently."
+  "notes": "Case report (n=1, 14-year-old female diagnosed with 22q11.2 deletion syndrome). ECT was initiated on hospital day 14 with bitemporal electrode placement, brief pulse, and maximum charge of 576 mC; initial response was partial during treatments 1-4 when seizure duration was <20 s, improving after lorazepam taper. At most recent outpatient follow-up, patient participated in psychotherapy, spoke spontaneously, and ate and drank independently. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): procedural intervention (bitemporal ECT) with lorazepam taper prolonging seizure duration (>20 s) and clinical response; no edge_constraints.yaml predicate applies. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0800105 (catatonia), CHEBI:6539 (Lorazepam); context: NCBITaxon:9606 (Homo sapiens)."
 }

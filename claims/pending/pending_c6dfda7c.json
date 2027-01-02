@@ -10,28 +10,56 @@
   "source_date": "2023-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:6539",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0800105",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "lorazepam",
+    "subject_id": "CHEBI:6539",
+    "predicate": "TREATS",
+    "object": "catatonia",
+    "object_id": "MONDO:0800105",
+    "result_polarity": "negative"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "c6dfda7c",
   "claim_type": "drug_response",
   "claim_text": "In a 14-year-old female with 22q11.2 deletion syndrome and acute catatonia, escalating lorazepam to 3 mg three times daily during inpatient hospitalization did not produce significant clinical improvement.",
   "source_quote": "As seen in Table 1, lorazepam was increased to 3 mg three times per day without significant clinical improvement.",
   "assay": "Bush-Francis Catatonia Rating Scale (BFCRS)",
   "assay_id": null,
-  "notes": "Case report (n=1, 14-year-old female diagnosed with 22q11.2 deletion syndrome). Lack of significant improvement on lorazepam 3 mg TID led to electroconvulsive therapy consultation on hospital day 8."
+  "notes": "Case report (n=1, 14-year-old female diagnosed with 22q11.2 deletion syndrome). Lack of significant improvement on lorazepam 3 mg TID led to electroconvulsive therapy consultation on hospital day 8. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: CHEBI:6539 (Lorazepam) TREATS MONDO:0800105 (catatonia), result_polarity: negative (refractory to 3 mg TID). Entities: CHEBI:6539 (Lorazepam), MONDO:0800105 (catatonia), MONDO:0018923 (22q11.2 deletion syndrome); context: NCBITaxon:9606 (Homo sapiens), assay_id null (BFCRS not in OBI)."
 }
