@@ -863,3 +863,4 @@
 | He 1999 | 10468588 | 13 | 2027-01-01 | pending_4bd78303, pending_0450bdd2, pending_1e64272a, pending_39624917, pending_b5ef156f, pending_df86359c, pending_cd8d8e2f, pending_f9200069, pending_c82d0630, pending_b3baf020, pending_fe858472, pending_bc33a6b0, pending_990b6e87 |
 | Castro 2011 | 22674744 | 8 | 2027-01-01 | 3d54efbb, 67fba28f, edfef5ee, cb338da1, 4ab15093, e864abf3, 8116cd31, 8628bc85 |
 | de Kovel 2010 | 19843651 | 2 | 2027-01-01 | 9b32b352, f65d7649 |
+| Cunliffe 1994 | 7906224 | 8 | 2027-01-01 | pending_f9583435, pending_cf015b30, pending_33e018e8, pending_2501e1ce, pending_e326f465, pending_7e49f83b, pending_80734218, pending_ad3ca864 |
