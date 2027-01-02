@@ -11,14 +11,32 @@
   "source_tier": "primary",
   "status": "pending",
   "agent_type": "text_mining_agent",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Polyhydramnios",
+    "object_id": "HP:0001561",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001561",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -35,6 +53,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "1278a21e",
@@ -43,5 +66,5 @@
   "assay": "prenatal ultrasound",
   "claim_text": "In a retrospective cohort of 21 pregnancies with prenatally diagnosed fetal 22q11.2 deletion syndrome, polyhydramnios was detected in 8 of 21 cases (38.1%).",
   "source_quote": "Furthermore, a polyhydramnios was found in eight cases, and, in one case, a single uterine artery (SUA) was detected.",
-  "notes": "Retrospective cohort of 21 prenatally diagnosed 22q11.2DS pregnancies; two women with severe polyhydramnios underwent amnioreduction. Note: the paper text writes 'single uterine artery (SUA)', likely a typo for single umbilical artery."
+  "notes": "Retrospective cohort of 21 prenatally diagnosed 22q11.2DS pregnancies; two women with severe polyhydramnios underwent amnioreduction. Note: the paper text writes 'single uterine artery (SUA)', likely a typo for single umbilical artery. Grounding (2027-01-02): SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO); RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }

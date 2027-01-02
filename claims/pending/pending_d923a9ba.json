@@ -11,14 +11,32 @@
   "source_tier": "primary",
   "status": "pending",
   "agent_type": "text_mining_agent",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Aplasia/Hypoplasia of the thymus",
+    "object_id": "HP:0010515",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010515",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -35,6 +53,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "d923a9ba",
@@ -43,5 +66,5 @@
   "assay": "prenatal ultrasound and postmortem examination",
   "claim_text": "In a retrospective cohort of 21 fetuses with prenatally diagnosed 22q11.2 deletion syndrome, thymic hypoplasia or aplasia was present in all 21 fetuses (100%), with 19 of 21 (90.5%) detected via prenatal ultrasound.",
   "source_quote": "Thymic hypo- or aplasia was also detected in every fetus, and almost all of the cases were diagnosed using US (90.5%).",
-  "notes": "Retrospective cohort of 21 prenatally diagnosed 22q11.2DS fetuses; the 2 cases in which the thymus could not be evaluated prenatally via ultrasound due to fetal position or gestational age were confirmed at postmortem autopsy."
+  "notes": "Retrospective cohort of 21 prenatally diagnosed 22q11.2DS fetuses; the 2 cases in which the thymus could not be evaluated prenatally via ultrasound due to fetal position or gestational age were confirmed at postmortem autopsy. Grounding (2027-01-02): SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO); RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }

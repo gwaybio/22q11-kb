@@ -13,12 +13,33 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000777",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000119",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -35,6 +56,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "2ae73272",
@@ -43,5 +69,5 @@
   "assay": "prenatal ultrasound",
   "claim_text": "Among 21 fetuses with prenatally diagnosed 22q11.2 deletion syndrome, 9.5% (2/21) had isolated congenital heart defects on prenatal evaluation, 57.1% had congenital heart defects with thymic anomalies only, 42.9% had thymic and additional extracardiac malformations (predominantly genitourinary), and extracardiac anomalies never occurred in isolation.",
   "source_quote": "In conclusion, we demonstrated that 9.5% of fetuses with 22q11.2 DS were prenatally found to have isolated CHD, whereas the remaining cases had extracardiac malformations in addition to the primary cardiac defect, with 57.1% having thymic anomalies only, and 42.9% having thymic and other extracardiac malformations of predominantly genitourinary origin. It is noteworthy that in our cohort, extracardiac anomalies never occurred in isolation.",
-  "notes": "Retrospective single-center cohort of 21 prenatally diagnosed 22q11.2DS fetuses. Note that in the Conclusion text, 57.1% (12/21) and 42.9% (9/21) reflect the cohort breakdown relative to thymic/extracardiac findings (12 had CHD + thymus only on US; 2 had isolated CHD on US and thymus confirmed at autopsy)."
+  "notes": "Retrospective single-center cohort of 21 prenatally diagnosed 22q11.2DS fetuses. Note that in the Conclusion text, 57.1% (12/21) and 42.9% (9/21) reflect the cohort breakdown relative to thymic/extracardiac findings (12 had CHD + thymus only on US; 2 had isolated CHD on US and thymus confirmed at autopsy). Grounding (2027-01-02): SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO); claim-only (DESIGN.md A7, multi-phenotype co-occurrence distribution)."
 }
