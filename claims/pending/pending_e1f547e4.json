@@ -8,7 +8,13 @@
   "source_date": "2022-10-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +25,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +54,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Of these 141 patients, 123 had at least one surgical procedure. The mean number of surgeries per patient was 5.0 (range 1–21), resulting in a total of 620 total surgeries.",
-  "notes": "Retrospective chart review of consecutive pediatric (<18 years) patients in the Children's Mercy Hospital 22q Center repository with 22q11.2DS confirmed by FISH, MLPA, CGH, or SNP microarray."
+  "notes": "Retrospective chart review of consecutive pediatric (<18 years) patients in the Children's Mercy Hospital 22q Center repository with 22q11.2DS confirmed by FISH, MLPA, CGH, or SNP microarray. Grounder (2027-01-02): grounded via SRI Name Resolver + Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome), context NCBITaxon:9606. Claim-only (semantic_triple: null, DESIGN.md A7) because this is a surgical utilization natural-history observation. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

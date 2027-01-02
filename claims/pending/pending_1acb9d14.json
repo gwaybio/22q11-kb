@@ -8,7 +8,28 @@
   "source_date": "2022-10-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0003401",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001250",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +40,22 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "serum",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001977",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +69,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Finally, despite finding calcium levels as low as 5.0 mg/dL, we had only one patient experience mild symptoms of hypocalcemia (paresthesia), and no patients for whom seizure or other significant associated medical issues were reported.",
-  "notes": "Over 75% of postoperative serum calcium values in hypocalcemic procedures were above 7.8 mg/dL (mean 8.3 mg/dL, lowest 5.0 mg/dL)."
+  "notes": "Over 75% of postoperative serum calcium values in hypocalcemic procedures were above 7.8 mg/dL (mean 8.3 mg/dL, lowest 5.0 mg/dL). Grounder (2027-01-02): grounded via SRI Name Resolver + Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0002901 (Hypocalcemia), HP:0003401 (Paresthesia), HP:0001250 (Seizure); context NCBITaxon:9606, UBERON:0001977 (blood serum). Claim-only (semantic_triple: null, DESIGN.md A7) because this reports postoperative symptom/complication outcomes including absence of severe complications. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

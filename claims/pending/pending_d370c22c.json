@@ -8,22 +8,60 @@
   "source_date": "2022-10-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:22984",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17823",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:27300",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hypocalcemia",
+    "object_id": "HP:0002901",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +81,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Twenty patients (29%) had a history of hypocalcemia noted within their record at the time of chart review, although only 13% (9/68) were taking some form of current supplementation, which included oral calcium, calcitriol, and/or vitamin D at the time of data collection.",
-  "notes": "Non-cardiac-only surgical cohort (n = 68 children, 305 surgeries; mean age at surgery 6.1 years, SD 4.2 years; 57% male; 38% diagnosed by FISH, 62% by microarray)."
+  "notes": "Non-cardiac-only surgical cohort (n = 68 children, 305 surgeries; mean age at surgery 6.1 years, SD 4.2 years; 57% male; 38% diagnosed by FISH, 62% by microarray). Grounder (2027-01-02): grounded via SRI Name Resolver + Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002901 (Hypocalcemia), plus CHEBI:22984 (Calcium), CHEBI:17823 (Calcitriol), CHEBI:27300 (Vitamin D); context NCBITaxon:9606. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
