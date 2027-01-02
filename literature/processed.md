@@ -984,3 +984,4 @@
 | George 2025 | 41367479 | 5 | 2027-01-01 | 3f37afec, a7f795b4, cba83af1, 6b43fefa, 4ce58965 |
 | Jung 2026 | 41358290 | 13 | 2027-01-01 | f6540f8f,53a6b475,a6654d38,92fedac0,1a33824a,44782e48,73ad362a,fec94758,a3723a24,de2e5bd3,138053c2,525b398f,a4c3f7d0 |
 | Colijn 2026 | 41320189 | 5 | 2027-01-01 | pending_81b73fa5, pending_a3a96b5e, pending_03dd94ec, pending_0ecb1f64, pending_30e16c89 |
+| Pelgrims 2025 | 41310454 | 6 | 2027-01-01 | a16b7a0f, 209983ac, dc4986d1, 18d15881, 132ebbba, 5fc0443c |
