@@ -1,6 +1,6 @@
 {
-  "claim_id": null,
-  "pending_id": "39e143fc",
+  "claim_id": "R0035",
+  "pending_id": null,
   "resurrected_from": null,
   "claim_text": "In two patients with clinical suspicion of 22q11.2 deletion syndrome and negative standard 22q11.2 cytogenetic testing, array-CGH identified a 1.5 Mb duplication at 17q11.2 (NF1 microduplication syndrome, MIM#613675) in one patient and a 0.5 Mb deletion at 17q21.31 (Koolen-de Vries syndrome, MIM#610443) in another.",
   "claim_type": "genetic_association",
@@ -12,8 +12,8 @@
   "source_year": 2017,
   "source_date": "2017-02-01",
   "source_tier": "primary",
-  "source_quote": "Patient 15 presented with an 1.5 Mb duplication at 17q11.2, whereas a small deletion of 0.5 Mb at 17q21.31 was found in patient 18. The findings correspond with clinical diagnosis of NF1 microduplication syndrome (MIM#613675) and Koolen–de Vries syndrome (MIM#610443) respectively.",
-  "status": "pending",
+  "source_quote": "Patient 15 presented with an 1.5\u00a0Mb duplication at 17q11.2, whereas a small deletion of 0.5\u00a0Mb at 17q21.31 was found in patient 18. The findings correspond with clinical diagnosis of NF1 microduplication syndrome (MIM#613675) and Koolen\u2013de Vries syndrome (MIM#610443) respectively.",
+  "status": "rejected",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "semantic_triple": null,
@@ -63,6 +63,13 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "rejected",
+      "date": "2027-01-01",
+      "agent": "curator",
+      "rejection_class": "structural",
+      "reason": "Unsplit multi-patient/multi-context claim combining two distinct patients, genotypes (concatenated with ';'), and syndromes (Patient 15: 17q11.2 NF1 microduplication syndrome MONDO:0015350; Patient 18: 17q21.31 Koolen-de Vries syndrome MONDO:0012496). Split into two separate single-patient claims matching 362f8afd and c152f7c5."
     }
   ]
 }
