@@ -10,7 +10,28 @@
   "source_date": "2016-03-25",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100710",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -23,12 +44,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +71,5 @@
   "claim_text": "After excluding 22q11.2 deletion syndrome participants with intellectual disability (full-scale IQ < 70), motor inhibition trajectories on the Continuous Performance Test (commission errors, intercept p = 0.104; hit reaction time, intercept p = 0.174) no longer differ significantly between individuals with 22q11.2DS (n = 49) and typically developing controls.",
   "assay": "Conner's Continuous Performance Test (CPT commission errors and hit reaction time)",
   "source_quote": "On the other hand, the developmental trajectory of motor inhibition (CPT commission errors and hit reaction time) no longer differed between the two groups, after the exclusion of individuals with intellectual disability. This lack of difference indicates that individuals affected by 22q11.2DS with an IQ higher than 70 have comparable motor inhibition than controls and that the subgroup with an IQ below 70 was probably driving the observation of poor impulse control.",
-  "notes": "Post-hoc mixed-effects regression comparing 22q11.2DS FSIQ > 70 (n = 49) vs controls (n = 100), Table 4: CPT commission errors (linear, shape p = 0.607, intercept p = 0.104); CPT hit reaction time (quadratic, shape p = 0.607, intercept p = 0.174). Benjamini-Hochberg significance threshold p < 0.016."
+  "notes": "Post-hoc mixed-effects regression comparing 22q11.2DS FSIQ > 70 (n = 49) vs controls (n = 100), Table 4: CPT commission errors (linear, shape p = 0.607, intercept p = 0.104); CPT hit reaction time (quadratic, shape p = 0.607, intercept p = 0.174). Benjamini-Hochberg significance threshold p < 0.016. Grounded 2027-01-01 via SRI Name Resolver and SRI Node Normalizer (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a null statistical finding in subgroup analysis excluding intellectual disability. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0033051 (Impaired executive functioning), HP:0100710 (Impulsivity), HP:0001249 (Intellectual disability), NCBITaxon:9606 (Homo sapiens)."
 }

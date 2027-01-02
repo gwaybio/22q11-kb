@@ -10,25 +10,53 @@
   "source_date": "2016-03-25",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033687",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Geneva 22q11DS longitudinal cohort (Eliez lab): same Geneva longitudinal study as Schneider et al. 2014 (PMID:23999732), Padula et al. 2015 (PMID:26236404), Scariati et al. 2016 (PMID:27371790), and Padula et al. 2017 (PMID:28117515)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Short term memory impairment",
+    "object_id": "HP:0033687",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +73,5 @@
   "claim_text": "Across ages 6 to 26 years, individuals with 22q11.2 deletion syndrome exhibit lower verbal working memory scores and an atypically shaped quadratic developmental trajectory on the Wechsler Digit Span backward subtest compared to typically developing controls (shape p < 0.001), reaching a developmental plateau earlier than controls.",
   "assay": "Wechsler Intelligence Scale (WISC-III/WAIS-III) Digit Span backward subtest",
   "source_quote": "Our participant groups differed in the shape of their development on verbal working memory measures, indicating that this domain develops atypically in 22q11.2DS compared to controls. However, similar to the verbal fluency results, while the younger children (6–8 years old) were not especially different from the controls, participants with 22q11.2DS tended to reach a developmental plateau much faster than controls.",
-  "notes": "Longitudinal mixed-effects regression in N=95 22q11.2DS (QF-PCR confirmed) and N=100 typically developing controls aged 6-26 years (352 total time points; 55.38% with 2-4 visits, mean interval 3.68 +/- 0.87 y). Table 3 reports quadratic model shape p < 0.001 (Results text reports p < 0.004; both survive Benjamini-Hochberg correction at p < 0.025). Controls demonstrated consistently higher scores."
+  "notes": "Longitudinal mixed-effects regression in N=95 22q11.2DS (QF-PCR confirmed) and N=100 typically developing controls aged 6-26 years (352 total time points; 55.38% with 2-4 visits, mean interval 3.68 +/- 0.87 y). Table 3 reports quadratic model shape p < 0.001 (Results text reports p < 0.004; both survive Benjamini-Hochberg correction at p < 0.025). Controls demonstrated consistently higher scores. Grounded 2027-01-01 via SRI Name Resolver and SRI Node Normalizer (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0033687 (Short term memory impairment), HP:0033051 (Impaired executive functioning), NCBITaxon:9606 (Homo sapiens)."
 }

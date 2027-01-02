@@ -10,25 +10,53 @@
   "source_date": "2016-03-25",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Geneva 22q11DS longitudinal cohort (Eliez lab): same Geneva longitudinal study as Schneider et al. 2014 (PMID:23999732), Padula et al. 2015 (PMID:26236404), Scariati et al. 2016 (PMID:27371790), and Padula et al. 2017 (PMID:28117515)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Impaired executive functioning",
+    "object_id": "HP:0033051",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +73,5 @@
   "claim_text": "Across ages 6 to 26 years, individuals with 22q11.2 deletion syndrome exhibit lower performance and an atypically shaped linear developmental trajectory of semantic verbal fluency (animal category) compared to typically developing controls (shape p < 0.001), showing minimal age-related improvement despite comparable performance at ages 6 to 8 years.",
   "assay": "Semantic verbal fluency test (animal category, 1-minute word production)",
   "source_quote": "We observed significant differences in the shape of the groups’ trajectories with age for the working memory test (p < 0.004) and verbal fluency (p < 0.001). The control group demonstrated consistently higher scores.",
-  "notes": "Longitudinal mixed-effects regression in N=95 22q11.2DS and N=100 controls aged 6-26 years (352 time points). Semantic verbal fluency (animals) fit a linear model (Table 3: shape p < 0.001, surviving Benjamini-Hochberg correction at p < 0.025). Discussion notes groups performed similarly at 6-8 years before diverging with minimal improvement with age in 22q11.2DS."
+  "notes": "Longitudinal mixed-effects regression in N=95 22q11.2DS and N=100 controls aged 6-26 years (352 time points). Semantic verbal fluency (animals) fit a linear model (Table 3: shape p < 0.001, surviving Benjamini-Hochberg correction at p < 0.025). Discussion notes groups performed similarly at 6-8 years before diverging with minimal improvement with age in 22q11.2DS. Grounded 2027-01-01 via SRI Name Resolver and SRI Node Normalizer (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0033051 (Impaired executive functioning), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens)."
 }
