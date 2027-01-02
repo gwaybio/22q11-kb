@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C15803",
   "resurrected_from": null,
   "source_pmid": "PMID:41320189",
   "source_doi": "DOI:10.1111/jir.70065",
@@ -7,21 +7,26 @@
   "source_year": 2026,
   "source_date": "2026-04-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
-    {
-      "label": "Drug",
-      "identifier": "CHEBI:3766",
-      "edge_type": "HAS_SUBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0001250",
-      "edge_type": "HAS_OBJECT"
-    },
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:3766",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:7735",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:83804",
       "edge_type": "HAS_OBJECT"
     },
     {
@@ -40,14 +45,7 @@
   "independence_flags": [
     "The three clozapine-exposed 22q11.2 deletion syndrome patients in this chart review were also included in Colijn (2025b, PMID:40184519)."
   ],
-  "semantic_triple": {
-    "subject": "clozapine",
-    "subject_id": "CHEBI:3766",
-    "predicate": "HAS_ADVERSE_EVENT",
-    "object": "seizure",
-    "object_id": "HP:0001250",
-    "result_polarity": "positive"
-  },
+  "semantic_triple": null,
   "bel_notation": null,
   "curation_history": [
     {
@@ -59,6 +57,11 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -77,11 +80,11 @@
   "assay": "retrospective electronic medical record chart review",
   "assay_id": null,
   "variant": null,
-  "pending_id": "a3a96b5e",
-  "claim_text": "In a retrospective chart review of intellectually disabled individuals with psychosis, two patients with 22q11.2 deletion syndrome experienced a seizure during clozapine treatment, one of whom had a prior history of seizures possibly related to other antipsychotics.",
+  "pending_id": null,
+  "claim_text": "In a retrospective chart review of intellectually disabled adults with 22q11.2 deletion syndrome and psychosis treated with clozapine, two patients achieved full or partial symptomatic improvement on clozapine combined with olanzapine or paliperidone despite ongoing poor insight, whereas another patient responded comparatively poorly.",
   "claim_type": "drug_response",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
-  "source_quote": "Additionally, two of the individuals with 22q11.2 deletion syndrome had a seizure on clozapine; one of whom had experienced seizures previously, possibly but not definitively in relation to the use of other antipsychotics.",
-  "notes": "Among the 3 clozapine-exposed 22q11.2DS patients (all with typical deletions, Table 2), 2 experienced seizures on clozapine; these were the only acute serious antipsychotic adverse events documented in the 11-patient cohort. Grounding (2027-01-01, SRI Name Resolver + Node Normalizer): CHEBI:3766 HAS_ADVERSE_EVENT HP:0001250; RTX-KG2 TRAPI endpoint unavailable (404 / module absent)."
+  "source_quote": "Two of the other four individuals, both of whom have 22q11.2 deletion syndrome, exhibited full or partial symptomatic improvement on clozapine (in combination with either olanzapine or paliperidone), albeit with ongoing poor insight, while another patient with this deletion syndrome responded comparatively poorly to clozapine.",
+  "notes": "Retrospective, uncontrolled, descriptive chart review at a developmental disabilities mental health clinic; no objective rating scales used. All three clozapine-exposed 22q11.2DS patients had typical deletions (Table 2). Grounding (2027-01-01, SRI Name Resolver + Node Normalizer): claim-only (semantic_triple: null per DESIGN.md A7) because this is a descriptive mixed clinical outcome involving combination antipsychotic therapy (clozapine + olanzapine or paliperidone) in 3 patients."
 }
