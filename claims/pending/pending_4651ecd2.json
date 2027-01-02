@@ -11,8 +11,34 @@
   "source_year": 2015,
   "source_date": "2015-08-01",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Only de novo non-coding variant prioritized by FunSeq (score >= 4) in either proband (P2 had none). Note: paper reports non-standard HGVS combining NM_144508.4 with g.-9092G>T, preserved verbatim.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:57082",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Only de novo non-coding variant prioritized by FunSeq (score >= 4) in either proband (P2 had none). Note: paper reports non-standard HGVS combining NM_144508.4 with g.-9092G>T, preserved verbatim. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer (CASC5/KNL1=NCBIGene:57082, MONDO:0018923, HP:0100543, MONDO:0005090, HP:0001636, NCBITaxon:9606). VariantValidator normalize-variant refused NM_144508.4:g.-9092G>T (non-standard transcript RefSeq with g. prefix; left verbatim). Claim-only (semantic_triple: null, DESIGN.md A7): single-proband multi-phenotype candidate non-coding variant observation. RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
   "semantic_triple": null,
   "source_tier": "primary",
   "source_quote": "In P1, we identified a predicted functional de novo SNV (NM_144508.4:g.-9092G>T, FunSeq score = 4) in the promoter region of cancer susceptibility candidate 5 (CASC5; MIM# 609173). We validated this variant by Sanger sequencing (Supp. Figure S2).",
@@ -22,6 +48,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +62,6 @@
   "variant": {
     "text": "NM_144508.4:g.-9092G>T",
     "reference_sequence": "NM_144508.4"
-  }
+  },
+  "organism_id": "NCBITaxon:9606"
 }

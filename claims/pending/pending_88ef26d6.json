@@ -11,8 +11,19 @@
   "source_year": 2015,
   "source_date": "2015-08-01",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "ToppGene prioritization against 6 OMIM/MGI tetralogy of Fallot training genes (note P2 denominator reported as 81 because ZFPM2 was in the training set). Strength capped at 2 (N=2 probands).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "ToppGene prioritization against 6 OMIM/MGI tetralogy of Fallot training genes (note P2 denominator reported as 81 because ZFPM2 was in the training set). Strength capped at 2 (N=2 probands). Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer (MONDO:0018923, HP:0001636, NCBITaxon:9606). Claim-only (semantic_triple: null, DESIGN.md A7): two-proband gene-set prioritization comparison without a single entity subject. RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
   "semantic_triple": null,
   "source_tier": "primary",
   "source_quote": "When we analyzed coding and non-coding target genes together, there was a significant enrichment of prioritized genes in P1 (21/76 target genes) as compared to P2 (5/81 target genes) (Fisher's exact test p-value = 4.17e-04, Table 2).",
@@ -22,10 +33,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "assay": "whole genome sequencing (WGS) and ToppGene candidate gene prioritization"
+  "assay": "whole genome sequencing (WGS) and ToppGene candidate gene prioritization",
+  "organism_id": "NCBITaxon:9606"
 }
