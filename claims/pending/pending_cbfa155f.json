@@ -8,7 +8,28 @@
   "source_date": "2021-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0034976",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0030968",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:421",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +41,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "cbfa155f",
@@ -33,5 +59,7 @@
   "cell_type": "iPSC-derived dopaminergic neuron",
   "genotype": "heterozygous 22q11.2 deletion",
   "assay": "semiquantitative LC-MS proteomics and KEGG pathway analysis",
-  "notes": "Control n = 3 vs 22DS n = 3. Among 22q11.2-encoded proteins detected (RANBP1, ARVCF, PI4KA, SEPT5, SLC25A1, TXNRD2, UFD1L), only ARVCF was among the 264 significantly downregulated proteins."
+  "notes": "Control n = 3 vs 22DS n = 3. Among 22q11.2-encoded proteins detected (RANBP1, ARVCF, PI4KA, SEPT5, SLC25A1, TXNRD2, UFD1L), only ARVCF was among the 264 significantly downregulated proteins. | Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (NCBIGene/MONDO/CHEBI/GO/CL/UBERON/PubChem) and OLS4/UniProtKB; RTX-KG2 TRAPI unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000700"
 }

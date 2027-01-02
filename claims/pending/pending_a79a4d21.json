@@ -8,7 +8,28 @@
   "source_date": "2021-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006412",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:131923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9451",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +41,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "a79a4d21",
@@ -33,5 +59,7 @@
   "cell_type": "iPSC-derived dopaminergic neuron",
   "genotype": "heterozygous 22q11.2 deletion",
   "assay": "puromycin SUnSET assay and immunoblotting",
-  "notes": "Control n = 6, 22DS n = 8 across two independent experiments. Isogenic PERK KO#4 and KO#10 showed no global protein synthesis change (p = 0.987, three independent experiments)."
+  "notes": "Control n = 6, 22DS n = 8 across two independent experiments. Isogenic PERK KO#4 and KO#10 showed no global protein synthesis change (p = 0.987, three independent experiments). | Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (NCBIGene/MONDO/CHEBI/GO/CL/UBERON/PubChem) and OLS4/UniProtKB; RTX-KG2 TRAPI unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:9606",
+  "cell_type_id": "CL:0000700"
 }
