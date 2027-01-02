@@ -7,11 +7,34 @@
   "source_year": 2008,
   "source_date": "2008-09-26",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21386",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000284",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0010402",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx3",
+    "subject_id": "NCBIGene:21386",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "double outlet right ventricle",
+    "object_id": "MP:0000284",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "bel_notation": null,
   "curation_history": [
@@ -19,6 +42,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,9 +57,12 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
-  "source_quote": "12/12 embryos scored at E12.5 and E13.5 displayed double outlet right ventricle (DORV) such that the ascending aorta was aligned with the right rather than left ventricle. Ventricular septation, normally complete by E13.5, was incomplete in Tbx3−/− hearts at E13.5 (6/6).",
+  "source_quote": "12/12 embryos scored at E12.5 and E13.5 displayed double outlet right ventricle (DORV) such that the ascending aorta was aligned with the right rather than left ventricle. Ventricular septation, normally complete by E13.5, was incomplete in Tbx3\u2212/\u2212 hearts at E13.5 (6/6).",
   "tissue": "heart, outflow tract, ventricular septum",
   "genotype": "Tbx3-/- (Tbx3tm1Pa/Tbx3tm1Pa)",
   "assay": "histological and morphological analysis",
-  "notes": "Figure 1, Table I; 5/12 embryos had a side-by-side dextraposed aorta and 7/12 had a ventrally positioned aorta resembling transposition of the great arteries."
+  "notes": "Figure 1, Table I; 5/12 embryos had a side-by-side dextraposed aorta and 7/12 had a ventrally positioned aorta resembling transposition of the great arteries. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, EBI OLS4 (MP/UBERON/CL/OBI), UniProtKB (NCBITaxon:10090), and MGI (MGI:2655214); RTX-KG2 check unavailable locally (missing literature.rtx_kg2 module).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000948",
+  "genotype_id": "MGI:2655214"
 }

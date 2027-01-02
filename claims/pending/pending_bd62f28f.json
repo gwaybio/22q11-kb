@@ -7,11 +7,29 @@
   "source_year": 2008,
   "source_date": "2008-09-26",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21386",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006126",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx3",
+    "subject_id": "NCBIGene:21386",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal cardiac outflow tract development",
+    "object_id": "MP:0006126",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "bel_notation": null,
   "curation_history": [
@@ -19,6 +37,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,9 +52,12 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
-  "source_quote": "Quantitative analysis at E10.5 demonstrated a significant reduction in OFT length in Tbx3−/− compared to Tbx3+/+ (p<0.05) and Tbx3+/− (p<0.01) embryos; in contrast, the mutant OFT was significantly broader than that of control littermates (Figure S3). These data reveal a failure of normal OFT elongation and morphogenesis in the absence of Tbx3.",
+  "source_quote": "Quantitative analysis at E10.5 demonstrated a significant reduction in OFT length in Tbx3\u2212/\u2212 compared to Tbx3+/+ (p<0.05) and Tbx3+/\u2212 (p<0.01) embryos; in contrast, the mutant OFT was significantly broader than that of control littermates (Figure S3). These data reveal a failure of normal OFT elongation and morphogenesis in the absence of Tbx3.",
   "tissue": "outflow tract",
   "genotype": "Tbx3-/- (Tbx3tm1Pa/Tbx3tm1Pa)",
   "assay": "quantitative morphometric analysis",
-  "notes": "Figure S3; Isl1 transcripts accumulated normally in the SHF of Tbx3-/- embryos, although fewer Isl1-positive cells were observed in the OFT of hypoplastic hearts (Figure 5E-H)."
+  "notes": "Figure S3; Isl1 transcripts accumulated normally in the SHF of Tbx3-/- embryos, although fewer Isl1-positive cells were observed in the OFT of hypoplastic hearts (Figure 5E-H). Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, EBI OLS4 (MP/UBERON/CL/OBI), UniProtKB (NCBITaxon:10090), and MGI (MGI:2655214); RTX-KG2 check unavailable locally (missing literature.rtx_kg2 module).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0004145",
+  "genotype_id": "MGI:2655214"
 }
