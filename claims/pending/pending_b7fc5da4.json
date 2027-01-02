@@ -14,8 +14,29 @@
   "source_tier": "primary",
   "source_quote": "A female fetus with the Potter sequence, caused by unilateral renal agenesis and contralateral multicystic renal dysplasia, was found to have a submicroscopic deletion in chromosome 22q11.",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Full text unavailable, extracted from abstract. Single case report (n=1 female fetus).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0001558",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000122",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000003",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Full text unavailable, extracted from abstract. Single case report (n=1 female fetus). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri batch_ground) and EBI OLS4 (HPO): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0001558 (Potter sequence), HP:0000122 (Unilateral renal agenesis; SRI normalizes to MONDO:0019636), HP:0000003 (Multicystic kidney dysplasia; SRI normalizes to MONDO:0015988), NCBITaxon:9606 (Homo sapiens), UBERON:0002113 (kidney). Claim-only (semantic_triple: null per DESIGN.md A7): prenatal presentation as Potter sequence (Disease-to-Disease; no valid edge_constraints.yaml predicate) secondary to two co-equal renal phenotypes (unilateral renal agenesis and contralateral multicystic renal dysplasia). RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,18 +47,23 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "kidney",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002113",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
