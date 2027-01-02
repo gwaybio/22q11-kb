@@ -1062,3 +1062,4 @@
 | Furukawa 2024 | 39189429 | 5 | 2027-01-02 | pending_1ddf7934, pending_f5aeadbf, pending_66e44081, pending_6fedc210, pending_7b509f84 |
 | Sahai 2024 | 39070380 | 0 | 2027-01-02 | out of scope (0 claims) |
 | Beebe 2025 | 39126435 | 5 | 2027-01-02 | 4b9e3019, 3a23883e, e0f41c85, a1666bb0, 36104459 |
+| Cabral 2024 | 39062217 | 8 | 2027-01-02 | 4c9b6c65, 9b3ab408, 8b867f8e, 15880a17, 09c89d70, 7ded106e, 38618f93, 8ef4bf67 |
