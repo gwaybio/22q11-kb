@@ -8,7 +8,28 @@
   "source_date": "2025-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:35476",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001513",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0011565",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +40,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +69,5 @@
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "source_quote": "Unexpectedly, the lifetime history of antipsychotic medication use was not a significant individual contributing factor to the degree of obesity or the presence of MetS.",
-  "notes": "In Table 3 multivariable models adjusting for age, sex, congenital heart defect, and smoking, lifetime antipsychotic medication use was not significantly associated with BMI (B = 0.25, P = 0.86), waist circumference (B = 0.02, P = 1.00), or metabolic syndrome (OR = 0.72, 95% CI 0.26-2.01, P = 0.53). Contrasts with Voll et al. 2017 (PMID:27537705) and aligns with Soubry et al. 2024 (PMID:38308768)."
+  "notes": "In Table 3 multivariable models adjusting for age, sex, congenital heart defect, and smoking, lifetime antipsychotic medication use was not significantly associated with BMI (B = 0.25, P = 0.86), waist circumference (B = 0.02, P = 1.00), or metabolic syndrome (OR = 0.72, 95% CI 0.26-2.01, P = 0.53). Contrasts with Voll et al. 2017 (PMID:27537705) and aligns with Soubry et al. 2024 (PMID:38308768). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO): MONDO:0018923 (22q11.2 deletion syndrome), CHEBI:35476 (antipsychotic agent), HP:0001513 (Obesity), MONDO:0011565 (metabolic syndrome X); context NCBITaxon:9606 (Homo sapiens); regression assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding for a generic drug class (antipsychotic medication) in multivariable models of obesity and metabolic syndrome within 22q11.2DS. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
