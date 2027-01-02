@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C16236",
   "resurrected_from": null,
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
@@ -9,7 +9,7 @@
   "source_year": 2025,
   "source_date": "2025-06-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
@@ -21,12 +21,7 @@
     },
     {
       "label": "Disease",
-      "identifier": "MONDO:0005108",
-      "edge_type": "HAS_OBJECT"
-    },
-    {
-      "label": "Phenotype",
-      "identifier": "HP:0030828",
+      "identifier": "MONDO:0005249",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -58,13 +53,18 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
-  "pending_id": "3bf2a062",
+  "pending_id": null,
   "claim_type": "clinical_outcome",
   "knowledge_level": "statistical_association",
   "assay": "Finnish Care Register retrospective matched cohort study (ICD-10 inpatient diagnoses)",
-  "claim_text": "In a Finnish nationwide matched register cohort, children with 22q11.2 deletion syndrome (n = 98) had a significantly higher cumulative incidence of inpatient-recorded viral wheezing illnesses than matched controls (n = 980): 23.4% vs. 9.1% (p < 0.0001).",
-  "source_quote": "Viral wheezing illnesses were recorded in 23.4% and 9.1% of the 22q11.2DS and control groups, respectively (p < 0.0001).",
-  "notes": "Minor discrepancy in source paper: Results text reports 23.4% vs. 9.1% (p < 0.0001), whereas Abstract and Table 1 report 23.2% vs. 9.1% (HR 2.63, 95% CI 1.73-4.00, p < 0.0001). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005108 (viral infectious disease), HP:0030828 (Wheezing); context NCBITaxon:9606 (Homo sapiens); register cohort assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7: measured clinical outcome for composite inpatient-recorded viral wheezing illnesses rather than general wheezing phenotype; RTX-KG2 check N/A)."
+  "claim_text": "In a Finnish nationwide matched register cohort, children with 22q11.2 deletion syndrome (n = 98) had a significantly higher cumulative incidence of pneumonia requiring inpatient treatment than matched controls (n = 980): 23.4% vs. 4.3% (p < 0.0001).",
+  "source_quote": "Patients with 22q11.2DS exhibited a higher occurrence of pneumonia requiring inpatient treatment (23.4%) and all other severe bacterial infections other than pneumonia or pyelonephritis (15.0%), compared to the control children (4.3 and 4.1%, respectively, p\u2009<\u20090.0001).",
+  "notes": "Table 1 reports HR 6.81 (95% CI 4.19-11.05, p < 0.0001) for pneumonia. First inpatient pneumonia diagnoses in 22q11.2DS were evenly distributed over the first 8 years of life. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005249 (pneumonia; HP:0002090 normalizes to MONDO:0005249); context NCBITaxon:9606 (Homo sapiens); register cohort assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7: measured clinical outcome / inpatient hospitalisation incidence, and no Disease->Disease predicate in edge_constraints.yaml; RTX-KG2 check N/A)."
 }

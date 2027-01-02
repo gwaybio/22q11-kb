@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C16232",
   "resurrected_from": null,
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
@@ -9,7 +9,7 @@
   "source_year": 2025,
   "source_date": "2025-06-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
@@ -21,7 +21,7 @@
     },
     {
       "label": "Disease",
-      "identifier": "MONDO:0005113",
+      "identifier": "MONDO:0005550",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -53,13 +53,18 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
-  "pending_id": "edbeca80",
+  "pending_id": null,
   "claim_type": "clinical_outcome",
   "knowledge_level": "statistical_association",
   "assay": "Finnish Care Register retrospective matched cohort study (ICD-10 inpatient diagnoses)",
-  "claim_text": "In a Finnish nationwide matched register cohort, children with 22q11.2 deletion syndrome (n = 98) had a significantly higher cumulative incidence of local bacterial infections documented during inpatient hospitalisations than matched controls (n = 980): 35.3% vs. 10.9% (p < 0.0001).",
-  "source_quote": "Local bacterial infections were documented in 35.3% of patients with 22q11.2DS during at least one of their hospital stays, while the control group's rate was 10.9% (p < 0.0001).",
-  "notes": "Table 1 reports HR 3.52 (95% CI 2.53-4.90, p < 0.0001). Authors note that local bacterial infections such as acute otitis media rarely necessitate inpatient treatment and likely represent secondary diagnoses during hospital stays. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005113 (bacterial infectious disease); context NCBITaxon:9606 (Homo sapiens); register cohort assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7: measured clinical outcome / inpatient hospitalisation incidence, and no Disease->Disease predicate in edge_constraints.yaml; RTX-KG2 check N/A)."
+  "claim_text": "In a Finnish nationwide matched register cohort, children with 22q11.2 deletion syndrome (n = 98) had a significantly higher cumulative incidence of at least one inpatient hospitalisation with any infectious diagnosis than matched controls (n = 980): 68.1% vs. 30.5% (p < 0.0001).",
+  "source_quote": "Children with 22q11.2DS were significantly more likely than the control group to have at least one inpatient treatment due to any infectious diagnosis. The cumulative incidences were 68.1% and 30.5%, respectively (p\u2009<\u20090.0001).",
+  "notes": "Table 1 reports HR 3.07 (95% CI 2.42-3.90, p < 0.0001). Cohort: children born 2005-2018 identified via ICD-10 D82.1 or Q87.06 (no genetic test confirmation in register; predominantly severe early-diagnosed phenotypes, median diagnosis age <1 year), matched 1:10 by sex and birth year to controls with benign murmur (ICD-10 R01.0); median follow-up 9 years for diagnoses. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005550 (infectious disease); context NCBITaxon:9606 (Homo sapiens); register cohort assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7: measured clinical outcome / inpatient hospitalisation incidence, and no Disease->Disease predicate in edge_constraints.yaml; RTX-KG2 check N/A)."
 }
