@@ -13,8 +13,34 @@
   "source_date": "2026-04-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "US retrospective claims-linked cohort (July 2020–January 2023; Prequel pcfDNA linked to Komodo Healthcare Map). Screen-positive cases were not diagnostically confirmed in claims data.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0014294",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0011929",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008684",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007404",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "US retrospective claims-linked cohort (July 2020–January 2023; Prequel pcfDNA linked to Komodo Healthcare Map). Screen-positive cases were not diagnostically confirmed in claims data. Grounder (2027-01-01): Grounded 5 microdeletion syndromes via SRI Name Resolver/Node Normalizer (MONDO:0018923, MONDO:0014294, MONDO:0011929, MONDO:0008684, MONDO:0007404) and organism NCBITaxon:9606. Claim-only (semantic_triple: null): screening prevalence/epidemiological observation.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +52,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
