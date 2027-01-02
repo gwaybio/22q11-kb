@@ -12,14 +12,35 @@
   "knowledge_level": "statistical_association",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:50949",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:5118",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "22q11DS Swiss cohort (Geneva, Eliez lab)"
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -36,6 +57,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "f70e17dd",
@@ -45,5 +71,5 @@
   "evidence_type": "ECO:0000180",
   "assay": "Wechsler Intelligence Scale (WISC-III/IV, WAIS-III/IV) and 3T T1-weighted structural MRI (FreeSurfer v6.0); linear mixed-effects correlation (MATLAB fitlme)",
   "source_quote": "We didn’t find any correlation between the dosage normalized per kg of body weight and duration of the treatment and outcome measures. No statistically significant correlations were found between any of the brain measures and the variables of interest.",
-  "notes": "Negative/null correlation findings within 38 SSRI-treated deletion carriers (mean dosage 26.1 +/- 10.6 mg fluoxetine equivalents, range 10-44 mg; mean duration 4.2 +/- 2.7 years; 36 with MRI)."
+  "notes": "Negative/null correlation findings within 38 SSRI-treated deletion carriers (mean dosage 26.1 +/- 10.6 mg fluoxetine equivalents, range 10-44 mg; mean duration 4.2 +/- 2.7 years; 36 with MRI). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (lookup-ids): MONDO:0018923 (22q11.2 deletion syndrome), CHEBI:50949 (serotonin uptake inhibitor / SSRIs), CHEBI:5118 (Fluoxetine), HP:0100543 (Cognitive impairment); context NCBITaxon:9606. Claim-only (semantic_triple: null, DESIGN.md A7): generic drug class (SSRIs) and null dose/duration/onset-age correlations with IQ and brain morphometry. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

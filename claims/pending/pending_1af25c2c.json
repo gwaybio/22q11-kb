@@ -12,14 +12,30 @@
   "knowledge_level": "statistical_association",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:50949",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "22q11DS Swiss cohort (Geneva, Eliez lab)"
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -29,13 +45,18 @@
   "genotype": "22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "1af25c2c",
@@ -45,5 +66,5 @@
   "evidence_type": "ECO:0000180",
   "assay": "3T T1-weighted structural MRI (Siemens Trio/Prisma); FreeSurfer v6.0 Desikan parcellation cortical thickness; linear mixed-effects model",
   "source_quote": "Differences in CT between deletion carriers treated and not treated with SSRIs were found in frontal and temporal regions, whereas CT differences between psychotic deletion carriers treated and not treated with SSRIs were found in frontal regions only (Fig. 3). Overall, volume and CT of individuals not treated with SSRIs tended to decrease over time, in contrast to those treated with SSRIs.",
-  "notes": "MRI subset: 36 SSRI-treated (84 scans) vs 27 unmedicated (79 scans), covaried for scanner type, FDR-corrected across 68 Desikan regions (Table 2)."
+  "notes": "MRI subset: 36 SSRI-treated (84 scans) vs 27 unmedicated (79 scans), covaried for scanner type, FDR-corrected across 68 Desikan regions (Table 2). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (lookup-ids): MONDO:0018923 (22q11.2 deletion syndrome), CHEBI:50949 (serotonin uptake inhibitor / SSRIs), HP:0002538 (Abnormal cerebral cortex morphology); context NCBITaxon:9606, OBI:0002985 (magnetic resonance imaging assay); tissue_id left null for composite 'frontal and temporal cortex'. Claim-only (semantic_triple: null, DESIGN.md A7): generic drug class (SSRIs) and measured cortical thickness trajectories. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

@@ -12,14 +12,35 @@
   "knowledge_level": "statistical_association",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:50949",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "22q11DS Swiss cohort (Geneva, Eliez lab)"
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -36,6 +57,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "950fc6ed",
@@ -45,5 +71,5 @@
   "evidence_type": "ECO:0000180",
   "assay": "Wechsler Intelligence Scale (WISC-III/IV, WAIS-III/IV); linear mixed-effects model",
   "source_quote": "Similarly, IQ measures tended to increase over time in deletion carriers with psychotic symptoms treated with SSRIs but not in the group of deletion carriers with psychotic symptoms not treated with SSRIs (FSIQ: 0.73 vs −0.72 points per year; VIQ: 1.03 vs −0.73 points per year; PIQ: 0.23 vs −0.68 points per year; Fig. 1, Table 3).",
-  "notes": "Psychotic subgroup comparison (23 SSRI-treated with 62 visits vs 30 non-SSRI with 78 visits; DSM-IV schizophrenia spectrum disorder or SIPS > 3). Both groups had comparable atypical antipsychotic exposure (mean chlorpromazine equivalents 135.2 vs 141.5 mg). Table 3 group effects: FSIQ p < 0.001, VIQ p < 0.001, PIQ p = 0.006 (note Table 3 caption contains a typo stating 'without psychotic symptoms' whereas column headers and text confirm psychotic non-SSRI controls)."
+  "notes": "Psychotic subgroup comparison (23 SSRI-treated with 62 visits vs 30 non-SSRI with 78 visits; DSM-IV schizophrenia spectrum disorder or SIPS > 3). Both groups had comparable atypical antipsychotic exposure (mean chlorpromazine equivalents 135.2 vs 141.5 mg). Table 3 group effects: FSIQ p < 0.001, VIQ p < 0.001, PIQ p = 0.006 (note Table 3 caption contains a typo stating 'without psychotic symptoms' whereas column headers and text confirm psychotic non-SSRI controls). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri batch-ground) and EBI OLS4 (lookup-ids): MONDO:0018923 (22q11.2 deletion syndrome), CHEBI:50949 (serotonin uptake inhibitor / SSRIs), HP:0000709 (Psychosis), HP:0100543 (Cognitive impairment); context NCBITaxon:9606. Claim-only (semantic_triple: null, DESIGN.md A7): generic drug class (SSRIs) and measured longitudinal IQ trajectories. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
