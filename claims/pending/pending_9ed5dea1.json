@@ -10,11 +10,44 @@
   "source_date": "2026-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:6912",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002071",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001337",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Metyrosine",
+    "subject_id": "CHEBI:6912",
+    "predicate": "HAS_ADVERSE_EVENT",
+    "object": "Abnormality of extrapyramidal motor function",
+    "object_id": "HP:0002071",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -22,10 +55,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +81,5 @@
   "claim_type": "drug_response",
   "claim_text": "Increasing metyrosine dosage to 1250-1500 mg/day during symptom flare-ups induced extrapyramidal symptoms (perioral tremors) in a young adult with 22q11.2 deletion syndrome (VCFS) and psychosis, which resolved upon returning to 1000 mg/day.",
   "source_quote": "However, increasing the dosage of metyrosine (1250 − 1500 mg) during any flare up in symptoms resulted in extrapyramidal symptoms (tremors around his mouth) which resolved with a return to the previous dosage (1000 mg).",
-  "notes": "Single-patient case report (n=1) showing reversible, dose-dependent extrapyramidal side effects of metyrosine."
+  "notes": "Single-patient case report (n=1) showing reversible, dose-dependent extrapyramidal side effects of metyrosine. Grounded 2027-01-02 via SRI Name Resolver and SRI Node Normalizer (taxon NCBITaxon:9606); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: CHEBI:6912 (Metyrosine), HP:0002071 (Abnormality of extrapyramidal motor function), HP:0001337 (Tremor), MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis), NCBITaxon:9606 (Homo sapiens)."
 }
