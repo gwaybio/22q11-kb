@@ -1290,3 +1290,4 @@
 | Ichinose 2020 | 33313431 | 4 | 2027-01-02 | fda54310, 2e1f63e9, 6ee630c1, 28449886 |
 | Adamson 2020 | 33283588 | 9 | 2027-01-02 | 95681fa5, 4dff28b6, 3d9c1ce3, 4b578721, a90ddfa6, 97b9aa1a, d470ad9a, c8eab8c5, 34ea1fab |
 | Heller 2020 | 33268158 | 8 | 2027-01-02 | 5b76c2be, 62dbae4e, d0b01e66, 6bd4a90e, 82e06ad3, 3094553f, ee03fe5c, cbc75255 |
+| Dayal 2021 | 33191722 | 0 | 2027-01-02 | out of scope (0 claims) |
