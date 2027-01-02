@@ -10,20 +10,26 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -35,6 +41,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "9065ac36",
@@ -43,5 +54,5 @@
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "source_quote": "Furthermore, calculations resulted in values of the 22q11 LCR22 A−D genes between 0.40 and 0.62 (mean 0.51 ± 0.056) corresponding to a copy number value of one (Table 1) and reference gene values between 0.83 and 1.24 (mean 1.00 ± 0.076) corresponding to the copy number value of two. All control samples displayed values between 0.81 and 1.17 (mean 1.00 ± 0.070) corresponding to a copy number value of two.",
-  "notes": "Relative copy number separation between hemizygous deleted 22q11.2 LCR22 A-D loci (7 probes) and diploid reference loci (14 control probes across non-22q11.2 chromosomes) in 9 patients and controls from neonatal DBSS DNA."
+  "notes": "Relative copy number separation between hemizygous deleted 22q11.2 LCR22 A-D loci (7 probes) and diploid reference loci (14 control probes across non-22q11.2 chromosomes) in 9 patients and controls from neonatal DBSS DNA. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check N/A (claim-only). Claim-only (semantic_triple: null per DESIGN.md A7): quantitative MLPA relative copy-number ratio measurement. Entities: MONDO:0018923 (22q11.2 deletion syndrome); context: NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); assay_id left null (MLPA has no OBI term)."
 }
