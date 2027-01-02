@@ -9,23 +9,47 @@
   "source_date": "2011-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "partial_cohort_overlap_with_PMID:19246329"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Impaired executive functioning",
+    "object_id": "HP:0033051",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "genotype": "22q11.2 deletion (FISH-confirmed)",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "03e1d7ff",
@@ -34,5 +58,5 @@
   "evidence_strength": 3,
   "assay": "modified child Attention Networks Task (ANT)",
   "source_quote": "Children with 22q11.2DS showed a relative, age-dependent executive index impairment but not orienting or alerting network index impairments.",
-  "notes": "Independent-samples two-tailed t-tests (equal variances not assumed, Table 2) on error-adjusted median RT indices: Executive 158.6 (SD 236.5) vs 80.0 (137.6) ms, t(84.4)=-2.053, p=0.043; Alerting 15.5 (124.8) vs -9.9 (66.9) ms, t(81.8)=-1.287, p=0.202; Orienting 135.6 (117.0) vs 124.8 (110.0) ms, t(96.4)=-0.473, p=0.637. Replicates Sobin et al. 2004 (PMID:15456687) and Bish et al. 2005 (PMID:15647065). 27 of 53 22q11.2DS and 13 of 46 TD participants also participated in Takarae et al. 2009 (PMID:19246329), though distinct ANT outcome variables are analyzed here."
+  "notes": "Independent-samples two-tailed t-tests (equal variances not assumed, Table 2) on error-adjusted median RT indices: Executive 158.6 (SD 236.5) vs 80.0 (137.6) ms, t(84.4)=-2.053, p=0.043; Alerting 15.5 (124.8) vs -9.9 (66.9) ms, t(81.8)=-1.287, p=0.202; Orienting 135.6 (117.0) vs 124.8 (110.0) ms, t(96.4)=-0.473, p=0.637. Replicates Sobin et al. 2004 (PMID:15456687) and Bish et al. 2005 (PMID:15647065). 27 of 53 22q11.2DS and 13 of 46 TD participants also participated in Takarae et al. 2009 (PMID:19246329), though distinct ANT outcome variables are analyzed here. Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606) + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0033051 (Impaired executive functioning), NCBITaxon:9606 (Homo sapiens); assay_id left null (no exact OBI term for child ANT)."
 }

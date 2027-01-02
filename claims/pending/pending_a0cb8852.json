@@ -9,7 +9,23 @@
   "source_date": "2011-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -20,12 +36,18 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "genotype": "22q11.2 deletion (FISH-confirmed)",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "a0cb8852",
@@ -34,5 +56,5 @@
   "evidence_strength": 3,
   "assay": "modified child Attention Networks Task (ANT)",
   "source_quote": "It shows an interaction between age and flanker effects within the 22q11.2DS group. The effect of the 22q11.2DS itself is large, a 14.3% cost.",
-  "notes": "Forward stepwise mixed linear model on LnAdjRT across 12 cue x flanker conditions (N=53 22q11.2DS, N=46 TD; Table 4; p values Bonferroni-adjusted for 23 comparisons). Handedness did not survive stepwise selection; gender x flanker showed a 7.5% cost to males on incongruent flankers across the combined sample (p=0.011)."
+  "notes": "Forward stepwise mixed linear model on LnAdjRT across 12 cue x flanker conditions (N=53 22q11.2DS, N=46 TD; Table 4; p values Bonferroni-adjusted for 23 comparisons). Handedness did not survive stepwise selection; gender x flanker showed a 7.5% cost to males on incongruent flankers across the combined sample (p=0.011). Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606) + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Claim-only (semantic_triple: null per DESIGN.md A7): quantitative mixed-model effect size on measured ANT error-adjusted reaction time. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0033051 (Impaired executive functioning), HP:0100543 (Cognitive impairment), NCBITaxon:9606 (Homo sapiens); assay_id left null."
 }
