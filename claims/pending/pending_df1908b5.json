@@ -10,29 +10,52 @@
   "source_date": "2002-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "COMT",
+    "subject_id": "NCBIGene:1312",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "schizophrenia",
+    "object_id": "MONDO:0005090",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +66,5 @@
   "evidence_strength": 3,
   "source_quote": "Since the G allele in the three SNPs was found to be associated with schizophrenia, we specifically tested the association of G-G or G-G-G haplotypes in the four combinations ( table 2 ). The G-G-G haplotype gave the most significant association with schizophrenia ( P =9.5×10 -8 ; OR =1.46 ; 95% CI 1.36–1.57).",
   "assay": "Pyrosequencing SNP genotyping and expectation-maximization haplotype analysis",
-  "notes": "Haplotype frequencies estimated via expectation-maximization algorithm and tested across sex-matched Ashkenazi Jewish cases and controls (Table 2; male P = 0.00023, female P = 0.000047, combined P = 9.5x10^-8)."
+  "notes": "Haplotype frequencies estimated via expectation-maximization algorithm and tested across sex-matched Ashkenazi Jewish cases and controls (Table 2; male P = 0.00023, female P = 0.000047, combined P = 9.5x10^-8). Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606) + SRI Node Normalizer (khepri.core.batch_ground): NCBIGene:1312 (COMT), MONDO:0005090 (schizophrenia), NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood); composite assay_id left null. RTX-KG2 check unavailable (literature.rtx_kg2 absent; TRAPI v1.4 returned HTTP 404)."
 }
