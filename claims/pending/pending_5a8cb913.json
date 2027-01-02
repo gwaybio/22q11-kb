@@ -8,7 +8,23 @@
   "source_date": "2014-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012758",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -23,10 +39,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -46,5 +67,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "The MANCOVA adding WRAT4 scores as a covariate did not change the significant findings.",
   "assay": "Penn Computerized Neurocognitive Battery (CNB) and WRAT4 Reading subtest",
-  "notes": "WRAT4 Reading subtest was administered prior to CNB as a performance-based estimate of IQ; covarying for standardized WRAT4 scores did not alter significant group or group x domain effects."
+  "notes": "WRAT4 Reading subtest was administered prior to CNB as a performance-based estimate of IQ; covarying for standardized WRAT4 scores did not alter significant group or group x domain effects. Grounding: SRI Name Resolver + Node Normalizer (2027-01-01); RTX-KG2 TRAPI endpoint unavailable."
 }

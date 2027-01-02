@@ -8,14 +8,37 @@
   "source_date": "2014-11-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012758",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "CHOP/UPenn 22q and You Center Philadelphia cohort (n=137, ages 8-21); 21 participants previously reported in Goldenberg et al. 2012 (PMID:22170773); overlaps with subsequent UPenn/CHOP 22q11DS cohort studies",
     "Comparison groups (DD n=439, TD n=443) drawn from Philadelphia Neurodevelopmental Cohort (PNC)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Cognitive impairment",
+    "object_id": "HP:0100543",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -23,10 +46,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -46,5 +74,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "These diagnosis effects and interactions were significant after controlling for the significant effects of the covariates (parental education and age), and showed that 22q11DS is associated with greater impairment in accuracy compared to DD, and the domain profile differed between the groups (Figure 1).",
   "assay": "Penn Computerized Neurocognitive Battery (CNB, 14 tests across 5 domains)",
-  "notes": "Cross-sectional MANCOVA (diagnosis x sex x domain) with parental education and age as covariates; significant diagnosis main effects and diagnosis x domain interactions for all 3-group and 2-group contrasts involving 22q11DS (Table 2). Individuals with estimated IQ < 70 were excluded."
+  "notes": "Cross-sectional MANCOVA (diagnosis x sex x domain) with parental education and age as covariates; significant diagnosis main effects and diagnosis x domain interactions for all 3-group and 2-group contrasts involving 22q11DS (Table 2). Individuals with estimated IQ < 70 were excluded. Grounding: SRI Name Resolver + Node Normalizer (2027-01-01); RTX-KG2 TRAPI endpoint unavailable."
 }
