@@ -11,7 +11,23 @@
   "source_date": "2010-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002025",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000708",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,14 +38,20 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "b944d924",
   "claim_text": "Among 20 non-psychotic adolescents with 22q11.2 deletion syndrome assessed by KSADS-PL and clinical interview, 90% (18/20) have experienced at least one mental disorder during their lifetime, with comorbid psychiatric diagnoses being common and only 10% (2/20) having no current or past mental disorder.",
   "source_quote": "Participants presented with high rates of mental disorders (Table 2). While co-morbid diagnoses were common, 5 (20%) had experienced just one mental disorder during their lifetime, and 2 (10%) had no current or past mental disorder.",
   "knowledge_level": "observation",
   "assay": "Schedule for Affective Disorders and Schizophrenia for School Aged Children, Present and Lifetime (KSADS-PL)",
-  "notes": "Single small uncontrolled cross-sectional cohort (N = 20 FISH-confirmed 22q11.2DS). Paper typo in quote: text states '5 (20%)' for one lifetime mental disorder (5/20 = 25%). Table 2 reports 18/20 (90%) with any lifetime mental disorder and 15/20 (75%) with a current mental disorder."
+  "notes": "Single small uncontrolled cross-sectional cohort (N = 20 FISH-confirmed 22q11.2DS). Paper typo in quote: text states '5 (20%)' for one lifetime mental disorder (5/20 = 25%). Table 2 reports 18/20 (90%) with any lifetime mental disorder and 15/20 (75%) with a current mental disorder. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0002025 (psychiatric disorder), HP:0000708 (Atypical behavior), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): aggregate lifetime psychiatric comorbidity prevalence across multiple DSM mental disorders (Disease-to-Disease has no valid edge_constraints.yaml predicate). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
