@@ -8,7 +8,23 @@
   "source_date": "2022-11-12",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001300",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012443",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
@@ -21,16 +37,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000955",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -45,5 +66,5 @@
   "tissue": "brain",
   "assay": "3-Tesla T1-weighted structural MRI voxel-based morphometry, MDS-UPDRS-III, and MoCA",
   "source_quote": "No significant correlations were found between MDS-UPDRS-III score and GMV reductions in Park+ patients or between MoCA score and GMV changes in either patient group.",
-  "notes": "Multiple regression restricted to voxels within the significant GMV alteration mask. Authors note that the small Park+ sample size (n = 15; mean MDS-UPDRS-III 9.9 +/- 8.6) may limit statistical power to detect correlations."
+  "notes": "Multiple regression restricted to voxels within the significant GMV alteration mask. Authors note that the small Park+ sample size (n = 15; mean MDS-UPDRS-III 9.9 +/- 8.6) may limit statistical power to detect correlations. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and OLS4 (MONDO:0018923, HP:0001300, HP:0012443, UBERON:0000955, NCBITaxon:9606; assay_id left null for composite imaging+clinical-scale assay); claim-only (null statistical correlation finding); RTX-KG2 TRAPI unavailable (HTTP 404)."
 }
