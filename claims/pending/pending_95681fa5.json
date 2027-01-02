@@ -8,7 +8,26 @@
   "source_date": "2020-12-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "name": "22q11.2 deletion syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008542",
+      "name": "tetralogy of fallot",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031834",
+      "name": "Aortopulmonary collateral arteries",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +38,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +67,5 @@
   "knowledge_level": "observation",
   "claim_text": "Among infants (<1 year of age) undergoing first cardiac surgery for tetralogy of Fallot with major aortopulmonary collateral arteries (TOF/MAPCAs), 41% (n=110) had a chromosome 22q11 deletion.",
   "source_quote": "Patients with a chromosome 22q11 deletion (n=110, 41%) were more likely to have a right arch, anomalous SCA, and MAPCAs from an SCA, and less likely to have coronary MAPCAs.",
-  "notes": "Single-center retrospective cohort at Stanford University (2001-2019; 276 total infants with TOF/MAPCAs, 271 with known chromosome 22q11 deletion status: 110/271 [41%] positive, 161/271 [59%] negative; Table 2 and Table 3)."
+  "notes": "Single-center retrospective cohort at Stanford University (2001-2019; 276 total infants with TOF/MAPCAs, 271 with known chromosome 22q11 deletion status: 110/271 [41%] positive, 161/271 [59%] negative; Table 2 and Table 3). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer + OLS4 (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a cohort prevalence/ascertainment observation (41% of TOF/MAPCAs infants had 22q11 deletion). Entities: MONDO:0018923, MONDO:0008542, HP:0031834; Context: NCBITaxon:9606 (assay preoperative angiography left ungrounded, no exact OBI term)."
 }
