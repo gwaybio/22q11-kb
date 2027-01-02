@@ -10,7 +10,38 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0011518",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000708",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000478",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000366",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +50,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "96223afe",
   "claim_text": "22q11.2 deletion syndrome and Wiedemann-Steiner syndrome share overlapping clinical manifestations—including neuropsychiatric disorders and dysmorphic features involving the eyes and nose region—supporting inclusion of both conditions in each other's differential diagnoses.",
   "claim_type": "phenotype_association",
@@ -30,5 +67,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Overlapping features between 22q11.2 deletion syndrome and Wiedemann–Steiner syndrome comprised neuropsychiatric disorders and dysmorphic characteristics involving the eyes and nose region; velopharyngeal insufficiency was seen in two patients and is an unreported finding in WDSTS. Therefore, we suggest that both conditions should be included in each other’s differential diagnoses.",
-  "notes": "Supported by reverse phenotyping of 3 KMT2A-positive patients from a 22q11.2DS-suspected cohort and feature-frequency comparison against published WDSTS (n=104) and 22q11.2DS (n<=906) cohorts (Table 2)."
+  "notes": "Supported by reverse phenotyping of 3 KMT2A-positive patients from a 22q11.2DS-suspected cohort and feature-frequency comparison against published WDSTS (n=104) and 22q11.2DS (n<=906) cohorts (Table 2). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 (HPO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-phenotype clinical differential-diagnosis overlap observation between two syndromes. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0011518 (Wiedemann-Steiner syndrome), HP:0000708 (Atypical behavior), HP:0001999 (Abnormal facial shape), HP:0000478 (Abnormality of the eye), HP:0000366 (Abnormality of the nose); context: NCBITaxon:9606 (Homo sapiens)."
 }

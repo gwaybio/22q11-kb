@@ -8,9 +8,37 @@
   "source_date": "2024-02-06",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Wiedemann-Steiner syndrome",
+    "subject_id": "MONDO:0011518",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Velopharyngeal insufficiency",
+    "object_id": "HP:0000220",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0011518",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000220",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4297",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +47,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "af2d5c8c",
   "claim_text": "Velopharyngeal insufficiency, a common palatal abnormality of 22q11.2 deletion syndrome, is a previously unreported clinical manifestation of Wiedemann-Steiner syndrome observed in two of three KMT2A-positive patients suspected of 22q11.2 deletion syndrome.",
   "claim_type": "phenotype_association",
@@ -30,5 +64,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Hypernasal speech and submucous or overt cleft palate, common features of 22q11.2DS, have been previously described in WDSTS, and Caucasian individuals were significantly more likely to have bifid uvula [12,27,28], but velopharyngeal insufficiency as seen in patients 1 and 3 is an unreported finding in WDSTS.",
-  "notes": "Observed in Patient 1 (confirmed by upper-airway fibroscopy showing asymmetric soft palate closure) and Patient 3."
+  "notes": "Observed in Patient 1 (confirmed by upper-airway fibroscopy showing asymmetric soft palate closure) and Patient 3. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 (HPO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0011518 (Wiedemann-Steiner syndrome) HAS_PHENOTYPE HP:0000220 (Velopharyngeal insufficiency); related: NCBIGene:4297 (KMT2A), MONDO:0018923 (22q11.2 deletion syndrome); context: NCBITaxon:9606 (Homo sapiens)."
 }

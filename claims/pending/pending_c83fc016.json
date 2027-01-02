@@ -8,9 +8,37 @@
   "source_date": "2024-02-06",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "KMT2A c.173dup (p.Ala59Glyfs*88)",
+    "subject_id": "NC_000011.10:g.118436685dup",
+    "predicate": "CAUSES",
+    "object": "Wiedemann-Steiner syndrome",
+    "object_id": "MONDO:0011518",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Mutation",
+      "identifier": "NC_000011.10:g.118436685dup",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0011518",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4297",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,10 +47,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "c83fc016",
   "claim_text": "The heterozygous pathogenic KMT2A frameshift variant c.173dup (p.Ala59Glyfs*88) causes Wiedemann-Steiner syndrome features in an individual who met clinical screening criteria for 22q11.2 deletion syndrome but tested negative for the 22q11.2 deletion.",
   "claim_type": "genetic_association",
@@ -30,10 +64,17 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "assay": "whole-exome sequencing",
+  "assay_id": "OBI:0002118",
   "variant": {
     "text": "c.173dup",
-    "reference_sequence": "NM_001197104.2"
+    "reference_sequence": "NM_001197104.2",
+    "genomic_hgvs": "NC_000011.10:g.118436685dup",
+    "mane_c_hgvs": "NM_001197104.2:c.173dup",
+    "mane_p_hgvs": "NP_001184033.1:p.(Ala59GlyfsTer88)",
+    "tool": "VariantValidator",
+    "tool_version": "4.0.1.dev7+gbdab9c72f",
+    "normalized_date": "2027-01-02"
   },
   "source_quote": "Three patients (6.7%) presented with heterozygous pathogenic variants in the KMT2A gene, including a novel variant (c.6158+1del) and two that had been previously reported (c.173dup and c.3241C>T); reverse phenotyping concluded that all three patients presented features of Wiedemann–Steiner syndrome, such as neurodevelopmental disorders and dysmorphic facial features (n = 3), hyperactivity and anxiety (n = 2), thick eyebrows and lower-limb hypertrichosis (n = 2), congenital heart disease (n = 1), short stature (n = 1), and velopharyngeal insufficiency (n = 2).",
-  "notes": "Patient 2 (Table 1: NM_001197104.2(KMT2A):c.173dup;p.(Ala59Glyfs*88), ACMG PVS1+PM2+PP5). Fulfilled 22q11.2DS clinical criteria G, H, and L (schizophrenia, learning disability/mild ID, double ASD/VSD with PFO) and tested negative by karyotype, MLPA, and low-pass WGS."
+  "notes": "Patient 2 (Table 1: NM_001197104.2(KMT2A):c.173dup;p.(Ala59Glyfs*88), ACMG PVS1+PM2+PP5). Fulfilled 22q11.2DS clinical criteria G, H, and L (schizophrenia, learning disability/mild ID, double ASD/VSD with PFO) and tested negative by karyotype, MLPA, and low-pass WGS. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606), EBI OLS4 (OBI), and VariantValidator 4.0.1.dev7+gbdab9c72f; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: NC_000011.10:g.118436685dup (Mutation) CAUSES MONDO:0011518 (Wiedemann-Steiner syndrome); related: NCBIGene:4297 (KMT2A), MONDO:0018923 (22q11.2 deletion syndrome); context: NCBITaxon:9606 (Homo sapiens), OBI:0002118 (exome sequencing assay)."
 }
