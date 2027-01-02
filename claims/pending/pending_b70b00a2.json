@@ -8,7 +8,28 @@
   "source_date": "2023-07-13",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12928",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12929",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000260",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0001974",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +41,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "b70b00a2",
@@ -33,5 +59,7 @@
   "tissue": "embryo (head, heart, dorsal aorta, intersomitic vessels)",
   "genotype": "Mesp1Cre/+;Crk f/f;Crkl f/f (4-allele cKO) and 3-allele cKO vs 2-allele cKO and control",
   "assay": "whole mount immunofluorescence staining (anti-PECAM1, anti-GFP)",
-  "notes": "Extracted from bioRxiv preprint (PMC10369973). Minimal N=3 per genotype and stage."
+  "notes": "Extracted from bioRxiv preprint (PMC10369973). Minimal N=3 per genotype and stage. Grounded 2027-01-02 via SRI Name Resolver (NCBITaxon:10090), SRI Node Normalizer, and EBI OLS4 (MP/GO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a combined double-knockout (Crk and Crkl) phenotype not attributable to a single gene subject. Entities: NCBIGene:12928 (Crk), NCBIGene:12929 (Crkl), MP:0000260 (abnormal angiogenesis), GO:0001974 (blood vessel remodeling), NCBITaxon:10090, UBERON:0000922.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000922"
 }

@@ -8,7 +8,33 @@
   "source_date": "2023-07-13",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12928",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12929",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:14008",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0001525",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0045446",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +46,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "8c0377ac",
@@ -34,5 +65,9 @@
   "tissue": "rostral embryo mesoderm",
   "genotype": "Mesp1Cre/+;Crk f/f;Crkl f/f (4-allele cKO) vs Mesp1Cre/+;Crk f/+;Crkl f/+ (2-allele control)",
   "assay": "single-cell RNA sequencing (10x Chromium, RISC subclustering)",
-  "notes": "Extracted from bioRxiv preprint (PMC10369973). Two-proportion Z-test p = 6.67E-09 for C2 and p = 4.05E-04 for C3/C4/C8 (Fig. 6E legend; text has minor typo referring to Fig. 5D-E)."
+  "notes": "Extracted from bioRxiv preprint (PMC10369973). Two-proportion Z-test p = 6.67E-09 for C2 and p = 4.05E-04 for C3/C4/C8 (Fig. 6E legend; text has minor typo referring to Fig. 5D-E). Grounded 2027-01-02 via SRI Name Resolver (NCBITaxon:10090), SRI Node Normalizer, and EBI OLS4 (GO/CL/UBERON/OBI); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a combined double-knockout (Crk and Crkl) EC subcluster proportion observation. Entities: NCBIGene:12928 (Crk), NCBIGene:12929 (Crkl), NCBIGene:14008 (Etv2), GO:0001525 (angiogenesis), GO:0045446 (endothelial cell differentiation), NCBITaxon:10090, CL:0000115, UBERON:0000926, OBI:0003376.",
+  "organism_id": "NCBITaxon:10090",
+  "cell_type_id": "CL:0000115",
+  "tissue_id": "UBERON:0000926",
+  "assay_id": "OBI:0003376"
 }
