@@ -7,11 +7,34 @@
   "source_year": 1997,
   "source_date": "1997-06-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000750",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Delayed speech and language development",
+    "object_id": "HP:0000750",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -19,6 +42,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
@@ -31,5 +59,6 @@
   "knowledge_level": "observation",
   "source_quote": "The children with normal and borderline IQ (IQ >70) spoke their first words around 18 months (mean age) and first sentences around 36 months (mean age). The mentally retarded children spoke their first words at 32 months (mean age) and their first sentences at 60 months (mean age, 5 years).",
   "assay": "Parental interview and medical/child welfare record review",
-  "notes": "Developmental history obtained in n=24 of 37 VCFS children; authors note language milestones could not be statistically tested owing to missing data."
+  "notes": "Developmental history obtained in n=24 of 37 VCFS children; authors note language milestones could not be statistically tested owing to missing data. Grounded 2027-01-01 via SRI Name Resolver and SRI Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000750 (Delayed speech and language development), HP:0001249 (Intellectual disability), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }
