@@ -8,7 +8,23 @@
   "source_date": "2022-04-05",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025839",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +54,8 @@
   "tissue": "peripheral blood",
   "cell_type": "recent thymic emigrant T cell",
   "assay": "eight-color flow cytometric analysis of peripheral whole blood",
-  "notes": "RTEs defined by flow cytometry as CD45RA+CD62L+CD31+ T cells; compared with age-matched normal values in n = 8 patients. Strength 2 due to small cohort size."
+  "notes": "RTEs defined by flow cytometry as CD45RA+CD62L+CD31+ T cells; compared with age-matched normal values in n = 8 patients. Strength 2 due to small cohort size. Claim-only (semantic_triple: null): cohort immunological observation in DiGeorge phenocopy patients lacking 22q11.2 deletion; cell_type_id left unset (no exact CL term for recent thymic emigrant T cell). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HP/UBERON/CL/OBI/NCBITaxon).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0000916"
 }
