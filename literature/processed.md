@@ -1240,3 +1240,4 @@
 | Cornblath 2022 | 34686764 | 9 | 2027-01-02 | a7247e1a, df22447d, 12636a6e, c05bbb6d, 161b2f10, 058c0af9, b4e19cd3, 6cad2ba7, a185c597 |
 | Nicotera 2021 | 34679357 | 4 | 2027-01-02 | c4216e19, c0fe2647, 84c58849, 856d77b7 |
 | Chandramohan 2021 | 34597781 | 6 | 2027-01-02 | pending_1685cd99, pending_18274b40, pending_2dab7126, pending_f6042a7d, pending_1e5d9b91, pending_b6d220b6 |
+| Favicchia 2021 | 34552467 | 10 | 2027-01-02 | 77727a23, f2c6f4d9, c9ece225, f70dd2ec, f1a9bea2, dcbde997, 4ea1e373, 9e659ba9, 47b3b2d9, 0255e740 |
