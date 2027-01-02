@@ -13,29 +13,50 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "brain",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000955",
   "genotype": "chromosome 22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
   "assay": "resting-state functional magnetic resonance imaging",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "3ba5b8aa",
@@ -43,5 +64,5 @@
   "claim_type": "phenotype_association",
   "knowledge_level": "statistical_association",
   "source_quote": "In contrast, both deletion groups exhibited overall higher IdRate throughout development. PPS(−) individuals demonstrated an initial high start, a large decrease with a nadir around age 20, and a subsequent increase, while PPS(+) individuals expressed a similar but more flattened shape.",
-  "notes": "Longitudinal rs-fMRI cohort: 62 22q11.2DS carriers (160 scans; stratified into 40 PPS(+) [101 scans] and 17 PPS(-) [47 scans] by SIPS positive score >=3 at >=1 visit; 5 excluded) and 63 healthy controls (147 scans), ages 7.4-34.0 years, 2-5 visits. Age-adjusted pairwise LME contrasts (Table 3): Control vs PPS(-) = -0.2864 (p < .0001), Control vs PPS(+) = -0.2251 (p < .0001), PPS(-) vs PPS(+) = 0.0614 (p = .2673). Significant Group[PPS(-)] x Age (p = .0035) and Group[PPS(-)] x Age^2 (p = .0043) interactions (Table 2). Note: Methods text lists 28 females in 22q11DS whereas Table 1 lists 31/31 F/M."
+  "notes": "Longitudinal rs-fMRI cohort: 62 22q11.2DS carriers (160 scans; stratified into 40 PPS(+) [101 scans] and 17 PPS(-) [47 scans] by SIPS positive score >=3 at >=1 visit; 5 excluded) and 63 healthy controls (147 scans), ages 7.4-34.0 years, 2-5 visits. Age-adjusted pairwise LME contrasts (Table 3): Control vs PPS(-) = -0.2864 (p < .0001), Control vs PPS(+) = -0.2251 (p < .0001), PPS(-) vs PPS(+) = 0.0614 (p = .2673). Significant Group[PPS(-)] x Age (p = .0035) and Group[PPS(-)] x Age^2 (p = .0043) interactions (Table 2). Note: Methods text lists 28 females in 22q11DS whereas Table 1 lists 31/31 F/M. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (khepri lookup-ids): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis), HP:0012638 (Abnormal nervous system physiology), NCBITaxon:9606 (Homo sapiens), UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): quantitative longitudinal rs-fMRI functional connectome IdRate trajectory comparison across subgroups with no exact HPO term. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

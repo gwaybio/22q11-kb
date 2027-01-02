@@ -13,29 +13,50 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "brain",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000955",
   "genotype": "chromosome 22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
   "assay": "resting-state functional magnetic resonance imaging",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "e6d7b784",
@@ -43,5 +64,5 @@
   "claim_type": "phenotype_association",
   "knowledge_level": "statistical_association",
   "source_quote": "Bootstrap analysis confirmed robust group separation across most developmental windows (Figure 2C, D), indicating stable and reproducible differences in connectome maturation. Partial overlap was observed only at age 16.5 [HC vs. PPS(+)] and in the final 2 windows [26.5 and 27.5 years; PPS(−) vs. PPS(+)] (see the Supplement).",
-  "notes": "Bootstrap resampling (n=1,000) of participant pairs within 5-year moving age windows with Procrustes alignment, 95% confidence ellipsoids, and Mahalanobis distance quantification across the 3-dimensional joint FC-ICC PCA maturation space."
+  "notes": "Bootstrap resampling (n=1,000) of participant pairs within 5-year moving age windows with Procrustes alignment, 95% confidence ellipsoids, and Mahalanobis distance quantification across the 3-dimensional joint FC-ICC PCA maturation space. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (khepri lookup-ids): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis), HP:0012638 (Abnormal nervous system physiology), NCBITaxon:9606 (Homo sapiens), UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): multivariate bootstrap separation across 3D rs-fMRI PCA developmental trajectories with no exact HPO term. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
