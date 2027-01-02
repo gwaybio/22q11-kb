@@ -21,14 +21,68 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "haloperidol",
+    "subject_id": "CHEBI:5613",
+    "predicate": "HAS_ADVERSE_EVENT",
+    "object": "Dystonia",
+    "object_id": "HP:0001332",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:5613",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001332",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000473",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002530",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002451",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001260",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012531",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "notes": "Single-patient case report (n = 1, 18-year-old male with 22q11.2 deletion confirmed at age 3 using FISH probe D22S75, ONCOR). Aloperidin is the trade name for haloperidol (confirmed later in the case report). Treated in the emergency outpatient clinic with 1 ampoule intramuscular biperiden."
+  "organism_id": "NCBITaxon:9606",
+  "notes": "Single-patient case report (n = 1, 18-year-old male with 22q11.2 deletion confirmed at age 3 using FISH probe D22S75, ONCOR). Aloperidin is the trade name for haloperidol (confirmed later in the case report). Treated in the emergency outpatient clinic with 1 ampoule intramuscular biperiden. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer + EBI OLS4 (khepri.core.batch_ground; NCBITaxon:9606): CHEBI:5613 (Haloperidol), HP:0001332 (Dystonia), MONDO:0018923 (22q11.2 deletion syndrome), HP:0000473 (Torticollis / cervical dystonia), HP:0002530 (Axial dystonia / trunk dystonia), HP:0002451 (Limb dystonia), HP:0001260 (Dysarthria), HP:0012531 (Pain). RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }
