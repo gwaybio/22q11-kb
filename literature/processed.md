@@ -868,3 +868,4 @@
 | Andreou 2007 | 17846996 | 0 | 2027-01-01 | out of scope (0 claims) |
 | Takeuchi 2011 | 21304516 | 16 | 2027-01-01 | ebaf09b2,e79bb93e,c944a336,c32bc4a9,c6cc53d3,8cd407e7,80df6ee5,6889ba90,841a08af,f5836d06,4d8526e4,5ea3b400,0a5a0a13,89575e5c,56aa8ca8,3db8c711 |
 | Fan 2003 | 12499378 | 0 | 2027-01-01 | out of scope (0 claims) |
+| Shnyreva 2004 | 15304658 | 0 | 2027-01-01 | out of scope (0 claims) |
