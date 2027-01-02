@@ -11,7 +11,18 @@
   "source_date": "2023-05-04",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,15 +33,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "resting-state functional magnetic resonance imaging (3T fMRI) with longitudinal partial least squares correlation (PLS-C)",
+  "assay_id": "OBI:0002985",
   "pending_id": "1e871a7b",
   "claim_text": "Individuals with 22q11.2 deletion syndrome exhibit an accelerated developmental increase in superficial amygdala (SFA) resting-state functional connectivity with the caudate, putamen, thalamus, and occipital cortex.",
   "source_quote": "The multivariate brain pattern within this component revealed clusters with accelerated hyperconnectivity in patients with 22q11.2DS (Red clusters in Fig 3-1.c). Overall, this component captured a developmental increase of SFA connectivity within the caudate, putamen, thalamus and occipital cortex that is slightly increased in patients with 22q11.2DS.",
   "tissue": "superficial amygdala",
-  "notes": "Longitudinal resting-state fMRI PLS-C comparing 105 22q11.2DS patients (160 scans) vs 120 healthy controls (171 scans), ages 5-30 years (1 significant latent component, permutation p = 0.003)."
+  "tissue_id": null,
+  "notes": "Longitudinal resting-state fMRI PLS-C comparing 105 22q11.2DS patients (160 scans) vs 120 healthy controls (171 scans), ages 5-30 years (1 significant latent component, permutation p = 0.003). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0012638 (Abnormal nervous system physiology), NCBITaxon:9606 (Homo sapiens), OBI:0002985 (magnetic resonance imaging assay). tissue_id left null because superficial amygdala is a composite cytoarchitectonic subdivision with no single exact UBERON term (parent UBERON:0001876 amygdala). Claim-only (semantic_triple: null per DESIGN.md A7): longitudinal neuroimaging functional connectivity trajectory. RTX-KG2 check: N/A (claim-only)."
 }
