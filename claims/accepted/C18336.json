@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C18336",
   "resurrected_from": null,
   "source_pmid": "PMID:33283588",
   "source_doi": "DOI:10.1161/JAHA.120.017981",
@@ -7,7 +7,7 @@
   "source_year": 2020,
   "source_date": "2020-12-15",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
@@ -43,6 +43,11 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -60,12 +65,12 @@
   "assay": "preoperative angiography",
   "assay_id": null,
   "variant": null,
-  "pending_id": "95681fa5",
-  "claim_type": "phenotype_association",
+  "pending_id": null,
+  "claim_type": "clinical_outcome",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
-  "knowledge_level": "observation",
-  "claim_text": "Among infants (<1 year of age) undergoing first cardiac surgery for tetralogy of Fallot with major aortopulmonary collateral arteries (TOF/MAPCAs), 41% (n=110) had a chromosome 22q11 deletion.",
-  "source_quote": "Patients with a chromosome 22q11 deletion (n=110, 41%) were more likely to have a right arch, anomalous SCA, and MAPCAs from an SCA, and less likely to have coronary MAPCAs.",
-  "notes": "Single-center retrospective cohort at Stanford University (2001-2019; 276 total infants with TOF/MAPCAs, 271 with known chromosome 22q11 deletion status: 110/271 [41%] positive, 161/271 [59%] negative; Table 2 and Table 3). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer + OLS4 (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a cohort prevalence/ascertainment observation (41% of TOF/MAPCAs infants had 22q11 deletion). Entities: MONDO:0018923, MONDO:0008542, HP:0031834; Context: NCBITaxon:9606 (assay preoperative angiography left ungrounded, no exact OBI term)."
+  "knowledge_level": "statistical_association",
+  "claim_text": "Among infants with tetralogy of Fallot with major aortopulmonary collateral arteries (TOF/MAPCAs) undergoing complete surgical repair, patients with a chromosome 22q11 deletion had a slightly higher post-repair right ventricle-to-aortic pressure ratio (RV:Ao; median 0.35 vs 0.31, P<0.001).",
+  "source_quote": "RV:Ao at complete repair | 0.33 (0.28, 0.40) | 0.31 (0.26, 0.37) | 0.35 (0.30, 0.41) | <0.001",
+  "notes": "Table 3 (n=271 with known 22q11 status; columns: Total [n=271] | No 22q11 deletion [n=161] | Yes 22q11 deletion [n=110] | P Value): RV:Ao at complete repair was 0.35 (Q1-Q3: 0.30-0.41) in patients with a chromosome 22q11 deletion versus 0.31 (0.26-0.37) without (P<0.001). Authors note in Discussion that the clinical difference is marginal. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer + OLS4 (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7: measured post-surgical hemodynamic clinical outcome (RV:Ao pressure ratio). Entities: MONDO:0018923, MONDO:0008542, HP:0031834; Context: NCBITaxon:9606 (assay preoperative angiography left ungrounded, no exact OBI term)."
 }
