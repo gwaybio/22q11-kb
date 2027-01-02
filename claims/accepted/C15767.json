@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C15767",
   "resurrected_from": null,
   "evidence_strength": 2,
   "source_pmid": "PMID:41472692",
@@ -8,7 +8,7 @@
   "source_year": 2025,
   "source_date": "2025-07-18",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
@@ -18,8 +18,8 @@
     },
     {
       "label": "Gene",
-      "name": "PECAM1",
-      "identifier": "NCBIGene:5175",
+      "name": "GSTM1",
+      "identifier": "NCBIGene:2944",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -38,6 +38,11 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -51,15 +56,15 @@
   "construct": null,
   "assay_id": "OBI:0001271",
   "variant": null,
-  "pending_id": "c52c783f",
-  "claim_text": "Across undifferentiated hiPSCs (day 0), mesodermal progenitors (day 5), and sorted CD31+ hiPSC-derived endothelial cells (day 19), genes located within the 22q11.2 deletion region exhibit consistently lower transcript expression in all three DiGeorge syndrome patients than in healthy family controls.",
+  "pending_id": null,
+  "claim_text": "In bulk RNA sequencing of hiPSC-derived endothelial cells, DiGeorge syndrome (22q11.2DS) patients exhibit 2,200 upregulated and 1,500 downregulated genes compared with healthy family controls, with GSTM1 being the most strongly downregulated gene (9-fold reduction, p = 10e-50).",
   "claim_type": "molecular_function",
   "evidence_type": "ECO:0000178",
-  "knowledge_level": "observation",
+  "knowledge_level": "statistical_association",
   "cell_line": null,
   "cell_type": "endothelial cell",
   "tissue": null,
   "assay": "bulk RNA sequencing",
-  "source_quote": "A heat map indicates that the expression levels of genes within the 22q11.2 region were consistently lower in all three DGS patients compared to healthy controls at each time point during differentiation (Fig. 6b).",
-  "notes": "Research Square preprint; bulk RNA-seq across day 0 (undifferentiated hiPSCs), day 5 (mesodermal differentiation), and day 19 (FACS-sorted CD31+ hiPSC-ECs); BioProject PRJNA1196389. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (NCBITaxon:9606) and khepri lookup-ids; claim-only (semantic_triple: null)."
+  "source_quote": "Bulk RNA sequencing analysis between healthy participants and patients with DGS revealed 2,200 upregulated and 1,500 downregulated genes, with a notable overrepresentation of upregulated genes (Fig. 6c). The most under-expressed gene was GSTM1 (9-fold, p = 10e\u2212 50), whose reduction or complete loss is associated with the upregulation of intracellular and vascular cell adhesion molecules, such as VCAM-1 and ICAM-1 [15].",
+  "notes": "Research Square preprint; DESeq2 differential expression on day 19 CD31+ hiPSC-ECs (3 biological replicates per condition). Note paper writes 'p = 10e\u2212 50' verbatim. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (NCBITaxon:9606) and khepri lookup-ids; claim-only (semantic_triple: null)."
 }
