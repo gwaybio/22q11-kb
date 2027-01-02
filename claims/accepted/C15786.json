@@ -1,9 +1,9 @@
 {
-  "claim_id": null,
-  "pending_id": "a7f795b4",
+  "claim_id": "C15786",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "In a pediatric patient with coexisting 22q11.2 deletion syndrome and Cornelia de Lange syndrome experiencing approximately 12 lower respiratory tract infections per year during the first three years of life, initiation of prophylactic antibiotics markedly reduced infection frequency.",
-  "claim_type": "clinical_outcome",
+  "claim_text": "In a premature neonate later diagnosed with coexisting 22q11.2 deletion syndrome and Cornelia de Lange syndrome, echocardiography identified a spontaneously resolving patent ductus arteriosus and a hemodynamically insignificant aberrant right subclavian artery.",
+  "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "source_pmid": "PMID:41367479",
@@ -12,7 +12,7 @@
   "source_year": 2025,
   "source_date": "2025-11-08",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
@@ -26,16 +26,21 @@
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0002783",
+      "identifier": "HP:0001643",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031632",
       "edge_type": "HAS_OBJECT"
     }
   ],
-  "notes": "Single pediatric case report (N=1) with dual diagnosis of 22q11.2 deletion syndrome and Cornelia de Lange syndrome (heterozygous SMC3 variant). Specific prophylactic antibiotic agent and duration were not reported. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer (MONDO:0018923, MONDO:0016033, HP:0002783); claim-only (generic drug class 'prophylactic antibiotics' without specific agent; measured clinical outcome in dual-diagnosis case).",
+  "notes": "Single case report (N=1, female born prematurely at 27+6 weeks gestation) with dual diagnosis of 22q11.2 deletion syndrome and Cornelia de Lange syndrome (heterozygous SMC3 variant). Prematurity is a known confounder for patent ductus arteriosus. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer (MONDO:0018923, MONDO:0016033, HP:0001643, HP:0031632; no OBI term for echocardiogram); claim-only (dual-diagnosis premature neonate with two cardiovascular findings).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "semantic_triple": null,
-  "source_quote": "She initially suffered frequent lower respiratory tract infections in the first three years of life - requiring approximately 12 courses of antibiotics per year - but this markedly improved once she commenced on prophylactic antibiotics.",
+  "source_quote": "A soft systolic murmur was noted during the neonatal period, and an echocardiogram demonstrated a patent ductus arteriosus that later resolved spontaneously. She was also found to have an aberrant right subclavian artery, with no haemodynamic significance.",
   "bel_notation": null,
   "curation_history": [
     {
@@ -47,6 +52,11 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -62,7 +72,7 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay": null,
+  "assay": "echocardiogram",
   "assay_id": null,
   "variant": null
 }
