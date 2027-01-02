@@ -11,25 +11,58 @@
   "source_date": "2023-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5200118",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Single-center Italian cross-sectional cohort (Policlinico Umberto I University Hospital, Sapienza University of Rome; enrolled Jan 2017-Jan 2018; Di Fabio/Frascarelli lab; overlaps with Frascarelli et al. 2020)."
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Difficulty recognizing another's emotions",
+    "object_id": "HP:5200118",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,5 +78,5 @@
   "claim_text": "On the Ekman 60 Faces test (EK-60F), individuals with 22q11.2 deletion syndrome and psychosis (DEL-SCZ; mean T-score 42.93, SD 7.52) performed significantly worse in recognizing facial sadness than idiopathic schizophrenia patients (p = 0.01) and healthy controls (p < 0.001), and non-psychotic 22q11.2DS individuals (DEL; mean T-score 48.02, SD 9.58) also scored significantly lower than healthy controls (p < 0.05).",
   "source_quote": "Regarding the sadness variable, post hoc analysis revealed significant differences between the groups, with the DEL‐SCZ group performing worse than the SCZ (p = .01) and HC groups (p < .001); the DEL group scored significantly lower than HCs (p < .05).",
   "assay": "Ekman 60 Faces test (EK-60F, section 1) with MANOVA and Bonferroni-corrected post hoc comparisons",
-  "notes": "Table 2 mean T-scores for sadness: DEL-SCZ 42.93 (SD 7.521), DEL 48.02 (SD 9.584), SCZ 52.47 (SD 11.931), HCs 53.46 (SD 8.461). Methods and Table 1 report N = 42 DEL, N = 24 DEL-SCZ, N = 23 idiopathic SCZ, N = 48 HCs (total N = 137), whereas the Abstract reports N = 37 DEL and N = 19 DEL-SCZ (total N = 127) and ANOVA degrees of freedom are reported as F(1,126)."
+  "notes": "Table 2 mean T-scores for sadness: DEL-SCZ 42.93 (SD 7.521), DEL 48.02 (SD 9.584), SCZ 52.47 (SD 11.931), HCs 53.46 (SD 8.461). Methods and Table 1 report N = 42 DEL, N = 24 DEL-SCZ, N = 23 idiopathic SCZ, N = 48 HCs (total N = 137), whereas the Abstract reports N = 37 DEL and N = 19 DEL-SCZ (total N = 127) and ANOVA degrees of freedom are reported as F(1,126). [Grounder 2027-01-02: CURIEs verified via SRI Name Resolver / Node Normalizer and EBI OLS4 (MONDO/HPO); organism_id NCBITaxon:9606. RTX-KG2 TRAPI query unavailable (HTTP 404 / literature.rtx_kg2 absent).]"
 }
