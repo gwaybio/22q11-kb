@@ -8,7 +8,18 @@
   "source_date": "2015-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:28300",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,22 +30,27 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "blood plasma",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001969",
   "genotype": "22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
   "assay": "UPLC-MS/MS plasma amino acid quantification",
-  "assay_id": null,
+  "assay_id": "OBI:0000470",
   "variant": null,
   "pending_id": "d5a6fa40",
   "claim_text": "Male adults with 22q11.2 deletion syndrome have significantly higher plasma glutamine concentrations than female adults (mean 569 vs. 488 μmol/L; regression coefficient = -65.17, SE = 22.50, p = 0.006, 95% CI -110.53 to -19.51).",
@@ -43,5 +59,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Regression analysis revealed a positive relation between plasma glutamate and age, a positive relation of glutamate with antipsychotic drugs, a relation of glutamine and gender, and a positive relation of glutamine and mood stabilizing drugs, and a negative relation of the ratio glutamine/glutamate and age.",
-  "notes": "Multivariable linear regression (n = 51; 30M:34F in full cohort) adjusting for age, antipsychotic dosage, lifetime psychosis, and mood stabilizer use; exploratory and uncorrected for multiple comparisons. Note: Results prose (p. 3322) also states gender affected Glu, but Table 2 shows Glu gender effect was non-significant (p = 0.10, mean 50.9 vs. 50.6 μmol/L)."
+  "notes": "Multivariable linear regression (n = 51; 30M:34F in full cohort) adjusting for age, antipsychotic dosage, lifetime psychosis, and mood stabilizer use; exploratory and uncorrected for multiple comparisons. Note: Results prose (p. 3322) also states gender affected Glu, but Table 2 shows Glu gender effect was non-significant (p = 0.10, mean 50.9 vs. 50.6 μmol/L). Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer and OLS4; claim-only (sex-stratified quantitative metabolite comparison)."
 }
