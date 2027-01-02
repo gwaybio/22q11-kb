@@ -21,16 +21,42 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal cortical gyration",
+    "object_id": "HP:0002536",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002536",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
   "tissue": "cerebral cortex",
   "assay": "3T T1-weighted structural MRI with FreeSurfer v5.3 surface-based morphometry",
-  "notes": "Vertex-wise GLM controlling for age, gender, and brain segmentation volume (FDR-corrected p < 0.05). Note: paper text omits a comma between 'medial orbitofrontal' and 'inferior temporal gyrus'."
+  "notes": "Vertex-wise GLM controlling for age, gender, and brain segmentation volume (FDR-corrected p < 0.05). Note: paper text omits a comma between 'medial orbitofrontal' and 'inferior temporal gyrus'. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0002536) and Uberon/OBI/NCBITaxon (NCBITaxon:9606, UBERON:0000956, OBI:0002985); RTX-KG2 check unavailable.",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000956",
+  "assay_id": "OBI:0002985"
 }
