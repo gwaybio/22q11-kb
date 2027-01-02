@@ -12,12 +12,35 @@
   "source_year": 2020,
   "source_date": "2020-01-02",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "SERPIND1 lies within the 350 kb LCR22C-LCR22D LD block alongside PI4KA, SNAP29, and CRKL; Bonferroni threshold was p = 2.1e-4 across 240 tested sets.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:3053",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "SERPIND1 lies within the 350 kb LCR22C-LCR22D LD block alongside PI4KA, SNAP29, and CRKL; Bonferroni threshold was p = 2.1e-4 across 240 tested sets. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (HPO/MONDO/UBERON/CL); RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Triple: NCBIGene:3053 (SERPIND1) GENE_ASSOCIATED_WITH_CONDITION HP:0001710 (Conotruncal defect). Entities: NCBIGene:3053 (SERPIND1), HP:0001710 (Conotruncal defect), MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "SERPIND1",
+    "subject_id": "NCBIGene:3053",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Conotruncal defect",
+    "object_id": "HP:0001710",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "source_quote": "We found that the gene SERPIND1 and one double-elite enhancer, GH22J020946, were significantly associated with CTD risk after Bonferroni correction (Figure 5 A).",
   "bel_notation": null,
@@ -26,10 +49,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "assay": "whole-genome sequencing and sequence kernel association test (SKAT)"
+  "assay": "whole-genome sequencing and sequence kernel association test (SKAT)",
+  "organism_id": "NCBITaxon:9606"
 }

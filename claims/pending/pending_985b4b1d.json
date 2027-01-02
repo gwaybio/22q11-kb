@@ -12,8 +12,24 @@
   "source_year": 2020,
   "source_date": "2020-01-02",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Isolated VSD (n = 105) and isolated ASD (n = 55) compared against cardiac-normal 22q11.2DS controls (n = 469).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001629",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001631",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Isolated VSD (n = 105) and isolated ASD (n = 55) compared against cardiac-normal 22q11.2DS controls (n = 469). Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (HPO/MONDO/UBERON/CL); RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Claim-only (semantic_triple: null) per DESIGN.md A7 (null regional LCR22C-LCR22D association for two sub-phenotypes, isolated VSD and isolated ASD, without a single gene subject). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001629 (Ventricular septal defect), HP:0001631 (Atrial septal defect), NCBITaxon:9606 (Homo sapiens).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,10 +42,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "assay": "whole-genome sequencing and logistic regression"
+  "assay": "whole-genome sequencing and logistic regression",
+  "organism_id": "NCBITaxon:9606"
 }

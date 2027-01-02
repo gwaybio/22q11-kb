@@ -12,8 +12,39 @@
   "source_year": 2020,
   "source_date": "2020-01-02",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "424 CTD cases vs 469 cardiac-normal controls (n = 893), adjusted for sex and top five PCs. Note: Results text contains a typographical omission in the end coordinate ('2095814'); Figures 4A and 5A correctly report chr22:20607741-20958141 (hg38).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001710",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5297",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:3053",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:9342",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1399",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "424 CTD cases vs 469 cardiac-normal controls (n = 893), adjusted for sex and top five PCs. Note: Results text contains a typographical omission in the end coordinate ('2095814'); Figures 4A and 5A correctly report chr22:20607741-20958141 (hg38). Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (HPO/MONDO/UBERON/CL); RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Claim-only (semantic_triple: null) per DESIGN.md A7 (region-level 350 kb LD block spanning four candidate genes PI4KA, SERPIND1, SNAP29, and CRKL). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001710 (Conotruncal defect), NCBIGene:5297 (PI4KA), NCBIGene:3053 (SERPIND1), NCBIGene:9342 (SNAP29), NCBIGene:1399 (CRKL), NCBITaxon:9606 (Homo sapiens).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,10 +57,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "assay": "whole-genome sequencing (Illumina HiSeq X Ten / HiSeq 2500, median 39x depth) and logistic regression"
+  "assay": "whole-genome sequencing (Illumina HiSeq X Ten / HiSeq 2500, median 39x depth) and logistic regression",
+  "organism_id": "NCBITaxon:9606"
 }
