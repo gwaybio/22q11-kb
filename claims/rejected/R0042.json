@@ -1,6 +1,6 @@
 {
-  "claim_id": null,
-  "pending_id": "3aeb55da",
+  "claim_id": "R0042",
+  "pending_id": null,
   "resurrected_from": null,
   "claim_text": "Antipsychotic-naive youth with 22q11.2 deletion syndrome (n = 35, aged 12-18 years) exhibit significantly lower caregiver-reported adaptive functioning (ABAS-II) and significantly greater child-reported and caregiver-reported anxiety (SCAS) compared to typically developing youth (n = 45).",
   "claim_type": "phenotype_association",
@@ -12,7 +12,7 @@
   "source_year": 2021,
   "source_date": "2021-11-09",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "rejected",
   "related_nodes": [
     {
       "label": "Disease",
@@ -53,6 +53,13 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "rejected",
+      "date": "2027-01-02",
+      "agent": "curator",
+      "rejection_class": "structural",
+      "reason": "Unsplit multi-object/multi-instrument claim bundling two distinct clinical phenotypes \u2014 caregiver-reported adaptive functioning (ABAS-II) and child-/caregiver-reported anxiety (SCAS, HP:0000739) \u2014 into a single claim-only record (semantic_triple: null), preventing typed HAS_PHENOTYPE encoding for anxiety and violating one-object-per-claim atomicity. Split into separate atomic claims for adaptive functioning (ABAS-II) and anxiety (SCAS)."
     }
   ],
   "organism": "human",
