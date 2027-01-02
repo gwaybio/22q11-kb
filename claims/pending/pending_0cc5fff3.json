@@ -10,7 +10,18 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002500",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "curation_history": [
@@ -18,20 +29,25 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002437",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "0cc5fff3",
   "claim_text": "The left-hemisphere DTI-ALPS index does not differ significantly between individuals with 22q11.2 deletion syndrome and healthy controls (beta = -0.03, 95% CI -0.08 to 0.02, p = 0.253).",
@@ -45,5 +61,5 @@
     "Swiss 22q11DS longitudinal cohort (Eliez lab, Geneva)"
   ],
   "source_quote": "The left hemisphere showed a slightly reduced ALPS index in the 22q11DS group, but the difference did not reach statistical significance (β = −0.03; 95% CI, −0.08 to 0.02; p = .253) (Figure 1B and Table S4B).",
-  "notes": "Null/negative finding for left-hemisphere ALPS group difference (contrasting with the significant right-hemisphere reduction). Neither age nor sex was a significant predictor in the left-hemisphere model."
+  "notes": "Null/negative finding for left-hemisphere ALPS group difference (contrasting with the significant right-hemisphere reduction). Neither age nor sex was a significant predictor in the left-hemisphere model. Grounded 2027-01-01 via SRI Name Resolver, Node Normalizer, and EBI OLS4 (MONDO:0018923, HP:0002500, NCBITaxon:9606, UBERON:0002437, OBI:0002985); claim-only (semantic_triple: null, DESIGN.md A7) because this is a null statistical finding for a lateralized sub-measurement."
 }
