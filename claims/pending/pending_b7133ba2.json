@@ -7,7 +7,18 @@
   "source_year": 2023,
   "source_date": "2023-11-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +30,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +59,5 @@
   "knowledge_level": "statistical_association",
   "assay": "Stress and Adversity Inventory for Adults (STRAIN)",
   "source_quote": "The 22q11Dup group also reported significantly greater lifetime acute stressor severity than both the 22q11Del and control group (p = 0.004). In contrast, 22q11Del and 22q11Dup did not differ from each other with respect to the count or severity of lifetime chronic stressors.",
-  "notes": "One-way ANOVA with Tukey post-hoc tests (Table 2: n=20 controls, n=33 22q11Del, n=17 22q11Dup). Survives multiple-comparison threshold alpha=0.0125. Mean acute stressor severity: 22q11Dup 44.00 (SD 31.72) vs 22q11Del 25.52 (SD 23.43) vs controls 17.30 (SD 12.74); acute stressor count: 22q11Dup 27.29 (SD 18.80) vs controls 10.20 (SD 8.87), p=0.003."
+  "notes": "One-way ANOVA with Tukey post-hoc tests (Table 2: n=20 controls, n=33 22q11Del, n=17 22q11Dup). Survives multiple-comparison threshold alpha=0.0125. Mean acute stressor severity: 22q11Dup 44.00 (SD 31.72) vs 22q11Del 25.52 (SD 23.43) vs controls 17.30 (SD 12.74); acute stressor count: 22q11Dup 27.29 (SD 18.80) vs controls 10.20 (SD 8.87), p=0.003. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (MONDO:0012020, MONDO:0018923, NCBITaxon:9606); semantic_triple null per DESIGN.md A7 (measured environmental stressor exposure comparison)."
 }

@@ -7,7 +7,23 @@
   "source_year": 2023,
   "source_date": "2023-11-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005485",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +35,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "knowledge_level": "statistical_association",
   "assay": "Stress and Adversity Inventory for Adults (STRAIN) and clinical psychotic disorder diagnosis",
   "source_quote": "Among those with a diagnosed psychotic disorder, given the small sample, the associations between stressor count and severity and psychotic disorder were not statistically significant, but had large effect sizes (chronic count: OR = 3.53, 95% CI: [0.97–12.94], p = 0.057; chronic severity: OR = 2.70, 95% CI: [ 0.96–7.55], p = 0.059; acute count: OR = 1.28, 95% CI: [0.78–2.13], p = 0.33; acute severity: OR = 0.99, 95% CI: [ 0.63–1.57], p = 0.963), trending toward significance for chronic stressors in the 22q11Del group.",
-  "notes": "Secondary logistic regression controlling for age, sex, and race (education omitted due to missing data) in 22q11Del (n=7 with diagnosed psychotic disorder). Underpowered due to small sample size."
+  "notes": "Secondary logistic regression controlling for age, sex, and race (education omitted due to missing data) in 22q11Del (n=7 with diagnosed psychotic disorder). Underpowered due to small sample size. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (MONDO:0018923, MONDO:0005485, HP:0000709, NCBITaxon:9606); semantic_triple null per DESIGN.md A7 (non-significant/null statistical finding)."
 }

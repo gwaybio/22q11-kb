@@ -7,7 +7,18 @@
   "source_year": 2023,
   "source_date": "2023-11-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +30,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +59,5 @@
   "knowledge_level": "statistical_association",
   "assay": "Stress and Adversity Inventory for Adults (STRAIN) and Structured Interview for Psychosis-Risk Syndromes (SIPS)",
   "source_quote": "Additionally, the count (but not severity, OR = 1.30, 95% CI [0.90–1.87], p = 0.17) of acute stressors was marginally associated with the presence of positive symptoms in those with 22q11Del (OR = 1.78, 95% CI [1.05–3.01], p = 0.03), but not 22q11Dup (p-value could not be calculated due to low numbers of individuals with outcome of interest). The addition of SIPS Item G4 (impaired stress tolerance) in the model did not affect the results. However, when controlling for IQ in place of years of education, the association in 22q11Del is reduced to a trend level (OR = 1.50, 95% CI [0.96–2.36], p = 0.08; see online Supplementary Table 3).",
-  "notes": "Cross-sectional stratified logistic regression (n=65 across groups in STRAIN-SIPS models; decile-binned stressors). Nominal p=0.03 does not survive Bonferroni alpha=0.0125 and attenuates to p=0.08 when controlling for IQ."
+  "notes": "Cross-sectional stratified logistic regression (n=65 across groups in STRAIN-SIPS models; decile-binned stressors). Nominal p=0.03 does not survive Bonferroni alpha=0.0125 and attenuates to p=0.08 when controlling for IQ. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0000709, NCBITaxon:9606); semantic_triple null per DESIGN.md A7 (environmental stressor-symptom statistical association)."
 }
