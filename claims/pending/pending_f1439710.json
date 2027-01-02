@@ -10,14 +10,62 @@
   "source_date": "2017-10-19",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "semantic_triple": null,
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:71253",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001332",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0008765",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001337",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0003394",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "semantic_triple": {
+    "subject": "asenapine",
+    "subject_id": "CHEBI:71253",
+    "predicate": "HAS_ADVERSE_EVENT",
+    "object": "Dystonia",
+    "object_id": "HP:0001332",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "curation_history": [
@@ -25,11 +73,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "f1439710",
   "claim_type": "drug_response",
   "claim_text": "In a patient with 22q11.2 deletion syndrome-associated schizophrenia treated with asenapine, dystonic reactions (shaking and claw-like hand spasms) occurred within 5 minutes of dosing and receded over the next hour starting approximately one month into therapy, alongside recurrent anxiety and auditory hallucinations.",
   "source_quote": "Approximately one month after beginning asenapine, however, the patient complained of increased anxiety with auditory hallucinations and dystonic reactions, including shaking and claw-like spasms of the hand. She stated that these dystonias begin within 5 minutes of taking asenapine and recede over the next hour.",
-  "notes": "Single-patient case report (n=1); 24-hour EEG showed no epileptiform activity and episodes did not respond to benztropine; authors note symptoms may reflect an asenapine adverse effect or a stress-triggered manifestation of comorbid panic disorder."
+  "notes": "Single-patient case report (n=1); 24-hour EEG showed no epileptiform activity and episodes did not respond to benztropine; authors note symptoms may reflect an asenapine adverse effect or a stress-triggered manifestation of comorbid panic disorder. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: CHEBI:71253 (asenapine), HP:0001332 (Dystonia), MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), HP:0000739 (Anxiety), HP:0008765 (Auditory hallucination), HP:0001337 (Tremor), HP:0003394 (Muscle spasm), NCBITaxon:9606 (Homo sapiens)."
 }
