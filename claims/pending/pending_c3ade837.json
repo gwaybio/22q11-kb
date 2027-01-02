@@ -8,7 +8,18 @@
   "source_date": "2007-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0013374",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +31,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "c3ade837",
   "claim_text": "High-resolution MLPA in the supernumerary der(22)t(8;22)(q24.13;q11.21)pat proband detects trisomic signals for all six probes between LCR-B and LCR-D and disomic signals for all nine probes between LCR-A and LCR-B, confirming an inversion between the distal CECR and LCR-D disrupted by a translocation breakpoint within LCR-B.",
   "claim_type": "genetic_association",
@@ -31,9 +47,9 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "cell_type": "lymphoblastoid cell",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0017005",
   "assay": "multiplex ligation-dependent probe amplification (MLPA)",
   "assay_id": null,
   "source_quote": "All six of the MLPA probes located between LCRs B and D also exhibited trisomic signals, indicating that these sequences are also present on the supernumerary der(22). The nine probes corresponding to loci between LCR-A and LCR-B, however, are disomic in the proband. These results are consistent with FISH results for the balanced t(8;22) carrier, which indicated an inversion of a 22q11.2 region that includes sequences between the distal end of the CECR and LCR-D. These results also localize the 22q11.2 breakpoint for the t(8;22) translocation to a site within LCR-B.",
-  "notes": "Single case (n=1 proband compared with balanced carrier father, unaffected mother, and 6 controls); the eight proximal CECR probes including USP18 (9.6 kb proximal to LCR-A) also showed trisomic signal. Later independently confirmed by high-density MLPA in Jalali et al. 2008 (PMID:18033723, C9150)."
+  "notes": "Single case (n=1 proband compared with balanced carrier father, unaffected mother, and 6 controls); the eight proximal CECR probes including USP18 (9.6 kb proximal to LCR-A) also showed trisomic signal. Later independently confirmed by high-density MLPA in Jalali et al. 2008 (PMID:18033723, C9150). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri batch-ground): MONDO:0013374 (supernumerary der(22)t(8;22) syndrome), HP:0031411 (Abnormal chromosome morphology), NCBITaxon:9606 (Homo sapiens), CL:0017005 (lymphoblast); assay_id left null (MLPA lacks an exact OBI term). Claim-only (semantic_triple: null per DESIGN.md A7): single-case structural rearrangement mapping; RTX-KG2 triple check N/A."
 }

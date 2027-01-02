@@ -8,7 +8,23 @@
   "source_date": "2007-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0013374",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031411",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006310",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +36,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "9ba0aff7",
   "claim_text": "M-Fold thermodynamic modeling predicts that the deduced 8q24.13 PATRR stem-loop region has a free energy difference of ΔG/nt = 0.007 kcal/mol (lower than the recurrent 22q11.2 LCR-B breakpoint) and 0.365 kcal/mol across the surrounding 1200 nucleotides, comparable to the recurrent 11q23 (0.334 kcal/mol) and 17q11 (0.444 kcal/mol) translocation breakpoints.",
   "claim_type": "molecular_function",
@@ -33,5 +54,5 @@
   "assay": "M-Fold single-stranded DNA secondary structure and free-energy modeling",
   "assay_id": null,
   "source_quote": "The free energy per nucleotide (Δ G /nt) for the formation of the 8q24.1 stem–loop region is a mere 0.007 kcal/mol—a value even lower than the recurrent 22q11.2 breakpoint itself. Evaluation of the 1200 nucleotides surrounding the deduced 8q24.1 breakpoint yields a Δ G /nt of 0.365 kcal/mol, which is comparable to that of the recurrent 11q23 and 17q11 breakpoints (0.334 and 0.444 kcal/mol, respectively).",
-  "notes": "Computational secondary-structure prediction using M-Fold; the deduced 8q24.13 breakpoint forms a 143-bp stem capped by a 4-nt loop, whereas the reference NT_008046 sequence forms no stem-loop longer than 40 bp."
+  "notes": "Computational secondary-structure prediction using M-Fold; the deduced 8q24.13 breakpoint forms a 143-bp stem capped by a 4-nt loop, whereas the reference NT_008046 sequence forms no stem-loop longer than 40 bp. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri batch-ground): MONDO:0013374 (supernumerary der(22)t(8;22) syndrome), HP:0031411 (Abnormal chromosome morphology), GO:0006310 (DNA recombination), NCBITaxon:9606 (Homo sapiens); assay_id left null (in silico M-Fold free-energy modeling lacks an exact OBI term). Claim-only (semantic_triple: null per DESIGN.md A7): computational DNA secondary-structure free-energy prediction of non-coding PATRR regions; RTX-KG2 triple check N/A."
 }
