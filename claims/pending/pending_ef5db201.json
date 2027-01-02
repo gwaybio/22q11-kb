@@ -8,7 +8,23 @@
   "source_date": "2025-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007819",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0006315",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +35,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -34,7 +55,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "magnetic resonance imaging (MRI)",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "ef5db201",
   "claim_text": "Brain magnetic resonance imaging in a patient with solitary median maxillary central incisor syndrome associated with an atypical 1.4 Mb 22q11.2 microdeletion (LCR22C to beyond LCR22D) showed no structural abnormalities of the hypothalamus, pituitary gland, olfactory bulbs, ocular bulbs, or optic nerves.",
@@ -42,6 +63,6 @@
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
-  "notes": "Single case report; first reported 22q11.2 microdeletion SMMCI case evaluated by brain MRI for holoprosencephaly-spectrum brain malformations.",
+  "notes": "Single case report; first reported 22q11.2 microdeletion SMMCI case evaluated by brain MRI for holoprosencephaly-spectrum brain malformations. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and OLS4 (HP/OBI); claim-only (null/negative imaging finding across multiple structures).",
   "source_quote": "Magnetic resonance imaging (MRI) confirmed the presence of a single midline central incisor; however, no abnormalities were found in the hypothalamus, pituitary gland, olfactory bulbs, ocular bulbs, or optic nerves (Fig. 1B)."
 }

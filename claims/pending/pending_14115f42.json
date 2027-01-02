@@ -8,22 +8,60 @@
   "source_date": "2025-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0006315",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007819",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1399",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5594",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Solitary median maxillary central incisor",
+    "object_id": "HP:0006315",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -34,7 +72,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "array-based comparative genomic hybridization (aCGH)",
-  "assay_id": null,
+  "assay_id": "OBI:0001393",
   "variant": null,
   "pending_id": "14115f42",
   "claim_text": "A de novo heterozygous 1.4 Mb atypical 22q11.2 microdeletion spanning from LCR22C to beyond LCR22D (encompassing 24 protein-coding genes including CRKL and MAPK1) is associated with solitary median maxillary central incisor (SMMCI) syndrome.",
@@ -42,6 +80,6 @@
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
-  "notes": "Single case report (male patient, arr[GRCh37]22q11.2(20992641x2, 21025654_22467751x1, 22495022x2)).",
+  "notes": "Single case report (male patient, arr[GRCh37]22q11.2(20992641x2, 21025654_22467751x1, 22495022x2)). Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and OLS4 (HP/OBI).",
   "source_quote": "To the best of our knowledge, our study is the first to suggest that a deletion spanning 1.4 Mb from LCR22C to beyond LCR22D can be an underlying cause of SMMCI."
 }

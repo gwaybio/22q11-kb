@@ -8,7 +8,28 @@
   "source_date": "2025-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011623",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001655",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +40,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -42,6 +68,6 @@
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
-  "notes": "Single case report; authors note deleted region includes CRKL, MAPK1, and LZTR1 but spares TBX1.",
+  "notes": "Single case report; authors note deleted region includes CRKL, MAPK1, and LZTR1 but spares TBX1. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and OLS4 (HP); claim-only (bundles two cardiac phenotypes plus spontaneous closure natural-history outcome).",
   "source_quote": "Cardiac ultrasonography revealed a ventricular septal defect (VSD) in the muscular septum and a small patent foramen ovale, which were asymptomatic and underwent spontaneous closure within 5 mo."
 }

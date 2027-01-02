@@ -8,7 +8,23 @@
   "source_date": "2025-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002721",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +35,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -42,6 +63,6 @@
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
-  "notes": "Single case report followed to age 10 years; normal calcium and immune phenotype attributed to intact TBX1.",
+  "notes": "Single case report followed to age 10 years; normal calcium and immune phenotype attributed to intact TBX1. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and OLS4 (HP); claim-only (null/negative absence of multiple phenotypes).",
   "source_quote": "Serum calcium and phosphorus levels remained within age-matched reference intervals at all points evaluated. Frequent infectious episodes suggestive of immune deficiency were not observed."
 }
