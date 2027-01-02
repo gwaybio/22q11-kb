@@ -13,12 +13,33 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0017279",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:3170",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7054",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line_id": null,
   "cell_type_id": null,
   "tissue": "midbrain organoid",
@@ -26,13 +47,18 @@
   "genotype": "heterozygous 22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0001986",
   "variant": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "knowledge_level": "statistical_association",
@@ -43,5 +69,5 @@
   "cell_line": "PD01#16, PD01#40",
   "cell_type": "midbrain dopaminergic progenitor",
   "assay": "immunohistochemistry for FOXA2 and tyrosine hydroxylase (TH) with HALO automated quantification",
-  "notes": "Single 22q11.2DS-PD donor (PD01#16 and PD01#40 combined: n=27 organoids) vs healthy control HC6#10 (n=15). Unaffected blood relative NC01 (lacking the 22q11.2 deletion) also showed a significant decrease (38.38 ± 2.19%) vs HC6."
+  "notes": "Single 22q11.2DS-PD donor (PD01#16 and PD01#40 combined: n=27 organoids) vs healthy control HC6#10 (n=15). Unaffected blood relative NC01 (lacking the 22q11.2 deletion) also showed a significant decrease (38.38 ± 2.19%) vs HC6. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (OBI); RTX-KG2 check N/A (claim-only). Claim-only (semantic_triple: null, DESIGN.md A7): quantitative progenitor proportion in iPSC-derived midbrain organoids has no matching edge_constraints.yaml predicate. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0017279 (young-onset Parkinson disease), NCBIGene:3170 (FOXA2), NCBIGene:7054 (TH). Context: NCBITaxon:9606 (Homo sapiens), OBI:0001986 (immunohistochemistry); cell_type_id/cell_line_id/tissue_id/genotype_id left null (no exact CL term for midbrain dopaminergic progenitor, novel iPSC clones, in vitro organoid, human deletion)."
 }
