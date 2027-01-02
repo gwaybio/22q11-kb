@@ -13,9 +13,27 @@
   "source_date": "2026-05-30",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Short stature",
+    "object_id": "HP:0004322",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004322",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,10 +43,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "notes": "Multicenter retrospective longitudinal cohort from 11 Craniofacial Brazil Project centers (n=113 laboratory-confirmed 22q11.2DS patients: 66 females, 47 males; 1,826 anthropometric measurements total, 407 female and 290 male height measurements); LMS curves compared with CDC reference data."
+  "organism_id": "NCBITaxon:9606",
+  "notes": "Multicenter retrospective longitudinal cohort from 11 Craniofacial Brazil Project centers (n=113 laboratory-confirmed 22q11.2DS patients: 66 females, 47 males; 1,826 anthropometric measurements total, 407 female and 290 male height measurements); LMS curves compared with CDC reference data. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0004322 (Short stature); context NCBITaxon:9606 (Homo sapiens). RTX-KG2 (kg2cploverdb.transltr.io): 2 corroborating biolink:manifestation_of edges between MONDO:0018923 and HP:0004322."
 }
