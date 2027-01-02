@@ -13,12 +13,50 @@
   "source_date": "2026-02-03",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "PBMC scRNA-seq cohort: N = 13 patients with 22q11.2DS vs N = 11 age- and sex-matched healthy controls (Fig. 1A, 1B). No differences were observed across age brackets.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025539",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0030371",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0030381",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0032125",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0030388",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "PBMC scRNA-seq cohort: N = 13 patients with 22q11.2DS vs N = 11 age- and sex-matched healthy controls (Fig. 1A, 1B). No differences were observed across age brackets. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0025539 (Abnormal B cell subset distribution), HP:0030371 (Increased naive B cell proportion), HP:0030381 (Increased transitional B cell proportion), HP:0032125 (Increased unswitched memory B cell proportion), HP:0030388 (Decreased class-switched memory B cell proportion); context NCBITaxon:9606, CL:0000236, UBERON:0000178, OBI:0002631. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal B cell subset distribution",
+    "object_id": "HP:0025539",
+    "result_polarity": "positive"
+  },
   "source_quote": "The overall distribution of B cell populations defined by scRNA-seq was significantly different between patients and controls (Chi square p < 0.0001) with the altered distribution being reflected in higher percentages of naïve B cells, higher transitional B cells, higher NSM B cells and lower CSM B cells in patients with 22q11.2DS (percentages are given in Fig. 1A, cell counts defined by scRNA-seq are given in Fig. 1B).",
   "bel_notation": null,
   "curation_history": [
@@ -26,22 +64,27 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "B cell",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000236",
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "single-cell RNA sequencing",
-  "assay_id": null,
+  "assay_id": "OBI:0002631",
   "variant": null
 }

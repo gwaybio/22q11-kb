@@ -13,8 +13,19 @@
   "source_date": "2026-02-03",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "PBMC scRNA-seq cohort (N = 13 22q11.2DS vs N = 11 controls). PECAM/CD31 marks recent thymic emigrants; no difference was observed between patients with vs without recurrent infections.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5175",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "PBMC scRNA-seq cohort (N = 13 22q11.2DS vs N = 11 controls). PECAM/CD31 marks recent thymic emigrants; no difference was observed between patients with vs without recurrent infections. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:5175 (PECAM1); context NCBITaxon:9606, CL:0000895, UBERON:0000178, OBI:0002631. Claim-only (semantic_triple: null per DESIGN.md A7, cell-type-specific differential mRNA expression observation). RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,22 +37,27 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "naïve CD4 T cell",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000895",
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "single-cell RNA sequencing",
-  "assay_id": null,
+  "assay_id": "OBI:0002631",
   "variant": null
 }
