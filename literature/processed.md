@@ -1030,3 +1030,4 @@
 | Mayor 2025 | 40158074 | 9 | 2027-01-02 | f6141029, fdf7d674, 2978b633, dffccbf5, 498aa7ac, 1a0ee3e5, d85e0e9e, 04e2af65, a09acabd |
 | Donzelli 2025 | 40111661 | 8 | 2027-01-02 | pending_1914d377, pending_935e152e, pending_f6f4ca0d, pending_95e2e60f, pending_c32e97ed, pending_e9943596, pending_9ee1d235, pending_8802e06b |
 | Gaadi 2025 | 40096731 | 17 | 2027-01-02 | e8c9c668, 4a822090, cc3fff59, b28be2bf, ff6e3a35, 310cbaad, 84930edc, 35c14326, 40592c42, f62419bb, 560c4707, eab346bc, f4b1c0e6, 404a5c5b, 9f646834, a5c941d9, 8f1db334 |
+| Pedersen 2025 | 40037622 | 0 | 2027-01-02 | out of scope (0 claims) |
