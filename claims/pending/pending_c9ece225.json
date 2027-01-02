@@ -8,7 +8,28 @@
   "source_date": "2021-09-06",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:131512",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18508",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12227",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18013",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,14 +41,19 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000956",
   "genotype_id": null,
   "construct": null,
   "assay_id": null,
@@ -43,5 +69,5 @@
   "genotype": "wild-type",
   "assay": "in situ hybridization",
   "source_quote": "Moreover, WT embryos treated with vehicle or with TCP showed no differences in the cortical expression of Pax6, Tis21 and NeuroD2, indicating that TCP alone does not influence cortical development (Figure 1a, Pax6; Figure 1b, Tis21; Figure 1c, NeuroD2, and Table 1).",
-  "notes": "Negative drug-effect control in wild-type embryos (n = 5-6 per group; Table 1 Welch's t-test)."
+  "notes": "Negative drug-effect control in wild-type embryos (n = 5-6 per group; Table 1 Welch's t-test). Claim-only (semantic_triple: null per DESIGN.md A7): null statistical drug-effect control in wild-type embryos. [Grounder 2027-01-02: grounded via SRI Name Resolver (taxon=NCBITaxon:10090 for mouse genes), SRI Node Normalizer, and EBI OLS4 (CHEBI/MP/UBERON/CL/OBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable (ConnectionError).]"
 }

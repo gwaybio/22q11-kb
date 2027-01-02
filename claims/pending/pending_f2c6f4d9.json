@@ -8,11 +8,49 @@
   "source_date": "2021-09-06",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:131512",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000788",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18508",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:12227",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18013",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "tranylcypromine",
+    "subject_id": "CHEBI:131512",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "abnormal cerebral cortex morphology",
+    "object_id": "MP:0000788",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,14 +58,19 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type_id": null,
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000956",
   "genotype_id": null,
   "construct": null,
   "assay_id": null,
@@ -43,5 +86,5 @@
   "genotype": "Tbx1ΔE5/ΔE5",
   "assay": "in situ hybridization",
   "source_quote": "Analysis of these markers in Tbx1 mutant embryos confirmed these previously reported expression anomalies and showed that TCP treatment fully rescued their expression in Tbx1+/ΔE5 and Tbx1ΔE5/ΔE5 embryos, i.e., their expression returned to WT levels (Figures 1A, 1a, Pax6; Figures 1B, 1b, Tis21; Figures 1C, 1c, NeuroD2, and Table 1).",
-  "notes": "Table 1 Welch's t-test WT-veh vs Tbx1ΔE5/ΔE5-TCP: Pax6 P=0.3394, Tis21 total P=0.1604, NeuroD2 P=0.6419. Rescue in homozygous null mutants indicates a Tbx1-independent mechanism."
+  "notes": "Table 1 Welch's t-test WT-veh vs Tbx1ΔE5/ΔE5-TCP: Pax6 P=0.3394, Tis21 total P=0.1604, NeuroD2 P=0.6419. Rescue in homozygous null mutants indicates a Tbx1-independent mechanism. [Grounder 2027-01-02: grounded via SRI Name Resolver (taxon=NCBITaxon:10090 for mouse genes), SRI Node Normalizer, and EBI OLS4 (CHEBI/MP/UBERON/CL/OBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable (ConnectionError).]"
 }

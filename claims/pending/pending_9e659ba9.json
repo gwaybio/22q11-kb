@@ -8,11 +8,39 @@
   "source_date": "2021-09-06",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17439",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000790",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21375",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "cyanocobalamin",
+    "subject_id": "CHEBI:17439",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "abnormal stratification in cerebral cortex",
+    "object_id": "MP:0000790",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,17 +48,22 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
-  "tissue_id": null,
+  "cell_type_id": "CL:0010012",
+  "tissue_id": "UBERON:0008933",
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0001986",
   "variant": null,
   "pending_id": "9e659ba9",
   "claim_text": "Prenatal intraperitoneal vitamin B12 treatment (20 mg/kg daily from E7.5 to E11.5) rescues the abnormal laminar distribution of TBR1-positive projection neurons in the primary somatosensory (S1) cortex of 8-week-old adult heterozygous Tbx1lacZ/+ mice, restoring normal layer V distribution to wild-type levels (n = 5 per genotype).",
@@ -43,5 +76,5 @@
   "genotype": "Tbx1lacZ/+",
   "assay": "immunohistochemistry",
   "source_quote": "Results showed that B12 treatment rescued the abnormal distribution of TBR1+ cells in the S1 cortex of Tbx1lacZ/+ mutants (Figures 4A–F). Indeed, there was no difference in the distribution of TBR1+ cells in the S1 cortex (12 counting bins) between B12-treated Tbx1lacZ/+ mice and untreated WT mice (Figure 4I) and the sparse distribution of TBR1+ cells in cortical layer V was restored in B12-treated Tbx1lacZ/+ animals (Figure 4D).",
-  "notes": "Untreated Tbx1lacZ/+ vs WT chi2=26.55, df=11, P<=0.01; B12-treated Tbx1lacZ/+ vs untreated WT chi2=18.375, df=11, 0.10 < P < 0.25 (Benjamini-Hochberg corrected, n = 5 per genotype)."
+  "notes": "Untreated Tbx1lacZ/+ vs WT chi2=26.55, df=11, P<=0.01; B12-treated Tbx1lacZ/+ vs untreated WT chi2=18.375, df=11, 0.10 < P < 0.25 (Benjamini-Hochberg corrected, n = 5 per genotype). [Grounder 2027-01-02: grounded via SRI Name Resolver (taxon=NCBITaxon:10090 for mouse genes), SRI Node Normalizer, and EBI OLS4 (CHEBI/MP/UBERON/CL/OBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable (ConnectionError).]"
 }
