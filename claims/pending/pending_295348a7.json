@@ -8,7 +8,13 @@
   "source_date": "2022-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +25,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -42,6 +53,6 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "assay": "virtual reality treadmill walking task with temporal visual feedback delays (Study 2)",
-  "notes": "Study 2 (N = 17 22q11DS vs N = 21 controls). Logistic mixed-effects regression showed a main effect of group (Wald chi2(1) = 10.751, P = 0.001) and Group x Delay interaction (Wald chi2(2) = 72.643, P < 0.001).",
+  "notes": "Study 2 (N = 17 22q11DS vs N = 21 controls). Logistic mixed-effects regression showed a main effect of group (Wald chi2(1) = 10.751, P = 0.001) and Group x Delay interaction (Wald chi2(2) = 72.643, P < 0.001). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), context NCBITaxon:9606 (Homo sapiens); Sense of Agency lacks an HPO phenotype term (UMLS:C5940644 biolink:Behavior only) and VR treadmill temporal delay task lacks an OBI assay ID. Claim-only (semantic_triple: null per DESIGN.md A7: quantitative experimental behavioral task outcome; RTX-KG2 triple check N/A).",
   "source_quote": "This was driven by poorer discrimination accuracy, ie, over-attribution of delayed feedback to the self, in the 22q11DS group in trials with large visuomotor conflicts but comparable SoA for synchronous and re-synchronized feedback. Independent t-tests show that 22q11DS participants reported higher SoA than control participants in trials with 375–975 ms delay (all P ≤ .038 using Bonferroni correction for multiple comparisons) but did not differ for trials with 75–225 ms or 1125–1275 ms delay (all P ≥ .490)."
 }

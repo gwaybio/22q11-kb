@@ -8,7 +8,18 @@
   "source_date": "2022-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +30,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -42,6 +58,6 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "assay": "WISC-III-R / WAIS-III intelligence scales and virtual reality Sense of Agency tasks",
-  "notes": "Correlation analysis across 22q11DS participants in Study 1 (N = 16) and Study 2 (N = 17); mean cohort IQ 72 +/- 10.",
+  "notes": "Correlation analysis across 22q11DS participants in Study 1 (N = 16) and Study 2 (N = 17); mean cohort IQ 72 +/- 10. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), context NCBITaxon:9606 (Homo sapiens); composite WISC-III-R/WAIS-III + VR assay lacks an OBI assay ID. Claim-only (semantic_triple: null per DESIGN.md A7: null within-cohort statistical correlation; RTX-KG2 triple check N/A).",
   "source_quote": "Similarly, to examine if cognitive functioning as measured by WISC-III-R (or WAIS-III for participants >17 years old) was related to SoA performance we correlated Full-scale, performance and verbal indexes with the SoA ratings in the trials with the highest uncertainty. Once again, no significant correlations between SoA and cognitive functioning scores were found."
 }
