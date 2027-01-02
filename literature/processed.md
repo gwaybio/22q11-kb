@@ -1130,3 +1130,4 @@
 | Paternostro 2023 | 37443638 | 10 | 2027-01-02 | e93b547b, d923a9ba, 5061ca68, 1278a21e, 2ae73272, 3abf1ffd, b3494a9f, 3d9a43ce, 1a9acb20, 3a9d51a4 |
 | Raven 2023 | 37495890 | 10 | 2027-01-02 | 52ea966e, 75857afe, b84a2f79, 5034dbde, fa6f7bbb, 23898607, 53ccfc85, ed0bb74c, 0e4529bb, 900cd876 |
 | Caples 2024 | 37402159 | 6 | 2027-01-02 | 77514a5f, dbabf819, 8eb04952, 79bed708, f8b4b189, e0bc1e0a |
+| Parker 2023 | 37312091 | 0 | 2027-01-02 | study protocol only (0 primary claims) |
