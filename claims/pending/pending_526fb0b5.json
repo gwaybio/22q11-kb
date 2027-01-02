@@ -10,7 +10,28 @@
   "source_date": "2022-05-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002474",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000750",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000246",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,14 +42,20 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "526fb0b5",
   "claim_type": "phenotype_association",
   "claim_text": "In an adolescent and young adult female with 22q11.2 microdeletion syndrome (DiGeorge syndrome), clinical manifestations included speech and language-based learning difficulties with delayed expressive language abilities and mild episodic sinusitis without severe respiratory infections requiring antibiotics or hospitalisation.",
   "source_quote": "Throughout her teenage years, she faced challenges with speech and language-based learning with a delay in her expressive language abilities. She also suffered from mild episodes of sinusitis but had never encountered any significant respiratory infections that required antibiotics or hospitalisation (immunoglobulin levels were never checked).",
-  "notes": "Single female case report (n = 1); immunoglobulin levels were not measured, and absence of severe immunodeficiency contributed to delayed diagnosis until adulthood."
+  "notes": "Single female case report (n = 1); immunoglobulin levels were not measured, and absence of severe immunodeficiency contributed to delayed diagnosis until adulthood. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 due to multi-phenotype clinical history (expressive language delay, speech/language development delay, and mild episodic sinusitis without severe respiratory infections). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002474 (Expressive language delay), HP:0000750 (Delayed speech and language development), HP:0000246 (Sinusitis), NCBITaxon:9606 (Homo sapiens)."
 }

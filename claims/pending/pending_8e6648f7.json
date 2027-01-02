@@ -10,26 +10,60 @@
   "source_date": "2022-05-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031817",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Hypoparathyroidism",
+    "object_id": "HP:0000829",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "8e6648f7",
   "claim_type": "phenotype_association",
   "claim_text": "In an adult female with familial 22q11.2 microdeletion syndrome (DiGeorge syndrome) confirmed by chromosomal microarray analysis, childhood-onset congenital hypoparathyroidism manifested with chronic hypocalcaemia (adjusted calcium 1.98 mmol/L), low parathyroid hormone (0.6 pmol/L), normal serum magnesium (0.79 mmol/L), and upper-normal serum phosphate (1.45 mmol/L).",
   "assay": "serum adjusted calcium, parathyroid hormone, magnesium, and phosphate measurements; chromosomal microarray analysis",
   "source_quote": "Initial workup for hypocalcaemia (adjusted calcium 1.98 mmol/L) was repeated. PTH was low (0.6 pmol/L, reference range 1.6–6.9 pmol/L) with normal magnesium (0.79 mmol/L) and phosphate levels at the upper limits of normal (1.45 mmol/L, range 0.8–1.50 mmol/L).",
-  "notes": "Single adult female case report (Liarakos et al., 2022, BMJ Case Rep). Also had raised urinary calcium:creatinine ratio (0.36, ref <0.2) and 25-hydroxyvitamin D insufficiency (33 nmol/L). Normal 46XX karyotype with 22q11.2 microdeletion confirmed by CMA."
+  "notes": "Single adult female case report (Liarakos et al., 2022, BMJ Case Rep). Also had raised urinary calcium:creatinine ratio (0.36, ref <0.2) and 25-hydroxyvitamin D insufficiency (33 nmol/L). Normal 46XX karyotype with 22q11.2 microdeletion confirmed by CMA. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000829 (Hypoparathyroidism), HP:0002901 (Hypocalcemia), HP:0031817 (Decreased circulating parathyroid hormone level), NCBITaxon:9606 (Homo sapiens)."
 }

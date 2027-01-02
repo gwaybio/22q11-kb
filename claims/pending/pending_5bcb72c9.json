@@ -10,26 +10,65 @@
   "source_date": "2022-05-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:3309",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005184",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Calcium gluconate",
+    "subject_id": "CHEBI:3309",
+    "predicate": "TREATS",
+    "object": "Hypocalcemia",
+    "object_id": "HP:0002901",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "5bcb72c9",
   "claim_type": "drug_response",
   "claim_text": "Intravenous calcium gluconate infusions promptly corrected acute severe second-trimester hypocalcaemia (adjusted calcium 1.57 mmol/L) and associated corrected QT (QTc) interval prolongation (580 ms) in a pregnant woman with 22q11.2 microdeletion syndrome and congenital hypoparathyroidism.",
   "assay": "serum adjusted calcium; electrocardiogram (ECG)",
   "source_quote": "ECG showed a significantly prolonged corrected QT (QTc) interval of 580 ms. This was promptly corrected with intravenous calcium gluconate infusions.",
-  "notes": "Single patient case report (n = 1). Discussion specifies the regimen administered per British Society of Endocrinology guidelines: IV bolus of 10 mL 10% calcium gluconate in 100 mL 5% dextrose over 10 min, followed by an infusion of 100 mL 10% calcium gluconate in 1000 mL 5% dextrose at 100 mL/hour."
+  "notes": "Single patient case report (n = 1). Discussion specifies the regimen administered per British Society of Endocrinology guidelines: IV bolus of 10 mL 10% calcium gluconate in 100 mL 5% dextrose over 10 min, followed by an infusion of 100 mL 10% calcium gluconate in 1000 mL 5% dextrose at 100 mL/hour. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (CHEBI/HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: CHEBI:3309 (Calcium gluconate), HP:0002901 (Hypocalcemia), HP:0005184 (Prolonged QTc interval), HP:0000829 (Hypoparathyroidism), MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens)."
 }

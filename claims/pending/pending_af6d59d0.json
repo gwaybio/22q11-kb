@@ -10,7 +10,38 @@
   "source_date": "2022-05-20",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:31186",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:3311",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:28940",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,15 +52,21 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "af6d59d0",
   "claim_type": "drug_response",
   "claim_text": "Daily oral maintenance therapy with 1-alfacalcidol (1.25 ug) and Adcal D3 (three tablets daily) maintained stable serum calcium levels without further severe hypocalcaemic episodes in a woman with 22q11.2 microdeletion syndrome and congenital hypoparathyroidism following second-trimester decompensation.",
   "assay": "serum adjusted calcium monitoring",
   "source_quote": "She had no further episodes of severe hypocalcaemia throughout her pregnancy and thereafter. Her calcium levels have since been stable while taking daily 1-alfacalcidol 1.25 µg and three tablets of Adcal D3.",
-  "notes": "Single patient case report (n = 1). Both subsequent pregnancies (second and third) yielded unaffected infants without the 22q11.2 microdeletion on amniocentesis."
+  "notes": "Single patient case report (n = 1). Both subsequent pregnancies (second and third) yielded unaffected infants without the 22q11.2 microdeletion on amniocentesis. Grounded 2027-01-02 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (CHEBI/HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-drug combination maintenance regimen (1-alfacalcidol + Adcal D3 [calcium carbonate + cholecalciferol]). Entities: CHEBI:31186 (Alfacalcidol), CHEBI:3311 (Calcium carbonate), CHEBI:28940 (Cholecalciferol), MONDO:0018923 (22q11.2 deletion syndrome), HP:0000829 (Hypoparathyroidism), HP:0002901 (Hypocalcemia), NCBITaxon:9606 (Homo sapiens)."
 }
