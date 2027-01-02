@@ -8,7 +8,33 @@
   "source_date": "2023-08-23",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000832",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025379",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0032069",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +46,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +74,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "Thyroid autoantibodies (anti-TPO and/or anti-TG) were detected in two cases with normal thyroid function tests. Two cases were diagnosed with primary hypothyroidism in the neonatal period, one by neonatal screening, the other in the intensive care unit.",
-  "notes": "The two neonatal primary hypothyroidism patients received levothyroxine treatment; authors note the combined thyroid abnormality rate is higher than general 22q11.2DS literature estimates (0.7-7%), possibly reflecting selection for hypoparathyroidism or small sample size."
+  "notes": "The two neonatal primary hypothyroidism patients received levothyroxine treatment; authors note the combined thyroid abnormality rate is higher than general 22q11.2DS literature estimates (0.7-7%), possibly reflecting selection for hypoparathyroidism or small sample size. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000829 (Hypoparathyroidism), HP:0000832 (Primary hypothyroidism), HP:0025379 (Anti-thyroid peroxidase antibody positivity), HP:0032069 (Anti-thyroglobulin antibody positivity); context NCBITaxon:9606 (Homo sapiens); composite immunoassay left ungrounded. Claim-only (semantic_triple: null) per DESIGN.md A7 (multi-object cohort observation of thyroid autoantibodies and neonatal primary hypothyroidism). RTX-KG2 check unavailable (no triple; literature.rtx_kg2 absent)."
 }

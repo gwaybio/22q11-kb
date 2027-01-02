@@ -8,11 +8,34 @@
   "source_date": "2023-08-23",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002650",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Scoliosis",
+    "object_id": "HP:0002650",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,10 +43,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +71,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "While scoliosis was detected in three of the cases, no other skeletal anomaly was found. A Brown tumor was detected in the left parietal bone of the calvarium in a patient with scoliosis.",
-  "notes": "Single-center retrospective cohort (n=17). Additionally, urogenital anomalies were reported in 4/17 (23.5%) and palate anomalies in 2/17 (11.8%) in the Discussion."
+  "notes": "Single-center retrospective cohort (n=17). Additionally, urogenital anomalies were reported in 4/17 (23.5%) and palate anomalies in 2/17 (11.8%) in the Discussion. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0002650 (Scoliosis); additional node HP:0000829 (Hypoparathyroidism); context NCBITaxon:9606 (Homo sapiens); clinical/radiological skeletal evaluation left ungrounded. RTX-KG2 check unavailable (literature.rtx_kg2 absent; ARAX TRAPI endpoint returned HTTP 404)."
 }
