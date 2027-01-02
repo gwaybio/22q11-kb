@@ -10,14 +10,32 @@
   "evidence_type": "ECO:0000180",
   "status": "pending",
   "agent_type": "text_mining_agent",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Language impairment",
+    "object_id": "HP:0002463",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002463",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -33,6 +51,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "a5e3bfd0",
@@ -43,5 +66,5 @@
   "genotype": "22q11.2 deletion (LCR22A-LCR22D)",
   "assay": "Clinical Evaluation of Language Fundamentals (CELF) Core Language Score",
   "source_quote": "Based on the cut-off scores, core language impairments were ascertained in 62% of children with 22q11.2Dup and 83% of children with 22q11.2DS. There were severe impairments in 28% of children with 22q11.2Dup and 45% of children with 22q11.2DS.",
-  "notes": "Clinical cut-offs: <=85 mild, <=77 moderate, <=70 severe; split from 22q11.2Dup (pending_8df052a2)."
+  "notes": "Clinical cut-offs: <=85 mild, <=77 moderate, <=70 severe; split from 22q11.2Dup (pending_8df052a2). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and EBI OLS4 (HPO/MONDO/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }

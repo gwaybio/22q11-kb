@@ -10,14 +10,32 @@
   "evidence_type": "ECO:0000180",
   "status": "pending",
   "agent_type": "text_mining_agent",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "chromosome 22q11.2 microduplication syndrome",
+    "subject_id": "MONDO:0012020",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Delayed speech and language development",
+    "object_id": "HP:0000750",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000750",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -33,6 +51,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "c19f5bd6",
@@ -43,5 +66,5 @@
   "genotype": "22q11.2 duplication",
   "assay": "Medical record and parent questionnaire review",
   "source_quote": "Delayed speech-language milestones were present in 67% of children with 22q11.2Dup and 96% of children with 22q11.2DS. Speech-language therapy was received by 83% of children with 22q11.2Dup and 100% of children with 22q11.2DS.",
-  "notes": "All 58 participants were clinically referred index probands; split from 22q11.2DS (pending_14eb468a)."
+  "notes": "All 58 participants were clinically referred index probands; split from 22q11.2DS (pending_14eb468a). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and EBI OLS4 (HPO/MONDO/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }
