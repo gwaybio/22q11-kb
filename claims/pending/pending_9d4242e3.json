@@ -10,7 +10,23 @@
   "source_date": "2009-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,12 +37,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "claim_text": "Error rates on the modified Attention Network Test do not show a significant group difference or group-by-flanker-repetition interaction across 22q11.2 deletion syndrome COMT Met158, 22q11.2DS COMT Val158, and typically developing children in either congruent (Fs < 1) or incongruent (group F(2,45) = 1.83, n.s.; interaction F < 1) flanker conditions.",
   "source_quote": "There was no significant group difference or any group × flanker repetition interaction in the congruent condition (Fs < 1) or in the incongruent condition [F(2,45) = 1.83, n.s., for group; F < 1 for group × flanker repetition].",
   "assay": "modified Attention Network Test (ANT) square-root-transformed error rate analysis",
-  "notes": "Null finding ruling out a speed-accuracy trade-off as the explanation for RT conflict adaptation differences. Individual error-rate slopes also did not differ across groups in either congruent or incongruent conditions (Fs < 1)."
+  "notes": "Null finding ruling out a speed-accuracy trade-off as the explanation for RT conflict adaptation differences. Individual error-rate slopes also did not differ across groups in either congruent or incongruent conditions (Fs < 1). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (RTX-KG2 check unavailable: literature.rtx_kg2 absent; TRAPI v1.4 returned HTTP 404). Claim-only (semantic_triple: null) per DESIGN.md A7 as a null statistical finding on task error rates across three groups. Entities: MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:1312 (COMT, NCBITaxon:9606), HP:0033051 (Impaired executive functioning); Context: NCBITaxon:9606 (Homo sapiens)."
 }
