@@ -8,17 +8,39 @@
   "source_date": "1999-03-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6910",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007732",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "TBX5",
+    "subject_id": "NCBIGene:6910",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Holt-Oram syndrome",
+    "object_id": "MONDO:0007732"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,7 +51,8 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "metaphase karyotyping, Southern blot analysis, and fluorescence in situ hybridization (FISH)",
   "source_quote": "Probe TBX5.4 hybridized to both the normal and derivative chromosome 12 (Fig. 2 C ), whereas probe JE98 (Fig. 2 D ) hybridized to the normal chromosome 12 and the derivative chromosome 5. The translocation thus disrupts the TBX5 gene in the intron following exon 1a, thereby separating protein-encoding exons 2–9 from promoter elements and 5′ untranslated sequences.",
-  "notes": "Single proband (family IIa) carrying 46,XX,t(5;12)(q15;q24) with left arm phocomelia, right radial hypoplasia, right thumb aplasia, common atrium, and complete atrioventricular canal defect (Fig. 2)."
+  "notes": "Single proband (family IIa) carrying 46,XX,t(5;12)(q15;q24) with left arm phocomelia, right radial hypoplasia, right thumb aplasia, common atrium, and complete atrioventricular canal defect (Fig. 2). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 (MONDO); RTX-KG2 unavailable (literature.rtx_kg2 absent, TRAPI HTTP 404). Entities: TBX5 (NCBIGene:6910), Holt-Oram syndrome (MONDO:0007732), Homo sapiens (NCBITaxon:9606)."
 }

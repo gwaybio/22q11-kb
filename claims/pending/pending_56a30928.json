@@ -8,7 +8,23 @@
   "source_date": "1999-03-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6910",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007732",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000924",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,7 +50,8 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "clinical evaluation, hand radiography, and chi-square test",
   "source_quote": "Missense mutations Arg237Gln or Arg237Trp caused severe skeletal malformations in 35% of affected individuals, comparable to the incidence of severe skeletal malformations caused by haploinsufficiency. However, significantly more severe skeletal malformations were observed in individuals with the Arg237Gln and Arg237Trp missense mutations than in individuals with the Gly80Arg missense mutation ( P = 0.004).",
-  "notes": "Table 2 counts for Arg237 missense mutations (families B, IIg, V): n=26, severe skeletal malformations 9/26 (34.6%)."
+  "notes": "Table 2 counts for Arg237 missense mutations (families B, IIg, V): n=26, severe skeletal malformations 9/26 (34.6%). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 (HPO/MONDO); RTX-KG2 unavailable (literature.rtx_kg2 absent, TRAPI HTTP 404). Claim-only (semantic_triple: null) per DESIGN.md A7: comparative allele-specific skeletal severity incidence across TBX5 mutation classes. Entities: TBX5 (NCBIGene:6910), Holt-Oram syndrome (MONDO:0007732), Abnormality of the skeletal system (HP:0000924), Homo sapiens (NCBITaxon:9606)."
 }

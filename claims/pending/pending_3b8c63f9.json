@@ -8,17 +8,39 @@
   "source_date": "1999-03-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6910",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007732",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "TBX5",
+    "subject_id": "NCBIGene:6910",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Holt-Oram syndrome",
+    "object_id": "MONDO:0007732"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,7 +51,8 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "DNA sequence analysis, restriction enzyme digestion, and allele-specific oligonucleotide hybridization",
   "source_quote": "Moreover, five de novo mutations arose in Holt–Oram probands (E, IIa, IIb, IIl, or IId); parents of these individuals had neither clinical evidence of Holt–Oram syndrome nor the disease-causing mutation. Family IIb demonstrated this de novo mutation to be a germ-line defect, which was transmitted to affected offspring.",
-  "notes": "The five de novo mutations are DeltaGlu243FSter (family E), t(5;12)(q15;q24) (family IIa), Ser196ter (family IIb), Int2ASG +1 C (family IIl/II1), and DeltaAsp140FSter (family IId); Table 1 lists family II1 where text uses IIl."
+  "notes": "The five de novo mutations are DeltaGlu243FSter (family E), t(5;12)(q15;q24) (family IIa), Ser196ter (family IIb), Int2ASG +1 C (family IIl/II1), and DeltaAsp140FSter (family IId); Table 1 lists family II1 where text uses IIl. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 (MONDO); RTX-KG2 unavailable (literature.rtx_kg2 absent, TRAPI HTTP 404). Entities: TBX5 (NCBIGene:6910), Holt-Oram syndrome (MONDO:0007732), Homo sapiens (NCBITaxon:9606)."
 }

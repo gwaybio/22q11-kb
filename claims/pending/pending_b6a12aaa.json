@@ -8,17 +8,39 @@
   "source_date": "1999-03-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6910",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007732",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "TBX5",
+    "subject_id": "NCBIGene:6910",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Holt-Oram syndrome",
+    "object_id": "MONDO:0007732"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,11 +51,12 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "DNA sequence analysis, ARMS PCR, allele-specific oligonucleotide hybridization, and haplotype analysis",
   "variant": {
     "text": "Arg237Gln",
     "reference_sequence": "not stated"
   },
   "source_quote": "Two families shared an Arg237Gln missense mutation; haplotype analyses indicated this defect arose independently in each (data not shown).",
-  "notes": "Haplotype analysis reported as data not shown; evidence_strength conservatively set to 2."
+  "notes": "Haplotype analysis reported as data not shown; evidence_strength conservatively set to 2. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 (MONDO); RTX-KG2 unavailable (literature.rtx_kg2 absent, TRAPI HTTP 404). Variant Arg237Gln not normalized (protein-only, reference_sequence not stated). Entities: TBX5 (NCBIGene:6910), Holt-Oram syndrome (MONDO:0007732), Homo sapiens (NCBITaxon:9606)."
 }

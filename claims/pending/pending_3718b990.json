@@ -8,7 +8,18 @@
   "source_date": "1999-03-16",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:Q99593",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Protein",
+      "identifier": "UniProtKB:P24781",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +30,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -29,11 +45,12 @@
   "evidence_type": "ECO:0007672",
   "knowledge_level": "prediction",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "three-dimensional structural homology modeling on X. laevis Xbra T-box-DNA crystal structure",
   "variant": {
     "text": "Gly80Arg",
     "reference_sequence": "not stated"
   },
   "source_quote": "An adjacent arginine residue (human residue 81; X. laevis residue 67; Fig. 3 ) forms two hydrogen bonds with target DNA (guanine residue 5) and contacts the phosphate backbone in the major groove ( 5 ). Replacement of glycine residue 80 by arginine should therefore alter the ab -loop structure and potentially impair interactions with the major groove of target DNA.",
-  "notes": "Structural homology prediction based on the Xbra T-box-DNA crystallographic structure (Muller and Herrmann 1997, PMID:9349824)."
+  "notes": "Structural homology prediction based on the Xbra T-box-DNA crystallographic structure (Muller and Herrmann 1997, PMID:9349824). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and UniProtKB REST API; RTX-KG2 unavailable (literature.rtx_kg2 absent, TRAPI HTTP 404). Claim-only (semantic_triple: null) per DESIGN.md A7: mutant-specific structural prediction of impaired DNA major-groove interaction has no matching predicate in edge_constraints.yaml. Variant Gly80Arg not normalized (protein-only, reference_sequence not stated). Entities: human TBX5 protein (UniProtKB:Q99593), X. laevis Xbra protein (UniProtKB:P24781), Homo sapiens (NCBITaxon:9606)."
 }
