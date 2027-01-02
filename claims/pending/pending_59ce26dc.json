@@ -7,7 +7,28 @@
   "source_year": 2022,
   "source_date": "2022-11-08",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012154",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000741",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,9 +40,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
@@ -29,5 +56,5 @@
   "claim_type": "clinical_outcome",
   "claim_text": "Cognitive behavioural therapy targeting negative symptoms (social avoidance, withdrawal, motivation deficit, and anhedonia) in a patient with 22q11.2 deletion syndrome and schizophrenia improved symptom insight, social skills, organizational skills, home self-care, and help-seeking behavior.",
   "source_quote": "The patient received cognitive behavioural therapy (CBT) to target negative symptoms (i.e., social avoidance, withdrawal, motivation deficit and anhedonia). It allowed the patient to become more aware of her symptoms, and improved her social skills, organizational skills (improved self-care at home) and ability to seek professional help when needed, as well as to more easily confide in her family and friends.",
-  "notes": "Single-patient case report (N=1) with a 3 Mb A-D 22q11.2 deletion receiving clozapine 100 mg/d and lamotrigine 200 mg/d; the patient subsequently maintained assisted employment."
+  "notes": "Single-patient case report (N=1) with a 3 Mb A-D 22q11.2 deletion receiving clozapine 100 mg/d and lamotrigine 200 mg/d; the patient subsequently maintained assisted employment. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer + OLS4 (khepri.core.batch_ground); RTX-KG2 check unavailable. Claim-only (semantic_triple: null): cognitive behavioural therapy is a psychosocial intervention, not a Drug, and this reports clinical functional outcomes. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), HP:0012154 (Anhedonia), HP:0000741 (Apathy, for motivation deficit). Context: NCBITaxon:9606 (Homo sapiens)."
 }

@@ -7,7 +7,53 @@
   "source_year": 2022,
   "source_date": "2022-11-08",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:7735",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:8871",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5200415",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100660",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001337",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002063",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002067",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,9 +65,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
@@ -29,5 +81,5 @@
   "claim_type": "drug_response",
   "claim_text": "In a 21-year-old woman with 22q11.2 deletion syndrome and schizophrenia, persecutory delusions failed to respond to olanzapine (up to 10 mg over 8 weeks) and risperidone (up to 3 mg over 6 weeks), and dose escalation was prevented by severe extrapyramidal intolerance including acute dyskinesia, tremors, rigidity, and psychomotor slowing.",
   "source_quote": "Her persecutory delusions did not respond to 2 lines of antipsychotics (olanzapine up to 10 mg over 8 wk and risperidone up to 3 mg over 6 wk); these could not be increased owing to her very low tolerance, including acute dyskinesia, tremors, rigidity and psychomotor slowing (described by the patient as an inability to think and to move), which coincided with starting the antipsychotics.",
-  "notes": "Single-patient case report (N=1) with a 3 Mb A-D 22q11.2 deletion presenting at age 21 with a second psychotic episode lasting more than 6 months."
+  "notes": "Single-patient case report (N=1) with a 3 Mb A-D 22q11.2 deletion presenting at age 21 with a second psychotic episode lasting more than 6 months. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable. Claim-only (semantic_triple: null): multi-drug non-response (olanzapine and risperidone) combined with multiple extrapyramidal adverse events cannot be collapsed into a single triple. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), CHEBI:7735 (Olanzapine), CHEBI:8871 (Risperidone), HP:5200415 (Persecutory delusion), HP:0100660 (Dyskinesia), HP:0001337 (Tremor), HP:0002063 (Rigidity), HP:0002067 (Bradykinesia, for psychomotor slowing). Context: NCBITaxon:9606 (Homo sapiens)."
 }

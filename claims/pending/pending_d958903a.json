@@ -7,7 +7,33 @@
   "source_year": 2022,
   "source_date": "2022-11-08",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:7735",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:5118",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0002050",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,9 +45,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
@@ -29,5 +61,5 @@
   "claim_type": "drug_response",
   "claim_text": "In a 17-year-old woman with 22q11.2 deletion syndrome and depression with psychotic features, adding low-dose olanzapine (5 mg) to antidepressant treatment (fluoxetine 20 mg/d) achieved complete remission of psychotic and mood symptoms at 1 month.",
   "source_quote": "We diagnosed depression with psychotic features, and added an antipsychotic treatment with low doses of olanzapine (5 mg) to the antidepressant, with complete remission of all psychotic and mood symptoms at 1 month. Olanzapine was kept as a maintenance treatment for 6 months, and fluoxetine was continued for 1 year.",
-  "notes": "Single-patient case report (N=1) with a 3 Mb A-D 22q11.2 deletion confirmed by microarray-based comparative genomic hybridization. She had no recurrence of psychosis over the subsequent 4 years, though she gained 10 kg during olanzapine therapy and lost weight after stopping it."
+  "notes": "Single-patient case report (N=1) with a 3 Mb A-D 22q11.2 deletion confirmed by microarray-based comparative genomic hybridization. She had no recurrence of psychosis over the subsequent 4 years, though she gained 10 kg during olanzapine therapy and lost weight after stopping it. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent, TRAPI endpoint 404). Claim-only (semantic_triple: null): combination therapy (olanzapine added to fluoxetine) for depression with psychotic features cannot be reduced to a single Drug->Disease triple. Entities: CHEBI:7735 (Olanzapine), CHEBI:5118 (Fluoxetine), MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0002050 (depressive disorder), HP:0000709 (Psychosis). Context: NCBITaxon:9606 (Homo sapiens)."
 }

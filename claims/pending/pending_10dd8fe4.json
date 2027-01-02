@@ -7,11 +7,39 @@
   "source_year": 2022,
   "source_date": "2022-11-08",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:3766",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005414",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Clozapine",
+    "subject_id": "CHEBI:3766",
+    "predicate": "TREATS",
+    "object": "treatment-refractory schizophrenia",
+    "object_id": "MONDO:0005414",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -19,9 +47,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
@@ -29,5 +63,5 @@
   "claim_type": "drug_response",
   "claim_text": "Slow titration of low-dose clozapine up to 100 mg/d (plasma level 200 ug/L) induced remission of psychotic symptoms and improvement in antipsychotic adverse effects in a 21-year-old nonsmoking woman with 22q11.2 deletion syndrome and treatment-resistant schizophrenia.",
   "source_quote": "Remission of symptoms and improvement in adverse effects were observed after slow titration of clozapine up to 100 mg/d (with plasma levels at 200 μg/L in this nonsmoker patient with a body mass index of 26).",
-  "notes": "Single-patient case report (N=1) with a 3 Mb A-D 22q11.2 deletion. Prophylactic lamotrigine (200 mg/d) was co-administered for seizure prevention, hypocalcemia was excluded, and neutropenia and myocarditis were regularly monitored."
+  "notes": "Single-patient case report (N=1) with a 3 Mb A-D 22q11.2 deletion. Prophylactic lamotrigine (200 mg/d) was co-administered for seizure prevention, hypocalcemia was excluded, and neutropenia and myocarditis were regularly monitored. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent, TRAPI endpoint 404). Triple: CHEBI:3766 TREATS MONDO:0005414 (positive). Entities: CHEBI:3766 (Clozapine), MONDO:0005414 (treatment-refractory schizophrenia), MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis). Context: NCBITaxon:9606 (Homo sapiens)."
 }
