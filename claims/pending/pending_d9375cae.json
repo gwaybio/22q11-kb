@@ -13,8 +13,19 @@
   "source_date": "2021-11-03",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Discussion summarizing Supplementary Table 2 (mean-FC-adjusted core network); n=40 22q11.2DS vs n=67 controls, GLM covarying for age, sex, history of psychosis, mean FD, and mean FC.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012638",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Discussion summarizing Supplementary Table 2 (mean-FC-adjusted core network); n=40 22q11.2DS vs n=67 controls, GLM covarying for age, sex, history of psychosis, mean FD, and mean FC. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) + EBI OLS4: claim-only (semantic_triple: null; quantitative resting-state fMRI connectivity/network metric lacks a specific HPO term); related_nodes MONDO:0018923 (22q11.2 deletion syndrome), HP:0012638 (Abnormal nervous system physiology); context NCBITaxon:9606 (Homo sapiens), UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent; TRAPI v1.4 endpoint returned HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,23 +36,28 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "brain",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000955",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "resting-state functional MRI",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "source_quote": "We further provide evidence for a disturbed striato-thalamic connectivity in 22q11 deletion syndrome, with lower connectivity of both left and right thalamus with striatal regions (nucleus accumbens and left and right caudate; Supplementary Table 2)."
 }
