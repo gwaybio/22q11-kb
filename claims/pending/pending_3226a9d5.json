@@ -10,7 +10,28 @@
   "source_date": "2018-09-18",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002043",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002015",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011968",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +40,17 @@
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "3226a9d5",
@@ -31,5 +58,6 @@
   "claim_text": "A pediatric patient with 22q11.2 deletion syndrome (2.8 Mb 22q11.21 microdeletion) presented at 9 months of age with congenital esophageal stricture, dysphagia, and feeding problems requiring endoscopic balloon dilatation.",
   "source_quote": "According to the patient’s medical history, at the age of 9 months, he was diagnosed with congenital oesophageal stricture with dysphagia and feeding problems; accordingly, endoscopic balloon dilatation was performed.",
   "tissue": "esophagus",
-  "notes": "Single pediatric case report (n=1, 8-year-old Saudi boy with confirmed 2.8 Mb 22q11.21 microdeletion); underwent a second endoscopic dilatation at age 5 years."
+  "tissue_id": "UBERON:0001043",
+  "notes": "Single pediatric case report (n=1, 8-year-old Saudi boy with confirmed 2.8 Mb 22q11.21 microdeletion); underwent a second endoscopic dilatation at age 5 years. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (MONDO:0018923, HP:0002043, HP:0002015, HP:0011968, UBERON:0001043, NCBITaxon:9606); semantic_triple left null (multi-phenotype claim)."
 }
