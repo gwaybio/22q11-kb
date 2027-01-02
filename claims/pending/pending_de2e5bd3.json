@@ -12,7 +12,33 @@
   "source_date": "2026-01-23",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:10587",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:150209",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7625",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002538",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "semantic_triple": null,
   "bel_notation": null,
   "source_quote": "We identified six genes within the 22q11.2 locus with expression correlated to median deviation scores (Figure 3B, Table S6): TXNRD2, P2RX6, C22orf39, and DGCR8 with GMV and TXNRD2, AIFM3, and ZNF74 with SA. All gene correlations with SA and the TXNRD2 correlation with GMV were also found in the ENIGMA-22q cohort (Figure S7 and Table S7).",
@@ -21,6 +47,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -28,5 +59,7 @@
   "organism": "human",
   "tissue": "cerebral cortex",
   "assay": "clinical structural brain MRI and Allen Human Brain Atlas imaging transcriptomics",
-  "notes": "medRxiv preprint; spatial correlation between median cortical SA deviation maps (N=92 clinical 22q11.2DS) and Allen Human Brain Atlas gene expression across 22q11.2 A-D locus genes, all replicated in ENIGMA-22q (N=242)."
+  "notes": "medRxiv preprint; spatial correlation between median cortical SA deviation maps (N=92 clinical 22q11.2DS) and Allen Human Brain Atlas gene expression across 22q11.2 A-D locus genes, all replicated in ENIGMA-22q (N=242). Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (MONDO/HPO/UBERON/OBI/NCBIGene; taxon NCBITaxon:9606); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 (multi-gene spatial imaging-transcriptomics correlation with regional cortical surface area deviations); assay_id left null for composite MRI + AHBA assay. Entities: NCBIGene:10587 (TXNRD2), NCBIGene:150209 (AIFM3), NCBIGene:7625 (ZNF74), MONDO:0018923 (22q11.2 deletion syndrome), HP:0002538 (Abnormal cerebral cortex morphology), NCBITaxon:9606, UBERON:0000956 (cerebral cortex).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000956"
 }
