@@ -756,3 +756,4 @@
 | Kobrynski 2016 | 26585925 | 4 | 2027-01-01 | fc427f22,cb5c1f2a,601659da,ce237c9e |
 | Spencer 2008 | 18400208 | 0 | 2027-01-01 | out of scope (0 claims) |
 | Yutzey 2010 | 20203312 | 0 | 2027-01-01 | 0 primary claims (editorial/comment on PMID:20110535; 8 secondary leads: c3354908, bb1a80b2, f56026eb, f88fd2be, 34f7f5db, a9049082, bd420b8f, 6354b442) |
+| Hestand 2016 | 27274857 | 9 | 2027-01-01 | fba7a488, 08b98ce6, 7796dcb6, 7dbf5f5a, 515639dc, 7a14b0e5, 89b6c414, b0990f0b, ac9523aa |
