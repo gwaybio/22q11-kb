@@ -13,8 +13,24 @@
   "source_date": "2024-06-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Preliminary case-control discriminant analysis (n=11 22q11.2DS, n=20 controls): correctly classified 7/11 (63.6%) syndromic cases and 20/20 (100%) controls; among the 4 syndromic patients classified as controls, 2 had scores within the control range and 2 had borderline scores with pressure wave duration <200 ms.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000220",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002167",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Preliminary case-control discriminant analysis (n=11 22q11.2DS, n=20 controls): correctly classified 7/11 (63.6%) syndromic cases and 20/20 (100%) controls; among the 4 syndromic patients classified as controls, 2 had scores within the control range and 2 had borderline scores with pressure wave duration <200 ms. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): statistical discriminant classification performance using quantitative aerodynamic speech variables. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000220 (Velopharyngeal insufficiency), HP:0002167 (Abnormal speech pattern); context: NCBITaxon:9606 (Homo sapiens); tissue_id and assay_id left null.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +42,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,

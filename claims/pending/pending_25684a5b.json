@@ -13,12 +13,35 @@
   "source_date": "2024-06-10",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Case-control study (n=11 22q11.2DS vs n=20 controls; Table 3 chi-square tests): rhinolalia abnormal in 54.5% vs 0% (p=0.001), rhinophony abnormal in 81.8% vs 0% (p<0.0001), nasal air escape abnormal in 36.4% vs 0% (p=0.015). Note Results text cites Table 2 while contingency data appear in Table 3.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002167",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001611",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Case-control study (n=11 22q11.2DS vs n=20 controls; Table 3 chi-square tests): rhinolalia abnormal in 54.5% vs 0% (p=0.001), rhinophony abnormal in 81.8% vs 0% (p<0.0001), nasal air escape abnormal in 36.4% vs 0% (p=0.015). Note Results text cites Table 2 while contingency data appear in Table 3. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0002167 (Abnormal speech pattern). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002167 (Abnormal speech pattern), HP:0001611 (Hypernasal speech); context: NCBITaxon:9606 (Homo sapiens); tissue_id and assay_id left null.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal speech pattern",
+    "object_id": "HP:0002167",
+    "result_polarity": "positive"
+  },
   "source_quote": "Speech perceptual anomalies significantly differentiated syndromic subjects from controls (Table 2).",
   "bel_notation": null,
   "curation_history": [
@@ -26,12 +49,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
