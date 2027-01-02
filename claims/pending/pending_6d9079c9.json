@@ -9,7 +9,33 @@
   "source_year": 2024,
   "source_date": "2024-03-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100806",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0021113",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0021094",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,11 +47,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +74,5 @@
   "knowledge_level": "observation",
   "claim_text": "Among live-born infants with 22q11.2 deletion syndrome who died by 1 year of age, 96.8% had congenital heart disease (61.3% critical), and among 20 decedents with known cause of death, 70.0% died of cardiac causes, 25.0% of sepsis, and 5.0% of respiratory failure with severe immunodeficiency.",
   "source_quote": "All but 1 patient (96.8%) had CHD, and most (n=19; 61.3%) had critical CHD. Of the 20 patients with known cause of death, 14 (70.0%) died of cardiac causes, 5 (25.0%) of sepsis, and 1 of respiratory failure in the context of severe immunodeficiency.",
-  "notes": "31 total infant deaths by 1 year of age; cause of death known for 20 patients."
+  "notes": "31 total infant deaths by 1 year of age; cause of death known for 20 patients. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer (MONDO:0018923, MONDO:0005453, HP:0100806, MONDO:0021113, MONDO:0021094, NCBITaxon:9606); claim-only (semantic_triple: null, DESIGN.md A7) for decedent cause-of-death breakdown; RTX-KG2 check N/A (no direct triple)."
 }

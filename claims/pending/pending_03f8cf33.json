@@ -9,7 +9,23 @@
   "source_year": 2024,
   "source_date": "2024-03-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001508",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001263",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,11 +37,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "knowledge_level": "observation",
   "claim_text": "In a multicenter cohort of live-born infants with 22q11.2 deletion syndrome diagnosed by 1 year of age, approximately half experienced failure to thrive and nearly 85% had documented developmental delay by 1 year of age.",
   "source_quote": "This series demonstrates that there is substantial morbidity among infants with 22qDS: approximately half had failure to thrive and nearly 85% had documented delayed development by 1 year of age.",
-  "notes": "Developmental delay was ascertained by chart review as any documented gross motor, fine motor, or speech delay; failure to thrive was defined as weight/length <5th percentile."
+  "notes": "Developmental delay was ascertained by chart review as any documented gross motor, fine motor, or speech delay; failure to thrive was defined as weight/length <5th percentile. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer (MONDO:0018923, HP:0001508, HP:0001263, NCBITaxon:9606); claim-only (semantic_triple: null, DESIGN.md A7) as multi-object 1-year prevalence observation (failure to thrive + developmental delay); RTX-KG2 check N/A (no direct triple)."
 }

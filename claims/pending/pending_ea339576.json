@@ -9,7 +9,38 @@
   "source_year": 2024,
   "source_date": "2024-03-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000174",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001263",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0015974",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,11 +52,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +79,5 @@
   "knowledge_level": "observation",
   "claim_text": "Beyond congenital heart disease, clinical indications prompting postnatal genetic testing for 22q11.2 deletion syndrome in infancy included dysmorphic features (36.5%), noncardiac anomalies (14.5%, most commonly craniofacial/palatal), developmental delay (7.5%), abnormal newborn SCID screen (4.6%), and failed pulse oximetry for CHD (4.2%).",
   "source_quote": "Indications for postnatal testing for 22qDS beyond CHD included dysmorphic features (36.5%); noncardiac anomaly (14.5%), most commonly craniofacial/palatal; developmental delay (7.5%); abnormal newborn screen for SCID (4.6%); and/or failed pulse oximetry testing for CHD (4.2%).",
-  "notes": "Postnatal cohort n=244 diagnosed at median age 28 days (IQR 9-86 days)."
+  "notes": "Postnatal cohort n=244 diagnosed at median age 28 days (IQR 9-86 days). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer (MONDO:0018923, MONDO:0005453, HP:0001999, HP:0000174, HP:0001263, MONDO:0015974, NCBITaxon:9606); claim-only (semantic_triple: null, DESIGN.md A7) as multi-object clinical testing-indication breakdown; RTX-KG2 check N/A (no direct triple)."
 }

@@ -9,7 +9,18 @@
   "source_year": 2024,
   "source_date": "2024-03-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,11 +32,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +59,5 @@
   "knowledge_level": "statistical_association",
   "claim_text": "After adjusting for critical congenital heart disease, gestational age at birth, and site, infants with prenatally detected or suspected 22q11.2 deletion syndrome are significantly less likely to be delivered at a local community hospital than postnatally diagnosed infants (OR 0.11, 95% CI 0.06-0.23, P < .001).",
   "source_quote": "Perinatal and infant outcomes, adjusted for the presence of critical CHD, GA at birth, and site are depicted in Table 3 and Figure 3. The prenatal cohort patients were significantly less likely to deliver at a local community hospital (OR, 0.11; 95% CI, 0.06–0.23; P<001).",
-  "notes": "Abstract reports 5.1% vs 38.2% local community hospital delivery. PMC XML text renders P<001 (missing decimal point for P<.001)."
+  "notes": "Abstract reports 5.1% vs 38.2% local community hospital delivery. PMC XML text renders P<001 (missing decimal point for P<.001). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer (MONDO:0018923, MONDO:0005453, NCBITaxon:9606); claim-only (semantic_triple: null, DESIGN.md A7) for delivery-location clinical outcome by diagnosis timing; RTX-KG2 check N/A (no direct triple)."
 }
