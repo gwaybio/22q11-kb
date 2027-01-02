@@ -17,17 +17,42 @@
   "knowledge_level": "statistical_association",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0051607",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0045087",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "organism": "human",
   "tissue": "peripheral blood mononuclear cells",
   "assay": "5' single-cell RNA-seq",
-  "notes": "NK cells also showed an interferon signature and mRNA processing modules; monocytes did not share this enrichment.",
+  "notes": "NK cells also showed an interferon signature and mRNA processing modules; monocytes did not share this enrichment. Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606), SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (CL/UBERON/OBI/GO/HP); RTX-KG2 check unavailable (literature.rtx_kg2 absent) / N/A (claim-only). Claim-only (semantic_triple: null per DESIGN.md A7): multi-pathway enrichment in NK cells (no Disease->Pathway edge in edge_constraints.yaml).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
-  "cell_type": "natural killer cell"
+  "cell_type": "natural killer cell",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0002631",
+  "cell_type_id": "CL:0000623"
 }

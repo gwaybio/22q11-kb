@@ -1,7 +1,7 @@
 {
   "claim_id": null,
   "pending_id": "7a9345de",
-  "claim_text": "Peripheral blood na\u00efve CD4+ T cells from patients with 22q11.2 deletion syndrome exhibit upregulated expression of translation initiation, translation elongation, nonsense-mediated decay, response to amino acid deficiency, circadian rhythm, TNF, Smith-Magenis, and TWEAK pathways compared with healthy controls.",
+  "claim_text": "Peripheral blood naïve CD4+ T cells from patients with 22q11.2 deletion syndrome exhibit upregulated expression of translation initiation, translation elongation, nonsense-mediated decay, response to amino acid deficiency, circadian rhythm, TNF, Smith-Magenis, and TWEAK pathways compared with healthy controls.",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
@@ -11,23 +11,68 @@
   "source_year": 2025,
   "source_date": "2025-11-01",
   "source_tier": "primary",
-  "source_quote": "In na\u00efve CD4 T cells, the modules of translation initiation, nonsense mediated decay, response to amino acid deficiency, translation elongation, circadian rhythm, TNF, Smith Magenis, and Tweak pathways were upregulated (Supplemental Figure 1).",
+  "source_quote": "In naïve CD4 T cells, the modules of translation initiation, nonsense mediated decay, response to amino acid deficiency, translation elongation, circadian rhythm, TNF, Smith Magenis, and Tweak pathways were upregulated (Supplemental Figure 1).",
   "status": "pending",
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006413",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006414",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0000184",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0034198",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007623",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0033209",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "organism": "human",
   "tissue": "peripheral blood mononuclear cells",
   "assay": "5' single-cell RNA-seq",
-  "notes": "MSigDB C2 Canonical Pathways GSEA (fgsea) on Seurat FindMarkers results.",
+  "notes": "MSigDB C2 Canonical Pathways GSEA (fgsea) on Seurat FindMarkers results. Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606), SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (CL/UBERON/OBI/GO/HP); RTX-KG2 check unavailable (literature.rtx_kg2 absent) / N/A (claim-only). Claim-only (semantic_triple: null per DESIGN.md A7): multi-pathway GSEA upregulation in naive CD4+ T cells (no Disease->Pathway edge in edge_constraints.yaml; TWEAK/Smith-Magenis MSigDB modules lack canonical GO/REACT CURIEs).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
-  "cell_type": "na\u00efve CD4 T cell"
+  "cell_type": "naïve CD4 T cell",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0002631",
+  "cell_type_id": "CL:0000895"
 }

@@ -1,7 +1,7 @@
 {
   "claim_id": null,
   "pending_id": "5161603d",
-  "claim_text": "Peripheral blood terminal effector CD4+ T cells from patients with 22q11.2 deletion syndrome show upregulated expression of RNA translation and metabolism pathways, sharing most upregulated modules with na\u00efve CD4+ T cells plus additional translation-related pathways.",
+  "claim_text": "Peripheral blood terminal effector CD4+ T cells from patients with 22q11.2 deletion syndrome show upregulated expression of RNA translation and metabolism pathways, sharing most upregulated modules with naïve CD4+ T cells plus additional translation-related pathways.",
   "claim_type": "phenotype_association",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
@@ -11,23 +11,48 @@
   "source_year": 2025,
   "source_date": "2025-11-01",
   "source_tier": "primary",
-  "source_quote": "To contrast with the na\u00efve CD4 T cells, we evaluated terminal effector CD4 T cells where the impact of infections and homeostatic proliferation would be expected to be more pronounced. We saw almost the same pathways as in na\u00efve CD4 T cells with the addition of multiple additional pathways related to RNA translation or metabolism.",
+  "source_quote": "To contrast with the naïve CD4 T cells, we evaluated terminal effector CD4 T cells where the impact of infections and homeostatic proliferation would be expected to be more pronounced. We saw almost the same pathways as in naïve CD4 T cells with the addition of multiple additional pathways related to RNA translation or metabolism.",
   "status": "pending",
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006412",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0016070",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "organism": "human",
   "tissue": "peripheral blood mononuclear cells",
   "assay": "5' single-cell RNA-seq",
-  "notes": "Includes Medicus Reference translation initiation and Reactome eukaryotic translation initiation modules.",
+  "notes": "Includes Medicus Reference translation initiation and Reactome eukaryotic translation initiation modules. Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606), SRI Node Normalizer (khepri.core.batch_ground), and EBI OLS4 (CL/UBERON/OBI/GO/HP); RTX-KG2 check unavailable (literature.rtx_kg2 absent) / N/A (claim-only). Claim-only (semantic_triple: null per DESIGN.md A7): multi-pathway GSEA upregulation in terminal effector CD4+ T cells (no Disease->Pathway edge in edge_constraints.yaml).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
-  "cell_type": "terminal effector CD4 T cell"
+  "cell_type": "terminal effector CD4 T cell",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0002631",
+  "cell_type_id": "CL:0001044"
 }
