@@ -8,11 +8,39 @@
   "source_date": "2011-08-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0031752",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0009435",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "decreased inhibitory postsynaptic current frequency",
+    "object_id": "MP:0031752",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,18 +48,23 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
-  "cell_type_id": null,
-  "tissue_id": null,
+  "cell_type_id": "CL:0020072",
+  "tissue_id": "UBERON:0003881",
   "genotype": "Df(16)A+/-",
-  "genotype_id": null,
+  "genotype_id": "MGI:3798964",
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002178",
   "variant": null,
   "pending_id": "89975bbd",
   "claim_text": "In hippocampal CA1 pyramidal neurons of Df(16)A+/- mice, spontaneous inhibitory postsynaptic current (sIPSC) frequency is reduced by 22.9% (P = 0.01) relative to wild-type littermates, whereas miniature IPSC (mIPSC) frequency is unchanged.",
@@ -42,6 +75,6 @@
   "tissue": "hippocampus CA1",
   "cell_type": "CA1 pyramidal neuron",
   "assay": "whole-cell voltage-clamp electrophysiology",
-  "source_quote": "The rate of mIPSCs was not significantly different between genotypes suggesting that the number of functional GABAergic synapses on each neuron was similar between genotypes (Fig. 3B). However, there was a 22.9% (P = 0.01) decrease in the frequency of sIPSCs in Df(16)A+/− pyramidal neurons (Fig. 3A).",
-  "notes": "sIPSC and mIPSC amplitudes were also comparable between genotypes (Figs. 3D-E), and depolarization-induced suppression of inhibition (DSI) did not differ between genotypes (Fig. S2, p=0.67)."
+  "source_quote": "The rate of mIPSCs was not significantly different between genotypes suggesting that the number of functional GABAergic synapses on each neuron was similar between genotypes (Fig. 3B). However, there was a 22.9% (P = 0.01) decrease in the frequency of sIPSCs in Df(16)A+/\u2212 pyramidal neurons (Fig. 3A).",
+  "notes": "sIPSC and mIPSC amplitudes were also comparable between genotypes (Figs. 3D-E), and depolarization-induced suppression of inhibition (DSI) did not differ between genotypes (Fig. S2, p=0.67). Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer & EBI OLS4 (NCBITaxon:10090, MGI:3798964); RTX-KG2 TRAPI v1.4 returned HTTP 404."
 }
