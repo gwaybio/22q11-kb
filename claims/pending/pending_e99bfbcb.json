@@ -8,7 +8,13 @@
   "source_date": "2026-04-18",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +26,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +54,5 @@
   "assay": "long-read phased genome assembly and DupMasker / multiple sequence alignment annotation (n=133 human haplotypes)",
   "claim_text": "Base-pair sequence resolution of chromosome 22q11.2 LCRA and LCRD refines their basic higher-order repeat unit to 155 kbp—comprising a 105 kbp core flanked by 25 kbp inverted repeats—alongside three additional common repeats of 28, 41, and 120 kbp.",
   "source_quote": "Instead of the previously predicted ~160 kbp higher-order repeat (HOR) structure11,14, we refined the basic repeat unit to be of 155 kbp in length, consisting of a 105 kbp core flanked by 25 kbp long inverted repeats, (Supplementary Fig. 7), with base-pair resolution as opposed to the former prediction by optical mapping28. In addition to these repeats, we also define three other common repeats between LCRA and D of 28, 41, and 120 kbp in length, respectively, which adds up to a HOR structure composed of five common repeats (Fig. 2c, and Supplementary Fig. 8, “Methods”).",
-  "notes": "Results (SD population variation and higher-order structure). Refines the previously optical-mapping-predicted ~160 kbp HOR unit at base-pair resolution."
+  "notes": "Results (SD population variation and higher-order structure). Refines the previously optical-mapping-predicted ~160 kbp HOR unit at base-pair resolution. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome, project anchor for 22q11.2 LCRA/LCRD locus); context NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null, DESIGN.md A7): higher-order repeat unit sequence architecture observation has no applicable predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }

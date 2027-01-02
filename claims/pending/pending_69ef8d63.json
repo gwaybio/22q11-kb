@@ -8,7 +8,13 @@
   "source_date": "2026-04-18",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +26,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +54,5 @@
   "assay": "interchromosomal (trans) 105 kbp repeat orientation analysis across 233 diploid human genomes (HGSVC and HPRC2) and Bonferroni-corrected two-sided Fisher's exact test",
   "claim_text": "Based on interchromosomal (trans) orientation of 105 kbp repeat pairs between LCRA and LCRD across 233 diploid human genomes, East Asian ancestry is significantly enriched for haplotypes predicted to be predisposed to 22q11.2DS microdeletion (Bonferroni-corrected two-sided Fisher's exact test, p = 1.29e-7, OR = 0), without current epidemiological confirmation.",
   "source_quote": "In addition, we predict that individuals of East Asian ancestry are significantly enriched (Fisher’s exact test, two-sided, Bonferroni corrected, p = 1.29 × 10−7, odds ratio = 0) for predisposed haplotypes, although there is no epidemiological data at present to support this genomic prediction (Fig. 6c).",
-  "notes": "Results (Predisposition to 22q11.2DS predicted to differ by ancestry)."
+  "notes": "Results (Predisposition to 22q11.2DS predicted to differ by ancestry). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome); context NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null, DESIGN.md A7): East Asian ancestry trans-orientation predisposition prediction for 22q11.2DS microdeletion has no applicable predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }

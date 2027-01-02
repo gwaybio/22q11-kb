@@ -8,7 +8,13 @@
   "source_date": "2026-04-18",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +26,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +54,5 @@
   "assay": "intrachromosomal (cis) 105 kbp repeat orientation analysis across 133 human 22q11.2 haplotypes and Bonferroni-corrected two-sided Fisher's exact test",
   "claim_text": "Based on intrachromosomal (cis) orientation of 105 kbp repeat pairs between LCRA and LCRD across 133 human haplotypes, African-ancestry haplotypes are significantly more frequently predicted to be protected against 22q11.2DS microdeletion than non-African haplotypes (Bonferroni-corrected two-sided Fisher's exact test, p = 0.008, OR = 4.5).",
   "source_quote": "We find significantly more haplotypes of African ancestry are predicted as being protected against 22q11.2DS than those of non-African ancestry (Fisher’s exact test, two-sided, Bonferroni corrected, p = 0.008, odds ratio: 4.5) (Fig. 5c).",
-  "notes": "Results (Predisposition to 22q11.2DS predicted to differ by ancestry). Haplotypes with >=75% of LCRA-D 105 kbp pairs in reverse orientation were classified as protected."
+  "notes": "Results (Predisposition to 22q11.2DS predicted to differ by ancestry). Haplotypes with >=75% of LCRA-D 105 kbp pairs in reverse orientation were classified as protected. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome); context NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null, DESIGN.md A7): ancestry-stratified cis-orientation predisposition prediction for 22q11.2DS microdeletion has no applicable predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }

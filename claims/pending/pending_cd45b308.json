@@ -8,7 +8,13 @@
   "source_date": "2026-04-18",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +26,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +54,5 @@
   "assay": "long-read phased genome assembly and paralog-specific variant (PSV) breakpoint mapping",
   "claim_text": "Sequence-resolved breakpoint mapping of large chromosome 22q11.2 LCRA-D inversions localizes the HG01888-H1 breakpoint to a ~12.5 kbp segment within inversely oriented 25 kbp repeat units in LCRA and LCRD, and similarly narrows the NA19315 and HG03239 LCRA-D inversion breakpoints to the vicinity of the 25 kbp repeat unit.",
   "source_quote": "Detailed analysis of HG01888-H1, for example, refines the breakpoint to a ~12.5 kbp segment mapping within inversely oriented 25 kbp repeat units (Fig. 4d, and Supplementary Fig. 39, “Methods”). Similarly, we mapped A-to-D inversion breakpoints in samples NA19315 and HG03239. Despite these inverted haplotypes being more complex than in HG01888, we narrowed down the inversion breakpoint to the vicinity of the 25 kbp repeat unit (Supplementary Fig. 40).",
-  "notes": "Results (Population stratification of chromosome 22q11.2 inversions). Three adjacent sentences verbatim."
+  "notes": "Results (Population stratification of chromosome 22q11.2 inversions). Three adjacent sentences verbatim. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome, project anchor for 22q11.2 LCRA-D inversion breakpoints); context NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null, DESIGN.md A7): structural inversion breakpoint localization within 25 kbp repeat units has no applicable predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }

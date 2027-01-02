@@ -8,7 +8,13 @@
   "source_date": "2026-04-18",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +26,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +54,5 @@
   "assay": "long-read phased genome assembly across 133 diverse human 22q11.2 haplotypes",
   "claim_text": "The two most abundant chromosome 22q11.2 LCRA haplogroups (haplogroups 4 and 5, median 383.3 kbp) differ only by an inversion of the 105 kbp repeat unit and are population-stratified, with haplogroup 4 almost exclusive to non-African ancestries and haplogroup 5 enriched among African ancestries.",
   "source_quote": "The two most abundant haplotype groups (4 and 5) are comparatively short for LCRA (median: 383.3 kbp) but population stratified. Haplogroup 4, for example, is composed almost exclusively of haplotypes of non-African ancestry while haplogroup 5 is enriched among Africans and they differ only by an inversion of the 105 kbp repeat unit (Fig. 2c).",
-  "notes": "Results (SD population variation and higher-order structure)."
+  "notes": "Results (SD population variation and higher-order structure). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome, project anchor for 22q11.2 LCRA locus); context NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null, DESIGN.md A7): population-stratified LCRA haplogroup inversion structure has no applicable predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }

@@ -8,7 +8,13 @@
   "source_date": "2026-04-18",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +26,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +54,5 @@
   "assay": "long-read genome assembly (HPRC2 n=232, HGSVC n=65) and pooled Strand-seq (n=279)",
   "claim_text": "Across HPRC2 (n=232), HGSVC (n=65), and pooled Strand-seq (n=279) human datasets, 11 distinct large-scale chromosome 22q11.2 inversions (mean 1.9 Mbp) exist, including seven carriers of ~2.28 Mbp LCRA-D inversions spanning the 22q11.2DS critical region (five independent recurrent mutations, each at <1% population frequency).",
   "source_quote": "Among available genome assemblies from the HPRC2 (release 2; n = 232) and HGSVC (n = 65) as well as pooled Strand-seq data34 (n = 279), we identified 11 distinct large-scale inversions (mean size 1.9 Mbp) (Supplementary Data 3, and Supplementary Fig. 32, “Data availability”). These include seven carriers of the largest (~2.28 Mbp) A-D inversion extending across the chromosome 22q11.2DS critical region. Based on haplotype analysis, five of these are predicted to be, in fact, independent, recurrent mutations and, thus, each large inversion is extremely rare, occurring at a frequency <1% in the population (Fig. 4a, and Supplementary Fig. 33).",
-  "notes": "Results (Population stratification of chromosome 22q11.2 inversions). Three adjacent sentences verbatim."
+  "notes": "Results (Population stratification of chromosome 22q11.2 inversions). Three adjacent sentences verbatim. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome); context NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null, DESIGN.md A7): population frequency and recurrence observation of large-scale 22q11.2 inversions has no applicable predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }

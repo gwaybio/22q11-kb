@@ -8,7 +8,13 @@
   "source_date": "2026-04-18",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +26,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +54,5 @@
   "assay": "SNP haplotype concordance genotyping in 1000 Genomes Project (n=3202) and single-cell Strand-seq validation",
   "claim_text": "Strand-seq validation in the 1000 Genomes Project (n=3202) confirms germline transmission (five parent-child duos) of the large ~2.28 Mbp LCRA-D inversion haplotype (HG01888-H1), with a worldwide allele frequency of 0.16% (8/5008 unrelated haplotypes) and 7 of 8 unrelated carriers originating from African populations.",
   "source_quote": "Among the 13, five correspond to parent–child duos, confirming germline transmission of the event (as opposed to potential somatic rearrangements). Thus, we identified eight unrelated carriers for an estimated worldwide allele frequency of 0.16% (8 out of 5008 haplotypes from 2504 unrelated individuals) of this particular inverted haplotype. There was, however, almost complete stratification of this inversion between African and non-African samples with 7/8 being identified from 1KGP samples collected from the African continent (Fig. 4b).",
-  "notes": "Results (Population stratification of chromosome 22q11.2 inversions). Three adjacent sentences verbatim; the single non-African carrier (PUR-HG01102/3) had an ancestrally African segment."
+  "notes": "Results (Population stratification of chromosome 22q11.2 inversions). Three adjacent sentences verbatim; the single non-African carrier (PUR-HG01102/3) had an ancestrally African segment. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:9606): MONDO:0018923 (22q11.2 deletion syndrome, project anchor for 22q11.2 LCRA-D inversion); context NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null, DESIGN.md A7): germline transmission and population allele frequency of LCRA-D inversion haplotype HG01888-H1 has no applicable predicate in edge_constraints.yaml; RTX-KG2 triple check N/A."
 }
