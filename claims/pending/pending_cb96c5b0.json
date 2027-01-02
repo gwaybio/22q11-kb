@@ -12,12 +12,30 @@
   "source_year": 2026,
   "source_date": "2026-09-08",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Case report (n = 1) of a full-term female neonate with FISH-confirmed 22q11.2 deletion syndrome (DiGeorge syndrome). Echocardiography and cardiac CT confirmed IAA type C (discontinuity between right and left common carotid arteries) with aberrant right subclavian artery forming a partial vascular ring, large (9 mm) PDA, small LVOT (2.5 mm, Z-score -3.5), small bicuspid aortic valve (annulus 2.7 mm, Z-score -5.2), small ascending aorta (3.7 mm, Z-score -3.3), large perimembranous VSD, and secundum ASD, alongside dysmorphic facial features (micrognathia, low-set ears, peaked nose, small mouth/lips, no cleft lip/palate).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011614",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Case report (n = 1) of a full-term female neonate with FISH-confirmed 22q11.2 deletion syndrome (DiGeorge syndrome). Echocardiography and cardiac CT confirmed IAA type C (discontinuity between right and left common carotid arteries) with aberrant right subclavian artery forming a partial vascular ring, large (9 mm) PDA, small LVOT (2.5 mm, Z-score -3.5), small bicuspid aortic valve (annulus 2.7 mm, Z-score -5.2), small ascending aorta (3.7 mm, Z-score -3.3), large perimembranous VSD, and secundum ASD, alongside dysmorphic facial features (micrognathia, low-set ears, peaked nose, small mouth/lips, no cleft lip/palate). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (UBERON): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0011614 (Interrupted aortic arch type C); context NCBITaxon:9606 (Homo sapiens), UBERON:0001508 (arch of aorta); compound assay ungrounded. RTX-KG2 check unavailable (literature.rtx_kg2 module absent).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Interrupted aortic arch type C",
+    "object_id": "HP:0011614",
+    "result_polarity": "positive"
+  },
   "source_tier": "primary",
   "source_quote": "Here, we present a case of a full-term neonate diagnosed with IAA type C and confirmed to have 22q11.2 deletion syndrome.",
   "bel_notation": null,
@@ -26,11 +44,18 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "aortic arch",
+  "tissue_id": "UBERON:0001508",
   "assay": "echocardiography, cardiac computed tomography, and fluorescence in situ hybridization"
 }
