@@ -9,20 +9,43 @@
   "source_tier": "primary",
   "status": "pending",
   "agent_type": "text_mining_agent",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "ADGRV1",
+    "subject_id": "NCBIGene:84059",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Tetralogy of Fallot",
+    "object_id": "HP:0001636",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:84059",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "heart",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000948",
   "genotype": "hemizygous 22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
@@ -34,6 +57,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "a742d612",
@@ -43,5 +71,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "The top SNP, rs6893710, is located in intron 47 of GPR98 and had a MAP of 0.058 in TOF cases, but 0.015 in controls, giving an OR of 4.05 (P=1.04×10−6) per copy of the C allele in the 22q11.2DS cohort (Table 2).",
-  "notes": "Suggestive association (did not reach genome-wide significance 5x10^-8; evidence strength 2). Represents cluster 3 of 14 SNPs in modest LD with rs12519770 (D'=0.84, r^2=0.02); retained suggestive association in conditional logistic regression conditioning on rs12519770 (P=3.92x10^-5), suggesting a potentially independent secondary signal. Note paper typo in verbatim quote: 'MAP' for 'MAF'."
+  "notes": "Suggestive association (did not reach genome-wide significance 5x10^-8; evidence strength 2). Represents cluster 3 of 14 SNPs in modest LD with rs12519770 (D'=0.84, r^2=0.02); retained suggestive association in conditional logistic regression conditioning on rs12519770 (P=3.92x10^-5), suggesting a potentially independent secondary signal. Note paper typo in verbatim quote: 'MAP' for 'MAF'. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: NCBIGene:84059 (ADGRV1 / GPR98, Homo sapiens), HP:0001636 (Tetralogy of Fallot), MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens), UBERON:0000948 (heart)."
 }

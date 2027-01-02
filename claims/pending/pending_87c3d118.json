@@ -9,20 +9,43 @@
   "source_tier": "primary",
   "status": "pending",
   "agent_type": "text_mining_agent",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "ADGRV1",
+    "subject_id": "NCBIGene:84059",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Tetralogy of Fallot",
+    "object_id": "HP:0001636",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:84059",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "heart",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000948",
   "genotype": "hemizygous 22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
@@ -34,6 +57,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "87c3d118",
@@ -43,5 +71,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "Three SNPs mapping to intron 61 of GPR98 (G-protein–coupled receptor 98) were significantly associated with TOF. The genotyped SNP, rs12519770 (P=2.98×10−8), and imputed SNPs, rs7720206 (P=2.22×10−8) and chr5: 90 067 043:D (P=2.10×10−8), showed the strongest association (Figure 2A, Table 2).",
-  "notes": "Case-control GWAS of 326 22q11.2DS subjects with TOF vs 566 22q11.2DS subjects with normal cardiac anatomy (genomic inflation lambda=1.02). For rs12519770, the A allele frequency was 0.58 in TOF cases vs 0.45 in controls (OR=1.69 per copy, P=3.2x10^-8; ancestry-stratified meta-analysis across white, Admixed, and African subgroups P=4.43x10^-8, same OR direction in all subcohorts). Evidence strength 3 because the study lacks an independent replication cohort. A second SNP cluster in GPR98 intron 74 (top SNP rs6889138, G allele OR=1.68, P=1.72x10^-7) attenuated to P=0.002 when conditioned on rs12519770."
+  "notes": "Case-control GWAS of 326 22q11.2DS subjects with TOF vs 566 22q11.2DS subjects with normal cardiac anatomy (genomic inflation lambda=1.02). For rs12519770, the A allele frequency was 0.58 in TOF cases vs 0.45 in controls (OR=1.69 per copy, P=3.2x10^-8; ancestry-stratified meta-analysis across white, Admixed, and African subgroups P=4.43x10^-8, same OR direction in all subcohorts). Evidence strength 3 because the study lacks an independent replication cohort. A second SNP cluster in GPR98 intron 74 (top SNP rs6889138, G allele OR=1.68, P=1.72x10^-7) attenuated to P=0.002 when conditioned on rs12519770. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: NCBIGene:84059 (ADGRV1 / GPR98, Homo sapiens), HP:0001636 (Tetralogy of Fallot), MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens), UBERON:0000948 (heart)."
 }

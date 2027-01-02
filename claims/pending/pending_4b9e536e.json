@@ -11,18 +11,39 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "heart",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000948",
   "genotype": "hemizygous 22q11.2 deletion (all deleted for TBX1 in LCR22A-B; majority typical 3 Mb LCR22A-D deletion)",
   "genotype_id": null,
   "construct": null,
@@ -34,6 +55,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "4b9e536e",
@@ -43,5 +69,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
   "source_quote": "In this cohort, neither sex nor deletion size were significantly associated with CHD in general or with TOF specifically (P>0.05).",
-  "notes": "Negative association result in n=1,472 unrelated 22q11.2DS subjects (all carrying hemizygous deletion of TBX1 in LCR22A-B); assessed by logistic regression adjusted for the first 4 principal components of race/ethnicity."
+  "notes": "Negative association result in n=1,472 unrelated 22q11.2DS subjects (all carrying hemizygous deletion of TBX1 in LCR22A-B); assessed by logistic regression adjusted for the first 4 principal components of race/ethnicity. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO/UBERON); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) as a null statistical association finding for non-gene covariates (sex and deletion size). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001627 (Abnormal heart morphology), MONDO:0005453 (congenital heart disease), HP:0001636 (Tetralogy of Fallot), NCBITaxon:9606 (Homo sapiens), UBERON:0000948 (heart)."
 }

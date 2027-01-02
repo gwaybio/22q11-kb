@@ -11,12 +11,53 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:84059",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4208",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1070",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:153364",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:10622",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:116068",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:57561",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": "28 human cell lines (including GM12878 and H1 embryonic stem cells)",
   "cell_line_id": null,
   "cell_type": null,
@@ -34,6 +75,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "5634e38a",
@@ -43,5 +89,5 @@
   "evidence_type": "ECO:0007672",
   "knowledge_level": "observation",
   "source_quote": "In addition to GPR98, this region includes 6 additional genes (Figure 3; Figure IV in the Data Supplement), including 5 protein coding genes within the 2.3 Mb TAD: MEF2C (Myocyte enhancer factor 2C), CETN3 (Centrin 3), MBLAC2 (Metallo-β-lactamase domain containing 2), POLR3G (RNA polymerase III subunit G), and LYSMD3 (LysM, putative peptidoglycan-binding, domain containing 3). One gene, ARRDC3 (Arrestin domain containing 3), maps downstream of GPR98, but it is in a different TAD (Figure 3).",
-  "notes": "Reanalysis of published Hi-C chromatin interaction maps from 28 human cell lines (H1 ESCs, GM12878 lymphoblastoid cells, cancer cell lines) across a 3.3 Mb 5q14.3 interval. Same TAD triangle structure occurred in most cell lines examined, indicating shared 3D chromatin domain between GPR98 and MEF2C (~2 Mb upstream), though direct regulatory interaction in cardiac outflow tract progenitors was not experimentally tested."
+  "notes": "Reanalysis of published Hi-C chromatin interaction maps from 28 human cell lines (H1 ESCs, GM12878 lymphoblastoid cells, cancer cell lines) across a 3.3 Mb 5q14.3 interval. Same TAD triangle structure occurred in most cell lines examined, indicating shared 3D chromatin domain between GPR98 and MEF2C (~2 Mb upstream), though direct regulatory interaction in cardiac outflow tract progenitors was not experimentally tested. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) as a 3D chromatin TAD co-localization observation with no applicable Biolink predicate. Entities: NCBIGene:84059 (ADGRV1 / GPR98), NCBIGene:4208 (MEF2C), NCBIGene:1070 (CETN3), NCBIGene:153364 (MBLAC2), NCBIGene:10622 (POLR3G), NCBIGene:116068 (LYSMD3), NCBIGene:57561 (ARRDC3), HP:0001636 (Tetralogy of Fallot), NCBITaxon:9606 (Homo sapiens)."
 }
