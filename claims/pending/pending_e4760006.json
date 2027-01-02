@@ -13,12 +13,31 @@
   "status": "pending",
   "source_tier": "primary",
   "source_quote": "Ventral otic derivatives including the cochlear duct and cochleovestibular ganglia failed to develop in the absence of Shh.",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Shh",
+    "subject_id": "NCBIGene:20423",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Cochlear aplasia",
+    "object_id": "HP:0011375",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20423",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011375",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "mouse",
+  "organism_id": "NCBITaxon:10090",
   "tissue": "cochlear duct and cochleovestibular ganglia",
   "genotype": "Shh(-/-)",
   "curation_history": [
@@ -26,7 +45,12 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
-  "notes": "Full text unavailable, extracted from abstract (PMC187441 XML disabled by publisher; PMC HTML and publisher site gated by bot walls)."
+  "notes": "Full text unavailable, extracted from abstract (PMC187441 XML disabled by publisher; PMC HTML and publisher site gated by bot walls). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer + OLS HPO (taxon NCBITaxon:10090 for mouse Shh; HP:0011375 Cochlear aplasia captures cochlear duct developmental failure, no distinct HPO term for cochleovestibular ganglia aplasia); tissue_id omitted for compound tissue; genotype_id omitted (specific MGI allele not stated in abstract); RTX-KG2 unavailable (literature.rtx_kg2 module missing)."
 }
