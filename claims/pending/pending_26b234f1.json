@@ -11,7 +11,28 @@
   "source_date": "2025-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:20106",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:28918",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:18357",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,18 +43,23 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "urine",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001088",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +69,5 @@
   "pending_id": "26b234f1",
   "claim_text": "Urinary vanillylmandelic acid (VMA), a major metabolite of adrenaline and noradrenaline, does not differ between individuals with 22q11.2 deletion syndrome (n = 10) and healthy controls (n = 10; fold change 1.06 in primary analysis and 1.13 in sensitivity analysis).",
   "source_quote": "However, vanillylmandelic acid, a major metabolite of adrenaline and noradrenaline, did not differ between groups in our dataset (FC = 1.06 in primary analysis; 1.13 in sensitive analysis).",
-  "notes": "Negative/null finding in exploratory cohort (n = 10 22q11.2DS vs n = 10 HC). Note paper typo 'sensitive analysis' preserved verbatim in source_quote."
+  "notes": "Negative/null finding in exploratory cohort (n = 10 22q11.2DS vs n = 10 HC). Note paper typo 'sensitive analysis' preserved verbatim in source_quote. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (NCBITaxon:9606; UBERON:0001088); RTX-KG2 local check unavailable (no literature.rtx_kg2 module)."
 }

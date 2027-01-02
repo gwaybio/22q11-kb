@@ -11,7 +11,23 @@
   "source_date": "2025-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17203",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5625",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,18 +38,23 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "urine",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001088",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +64,5 @@
   "pending_id": "e8bf6dc8",
   "claim_text": "In a post hoc analysis excluding one healthy control outlier, urinary proline shows a 2.1-fold increase in individuals with 22q11.2 deletion syndrome (n = 10) compared with healthy controls (n = 9; Wilcoxon rank-sum test p = 0.022), although proline was excluded from primary analysis due to high missingness.",
   "source_quote": "Proline, previously reported to be elevated in the blood owing to PRODH haploinsufficiency, 6 , 7 was excluded from the primary analysis because of high missingness. However, a post hoc test after outlier removal showed a 2.1‐fold increase (Wilcoxon test, p = 0.022).",
-  "notes": "Post hoc analysis after removing one HC outlier (n = 9 HC vs n = 10 22q11.2DS); proline did not pass the modified 80% missingness filter in the primary analysis. Unadjusted Wilcoxon p = 0.022."
+  "notes": "Post hoc analysis after removing one HC outlier (n = 9 HC vs n = 10 22q11.2DS); proline did not pass the modified 80% missingness filter in the primary analysis. Unadjusted Wilcoxon p = 0.022. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (NCBITaxon:9606; UBERON:0001088); RTX-KG2 local check unavailable (no literature.rtx_kg2 module)."
 }

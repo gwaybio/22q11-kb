@@ -11,7 +11,18 @@
   "source_date": "2025-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:43355",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -22,18 +33,23 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "urine",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0001088",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +59,5 @@
   "pending_id": "83ebe7c0",
   "claim_text": "Urinary 3-indoxylsulfuric acid (3-IS) is significantly elevated in individuals with 22q11.2 deletion syndrome (n = 10) compared with age- and sex-matched healthy controls (n = 10; FDR q < 0.20, fold change > 1.5) and shows a strong negative loading on PC2 (r = -0.66).",
   "source_quote": "In addition, TMAO was elevated, 3‐IS showed a relatively strong loading on PC2 (r = −0.66), and citrulline was decreased in 22qDS, indicating the presence of microbial dysbiosis and intestinal dysfunction.",
-  "notes": "Exploratory cohort (n = 10 22q11.2DS vs n = 10 HC; Abstract reports 3-indoxylsulfuric acid among significantly elevated metabolites at FDR q < 0.20 and FC > 1.5). 3-IS is a tryptophan-derived gut microbial metabolite."
+  "notes": "Exploratory cohort (n = 10 22q11.2DS vs n = 10 HC; Abstract reports 3-indoxylsulfuric acid among significantly elevated metabolites at FDR q < 0.20 and FC > 1.5). 3-IS is a tryptophan-derived gut microbial metabolite. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (NCBITaxon:9606; UBERON:0001088); RTX-KG2 local check unavailable (no literature.rtx_kg2 module)."
 }
