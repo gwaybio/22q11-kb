@@ -8,7 +8,28 @@
   "source_date": "2024-06-25",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002167",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +41,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +69,5 @@
   "knowledge_level": "observation",
   "assay": "ICF checklist for 22q11.2DS and ABFW Test of Childhood Language",
   "source_quote": "We observed that 22q11.2DS children experience significant intellectual, cognitive, and speech impairment across ICF Body Function domains (Table 2). This is especially identified in the items related to fluency and rhythm of speech and intellectual functions, where we had the highest number for confirmed impairment (n = 5).",
-  "notes": "Fluency and rhythm of speech and intellectual functions were the two ICF Body Function categories with the highest confirmed impairment frequency (5/7 children)."
+  "notes": "Fluency and rhythm of speech and intellectual functions were the two ICF Body Function categories with the highest confirmed impairment frequency (5/7 children). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer + OLS4 HPO (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-domain ICF Body Function summary combining two distinct impairments (speech fluency/rhythm and intellectual functions). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002167 (Abnormal speech pattern), HP:0001249 (Intellectual disability), HP:0100543 (Cognitive impairment); Context: NCBITaxon:9606 (Homo sapiens)."
 }

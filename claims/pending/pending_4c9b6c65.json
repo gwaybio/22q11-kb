@@ -8,11 +8,34 @@
   "source_date": "2024-06-25",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001249",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Cognitive impairment",
+    "object_id": "HP:0100543",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,10 +43,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +71,5 @@
   "knowledge_level": "observation",
   "assay": "Wechsler Abbreviated Scale of Intelligence (WASI)",
   "source_quote": "Finally, in the full-scale IQ, two children had low-average IQ, one had an IQ in the borderline range, and three had an extremely low full-scale IQ. In sum, we found that children with 22q11.2DS had significant deficits across all cognitive measures: full-scale IQ, verbal IQ, and performance IQ scores.",
-  "notes": "Six of seven enrolled 22q11.2DS children (aged 7-12 years, mean 10.28 +/- 2.05) completed WASI testing; Discussion notes 4/6 had FSIQ < 70. Verbal IQ: 1 average, 1 low-average, 2 borderline, 2 extremely low; performance IQ: 2 low-average, 3 borderline, 1 extremely low."
+  "notes": "Six of seven enrolled 22q11.2DS children (aged 7-12 years, mean 10.28 +/- 2.05) completed WASI testing; Discussion notes 4/6 had FSIQ < 70. Verbal IQ: 1 average, 1 low-average, 2 borderline, 2 extremely low; performance IQ: 2 low-average, 3 borderline, 1 extremely low. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer + OLS4 HPO (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), HP:0001249 (Intellectual disability); Context: NCBITaxon:9606 (Homo sapiens)."
 }
