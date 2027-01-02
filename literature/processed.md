@@ -872,3 +872,4 @@
 | Kirk 2007 | 17668378 | 14 | 2027-01-01 | 585e497d, f813d011, 80544e54, 4ee0bcbc, d9d1ed51, e7898ffe, bfd64086, c15c3cff, 77009457, 9e3b7b86, 39f6eb81, 6089f894, 2070adb7, 33020b44 |
 | Ghosh 2009 | 19204083 | 14 | 2027-01-01 | 8d492b20, b4ba266f, bba9bb16, 4c36479e, f60f373d, 5c72d8aa, 73d29581, 923f52f8, 4b477cf9, 1c68955f, 7e48ffb0, a81e3a27, e1202ea6, 9b150d4a |
 | Pulichino 2003 | 12651888 | 0 | 2027-01-01 | out of scope (0 claims) |
+| Gonzalez 2009 | 19082649 | 0 | 2027-01-01 | out of scope (0 claims) |
