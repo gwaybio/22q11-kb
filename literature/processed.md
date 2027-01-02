@@ -934,3 +934,4 @@
 | Boen 2026 | 42238402 | 13 | 2027-01-01 | pending_820df10a,pending_1fa08b7a,pending_0d8ad394,pending_c752b551,pending_29c38c8b,pending_ec0cb673,pending_b1ce012b,pending_4ce6d3d7,pending_ca16c59d,pending_7b0b5f89,pending_6709ce60,pending_00c9e60b,pending_d31e49b0 |
 | Berardelli 2026 | 42211080 | 10 | 2027-01-01 | ee0a367e, 0a97a41f, 9c390518, 20477e7d, 9c185642, 4ffe47a4, 21c5f134, 2c462994, c9efc3bb, 566e3823 |
 | Moraleda-Sepúlveda 2026 | 42192283 | 6 | 2027-01-01 | 63b89d91,608dd7e8,ff304e6b,f568b14b,e79a9a98,b8e82148 |
+| Strafacci 2026 | 42176704 | 6 | 2027-01-01 | pending_b1dcd0b2, pending_dae38ac3, pending_6badf87a, pending_5fdb3372, pending_f3ec282a, pending_c61a1d19 |
