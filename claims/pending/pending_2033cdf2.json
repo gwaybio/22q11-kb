@@ -10,27 +10,52 @@
   "source_date": "2022-02-07",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002895",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Papillary thyroid carcinoma",
+    "object_id": "HP:0002895"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "2033cdf2",
   "claim_type": "phenotype_association",
   "claim_text": "Papillary thyroid cancer can occur in an adult with fluorescence in situ hybridization-confirmed chromosome 22q11.2 deletion syndrome.",
   "source_quote": "The facial features made us suspect the 22q11 microdeletion syndrome, and the diagnosis was later confirmed by fluorescence in situ hybridization. To our knowledge, this is the third reported case of papillary thyroid cancer with chromosome 22q11 deletion syndrome.2,3",
   "tissue": "thyroid",
+  "tissue_id": "UBERON:0002046",
   "assay": "fluorescence in situ hybridization",
-  "notes": "Single case report (26-year-old man); hemithyroidectomy for multinodular goiter revealed an incidental 1.9-cm unifocal papillary carcinoma without vascular invasion or lymphatic involvement; authors note this is the third reported case of papillary thyroid cancer with 22q11.2DS."
+  "assay_id": "OBI:0003094",
+  "notes": "Single case report (26-year-old man); hemithyroidectomy for multinodular goiter revealed an incidental 1.9-cm unifocal papillary carcinoma without vascular invasion or lymphatic involvement; authors note this is the third reported case of papillary thyroid cancer with 22q11.2DS. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/UBERON/OBI): MONDO:0018923 (22q11.2 deletion syndrome, Disease), HP:0002895 (Papillary thyroid carcinoma, Phenotype; normalizes to MONDO:0005075 thyroid gland papillary carcinoma, kept as HP Phenotype for HAS_PHENOTYPE range); context NCBITaxon:9606 (Homo sapiens), UBERON:0002046 (thyroid gland), OBI:0003094 (fluorescence in-situ hybridization assay). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0002895. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }

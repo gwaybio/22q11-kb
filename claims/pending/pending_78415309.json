@@ -10,7 +10,33 @@
   "source_date": "2022-02-07",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17823",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:3311",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:27300",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,14 +47,20 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "78415309",
   "claim_type": "drug_response",
   "claim_text": "In an adult with 22q11.2 deletion syndrome and severe hypocalcemia, increasing calcitriol to 0.25 ug twice daily alongside oral calcium carbonate and ergocalciferol normalized albumin-corrected serum calcium to 9.1 mg/dL at 1 month and 9.4 mg/dL at 2 months.",
   "source_quote": "Calcitriol was increased to 0.25 μg twice a day. The patient was continued on calcium carbonate and ergocalciferol, and repeat laboratory investigation showed albumin-corrected total calcium level of 9.1 mg/dL 1 month later and 9.4 mg/dL 2 months later.",
-  "notes": "Single case report (26-year-old man with FISH-confirmed 22q11.2DS); initial regimen was calcium carbonate 1000 mg orally 3 times daily, ergocalciferol 50,000 IU weekly, and calcitriol 0.25 ug daily (albumin-corrected calcium rose from 6.1 to 7.1 mg/dL at 2 weeks before calcitriol dose increase)."
+  "notes": "Single case report (26-year-old man with FISH-confirmed 22q11.2DS); initial regimen was calcium carbonate 1000 mg orally 3 times daily, ergocalciferol 50,000 IU weekly, and calcitriol 0.25 ug daily (albumin-corrected calcium rose from 6.1 to 7.1 mg/dL at 2 weeks before calcitriol dose increase). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): CHEBI:17823 (Calcitriol), CHEBI:3311 (Calcium carbonate), CHEBI:27300 (Ergocalciferol), HP:0002901 (Hypocalcemia), MONDO:0018923 (22q11.2 deletion syndrome); context NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null) per DESIGN.md A7: multi-agent combination regimen dose titration with quantitative serum calcium normalization outcome. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }

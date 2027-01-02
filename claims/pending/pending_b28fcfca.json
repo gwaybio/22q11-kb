@@ -10,7 +10,38 @@
   "source_date": "2022-02-07",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100512",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002135",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000121",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,14 +52,20 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "b28fcfca",
   "claim_type": "phenotype_association",
   "claim_text": "In an adult with 22q11.2 deletion syndrome, severe hypocalcemia (albumin-corrected calcium 6.1 mg/dL; ionized calcium 2.8 mg/dL) with hypoparathyroidism (PTH 10 pg/mL) and vitamin D deficiency (25-hydroxyvitamin D 12.21 ng/mL) can occur without basal ganglia calcifications or nephrocalcinosis.",
   "source_quote": "Laboratory data obtained preoperatively showed serum albumin-corrected calcium level of 6.1 mg/dL (1.57 mmol/L; normal level: 8.7-10.4 mg/dL), ionized calcium level of 2.8 mg/dL (1 mmol/L; normal level: 4.5-5.3 mg/dL), PTH level of 10 pg/mL (normal level: 11.1-79.5 pg/mL), 25-hydroxyvitamin D level of 12.21 ng/mL (normal level: 25- 80 ng/mL), TSH level of 1.758 μIU/mL (normal level: 0.4- 4.7 μIU/mL), free T4 level of 0.73 ng/dL (normal level: 0.58-1.76 ng/dL), creatinine level of 0.82 mg/dL (normal level: 0.60- 1.60 mg/dL), and eGFR of >90 mL/min. X-rays of his skull and abdomen were normal, without any basal ganglia calcifications or nephrocalcinosis, respectively.",
-  "notes": "Single case report of a 26-year-old man with FISH-confirmed 22q11.2DS presenting with newly diagnosed hypoparathyroidism; ECG QT interval was 440 ms (normal: 400-440 ms) and Chvostek and Trousseau signs were negative."
+  "notes": "Single case report of a 26-year-old man with FISH-confirmed 22q11.2DS presenting with newly diagnosed hypoparathyroidism; ECG QT interval was 440 ms (normal: 400-440 ms) and Chvostek and Trousseau signs were negative. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO): MONDO:0018923 (22q11.2 deletion syndrome), HP:0002901 (Hypocalcemia), HP:0000829 (Hypoparathyroidism; normalizes to MONDO:0001220, kept as HP Phenotype consistent with accepted claims), HP:0100512 (Decreased circulating vitamin D concentration; normalizes to MONDO:0100471), HP:0002135 (Basal ganglia calcification), HP:0000121 (Nephrocalcinosis; normalizes to MONDO:0001567); context NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null) per DESIGN.md A7: compound clinical/biochemical presentation with multiple co-occurring phenotypes and absence of complications. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }
