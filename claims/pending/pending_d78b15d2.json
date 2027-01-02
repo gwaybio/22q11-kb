@@ -12,14 +12,37 @@
   "status": "pending",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Antinuclear antibody positivity",
+    "object_id": "HP:0003493",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0003493",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0007179",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -37,11 +60,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "d78b15d2",
   "claim_type": "phenotype_association",
   "claim_text": "An adult patient with 22q11.2 deletion syndrome had an elevated antinuclear antibody (ANA) titer without developing a clinical autoimmune syndrome.",
   "source_quote": "Echocardiogram was performed and was normal without any structural abnormalities. She did not develop any autoimmune syndromes despite elevated ANA titer.",
-  "notes": "Single adult case report (21-year-old female). ANA titer was 1:320; serum and CSF autoimmune encephalopathy panels, C3/C4 complement, and other tested autoantibodies were negative/normal."
+  "notes": "Single adult case report (21-year-old female). ANA titer was 1:320; serum and CSF autoimmune encephalopathy panels, C3/C4 complement, and other tested autoantibodies were negative/normal. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and OLS4 (HP/OBI)."
 }

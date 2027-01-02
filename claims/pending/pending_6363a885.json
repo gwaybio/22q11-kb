@@ -12,14 +12,42 @@
   "status": "pending",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "paliperidone",
+    "subject_id": "CHEBI:83804",
+    "predicate": "TREATS",
+    "object": "Psychosis",
+    "object_id": "HP:0000709",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:83804",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:8871",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -37,11 +65,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "6363a885",
   "claim_type": "drug_response",
   "claim_text": "In an adult patient with 22q11.2 deletion syndrome and psychosis that showed no appreciable benefit from multiple prior antipsychotics (including risperidone), switching to paliperidone produced significant clinical improvement.",
   "source_quote": "Our patient was initially started on multiple antipsychotics by her psychiatrist without an appreciable benefit. She was then switched to paliperidone with a significant improvement.",
-  "notes": "Single adult case report (n=1). Prior psychiatric regimen reported in Case Presentation included valproic acid 500 mg nightly and risperidone with little effect."
+  "notes": "Single adult case report (n=1). Prior psychiatric regimen reported in Case Presentation included valproic acid 500 mg nightly and risperidone with little effect. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and OLS4 (HP/OBI)."
 }

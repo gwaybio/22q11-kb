@@ -12,36 +12,59 @@
   "status": "pending",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Dandy-Walker malformation",
+    "object_id": "HP:0001305",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001305",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "brain",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000955",
   "genotype": "22q11.2 microdeletion",
   "genotype_id": null,
   "construct": null,
   "assay": "brain magnetic resonance imaging (MRI)",
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "8d55a410",
   "claim_type": "phenotype_association",
   "claim_text": "Brain MRI in an adult patient with 22q11.2 deletion syndrome demonstrated Dandy-Walker malformation.",
   "source_quote": "MRI brain revealed periventricular nodular heterotopia in addition to findings suggestive of Dandy-Walker syndrome.",
-  "notes": "Single adult case report (21-year-old female, array CGH-confirmed 22q11.2 microdeletion). Sagittal T1 MRI sequence demonstrated Dandy-Walker malformation (Figure 1)."
+  "notes": "Single adult case report (21-year-old female, array CGH-confirmed 22q11.2 microdeletion). Sagittal T1 MRI sequence demonstrated Dandy-Walker malformation (Figure 1). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and OLS4 (HP/OBI)."
 }
