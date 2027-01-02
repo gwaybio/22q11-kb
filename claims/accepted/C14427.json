@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C14427",
   "resurrected_from": null,
   "source_pmid": "PMID:30375321",
   "source_doi": "DOI:10.1017/S1355617718000784",
@@ -7,16 +7,16 @@
   "source_year": 2018,
   "source_date": "2018-10-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
-      "edge_type": "HAS_OBJECT"
+      "edge_type": "HAS_SUBJECT"
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0031058",
+      "identifier": "HP:0000709",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -25,7 +25,14 @@
   "independence_flags": [
     "SUNY Upstate Medical University 9-year longitudinal 22q11DS cohort (Kates/Antshel/Fremont; overlaps with Antshel et al. 2010 and 2017, PMID:27798222)"
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Psychosis",
+    "object_id": "HP:0000709",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -38,6 +45,11 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
   "organism": "human",
@@ -53,13 +65,13 @@
   "construct": null,
   "assay_id": null,
   "variant": null,
-  "pending_id": "8ecc0acb",
-  "claim_text": "In young adulthood, individuals with 22q11.2 deletion syndrome (n=63) were significantly less likely to be employed than controls (46% vs. 77%, X2(1) = 9.48, p = 0.002), and among employed participants, those with 22q11.2 deletion syndrome worked fewer hours per week (14.69 ± 9.51 vs. 30.38 ± 9.98 hours/week, F(1,62) = 37.54, p < 0.001, eta2 = 0.40).",
+  "pending_id": null,
+  "claim_text": "At young adult follow-up (mean age 21.2 years), 22% of participants with 22q11.2 deletion syndrome (n=63) had clinician-rated positive psychotic symptoms on the Structured Interview for Prodromal Symptoms (SIPS), compared with 0% of control participants (n=43; p < 0.001).",
   "claim_type": "clinical_outcome",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "statistical_association",
-  "assay": "Self-report employment status and weekly hours worked at Time 4 (9-year follow-up)",
-  "source_quote": "Likewise, control participants were more likely to be employed (77%) compared to young adults with 22q11DS (46%), X2 (1) = 9.48, p = .002. Within the subsample of those that were employed, control participants worked more hours per week (30.38 hours per week, SD = 9.98) compared to young adults with 22q11DS (14.69 hours per week, SD = 9.51), F (1, 62) = 37.54, p < .001, η2 = .40.",
-  "notes": "9-year longitudinal cohort (n=63 22q11DS; n=43 controls). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606); RTX-KG2 TRAPI endpoint unavailable (non-JSON response). Claim-only (DESIGN.md A7): measured young-adult vocational outcome (employment rate and hours/week)."
+  "assay": "Structured Interview for Prodromal Symptoms (SIPS) Positive Symptom domain administered to participants and parents at Time 4",
+  "source_quote": "No control participants were reported to have psychotic symptoms. In contrast, 22% of participants with 22q11DS were reported to have psychotic symptoms at Time 4 (p < .001).",
+  "notes": "Full SIPS administered to both participants and parents; where raters differed, the more severe clinician rating was entered. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606); RTX-KG2 TRAPI endpoint unavailable (non-JSON response). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0000709 (Psychosis)."
 }
