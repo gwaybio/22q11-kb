@@ -16,7 +16,28 @@
   "source_quote": "She had an inner canthal distance of 2.2 cm (<3rd percentile), outer canthal distance of 7 cm (<3rd percentile), interpupillary distance of 4.5 cm (<3rd percentile), palpebral fissure length of 2.3 cm (<5th percentile), ear length of 5.2 cm (15th percentile), total hand length of 15 cm (20th percentile), and middle finger length of 6.3 cm (20th percentile).",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8940",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012740",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000601",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012745",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,12 +46,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +69,5 @@
   "assay": "clinical genetics physical examination",
   "assay_id": null,
   "variant": null,
-  "notes": "Single case report (n=1) evaluated at age 11 years; patient carried an isolated 268-kb 22q11.22 deletion (chr22:22,311,348-22,578,983, hg19) encompassing TOP3B. Height (50th percentile), weight (70th percentile), and head circumference (25th percentile) were within normal limits. Patient also had eye surgery at age 3 for strabismus, with normal vision and hearing at age 10."
+  "notes": "Single case report (n=1) evaluated at age 11 years; patient carried an isolated 268-kb 22q11.22 deletion (chr22:22,311,348-22,578,983, hg19) encompassing TOP3B. Height (50th percentile), weight (70th percentile), and head circumference (25th percentile) were within normal limits. Patient also had eye surgery at age 3 for strabismus, with normal vision and hearing at age 10. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 (HPO/MONDO): NCBIGene:8940 (TOP3B), MONDO:0012740 (chromosome 22q11.2 deletion syndrome, distal), HP:0000601 (Hypotelorism), HP:0012745 (Short palpebral fissure); context NCBITaxon:9606 (Homo sapiens), assay_id left null. Claim-only (semantic_triple: null per DESIGN.md A7): multi-phenotype anthropometric observation in a single case report; RTX-KG2 triple check N/A."
 }
