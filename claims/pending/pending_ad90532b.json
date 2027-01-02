@@ -8,11 +8,49 @@
   "source_date": "2022-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17439",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002633",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006126",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000284",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0010402",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "cyanocobalamin",
+    "subject_id": "CHEBI:17439",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "persistent truncus arteriosus",
+    "object_id": "MP:0002633",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +58,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "Mus musculus",
@@ -32,6 +75,9 @@
   "genotype": "Tbx1neo2/-",
   "tissue": "heart outflow tract",
   "assay": "stereomicroscopy and H&E histology at E18.5",
-  "notes": "C57BL/6J background; n=10 PBS controls and n=11 vB12-treated embryos at E18.5. An additional E15.5 cohort (n=5 controls vs n=3 vB12-treated) similarly showed 5/5 PTA in controls vs 0/3 PTA (VSD and overriding aorta) in vB12-treated embryos.",
-  "source_quote": "All control PBS-injected Tbx1neo2/− embryos had persistent truncus arteriosus (PTA) and ventricular septal defects (VSDs) (Fig. 1A,A′). In contrast, only two of the 11 vB12-treated Tbx1neo2/− embryos exhibited typical PTA (Fig. 1B), while four had an incomplete PTA, in which there was an unseptated valve but a distal separation of the aorta and pulmonary trunk (Fig. 1B′), and two had double outlet right ventricle (DORV) (Fig. 1B″). All embryos had a VSD, with the exception of one embryo, which had an apparently normal heart (Fig. 1C′; Fig. S1)."
+  "notes": "C57BL/6J background; n=10 PBS controls and n=11 vB12-treated embryos at E18.5. An additional E15.5 cohort (n=5 controls vs n=3 vB12-treated) similarly showed 5/5 PTA in controls vs 0/3 PTA (VSD and overriding aorta) in vB12-treated embryos. [Grounder 2027-01-02: grounded via SRI Name Resolver, SRI Node Normalizer, and OLS4 (NCBIGene/CHEBI/MP/GO/UBERON/CL/OBI/NCBITaxon); RTX-KG2 TRAPI endpoint timed out.]",
+  "source_quote": "All control PBS-injected Tbx1neo2/− embryos had persistent truncus arteriosus (PTA) and ventricular septal defects (VSDs) (Fig. 1A,A′). In contrast, only two of the 11 vB12-treated Tbx1neo2/− embryos exhibited typical PTA (Fig. 1B), while four had an incomplete PTA, in which there was an unseptated valve but a distal separation of the aorta and pulmonary trunk (Fig. 1B′), and two had double outlet right ventricle (DORV) (Fig. 1B″). All embryos had a VSD, with the exception of one embryo, which had an apparently normal heart (Fig. 1C′; Fig. S1).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0004145",
+  "assay_id": "OBI:0600020"
 }

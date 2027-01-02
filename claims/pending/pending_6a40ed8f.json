@@ -8,11 +8,39 @@
   "source_date": "2022-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0006337",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20583",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:17260",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal first pharyngeal arch morphology",
+    "object_id": "MP:0006337",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +48,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "Mus musculus",
@@ -33,6 +66,10 @@
   "tissue": "1st pharyngeal arch core mesoderm",
   "cell_type": "SNAI2+ mesodermal cells",
   "assay": "immunofluorescence (anti-SNAI2)",
-  "notes": "Recapitulates the constitutive Tbx1+/- core mesoderm SNAI2+ condensation phenotype via Mef2c-AHF-Cre conditional deletion.",
-  "source_quote": "Furthermore, visual IF analysis showed that, in Tbx1+/− embryos, SNAI2+ cells were grouped in the core mesoderm (Fig. 12A′; additional examples shown in Fig. S7). A similar result was obtained using Mef2c-AHF-Cre-driven deletion of Tbx1 in Tbx1flox/+;Mef2c-AHF-Cre embryos (Fig. S8), indicating that this anomaly is dependent upon Tbx1 haploinsufficiency in the mesoderm."
+  "notes": "Recapitulates the constitutive Tbx1+/- core mesoderm SNAI2+ condensation phenotype via Mef2c-AHF-Cre conditional deletion. [Grounder 2027-01-02: grounded via SRI Name Resolver, SRI Node Normalizer, and OLS4 (NCBIGene/CHEBI/MP/GO/UBERON/CL/OBI/NCBITaxon); RTX-KG2 TRAPI endpoint timed out.]",
+  "source_quote": "Furthermore, visual IF analysis showed that, in Tbx1+/− embryos, SNAI2+ cells were grouped in the core mesoderm (Fig. 12A′; additional examples shown in Fig. S7). A similar result was obtained using Mef2c-AHF-Cre-driven deletion of Tbx1 in Tbx1flox/+;Mef2c-AHF-Cre embryos (Fig. S8), indicating that this anomaly is dependent upon Tbx1 haploinsufficiency in the mesoderm.",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0004362",
+  "cell_type_id": "CL:0000222",
+  "assay_id": "OBI:0003855"
 }

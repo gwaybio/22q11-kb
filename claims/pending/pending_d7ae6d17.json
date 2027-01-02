@@ -8,11 +8,34 @@
   "source_date": "2022-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17439",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0030145",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "cyanocobalamin",
+    "subject_id": "CHEBI:17439",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
+    "object": "abnormal digastric anterior belly morphology",
+    "object_id": "MP:0030145",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "Mus musculus",
@@ -32,6 +60,9 @@
   "genotype": "Tbx1neo2/-",
   "tissue": "1st and 2nd pharyngeal arch branchiomeric muscles",
   "assay": "H&E histology at E15.5",
-  "notes": "Small cohort (n=5 PBS controls, n=3 vB12-treated). Note: the paper text contains an apparent typographical error ('P>0.05, Fig. S4B') when describing significantly fewer absent anterior and posterior digastric muscles in vB12-treated embryos.",
-  "source_quote": "Results showed that vB12 treatment reduced the severity of anomalies of the muscles originating from the 1st pharyngeal arch (PA); bilateral defects of the anterior digastric muscles in Tbx1neo2/− embryos reduced from 60% to 33% after vB12 treatment. Defects of 2nd PA-derived branchiomeric muscles were also rescued by vB12 treatment (Fig. 2; Table S1)."
+  "notes": "Small cohort (n=5 PBS controls, n=3 vB12-treated). Note: the paper text contains an apparent typographical error ('P>0.05, Fig. S4B') when describing significantly fewer absent anterior and posterior digastric muscles in vB12-treated embryos. [Grounder 2027-01-02: grounded via SRI Name Resolver, SRI Node Normalizer, and OLS4 (NCBIGene/CHEBI/MP/GO/UBERON/CL/OBI/NCBITaxon); RTX-KG2 TRAPI endpoint timed out.]",
+  "source_quote": "Results showed that vB12 treatment reduced the severity of anomalies of the muscles originating from the 1st pharyngeal arch (PA); bilateral defects of the anterior digastric muscles in Tbx1neo2/− embryos reduced from 60% to 33% after vB12 treatment. Defects of 2nd PA-derived branchiomeric muscles were also rescued by vB12 treatment (Fig. 2; Table S1).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0004164",
+  "assay_id": "OBI:0600020"
 }
