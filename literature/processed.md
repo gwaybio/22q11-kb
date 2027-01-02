@@ -760,3 +760,4 @@
 | Guo 2017 | 29025761 | 8 | 2027-01-01 | e18641f0, 4b9e536e, 87c3d118, a742d612, cf40e3a6, 5634e38a, 1be0b018, e15195f8 |
 | Kim 2024 | 39419023 | 0 | 2027-01-01 | out of scope (0 claims) |
 | AlQarni 2018 | 30232069 | 9 | 2027-01-01 | pending_3226a9d5, pending_6f7b9e64, pending_e7b8415d, pending_b6e8c871, pending_4db7da6d, pending_fd72c9ad, pending_0b918543, pending_866aaf2c, pending_2ce293dd |
+| Fung 2010 | 20693476 | 8 | 2027-01-01 | b358e1aa, 0283112f, 403a7d7d, e7c08d43, f9036202, 257a5471, 025bf938, bcf75553 |
