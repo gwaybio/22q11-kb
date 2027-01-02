@@ -880,3 +880,4 @@
 | Lindsay 2006 | 17033965 | 1 | 2027-01-01 | 5ee8b2fb |
 | Earls 2010 | 21106823 | 18 | 2027-01-01 | f8a785aa,a7df4ec1,6d956ba6,5ef4f8dc,f84e312a,dcb32ab8,93c28d39,40964534,d04f2385,d687764e,e2d2f23d,6f6797b1,770f606e,95c70b02,9f6e4071,2f3db352,88c70cda,92facf1e |
 | Gilman 2012 | 23143521 | 0 | 2027-01-01 | out of scope (0 claims) |
+| Orešič 2012 | 22257447 | 0 | 2027-01-01 | out of scope (0 claims) |
