@@ -8,28 +8,51 @@
   "source_date": "2024-06-13",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:406961",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "MIR185",
+    "subject_id": "NCBIGene:406961",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +66,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "Two miRNAs exhibited differential expression in cases compared to controls: hsa-miR-1304-3p, located in 11q21, was upregulated in cases (log2FC = 24.62; padj = 6.27e-14), and hsa-miR-185-5p, located in the 22q11.2 region, was downregulated (log2FC = -1.51; padj = 7.57e-04) (Fig. 1; Table 1, Supplementary Figures S4 and S5).",
   "assay": "next-generation miRNA sequencing (QIAseq miRNA Library Kit, Illumina NextSeq 500) with miRge3.0 and DESeq2 differential expression analysis",
-  "notes": "Case-control study of 12 Brazilian 22q11.2DS patients carrying typical ~3 Mb LCR A-D deletions (ages 14-35, 8M/4F) vs 12 age- and sex-matched healthy controls (ages 16-31, 8M/4F). BaseMean = 54195.74, unadjusted p = 1.57e-06. Reinforces C11899 (de la Morena et al. 2013, PMID:23454892)."
+  "notes": "Case-control study of 12 Brazilian 22q11.2DS patients carrying typical ~3 Mb LCR A-D deletions (ages 14-35, 8M/4F) vs 12 age- and sex-matched healthy controls (ages 16-31, 8M/4F). BaseMean = 54195.74, unadjusted p = 1.57e-06. Reinforces C11899 (de la Morena et al. 2013, PMID:23454892). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (taxon NCBITaxon:9606): MIR185 (NCBIGene:406961), 22q11.2 deletion syndrome (MONDO:0018923), blood (UBERON:0000178); RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

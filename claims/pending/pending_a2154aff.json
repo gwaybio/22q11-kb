@@ -8,28 +8,51 @@
   "source_date": "2024-06-13",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:100302197",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "MIR1306",
+    "subject_id": "NCBIGene:100302197",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923",
+    "result_polarity": "negative"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -43,5 +66,5 @@
   "knowledge_level": "statistical_association",
   "source_quote": "Six other miRNAs are transcribed from the region of the typical 3 Mb deletion at 22q11.2: hsa-miR-1306-5p was downregulated in cases, although not significant after adjusting for multiple comparisons (log2FC = -1.59; padj = 0.142; Supplementary Figure S4); hsa-miR-6816-3p showed no significant difference in expression between the groups (log2FC = -0.69; padj = 0.981); hsa-miR-4761 and hsa-miR-1286 have a minimal expression in blood and had low sequencing coverage; and hsa-miR-3618 and hsa-miR-649 are not expressed on peripheral blood.",
   "assay": "next-generation miRNA sequencing (QIAseq miRNA Library Kit, Illumina NextSeq 500) with miRge3.0 and DESeq2 differential expression analysis",
-  "notes": "Table 1 reports baseMean = 1690.98, log2FC = -1.59, unadjusted p = 0.001027, BH-adjusted p = 0.141778 (negative/null result after multiple-testing correction in small cohort n=12 vs n=12)."
+  "notes": "Table 1 reports baseMean = 1690.98, log2FC = -1.59, unadjusted p = 0.001027, BH-adjusted p = 0.141778 (negative/null result after multiple-testing correction in small cohort n=12 vs n=12). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (taxon NCBITaxon:9606): MIR1306 (NCBIGene:100302197), 22q11.2 deletion syndrome (MONDO:0018923), blood (UBERON:0000178); result_polarity=negative for non-significant differential expression; RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
