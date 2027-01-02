@@ -1,16 +1,16 @@
 {
-  "claim_id": null,
+  "claim_id": "C15340",
   "source_pmid": "PMID:42318799",
   "source_doi": "DOI:10.1242/dmm.052786",
   "source_title": "An antioxidant therapy elicits distinct transcriptome responses in 22q11-deleted upper layer cortical projection neurons.",
   "source_year": 2026,
   "source_date": "2026-09-01",
-  "status": "pending",
+  "status": "accepted",
   "source_tier": "primary",
   "semantic_triple": {
-    "subject": "Txnrd2",
-    "subject_id": "NCBIGene:26462",
-    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "subject": "N-acetylcysteine",
+    "subject_id": "CHEBI:28939",
+    "predicate": "BENEFICIAL_IN_MODELS_OF",
     "object": "abnormal dendrite morphology",
     "object_id": "MP:0008143",
     "result_polarity": "positive"
@@ -18,8 +18,8 @@
   "bel_notation": null,
   "related_nodes": [
     {
-      "label": "Gene",
-      "identifier": "NCBIGene:26462",
+      "label": "Drug",
+      "identifier": "CHEBI:28939",
       "edge_type": "HAS_SUBJECT"
     },
     {
@@ -52,22 +52,28 @@
       "event": "grounded",
       "date": "2027-01-01",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-01",
+      "agent": "curator"
     }
   ],
-  "pending_id": "50dea605",
-  "claim_text": "Constitutive heterozygous Txnrd2 deletion in E16.5 mouse primary cortical layer 2/3 projection neurons preserves the bimodal dendritic length distribution while shifting dendrite length toward ~100 um, yielding an intermediate mean dendrite length significantly different from wild-type but not LgDel.",
-  "claim_type": "genetic_association",
+  "pending_id": null,
+  "claim_text": "In vivo N-acetylcysteine administration (900 mg/l in drinking water from E14 to P6) restores LgDel mouse cortical layer 2/3 projection neuron dendrite growth to a unimodal distribution with mean length indistinguishable from wild-type, while having no apparent effect on wild-type layer 2/3 dendrite lengths.",
+  "claim_type": "drug_response",
   "evidence_strength": 3,
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
-  "source_quote": "Dendrite lengths of Txnrd2+/− L 2/3 PNs in vitro were bimodally distributed (Fig. 2B, top); however, there was a uniform dendrite length shift towards ∼100 μm (Fig. 2C, top), resulting in intermediate mean dendrite length between WT and LgDel – significantly different from WT, but not LgDel (Fig. 2D, top).",
+  "source_quote": "NAC restores LgDel L 2/3 PN dendrite growth in vivo to a unimodal distribution (Fig. 6A, middle), and mean length was statistically indistinguishable from WT (Fig. 6A, furthest right). Unlike growth-limiting effects on WT L 2/3 PNs in vitro, NAC has no apparent influence on WT dendrite lengths in vivo.",
   "organism": "mouse",
   "cell_type": "layer 2/3 cortical projection neuron",
   "tissue": "cerebral cortex",
-  "genotype": "Txnrd2+/-",
-  "assay": "primary neuronal culture morphometry",
-  "notes": "n=55 WT, 51 Txnrd2+/-, 36 LgDel L 2/3 PNs in vitro; one-way ANOVA, Holm-Sidak. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer and OLS/MGI (khepri lookup-ids); RTX-KG2 TRAPI endpoint returned HTTP 404.",
+  "genotype": "LgDel",
+  "assay": "in vivo sparse Cux2CreERT neuronal dendrite morphometry",
+  "notes": "Distribution re-analysis of in vivo Cux2CreERT-labeled L 2/3 PN dendrite length data from Fernandez et al., 2019 comparing WT, LgDel, LgDel+NAC, and WT+NAC. Grounded 2027-01-01 via SRI Name Resolver/Node Normalizer and OLS/MGI (khepri lookup-ids); RTX-KG2 TRAPI endpoint returned HTTP 404.",
   "organism_id": "NCBITaxon:10090",
   "cell_type_id": "CL:0020139",
-  "tissue_id": "UBERON:0000956"
+  "tissue_id": "UBERON:0000956",
+  "genotype_id": "MGI:3702642"
 }
