@@ -10,7 +10,18 @@
   "source_date": "2018-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -18,12 +29,18 @@
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "British Ability Scales (BAS-II)",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "fd914216",
@@ -31,5 +48,5 @@
   "claim_type": "clinical_outcome",
   "knowledge_level": "statistical_association",
   "source_quote": "However, a significant Time*Age interaction (F(1,11)=5.904,p<.05) was found for the Word reading: although still performing within the average range, the younger children showed a significant decline in this task between T1 and T2 (from 101.25 to 92.75;p<.05,d=.43), whereas older participants showed a slight and non-significant increase in their decoding skills (from 83.56 to 86:p>.05,d=.12).",
-  "notes": "Despite the significant decline in younger children, their mean word reading standard score at T2 (92.75) remained within the average range."
+  "notes": "Despite the significant decline in younger children, their mean word reading standard score at T2 (92.75) remained within the average range. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment); context NCBITaxon:9606 (Homo sapiens), BAS-II assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): age-stratified longitudinal Time x Age interaction on BAS-II Word reading standard scores. RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

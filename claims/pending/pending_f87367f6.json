@@ -10,7 +10,23 @@
   "source_date": "2018-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001268",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -18,12 +34,18 @@
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "British Ability Scales (BAS-II)",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "f87367f6",
@@ -31,5 +53,5 @@
   "claim_type": "clinical_outcome",
   "knowledge_level": "statistical_association",
   "source_quote": "The absence of significant main effects of Age (F(3,14)=1.173,p>.05), or of significant interactions Time*Age (F(3,14)=.792,p>.05) for BAS-II cluster scores or GCA (Age: F(1,16)=.799,p>.05; Time*Age: F(1,16)=2.625,p>.05), indicates a similar decline in younger and older children.",
-  "notes": "No significant main effect of Age or Time x Age interaction for GCA (Time x Age F(1,16)=2.625, p>0.05) or cluster scores (Time x Age F(3,14)=0.792, p>0.05), indicating similar cognitive decline across younger and older developmental subgroups."
+  "notes": "No significant main effect of Age or Time x Age interaction for GCA (Time x Age F(1,16)=2.625, p>0.05) or cluster scores (Time x Age F(3,14)=0.792, p>0.05), indicating similar cognitive decline across younger and older developmental subgroups. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0001268 (Mental deterioration), HP:0100543 (Cognitive impairment); context NCBITaxon:9606 (Homo sapiens), BAS-II assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): null statistical finding (no Time x Age interaction across developmental age subgroups). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }

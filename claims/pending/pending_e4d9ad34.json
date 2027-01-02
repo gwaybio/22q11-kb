@@ -10,7 +10,23 @@
   "source_date": "2018-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0009386",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -18,12 +34,18 @@
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "British Ability Scales (BAS-II)",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "e4d9ad34",
@@ -31,5 +53,5 @@
   "claim_type": "phenotype_association",
   "knowledge_level": "observation",
   "source_quote": "Analysis of the individual profiles revealed that a high proportion were achieving considerably higher than expected based on IQ, as showed by a score discrepancy of clinical relevance (≥15 standard scores). For reading at both times, about 75% of the younger and 65% of the older sample could be defined as ‘hyperlexic’ on this basis, and 50-56% of each group were similarly advanced in spelling.",
-  "notes": "Individual profile analysis of co-normed BAS-II Word reading vs General Conceptual Ability (GCA) standard scores (discrepancy >=15 standard score points) in n=18 participants with 22q11.2DS."
+  "notes": "Individual profile analysis of co-normed BAS-II Word reading vs General Conceptual Ability (GCA) standard scores (discrepancy >=15 standard score points) in n=18 participants with 22q11.2DS. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0009386 (hyperlexia; Disease node, no HPO term), HP:0100543 (Cognitive impairment); context NCBITaxon:9606 (Homo sapiens), BAS-II assay left ungrounded. Claim-only (semantic_triple: null per DESIGN.md A7): individual-profile score discrepancy observation (no Disease-to-Disease predicate in edge_constraints.yaml). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
