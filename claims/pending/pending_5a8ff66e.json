@@ -13,12 +13,35 @@
   "source_date": "2009-04-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Compared with intense PCNA-positive proliferation in both the cervical loop and inner dental epithelium of wild-type incisors.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0000352",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:18538",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Compared with intense PCNA-positive proliferation in both the cervical loop and inner dental epithelium of wild-type incisors. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090) and EBI OLS4 (MP/UBERON/CL/OBI/GO); RTX-KG2 helper unavailable locally (No module named literature.rtx_kg2). Triple: NCBIGene:21380 (Tbx1) GENE_ASSOCIATED_WITH_CONDITION MP:0000352 (decreased cell proliferation); proliferation marker NCBIGene:18538 (Pcna); context: NCBITaxon:10090, UBERON:0006949 (cervical loop), CL:0007000 (preameloblast), OBI:0001986 (immunohistochemistry); genotype_id left null.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "decreased cell proliferation",
+    "object_id": "MP:0000352",
+    "result_polarity": "positive"
+  },
   "source_quote": "In the mutant incisors, the total number of proliferating cells was decreased dramatically (by approximately 60%) in the cervical loop. A more severe effect was observed in the layer of presumptive inner dental epithelium, which contains the ameloblast progenitors, where cell proliferation was undetectable (Figs. 8A and B).",
   "bel_notation": null,
   "curation_history": [
@@ -26,6 +49,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +62,9 @@
   "tissue": "incisor labial cervical loop",
   "genotype": "Tbx1-/-",
   "assay": "PCNA immunohistochemistry",
-  "cell_type": "ameloblast progenitor cell"
+  "cell_type": "ameloblast progenitor cell",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0006949",
+  "cell_type_id": "CL:0007000",
+  "assay_id": "OBI:0001986"
 }

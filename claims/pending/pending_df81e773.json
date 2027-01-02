@@ -13,12 +13,35 @@
   "source_date": "2009-04-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Evaluated in dissected mandibular and maxillary incisors from E18.5 Tbx1-/- and wild-type littermate skeletal preparations.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0030079",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0005358",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Evaluated in dissected mandibular and maxillary incisors from E18.5 Tbx1-/- and wild-type littermate skeletal preparations. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090) and EBI OLS4 (MP/UBERON/CL/OBI/GO); RTX-KG2 helper unavailable locally (No module named literature.rtx_kg2). Triple: NCBIGene:21380 (Tbx1) GENE_ASSOCIATED_WITH_CONDITION MP:0030079 (small incisors); additional phenotype MP:0005358 (abnormal incisor morphology); context: NCBITaxon:10090, UBERON:0001098 (incisor tooth); genotype_id/assay_id left null.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "small incisors",
+    "object_id": "MP:0030079",
+    "result_polarity": "positive"
+  },
   "source_quote": "The Tbx1−/− teeth were smaller and less mineralized than those of the wild-type mice (Fig. 2A), and the epithelial layer responsible for enamel secretion (Fig. 2A, green arrows) was always significantly thinner in the mutant incisors when compared to that of the normal incisors. However, length reduction/hypoplasticity and mineral deposition were more prominent in the maxillary mutant incisors (Fig. 2A, orange arrows).",
   "bel_notation": null,
   "curation_history": [
@@ -26,6 +49,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +61,7 @@
   "organism": "Mus musculus",
   "tissue": "incisor",
   "genotype": "Tbx1-/-",
-  "assay": "alizarin red and alcian blue skeletal staining"
+  "assay": "alizarin red and alcian blue skeletal staining",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001098"
 }

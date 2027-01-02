@@ -13,12 +13,30 @@
   "source_date": "2009-04-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Histological comparison of E18.5–E18.75 maxillary Tbx1-/- and Tbx1+/- incisors.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0030521",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Histological comparison of E18.5–E18.75 maxillary Tbx1-/- and Tbx1+/- incisors. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090) and EBI OLS4 (MP/UBERON/CL/OBI/GO); RTX-KG2 helper unavailable locally (No module named literature.rtx_kg2). Triple: NCBIGene:21380 (Tbx1) GENE_ASSOCIATED_WITH_CONDITION MP:0030521 (abnormal cervical loop morphology); context: NCBITaxon:10090, UBERON:0006949 (cervical loop); genotype_id/assay_id left null.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "abnormal cervical loop morphology",
+    "object_id": "MP:0030521",
+    "result_polarity": "positive"
+  },
   "source_quote": "A characteristic feature of the maxillary Tbx1−/− incisors was that the cervical loop on the labial side regressed considerably, while the cervical loop at the lingual side expanded significantly (Figs. 3A, B), when compared with the equivalent areas of the maxillary Tbx1+/− incisors (Fig. 3D). A more detailed observation showed that the structure of the cervical loop at the labial side was severely disturbed in the Tbx1−/− incisors (Fig. 3L), but not the Tbx1+/− incisors (Fig. 3K).",
   "bel_notation": null,
   "curation_history": [
@@ -26,6 +44,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +56,7 @@
   "organism": "Mus musculus",
   "tissue": "maxillary incisor cervical loop",
   "genotype": "Tbx1-/-",
-  "assay": "histological staining"
+  "assay": "histological staining",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0006949"
 }

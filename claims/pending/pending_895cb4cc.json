@@ -13,12 +13,35 @@
   "source_date": "2009-04-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Histological analysis (Sirius red and H&E) of E18.5–E18.75 Tbx1-/- incisors showed phenotypic variability due to incomplete penetrance.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0003404",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0002650",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Histological analysis (Sirius red and H&E) of E18.5–E18.75 Tbx1-/- incisors showed phenotypic variability due to incomplete penetrance. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri batch-ground, taxon NCBITaxon:10090) and EBI OLS4 (MP/UBERON/CL/OBI/GO); RTX-KG2 helper unavailable locally (No module named literature.rtx_kg2). Triple: NCBIGene:21380 (Tbx1) GENE_ASSOCIATED_WITH_CONDITION MP:0003404 (absent enamel); additional phenotype MP:0002650 (abnormal ameloblast morphology); context: NCBITaxon:10090, UBERON:0001098 (incisor tooth), CL:0000059 (ameloblast); genotype_id/assay_id left null.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Tbx1",
+    "subject_id": "NCBIGene:21380",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "absent enamel",
+    "object_id": "MP:0003404",
+    "result_polarity": "positive"
+  },
   "source_quote": "Although odontoblast differentiation and dentin matrix secretion occur normally, the differentiation of preameloblasts into ameloblasts appears to be defective: we were not able to detect functional ameloblasts and enamel in the Tbx1−/− incisors (Figs. 3A–C, F–J).",
   "bel_notation": null,
   "curation_history": [
@@ -26,6 +49,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -34,5 +62,8 @@
   "tissue": "incisor",
   "genotype": "Tbx1-/-",
   "assay": "histological staining",
-  "cell_type": "ameloblast"
+  "cell_type": "ameloblast",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001098",
+  "cell_type_id": "CL:0000059"
 }
