@@ -8,17 +8,45 @@
   "source_date": "2012-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001268",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Mental deterioration",
+    "object_id": "HP:0001268",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +59,6 @@
   "knowledge_level": "observation",
   "assay": "WISC-III-NL",
   "source_quote": "A lower raw score implies a decrease in performance where normally an increase would be expected due to ageing and maturation of the child. In a substantial subgroup of 10 children (34%), this absolute decline in abilities was observed for two or more subtests (online Table DS2).",
-  "notes": "Subgroup of n=29 children assessed with the exact same test version (WISC-III-NL) at both 7.5 and 9.5 years to eliminate inter-test confounding."
+  "notes": "Subgroup of n=29 children assessed with the exact same test version (WISC-III-NL) at both 7.5 and 9.5 years to eliminate inter-test confounding. Grounding (2027-01-01): CURIEs resolved via SRI Name Resolver / Node Normalizer (khepri batch-ground); NCBITaxon:9606 verified.",
+  "organism_id": "NCBITaxon:9606"
 }

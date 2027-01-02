@@ -8,7 +8,23 @@
   "source_date": "2012-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001268",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +35,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +52,6 @@
   "knowledge_level": "statistical_association",
   "assay": "WPPSI-R, SON-R 2.5-7, WISC-RN, and WISC-III-NL",
   "source_quote": "There was a more severe cognitive decline in girls than in boys for FSIQ (P = 0.02, s.e. = 2.85, 95% CI 1.1 to 12.49) and PIQ (P = 0.019, s.e. = 2.78, 95% CI 1.16 to 12.26). This difference was not found for VIQ (P = 0.07, s.e. = 2.96, 95% CI −0.47 to 11.4).",
-  "notes": "Multilevel mixed-model analysis in n=69 children (26 boys, 43 girls). Authors note in Discussion that the steeper decline in girls could potentially reflect a WISC-III floor effect in boys, who started at lower baseline IQ."
+  "notes": "Multilevel mixed-model analysis in n=69 children (26 boys, 43 girls). Authors note in Discussion that the steeper decline in girls could potentially reflect a WISC-III floor effect in boys, who started at lower baseline IQ. Grounding (2027-01-01): CURIEs resolved via SRI Name Resolver / Node Normalizer (khepri batch-ground); NCBITaxon:9606 verified. Claim-only (semantic_triple: null): sex-stratified comparison of longitudinal cognitive decline rates.",
+  "organism_id": "NCBITaxon:9606"
 }
