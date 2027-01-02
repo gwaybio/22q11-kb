@@ -9,7 +9,7 @@ An agentic AI knowledge base compiling the primary biomedical literature of 22q1
 <!-- STATS_START -->
 | 🧬 Accepted claims | 🔗 Unique triples | ⏳ Pending claims | 📄 Papers processed | 🕐 Updated |
 |:-----------------:|:-----------------:|:-----------------:|:-------------------:|:----------:|
-| 10111 | 1345 | 194 | 1144 (~19.5%) | 2027-01-02 UTC |
+| 10304 | 1363 | 0 | 1144 (~19.5%) | 2027-01-02 UTC |
 <!-- STATS_END -->
 
 Papers processed is also shown as an approximate share of the PubMed literature for this disease (the NCBI count for `disease.pubmed_query` in `khepri.yaml`, cached in `literature/pubmed_total.json` and refreshed every 30 days).
@@ -71,7 +71,7 @@ GitHub issues, isolated git worktrees, and CI validators as a formal engineering
 <!-- GRAPH_STATS_START -->
 | 🕸️ Total nodes | 🧪 Biological entities | 🔀 Total edges | 🧭 Typed biological edges | 🔖 Entity links |
 |:--------------:|:----------------------:|:--------------:|:-------------------------:|:---------------:|
-| 16188 | 4956 | 44782 | 1345 | 33326 |
+| 16457 | 5010 | 45617 | 1363 | 33950 |
 <!-- GRAPH_STATS_END -->
 
 - **Nodes** are claims, publications and biological entities; **entities** are the grounded genes, variants, phenotypes, diseases, chemicals, cell types and so on.
