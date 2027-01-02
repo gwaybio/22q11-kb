@@ -15,20 +15,43 @@
   "status": "pending",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "distal 22q11.2 microduplication syndrome",
+    "subject_id": "MONDO:0016846",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Optic disc coloboma",
+    "object_id": "HP:0000588",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0016846",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000588",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001093",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "optic nerve",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000941",
   "genotype": "22q11.23 duplication (1.306 Mb, chr22:23654163-24959827, LCR22F-LCR22H)",
   "genotype_id": null,
   "construct": null,
@@ -41,7 +64,12 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
-  "notes": "Single case report (n=1, 6-year-3-month-old female from Colombia). Ophthalmological exam revealed right eye macrodisc with marked pallor, remnant of superior neuroretinal rim, marked peripapillary atrophy, and inferotemporal optic nerve coloboma (Fig. 1), and left eye smaller optic disc with inferior excavation and absence of inferior neuroretinal rim (forme fruste dysplastic optic disc with inferior coloboma, Fig. 2). Additional ocular findings included right palpebral ptosis (palpebral fissure 9 mm vs 12 mm left), left-side lagophthalmos (~4 mm) secondary to left facial paralysis, and bilateral diffuse retinal anomaly on electroretinography at 5 months. G-banding karyotype at 18 months was normal 46,XX; aCGH detected an atypical distal 22q11.23 duplication of 1.306 Mb (chr22:23654163-24959827, F-H LCRs), outside the Cat eye syndrome region."
+  "notes": "Single case report (n=1, 6-year-3-month-old female from Colombia). Ophthalmological exam revealed right eye macrodisc with marked pallor, remnant of superior neuroretinal rim, marked peripapillary atrophy, and inferotemporal optic nerve coloboma (Fig. 1), and left eye smaller optic disc with inferior excavation and absence of inferior neuroretinal rim (forme fruste dysplastic optic disc with inferior coloboma, Fig. 2). Additional ocular findings included right palpebral ptosis (palpebral fissure 9 mm vs 12 mm left), left-side lagophthalmos (~4 mm) secondary to left facial paralysis, and bilateral diffuse retinal anomaly on electroretinography at 5 months. G-banding karyotype at 18 months was normal 46,XX; aCGH detected an atypical distal 22q11.23 duplication of 1.306 Mb (chr22:23654163-24959827, F-H LCRs), outside the Cat eye syndrome region. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (MONDO/HPO/UBERON): MONDO:0016846 (distal 22q11.2 microduplication syndrome) HAS_PHENOTYPE HP:0000588 (Optic disc coloboma, exact synonym optic nerve coloboma), also linked HP:0001093 (Optic nerve dysplasia); context NCBITaxon:9606 (Homo sapiens), UBERON:0000941 (cranial nerve II / optic nerve); composite assay and human chromosomal CNV genotype left ungrounded. RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent)."
 }
