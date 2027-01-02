@@ -1120,3 +1120,4 @@
 | Lee 2023 | 37790845 | 12 | 2027-01-02 | pending_47c833be, pending_3e784fc7, pending_5fd30446, pending_471bb98f, pending_70b08596, pending_8bbf796c, pending_5f3a2685, pending_8db49b94, pending_55d7a039, pending_81a4ac5f, pending_b53a808d, pending_71b0f41a |
 | Chan 2023 | 37740059 | 10 | 2027-01-02 | 990a9955,87834797,bf3fa683,eeda5b7d,57825fc7,4386275d,1ccb6341,64b568eb,09e62637,3db3a019 |
 | Freud 2024 | 37717890 | 13 | 2027-01-02 | 08e81172,6d9079c9,58feb4ae,91ef9a78,8ff5b2a3,53e531ce,465adf13,8f8bd2ae,180ba845,e360d60a,91a30688,03f8cf33,ea339576 |
+| Schleifer 2024 | 37709253 | 6 | 2027-01-02 | 4bea6b73, 25dee1c6, bb1c6aa3, 4ce82c50, 7044b6b9, 11bd0640 |
