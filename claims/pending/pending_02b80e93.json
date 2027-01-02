@@ -13,12 +13,30 @@
   "source_date": "2025-07-31",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Obesity prevalence in 22q11.2DS vs Italian surveillance controls: age 8 (16.7% vs 9.8%, p=0.32), age 11 (16% vs 5.0%, p=0.01), age 13 (11.11% vs 4.3%, p=0.09), age 15 (8.69% vs 3.9%, p=0.24), age 17 (26.31% vs 3.4%, p<0.001). Note: Table 1B legend misprints 17-year obesity prevalence as 33.31% (which is the mean BMI in Table 1B); Table 1B, Table 1C, and Results text report 26.31%.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001513",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Obesity prevalence in 22q11.2DS vs Italian surveillance controls: age 8 (16.7% vs 9.8%, p=0.32), age 11 (16% vs 5.0%, p=0.01), age 13 (11.11% vs 4.3%, p=0.09), age 15 (8.69% vs 3.9%, p=0.24), age 17 (26.31% vs 3.4%, p<0.001). Note: Table 1B legend misprints 17-year obesity prevalence as 33.31% (which is the mean BMI in Table 1B); Table 1B, Table 1C, and Results text report 26.31%. Grounding (2027-01-02): SRI Name Resolver + Node Normalizer (MONDO/HP/CHEBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Obesity",
+    "object_id": "HP:0001513",
+    "result_polarity": "positive"
+  },
   "source_quote": "In contrast, the prevalence of obesity showed a bimodal increase relative to the general population, with statistically significant results observed in the 11-year-old (p=.01) and 17-year-old (p<.001) age groups (Table 1C).",
   "bel_notation": null,
   "curation_history": [
@@ -26,12 +44,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,

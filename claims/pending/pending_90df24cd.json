@@ -13,8 +13,24 @@
   "source_date": "2025-07-31",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "17/61 patients developed overweight and 15/61 developed obesity over a mean follow-up of 7.22 +/- 3.48 years (range 1-13 years).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025502",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001513",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "17/61 patients developed overweight and 15/61 developed obesity over a mean follow-up of 7.22 +/- 3.48 years (range 1-13 years). Grounding (2027-01-02): SRI Name Resolver + Node Normalizer (MONDO/HP/CHEBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +42,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,

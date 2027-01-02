@@ -13,8 +13,24 @@
   "source_date": "2025-07-31",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Univariate HR for psychoactive drug use and overweight was 7.454 (95% CI 1.602-34.681); categorical prevalence 35.29% vs 6.82% (p=0.01). Medications included atypical antipsychotics (risperidone, aripiprazole, quetiapine, clozapine), mood stabilizers, antidepressants, anxiolytics, and stimulants.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:35471",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0025502",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Univariate HR for psychoactive drug use and overweight was 7.454 (95% CI 1.602-34.681); categorical prevalence 35.29% vs 6.82% (p=0.01). Medications included atypical antipsychotics (risperidone, aripiprazole, quetiapine, clozapine), mood stabilizers, antidepressants, anxiolytics, and stimulants. Grounding (2027-01-02): SRI Name Resolver + Node Normalizer (MONDO/HP/CHEBI/NCBITaxon); RTX-KG2 TRAPI endpoint unavailable (HTTP 404).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +42,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
