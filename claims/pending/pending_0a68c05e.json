@@ -12,20 +12,53 @@
   "status": "pending",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "DiGeorge syndrome",
+    "subject_id": "MONDO:0008564",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Right aortic arch",
+    "object_id": "HP:0012020",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002777",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031246",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "trachea",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0003126",
   "genotype": "DiGeorge syndrome",
   "genotype_id": null,
   "construct": null,
@@ -36,6 +69,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "0a68c05e",
@@ -43,5 +81,5 @@
   "claim_text": "In an adult with DiGeorge syndrome, a congenital right-sided aortic arch caused progressive extrinsic tracheal compression over several years (2019 to 2025 on serial chest CT) and presented as a persistent adult-onset dry cough.",
   "assay": "serial chest computed tomography (CT) and bronchoscopy",
   "source_quote": "In this case, a 50-year-old male patient with DiGeorge syndrome presented with a persistent dry cough for roughly six weeks that was not improving despite medical treatment. Computed tomography (CT) imaging showed a right-sided aortic arch, and over several years, it progressively continued to compress the patient's trachea, which was confirmed via bronchoscopy.",
-  "notes": "Single case report (n = 1; 50-year-old male with DiGeorge syndrome, obstructive sleep apnea on CPAP, and 30-pack-year smoking history). Serial chest CT showed progression from slight incidental tracheal compression in 2019 to significant upper cervical tracheal compression in 2025, accompanied by ~48 lb weight gain."
+  "notes": "Single case report (n = 1; 50-year-old male with DiGeorge syndrome, obstructive sleep apnea on CPAP, and 30-pack-year smoking history). Serial chest CT showed progression from slight incidental tracheal compression in 2019 to significant upper cervical tracheal compression in 2025, accompanied by ~48 lb weight gain. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (MONDO/HPO/UBERON): MONDO:0008564 (DiGeorge syndrome), MONDO:0018923 (22q11.2 deletion syndrome), HP:0012020 (Right aortic arch; normalizes to MONDO:0020417), HP:0002777 (Tracheal stenosis; normalizes to MONDO:0002568), HP:0031246 (Nonproductive cough), UBERON:0003126 (trachea), NCBITaxon:9606 (Homo sapiens). RTX-KG2 TRAPI v1.4 unavailable (HTTP 404)."
 }

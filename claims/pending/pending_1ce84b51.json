@@ -14,18 +14,54 @@
   "knowledge_level": "observation",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002777",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0034315",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031246",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:34730",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "trachea",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0003126",
   "genotype": "DiGeorge syndrome",
   "genotype_id": null,
   "construct": null,
@@ -36,6 +72,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "1ce84b51",
@@ -43,5 +84,5 @@
   "claim_text": "In an adult with DiGeorge syndrome and tracheal compression from a right-sided aortic arch, persistent chronic dry cough failed to improve despite empiric medical therapy with inhaled controller/bronchodilator therapy, oral doxycycline hyclate, and proton pump inhibitors.",
   "assay": "clinical follow-up after empiric pharmacotherapy",
   "source_quote": "In between the visits to the pulmonary clinic, he had visited his primary care physician, who started him on doxycycline hyclate 100 mg tablets twice a day for 10 days due to some bronchitis symptoms of recurrent hoarseness and sinus congestion. Despite treatment with inhaler therapy, antibiotics, and proton pump inhibitors, his persistent cough remained.",
-  "notes": "Single case report (n = 1; 50-year-old male with DiGeorge syndrome). Medications trialed included budesonide/glycopyrrolate/formoterol fumarate, doxycycline hyclate 100 mg twice daily for 10 days, and omeprazole; refractory cough prompted chest CT and bronchoscopy."
+  "notes": "Single case report (n = 1; 50-year-old male with DiGeorge syndrome). Medications trialed included budesonide/glycopyrrolate/formoterol fumarate, doxycycline hyclate 100 mg twice daily for 10 days, and omeprazole; refractory cough prompted chest CT and bronchoscopy. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (MONDO/HPO/CHEBI/UBERON): MONDO:0008564 (DiGeorge syndrome), MONDO:0018923 (22q11.2 deletion syndrome), HP:0012020 (Right aortic arch), HP:0002777 (Tracheal stenosis), HP:0034315 (Chronic cough), HP:0031246 (Nonproductive cough), CHEBI:34730 (doxycycline hyclate), UBERON:0003126 (trachea), NCBITaxon:9606 (Homo sapiens); claim-only (semantic_triple: null per DESIGN.md A7: clinical outcome involving multi-drug and generic drug-class empiric therapy). RTX-KG2 TRAPI v1.4 unavailable (HTTP 404)."
 }
