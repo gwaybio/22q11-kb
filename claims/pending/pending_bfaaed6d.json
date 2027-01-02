@@ -14,12 +14,38 @@
   "knowledge_level": "observation",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:8214",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7625",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001611",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -37,11 +63,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "bfaaed6d",
   "claim_type": "phenotype_association",
   "claim_text": "An adult woman with a 2.5 Mb 22q11.21 deletion (encompassing DGCR6, COMT, and ZNF74) exhibited intelligible nasal speech alongside behavioral features of pronounced parental dependency and unprovoked crying episodes.",
   "source_quote": "The patient’s speech, although nasal, was intelligible, and her behavior was marked by a pronounced dependency on her parents and unprovoked episodes of crying.",
-  "notes": "Single-patient case report (45-year-old female); patient also had a documented history of underperformance in school without further cognitive deficits. Note: the paper misspells COMT as 'COMPT'."
+  "notes": "Single-patient case report (45-year-old female); patient also had a documented history of underperformance in school without further cognitive deficits. Note: the paper misspells COMT as 'COMPT'. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 (HP); RTX-KG2 check unavailable (no triple; literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-phenotype speech and behavioral case observation. Entities: MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:8214 (DGCR6), NCBIGene:1312 (COMT), NCBIGene:7625 (ZNF74), HP:0001611 (Hypernasal speech); context: NCBITaxon:9606 (Homo sapiens)."
 }

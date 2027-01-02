@@ -14,18 +14,44 @@
   "knowledge_level": "observation",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001631",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005133",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0030718",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "heart",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000948",
   "genotype": "2.5 Mb deletion in 22q11.21",
   "genotype_id": null,
   "construct": null,
@@ -37,11 +63,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "bc38d560",
   "claim_type": "phenotype_association",
   "claim_text": "22q11.2 deletion syndrome with a 2.5 Mb 22q11.21 deletion encompassing TBX1 can present in adulthood with an asymptomatic mild cardiac phenotype of slight right cardiac chamber dilation and a fenestrated atrial septal defect without shunting or hemodynamic implications.",
   "source_quote": "Remarkably, despite the haploinsufficiency typically producing serious conotruncal congenital heart defects, the patient’s mild cardiac phenotype had not manifested clinically throughout her life. The transthoracic echocardiogram revealed only slight dilation of the right cardiac chambers and Doppler flow indicative of a fenestrated atrial septal defect, without any resultant shunt or hemodynamic implications.",
-  "notes": "Case report of a 45-year-old woman with a 2.5 Mb 22q11.21 deletion impacting 75 genes including TBX1, DGCR6, COMT (written as 'COMPT' in the paper), and ZNF74; no signs of heart failure or audible murmurs."
+  "notes": "Case report of a 45-year-old woman with a 2.5 Mb 22q11.21 deletion impacting 75 genes including TBX1, DGCR6, COMT (written as 'COMPT' in the paper), and ZNF74; no signs of heart failure or audible murmurs. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 (HP); RTX-KG2 check unavailable (no triple; literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-phenotype adult clinical presentation observation. Entities: MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:6899 (TBX1), HP:0001631 (Atrial septal defect), HP:0005133 (Right ventricular dilatation), HP:0030718 (Right atrial enlargement); context: NCBITaxon:9606 (Homo sapiens), UBERON:0000948 (heart)."
 }

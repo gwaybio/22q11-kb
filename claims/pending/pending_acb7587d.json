@@ -14,18 +14,39 @@
   "knowledge_level": "observation",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002905",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000829",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": "2.5 Mb deletion in 22q11.21",
   "genotype_id": null,
   "construct": null,
@@ -37,11 +58,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "acb7587d",
   "claim_type": "phenotype_association",
   "claim_text": "Adult-onset 22q11.2 deletion syndrome (2.5 Mb 22q11.21 deletion diagnosed at age 45) can present with severe hypocalcemia and hyperphosphatemia with clinical suspicion of hypoparathyroidism requiring immediate intravenous calcium supplementation.",
   "source_quote": "Laboratory findings were significant for severe hypocalcemia and hyperphosphatemia, which prompted immediate intravenous calcium supplementation. This intervention was initiated before the assessment of parathormone levels, despite the clinical suspicion of hypoparathyroidism.",
-  "notes": "Case report of a 45-year-old woman; parathormone (PTH) levels were not measured prior to emergency intravenous calcium administration."
+  "notes": "Case report of a 45-year-old woman; parathormone (PTH) levels were not measured prior to emergency intravenous calcium administration. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and EBI OLS4 (HP); RTX-KG2 check unavailable (no triple; literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-phenotype acute clinical presentation observation. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002901 (Hypocalcemia), HP:0002905 (Hyperphosphatemia), HP:0000829 (Hypoparathyroidism); context: NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood)."
 }
