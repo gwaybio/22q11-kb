@@ -1,5 +1,5 @@
 {
-  "claim_id": null,
+  "claim_id": "C16811",
   "resurrected_from": null,
   "evidence_type": "ECO:0000180",
   "source_pmid": "PMID:37997544",
@@ -8,7 +8,7 @@
   "source_year": 2023,
   "source_date": "2023-12-01",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "semantic_triple": null,
@@ -31,12 +31,12 @@
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0033051",
+      "identifier": "HP:0012433",
       "edge_type": "HAS_OBJECT"
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0012433",
+      "identifier": "HP:0000708",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -68,13 +68,18 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
-  "claim_type": "phenotype_association",
+  "claim_type": "clinical_outcome",
   "evidence_strength": 3,
-  "assay": "Penn Computerized Neurocognitive Battery (Penn-CNB)",
-  "claim_text": "Unlike typically developing controls whose performance speed improves with age, both 22q11.2 deletion and 22q11.2 duplication carriers fail to show age-associated speed improvements on Penn-CNB emotion differentiation, mental flexibility, and age differentiation tests.",
-  "source_quote": "Compared to the TD group, 22q11.2 CNV carriers showed different relationships between age and speed for emotion differentiation, mental flexibility, and age differentiation, in which the TD group’s performance improved with age, but the 22q11.2 CNV groups failed to show this age-associated improvement (Figure 1; Table S4).",
-  "notes": "Exploratory/unplanned group-by-age-by-test interaction in linear mixed models across 208 longitudinal datapoints (126 participants); authors note wide age range not evenly distributed across the lifespan. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (MONDO:0018923, MONDO:0012020, HP:0100543, HP:0033051, HP:0012433, NCBITaxon:9606; RTX-KG2 unavailable locally: literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): multi-group age-by-group developmental speed trajectory comparison on Penn-CNB tests.",
-  "pending_id": "4056c45d"
+  "assay": "Penn Computerized Neurocognitive Battery (Penn-CNB); Brief Psychiatric Rating Scale (BPRS); Global Assessment of Functioning Scale (GAF)",
+  "claim_text": "Faster Penn-CNB social cognition speed is significantly associated with less severe global psychopathology (BPRS) and higher global psychosocial functioning (GAF) in 22q11.2 duplication carriers, whereas no such associations are observed in 22q11.2 deletion carriers.",
+  "source_quote": "There was a significant group-by-psychopathology interaction in which faster social cognition speed was associated with less severe psychopathology in 22qDup carriers, but not 22qDel carriers. Similarly, faster social cognition speed was associated with increased global psychosocial functioning in 22qDup carriers, but not in 22qDel carriers.",
+  "notes": "Linear mixed models with FDR correction within each clinical domain; accuracy scores showed no significant relationships with clinical outcomes. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (MONDO:0018923, MONDO:0012020, HP:0100543, HP:0012433, HP:0000708, NCBITaxon:9606; RTX-KG2 unavailable locally: literature.rtx_kg2 absent). Claim-only (semantic_triple: null per DESIGN.md A7): quantitative cognitive-clinical correlation with BPRS/GAF showing group interaction between 22qDup and 22qDel.",
+  "pending_id": null
 }
