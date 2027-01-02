@@ -13,11 +13,39 @@
   "source_date": "1995-07-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001272",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0006855",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002365",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Cerebellar atrophy",
+    "object_id": "HP:0001272",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "An MRI scan of his head showed vermian and hemispheric cerebellar atrophy, calcification of the basal ganglia, a small brainstem without focal loss of volume, and multiple white matter lucencies on T2 weighted images (fig 2).",
   "curation_history": [
@@ -25,12 +53,20 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "brain",
+  "tissue_id": "UBERON:0000955",
   "assay": "brain magnetic resonance imaging (MRI)",
-  "notes": "Single-patient case report (n=1; 34-year-old man evaluated at age 31 with FISH-confirmed 22q11.2 deletion and VCFS). Figure 2 T1 sagittal and T2-weighted MRI confirmed decreased size of the cerebellar vermis, cerebellar hemispheres, and brainstem."
+  "assay_id": "OBI:0002985",
+  "notes": "Single-patient case report (n=1; 34-year-old man evaluated at age 31 with FISH-confirmed 22q11.2 deletion and VCFS). Figure 2 T1 sagittal and T2-weighted MRI confirmed decreased size of the cerebellar vermis, cerebellar hemispheres, and brainstem. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/UBERON/OBI): MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0001272 (Cerebellar atrophy); additional related_nodes HP:0006855 (Cerebellar vermis atrophy), HP:0002365 (Hypoplasia of the brainstem); context NCBITaxon:9606 (Homo sapiens), UBERON:0000955 (brain), OBI:0002985 (magnetic resonance imaging assay). RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }
