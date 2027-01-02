@@ -8,7 +8,33 @@
   "source_date": "2021-10-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0020640",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012229",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002353",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +45,17 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +74,5 @@
   "evidence_type": "ECO:0000180",
   "source_quote": "We report an unique case of a 14-year-old girl with 22q11DS that presented with subacute psychotic symptoms, intolerance to antipsychotics, CSF pleocytosis, and EEG abnormalities, that was successfully treated with empiric immunotherapy after fulfilling criteria for probable seronegative autoimmune encephalitis and probable autoimmune psychosis.",
   "assay": "CSF analysis; EEG; brain MRI; serum and CSF neuronal autoantibody panel; MLPA",
-  "notes": "Single case report (n=1, 14-year-old female with Tetralogy of Fallot and 22q11.2 microdeletion from CTCL1 [likely paper typo for CLTCL1] to LZTR1 by MLPA). CSF showed 14 lymphocytes/uL; EEG showed bilateral frontoparietal polyspikes and spike-and-wave discharges; serum/CSF neuronal surface and onconeural antibodies were negative; lymphocyte and immunoglobulin subsets were normal."
+  "notes": "Single case report (n=1, 14-year-old female with Tetralogy of Fallot and 22q11.2 microdeletion from CTCL1 [likely paper typo for CLTCL1] to LZTR1 by MLPA). CSF showed 14 lymphocytes/uL; EEG showed bilateral frontoparietal polyspikes and spike-and-wave discharges; serum/CSF neuronal surface and onconeural antibodies were negative; lymphocyte and immunoglobulin subsets were normal. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (MONDO/HPO): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0020640 (autoimmune encephalitis), HP:0000709 (Psychosis), HP:0012229 (CSF pleocytosis), HP:0002353 (EEG abnormality); context NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): compound clinical presentation involving co-occurring disease (autoimmune encephalitis) and multiple phenotypic features. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

@@ -8,23 +8,50 @@
   "source_date": "2021-10-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "UNII:4F4X42SYQ6",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0020640",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "rituximab",
+    "subject_id": "UNII:4F4X42SYQ6",
+    "predicate": "TREATS",
+    "object": "autoimmune encephalitis",
+    "object_id": "MONDO:0020640"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +70,5 @@
   "evidence_type": "ECO:0000180",
   "source_quote": "Thus, she was started on rituximab (1g on days 1 and 15, and then 1g every 6 months) as a second-line treatment due to the disabling symptoms suggestive of refractory relapsing AE, with an excellent clinical response ( Figure 3 ). After 24 months of follow-up, she had a good recovery reaching an mRS of 3, being able to have a partially autonomous life, attend school and maintain social relationships, despite cognitive disturbances being slightly worse than before the disease.",
   "assay": "modified Rankin Scale (mRS) clinical follow-up",
-  "notes": "Single case report (n=1). Prior to immunotherapy, functional status had declined to bedridden (mRS 5). Subsequent follow-up EEGs normalized and brain MRIs remained stable."
+  "notes": "Single case report (n=1). Prior to immunotherapy, functional status had declined to bedridden (mRS 5). Subsequent follow-up EEGs normalized and brain MRIs remained stable. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground): UNII:4F4X42SYQ6 (Rituximab; cross-refs CHEMBL.COMPOUND:CHEMBL1201576, DRUGBANK:DB00073), MONDO:0020640 (autoimmune encephalitis), MONDO:0018923 (22q11.2 deletion syndrome); context NCBITaxon:9606 (Homo sapiens). RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }
