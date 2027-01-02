@@ -9,7 +9,38 @@
   "source_year": 2014,
   "source_date": "2014-04-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005485",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005371",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005618",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008114",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +52,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +67,6 @@
   "knowledge_level": "statistical_association",
   "claim_text": "Adjusting for age and sex in 112 individuals with 22q11.2 deletion syndrome, psychosis-prone or psychotic participants had significantly higher odds of a lifetime mood disorder (OR 5.6, p <= 0.05) or anxiety disorder (OR 3.2, p <= 0.05) than non-psychotic participants, and all participants with OCD (n = 9) were either psychosis prone (n = 6) or psychotic (n = 3).",
   "source_quote": "Adjusting for age and sex, participants who were psychosis prone or psychotic were more likely than non-psychotic individuals to have a lifetime diagnosis of a mood disorder (OR 5.6, p ≤ 0.05) or anxiety disorder (OR 3.2, p ≤ 0.05). All participants diagnosed with OCD were either psychosis prone (n = 6) or psychotic (n = 3).",
-  "notes": "Odds ratios calculated via logistic regression adjusted for age and sex."
+  "notes": "Odds ratios calculated via logistic regression adjusted for age and sex. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis), MONDO:0005485 (psychotic disorder), MONDO:0005371 (mood disorder), MONDO:0005618 (anxiety disorder), MONDO:0008114 (obsessive-compulsive disorder), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): within-cohort comorbidity odds-ratio association between psychosis status and mood/anxiety/OCD diagnoses. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606"
 }

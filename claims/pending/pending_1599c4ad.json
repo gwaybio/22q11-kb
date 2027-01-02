@@ -9,7 +9,28 @@
   "source_year": 2014,
   "source_date": "2014-04-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005485",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005371",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +42,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +57,6 @@
   "knowledge_level": "statistical_association",
   "claim_text": "In 112 individuals with 22q11.2 deletion syndrome, males were significantly more likely than females to be psychosis prone (57% vs 37%, p <= 0.05), whereas no significant sex differences were observed in the prevalence of mood disorders or threshold-level psychosis.",
   "source_quote": "Males were also more likely to be psychosis prone (57% v. 37%, p ≤ 0.05). There were no significant sex differences in the prevalence of mood disorders or threshold level psychosis.",
-  "notes": "Within age subgroups, higher male psychosis-prone risk reached significance in adolescence (78% vs 39%, p <= 0.05)."
+  "notes": "Within age subgroups, higher male psychosis-prone risk reached significance in adolescence (78% vs 39%, p <= 0.05). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000709 (Psychosis), MONDO:0005485 (psychotic disorder), MONDO:0005371 (mood disorder), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): sex-stratified prevalence comparison with null sex-difference findings for mood disorders and threshold psychosis. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606"
 }

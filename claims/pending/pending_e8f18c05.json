@@ -9,7 +9,28 @@
   "source_year": 2014,
   "source_date": "2014-04-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005371",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +42,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -31,5 +57,6 @@
   "knowledge_level": "statistical_association",
   "claim_text": "Across developmental age groups in 112 individuals with 22q11.2 deletion syndrome, mood disorder prevalence increased with age from 0% in children and 16% in adolescents to 36% in young adults and 37% in adults, while schizophrenia was absent in youth but affected 14% of young adults and 16% of adults.",
   "source_quote": "Mood disorders increased from 0% in children and 16% in adolescents to 36% in young adulthood and 37% in adulthood. Schizophrenia was absent in younger age groups but affected 14% of young adults and 16% of adults.",
-  "notes": "Age group x prevalence interactions (Fisher's exact test) were statistically significant for mood disorders (p <= 0.01) and schizophrenia (p <= 0.01) across children (8-11 y, n=26), adolescents (12-17 y, n=45), young adults (18-23 y, n=22), and adults (>=24 y, n=19)."
+  "notes": "Age group x prevalence interactions (Fisher's exact test) were statistically significant for mood disorders (p <= 0.01) and schizophrenia (p <= 0.01) across children (8-11 y, n=26), adolescents (12-17 y, n=45), young adults (18-23 y, n=22), and adults (>=24 y, n=19). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005371 (mood disorder), MONDO:0005090 (schizophrenia), HP:0100753 (Schizophrenia), NCBITaxon:9606 (Homo sapiens). Claim-only (semantic_triple: null per DESIGN.md A7): age-stratified natural-history prevalence trajectory across developmental age groups for mood disorders and schizophrenia. RTX-KG2 check unavailable (literature.rtx_kg2 absent).",
+  "organism_id": "NCBITaxon:9606"
 }
