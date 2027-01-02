@@ -11,17 +11,54 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018820",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:128989",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0003201",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0003236",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005249",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "8f2c4c1f",
   "claim_type": "phenotype_association",
   "claim_text": "A child with 22q11.2 deletion syndrome and a hemizygous TANGO2 c.536G>A variant experienced a pneumonia-triggered metabolic crisis with severe rhabdomyolysis (creatine kinase >100,000 U/L) at age 5 and two additional metabolic crises at age 7.",
@@ -30,5 +67,5 @@
     "text": "c.536G>A",
     "reference_sequence": "NM_152906.7"
   },
-  "notes": "Single case report (n=1). Peak creatine kinase reached 183,000 U/L during the first crisis at age 5 (with hypoglycemia, hyperammonemia, elevated lactate, and acetonuria) and up to 30,925 U/L during crises at age 7."
+  "notes": "Single case report (n=1). Peak creatine kinase reached 183,000 U/L during the first crisis at age 5 (with hypoglycemia, hyperammonemia, elevated lactate, and acetonuria) and up to 30,925 U/L during crises at age 7. Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606) + SRI Node Normalizer (khepri batch-ground); RTX-KG2 triple check N/A (claim-only). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-event clinical crisis course in a dual-diagnosis patient. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0018820 (MECRCN), NCBIGene:128989 (TANGO2), HP:0003201 (Rhabdomyolysis), HP:0003236 (Elevated circulating creatine kinase concentration), MONDO:0005249 (pneumonia); Context: NCBITaxon:9606 (Homo sapiens). VariantValidator normalization failed on NM_152906.7:c.536G>A with ReferenceMismatchError (ref base is A, not G); left verbatim and flagged for Verifier."
 }

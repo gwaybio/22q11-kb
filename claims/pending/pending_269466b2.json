@@ -11,21 +11,44 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018820",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0001746",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "269466b2",
   "claim_type": "phenotype_association",
   "claim_text": "In a child with coexisting 22q11.2 deletion syndrome and TANGO2 deficiency, head and orbital MRI revealed no brain structural abnormalities but identified small bilateral non-enhancing optic nerve head lesions consistent with optic disc drusen.",
   "source_quote": "In magnetic resonance imaging of the head and orbits no abnormalities were found within the brain; however, bilaterally in the projection of the optic nerve heads, small, non-enhancing contrast-enhanced changes were observed, primarily corresponding to drusen.",
   "assay": "magnetic resonance imaging of the head and orbits",
-  "notes": "Single case report (n=1) evaluated at age 8 years following suspected optic disc swelling without elevated intracranial pressure. Note verbatim paper phrasing 'non-enhancing contrast-enhanced changes'."
+  "assay_id": "OBI:0002985",
+  "notes": "Single case report (n=1) evaluated at age 8 years following suspected optic disc swelling without elevated intracranial pressure. Note verbatim paper phrasing 'non-enhancing contrast-enhanced changes'. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HP:0012426 normalizes to MONDO:0001746); RTX-KG2 triple check N/A (claim-only). Claim-only (semantic_triple: null) per DESIGN.md A7 as an MRI observation combining normal brain imaging with bilateral optic disc drusen in a dual-diagnosis patient. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0018820 (MECRCN), MONDO:0001746 (optic disk drusen); Context: NCBITaxon:9606 (Homo sapiens), OBI:0002985 (magnetic resonance imaging assay)."
 }

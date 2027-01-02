@@ -11,21 +11,53 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018820",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0003201",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012071",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033044",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "9cdc994c",
   "claim_type": "phenotype_association",
   "claim_text": "During metabolic evaluation following rhabdomyolysis crisis in a child with 22q11.2 deletion syndrome and TANGO2 deficiency, tandem mass spectrometry detected significantly elevated C6 carnitine and slightly elevated C18:2OH carnitine with normal urine organic acids, and temporary post-crisis motor regression resolved over several months.",
   "source_quote": "The diagnostic process was expanded to include acylcarnitine profile using Tandem MS method (a significantly elevated C6 carnitine and slightly elevated C18:2OH carnitine were detected [see Additional file 1]) and organic acids profile in urine using GC/MS method (without significant deviations). After the incident, temporary developmental regression occurred, mainly in motor function, with gradual return to the pre-illness state within a few months.",
   "assay": "tandem mass spectrometry acylcarnitine profiling and urine organic acids GC/MS",
-  "notes": "Single case report (n=1) of dual diagnosis 22q11.2DS and TANGO2 deficiency (MECRCN)."
+  "notes": "Single case report (n=1) of dual diagnosis 22q11.2DS and TANGO2 deficiency (MECRCN). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground); RTX-KG2 triple check N/A (claim-only). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-finding diagnostic workup and post-crisis clinical course in a dual-diagnosis patient. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0018820 (MECRCN), HP:0003201 (Rhabdomyolysis), HP:0012071 (Abnormal circulating acylcarnitine concentration), HP:0033044 (Motor regression); Context: NCBITaxon:9606 (Homo sapiens); composite MS/GC-MS assay left ungrounded."
 }

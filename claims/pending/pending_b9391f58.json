@@ -11,20 +11,57 @@
   "status": "pending",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018820",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:75782",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:46245",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:16347",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001262",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "b9391f58",
   "claim_type": "clinical_outcome",
   "claim_text": "In a child with 22q11.2 deletion syndrome and coexisting TANGO2 deficiency, initiating B-vitamin complex, coenzyme Q10, and L-carnitine supplementation together with gastrostomy tube placement to prevent fasting and dehydration was associated with 4 years of crisis-free stability and reduced daytime sleepiness.",
   "source_quote": "Following diagnosis, B-vitamin supplementation, coenzyme Q10, L-carnitine, and gastrostomy tube placement were initiated to ensure consistent hydration and prevent prolonged periods without nutrition, a known crisis trigger. The patient achieved 4 years of crisis-free stability with reduced daytime sleepiness.",
-  "notes": "Single case report (n=1). Observational clinical outcome; patient remained crisis-free through age 11."
+  "notes": "Single case report (n=1). Observational clinical outcome; patient remained crisis-free through age 11. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground); RTX-KG2 triple check N/A (claim-only). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multimodal intervention (3 supplements + gastrostomy tube placement) with composite clinical outcomes. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0018820 (MECRCN), CHEBI:75782 (vitamin B complex), CHEBI:46245 (Ubidecarenone / coenzyme Q10), CHEBI:16347 (Levocarnitine / L-carnitine), HP:0001262 (Excessive daytime somnolence); Context: NCBITaxon:9606 (Homo sapiens)."
 }

@@ -9,22 +9,60 @@
   "source_date": "2026-07-08",
   "source_tier": "primary",
   "status": "pending",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Levetiracetam",
+    "subject_id": "CHEBI:6437",
+    "predicate": "TREATS",
+    "object": "epilepsy",
+    "object_id": "MONDO:0005027"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:6437",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005027",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002069",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018820",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "70b6807e",
   "claim_type": "drug_response",
   "claim_text": "In a child with coexisting 22q11.2 deletion syndrome and TANGO2 deficiency diagnosed with epilepsy following generalized tonic-clonic seizures without concurrent hypoglycemia or electrolyte disturbances, levetiracetam treatment achieved seizure control.",
   "source_quote": "After discharge, episode resembling brief generalized tonic-clonic seizures were observed with no concurrent hypoglycaemia (including measurements directly during the incident) or electrolyte disturbances. Based on the overall clinical picture, epilepsy was diagnosed, and levetiracetam was initiated, achieving seizure control.",
-  "notes": "Single case report (n=1). Discussion confirms generalized tonic-clonic seizures with generalized epileptiform discharges on EEG and complete seizure control on levetiracetam."
+  "notes": "Single case report (n=1). Discussion confirms generalized tonic-clonic seizures with generalized epileptiform discharges on EEG and complete seizure control on levetiracetam. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: CHEBI:6437 (Levetiracetam), MONDO:0005027 (epilepsy), HP:0002069 (Bilateral tonic-clonic seizure), MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0018820 (MECRCN); Context: NCBITaxon:9606 (Homo sapiens)."
 }
