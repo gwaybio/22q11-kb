@@ -13,12 +13,40 @@
   "source_date": "2015-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Single case in n = 20 22q11.2DS-schizophrenia patients vs 0/20 in idiopathic schizophrenia and 0.06% in Canadian post-marketing surveillance.",
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:3766",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0004496",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Single case in n = 20 22q11.2DS-schizophrenia patients vs 0/20 in idiopathic schizophrenia and 0.06% in Canadian post-marketing surveillance. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: CHEBI:3766 HAS_ADVERSE_EVENT MONDO:0004496 (myocarditis, positive). Entities: CHEBI:3766 (Clozapine), MONDO:0004496 (myocarditis), MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia); Context: NCBITaxon:9606 (Homo sapiens).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Clozapine",
+    "subject_id": "CHEBI:3766",
+    "predicate": "HAS_ADVERSE_EVENT",
+    "object": "myocarditis",
+    "object_id": "MONDO:0004496",
+    "result_polarity": "positive"
+  },
   "source_quote": "One (5%) patient in the 22q11.2DS group (a 25-year-old White man) with no congenital heart defect developed myocarditis approximately 3 weeks after starting on clozapine (Table 2). Adjunct antipsychotic treatment included chlorpromazine and levomepromazine. A cardiologist diagnosed myocarditis following admission to hospital with dilated, akinetic cardiomyopathy and congestive heart failure with a 2-day history of chest tightness. The patient’s symptoms resolved rapidly with discontinuation of clozapine (250 mg).",
   "bel_notation": null,
   "curation_history": [
@@ -26,9 +54,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "organism": "human"
+  "organism": "human",
+  "organism_id": "NCBITaxon:9606"
 }

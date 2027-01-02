@@ -13,8 +13,39 @@
   "source_date": "2015-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Occurred despite lower median clozapine dose in the 22q11.2DS group than in the idiopathic group.",
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:3766",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001250",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001875",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0004496",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Occurred despite lower median clozapine dose in the 22q11.2DS group than in the idiopathic group. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and OLS4 HPO; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7) for composite serious adverse event summary profile (individual AEs grounded in separate claims). Entities: CHEBI:3766 (Clozapine), MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), HP:0001250 (Seizure), HP:0001875 (Neutropenia), MONDO:0004496 (myocarditis); Context: NCBITaxon:9606 (Homo sapiens).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,9 +57,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
-  "organism": "human"
+  "organism": "human",
+  "organism_id": "NCBITaxon:9606"
 }

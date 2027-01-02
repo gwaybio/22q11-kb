@@ -13,8 +13,29 @@
   "source_date": "2015-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Baseline pre-clozapine WBC in 22q11.2DS-schizophrenia (n = 17) compared against historical Clozaril Patient Management System reference cohort (PMID:8515788).",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:3766",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011893",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Baseline pre-clozapine WBC in 22q11.2DS-schizophrenia (n = 17) compared against historical Clozaril Patient Management System reference cohort (PMID:8515788). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null, DESIGN.md A7) for quantitative baseline WBC count comparison (within standard laboratory norms, not binary leukopenia). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), CHEBI:3766 (Clozapine), HP:0011893 (Abnormal leukocyte count); Context: NCBITaxon:9606 (Homo sapiens).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,9 +47,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
-  "organism": "human"
+  "organism": "human",
+  "organism_id": "NCBITaxon:9606"
 }

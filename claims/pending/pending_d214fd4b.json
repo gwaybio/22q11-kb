@@ -13,12 +13,35 @@
   "source_date": "2015-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Masked psychiatrist CGI-I ratings of the longest clozapine trial in 20 adults with 22q11.2DS-schizophrenia and 20 with idiopathic schizophrenia.",
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:3766",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Masked psychiatrist CGI-I ratings of the longest clozapine trial in 20 adults with 22q11.2DS-schizophrenia and 20 with idiopathic schizophrenia. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: CHEBI:3766 TREATS MONDO:0005090 (positive). Entities: CHEBI:3766 (Clozapine), MONDO:0005090 (schizophrenia), MONDO:0018923 (22q11.2 deletion syndrome); Context: NCBITaxon:9606 (Homo sapiens).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Clozapine",
+    "subject_id": "CHEBI:3766",
+    "predicate": "TREATS",
+    "object": "schizophrenia",
+    "object_id": "MONDO:0005090",
+    "result_polarity": "positive"
+  },
   "source_quote": "The 22q11.2DS and idiopathic groups responded well to clozapine treatment with the majority of both groups rated as much or very much improved (Fig. 2). There was similar improvement (Fisher’s exact test, P = 0.33) as rated using the CGI-I with excellent interrater reliability (intraclass correlation coefficient (ICC) = 0.65).",
   "bel_notation": null,
   "curation_history": [
@@ -26,9 +49,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
-  "organism": "human"
+  "organism": "human",
+  "organism_id": "NCBITaxon:9606"
 }

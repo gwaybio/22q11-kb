@@ -13,12 +13,40 @@
   "source_date": "2015-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Non-significant OR with wide 95% CI in modest sample (n = 20 per group); 6 of the 8 22q11.2DS patients with myoclonus also had a seizure history.",
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:3766",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001336",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Non-significant OR with wide 95% CI in modest sample (n = 20 per group); 6 of the 8 22q11.2DS patients with myoclonus also had a seizure history. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: CHEBI:3766 HAS_ADVERSE_EVENT HP:0001336 (Myoclonus, positive). Entities: CHEBI:3766 (Clozapine), HP:0001336 (Myoclonus), MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia); Context: NCBITaxon:9606 (Homo sapiens).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Clozapine",
+    "subject_id": "CHEBI:3766",
+    "predicate": "HAS_ADVERSE_EVENT",
+    "object": "Myoclonus",
+    "object_id": "HP:0001336",
+    "result_polarity": "positive"
+  },
   "source_quote": "Eight (40%, n = 5 male) patients in the 22q11.2DS group but just one woman in the idiopathic group had myoclonus on clozapine (gender-adjusted OR = 4.7, 95% CI 0.6–36.2).",
   "bel_notation": null,
   "curation_history": [
@@ -26,9 +54,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
-  "organism": "human"
+  "organism": "human",
+  "organism_id": "NCBITaxon:9606"
 }
