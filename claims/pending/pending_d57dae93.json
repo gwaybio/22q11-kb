@@ -8,11 +8,28 @@
   "source_date": "2012-12-17",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5625",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "PRODH",
+    "subject_id": "NCBIGene:5625",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "22q11.2 deletion syndrome",
+    "object_id": "MONDO:0018923"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,10 +37,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -34,9 +56,9 @@
   "genotype_id": null,
   "construct": null,
   "assay": "SYBR Green real-time qPCR (PRODH probe with VPREB1 control)",
-  "assay_id": null,
+  "assay_id": "OBI:0000893",
   "variant": null,
-  "notes": "Results section reports 68/71 (95.8%); Discussion text states 94.4% (minor internal discrepancy in the paper; exact count 68/71 = 95.8%).",
+  "notes": "Results section reports 68/71 (95.8%); Discussion text states 94.4% (minor internal discrepancy in the paper; exact count 68/71 = 95.8%). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and khepri lookup-ids: NCBIGene:5625 (PRODH) GENE_ASSOCIATED_WITH_CONDITION MONDO:0018923 (22q11.2 deletion syndrome), reflecting 68/71 (95.8%) hemizygous deletion; context NCBITaxon:9606 (Homo sapiens), OBI:0000893 (real time polymerase chain reaction assay). RTX-KG2 check unavailable locally (literature.rtx_kg2 module absent).",
   "pending_id": "d57dae93",
   "claim_text": "Real-time qPCR of the proximal 22q11.2 breakpoint showed that PRODH was hemizygously deleted in 95.8% (68/71) of tested 22q11.2DS patients, whereas 3 patients (two with LCR A-D and one with LCR A-B deletions) retained two copies of PRODH.",
   "claim_type": "genetic_association",
