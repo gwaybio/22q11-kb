@@ -13,13 +13,36 @@
   "source_date": "2016-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100753",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "Same research group (Rees, Kirov, O'Donovan, Owen, Walters; Cardiff University) as CLOZUK1 (PMID:24311552) and Rees et al. 2014 (PMID:24217254), although the CLOZUK2 sample (6,934 cases, 8,751 controls) is reported as fully independent of earlier schizophrenia CNV samples."
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Schizophrenia",
+    "object_id": "HP:0100753",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "We report that, on its own, this new sample supported 11 CNVs previously shown4 to be highly significantly associated with SZ in that CNV rates were greater in cases compared with controls, with 6 of the CNV loci reaching a nominal level of significance: deletions at 1q21.1, 15q11.2, and 22q11.2, and duplications at the Prader-Willi syndrome/Angelman syndrome critical region, 16p13.11, and 16p11.2 (Table 2).",
   "curation_history": [
@@ -27,11 +50,18 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "Illumina HumanOmniExpress/Omni SNP array genotyping (666,868 common probes) and PennCNV v1.0.3 copy number variant calling",
-  "notes": "CLOZUK2 cases comprise 6,680 clozapine-treated treatment-resistant schizophrenia patients and 254 CardiffCOGS patients; controls comprise 8,751 individuals (dbGaP COPD, melanoma, breast cancer, corneal dystrophy cohorts plus 860 unscreened blood donors). Exact counts, hg19 coordinates (chr22:19,037,332-21,466,726), OR (Inf, 95% CI 4.19-Inf), and 1-tailed Fisher exact P (1.1 x 10^-5) are from Table 2 of PMC5014093, referenced by source_quote."
+  "assay_id": "OBI:0001274",
+  "notes": "CLOZUK2 cases comprise 6,680 clozapine-treated treatment-resistant schizophrenia patients and 254 CardiffCOGS patients; controls comprise 8,751 individuals (dbGaP COPD, melanoma, breast cancer, corneal dystrophy cohorts plus 860 unscreened blood donors). Exact counts, hg19 coordinates (chr22:19,037,332-21,466,726), OR (Inf, 95% CI 4.19-Inf), and 1-tailed Fisher exact P (1.1 x 10^-5) are from Table 2 of PMC5014093, referenced by source_quote. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0100753 (Schizophrenia), MONDO:0005090 (schizophrenia); context NCBITaxon:9606 (Homo sapiens), OBI:0001274 (genotyping by array assay). RTX-KG2 check unavailable (literature.rtx_kg2 absent)."
 }
