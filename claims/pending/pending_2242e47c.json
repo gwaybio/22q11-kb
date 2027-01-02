@@ -14,14 +14,30 @@
   "knowledge_level": "statistical_association",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033687",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "CHOP 22q and You Center / Penn Brain Behavior Laboratory (Philadelphia) and Sheba Medical Center Behavioral Neurogenetics Center (Tel Aviv) 22q11.2DS cohorts (N=117; Gur RC/RE and Gothelf D groups); overlaps with prior Penn/CHOP and Tel Aviv 22q11.2DS CNB cohorts (Gur et al. 2014 PMID:24445907, Yi et al. 2016 PMID:27200494, Weinberger et al. 2016 PMID:27524298)"
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -38,6 +54,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "2242e47c",
@@ -45,5 +66,5 @@
   "assay": "Penn Computerized Neurocognitive Battery (CNB) and Wechsler IQ scales (WISC, WASI, or WAIS)",
   "claim_text": "In cross-validated best-subset ridge regression of Penn Computerized Neurocognitive Battery scores in 22q11.2 deletion syndrome (N = 117), the optimal parsimonious four-variable model predicting Wechsler IQ selects attention accuracy, working memory accuracy, matrix (nonverbal) reasoning accuracy, and matrix reasoning speed, requiring only three CNB tests.",
   "source_quote": "The four variables selected were attention accuracy, working memory (WM) accuracy, matrix (nonverbal) reasoning accuracy, and matrix reasoning speed. Conveniently, this would mean that only three tests would need to be administered to obtain the four needed scores.",
-  "notes": "Exploratory 1000x split-half 10-fold CV best-subset ridge regression (Figure 3, Figure S4). The three tests take an average of 20 min to administer; mean ridge ICC across repetitions for max-4 variables was 0.462 (max-5 = 0.467). Note minor reporting discrepancy in the paper: Results states 'CV R-squared of ~0.54 and a raw R-squared of ~0.58' whereas Discussion states 'CV R-squared from Figure 3 (max of solid orange function at ~0.288)' vs 'non-CV R-squared (0.582^2 = 0.339)', indicating 0.54 and 0.58 in Results likely reflect R rather than R-squared."
+  "notes": "Exploratory 1000x split-half 10-fold CV best-subset ridge regression (Figure 3, Figure S4). The three tests take an average of 20 min to administer; mean ridge ICC across repetitions for max-4 variables was 0.462 (max-5 = 0.467). Note minor reporting discrepancy in the paper: Results states 'CV R-squared of ~0.54 and a raw R-squared of ~0.58' whereas Discussion states 'CV R-squared from Figure 3 (max of solid orange function at ~0.288)' vs 'non-CV R-squared (0.582^2 = 0.339)', indicating 0.54 and 0.58 in Results likely reflect R rather than R-squared. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), HP:0033687 (Short term memory impairment, for working memory), context NCBITaxon:9606 (Homo sapiens); Penn CNB and Wechsler IQ have no OBI CURIEs (assay_id left null) and human 22q11.2 deletion has no MGI genotype_id. Claim-only (semantic_triple: null per DESIGN.md A7): predictive regression feature selection for IQ estimation from CNB subtests. RTX-KG2 local client unavailable (literature.rtx_kg2 absent)."
 }

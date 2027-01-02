@@ -14,14 +14,30 @@
   "knowledge_level": "statistical_association",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0033051",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "CHOP 22q and You Center / Penn Brain Behavior Laboratory (Philadelphia) and Sheba Medical Center Behavioral Neurogenetics Center (Tel Aviv) 22q11.2DS cohorts (N=117; Gur RC/RE and Gothelf D groups); overlaps with prior Penn/CHOP and Tel Aviv 22q11.2DS CNB cohorts (Gur et al. 2014 PMID:24445907, Yi et al. 2016 PMID:27200494, Weinberger et al. 2016 PMID:27524298)"
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -38,6 +54,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "e2e9a1bc",
@@ -45,5 +66,5 @@
   "assay": "Penn Computerized Neurocognitive Battery (CNB; English and Hebrew versions)",
   "claim_text": "In individuals with 22q11.2 deletion syndrome (N = 117), exploratory factor analysis and exploratory bifactor modeling of Penn Computerized Neurocognitive Battery (CNB) accuracy and efficiency scores both resolve three specific factors—complex/social cognition, memory, and executive function—with emotion differentiation, word memory, and attention as the strongest accuracy indicators.",
   "source_quote": "For both accuracy and speed, the item‐factor clustering is identical to that suggested by the exploratory bifactor results: three separate factors for complex/social cognition, memory, and executive function. The strongest indicators of the three accuracy scores were emotion differentiation, word memory, and attention, respectively.",
-  "notes": "Table 1 oblique-rotation EFA and Figure 1 Schmid-Leiman exploratory bifactor model in binational Philadelphia and Tel Aviv 22q11.2DS cohort (N=117, 52 females, mean age 18.8 years, IQ cutoff >=70 Philadelphia / >=60 Tel Aviv). Verbal reasoning and motor/sensorimotor speed-only tests were omitted. Moderate inter-factor correlations (accuracy r=0.28-0.55; efficiency r=0.41-0.57) support a general factor matching the normative CNB structure."
+  "notes": "Table 1 oblique-rotation EFA and Figure 1 Schmid-Leiman exploratory bifactor model in binational Philadelphia and Tel Aviv 22q11.2DS cohort (N=117, 52 females, mean age 18.8 years, IQ cutoff >=70 Philadelphia / >=60 Tel Aviv). Verbal reasoning and motor/sensorimotor speed-only tests were omitted. Moderate inter-factor correlations (accuracy r=0.28-0.55; efficiency r=0.41-0.57) support a general factor matching the normative CNB structure. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), HP:0033051 (Impaired executive functioning), context NCBITaxon:9606 (Homo sapiens); Penn CNB has no OBI CURIE (assay_id left null) and human 22q11.2 deletion has no MGI genotype_id. Claim-only (semantic_triple: null per DESIGN.md A7): psychometric factor structure of neurocognitive battery scores. RTX-KG2 local client unavailable (literature.rtx_kg2 absent)."
 }

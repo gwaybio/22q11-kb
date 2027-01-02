@@ -14,14 +14,25 @@
   "knowledge_level": "statistical_association",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "CHOP 22q and You Center / Penn Brain Behavior Laboratory (Philadelphia) and Sheba Medical Center Behavioral Neurogenetics Center (Tel Aviv) 22q11.2DS cohorts (N=117; Gur RC/RE and Gothelf D groups); overlaps with prior Penn/CHOP and Tel Aviv 22q11.2DS CNB cohorts (Gur et al. 2014 PMID:24445907, Yi et al. 2016 PMID:27200494, Weinberger et al. 2016 PMID:27524298)"
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -38,6 +49,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "fcc3a2d4",
@@ -45,5 +61,5 @@
   "assay": "Wechsler IQ scales (WISC, WASI, or WAIS) and Penn Computerized Neurocognitive Battery (CNB)",
   "claim_text": "In individuals with 22q11.2 deletion syndrome assessed longitudinally across two time points (mean inter-test interval 1.6 years, maximum 5 years), both Wechsler IQ scores (ICC = 0.775) and Penn Computerized Neurocognitive Battery overall accuracy scores (ICC = 0.721) demonstrate high and comparable test-retest stability.",
   "source_quote": "As can be seen, supporting hypothesis 2, there is a high and comparable concordance in both IQ scores (upper left panel) and CNB accuracy scores (upper right panel) between the two time points, with ICC of 0.775 and 0.721, respectively.",
-  "notes": "Figure 2 upper panels; practice-effect corrected intraclass correlations (Ibrahim et al. 2015 method) in longitudinal subsamples (two IQ assessments N=103, two CNB assessments N=130, both at two time points n=24; mean baseline FSIQ 78.0, SD 11.8)."
+  "notes": "Figure 2 upper panels; practice-effect corrected intraclass correlations (Ibrahim et al. 2015 method) in longitudinal subsamples (two IQ assessments N=103, two CNB assessments N=130, both at two time points n=24; mean baseline FSIQ 78.0, SD 11.8). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), context NCBITaxon:9606 (Homo sapiens); Wechsler IQ and Penn CNB have no OBI CURIEs (assay_id left null) and human 22q11.2 deletion has no MGI genotype_id. Claim-only (semantic_triple: null per DESIGN.md A7): longitudinal test-retest reliability (ICC) of cognitive measures. RTX-KG2 local client unavailable (literature.rtx_kg2 absent)."
 }

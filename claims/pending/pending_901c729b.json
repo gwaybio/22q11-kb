@@ -14,14 +14,25 @@
   "knowledge_level": "statistical_association",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [
     "CHOP 22q and You Center / Penn Brain Behavior Laboratory (Philadelphia) and Sheba Medical Center Behavioral Neurogenetics Center (Tel Aviv) 22q11.2DS cohorts (N=117; Gur RC/RE and Gothelf D groups); overlaps with prior Penn/CHOP and Tel Aviv 22q11.2DS CNB cohorts (Gur et al. 2014 PMID:24445907, Yi et al. 2016 PMID:27200494, Weinberger et al. 2016 PMID:27524298)"
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -38,6 +49,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "901c729b",
@@ -45,5 +61,5 @@
   "assay": "Wechsler IQ scales (WISC, WASI, or WAIS) and Penn Computerized Neurocognitive Battery (CNB)",
   "claim_text": "In individuals with 22q11.2 deletion syndrome (N = 117; longitudinal subsample n = 24), Penn Computerized Neurocognitive Battery overall accuracy scores show consistent moderate-to-strong concordance with Wechsler IQ scores at both time 1 (ICC = 0.565) and time 2 (ICC = 0.593).",
   "source_quote": "Supporting hypothesis 3, at both time points, the ICC between overall accuracy and IQ was similar, 0.565 and 0.593 at time 1 (lower left panel) and time 2 (lower right panel), respectively.",
-  "notes": "Figure 2 lower panels; concordance between CNB accuracy and Wechsler IQ was also highly consistent when analyzed separately by recruitment site (Philadelphia ICC = 0.583; Tel Aviv ICC = 0.575). Mean inter-test interval was 1.6 years (maximum 5 years)."
+  "notes": "Figure 2 lower panels; concordance between CNB accuracy and Wechsler IQ was also highly consistent when analyzed separately by recruitment site (Philadelphia ICC = 0.583; Tel Aviv ICC = 0.575). Mean inter-test interval was 1.6 years (maximum 5 years). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4: MONDO:0018923 (22q11.2 deletion syndrome), HP:0100543 (Cognitive impairment), context NCBITaxon:9606 (Homo sapiens); Wechsler IQ and Penn CNB have no OBI CURIEs (assay_id left null) and human 22q11.2 deletion has no MGI genotype_id. Claim-only (semantic_triple: null per DESIGN.md A7): cross-instrument concordance (ICC) between CNB accuracy and Wechsler IQ. RTX-KG2 local client unavailable (literature.rtx_kg2 absent)."
 }
