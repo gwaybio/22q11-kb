@@ -13,11 +13,34 @@
   "source_date": "1993-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001642",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Pulmonic stenosis",
+    "object_id": "HP:0001642",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "source_quote": "Pulmonary valve stenosis has not been documented as an isolated findings in DiGeorge syndrome in the literature but we have seen it in one other child with DiGeorge syndrome in a series of 36 cases (unpublished data).",
   "curation_history": [
@@ -25,11 +48,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "assay": "echocardiography",
-  "notes": "Source paper prints 'isolated findings' (sic). The proband had a patent ductus arteriosus and patent foramen ovale in the neonatal period that had closed by age 3 years, leaving mild isolated pulmonary valve stenosis."
+  "notes": "Source paper prints 'isolated findings' (sic). The proband had a patent ductus arteriosus and patent foramen ovale in the neonatal period that had closed by age 3 years, leaving mild isolated pulmonary valve stenosis. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer + OLS HPO (MONDO:0018923, MONDO:0008564, HP:0001642, NCBITaxon:9606); RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }
