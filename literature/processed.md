@@ -1026,3 +1026,4 @@
 | Roalf 2026 | 40288750 | 10 | 2027-01-02 | 0e338183, 6d067f86, 23906229, 0fe7093f, 54dfa73c, 54c80f46, 281faf43, 6730c938, f2a9cd82, e9f0bfc8 |
 | Accinni 2025 | 40271837 | 8 | 2027-01-02 | 1f48fa41, 2fb7125a, f4321c6d, 03eeb0ad, 4d0ba850, 24d46857, 15fa64da, 1f13b0b7 |
 | Racine 2025 | 40237608 | 3 | 2027-01-02 | d8a97d3a, 16b71796, fd8b5355 |
+| Moraleda-Sepulveda 2025 | 40149819 | 7 | 2027-01-02 | pending_42924c00,pending_55e052dd,pending_09f8fa71,pending_5d9bb8e2,pending_6a1d26fd,pending_96c18580,pending_158746fe |
