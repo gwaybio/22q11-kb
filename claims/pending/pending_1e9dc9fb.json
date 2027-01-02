@@ -8,11 +8,54 @@
   "source_date": "2009-03-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:15765",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0017279",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001337",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001288",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000712",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Levodopa",
+    "subject_id": "CHEBI:15765",
+    "predicate": "TREATS",
+    "object": "Parkinson disease",
+    "object_id": "MONDO:0005180",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
@@ -21,10 +64,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -37,11 +85,11 @@
   "assay": null,
   "assay_id": null,
   "variant": null,
-  "notes": "Patient 2 had PD onset at age 43 years with bilateral tremors, balance difficulty, hand incoordination, bradykinesia, drooling, and speech difficulties.",
+  "notes": "Patient 2 had PD onset at age 43 years with bilateral tremors, balance difficulty, hand incoordination, bradykinesia, drooling, and speech difficulties. Grounded 2027-01-01 via SRI Name Resolver / Node Normalizer.",
   "pending_id": "1e9dc9fb",
   "claim_type": "drug_response",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
-  "claim_text": "In a male patient with 22q11.2 deletion syndrome and early-onset Parkinson disease (Patient 2), levodopa started at age 44 years improved parkinsonian symptoms for 2\u20133 years before tremor, gait, balance, speech, and emotional lability worsened despite increased levodopa doses.",
-  "source_quote": "Diagnosis of PD was confirmed by a neurologist at age 44 years and treatment with Levodopa started which improved PD symptoms for 2\u20133 years. Subsequently, problems with tremor, gait, balance, speech, and emotional lability worsened despite increased doses of Levodopa and prevented him from working as a high school teacher."
+  "claim_text": "In a male patient with 22q11.2 deletion syndrome and early-onset Parkinson disease (Patient 2), levodopa started at age 44 years improved parkinsonian symptoms for 2–3 years before tremor, gait, balance, speech, and emotional lability worsened despite increased levodopa doses.",
+  "source_quote": "Diagnosis of PD was confirmed by a neurologist at age 44 years and treatment with Levodopa started which improved PD symptoms for 2–3 years. Subsequently, problems with tremor, gait, balance, speech, and emotional lability worsened despite increased doses of Levodopa and prevented him from working as a high school teacher."
 }
