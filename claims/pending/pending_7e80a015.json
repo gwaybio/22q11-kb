@@ -9,7 +9,38 @@
   "source_date": "2026-09-18",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008343",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011839",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010975",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0040089",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +51,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +69,9 @@
   "cell_type": "lymphocyte",
   "assay": "flow cytometry",
   "source_quote": "Between the 22q11.2Del and ND groups, no significant differences in percentages of T-cells, B-cells, and NK cells were observed, although lower proportions of T-cells and B-cells were noted (Table 2).",
-  "notes": "Table 2 (n = 22 22q11.2Del vs n = 188 non-deletion, Mann-Whitney U test): total CD3+ T cells 57.65% vs 60.27% (p = 0.5376), CD3+CD4+ 29.30% vs 32.56% (p = 0.1228), CD3+CD8+ 25.22% vs 23.44% (p = 0.0764), CD19+ B cells 18.76% vs 21.43% (p = 0.5746), CD16+CD56+ NK cells 15.86% vs 14.03% (p = 0.1089). Null association; strength 2 due to small deleted subgroup (n = 22)."
+  "notes": "Table 2 (n = 22 22q11.2Del vs n = 188 non-deletion, Mann-Whitney U test): total CD3+ T cells 57.65% vs 60.27% (p = 0.5376), CD3+CD4+ 29.30% vs 32.56% (p = 0.1228), CD3+CD8+ 25.22% vs 23.44% (p = 0.0764), CD19+ B cells 18.76% vs 21.43% (p = 0.5746), CD16+CD56+ NK cells 15.86% vs 14.03% (p = 0.1089). Null association; strength 2 due to small deleted subgroup (n = 22). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-object null statistical finding (no significant difference in T-cell, B-cell, or NK-cell percentages). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0001636 (Tetralogy of Fallot), MONDO:0008343 (pulmonary atresia with ventricular septal defect), HP:0011839 (Abnormal total T cell count), HP:0010975 (Abnormal B cell count), HP:0040089 (Abnormal total natural killer cell count); Context: NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), CL:0000542 (lymphocyte), OBI:0000916 (flow cytometry assay).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178",
+  "cell_type_id": "CL:0000542",
+  "assay_id": "OBI:0000916"
 }

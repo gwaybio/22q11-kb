@@ -9,17 +9,49 @@
   "source_date": "2026-09-18",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031394",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008343",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Abnormal CD4:CD8 ratio",
+    "object_id": "HP:0031394"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -33,5 +65,9 @@
   "cell_type": "T cell",
   "assay": "flow cytometry",
   "source_quote": "22q11.2Del patients showed a significant reduction in the T-cell CD4/CD8 ratio compared with ND cases (Table 2).",
-  "notes": "Table 2 (n = 22 22q11.2Del vs n = 188 non-deletion): T CD4/CD8 ratio median 1.15 (IQR 0.95-1.43) vs 1.43 (IQR 1.08-1.76), Mann-Whitney U test p = 0.0199. Samples collected during long-term outpatient follow-up after complete surgical repair in 208/210 patients."
+  "notes": "Table 2 (n = 22 22q11.2Del vs n = 188 non-deletion): T CD4/CD8 ratio median 1.15 (IQR 0.95-1.43) vs 1.43 (IQR 1.08-1.76), Mann-Whitney U test p = 0.0199. Samples collected during long-term outpatient follow-up after complete surgical repair in 208/210 patients. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0031394 (Abnormal CD4:CD8 ratio; median 1.15 vs 1.43 is reduced rather than inverted <1.0, so HP:0031394 is used instead of HP:0033222 Inverted CD4:CD8 ratio). Additional cohort entities: HP:0001636 (Tetralogy of Fallot), MONDO:0008343 (pulmonary atresia with ventricular septal defect); Context: NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), CL:0000084 (T cell), OBI:0000916 (flow cytometry assay).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178",
+  "cell_type_id": "CL:0000084",
+  "assay_id": "OBI:0000916"
 }
