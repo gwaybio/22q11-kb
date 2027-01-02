@@ -8,7 +8,38 @@
   "source_date": "2020-09-23",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001281",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010628",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000369",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0015974",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,9 +51,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "05071513",
   "claim_text": "22q11.2 deletion syndrome can present in a neonate with late-onset hypocalcemia, tetany, facial droop, low-set auricles, and a positive newborn screen for severe combined immunodeficiency (SCID), in the absence of orofacial cleft defects or severe congenital heart disease.",
   "claim_type": "phenotype_association",
@@ -31,5 +68,5 @@
   "knowledge_level": "observation",
   "source_quote": "Overall, the clinical findings of tetany, low-set auricles, facial droop, hypocalcemia, and a positive newborn screen for SCID led us to consider 22q11DS in our patient, which was confirmed by genetic testing. The late-onset hypocalcemia, absence of orofacial cleft defects, more severe congenital heart disease, and relatively few facial dysmorphisms in our patient may be different than other presentations of this genetic disease.",
   "assay": "chromosomal microarray",
-  "notes": "Single case report of an 11-day-old male with a 2.5 Mb 22q11.2 deletion confirmed by chromosomal microarray. Echocardiogram showed only peripheral pulmonary artery stenosis and a patent foramen ovale."
+  "notes": "Single case report of an 11-day-old male with a 2.5 Mb 22q11.2 deletion confirmed by chromosomal microarray. Echocardiogram showed only peripheral pulmonary artery stenosis and a patent foramen ovale. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Claim-only (semantic_triple: null, DESIGN.md A7) because the claim reports a multi-phenotype neonatal clinical presentation (five presenting features in the absence of orofacial cleft defects or severe CHD). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002901 (Hypocalcemia), HP:0001281 (Tetany), HP:0010628 (Facial palsy), HP:0000369 (Low-set ears), MONDO:0015974 (severe combined immunodeficiency), NCBITaxon:9606 (Homo sapiens); assay_id left null (unspecified chromosomal microarray platform)."
 }

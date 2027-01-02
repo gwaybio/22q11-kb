@@ -8,7 +8,43 @@
   "source_date": "2020-09-23",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002199",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002905",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0031817",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100512",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010515",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,9 +56,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "ebbdb03d",
   "claim_text": "In an 11-day-old male neonate with 22q11.2 deletion syndrome presenting with hypocalcemic seizures, initial evaluation showed hypocalcemia (6.9 mg/dL), hyperphosphatemia (9.4 mg/dL), low parathyroid hormone (11 pg/mL; reference range 13-85 pg/mL), low vitamin D (12 ng/mL), and an absent thymic shadow on chest X-ray.",
   "claim_type": "phenotype_association",
@@ -31,5 +73,5 @@
   "knowledge_level": "observation",
   "source_quote": "Initial laboratory evaluation revealed a calcium level of 6.9 mg/dL, a phosphorus level of 9.4 mg/dL, a parathyroid hormone (PTH) level of 11 pg/mL (reference range 13-85 pg/mL), and a vitamin D level of 12 ng/mL. A urine drug screen was negative. A chest x-ray was performed and demonstrated an absent thymic shadow (Figure 1).",
   "assay": "serum biochemical panel and chest X-ray",
-  "notes": "Single case report of an 11-day-old male subsequently confirmed to have a 2.5 Mb 22q11.2 deletion by chromosomal microarray."
+  "notes": "Single case report of an 11-day-old male subsequently confirmed to have a 2.5 Mb 22q11.2 deletion by chromosomal microarray. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Claim-only (semantic_triple: null, DESIGN.md A7) because the claim reports multiple co-equal biochemical and radiographic findings on initial evaluation. Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0002199 (Hypocalcemic seizures), HP:0002901 (Hypocalcemia), HP:0002905 (Hyperphosphatemia), HP:0031817 (Decreased circulating parathyroid hormone level), HP:0100512 (Decreased circulating vitamin D concentration), HP:0010515 (Aplasia/Hypoplasia of the thymus), NCBITaxon:9606 (Homo sapiens); assay_id left null (composite assay)."
 }

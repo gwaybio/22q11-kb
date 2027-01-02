@@ -8,11 +8,34 @@
   "source_date": "2020-09-23",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005403",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0015974",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Decreased total T cell count",
+    "object_id": "HP:0005403",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,9 +43,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "72e0ff40",
   "claim_text": "A 2.5 megabase deletion at 22q11.2 confirmed by chromosomal microarray in a neonate with 22q11.2 deletion syndrome and a positive SCID newborn screen was associated with a suppressed absolute T-cell count (1603/mm3; reference range 2500-5500/mm3) alongside normal total B-cell count and immunoglobulin levels.",
   "claim_type": "phenotype_association",
@@ -31,5 +60,5 @@
   "knowledge_level": "observation",
   "source_quote": "T and B cell population testing returned with a suppressed but non-diagnostic absolute T-cell count of 1603/mm3 (reference range 2500-5500/mm3). Immunoglobulin levels and total B-cell count were within normal limits. His chromosomal microarray demonstrated a 2.5 megabase deletion at the 22q11.2 gene locus, confirming the diagnosis of 22q11DS, also known as DiGeorge syndrome.",
   "assay": "T and B cell population testing and chromosomal microarray",
-  "notes": "Single case report of an 11-day-old male whose initial and repeat state newborn screens returned positive for SCID."
+  "notes": "Single case report of an 11-day-old male whose initial and repeat state newborn screens returned positive for SCID. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Triple: MONDO:0018923 (22q11.2 deletion syndrome) HAS_PHENOTYPE HP:0005403 (Decreased total T cell count); additional node MONDO:0015974 (severe combined immunodeficiency), context NCBITaxon:9606 (Homo sapiens); assay_id left null (composite assay)."
 }
