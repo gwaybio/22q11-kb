@@ -8,7 +8,23 @@
   "source_date": "2026-02-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0012006",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +35,22 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "tissue": "dorsal hippocampal area CA1",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0003881",
   "genotype": "Vgat-Cre::Df(16)A+/-",
-  "genotype_id": null,
+  "genotype_id": "MGI:3798964",
   "construct": "rAAV1-syn-FLEX-jGCaMP7f-WPRE",
   "assay_id": null,
   "variant": null,
@@ -39,9 +60,9 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "observation",
   "cell_type": "GABAergic interneuron",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0011005",
   "assay": "3D acousto-optical deflector two-photon Ca2+ imaging during random foraging",
   "source_quote": "Peri-event time average (PETA) analysis of subtype-specific IN activity during Run-Start and Run-Stop events showed no significant differences between genotypes (Suppl. Fig. 4F,G). Further analysis using a ridge regression model confirmed that velocity remained a significant predictor of IN activity, with no observable differences between the genotypes (Suppl. Fig. 4H).",
-  "notes": "bioRxiv preprint; n = 5 Df(16)A+/- and n = 6 WT littermates. Most IN subtypes showed positive velocity correlation and CCKCs showed bimodal velocity correlation in both genotypes.",
+  "notes": "bioRxiv preprint; n = 5 Df(16)A+/- and n = 6 WT littermates. Most IN subtypes showed positive velocity correlation and CCKCs showed bimodal velocity correlation in both genotypes. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and Alliance/MGI (MONDO:0018923 22q11.2 deletion syndrome, MGI:3798964 Del(16Dgcr2-Hira)3Aam [Df(16)A], NCBITaxon:10090 Mus musculus, UBERON:0003881 CA1 field of hippocampus, CL:0011005 GABAergic interneuron, MP:0012006 (abnormal hippocampus physiology)); claim-only (semantic_triple: null per DESIGN.md A7: null statistical finding (no significant difference in locomotion-related CA1 GABAergic interneuron activity dynamics)); assay_id left null (composite/specialized assay); RTX-KG2 TRAPI check skipped for claim-only claim.",
   "pending_id": "6d22b890"
 }

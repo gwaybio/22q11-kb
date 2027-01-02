@@ -8,7 +8,28 @@
   "source_date": "2026-02-02",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "AnimalModel",
+      "identifier": "MGI:3798964",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0012006",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0001463",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +40,22 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "mouse",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:10090",
   "cell_line": null,
   "cell_line_id": null,
   "tissue": "dorsal hippocampal area CA1",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0003881",
   "genotype": "Vgat-Cre::Df(16)A+/-",
-  "genotype_id": null,
+  "genotype_id": "MGI:3798964",
   "construct": "rAAV1-syn-FLEX-jGCaMP7f-WPRE",
   "assay_id": null,
   "variant": null,
@@ -39,9 +65,9 @@
   "evidence_type": "ECO:0000179",
   "knowledge_level": "statistical_association",
   "cell_type": "GABAergic interneuron",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0011005",
   "assay": "3D acousto-optical deflector two-photon Ca2+ imaging with Skaggs spatial information content analysis",
   "source_quote": "Furthermore, consistent with our findings in the Random Foraging task when comparing all three days, there was still a significant decrease in spatial information represented in mutant IN activity during the Reward Translocation task (Fig. 3K) as measured using the Skaggs Information content method118.",
-  "notes": "bioRxiv preprint; n = 5 Df(16)A+/- and n = 6 WT littermates. In Random Foraging alone, the reduction in Skaggs information content was non-significant (Fig. 3D).",
+  "notes": "bioRxiv preprint; n = 5 Df(16)A+/- and n = 6 WT littermates. In Random Foraging alone, the reduction in Skaggs information content was non-significant (Fig. 3D). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and Alliance/MGI (MONDO:0018923 22q11.2 deletion syndrome, MGI:3798964 Del(16Dgcr2-Hira)3Aam [Df(16)A], NCBITaxon:10090 Mus musculus, UBERON:0003881 CA1 field of hippocampus, CL:0011005 GABAergic interneuron, MP:0012006 (abnormal hippocampus physiology), MP:0001463 (abnormal spatial learning)); claim-only (semantic_triple: null per DESIGN.md A7: quantitative Skaggs spatial information content metric on CA1 interneuron activity); assay_id left null (composite/specialized assay); RTX-KG2 TRAPI check skipped for claim-only claim.",
   "pending_id": "3bd5197e"
 }
