@@ -705,3 +705,4 @@
 | Kates 2007 | 17618656 | 4 | 2027-01-01 | a3d358d2,74dd1db5,925548a1,d66f6f04 |
 | Tamura 2016 | 26898776 | 13 | 2027-01-01 | pending_ed6fe7af, pending_7a5b12a9, pending_0ed93a70, pending_f0685aed, pending_6950d489, pending_32aba47e, pending_9d66bcae, pending_62cd9925, pending_ba6ad07d, pending_ae9017c2, pending_4b9385bd, pending_0c44b24e, pending_721f53ec |
 | Cole 2008 | 18477386 | 0 | 2027-01-01 | out of scope (0 claims) |
+| Gotter 2007 | 17351131 | 7 | 2027-01-01 | ae26ed5c, 5a6f3467, c3ade837, eaf0e0ad, 347168fa, 1168d7ae, 9ba0aff7 |
