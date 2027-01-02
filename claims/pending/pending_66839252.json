@@ -13,7 +13,23 @@
   "source_date": "2012-12-13",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:54487",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -25,12 +41,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -41,7 +62,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "Affymetrix 250K Nsp SNP array family-based GWAS (KELVIN PPL) with starBase v2.1 CLIP-seq miRNA target enrichment and 10,000-offset permutation simulation",
-  "assay_id": null,
+  "assay_id": "OBI:0002031",
   "variant": null,
-  "notes": "Preliminary study of 95 families (317 subjects total; 238 genotyped after QC; 48 probands with schizophrenia/schizoaffective disorder and 47 without psychosis; 221,996 QC-passing SNPs). Top 0.5% of SNPs with positive PPL evidence (73 SNPs) mapped to 72 nearby genes, of which 12 (17%) were starBase v2.1 CLIP-seq targets (>=2 experiments) of >=2 human orthologs of 65 miRNAs downregulated in Dgcr8-haploinsufficient mouse prefrontal cortex or hippocampus (Stark et al., 2008). Strength capped at 2 due to small sample size, nominal p = 0.03, and cross-species mouse-to-human miRNA mapping."
+  "notes": "Preliminary study of 95 families (317 subjects total; 238 genotyped after QC; 48 probands with schizophrenia/schizoaffective disorder and 47 without psychosis; 221,996 QC-passing SNPs). Top 0.5% of SNPs with positive PPL evidence (73 SNPs) mapped to 72 nearby genes, of which 12 (17%) were starBase v2.1 CLIP-seq targets (>=2 experiments) of >=2 human orthologs of 65 miRNAs downregulated in Dgcr8-haploinsufficient mouse prefrontal cortex or hippocampus (Stark et al., 2008). Strength capped at 2 due to small sample size, nominal p = 0.03, and cross-species mouse-to-human miRNA mapping. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground, taxon NCBITaxon:9606) and OLS4: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005090 (schizophrenia), NCBIGene:54487 (DGCR8); context NCBITaxon:9606 (Homo sapiens), OBI:0002031 (genotyping by SNP array assay). Claim-only (semantic_triple: null per DESIGN.md A7: gene-set enrichment of GWAS SNP-proximal genes for CLIP-seq targets of miRNAs downregulated by DGCR8 haploinsufficiency; RTX-KG2 triple check N/A)."
 }
