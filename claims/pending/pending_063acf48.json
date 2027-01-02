@@ -13,11 +13,28 @@
   "source_date": "2011-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Cognitive impairment",
+    "object_id": "HP:0100543"
+  },
   "bel_notation": null,
   "source_quote": "Conversely, z-tests in the 22q11.2DS group were significant on all three subtests for both the WAIS-III (vocabulary: t(14) = −2.766, p = .015; similarities: t(14) = −2.997, p = .010; block design: t(14) = −5.608), p < .001) and WISC-III (vocabulary: t(7) = −8.079, p < .001; similarities: t(7) = −3.435, p = .011; block design: t(7) = −17.045, p < .001).",
   "agent_type": "text_mining_agent",
@@ -27,10 +44,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +65,5 @@
   "assay": "Wechsler Adult Intelligence Scale-Third Edition (WAIS-III) and Wechsler Intelligence Scale for Children-Third Edition (WISC-III) short form",
   "assay_id": null,
   "variant": null,
-  "notes": "Descriptive short-form cognitive estimates (3 subtests). Caveats: (1) WISC-III block design deviated from normality; (2) degrees of freedom reported in Results 3.1 (t(14) for WAIS-III, t(7) for WISC-III) appear swapped relative to Methods 2.4 sample sizes (n = 8 WAIS-III, n = 15 WISC-III); (3) WAIS-III vocabulary (M=86.67) and similarities (M=86.33) remained in the average range while block design (M=80.67) and WISC-III subtests were below average or lower extreme."
+  "notes": "Descriptive short-form cognitive estimates (3 subtests). Caveats: (1) WISC-III block design deviated from normality; (2) degrees of freedom reported in Results 3.1 (t(14) for WAIS-III, t(7) for WISC-III) appear swapped relative to Methods 2.4 sample sizes (n = 8 WAIS-III, n = 15 WISC-III); (3) WAIS-III vocabulary (M=86.67) and similarities (M=86.33) remained in the average range while block design (M=80.67) and WISC-III subtests were below average or lower extreme. Grounded 2027-01-01 via SRI Name Resolver / SRI Node Normalizer / OLS HPO (NCBITaxon:9606). RTX-KG2 TRAPI endpoint unavailable (404 / module absent)."
 }
