@@ -8,7 +8,23 @@
   "source_date": "2025-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000220",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:3000073",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +36,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -32,7 +53,7 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "a7ba8534",
   "claim_text": "On preoperative unsedated 3T MRI of patients with 22q11.2 deletion syndrome presenting with velopharyngeal insufficiency, the mean velopharyngeal gap during phonation was 6.2 mm in both the palatoplasty (SD = 4.1 mm, n = 7) and pharyngoplasty (SD = 1.7 mm, n = 7) groups, and 86% (6/7) of palatoplasty patients had a discontinuous levator veli palatini muscle.",
@@ -43,5 +64,5 @@
   "tissue": "velopharynx",
   "assay": "unsedated 3T MRI",
   "source_quote": "The mean gap size during phonation was 6.2 mm (SD = 4.1) in the palatoplasty group and 6.2 mm (SD = 1.7) in the pharyngoplasty group. A majority (86%) of patients in the palatoplasty group had a discontinuous levator veli palatini preoperatively.",
-  "notes": "Preoperative awake, non-sedated 3T MRI anatomical characterization in 14 patients with 22q11.2DS evaluated for velopharyngeal insufficiency."
+  "notes": "Preoperative awake, non-sedated 3T MRI anatomical characterization in 14 patients with 22q11.2DS evaluated for velopharyngeal insufficiency. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 HPO/OBI (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000220 (Velopharyngeal insufficiency), HP:3000073 (Abnormality of levator veli palatini muscle); context: NCBITaxon:9606 (Homo sapiens), tissue_id left null (UBERON lacks velopharynx), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): quantitative preoperative anatomical MRI measurement and muscle-discontinuity frequency."
 }

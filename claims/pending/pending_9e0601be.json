@@ -8,7 +8,23 @@
   "source_date": "2025-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000220",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0009088",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +36,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "tissue": "velopharynx",
   "assay": "perceptual speech evaluation (CAPS-A-AM)",
   "source_quote": "One patient in the palatoplasty group and 2 patients in the pharyngoplasty group resolved their compensatory misarticulation errors by the time of their postoperative evaluation. There was not a significant difference between groups for use of compensatory misarticulation errors (P = .72)",
-  "notes": "Negative comparative finding between palatoplasty (n = 7) and pharyngoplasty (n = 7) for compensatory misarticulation errors at 5-14 months postoperatively. Source sentence lacks a trailing period after (P = .72)."
+  "notes": "Negative comparative finding between palatoplasty (n = 7) and pharyngoplasty (n = 7) for compensatory misarticulation errors at 5-14 months postoperatively. Source sentence lacks a trailing period after (P = .72). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 HPO (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000220 (Velopharyngeal insufficiency), HP:0009088 (Speech articulation difficulties); context: NCBITaxon:9606 (Homo sapiens), tissue_id left null (UBERON lacks velopharynx), assay_id left null (CAPS-A-AM perceptual speech evaluation has no OBI term). Claim-only (semantic_triple: null per DESIGN.md A7): null statistical comparative surgical clinical outcome."
 }

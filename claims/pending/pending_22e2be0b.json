@@ -8,7 +8,23 @@
   "source_date": "2025-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000220",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001611",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +36,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -32,7 +53,7 @@
   "genotype": null,
   "genotype_id": null,
   "construct": null,
-  "assay_id": null,
+  "assay_id": "OBI:0002985",
   "variant": null,
   "pending_id": "22e2be0b",
   "claim_text": "Despite palatoplasty increasing velar length and velar thickness and improving levator veli palatini positioning in patients with 22q11.2 deletion syndrome (n = 5 with paired MRI), the mean velopharyngeal gap during phonation decreased by only 2.3 mm (SD = 4.3 mm), leaving a residual postoperative mean gap of 4.4 mm.",
@@ -43,5 +64,5 @@
   "tissue": "velopharynx",
   "assay": "unsedated 3T MRI",
   "source_quote": "Even though velar length increased, velar thickness increased and the levator veli palatini muscles were more in anatomical position, the mean gap size during phonation only decreased by a mean of 2.3 mm (SD = 4.3). This resulted in a residual postoperative mean gap size of 4.4 mm during phonation, which has been shown to be related to the presence of hypernasality.41",
-  "notes": "Subgroup of 5/7 palatoplasty patients with paired pre- and postoperative 3T MRI showing persistent velopharyngeal gap during sustained /i/ phonation despite favorable palatal lengthening."
+  "notes": "Subgroup of 5/7 palatoplasty patients with paired pre- and postoperative 3T MRI showing persistent velopharyngeal gap during sustained /i/ phonation despite favorable palatal lengthening. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 HPO/OBI (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000220 (Velopharyngeal insufficiency), HP:0001611 (Hypernasal speech); context: NCBITaxon:9606 (Homo sapiens), tissue_id left null (UBERON lacks velopharynx), OBI:0002985 (magnetic resonance imaging assay). Claim-only (semantic_triple: null per DESIGN.md A7): measured postoperative surgical anatomical MRI outcome."
 }

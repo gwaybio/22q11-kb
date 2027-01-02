@@ -8,7 +8,23 @@
   "source_date": "2025-09-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000220",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001611",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,10 +36,15 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +64,5 @@
   "tissue": "velopharynx",
   "assay": "perceptual speech evaluation (CAPS-A-AM)",
   "source_quote": "No patient who underwent palatoplasty achieved resolution of hypernasality; 1/7 patients had worse hypernasality, 4/7 had no change, and 2/7 had improved hypernasality. In contrast, hypernasality was resolved in 6/7 patients in the pharyngoplasty group, which was significantly (P = .03) higher than the palatoplasty group.",
-  "notes": "Single-center retrospective cohort study (n = 14; 6 Furlow Z-plasty and 1 straight-line IVVP in palatoplasty group vs 4 pharyngeal flap and 3 sphincter pharyngoplasty in pharyngoplasty group); blinded CAPS-A-AM ratings at 5-14 months postoperatively. Evidence strength 2 due to small single-center sample size (n = 7 per group)."
+  "notes": "Single-center retrospective cohort study (n = 14; 6 Furlow Z-plasty and 1 straight-line IVVP in palatoplasty group vs 4 pharyngeal flap and 3 sphincter pharyngoplasty in pharyngoplasty group); blinded CAPS-A-AM ratings at 5-14 months postoperatively. Evidence strength 2 due to small single-center sample size (n = 7 per group). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground) and EBI OLS4 HPO (RTX-KG2 check unavailable: literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0000220 (Velopharyngeal insufficiency), HP:0001611 (Hypernasal speech); context: NCBITaxon:9606 (Homo sapiens), tissue_id left null (UBERON lacks velopharynx), assay_id left null (CAPS-A-AM perceptual speech evaluation has no OBI term). Claim-only (semantic_triple: null per DESIGN.md A7): comparative surgical clinical outcome."
 }
