@@ -12,12 +12,53 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0006046",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7490",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:3855",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2099",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7157",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:4288",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "993853ad",
@@ -26,7 +67,9 @@
   "claim_text": "A 36-year-old female with 22q11.2 deletion syndrome (DiGeorge syndrome) developed bilateral high-grade papillary serous ovarian cystadenocarcinoma (FIGO stage IIIb, pT3b G3 pN0) that stained positive for WT1, cytokeratin 7, and estrogen receptor, negative for TP53, and showed a Ki67 proliferation index of 20%.",
   "source_quote": "Pathological examination confirmed a diagnosis of bilateral high-grade papillary serous ovarian cystadenocarcinoma, classified as grade pT3b G3 pN0, according to the TNM/AJCC system, according to FIGO IIIb stage. Immunohistochemistry showed positive stain for WT1, cytokeratin 7, and estrogen receptor, while TP53 was negative, and Ki67 stain demonstrated a proliferation index of 20 %.",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "ovary",
+  "tissue_id": "UBERON:0000992",
   "assay": "histopathology and immunohistochemistry",
-  "notes": "Single case report (n=1, 36-year-old female with DiGeorge syndrome / 22q11.2DS, also presenting with poor cognitive functioning, intellectual disabilities, premature ovarian failure, epilepsy, and hypothyroidism). Authors note this is the first documented case of epithelial ovarian cancer in 22q11.2DS. Lymph nodes were tumor-free while an omental nodule showed cancer infiltration."
+  "notes": "Single case report (n=1, 36-year-old female with DiGeorge syndrome / 22q11.2DS, also presenting with poor cognitive functioning, intellectual disabilities, premature ovarian failure, epilepsy, and hypothyroidism). Authors note this is the first documented case of epithelial ovarian cancer in 22q11.2DS. Lymph nodes were tumor-free while an omental nodule showed cancer infiltration. Grounded 2027-01-02 via SRI Name Resolver and SRI Node Normalizer; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a single-case clinical/IHC observation bundling disease diagnosis and 5 marker stains. Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0006046 (ovarian serous cystadenocarcinoma), NCBIGene:7490 (WT1), NCBIGene:3855 (KRT7), NCBIGene:2099 (ESR1), NCBIGene:7157 (TP53), NCBIGene:4288 (MKI67), NCBITaxon:9606 (Homo sapiens), UBERON:0000992 (ovary)."
 }

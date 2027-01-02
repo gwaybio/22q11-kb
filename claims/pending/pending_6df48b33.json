@@ -12,12 +12,38 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0006046",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0001837",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0006915",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "6df48b33",
@@ -26,7 +52,9 @@
   "claim_text": "RNA-sequencing and Gene Set Enrichment Analysis comparing papillary high-grade serous ovarian cystadenocarcinoma to adjacent normal ovarian tissue in a 22q11.2 deletion syndrome patient identified enrichment of E2F targets, epithelial-to-mesenchymal transition, and apoptosis pathways among dysregulated tumor genes.",
   "source_quote": "Next, transcriptomics of normal ovarian tissue was compared to the neoplastic ovarian tissue from our DiGeorge patient (Fig. 5A), displaying multiple up- or downregulated genes (Fig. 5B and Supplementary Table 3). Among dysregulated genes in the tumor tissue, three enriched pathways were identified: E2F targets; epithelial to mesenchymal transition; and apoptosis.",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "ovarian tumor tissue",
+  "tissue_id": "UBERON:0000992",
   "assay": "RNA-sequencing and Gene Set Enrichment Analysis (GSEA)",
-  "notes": "Single case report (n=1 22q11.2DS patient; FFPE tumor vs adjacent normal ovarian tissue; technical and biological duplicates; DESeq2 and fgsea with Gencode v27)."
+  "notes": "Single case report (n=1 22q11.2DS patient; FFPE tumor vs adjacent normal ovarian tissue; technical and biological duplicates; DESeq2 and fgsea with Gencode v27). Grounded 2027-01-02 via SRI Name Resolver and SRI Node Normalizer; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-pathway GSEA enrichment observation (no Disease->Pathway predicate in edge_constraints.yaml). Entities: MONDO:0006046 (ovarian serous cystadenocarcinoma), MONDO:0018923 (22q11.2 deletion syndrome), GO:0001837 (epithelial to mesenchymal transition), GO:0006915 (apoptotic process), NCBITaxon:9606 (Homo sapiens), UBERON:0000992 (ovary)."
 }

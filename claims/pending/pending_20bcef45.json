@@ -12,12 +12,38 @@
   "agent_type": "text_mining_agent",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:3845",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "GO:0007265",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Pathway",
+      "identifier": "REACT:R-HSA-5358351",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "20bcef45",
@@ -26,8 +52,11 @@
   "claim_text": "RNA-sequencing and Gene Set Enrichment Analysis of non-neoplastic peripheral blood mononuclear cells (PBMCs) from a 22q11.2 deletion syndrome patient compared with healthy controls revealed transcriptional dysregulation of KRAS signaling, apical surface, and Hedgehog signaling pathways.",
   "source_quote": "Although not involved by neoplastic disease, PBMCs from our DiGeorge patient showed a slightly different transcriptomic profile compared to healthy PBMCs (Fig. 4A), with several up- and down-regulated genes (Fig. 4B and Supplementary Table 1). In particular, after Gene Set Enrichment Analysis (GSEA), KRAS signaling pathways were dysregulated in DiGeorge cells, together with apical surface, and Hedgehog signaling (Fig. 4C and Supplementary Table 2).",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "peripheral blood mononuclear cell",
+  "cell_type_id": "CL:2000001",
   "tissue": "peripheral blood",
+  "tissue_id": "UBERON:0000178",
   "assay": "RNA-sequencing and Gene Set Enrichment Analysis (GSEA)",
-  "notes": "Single case report (n=1 22q11.2DS patient vs healthy control PBMCs; technical and biological duplicates performed; DESeq2 and fgsea with Gencode v27)."
+  "notes": "Single case report (n=1 22q11.2DS patient vs healthy control PBMCs; technical and biological duplicates performed; DESeq2 and fgsea with Gencode v27). Grounded 2027-01-02 via SRI Name Resolver and SRI Node Normalizer; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 as a multi-pathway GSEA transcriptional dysregulation observation (no Disease->Pathway predicate in edge_constraints.yaml). Entities: MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:3845 (KRAS), GO:0007265 (Ras protein signal transduction), REACT:R-HSA-5358351 (Signaling by Hedgehog), NCBITaxon:9606 (Homo sapiens), CL:2000001 (peripheral blood mononuclear cell), UBERON:0000178 (blood)."
 }

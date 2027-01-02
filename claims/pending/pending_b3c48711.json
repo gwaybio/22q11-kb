@@ -10,14 +10,42 @@
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "agent_type": "text_mining_agent",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "BRAF",
+    "subject_id": "NCBIGene:673",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "ovarian serous cystadenocarcinoma",
+    "object_id": "MONDO:0006046",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:673",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0006046",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "b3c48711",
@@ -26,11 +54,13 @@
   "claim_text": "TruSight Oncology 500 sequencing of papillary high-grade serous ovarian cystadenocarcinoma and adjacent normal ovarian tissue from a 22q11.2 deletion syndrome patient identified a somatic Tier 2 BRAF Val600Glu (V600E) missense mutation, which was absent in the patient's peripheral blood mononuclear cells on whole-exome sequencing.",
   "source_quote": "No variants in Tier 1 were observed, while one variant in Tier 2 (BRAF Val600Glu, missense variant) (Tier 2) was documented, three in Tier 3, four in Tier 4, and 89 non-coding variants (Fig. 1B). All Tier 2, 3, and 4 variants were the same as those observed from normal tissue.",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "tissue": "ovarian tumor tissue",
+  "tissue_id": "UBERON:0000992",
   "assay": "TruSight Oncology 500 next-generation sequencing",
   "variant": {
     "text": "BRAF Val600Glu",
     "reference_sequence": "not stated"
   },
-  "notes": "Single case report (n=1). Note: Abstract states WES identified BRAF V600E, whereas Results specify TruSight Oncology 500 (523-gene panel) identified BRAF Val600Glu in FFPE tumor and adjacent normal ovarian tissue, and PBMC whole-exome sequencing confirmed absence of germline BRAF V600E."
+  "notes": "Single case report (n=1). Note: Abstract states WES identified BRAF V600E, whereas Results specify TruSight Oncology 500 (523-gene panel) identified BRAF Val600Glu in FFPE tumor and adjacent normal ovarian tissue, and PBMC whole-exome sequencing confirmed absence of germline BRAF V600E. Grounded 2027-01-02 via SRI Name Resolver and SRI Node Normalizer; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Variant 'BRAF Val600Glu' not normalized by VariantValidator (no reference sequence stated in paper). Entities: NCBIGene:673 (BRAF), MONDO:0006046 (ovarian serous cystadenocarcinoma), MONDO:0018923 (22q11.2 deletion syndrome), NCBITaxon:9606 (Homo sapiens), UBERON:0000992 (ovary)."
 }
