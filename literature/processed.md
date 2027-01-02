@@ -972,3 +972,4 @@
 | Borowka 2026 | 41595488 | 9 | 2027-01-01 | 72e4ceeb, e426ffc3, 999b31f5, 60e97749, 4edb322c, 3bab0e44, 6b333340, 79a93b9a, de989da1 |
 | Bhalla 2025 | 41607489 | 12 | 2027-01-01 | e1e1e247, e24ce4c7, 1334175f, c33b2fd4, d439d08d, cbe7fdfb, d9a9eaa7, c6bbaa23, c3092671, 2331e66a, 32d0cfeb, fe65aa80 |
 | Khalid 2026 | 41574149 | 4 | 2027-01-01 | dc5991fb, 031bcbeb, bd7fad21, fddd9ee8 |
+| Gudbrandsen 2025 | 41594960 | 8 | 2027-01-01 | 533c41c3, 5839e91a, f183835c, 3cc6c9f2, 8a578f94, b8d5e9e6, 1a55faa5, 6aab79f1 |
