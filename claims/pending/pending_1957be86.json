@@ -16,11 +16,27 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19385",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000175",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -29,8 +45,11 @@
   "claim_text": "Heterozygous Ranbp1+/- mouse embryos do not develop overt cleft palate between E15.5 and E17.5, with 62/62 embryos displaying intact, closed palates.",
   "claim_type": "genetic_association",
   "knowledge_level": "observation",
-  "source_quote": "Clefting does not occur in heterozygous Ranbp1 embryos (Fig. 2B and F): 62/62 Ranbp1+/− embryos have intact, closed palates when observed between E15.5 and 17.5.",
+  "source_quote": "Clefting does not occur in heterozygous Ranbp1 embryos (Fig. 2B and F): 62/62 Ranbp1+/\u2212 embryos have intact, closed palates when observed between E15.5 and 17.5.",
   "tissue": "palate",
   "genotype": "Ranbp1+/-",
-  "assay": "gross morphological and histological assessment"
+  "assay": "gross morphological and histological assessment",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0007375",
+  "notes": "Claim-only (semantic_triple: null): null phenotype finding for heterozygous Ranbp1+/- (avoids false polarity conflict with homozygous Ranbp1-/- cleft palate). Grounded 2027-01-02 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (HP, MP, UBERON, OBI); RTX-KG2 TRAPI unavailable (HTTP 404)."
 }

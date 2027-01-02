@@ -16,11 +16,34 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Ranbp1",
+    "subject_id": "NCBIGene:19385",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Abnormal vomer morphology",
+    "object_id": "HP:0410000",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19385",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0410000",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -29,9 +52,12 @@
   "claim_text": "Conditional ablation of Ranbp1 in cranial neural crest-derived mesenchyme (Ranbp1fl/fl;Wnt1-CreCre/+) causes qualitative and quantitative vomer dysmorphology at E17.5 compared to fl/fl controls (P < 0.001).",
   "claim_type": "genetic_association",
   "knowledge_level": "statistical_association",
-  "source_quote": "Similar to their constitutive Ranbp1−/− counterparts, conditional Ranbp1 deletion alters midline cranial bone formation: the vomer is qualitatively and quantitatively dysmorphic in both nc-KO and ect-KO mutants (Fig. 5H and I; nc-KO versus fl/fl: P < 0.001, ect-KO versus fl/fl: P = 0.003, by one-way ANOVA with Šídák's test).",
+  "source_quote": "Similar to their constitutive Ranbp1\u2212/\u2212 counterparts, conditional Ranbp1 deletion alters midline cranial bone formation: the vomer is qualitatively and quantitatively dysmorphic in both nc-KO and ect-KO mutants (Fig. 5H and I; nc-KO versus fl/fl: P < 0.001, ect-KO versus fl/fl: P = 0.003, by one-way ANOVA with \u0160\u00edd\u00e1k's test).",
   "tissue": "vomer",
   "cell_type": "cranial neural crest-derived mesenchyme",
   "genotype": "Ranbp1fl/fl;Wnt1-CreCre/+",
-  "assay": "conditional knockout and vomer morphometric analysis"
+  "assay": "conditional knockout and vomer morphometric analysis",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002396",
+  "notes": "Grounded 2027-01-02 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (HP, MP, UBERON, OBI); RTX-KG2 TRAPI unavailable (HTTP 404)."
 }

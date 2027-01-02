@@ -16,11 +16,34 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Ranbp1",
+    "subject_id": "NCBIGene:19385",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Cleft palate",
+    "object_id": "HP:0000175",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19385",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000175",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -29,8 +52,11 @@
   "claim_text": "Constitutive homozygous Ranbp1 loss of function (Ranbp1-/-) in non-exencephalic E17.5 mouse embryos causes a partially penetrant overt cleft palate (8/17 embryos) spanning the entire secondary palate while sparing the primary palate.",
   "claim_type": "genetic_association",
   "knowledge_level": "observation",
-  "source_quote": "Roughly half have an overt cleft palate (8/17 embryos; Fig. 2C and D). In Ranbp1−/− embryos with a cleft (Fig. 2D, Supplementary Material, Fig. S2B), overt clefting spans the entire secondary palate, but spares the primary (anterior-most) palate, consistent with the lack of a cleft lip phenotype.",
+  "source_quote": "Roughly half have an overt cleft palate (8/17 embryos; Fig. 2C and D). In Ranbp1\u2212/\u2212 embryos with a cleft (Fig. 2D, Supplementary Material, Fig. S2B), overt clefting spans the entire secondary palate, but spares the primary (anterior-most) palate, consistent with the lack of a cleft lip phenotype.",
   "tissue": "secondary palate",
   "genotype": "Ranbp1-/- (non-exencephalic)",
-  "assay": "gross morphological assessment and scanning electron microscopy"
+  "assay": "gross morphological assessment and scanning electron microscopy",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001716",
+  "notes": "Grounded 2027-01-02 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (HP, MP, UBERON, OBI); RTX-KG2 TRAPI unavailable (HTTP 404)."
 }

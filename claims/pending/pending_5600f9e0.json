@@ -16,11 +16,32 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0410000",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000175",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -29,8 +50,11 @@
   "claim_text": "Homozygous Tbx1-/- mouse embryos retain a vomer (6/6 embryos) whose tail-to-head ratio remains comparable to wild-type (~112% of WT, P > 0.4) despite universal overt secondary cleft palate.",
   "claim_type": "genetic_association",
   "knowledge_level": "statistical_association",
-  "source_quote": "The vomer is present in Tbx1−/− embryos (n = 6/6) despite each having an overt secondary palate cleft. There is general hypotrophy in the Tbx1−/− cranial skeleton (Fig. 4J, Supplementary Material, Fig. S4), but Tbx1−/− vomer morphology remains morphologically comparable to WT (Fig. 4I–J; t/h ratio for Tbx1−/− is ~112% of WT; P > 0.4; see also Supplementary Material, Fig. S4).",
+  "source_quote": "The vomer is present in Tbx1\u2212/\u2212 embryos (n = 6/6) despite each having an overt secondary palate cleft. There is general hypotrophy in the Tbx1\u2212/\u2212 cranial skeleton (Fig. 4J, Supplementary Material, Fig. S4), but Tbx1\u2212/\u2212 vomer morphology remains morphologically comparable to WT (Fig. 4I\u2013J; t/h ratio for Tbx1\u2212/\u2212 is ~112% of WT; P > 0.4; see also Supplementary Material, Fig. S4).",
   "tissue": "vomer",
   "genotype": "Tbx1-/-",
-  "assay": "Alizarin Red and Alcian Blue skeletal staining and morphometric analysis"
+  "assay": "Alizarin Red and Alcian Blue skeletal staining and morphometric analysis",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002396",
+  "notes": "Claim-only (semantic_triple: null): null vomer morphometry comparison in Tbx1-/- despite cleft palate. Grounded 2027-01-02 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (HP, MP, UBERON, OBI); RTX-KG2 TRAPI unavailable (HTTP 404)."
 }

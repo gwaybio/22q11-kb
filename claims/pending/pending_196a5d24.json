@@ -16,11 +16,27 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19385",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19206",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -29,8 +45,12 @@
   "claim_text": "Homozygous Ranbp1 loss of function in E11.5 mouse embryos reduces Ptch1 transcript expression at the developing oral cavity midline to 31% of wild-type levels (P = 0.008 by paired t-test, n = 3 per genotype).",
   "claim_type": "pathway_interaction",
   "knowledge_level": "statistical_association",
-  "source_quote": "We quantified expression of Ptch1 at the midline of the developing oral cavity in E11.5 Ranbp1−/− embryos using RNAscope in situ hybridization (Fig. 6K–M). Ptch1 labeling intensity is visibly diminished by Ranbp1 loss of function (Fig. 6K–L); this was confirmed by quantification of fluorescent puncta, which reflect transcript quantity. Midline transcript levels in Ranbp1−/− embryos are 31% of that in the WT (Fig. 6M; P = 0.008 by t-test, n = 3 Ranbp1−/−, 3 WT).",
+  "source_quote": "We quantified expression of Ptch1 at the midline of the developing oral cavity in E11.5 Ranbp1\u2212/\u2212 embryos using RNAscope in situ hybridization (Fig. 6K\u2013M). Ptch1 labeling intensity is visibly diminished by Ranbp1 loss of function (Fig. 6K\u2013L); this was confirmed by quantification of fluorescent puncta, which reflect transcript quantity. Midline transcript levels in Ranbp1\u2212/\u2212 embryos are 31% of that in the WT (Fig. 6M; P = 0.008 by t-test, n = 3 Ranbp1\u2212/\u2212, 3 WT).",
   "tissue": "oral cavity midline",
   "genotype": "Ranbp1-/-",
-  "assay": "RNAscope in situ hybridization"
+  "assay": "RNAscope in situ hybridization",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000167",
+  "assay_id": "OBI:0001686",
+  "notes": "Claim-only (semantic_triple: null): gene-to-transcript expression regulation (Ranbp1 loss reduces Ptch1 mRNA); no Gene->Gene expression predicate in edge_constraints.yaml. Grounded 2027-01-02 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (HP, MP, UBERON, OBI); RTX-KG2 TRAPI unavailable (HTTP 404)."
 }

@@ -16,11 +16,39 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Ranbp1",
+    "subject_id": "NCBIGene:19385",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Abnormal mandible morphology",
+    "object_id": "HP:0000277",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19385",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000277",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000347",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -29,8 +57,11 @@
   "claim_text": "Young adult (P40) heterozygous Ranbp1+/- mice exhibit mild micrognathia-like mandibular dysmorphology relative to wild-type littermates, with significantly reduced anterior jaw length (P = 0.016), altered posterior jaw angle (P = 0.005), and altered condyloid process angle (P = 0.010).",
   "claim_type": "genetic_association",
   "knowledge_level": "statistical_association",
-  "source_quote": "We found statistically significant declines in the length of the anterior jaw (Fig. 7L, ‘C-D’ measure, P = 0.016), the angle of the posterior jaw (the position of the coronoid process/angle relative to the A–P axis of the jaw, Fig. 7M, P = 0.005) and the angle of the head of the jaw (condyloid process relative to the coronoid process/angle, Fig. 7N, P = 0.010). Together, these dysmorphologies suggest that the Ranbp1+/− jaw has multiple features that define mild micrognathia, similar to that in the LgDel jaw, as well as a slight upward curve of the lower jaw relative to WT littermates.",
+  "source_quote": "We found statistically significant declines in the length of the anterior jaw (Fig. 7L, \u2018C-D\u2019 measure, P = 0.016), the angle of the posterior jaw (the position of the coronoid process/angle relative to the A\u2013P axis of the jaw, Fig. 7M, P = 0.005) and the angle of the head of the jaw (condyloid process relative to the coronoid process/angle, Fig. 7N, P = 0.010). Together, these dysmorphologies suggest that the Ranbp1+/\u2212 jaw has multiple features that define mild micrognathia, similar to that in the LgDel jaw, as well as a slight upward curve of the lower jaw relative to WT littermates.",
   "tissue": "mandible",
   "genotype": "Ranbp1+/-",
-  "assay": "mandibular morphometry"
+  "assay": "mandibular morphometry",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0001684",
+  "notes": "Grounded 2027-01-02 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (HP, MP, UBERON, OBI); RTX-KG2 TRAPI unavailable (HTTP 404)."
 }

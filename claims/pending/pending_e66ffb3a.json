@@ -16,11 +16,34 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Ranbp1",
+    "subject_id": "NCBIGene:19385",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Narrow palate",
+    "object_id": "HP:0000189",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19385",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000189",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -29,8 +52,11 @@
   "claim_text": "In E17.5 Ranbp1-/- mouse embryos, palatal width at the level of the second palatal ruga is significantly narrowed to approximately 85% of wild-type in both non-cleft and cleft embryos (P < 0.002 for both), while E15.5 tongue height does not differ from wild-type littermates.",
   "claim_type": "genetic_association",
   "knowledge_level": "statistical_association",
-  "source_quote": "In E17.5 dissected preparations, the mouth (across the palate at the level of the second palatal ruga, Fig. 2I) is narrower in both non-cleft and cleft embryos (~85% of WT, P < 0.002 for both, one-way ANOVA with Šídák's MCT; Fig. 2J). Similarly, the width of the anterior mouth in E15.5 sections (Fig. 2K) is also narrower in Ranbp1−/− embryos (~86% of WT, P = 0.04 as above; Fig. 2K and L). In contrast, tongue height in Ranbp1−/− embryos does not differ from that in WT littermates (Fig. 2M), suggesting that shelf fusion and subsequent palate closure in Ranbp1−/− embryos is not likely impaired by an enlarged tongue as in some previously reported mutations (23,24).",
+  "source_quote": "In E17.5 dissected preparations, the mouth (across the palate at the level of the second palatal ruga, Fig. 2I) is narrower in both non-cleft and cleft embryos (~85% of WT, P < 0.002 for both, one-way ANOVA with \u0160\u00edd\u00e1k's MCT; Fig. 2J). Similarly, the width of the anterior mouth in E15.5 sections (Fig. 2K) is also narrower in Ranbp1\u2212/\u2212 embryos (~86% of WT, P = 0.04 as above; Fig. 2K and L). In contrast, tongue height in Ranbp1\u2212/\u2212 embryos does not differ from that in WT littermates (Fig. 2M), suggesting that shelf fusion and subsequent palate closure in Ranbp1\u2212/\u2212 embryos is not likely impaired by an enlarged tongue as in some previously reported mutations (23,24).",
   "tissue": "palate",
   "genotype": "Ranbp1-/-",
-  "assay": "palatal morphometry"
+  "assay": "palatal morphometry",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0007375",
+  "notes": "Grounded 2027-01-02 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (HP, MP, UBERON, OBI); RTX-KG2 TRAPI unavailable (HTTP 404)."
 }

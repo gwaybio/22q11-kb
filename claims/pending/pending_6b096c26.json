@@ -16,11 +16,32 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:21380",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19385",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000175",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -29,9 +50,11 @@
   "claim_text": "Compound heterozygous Tbx1+/-;Ranbp1+/- mouse embryos do not exhibit overt cleft palate between E15.5 and E17.5 (0/15 embryos), showing no evidence of genetic interaction between heterozygous Tbx1 and Ranbp1 loss of function for palatal clefting.",
   "claim_type": "genetic_association",
   "knowledge_level": "observation",
-  "source_quote": "We found no evidence for interactions between the two genes, as 0/15 Tbx1+/−;Ranbp+/− embryos show clefting between E15.5 and 17.5.",
+  "source_quote": "We found no evidence for interactions between the two genes, as 0/15 Tbx1+/\u2212;Ranbp+/\u2212 embryos show clefting between E15.5 and 17.5.",
   "tissue": "palate",
   "genotype": "Tbx1+/-;Ranbp1+/-",
   "assay": "gross morphological assessment",
-  "notes": "Paper text prints 'Ranbp+/−' (typo for Ranbp1+/−) in the verbatim quote."
+  "notes": "Paper text prints 'Ranbp+/\u2212' (typo for Ranbp1+/\u2212) in the verbatim quote. Claim-only (semantic_triple: null): null genetic interaction finding between compound heterozygous Tbx1+/- and Ranbp1+/-. Grounded 2027-01-02 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (HP, MP, UBERON, OBI); RTX-KG2 TRAPI unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0007375"
 }

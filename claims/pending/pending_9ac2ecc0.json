@@ -16,11 +16,32 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:19385",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0410000",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -29,9 +50,11 @@
   "claim_text": "Both heterozygous Ranbp1+/- (tail-to-head ratio 1.82, 81.1% of WT, P < 0.0001) and LgDel 22q11.2DS model (tail-to-head ratio 1.92, 85.7% of WT, P = 0.003) E17.5 mouse embryos exhibit significant vomer dysmorphology that is statistically indistinguishable between the two genotypes (P = 0.18).",
   "claim_type": "genetic_association",
   "knowledge_level": "statistical_association",
-  "source_quote": "Ranbp1+/− vomers have a milder form of the dysmorphology observed in Ranbp1−/− (t/h ratio for WT: 2.25, het: 1.82; P < 0.0001; n = 50 WT, 45 het; Fig. 8A and B). LgDel vomers are also dysmorphic (t/h ratio LgDel: 1.92; n = 22; P = 0.003 versus WT; Fig. 8A), and the magnitude of dysmorphology is virtually identical to the single-gene Ranpb1+/− heterozygote: the Ranbp1+/− t/h ratio is 81.1% of WT; LgDel is 85.7%, and the two populations are statistically distinct from WT, but not from each other (Ranbp1+/− versus LgDel P = 0.18 by t-test; see also Supplementary Material, Fig. S11).",
+  "source_quote": "Ranbp1+/\u2212 vomers have a milder form of the dysmorphology observed in Ranbp1\u2212/\u2212 (t/h ratio for WT: 2.25, het: 1.82; P < 0.0001; n = 50 WT, 45 het; Fig. 8A and B). LgDel vomers are also dysmorphic (t/h ratio LgDel: 1.92; n = 22; P = 0.003 versus WT; Fig. 8A), and the magnitude of dysmorphology is virtually identical to the single-gene Ranpb1+/\u2212 heterozygote: the Ranbp1+/\u2212 t/h ratio is 81.1% of WT; LgDel is 85.7%, and the two populations are statistically distinct from WT, but not from each other (Ranbp1+/\u2212 versus LgDel P = 0.18 by t-test; see also Supplementary Material, Fig. S11).",
   "tissue": "vomer",
   "genotype": "Ranbp1+/- and LgDel",
   "assay": "Alizarin Red and Alcian Blue skeletal staining and vomer morphometric analysis",
-  "notes": "Paper text prints 'Ranpb1+/−' (typo for Ranbp1+/−) in the verbatim quote."
+  "notes": "Paper text prints 'Ranpb1+/\u2212' (typo for Ranbp1+/\u2212) in the verbatim quote. Claim-only (semantic_triple: null): multi-genotype comparison between Ranbp1+/- and LgDel 22q11.2DS model. Grounded 2027-01-02 via SRI Name Resolver / Node Normalizer (taxon NCBITaxon:10090 for mouse genes) and EBI OLS4 (HP, MP, UBERON, OBI); RTX-KG2 TRAPI unavailable (HTTP 404).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0002396"
 }
