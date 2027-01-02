@@ -13,8 +13,19 @@
   "source_date": "2014-01-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Replication cohort comprises MGS EA, MGS AA, ISC, Irish/WTCCC2, African American, and Swedish cohorts (3/14,256 cases vs 12/14,612 controls); 1-tailed Fisher exact P = 0.020 per Table 1.",
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Replication cohort comprises MGS EA, MGS AA, ISC, Irish/WTCCC2, African American, and Swedish cohorts (3/14,256 cases vs 12/14,612 controls); 1-tailed Fisher exact P = 0.020 per Table 1. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer + OLS4: MONDO:0012020 (chromosome 22q11.2 microduplication syndrome), MONDO:0005090 (schizophrenia), NCBITaxon:9606 (Homo sapiens), OBI:0001274 (genotyping by array assay). Claim-only (semantic_triple: null): protective Disease-to-Disease statistical association has no valid predicate in edge_constraints.yaml.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,10 +37,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
   "organism": "human",
-  "assay": "SNP genotyping array CNV analysis"
+  "organism_id": "NCBITaxon:9606",
+  "assay": "SNP genotyping array CNV analysis",
+  "assay_id": "OBI:0001274"
 }
