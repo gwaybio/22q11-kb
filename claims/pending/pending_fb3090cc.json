@@ -8,7 +8,20 @@
   "source_date": "2023-05-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0012020",
+      "name": "chromosome 22q11.2 microduplication syndrome",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005403",
+      "name": "Decreased total T cell count",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,22 +32,27 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "T cell",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000084",
   "tissue": "blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
   "assay": "flow cytometry (Beckman Cytoflex)",
-  "assay_id": null,
+  "assay_id": "OBI:0000916",
   "variant": null,
   "pending_id": "fb3090cc",
   "claim_text": "Among 76 patients with chromosome 22q11.2 duplication syndrome who underwent lymphocyte subset analysis, T cell counts were largely preserved, with only 2.6% (2/76) having low age-adjusted CD3+ T cell counts and 2 patients each having low CD4+ or CD8+ T cell counts.",
@@ -43,5 +61,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "source_quote": "T cell counts were largely preserved with only 2 patients (2.6%) having low CD3 counts for age (clinical features are given in Supplemental Table S3). Different sets of 2 patients each were found to have low CD4 and CD8 T cell counts.",
-  "notes": "Detailed lymphocyte subset analysis performed in n=76 patients; 9 had low lymphocyte percentage (8 also low absolute count) and 2 had low CD19+ B cell counts."
+  "notes": "Detailed lymphocyte subset analysis performed in n=76 patients; 9 had low lymphocyte percentage (8 also low absolute count) and 2 had low CD19+ B cell counts. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer + EBI OLS4 (HPO/CL/UBERON/OBI): MONDO:0012020, HP:0005403 (Decreased total T cell count); context NCBITaxon:9606, CL:0000084, UBERON:0000178, OBI:0000916. Claim-only (semantic_triple: null per DESIGN.md A7): preserved T-cell count observation across CD3/CD4/CD8 subsets; RTX-KG2 check N/A."
 }
