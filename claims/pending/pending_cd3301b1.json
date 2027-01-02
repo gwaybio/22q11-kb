@@ -7,7 +7,18 @@
   "source_date": "1993-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -18,22 +29,27 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": "ADU; VDU",
   "cell_line_id": null,
   "cell_type": "lymphoblastoid cell",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0017005",
   "tissue": null,
   "tissue_id": null,
   "genotype": "46,XX,t(2;22)(q14.1;q11.2)",
   "genotype_id": null,
   "construct": null,
   "assay": "unicolor fluorescence in situ hybridization (FISH) on metaphase chromosomes",
-  "assay_id": null,
+  "assay_id": "OBI:0003094",
   "variant": null,
   "pending_id": "cd3301b1",
   "claim_type": "genetic_association",
@@ -42,5 +58,5 @@
   "knowledge_level": "observation",
   "claim_text": "In the ADU and VDU lymphoblastoid cell lines from a DiGeorge syndrome proband and her mother carrying an apparently balanced t(2;22)(q14.1;q11.2) translocation, the chromosome 22 breakpoint maps to the proximal DiGeorge critical region between the centromeric Sc11.1b locus and D22S138 (cosmid 48F8), with D22S138, COMT (100C10), and Not54 located telomeric to the breakpoint.",
   "source_quote": "We have localized the breakpoint of this translocation in the proximal part of the DGCR, between the locus probed by 48F8 (D22S138) and the more proximal locus probed by Sc11.1 (Sc11.1b).",
-  "notes": "Page 1243 (Results) and page 1246 (Discussion). Cosmid probes 48F8 (D22S138), 100C10 (COMT), and Not54 labeled only der(2) in ADU, whereas 26H9 (D22S9) labeled der(22)."
+  "notes": "Page 1243 (Results) and page 1246 (Discussion). Cosmid probes 48F8 (D22S138), 100C10 (COMT), and Not54 labeled only der(2) in ADU, whereas 26H9 (D22S9) labeled der(22). Grounder (2027-01-02): SRI Name Resolver + Node Normalizer + OLS4 (MONDO:0008564 DiGeorge syndrome, NCBIGene:1312 COMT, CL:0017005 lymphoblast, OBI:0003094 FISH); ADU/VDU have no Cellosaurus accessions; claim-only (semantic_triple: null) per DESIGN.md A7 (physical breakpoint mapping)."
 }

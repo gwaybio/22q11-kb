@@ -7,7 +7,28 @@
   "source_date": "1993-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_1Q34",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -18,11 +39,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -33,7 +59,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "FISH translocation breakpoint mapping and deletion mapping",
-  "assay_id": null,
+  "assay_id": "OBI:0003094",
   "variant": null,
   "pending_id": "a7e718ca",
   "claim_type": "genetic_association",
@@ -42,5 +68,5 @@
   "knowledge_level": "knowledge_assertion",
   "claim_text": "The minimal DiGeorge critical region (DGCR) sufficient when deleted to produce DiGeorge syndrome is bounded proximally by D22S9 (and distally refined proximally to pH11) and distally by the GM5878 t(10;22) translocation breakpoint, encompasses the ADU/VDU t(2;22) breakpoint, and excludes COMT and Not54.",
   "source_quote": "Our minimal DGCR is thus bounded proximally by the locus D22S9 and distally by the breakpoint of GM5878. It is noticeable that the chromosome 22 breakpoint of ADU and VDU lies within this small region.",
-  "notes": "Pages 1245-1247 (Figure 2, Discussion). Authors also note on p. 1247 that COMT and Not54 lie outside this minimal region and are therefore probably not involved in the appearance of the main clinical signs of DGS."
+  "notes": "Pages 1245-1247 (Figure 2, Discussion). Authors also note on p. 1247 that COMT and Not54 lie outside this minimal region and are therefore probably not involved in the appearance of the main clinical signs of DGS. Grounder (2027-01-02): SRI Name Resolver + Node Normalizer + Cellosaurus + OLS4 (MONDO:0008564 DiGeorge syndrome, MONDO:0018923 22q11.2 deletion syndrome, NCBIGene:1312 COMT, CVCL_1Q34 GM05878/GM5878, OBI:0003094 FISH); claim-only (semantic_triple: null) per DESIGN.md A7 (minimal critical region boundary definition)."
 }

@@ -7,7 +7,28 @@
   "source_date": "1993-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008644",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -18,11 +39,16 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -33,7 +59,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "FISH pedigree analysis pooled with published familial DGS/VCFS/CHD pedigrees",
-  "assay_id": null,
+  "assay_id": "OBI:0003094",
   "variant": null,
   "pending_id": "b3473a9a",
   "claim_type": "genetic_association",
@@ -42,5 +68,5 @@
   "knowledge_level": "statistical_association",
   "claim_text": "In a pooled analysis of inherited 22q11.2 deletions across Desmaze et al. (3 maternal, 1 paternal) and published familial DGS, VCFS, and congenital heart disease pedigrees, 10 of 13 molecularly demonstrated cases (and 14 of 19 pedigrees including clinically inferred cases; chi2 = 4.2) were maternal in origin, suggesting a possible preferential maternal transmission.",
   "source_quote": "If we add to these data those strongly suggested by clinical or preliminary molecular analyses, it appears that, among the 19 pedigrees of inherited disorders, 14 could be maternal in origin, and 5 could be paternal in origin. This repartition, observed on that small sample, is statistically different from a random one (χ² = 4.2) and evokes a preferential maternal transmission for inherited 22q11.2 deletions associated with congenital disorders, and with VCFS in particular.",
-  "notes": "Page 1247 (Discussion). Preliminary pooled analysis (n=19 pedigrees total, 13 molecularly demonstrated including 4 from this study); authors explicitly note that definite demonstration needs further investigation."
+  "notes": "Page 1247 (Discussion). Preliminary pooled analysis (n=19 pedigrees total, 13 molecularly demonstrated including 4 from this study); authors explicitly note that definite demonstration needs further investigation. Grounder (2027-01-02): SRI Name Resolver + Node Normalizer + OLS4 (MONDO:0018923 22q11.2 deletion syndrome, MONDO:0008564 DiGeorge syndrome, MONDO:0008644 velocardiofacial syndrome, MONDO:0005453 congenital heart disease, OBI:0003094 FISH); claim-only (semantic_triple: null) per DESIGN.md A7 (parent-of-origin transmission bias statistical observation)."
 }

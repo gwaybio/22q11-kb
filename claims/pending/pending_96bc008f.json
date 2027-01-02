@@ -7,7 +7,23 @@
   "source_date": "1993-12-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "CellLine",
+      "identifier": "CVCL_1Q34",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -18,13 +34,18 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": "GM5878",
-  "cell_line_id": null,
+  "cell_line_id": "CVCL_1Q34",
   "cell_type": null,
   "cell_type_id": null,
   "tissue": null,
@@ -33,7 +54,7 @@
   "genotype_id": null,
   "construct": null,
   "assay": "unicolor fluorescence in situ hybridization (FISH) on metaphase chromosomes",
-  "assay_id": null,
+  "assay_id": "OBI:0003094",
   "variant": null,
   "pending_id": "96bc008f",
   "claim_type": "genetic_association",
@@ -42,5 +63,5 @@
   "knowledge_level": "observation",
   "claim_text": "In the GM5878 cell line carrying a balanced reciprocal t(10;22)(q26;q11.2) translocation from the father of a DiGeorge syndrome patient, FISH maps the chromosome 22 breakpoint between Sc11.1b and Sc11.1a, telomeric to D22S138 (cosmid 48F8) and centromeric to COMT (cosmid 100C10) and Not54.",
   "source_quote": "Finally, we found that D22S138 is centromeric to the breakpoint of the reciprocal t(10;22) observed in GM5878 and that the COMT locus is telomeric to this breakpoint (fig. 1b and 1c). These results and those observed with the GM5401 cell line allow us to assign the Not54 locus distal to the GM5878 cell line breakpoint.",
-  "notes": "Page 1243 (Results) and Figure 1. Probe 48F8 labeled der(22) and normal chr22, whereas 100C10 labeled der(10) and normal chr22; Sc11.1 labeled both der(10) and der(22)."
+  "notes": "Page 1243 (Results) and Figure 1. Probe 48F8 labeled der(22) and normal chr22, whereas 100C10 labeled der(10) and normal chr22; Sc11.1 labeled both der(10) and der(22). Grounder (2027-01-02): SRI Name Resolver + Node Normalizer + Cellosaurus + OLS4 (MONDO:0008564 DiGeorge syndrome, NCBIGene:1312 COMT, CVCL_1Q34 GM05878/GM5878, OBI:0003094 FISH); claim-only (semantic_triple: null) per DESIGN.md A7 (physical breakpoint mapping)."
 }
