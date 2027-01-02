@@ -8,11 +8,39 @@
   "source_date": "2007-05-15",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:1312",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005487",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "COMT",
+    "subject_id": "NCBIGene:1312",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "schizophrenia",
+    "object_id": "MONDO:0005090",
+    "result_polarity": "negative"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,10 +48,15 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +76,5 @@
   "knowledge_level": "statistical_association",
   "assay": "SCID-I DSM-IV psychiatric assessment and PCR-RFLP genotyping of COMT Val158/108Met",
   "source_quote": "Contrary to our hypothesis, the diagnosis of schizophrenia was not significantly more common in individuals with the Met allele of COMT than those with the Val allele (Table 1), nor was age at onset significantly younger in the Met allele group.",
-  "notes": "Negative association (result_polarity: negative). Table 1 reports N (%) with Schizophrenia as 13 (39.4%) Val vs. 20 (60.6%) Met (percentages are of the 33 schizophrenia cases; 13/36 Val vs. 20/37 Met carriers), chi-square = 2.37, df = 1, p = 0.12. Overall cohort: 37 Met, 36 Val hemizygotes (p = 0.91); genotyping performed blind to clinical data."
+  "notes": "Negative association (result_polarity: negative). Table 1 reports N (%) with Schizophrenia as 13 (39.4%) Val vs. 20 (60.6%) Met (percentages are of the 33 schizophrenia cases; 13/36 Val vs. 20/37 Met carriers), chi-square = 2.37, df = 1, p = 0.12. Overall cohort: 37 Met, 36 Val hemizygotes (p = 0.91); genotyping performed blind to clinical data. Grounded 2027-01-01 via SRI Name Resolver (taxon=NCBITaxon:9606) and SRI Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 module absent). Triple: NCBIGene:1312 (COMT) GENE_ASSOCIATED_WITH_CONDITION MONDO:0005090 (schizophrenia) [result_polarity: negative]. Context: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005487 (schizoaffective disorder)."
 }
