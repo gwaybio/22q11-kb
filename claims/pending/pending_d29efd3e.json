@@ -11,17 +11,45 @@
   "source_date": "2024-04-19",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0009088",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Speech articulation difficulties",
+    "object_id": "HP:0009088",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,6 +58,7 @@
   "claim_text": "In a Serbian pediatric cohort (ages 5.5-12 years), 0% (0/15) of children with 22q11.2 microdeletion adequately pronounced all phonemes on the global articulation test, compared with approximately 14% of 22q11.2DS-like non-carriers (n = 14), 50% of children with non-syndromic congenital heart defects (n = 14), and 85% of typically developing controls (n = 14).",
   "knowledge_level": "observation",
   "assay": "global articulation test",
-  "notes": "Descriptive proportions from Table S2 across E1 (n=15), E2 (n=14), E3 (n=14), and C (n=14).",
-  "source_quote": "Namely, in group E1, there were no children adequately pronouncing all phonemes (Table S2). In group E2, about 14% of children adequately pronounced all phonemes. On the other hand, about 50% and 85% of children from groups E3 and C adequately pronounced all phonemes, respectively."
+  "notes": "Descriptive proportions from Table S2 across E1 (n=15), E2 (n=14), E3 (n=14), and C (n=14). Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer + EBI OLS4 (khepri.core.batch_ground; RTX-KG2 check unavailable: literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0009088 (Speech articulation difficulties), MONDO:0005453 (congenital heart disease); context: NCBITaxon:9606 (Homo sapiens).",
+  "source_quote": "Namely, in group E1, there were no children adequately pronouncing all phonemes (Table S2). In group E2, about 14% of children adequately pronounced all phonemes. On the other hand, about 50% and 85% of children from groups E3 and C adequately pronounced all phonemes, respectively.",
+  "organism_id": "NCBITaxon:9606"
 }

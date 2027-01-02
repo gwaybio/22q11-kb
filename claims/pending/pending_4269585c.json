@@ -11,17 +11,45 @@
   "source_date": "2024-04-19",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0009088",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Speech articulation difficulties",
+    "object_id": "HP:0009088",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,6 +58,7 @@
   "claim_text": "Pathological pronunciation of the vibrant R phoneme occurs in approximately 93% of Serbian-speaking children with 22q11.2 microdeletion (n = 15), compared with 64% of 22q11.2DS-like non-carriers (n = 14), 28% of children with non-syndromic congenital heart defects (n = 14), and 14% of controls (n = 14), with significant differences between 22q11.2DS and both non-syndromic CHD and control groups (Kruskal-Wallis p < 0.001; Dunn-Bonferroni).",
   "knowledge_level": "statistical_association",
   "assay": "global articulation test",
-  "notes": "Single-center cross-sectional cohort (E1 n=15, E2 n=14, E3 n=14, C n=14). E2 also differed significantly from C.",
-  "source_quote": "Pathological pronunciation of vibrant R was detected in about 93% of patients from group E1, compared to about 64%, 28%, and 14% of children from the E2, E3, and control groups, respectively (Table S2). The Kruskal–Wallis test showed significant between-group differences (p < 0.001). The Dunn–Bonferroni comparison revealed significant differences in the pronunciation of vibrant between groups E1 and E3, E1 and C, and E2 and C (Figure 2)."
+  "notes": "Single-center cross-sectional cohort (E1 n=15, E2 n=14, E3 n=14, C n=14). E2 also differed significantly from C. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer + EBI OLS4 (khepri.core.batch_ground; RTX-KG2 check unavailable: literature.rtx_kg2 absent). Entities: MONDO:0018923 (22q11.2 deletion syndrome), HP:0009088 (Speech articulation difficulties), MONDO:0005453 (congenital heart disease); context: NCBITaxon:9606 (Homo sapiens).",
+  "source_quote": "Pathological pronunciation of vibrant R was detected in about 93% of patients from group E1, compared to about 64%, 28%, and 14% of children from the E2, E3, and control groups, respectively (Table S2). The Kruskal\u2013Wallis test showed significant between-group differences (p < 0.001). The Dunn\u2013Bonferroni comparison revealed significant differences in the pronunciation of vibrant between groups E1 and E3, E1 and C, and E2 and C (Figure 2).",
+  "organism_id": "NCBITaxon:9606"
 }
