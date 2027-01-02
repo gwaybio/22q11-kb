@@ -1086,3 +1086,4 @@
 | Finless 2024 | 38780146 | 10 | 2027-01-02 | pending_4ad52eaf, pending_1e249044, pending_50862cec, pending_57d37a75, pending_64303225, pending_2ecafd68, pending_eec761f5, pending_6af98816, pending_e5579cfd, pending_95471141 |
 | de Oliveira-Sobrinho 2024 | 38674447 | 6 | 2027-01-02 | 8a1481c5, 733492fa, a1ecd3ec, db39c547, 6a20ce59, 2a19de85 |
 | Rakonjac 2024 | 38671706 | 18 | 2027-01-02 | 93b63536,75e6bddf,94ddebde,97f2772a,d29efd3e,ebcc08c9,5539d325,11e2f521,00d2190a,a8f9fa34,a37c2777,d4ea71ce,4269585c,d2cf50fe,4f3239c1,c720d339,c536315c,bf49de73 |
+| Funato 2024 | 38608674 | 14 | 2027-01-02 | 7ccf7d53, e580bb3a, 9471655e, 85c01687, a903b78f, 70e4004d, 0fb54fa2, 23ca18ac, 52a59797, ac7b44a0, 87e21a07, 8a385332, 99820ff8, a455c843 |
