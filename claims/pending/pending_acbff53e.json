@@ -8,7 +8,28 @@
   "source_date": "2022-06-24",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001636",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0006993",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012664",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,6 +40,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -26,11 +52,13 @@
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "acbff53e",
   "claim_type": "clinical_outcome",
   "claim_text": "An adult patient with DiGeorge syndrome and surgically repaired Tetralogy of Fallot developed systolic heart failure with fluid overload and a reduced ejection fraction of 46% on echocardiography, treated with a diuretic and a beta-blocker.",
   "source_quote": "The patient was treated at an outside hospital two months prior to consultation and found to have fluid overload due to systolic heart failure for which he was started on a diuretic and a beta-blocker. An echocardiogram revealed an ejection fraction of 46%.",
   "tissue": "heart",
+  "tissue_id": "UBERON:0000948",
   "assay": "echocardiogram",
-  "notes": "Case report (n=1) of a 30-year-old male with DiGeorge syndrome, surgically repaired Tetralogy of Fallot, and relapsed Hodgkin's lymphoma (previously treated with ABVD including doxorubicin)."
+  "notes": "Case report (n=1) of a 30-year-old male with DiGeorge syndrome, surgically repaired Tetralogy of Fallot, and relapsed Hodgkin's lymphoma (previously treated with ABVD including doxorubicin). Claim-only (semantic_triple: null per DESIGN.md A7) because this is a measured clinical outcome (EF 46%) with generic drug classes (diuretic, beta-blocker) and confounded etiology (repaired ToF + prior doxorubicin). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and OLS4 (HP): MONDO:0018923, HP:0001636 (Tetralogy of Fallot), MONDO:0006993 (systolic heart failure), HP:0012664 (Reduced left ventricular ejection fraction), NCBITaxon:9606, UBERON:0000948 (heart); assay_id left null (no exact OBI term for echocardiography)."
 }

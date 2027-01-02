@@ -8,17 +8,60 @@
   "source_date": "2022-06-24",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005387",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001888",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005403",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0010976",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0004313",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Combined immunodeficiency",
+    "object_id": "HP:0005387",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -26,9 +69,10 @@
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "a1697960",
   "claim_type": "phenotype_association",
   "claim_text": "Adult DiGeorge syndrome can present with persistent combined immunodeficiency including T-cell deficiency, lymphopenia (low T, B, and NK cell counts), and hypogammaglobulinemia (IgA <5 mg/dL, IgM 13 mg/dL, IgG 762 mg/dL).",
   "source_quote": "The patient has known immunodeficiency including T-cell deficiency, lymphopenia, and hypogammaglobulinemia. Recent immunoglobulin levels included IgA <5 mg/dL, IgM 13 mg/dL, IgG was 762 mg/dL. Additionally, he had low T-lymphocytes, B-lymphocytes, and Natural Killer cell counts, as shown in Table 1.",
-  "notes": "Case report (n=1) of a 30-year-old male with DiGeorge syndrome and relapsed Hodgkin's lymphoma. Note: prose reports IgG 762 mg/dL whereas Table 1 lists July 2021 pre-IVIG IgG 782 mg/dL and December 2021 IgG 458 mg/dL."
+  "notes": "Case report (n=1) of a 30-year-old male with DiGeorge syndrome and relapsed Hodgkin's lymphoma. Note: prose reports IgG 762 mg/dL whereas Table 1 lists July 2021 pre-IVIG IgG 782 mg/dL and December 2021 IgG 458 mg/dL. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and OLS4 (HP): MONDO:0018923, HP:0005387 (Combined immunodeficiency), HP:0001888 (Decreased total lymphocyte count), HP:0005403 (Decreased total T cell count), HP:0010976 (Decreased total B cell count), HP:0004313 (Decreased circulating immunoglobulin concentration), NCBITaxon:9606."
 }
