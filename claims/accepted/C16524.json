@@ -1,8 +1,8 @@
 {
-  "claim_id": null,
-  "pending_id": "213b2bed",
+  "claim_id": "C16524",
+  "pending_id": null,
   "resurrected_from": null,
-  "claim_text": "In 23 Brazilian patients with typical ~3 Mb 22q11.2 deletion syndrome assessed on Wechsler intelligence scales (WISC-IV/WAIS-III), full-scale IQ ranged from 42 to 104 with a below-average mean of 72.30 ± 15.1.",
+  "claim_text": "In 23 Brazilian patients with typical ~3 Mb 22q11.2 deletion syndrome who completed Wechsler intellectual testing, 34.8% (8/23) scored below 70 across all index scores, compatible with intellectual disability.",
   "claim_type": "phenotype_association",
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
@@ -12,20 +12,27 @@
   "source_year": 2024,
   "source_date": "2024-05-08",
   "source_tier": "primary",
-  "status": "pending",
+  "status": "accepted",
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Intellectual disability",
+    "object_id": "HP:0001249",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "related_nodes": [
     {
       "label": "Disease",
       "identifier": "MONDO:0018923",
-      "edge_type": "HAS_OBJECT"
+      "edge_type": "HAS_SUBJECT"
     },
     {
       "label": "Phenotype",
-      "identifier": "HP:0100543",
+      "identifier": "HP:0001249",
       "edge_type": "HAS_OBJECT"
     }
   ],
@@ -40,13 +47,13 @@
   "cell_type_id": null,
   "tissue": null,
   "tissue_id": null,
-  "genotype": "typical ≈3 Mb 22q11.2 deletion",
+  "genotype": "typical \u22483 Mb 22q11.2 deletion",
   "genotype_id": null,
   "construct": null,
   "assay": "Wechsler Intelligence Scale for Children (WISC-IV) and Wechsler Adult Intelligence Scale (WAIS-III), Brazilian versions",
   "assay_id": null,
   "variant": null,
-  "source_quote": "IQ scores ranged from average (maximum 104) to below-average (minimum 42) classification, with the mean falling into the below-average level (72.30 ± 15.1).",
+  "source_quote": "For eight participants (34.8%), all index scores were compatible with intellectual deficiency (standard scores < 70).",
   "curation_history": [
     {
       "event": "extracted",
@@ -57,7 +64,12 @@
       "event": "grounded",
       "date": "2027-01-02",
       "agent": "grounder"
+    },
+    {
+      "event": "accepted",
+      "date": "2027-01-02",
+      "agent": "curator"
     }
   ],
-  "notes": "n=23 of 25 recruited patients completed formal IQ testing (two 10-year-old boys with severe cognitive impairment could not be formally tested). Note: Abstract and Results report minimum IQ as 42, whereas Discussion reports full-scale IQ range as 49 to 104 (median 71). Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and EBI OLS4 (MONDO, HPO, NCBITaxon); RTX-KG2 TRAPI endpoint unavailable."
+  "notes": "n=23 tested patients; two additional recruited 10-year-old boys had severe cognitive impairment preventing formal Wechsler testing. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and EBI OLS4 (MONDO, HPO, NCBITaxon); RTX-KG2 TRAPI endpoint unavailable."
 }
