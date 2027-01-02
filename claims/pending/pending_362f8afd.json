@@ -18,12 +18,33 @@
   "knowledge_level": "observation",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0011929",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:2563",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6497",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -34,14 +55,19 @@
   "genotype_id": null,
   "construct": null,
   "assay": "high-resolution array-CGH (25 kb resolution, Human CGH 3x720K Whole-Genome Tilling Array)",
-  "assay_id": null,
+  "assay_id": "OBI:0001393",
   "variant": null,
-  "notes": "Patient 29 (Table 1): overlapping features with 22q11.2DS were developmental delay, feeding/swallowing difficulty in infancy, valvular congenital heart defect, and epilepsy; distinct features included midface hypoplasia, pointed chin, fifth finger clinodactyly/brachydactyly, severe ID, absence of speech at 15 y.o., and temper tantrums. Note: source text omits 'Mb' after '2.1' in prose (Table 1 lists 2.1 Mb).",
+  "notes": "Patient 29 (Table 1): overlapping features with 22q11.2DS were developmental delay, feeding/swallowing difficulty in infancy, valvular congenital heart defect, and epilepsy; distinct features included midface hypoplasia, pointed chin, fifth finger clinodactyly/brachydactyly, severe ID, absence of speech at 15 y.o., and temper tantrums. Note: source text omits 'Mb' after '2.1' in prose (Table 1 lists 2.1 Mb). Grounded 2027-01-01 (SRI Name Resolver + Node Normalizer + OLS OBI): 22q11.2 deletion syndrome (MONDO:0018923), chromosome 1p36 deletion syndrome (MONDO:0011929, MIM#607872), GABRD (NCBIGene:2563), SKI (NCBIGene:6497); NCBITaxon:9606; OBI:0001393. Claim-only (case-level contiguous 82-gene deletion diagnosis).",
   "curation_history": [
     {
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ]
 }
