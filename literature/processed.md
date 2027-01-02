@@ -1146,3 +1146,4 @@
 | Denkboy Öngen Y et al. (2023) J Clin Res Pediatr Endocrinol | 37074225 | 10 | 2027-01-02 | pending_fa68cb02, pending_5284929c, pending_9ef1bee1, pending_622a1e72, pending_c0bf36ab, pending_0db8fae7, pending_baeae89c, pending_6cb25fbf, pending_7762e836, pending_3c49e37c |
 | Gur 2023 | 36987693 | 8 | 2027-01-02 | b3bda42d,2b7d75d1,7141622a,c856cd66,ed1f15fb,3367e029,0d897301,132b83ba |
 | Tsurue 2023 | 36929244 | 4 | 2027-01-02 | 77753236, 4167a1df, 3b86aad3, 764f9d83 |
+| Smyk 2023 | 36980952 | 13 | 2027-01-02 | 2c6975ea,3528c19b,ae2d8cfe,48d7394c,a9978ee6,9ddcb272,140dee14,4cd6dca5,673e4ee4,f7c98655,2f81194f,c744150a,3dd52c94 |
