@@ -13,8 +13,34 @@
   "source_date": "2026-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Single case report (n=1, 25-year-old male). Maintained on calcium carbonate 500 mg elemental calcium BID, calcitriol 0.5 mcg BID, cholecalciferol 2000 IU daily, and magnesium oxide 240 mg daily. Serum calcium remained 8.2-8.9 mg/dL, PTH 6-8 pg/mL, serum phosphate 4.3-5.6 mg/dL, and 24-hour urine calcium >400 mg/24 h (without nephrocalcinosis or nephrolithiasis); palopegteriparatide was planned for persistent hypercalciuria and hyperphosphatemia.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0001220",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:3311",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:17823",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002901",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Single case report (n=1, 25-year-old male). Maintained on calcium carbonate 500 mg elemental calcium BID, calcitriol 0.5 mcg BID, cholecalciferol 2000 IU daily, and magnesium oxide 240 mg daily. Serum calcium remained 8.2-8.9 mg/dL, PTH 6-8 pg/mL, serum phosphate 4.3-5.6 mg/dL, and 24-hour urine calcium >400 mg/24 h (without nephrocalcinosis or nephrolithiasis); palopegteriparatide was planned for persistent hypercalciuria and hyperphosphatemia. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground) and VariantValidator 4.0.1.dev7+gbdab9c72f (normalized from NM_080647.1:c.1009G>C; RTX-KG2 check unavailable: literature.rtx_kg2 module absent). Claim-only (semantic_triple: null per DESIGN.md A7: 10-year longitudinal clinical outcome on combination calcium carbonate and calcitriol therapy).",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -26,12 +52,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,6 +76,12 @@
   "assay_id": null,
   "variant": {
     "text": "c.1009G>C (p.Asp337His)",
-    "reference_sequence": "NM_080647.1"
+    "reference_sequence": "NM_080647.1",
+    "genomic_hgvs": "NC_000022.11:g.19766002G>C",
+    "mane_c_hgvs": "NM_001379200.1:c.1036G>C",
+    "mane_p_hgvs": "NP_001366129.1:p.(Asp346His)",
+    "tool": "VariantValidator",
+    "tool_version": "4.0.1.dev7+gbdab9c72f",
+    "normalized_date": "2027-01-01"
   }
 }

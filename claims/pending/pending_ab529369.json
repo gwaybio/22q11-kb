@@ -13,12 +13,40 @@
   "source_date": "2026-10-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
-  "notes": "Single case report (n=1, 25-year-old male; initial hypocalcemic seizure at age 15 with serum calcium 5.8 mg/dL and inappropriately normal PTH; negative autoimmune testing). Variant is located at the terminal nucleotide of TBX1 exon 8 within the consensus splice site; classified as likely pathogenic by GeneDx (2020) and as VUS by Invitae. Authors explicitly note causality is not established without functional studies, RNA analysis, or family segregation analysis.",
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0001220",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0008527",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
+  "notes": "Single case report (n=1, 25-year-old male; initial hypocalcemic seizure at age 15 with serum calcium 5.8 mg/dL and inappropriately normal PTH; negative autoimmune testing). Variant is located at the terminal nucleotide of TBX1 exon 8 within the consensus splice site; classified as likely pathogenic by GeneDx (2020) and as VUS by Invitae. Authors explicitly note causality is not established without functional studies, RNA analysis, or family segregation analysis. Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground), EBI OLS4, and VariantValidator 4.0.1.dev7+gbdab9c72f (normalized from NM_080647.1:c.1009G>C; RTX-KG2 check unavailable: literature.rtx_kg2 module absent). Triple: NCBIGene:6899 (TBX1) GENE_ASSOCIATED_WITH_CONDITION MONDO:0001220 (hypoparathyroidism) [result_polarity: positive]; co-occurring HP:0008527 (Congenital sensorineural hearing impairment) and excluded MONDO:0018923 (22q11.2 deletion syndrome) grounded in related_nodes.",
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "TBX1",
+    "subject_id": "NCBIGene:6899",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "hypoparathyroidism",
+    "object_id": "MONDO:0001220",
+    "result_polarity": "positive"
+  },
   "source_quote": "We describe a young adult with chronic hypoparathyroidism and congenital SNHL in whom a heterozygous TBX1 c.1009G>C (p.Asp337His) variant was identified in the absence of a 22q11.2 deletion.",
   "bel_notation": null,
   "curation_history": [
@@ -26,12 +54,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -45,6 +78,12 @@
   "assay_id": null,
   "variant": {
     "text": "c.1009G>C (p.Asp337His)",
-    "reference_sequence": "NM_080647.1"
+    "reference_sequence": "NM_080647.1",
+    "genomic_hgvs": "NC_000022.11:g.19766002G>C",
+    "mane_c_hgvs": "NM_001379200.1:c.1036G>C",
+    "mane_p_hgvs": "NP_001366129.1:p.(Asp346His)",
+    "tool": "VariantValidator",
+    "tool_version": "4.0.1.dev7+gbdab9c72f",
+    "normalized_date": "2027-01-01"
   }
 }
