@@ -8,7 +8,48 @@
   "source_date": "2022-01-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0975891",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0013730",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0043479",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:9168",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "UNII:4F4X42SYQ6",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Drug",
+      "identifier": "CHEBI:66919",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005359",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,18 +60,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
   "cell_type_id": null,
   "tissue": "liver",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0002107",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -46,5 +92,5 @@
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "source_quote": "Unfortunately, despite a decline in adenoviremia, she developed direct hyperbilirubinemia with biopsy confirmed acute stage 3 liver GvHD ( Figure 3 ) without signs of skin or intestinal GvHD. Despite initial response to systemic corticosteroids and calcineurin inhibitor, chronic liver GvHD developed during withdrawal of immune suppression, ultimately requiring sirolimus (added on Day +79), a course of rituximab (4 doses spaced weekly), ruxolitinib, and extracorporeal photopheresis (ECP) for eight months to achieve adequate response.",
-  "notes": "GvHD prophylaxis was cyclosporine switched to tacrolimus on Day +6. Liver function tests and liver imaging later normalized after remission."
+  "notes": "GvHD prophylaxis was cyclosporine switched to tacrolimus on Day +6. Liver function tests and liver imaging later normalized after remission. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and EBI OLS4 (MONDO:0975891, MONDO:0013730, MONDO:0043479, NCBIGene:6899, CHEBI:9168, UNII:4F4X42SYQ6, CHEBI:66919, HP:0005359, NCBITaxon:9606, UBERON:0002107); claim-only (semantic_triple: null) per DESIGN.md A7 (post-HCT complication and multi-agent + ECP clinical outcome); RTX-KG2 endpoint unavailable."
 }

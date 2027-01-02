@@ -8,7 +8,23 @@
   "source_date": "2022-01-14",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0975891",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6899",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0005359",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,18 +35,23 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": "T cell",
-  "cell_type_id": null,
+  "cell_type_id": "CL:0000084",
   "tissue": "peripheral blood",
-  "tissue_id": null,
+  "tissue_id": "UBERON:0000178",
   "genotype": null,
   "genotype_id": null,
   "construct": null,
@@ -46,5 +67,5 @@
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "source_quote": "Immunoglobulin replacement therapy was required for 2.5 years following HCT, which was attributed to rituximab exposure during GvHD treatment, but was able to be discontinued at 3 years of age successfully. Finally, upon last assessment, the patient has demonstrated robust responses to diphtheria and tetanus vaccinations along with persistent 100% donor derived T cell chimerism.",
-  "notes": "4-year post-HCT follow-up; the matched sibling donor had received age-appropriate diphtheria and tetanus vaccinations prior to donation."
+  "notes": "4-year post-HCT follow-up; the matched sibling donor had received age-appropriate diphtheria and tetanus vaccinations prior to donation. Grounded 2027-01-02 via SRI Name Resolver/Node Normalizer and EBI OLS4 (MONDO:0975891, NCBIGene:6899, HP:0005359, NCBITaxon:9606, CL:0000084, UBERON:0000178); claim-only (semantic_triple: null) per DESIGN.md A7 (long-term post-HCT clinical outcome); RTX-KG2 endpoint unavailable."
 }
