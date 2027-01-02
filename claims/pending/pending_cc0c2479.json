@@ -10,7 +10,18 @@
   "source_date": "2017-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +32,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,6 +46,7 @@
   "claim_text": "Deep brain stimulation (DBS) improved motor symptoms in all three treated patients with 22q11.2 deletion syndrome-associated Parkinson's disease, producing a 30% to 70% improvement in UPDRS-III motor score.",
   "claim_type": "clinical_outcome",
   "source_quote": "Deep brain stimulation (DBS) was performed in 3 cases with a 30 to 70% improvement of the UPDRS-III motor score.",
-  "notes": "Retrospective case series of 9 patients with 22q11.2DS-associated PD; 3 patients underwent DBS (2 GPi, 1 STN per Table 1).",
-  "assay": "UPDRS-III motor score"
+  "notes": "Retrospective case series of 9 patients with 22q11.2DS-associated PD; 3 patients underwent DBS (2 GPi, 1 STN per Table 1). Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 (surgical/device intervention deep brain stimulation and measured UPDRS-III clinical outcome). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005180 (Parkinson disease), NCBITaxon:9606 (Homo sapiens).",
+  "assay": "UPDRS-III motor score",
+  "organism_id": "NCBITaxon:9606"
 }

@@ -10,7 +10,28 @@
   "source_date": "2017-06-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005180",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001999",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001256",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +42,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -30,5 +56,6 @@
   "claim_text": "In nine adults with 22q11.2 deletion syndrome-associated Parkinson's disease, typical facial dysmorphism was present in eight of nine patients and intellectual disability was universal but mild, with six patients able to work in supported employment.",
   "claim_type": "phenotype_association",
   "source_quote": "Facial dysmorphism was present and typical (figure A) in most patients (8/9), intellectual disability was constant – but mild as 6 patients could work in supported employment.",
-  "notes": "Retrospective case series of 9 patients with 22q11.2DS-associated PD; none had congenital cardiac malformations (0/9 per Table 1)."
+  "notes": "Retrospective case series of 9 patients with 22q11.2DS-associated PD; none had congenital cardiac malformations (0/9 per Table 1). Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (HPO/MONDO); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (semantic_triple: null) per DESIGN.md A7 (multi-phenotype clinical profile of facial dysmorphism and mild intellectual disability). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005180 (Parkinson disease), HP:0001999 (Abnormal facial shape), HP:0001256 (Mild intellectual disability), NCBITaxon:9606 (Homo sapiens).",
+  "organism_id": "NCBITaxon:9606"
 }
