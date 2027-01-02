@@ -8,11 +8,34 @@
   "source_date": "2015-05-07",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6515",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "SLC2A3",
+    "subject_id": "NCBIGene:6515",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "Abnormal heart morphology",
+    "object_id": "HP:0001627",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +43,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "31649556",
@@ -32,5 +60,7 @@
   "assay": "Affymetrix SNP Array 6.0 CNV analysis (PennCNV and CNV Workshop) with SYBR Green qPCR validation",
   "claim_text": "A common chromosome 12p13.31 duplication encompassing SLC2A3 is significantly enriched in individuals with 22q11.2 deletion syndrome who have congenital heart defects (35/603, 5.8%) compared with those with normal hearts (4/346, 1.1%; two-tailed Fisher's exact test p = 2.68 x 10^-4), replicating across two consecutively ascertained cohorts (cohort 2: 17/240 [7.1%] vs 3/147 [2.0%], p = 3.30 x 10^-2).",
   "source_quote": "The second cohort was then examined and an additional 20 SLC2A3 duplications were identified: 17 (7.1%) subjects had a CHD and 3 (2.0%) did not. The SLC2A3 duplication was also significantly enriched in individuals with CHDs within the second cohort (p = 3.30 × 10−2, two-tailed Fisher’s exact test; Figure 2B). In total, 39 individuals with a duplication of SLC2A3 were identified: 35 in 22q11DS-positive subjects with CHD (5.8%) and in 4 (1.1%) of the 22q11DS-positive subjects with normal hearts (p = 2.68 × 10−4, two-tailed Fisher’s exact test; Figure 2).",
-  "notes": "Mlynarski et al. (2015), Am J Hum Genet 96(5):753-764 (PMC4570279). Discovery cohort 1 (n=562: 363 CHD, 199 normal heart): 18 (5.0%) CHD vs 1 (0.5%) normal heart (p=3.12e-3). Duplications span 74-172 kb on 12p13.31 encompassing all of SLC2A3, NANOGP1 pseudogene, and part of testis-specific SLC2A14; validated by qPCR in all 37/39 samples with DNA available. Overall cohort frequency 4.1% vs 2.2% (45/2,026) in healthy controls (dbVaR nstd21)."
+  "notes": "Mlynarski et al. (2015), Am J Hum Genet 96(5):753-764 (PMC4570279). Discovery cohort 1 (n=562: 363 CHD, 199 normal heart): 18 (5.0%) CHD vs 1 (0.5%) normal heart (p=3.12e-3). Duplications span 74-172 kb on 12p13.31 encompassing all of SLC2A3, NANOGP1 pseudogene, and part of testis-specific SLC2A14; validated by qPCR in all 37/39 samples with DNA available. Overall cohort frequency 4.1% vs 2.2% (45/2,026) in healthy controls (dbVaR nstd21). Grounded 2027-01-01 via SRI Name Resolver & Node Normalizer (NCBIGene:6515, HP:0001627, MONDO:0018923, NCBITaxon:9606, OBI:0001274); RTX-KG2 TRAPI query unavailable.",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0001274"
 }

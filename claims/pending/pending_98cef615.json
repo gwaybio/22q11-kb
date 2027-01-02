@@ -8,7 +8,23 @@
   "source_date": "2015-05-07",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6515",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "98cef615",
@@ -32,5 +53,7 @@
   "assay": "SYBR Green qPCR",
   "claim_text": "In 13 individuals with 22q11.2 deletion syndrome carrying the SLC2A3 duplication with parental DNA available (11 with congenital heart defects and 2 without), 100% inherited the SLC2A3 duplication from an unaffected parent lacking both a 22q11.2 deletion and a congenital heart defect (9 maternal, 3 paternal, 1 biparental).",
   "source_quote": "We investigated whether the SLC2A3 duplication was de novo or inherited in the 13 probands with parental DNA available for qPCR analysis (11 case subjects with CHDs and 2 controls without). As expected for a common variant, 100% of the individuals tested had inherited the SLC2A3 CNV from an unaffected parent that did not have a 22q11.2 deletion or a CHD (9 maternal; 3 paternal; 1 case where mother and father both carried the SLC2A3 duplication).",
-  "notes": "Mlynarski et al. (2015), Am J Hum Genet 96(5):753-764 (PMC4570279). Supports a two-hit genetic modifier model in which the inherited SLC2A3 duplication is benign in isolation."
+  "notes": "Mlynarski et al. (2015), Am J Hum Genet 96(5):753-764 (PMC4570279). Supports a two-hit genetic modifier model in which the inherited SLC2A3 duplication is benign in isolation. Grounded 2027-01-01 via SRI Name Resolver & Node Normalizer (NCBIGene:6515, HP:0001627, MONDO:0018923, NCBITaxon:9606, OBI:0000893); claim-only (parental inheritance observation).",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0000893"
 }

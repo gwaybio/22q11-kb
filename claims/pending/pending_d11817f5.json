@@ -8,7 +8,18 @@
   "source_date": "2015-05-07",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +31,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "d11817f5",
@@ -32,5 +48,7 @@
   "assay": "Affymetrix SNP Array 6.0 CNV analysis (PennCNV and CNV Workshop)",
   "claim_text": "In 949 individuals with 22q11.2 deletion syndrome, overall autosomal CNV burden outside 22q11.2 does not differ significantly between subjects with congenital heart defects and those with normal cardiovascular anatomy in mean CNV count (14.29 +/- 5.34 vs 13.88 +/- 5.01, p = 0.37) or mean CNV size (607.72 +/- 484.05 kb vs 575.48 +/- 437.78 kb, p = 0.22).",
   "source_quote": "There was no significant difference in the number of CNVs detected (14.29 ± 5.34 versus 13.88 ± 5.01, p = 0.37) or the average size of CNVs (607.72 ± 484.05 kb versus 575.48 ± 437.78 kb, p = 0.22) between subjects with CHDs including aortic arch anomalies and those with normal cardiovascular anatomy in either cohort or when the cohorts were combined (Table 2).",
-  "notes": "Mlynarski et al. (2015), Am J Hum Genet 96(5):753-764 (PMC4570279). 13,518 total autosomal CNVs detected outside 22q11.2 across n=949 subjects (Wilcoxon rank-sum test). Note paper typographical error in Table 2 printing '19.25 +/- 5.01' for combined No CHD mean CNV count, whereas the Results text and cohort sub-means (13.90 and 13.86) confirm 13.88 +/- 5.01."
+  "notes": "Mlynarski et al. (2015), Am J Hum Genet 96(5):753-764 (PMC4570279). 13,518 total autosomal CNVs detected outside 22q11.2 across n=949 subjects (Wilcoxon rank-sum test). Note paper typographical error in Table 2 printing '19.25 +/- 5.01' for combined No CHD mean CNV count, whereas the Results text and cohort sub-means (13.90 and 13.86) confirm 13.88 +/- 5.01. Grounded 2027-01-01 via SRI Name Resolver & Node Normalizer (HP:0001627, MONDO:0018923, NCBITaxon:9606, OBI:0001274); claim-only (null genome-wide CNV burden comparison).",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0001274"
 }

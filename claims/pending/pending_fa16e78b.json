@@ -8,7 +8,23 @@
   "source_date": "2015-05-07",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:6515",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -20,6 +36,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "fa16e78b",
@@ -31,5 +52,7 @@
   "assay": "Affymetrix SNP Array 6.0 CNV analysis (PennCNV and CNV Workshop)",
   "claim_text": "In individuals without a 22q11.2 deletion (627 non-syndromic congenital heart defect cases and 2,980 European-descent controls), SLC2A3 duplication is not significantly enriched among CHD cases (19/627, 3.0% vs 75/2,980, 2.5%; two-tailed Fisher's exact test p = 0.49).",
   "source_quote": "A duplication of SLC2A3 was identified in 19 of the 627 individuals with a CHD (3.0%) and in 75 of the 2,980 control subjects with no reported CHD (2.5%). The SLC2A3 duplication was not enriched among individuals with CHDs in this non-syndromic cohort (p = 0.49, two tailed Fisher’s exact test).",
-  "notes": "Mlynarski et al. (2015), Am J Hum Genet 96(5):753-764 (PMC4570279). Non-syndromic CTD cohort (HD70454) tested negative for 22q11.2 deletion. SLC2A3 deletions were also not enriched (3/627 vs 22/2,980, p=0.60). Negative/null association supporting specificity of SLC2A3 duplication as a 22q11.2DS modifier; Grounder should consider result_polarity: negative."
+  "notes": "Mlynarski et al. (2015), Am J Hum Genet 96(5):753-764 (PMC4570279). Non-syndromic CTD cohort (HD70454) tested negative for 22q11.2 deletion. SLC2A3 deletions were also not enriched (3/627 vs 22/2,980, p=0.60). Negative/null association supporting specificity of SLC2A3 duplication as a 22q11.2DS modifier; Grounder should consider result_polarity: negative. Grounded 2027-01-01 via SRI Name Resolver & Node Normalizer (NCBIGene:6515, HP:0001627, MONDO:0018923, NCBITaxon:9606, OBI:0001274); claim-only (context-specific null association in non-syndromic CHD without 22q11.2 deletion).",
+  "organism_id": "NCBITaxon:9606",
+  "assay_id": "OBI:0001274"
 }
