@@ -7,11 +7,44 @@
   "source_year": 2026,
   "source_date": "2026-05-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002593",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002243",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002239",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Intestinal lymphangiectasia",
+    "object_id": "HP:0002593",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -19,17 +52,24 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "af3b34f2",
   "claim_type": "phenotype_association",
   "claim_text": "DiGeorge syndrome (22q11.2 deletion syndrome) can manifest with long-segment jejunal and ileal intestinal lymphangiectasia causing severe protein-losing enteropathy and gastrointestinal haemorrhage.",
   "source_quote": "In DiGeorge syndrome, intestinal lymphangiectasia may drive severe protein losing enteropathy and gastrointestinal haemorrhage and can respond to targeted surgical disruption of peri-duodenal lymphatics.",
   "tissue": "small intestine",
+  "tissue_id": "UBERON:0002108",
   "assay": "video capsule endoscopy, endoscopy, and faecal alpha-1 antitrypsin measurement",
-  "notes": "Single case report of an 11-year-old girl with DiGeorge syndrome and repaired interrupted aortic arch/VSD. Faecal alpha-1 antitrypsin was 464 mL/day (normal 0.5-7 mL/day); cardiac catheterization showed only mildly raised right atrial and right ventricular end-diastolic pressure (13 mmHg each); video capsule endoscopy demonstrated long-segment jejunal and ileal lymphangiectasia with active proximal jejunal bleeding (no diagnostic histological biopsies). Note: abstract contains a minor typo saying oral rituximab instead of oral sirolimus (main text specifies intravenous rituximab and oral sirolimus)."
+  "notes": "Single case report of an 11-year-old girl with DiGeorge syndrome and repaired interrupted aortic arch/VSD. Faecal alpha-1 antitrypsin was 464 mL/day (normal 0.5-7 mL/day); cardiac catheterization showed only mildly raised right atrial and right ventricular end-diastolic pressure (13 mmHg each); video capsule endoscopy demonstrated long-segment jejunal and ileal lymphangiectasia with active proximal jejunal bleeding (no diagnostic histological biopsies). Note: abstract contains a minor typo saying oral rituximab instead of oral sirolimus (main text specifies intravenous rituximab and oral sirolimus). Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO/UBERON): MONDO:0018923 (22q11.2 deletion syndrome, project anchor), MONDO:0008564 (DiGeorge syndrome), HP:0002593 (Intestinal lymphangiectasia), HP:0002243 (Protein-losing enteropathy), HP:0002239 (Gastrointestinal hemorrhage); context NCBITaxon:9606 (Homo sapiens), UBERON:0002108 (small intestine); assay_id omitted (composite multi-modality assay). Triple: MONDO:0018923 HAS_PHENOTYPE HP:0002593 [result_polarity: positive]. RTX-KG2 check unavailable (literature.rtx_kg2 module absent)."
 }

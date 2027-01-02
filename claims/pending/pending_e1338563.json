@@ -7,7 +7,38 @@
   "source_year": 2026,
   "source_date": "2026-05-01",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0008564",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0019313",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100766",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002593",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002243",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,17 +50,24 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "evidence_strength": 2,
   "evidence_type": "ECO:0000180",
   "knowledge_level": "observation",
   "organism": "Homo sapiens",
+  "organism_id": "NCBITaxon:9606",
   "pending_id": "e1338563",
   "claim_type": "phenotype_association",
   "claim_text": "Cutaneous lymphatic malformation can co-occur with long-segment small bowel lymphangiectasia and profound protein-losing enteropathy in DiGeorge syndrome (22q11.2 deletion syndrome).",
   "source_quote": "This case describes profound PLE with long segment small bowel lymphangiectasia and cutaneous lymphatic anomalies in a patient with DiGeorge syndrome.",
   "tissue": "skin",
+  "tissue_id": "UBERON:0002097",
   "assay": "dermal punch biopsy and histopathology",
-  "notes": "Single case report of an 11-year-old girl with DiGeorge syndrome. Dermal punch biopsies confirmed cutaneous lymphatic malformation without signs of systemic vasculitis."
+  "notes": "Single case report of an 11-year-old girl with DiGeorge syndrome. Dermal punch biopsies confirmed cutaneous lymphatic malformation without signs of systemic vasculitis. Grounded 2027-01-01 via SRI Name Resolver + Node Normalizer (khepri.core.batch_ground) and EBI OLS4 (HPO/MONDO/UBERON): MONDO:0018923 (22q11.2 deletion syndrome, project anchor), MONDO:0008564 (DiGeorge syndrome), MONDO:0019313 (lymphatic malformation), HP:0100766 (Abnormal lymphatic vessel morphology; closest HPO term for cutaneous lymphatic malformation), HP:0002593 (Intestinal lymphangiectasia), HP:0002243 (Protein-losing enteropathy); context NCBITaxon:9606 (Homo sapiens), UBERON:0002097 (skin of body); assay_id omitted (composite biopsy/histopathology). Claim-only (semantic_triple: null per DESIGN.md A7): compound co-occurrence presentation across multiple lymphatic phenotypes/conditions in DiGeorge syndrome; RTX-KG2 check N/A (claim-only)."
 }
