@@ -10,7 +10,18 @@
   "source_date": "2005-12-13",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:7290",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,16 +32,24 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
+  "organism_id": "NCBITaxon:9606",
   "cell_type": "lymphocyte",
+  "cell_type_id": "CL:0000542",
   "assay": "SYBR Green I real-time quantitative PCR (10 22q11.2 test primer sets normalized to G6PDH and HEM3)",
+  "assay_id": "OBI:0000893",
   "pending_id": "c88f0814",
   "claim_text": "In 12 patients with clinical features of 22q11.2 deletion syndrome (6 TUPLE1 FISH-positive, 6 FISH-negative) and 4 normal controls, a 10-marker real-time quantitative PCR assay spanning 22q11.2 and flanking sequence showed 100% concordance with clinical TUPLE1 FISH deletion status.",
   "claim_type": "clinical_outcome",
   "source_quote": "6 of the patients (group 1) had known hemizygous deletions, as detected by standard diagnostic FISH, whilst the remaining 6 patients (group 2) were classified as 22q11DS negative using the clinical FISH assay. Screening of the patients and controls with a set of 10 real time qPCR primers, spanning the 22q11.2-deleted region and flanking sequence, confirmed the FISH assay results for all patients with 100% concordance.",
-  "notes": "Small clinical validation cohort (n=12 22q11DS patients: 6 FISH-positive, 6 FISH-negative; plus 4 normal controls). All 10 primer sets had R2 > 0.99, slope 3.32 +/- 0.25, and inter-/intra-assay Ct variation <= +/-0.35 cycles across triplicates performed on different days."
+  "notes": "Small clinical validation cohort (n=12 22q11DS patients: 6 FISH-positive, 6 FISH-negative; plus 4 normal controls). All 10 primer sets had R2 > 0.99, slope 3.32 +/- 0.25, and inter-/intra-assay Ct variation <= +/-0.35 cycles across triplicates performed on different days. Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, and EBI OLS4 (CL, OBI); RTX-KG2 check N/A (claim-only). Claim-only (semantic_triple: null) per DESIGN.md A7 as a diagnostic assay concordance outcome. Entities: MONDO:0018923 (22q11.2 deletion syndrome), NCBIGene:7290 (HIRA / TUPLE1); context: NCBITaxon:9606, CL:0000542, OBI:0000893."
 }
