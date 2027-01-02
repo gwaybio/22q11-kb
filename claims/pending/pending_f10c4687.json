@@ -10,7 +10,13 @@
   "source_date": "2025-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +27,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +43,7 @@
   "source_quote": "The results showed that most patients with MDS exhibited normal levels of immunoglobulins according to age (see Table S2), with 40/41 (98%) for IgG, 35/41 (86%) for IgA, and 27/41 (66%) for IgM.",
   "tissue": "blood",
   "assay": "serum immunoglobulin quantification (IgG, IgA, IgM)",
-  "notes": "Single-center prospective cohort (N=41). Note: Table 2 prints '27 (76)' for IgM, whereas the Results text reports 27/41 (66%), which is arithmetically correct (27/41 = 65.9%). Evidence strength 2."
+  "notes": "Single-center prospective cohort (N=41). Note: Table 2 prints '27 (76)' for IgM, whereas the Results text reports 27/41 (66%), which is arithmetically correct (27/41 = 65.9%). Evidence strength 2. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (natural-history observation of age-appropriate normal serum IgG/IgA/IgM in most patients). Entities: MONDO:0018923 (22q11.2 deletion syndrome). Context: NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178"
 }

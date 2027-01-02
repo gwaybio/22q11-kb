@@ -10,7 +10,18 @@
   "source_date": "2025-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0004619",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +32,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +48,8 @@
   "source_quote": "One third of our patients were not seroprotected against measles despite complete vaccination in most of them (Figure 2). Among children under 5, 40% were not seroprotected although half had been vaccinated completely.",
   "tissue": "blood",
   "assay": "Euroimmune enzyme-linked immunosorbent assay (ELISA)",
-  "notes": "Single-center prospective cohort (N=41; 88% fully vaccinated against measles). Note: Discussion line contains an apparent inversion ('only one-third of fully vaccinated patients had adequate measles seroprotection'), whereas Results clearly state one-third were NOT seroprotected (including 1/4 of fully vaccinated 6-15y and 1/3 of fully vaccinated >=16y). Evidence strength 2."
+  "notes": "Single-center prospective cohort (N=41; 88% fully vaccinated against measles). Note: Discussion line contains an apparent inversion ('only one-third of fully vaccinated patients had adequate measles seroprotection'), whereas Results clearly state one-third were NOT seroprotected (including 1/4 of fully vaccinated 6-15y and 1/3 of fully vaccinated >=16y). Evidence strength 2. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (measured serological vaccine immunity outcome). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0004619 (measles). Context: NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), OBI:0000661 (ELISA).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0000661"
 }

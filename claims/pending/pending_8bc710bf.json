@@ -10,7 +10,18 @@
   "source_date": "2025-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005790",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +32,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +48,8 @@
   "source_quote": "In addition, very few patients were protected against hepatitis A (n = 10; 24%); however, almost all of these children had not received a full vaccination. It is important to note that complete vaccination against hepatitis A resulted in seroprotection in all patients (8/8, 100%).",
   "tissue": "blood",
   "assay": "Euroimmune enzyme-linked immunosorbent assay (ELISA)",
-  "notes": "Single-center prospective cohort (N=41); hepatitis A is a complementary/travel vaccine in Switzerland and France, so only 8/41 had complete vaccination. Evidence strength 2."
+  "notes": "Single-center prospective cohort (N=41); hepatitis A is a complementary/travel vaccine in Switzerland and France, so only 8/41 had complete vaccination. Evidence strength 2. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (measured serological vaccine immunity outcome). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005790 (hepatitis A virus infection). Context: NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), OBI:0000661 (ELISA).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0000661"
 }

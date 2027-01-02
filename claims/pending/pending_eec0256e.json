@@ -10,7 +10,18 @@
   "source_date": "2025-02-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005344",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -21,6 +32,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
@@ -32,5 +48,8 @@
   "source_quote": "Moreover, half of the patients (49%) in the study had insufficient protection against hepatitis B. Among individuals with a complete vaccination, 13/21 (62%) were seroprotected, while 8 (38%) remained unprotected.",
   "tissue": "blood",
   "assay": "Euroimmune enzyme-linked immunosorbent assay (ELISA)",
-  "notes": "Single-center prospective cohort (N=41; 51% [21/41] fully vaccinated against hepatitis B). Evidence strength 2."
+  "notes": "Single-center prospective cohort (N=41; 51% [21/41] fully vaccinated against hepatitis B). Evidence strength 2. Grounded 2027-01-02 via SRI Name Resolver + SRI Node Normalizer (khepri batch-ground); RTX-KG2 check unavailable (literature.rtx_kg2 absent). Claim-only (measured serological vaccine immunity outcome). Entities: MONDO:0018923 (22q11.2 deletion syndrome), MONDO:0005344 (hepatitis B virus infection). Context: NCBITaxon:9606 (Homo sapiens), UBERON:0000178 (blood), OBI:0000661 (ELISA).",
+  "organism_id": "NCBITaxon:9606",
+  "tissue_id": "UBERON:0000178",
+  "assay_id": "OBI:0000661"
 }
