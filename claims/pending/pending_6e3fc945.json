@@ -13,12 +13,43 @@
   "knowledge_level": "statistical_association",
   "semantic_triple": null,
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:5200118",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0012760",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -35,6 +66,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "6e3fc945",
@@ -43,5 +79,5 @@
   "claim_text": "After adjusting for sex, age, and general cognition (MCCB Composite), individuals with 22q11.2 deletion syndrome (both with and without psychosis) and patients with idiopathic schizophrenia score lower than healthy controls on TASIT positive emotions, paradoxical sarcasm, lie, and enriched sarcasm scales.",
   "source_quote": "DEL, DEL_SCZ, and SCZ scored lower than HCs on positive emotions, paradoxical sarcasm, lie, and enriched sarcasm, as shown by beta coefficients.",
   "assay": "The Awareness of Social Inference Test (TASIT)",
-  "notes": "Complete MANCOVA model adjusted for sex, age, and MCCB Composite (Roy's largest root(7,1716) = 0.143, P < .001), cross-validated via 30 balanced resamplings. Table 2 Beta vs HCs: TASIT_PE (DEL -1.06 P=.001, DEL_SCZ -1.67 P<.001), TASIT_PS (DEL -4.42 P<.001, DEL_SCZ -5.62 P<.001), TASIT_LI (DEL -4.60 P<.001, DEL_SCZ -2.95 P=.024), TASIT_SE (DEL -2.40 P=.010, DEL_SCZ -5.76 P<.001). All resampling p95% CIs excluded 0 for DEL and DEL_SCZ; under Bonferroni correction (P <= 0.004), DEL_SCZ on TASIT_LI and DEL on TASIT_SE were nominal."
+  "notes": "Complete MANCOVA model adjusted for sex, age, and MCCB Composite (Roy's largest root(7,1716) = 0.143, P < .001), cross-validated via 30 balanced resamplings. Table 2 Beta vs HCs: TASIT_PE (DEL -1.06 P=.001, DEL_SCZ -1.67 P<.001), TASIT_PS (DEL -4.42 P<.001, DEL_SCZ -5.62 P<.001), TASIT_LI (DEL -4.60 P<.001, DEL_SCZ -2.95 P=.024), TASIT_SE (DEL -2.40 P=.010, DEL_SCZ -5.76 P<.001). All resampling p95% CIs excluded 0 for DEL and DEL_SCZ; under Bonferroni correction (P <= 0.004), DEL_SCZ on TASIT_LI and DEL on TASIT_SE were nominal. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer + OLS HPO (NCBITaxon:9606); claim-only (multi-subscale measured TASIT scores across clinical groups, DESIGN.md A7); RTX-KG2 TRAPI endpoint returned empty response."
 }

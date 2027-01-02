@@ -11,14 +11,42 @@
   "status": "pending",
   "agent_type": "text_mining_agent",
   "knowledge_level": "statistical_association",
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "22q11.2 deletion syndrome",
+    "subject_id": "MONDO:0018923",
+    "predicate": "HAS_PHENOTYPE",
+    "object": "Cognitive impairment",
+    "object_id": "HP:0100543",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0100543",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000709",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005090",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
   "organism": "Homo sapiens",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -35,6 +63,11 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "pending_id": "fd749c9c",
@@ -43,5 +76,5 @@
   "claim_text": "Individuals with 22q11.2 deletion syndrome (with or without psychosis) have significantly lower MCCB Composite cognitive scores than healthy controls (P < 0.001) and do not differ in general cognitive performance from patients with idiopathic schizophrenia.",
   "source_quote": "MCCB Composite score was significantly different among groups (F3,1732 = 379.854; P < .001). HCs scored higher than each clinical group (P < .001), while the three clinical groups did not differ at MCCB performance.",
   "assay": "MATRICS Consensus Cognitive Battery (MCCB)",
-  "notes": "Cross-sectional cohort: DEL (22q11.2DS without psychosis, N=44, MCCB z-score -0.97 +/- 0.81), DEL_SCZ (22q11.2DS with psychosis, N=19 in Methods/Table 1, N=18 in Abstract and Table 1 gender count 15M/3F, MCCB z-score -1.44 +/- 0.67), SCZ (N=887, -1.23 +/- 0.89), HCs (N=780, 0.08 +/- 0.70). MCCB Composite excluded Social Cognition and Attention/Vigilance domains."
+  "notes": "Cross-sectional cohort: DEL (22q11.2DS without psychosis, N=44, MCCB z-score -0.97 +/- 0.81), DEL_SCZ (22q11.2DS with psychosis, N=19 in Methods/Table 1, N=18 in Abstract and Table 1 gender count 15M/3F, MCCB z-score -1.44 +/- 0.67), SCZ (N=887, -1.23 +/- 0.89), HCs (N=780, 0.08 +/- 0.70). MCCB Composite excluded Social Cognition and Attention/Vigilance domains. Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer + OLS HPO (NCBITaxon:9606); RTX-KG2 TRAPI endpoint returned empty response."
 }
