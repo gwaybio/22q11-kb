@@ -8,7 +8,28 @@
   "source_date": "2014-04-01",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000729",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0000739",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0003117",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,12 +40,17 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "knowledge_level": "observation",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +69,5 @@
   "evidence_type": "ECO:0000180",
   "assay": "Autism Diagnostic Observation Schedule (ADOS) and Behavioral Assessment System for Children, 2nd Edition Parent Rating Scales (BASC-2 PRS)",
   "source_quote": "Four (80 %) of these 5 individuals with elevated ADOS scores had elevated BASC-2 PRS anxiety and/or somatization scores as well.",
-  "notes": "Study 1 subgroup with elevated ADOS scores (Group A, n=5)."
+  "notes": "Study 1 subgroup with elevated ADOS scores (Group A, n=5). Grounded 2027-01-01 via SRI Name Resolver + SRI Node Normalizer (khepri.core.batch_ground): MONDO:0018923 (22q11.2 deletion syndrome), HP:0000729 (Autistic behavior), HP:0000739 (Anxiety), MONDO:0003117 (somatoform disorder; closest MONDO term for somatization), NCBITaxon:9606 (Homo sapiens); ADOS/BASC-2 PRS lack OBI terms (assay_id null). Claim-only (semantic_triple: null per DESIGN.md A7): within-22q11.2DS subgroup comorbidity observation (elevated ADOS subgroup, composite anxiety and/or somatization outcome). RTX-KG2 check unavailable locally (literature.rtx_kg2 absent)."
 }
