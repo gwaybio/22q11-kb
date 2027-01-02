@@ -8,11 +8,44 @@
   "source_date": "2011-02-08",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:20586",
+      "edge_type": "HAS_SUBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005453",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004937",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0011623",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "MP:0004225",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
-  "semantic_triple": null,
+  "semantic_triple": {
+    "subject": "Smarca4",
+    "subject_id": "NCBIGene:20586",
+    "predicate": "GENE_ASSOCIATED_WITH_CONDITION",
+    "object": "congenital heart disease",
+    "object_id": "MONDO:0005453",
+    "result_polarity": "positive"
+  },
   "bel_notation": null,
   "agent_type": "text_mining_agent",
   "curation_history": [
@@ -20,6 +53,11 @@
       "event": "extracted",
       "date": "2027-01-01",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-01",
+      "agent": "grounder"
     }
   ],
   "pending_id": "80df6ee5",
@@ -33,5 +71,7 @@
   "tissue": "heart",
   "genotype": "Brg1+/-",
   "assay": "histology and survival analysis",
-  "notes": null
+  "notes": "Grounded 2027-01-01 via SRI Name Resolver, SRI Node Normalizer, EBI OLS4 (CL/UBERON/HP/MP/MONDO), and Cellosaurus; RTX-KG2 check unavailable (literature.rtx_kg2 absent). Entities: NCBIGene:20586 (Smarca4, mouse), MONDO:0005453 (congenital heart disease), MP:0004937 (dilated heart), HP:0011623 (Muscular ventricular septal defect), MP:0004225 (patent cardiac foramen ovale).",
+  "organism_id": "NCBITaxon:10090",
+  "tissue_id": "UBERON:0000948"
 }
