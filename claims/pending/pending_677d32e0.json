@@ -8,7 +8,33 @@
   "source_date": "2024-03-30",
   "source_tier": "primary",
   "status": "pending",
-  "related_nodes": [],
+  "related_nodes": [
+    {
+      "label": "Gene",
+      "identifier": "NCBIGene:5594",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0018923",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0001627",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Phenotype",
+      "identifier": "HP:0002715",
+      "edge_type": "HAS_OBJECT"
+    },
+    {
+      "label": "Disease",
+      "identifier": "MONDO:0005084",
+      "edge_type": "HAS_OBJECT"
+    }
+  ],
   "supporting_dois": [],
   "confidence_score": null,
   "independence_flags": [],
@@ -19,11 +45,16 @@
       "event": "extracted",
       "date": "2027-01-02",
       "agent": "extractor"
+    },
+    {
+      "event": "grounded",
+      "date": "2027-01-02",
+      "agent": "grounder"
     }
   ],
   "agent_type": "text_mining_agent",
   "organism": "human",
-  "organism_id": null,
+  "organism_id": "NCBITaxon:9606",
   "cell_line": null,
   "cell_line_id": null,
   "cell_type": null,
@@ -43,5 +74,5 @@
   "evidence_type": "ECO:0000180",
   "knowledge_level": "prediction",
   "source_quote": "The variants rs13058 and rs41282607 in MAPK1 were found to be differentially associated in different tissues, including arteries, stomach, and thyroid, suggesting that these variants are likely to affect gene functions that are important for the body as a whole, which makes sense once they were identified in patients with cardiac malformations and immune-psychiatric alteration, respectively [47, 48].",
-  "notes": "Table 2 reports rs13058 (NM_002745.5:c.*1037, CADD=31, FATHMM-XL=0.887487, tibial artery eQTL) in 1 patient with immuno/psychiatric alteration and rs41282607 (NM_002745.5:c.*310, CADD=24.3, FATHMM-XL=0.779486, stomach/thyroid eQTL) in 1 patient with cardiac malformation (reversed from the 'respectively' order in Section 4.1 prose; Section 3.3 also contains a typo repeating rs897688340 for rs13058)."
+  "notes": "Table 2 reports rs13058 (NM_002745.5:c.*1037, CADD=31, FATHMM-XL=0.887487, tibial artery eQTL) in 1 patient with immuno/psychiatric alteration and rs41282607 (NM_002745.5:c.*310, CADD=24.3, FATHMM-XL=0.779486, stomach/thyroid eQTL) in 1 patient with cardiac malformation (reversed from the 'respectively' order in Section 4.1 prose; Section 3.3 also contains a typo repeating rs897688340 for rs13058). Claim-only (multi-variant observation and tissue eQTL annotation). Grounded 2027-01-02 via SRI Name Resolver + Node Normalizer (taxon NCBITaxon:9606); RTX-KG2 TRAPI endpoint unavailable (HTTP 404)."
 }
